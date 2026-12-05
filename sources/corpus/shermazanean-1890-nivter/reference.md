@@ -34,7 +34,7 @@ Maeda (2019) cites printed **pp. 377–380** for David and Zaal Saginean. Those 
 | [p380-arrival.jpg](pages-detail/p380-arrival.jpg) | 380 | Aghalar; **sultan (captain)** for Solomon and David; artillery |
 | [p380-grigorian.jpg](pages-detail/p380-grigorian.jpg) | 380 | Sunday at the Armenian church; sons baptized as Armenians |
 
-Thin card: [`sources/shermazanean-1890-nivter.md`](../../../shermazanean-1890-nivter.md). Scholarly frame: [Maeda 2019](../maeda-2019-enikolopians-saginian-flight/reference.md).
+Thin card: [Shermazanean corpus card](../../../sources/shermazanean-1890-nivter.md). Scholarly frame: [Maeda 2019](../maeda-2019-enikolopians-saginian-flight/reference.md).
 
 ## What it says about Daoud Khan
 

@@ -50,4 +50,4 @@ Film p. **193** (Año 1900): **Capa Garrido, Juan de Dios** — inscripción **1
 
 ## SRCEI
 
-Table (not pursued): [sources/wishlist/chanco-srcei-certificate-orders.md](../../wishlist/chanco-srcei-certificate-orders.md)
+Table (not pursued): [Chanco SRCEI certificate orders (wishlist)](../../wishlist/chanco-srcei-certificate-orders.md)

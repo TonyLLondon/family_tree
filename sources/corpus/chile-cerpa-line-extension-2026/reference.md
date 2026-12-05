@@ -45,7 +45,7 @@
 
 ### **Key Birth Record (Q24R-TZ42)**
 
-**Original image:** [images/Q24R-TZ42-abraham-del-carmen-cerpa-birth-1890.png](images/Q24R-TZ42-abraham-del-carmen-cerpa-birth-1890.png)
+**Original image:** [images/Q24R-TZ42-abraham-del-carmen-cerpa-birth-1870.png](images/Q24R-TZ42-abraham-del-carmen-cerpa-birth-1870.png)
 
 **Document:** Registro de Nacimientos, Chanco, Cauquenes, Maule region (birth register pages with multiple entries).
 

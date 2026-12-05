@@ -84,6 +84,8 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 
 **GitHub repo:** `TonyLLondon/family_tree` (private). Vercel auto-deploys on every push to `main`.
 
+**Pre-push (repo root):** `make preflight` — same first two steps as Vercel `npm run build` (corpus link check + `copy-static-files.mjs`). `make preflight-full` adds `validate_family_tree_json.py`. `make build` runs the full production build locally.
+
 **Vercel project settings:**
 
 | Setting | Value |

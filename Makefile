@@ -1,0 +1,50 @@
+# Pre-push / pre-deploy checks aligned with Vercel (`web` Root Directory).
+# Vercel `npm run build` = check-links → copy-static-files → next build
+# From repo root: `make preflight` (fast) or `make build` (full local deploy).
+
+WEB := web
+REPO := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
+PYTHON := $(REPO).venv/bin/python
+
+.PHONY: help preflight preflight-full check-links check-copy check-tree build lint
+
+help:
+	@echo "Vercel build order (web/package.json):"
+	@echo "  1. check-markdown-links.mjs"
+	@echo "  2. copy-static-files.mjs"
+	@echo "  3. next build"
+	@echo ""
+	@echo "  make preflight       — steps 1–2 (same fast gates Vercel hits first)"
+	@echo "  make preflight-full  — preflight + family-tree.json validate"
+	@echo "  make build           — full step 1–3 (local production build)"
+	@echo "  make check-links     — corpus reference.md links only"
+	@echo "  make check-copy      — mirror media/corpus into web/public/files"
+	@echo "  make check-tree      — validate_family_tree_json.py"
+	@echo "  make lint            — eslint (web/)"
+
+# Matches Vercel through static copy; catches link + missing copy-source failures before push.
+preflight: check-links check-copy
+	@echo "preflight: OK (Vercel steps 1–2)"
+
+preflight-full: preflight check-tree
+	@echo "preflight-full: OK"
+
+check-links:
+	node $(WEB)/scripts/check-markdown-links.mjs
+
+check-copy:
+	node $(WEB)/scripts/copy-static-files.mjs
+
+check-tree:
+	@test -x $(PYTHON) || { \
+		echo "check-tree: need $(PYTHON)"; \
+		echo "  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt"; \
+		exit 1; \
+	}
+	$(PYTHON) scripts/validate_family_tree_json.py
+
+build:
+	cd $(WEB) && npm run build
+
+lint:
+	cd $(WEB) && npm run lint

@@ -95,6 +95,14 @@ function resolveVaultHref(currentFileRelPosix, raw) {
     return `/vault/research/${joined.slice("research/".length, -".md".length)}${hashSuffix}`;
   }
 
+  if (joined.startsWith("sources/research/") && joined.endsWith(".md")) {
+    return `/vault/research/${joined.slice("sources/research/".length, -".md".length)}${hashSuffix}`;
+  }
+
+  if (joined === "sources/wishlist") {
+    return `/sources/wishlist/README${hashSuffix}`;
+  }
+
   if (
     joined.startsWith("archive/") ||
     joined.startsWith("media/") ||
@@ -104,6 +112,19 @@ function resolveVaultHref(currentFileRelPosix, raw) {
     )
   ) {
     return `/files/${joined.split("/").map(encodeURIComponent).join("/")}${hashSuffix}`;
+  }
+
+  if (joined.startsWith("sources/corpus/")) {
+    const rest = joined.slice("sources/corpus/".length);
+    const slash = rest.indexOf("/");
+    const slug = slash === -1 ? rest : rest.slice(0, slash);
+    const after = slash === -1 ? "" : rest.slice(slash + 1);
+    if (slug && !after) {
+      return `/sources/${encodeURIComponent(slug)}${hashSuffix}`;
+    }
+    if (slug && after && !/\.md$/i.test(joined)) {
+      return `/files/${joined.split("/").map(encodeURIComponent).join("/")}${hashSuffix}`;
+    }
   }
 
   if (joined.startsWith("sources/corpus/") && /\.md$/i.test(joined)) {

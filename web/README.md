@@ -10,7 +10,17 @@ npm install
 npm run dev
 ```
 
-Production build (`npm run build` runs `scripts/check-markdown-links.mjs` first — validates every `sources/corpus/<slug>/reference.md` internal link and rejects path-like `.md` link labels):
+Production build (`npm run build` runs `scripts/check-markdown-links.mjs` first — validates every `sources/corpus/<slug>/reference.md` internal link and rejects path-like `.md` link labels).
+
+From the **repository root**, run Vercel-aligned gates before push:
+
+```bash
+make preflight      # link check + copy-static-files (Vercel steps 1–2)
+make preflight-full # + validate family-tree.json
+make build          # full production build including next build
+```
+
+In `web/`:
 
 ```bash
 npm run build

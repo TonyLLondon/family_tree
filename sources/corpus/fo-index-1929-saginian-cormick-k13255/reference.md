@@ -13,7 +13,7 @@ Machine index to **TNA Foreign Office** correspondence. Two **K13255** lines nam
 | Index PDF page | 16 (1-based) |
 | Facsimile | [png](../../../media/docs/internet-archive/saginian-burgess/fo-index-1929-saginian-cormick-k13255-page.png) · [excerpt pdf](../../../media/docs/internet-archive/saginian-burgess/fo-index-1929-saginian-cormick-k13255-excerpt.pdf) |
 
-This is the lead already noted in [internet-archive-research/reference.md](../../../.skills/internet-archive-research/reference.md). The **file** itself is at **The National Archives** (not on Internet Archive).
+This is the same **FO index** lead documented in vault research memos. The **file** itself is at **The National Archives** (not on Internet Archive).
 
 ## Entry 2 — Turberville & Co. (related Cormick file number)
 

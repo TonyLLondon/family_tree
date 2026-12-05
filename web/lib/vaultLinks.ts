@@ -155,6 +155,14 @@ export function resolveVaultHref(currentFileRelPosix: string, raw: string): stri
     return `/vault/research/${joined.slice("research/".length, -".md".length)}${hashSuffix}`;
   }
 
+  if (joined.startsWith("sources/research/") && joined.endsWith(".md")) {
+    return `/vault/research/${joined.slice("sources/research/".length, -".md".length)}${hashSuffix}`;
+  }
+
+  if (joined === "sources/wishlist") {
+    return `/sources/wishlist/README${hashSuffix}`;
+  }
+
   if (
     joined.startsWith("archive/") ||
     joined.startsWith("media/") ||
@@ -164,7 +172,21 @@ export function resolveVaultHref(currentFileRelPosix: string, raw: string): stri
     return `${toFilesUrl(joined)}${hashSuffix}`;
   }
 
-  // Corpus bundle markdown → source hub; images/PDFs under corpus/ stay on `/files/…` (handled above).
+  // Corpus sibling `../<slug>/` → hub; bundle subfolders (e.g. `pages-detail/`) → `/files/…`.
+  if (joined.startsWith("sources/corpus/")) {
+    const rest = joined.slice("sources/corpus/".length);
+    const slash = rest.indexOf("/");
+    const slug = slash === -1 ? rest : rest.slice(0, slash);
+    const after = slash === -1 ? "" : rest.slice(slash + 1);
+    if (slug && !after) {
+      return `/sources/${encodeURIComponent(slug)}${hashSuffix}`;
+    }
+    if (slug && after && !/\.md$/i.test(joined)) {
+      return `${toFilesUrl(joined)}${hashSuffix}`;
+    }
+  }
+
+  // Any other corpus markdown → source hub (not the individual file).
   if (joined.startsWith("sources/corpus/") && /\.md$/i.test(joined)) {
     const rest = joined.slice("sources/corpus/".length);
     const slug = rest.split("/")[0];
