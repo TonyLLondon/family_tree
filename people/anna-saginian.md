@@ -55,11 +55,12 @@ Armenian daughter of [Daoud Khan Saginian](daoud-khan-saginian.md); with her sis
 - [O'Brien Roche offline captures](../sources/corpus/obrien-roche-url-offline-captures/) — legacy Roche/Limerick web `curl` HTML captures (numbered 01–15); see [reference.md](../sources/corpus/obrien-roche-url-offline-captures/reference.md).
 - [Anna and Fanny Burgess, 1881](../media/albums/henderson/Anna%20and%20Fanny%20Burgess%201881.tif).
 - [ویلیام کورمیک — ویکی‌پدیای فارسی](https://fa.wikipedia.org/wiki/%D9%88%DB%8C%D9%84%DB%8C%D8%A7%D9%85_%DA%A9%D9%88%D8%B1%D9%85%DB%8C%DA%A9) — identifies Tamar as younger sister of **Edward Burgess’s Armenian wife** (Anna); does not spell “Anna” in Persian script (**آنا** would be normal transliteration only).
+- **IRDC name collision** — query `آنا برجیس` returns **Mrs Anna Burgess**, widow of **Dr Sulayman Burgess** of **Kashan** (1950 heirship notice), not this Anna ([corpus FA](../sources/corpus/irdc-persia-hub-sweep-2025/transcription-kashan-sulayman-burgess.fa.md) · [EN](../sources/corpus/irdc-persia-hub-sweep-2025/translation-kashan-sulayman-burgess.en.md)).
 
 ## Related narrative
 
 - [stories/saginian-burgess-bottin-stump.md](../stories/saginian-burgess-bottin-stump.md) — section 2
-- [Was Anna a Saginian?](../topics/was-anna-saginian.md) — Daoud Khan’s Georgian→Armenian trajectory (Maeda / Shermazanian), Edward’s “Georgian lady” letter, Wolff; **corpus quick map** at foot of that topic.
+- [Was Anna a Saginian?](../topics/was-anna-saginian.md) — Daoud Khan’s Georgian→Armenian trajectory (Shermazanean 1890 / Maeda 2019), Edward’s “Georgian lady” letter, Wolff; **corpus quick map** at foot of that topic.
 
 ## Topics
 

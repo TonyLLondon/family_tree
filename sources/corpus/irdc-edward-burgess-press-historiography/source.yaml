@@ -1,0 +1,28 @@
+id: irdc-edward-burgess-press-historiography
+title: "Iran Press Archive — Edward Burgess (برجیس صاحب) historiography, 1300–1358 SH"
+remote:
+  search_berjis_sahib: https://archive.irdc.ir/search?q=%D8%A8%D8%B1%D8%AC%DB%8C%D8%B3+%D8%B5%D8%A7%D8%AD%D8%A8
+  search_edward_berjis: https://archive.irdc.ir/search?q=%D8%A7%D8%AF%D9%88%D8%A7%D8%B1%D8%AF+%D8%A8%D8%B1%D8%AC%DB%8C%D8%B3
+fetches:
+- kind: web
+  at: '2026-12-05T00:00:00Z'
+  note: Twelve IRDC issues harvested with focus terms (برجیس, ادوارد, Burgess, غفاری, وقایع). Local runner/out copies; probe JSON in projects/irdc_harvest/runner/out/search-probe-*.json
+files:
+  reference: reference.md
+  yadgar_1324_fa: transcription-yadgar-1324-01M5AQBP.fa.md
+  yadgar_1324_en: translation-yadgar-1324-01M5AQBP.en.md
+  sheref_1334_fa: transcription-sheref-1334-01M5EEW1.fa.md
+  sheref_1334_en: translation-sheref-1334-01M5EEW1.en.md
+  masoudi_1337_fa: transcription-masoudi-1337-01M46CE3.fa.md
+  masoudi_1337_en: translation-masoudi-1337-01M46CE3.en.md
+  lists_fa: transcription-lists-and-index.fa.md
+  lists_en: translation-lists-and-index.en.md
+  portrait_audit: portrait-audit.md
+  bottin_irdc_search: bottin-irdc-search.md
+  bottin_schindler_kaveh_fa: transcription-bottin-schindler-kaveh-1300.fa.md
+  bottin_schindler_kaveh_en: translation-bottin-schindler-kaveh-1300.en.md
+  warehouse_evidence_en: translation-edward-burgess-warehouse-evidence.en.md
+  facsimile_yadgar_p11: ../../../media/docs/irdc-edward-burgess/yadgar-1324-p11-schindler-kaveh-chain.jpg
+  facsimile_yadgar_p12: ../../../media/docs/irdc-edward-burgess/yadgar-1324-p12-mohammad-shah-warehouse.jpg
+  facsimile_sheref_p8: ../../../media/docs/irdc-edward-burgess/sherf-1334-p8-400-tomans.jpg
+  facsimile_masoudi_p4: ../../../media/docs/irdc-edward-burgess/ettelaat-masoudi-1337-invited-england.jpg

@@ -1,0 +1,19 @@
+id: kaveh-1921-ns-y2-no6-schindler
+title: "Kāveh (new series, year 2, no. 6, 8 June 1921) — Schindler / Burgess"
+remote:
+  wikimedia_pdf: https://upload.wikimedia.org/wikipedia/commons/c/c9/%DA%A9%D8%A7%D9%88%D9%87%D8%8C_%D8%AF%D9%88%D8%B1%D9%87%D9%94_%D8%AC%D8%AF%DB%8C%D8%AF%D8%8C_%D8%B3%D8%A7%D9%84_%D8%AF%D9%88%D9%91%D9%85%D8%8C_%D8%B4%D9%85%D8%A7%D8%B1%D9%87%D9%94_%DB%B6%D8%8C_%DB%B2%DB%B8_%D8%AF%DB%8C_%DB%B1%DB%B2%DB%B9%DB%B0_%DB%8C%D8%B2%D8%AF%DA%AF%D8%B1%D8%AF%DB%8C%D8%8C_%DB%B1_%D8%B4%D9%88%D8%A7%D9%84_%DB%B1%DB%B3%DB%B3%DB%B9_%D9%82%D9%85%D8%B1%DB%8C%D8%8C_%DB%B8_%DA%98%D9%88%D8%A6%D9%86_%DB%B1%DB%B9%DB%B2%DB%B1_%D9%85%DB%8C%D9%84%D8%A7%D8%AF%DB%8C.pdf
+  irdc_record: https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ
+fetches:
+- kind: pdf
+  at: '2026-12-05T19:47:56Z'
+  sha256: 2c42cbf2cffba0a6ae0a2a4d2f2496a2cfad8324b16300aa2e8f343efb747a4e
+  bytes: 11459715
+  media_reference: media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf
+  note: Acquired from Wikimedia Commons Dec 2025; IRDC 01M5ESHVDQS2… matches (20 pp)
+files:
+  reference: reference.md
+  transcription_fa: transcription-schindler-burgess.fa.md
+  translation_en: translation-schindler-burgess.en.md
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf
+  facsimile_schindler: ../../../media/docs/kaveh-1921/kaveh-ns-y2-no6-p15-schindler-burgess.jpg

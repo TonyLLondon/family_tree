@@ -21,6 +21,10 @@ generation: 2
 
 Irish-Armenian physician born in **Tabriz**; **Tier B priority collateral** (not on the strict [ancestor coverage list](ancestor-coverage-list.md)) but central to **Qajar court history** and to **Bábí-era** eyewitness literature. Husband of [Tamar Saginian](tamar-saginian.md), linking the Saginian sisters to **both** diplomacy/mercantile sources (Anna → Burgess) and **royal medicine** (Tamar → Cormick).
 
+## Press / IRDC
+
+**Dec 2025 sweep** ([corpus](../sources/corpus/irdc-persia-hub-sweep-2025/reference.md)): Pahlavi/Republic press-history pieces name **English Dr Cormick** hired by **Abbas Mirza** for his family; ***Rahnama-ye ketab*** material gives **John Cormick** (d. **1833**, **23 years** as crown-prince physician) and father-and-son physicians to Abbas Mirza; **1830** Tabriz smallpox manual names **John**, son of **Richard Cormick**; Tabriz/EIC dinner list; plus **Tabriz** / Herat-siege line ([FA](../sources/corpus/irdc-persia-hub-sweep-2025/transcription-cormick-press.fa.md) · [EN](../sources/corpus/irdc-persia-hub-sweep-2025/translation-cormick-press.en.md)). Filtered query **`دکتر کورمیک`** (10) adds no further court-medicine hits. Secondary Iranian OCR — reconcile with NYPL/Wright below before treating dates as primary.
+
 ## Life
 
 Anna Saginian’s 1880 interview (NYPL appendix) confirms the Cormick family’s origins directly:

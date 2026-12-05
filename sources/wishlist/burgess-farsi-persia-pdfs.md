@@ -49,7 +49,7 @@ PDFs: `media/docs/persia-press-farsi/` and `media/docs/internet-archive/sadre-ha
 | **Rezvani / NLIR press-history monographs** | OPAC names **محمداسماعیل رضوانی** on gazette edition; separate books on Qajar press may mention staff — **elmnet.ir**, **NLAI**, Asmane |
 | **Full Modares thesis** on *Vaqāye* | Google hit resolved to **Parsian Dezh** 4-page article (ingested) — still worth **paye.modares.ac.ir** search for a longer dissertation |
 | **Ensani / Magiran** | More articles on *Vaqāye* / lithography — e.g. Negareh “Pictorial Typography…” (Google PDF hit); **مکالمات خیالی** (Amir Kabir press fiction) |
-| **Taqizadeh / *Kāveh*** | Vol. 1 snippet cites *Kāveh* article on press history (برجیس in editor list context) — locate issue PDF via library, not IA |
+| **Taqizadeh / *Kāveh*** | **NS y2 no. 6 (1921)** in vault — [kaveh-1921-schindler-burgess.md](../kaveh-1921-schindler-burgess.md) |
 | **OPARS / Iranian Studies (fa)** | Serial metadata names **برجیس صاحب** as translator — [sc28279](https://www.opars.com/serial/sc28279/) (catalog, not full PDF) |
 | **Ketabnak split NLIR gazette** | Same 1373 content as repo; only if Asmane copy ever missing |
 | **PSRI ebooks** | [psri.ir/ebooks](https://psri.ir/ebooks/) — no *Vaqāye* / Burgess title in free list |

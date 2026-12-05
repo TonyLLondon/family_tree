@@ -178,6 +178,19 @@ East India Company officer cadet papers. Dates don't match our Edward (born c. 1
 
 ---
 
+## Warehouse / Mohammad Shah boycott (1834–36)
+
+**Vault map:** [translation-edward-burgess-warehouse-evidence.en.md](../corpus/irdc-edward-burgess-press-historiography/translation-edward-burgess-warehouse-evidence.en.md) — ***Yadgar* 1324** (Schindler chain) is the only IRDC narrative; **no street address**.
+
+| Lead | Action |
+|------|--------|
+| **Baron F. Korf**, *Vospominaniia o Persii 1834–1835* (SPb., 1838) | Ingest + grep **Burgess** / English merchant Tabriz — [RGO PDF](https://elib.rgo.ru/handle/123456789/217375) or [lib.ru text](http://az.lib.ru/k/korf_f_f/text_1838_vospominania_o_persii.shtml) |
+| ~~**Houtum-Schindler → *Kaveh*** no. 6~~ | **Acquired** — [kaveh-1921-ns-y2-no6-schindler](../corpus/kaveh-1921-ns-y2-no6-schindler/reference.md): **no** princes/**انبار** in issue; scene ***Yadgar*-only** |
+| **Ellis mission, Ramadan/Shaʿban 1251** (~1835) | FO 60 / Campbell embassy congratulatory mission — Burgess at Tabriz reception |
+| **NYPL Mss 431** unpublished letters | Wright’s “Shah forbade Burgess imports” may quote a letter not in the published *NYPL Bulletin* transcript |
+
+---
+
 ## Not yet searched / future angles
 
 - **National Probate Calendar** (post-1858, gov.uk) — Edward's will if proved by his widow Mary Ann after 1858. If he died c. 1855 (before civil probate), his will would be in PROB 11 but none of the indexed results match "Edward Burgess of Persia". The will may never have been proved in England, or may be indexed under his residence in England rather than his place of death.

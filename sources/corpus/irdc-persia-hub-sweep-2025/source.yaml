@@ -1,0 +1,11 @@
+title: IRDC Persia hub name sweep (Dec 2025)
+remote:
+  primary_url: https://archive.irdc.ir/
+files:
+  reference: reference.md
+  cormick_fa: transcription-cormick-press.fa.md
+  cormick_en: translation-cormick-press.en.md
+  kashan_burgess_fa: transcription-kashan-sulayman-burgess.fa.md
+  kashan_burgess_en: translation-kashan-sulayman-burgess.en.md
+  saginian_sketch_en: translation-saginian-public-life-irdc-sketch.en.md
+notes: Search manifests in projects/irdc_harvest/runner/out/persia-sweep-*.json

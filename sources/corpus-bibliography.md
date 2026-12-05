@@ -14,7 +14,9 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Globe, 13 October 1875 — The Shah of Persia's Physician: Queen grants licence to William Cormick](corpus/1875-globe-william-cormick-shah-physician/) — `1875-globe-william-cormick-shah-physician`
 - [1901 Census — Bottin household, Blomfield Road, Hammersmith, London](corpus/1901-census-bottin-household-hammersmith/) — `1901-census-bottin-household-hammersmith`
 - [Marriage — Alice Jeanne Olga Bottin & Ladislas Majewski, 12 September 1914, Liège](corpus/1914-marriage-alice-bottin-liege/) — `1914-marriage-alice-bottin-liege`
+- [امیر کبیر و ایران (Fereydoun Adamiyat)](corpus/adamiyat-amir-kabir-va-iran/) — `adamiyat-amir-kabir-va-iran`
 - [Adrian OSullivan - Espionage and Counterintelligence in Occupied Persia Iran 2015 Palgrave sample](corpus/adrian-osullivan-espionage-and-counterintelligen-3234f4d10b/) — `adrian-osullivan-espionage-and-counterintelligen-3234f4d10b`
+- [Alam & Eghbal Mehran (2024) — Qajar support for Armenians subject to Echmiadzin](corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/) — `alam-eghbal-2024-qajar-armenians-echmiadzin`
 - [La résidence de France en Iran](corpus/ambassade-france-iran-residence/) — `ambassade-france-iran-residence`
 - [Arash Khazeni - Tribes and Empire on the Margins of Nineteenth-Century Iran - UW Press](corpus/arash-khazeni-tribes-and-empire-on-the-margins-o-3d7bd7babf/) — `arash-khazeni-tribes-and-empire-on-the-margins-o-3d7bd7babf`
 - [Armen Saginian — Thank You, America & Americans (2022), ch. Who Was Dawood Khan Saginashvilli](corpus/armen-saginian-2022-thank-you-america-dawood-khan-chapter/) — `armen-saginian-2022-thank-you-america-dawood-khan-chapter`
@@ -28,6 +30,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Burgess Persian Letters hardcover binding photos scan 2020-09-26](corpus/burgess-persian-letters-hardcover-binding-photos-4917265609/) — `burgess-persian-letters-hardcover-binding-photos-4917265609`
 - [Burgess Persian Letters related book pages Farsi scan 2020-10-02](corpus/burgess-persian-letters-related-book-pages-farsi-1cfe80be9e/) — `burgess-persian-letters-related-book-pages-farsi-1cfe80be9e`
 - [Burgess Persian Letters related book pages Farsi scan 2020-10-02 part 2](corpus/burgess-persian-letters-related-book-pages-farsi-2ad8043198/) — `burgess-persian-letters-related-book-pages-farsi-2ad8043198`
+- [Cemetery MI 1938 — Anna Burgess, widow of Edward Burgess, Tabriz](corpus/cemet-1938-anna-burgess-edward-tabriz/) — `cemet-1938-anna-burgess-edward-tabriz`
 - [Charles Burgess portrait PDF (brother of Edward; NYPL-related context)](corpus/charles-burgess-portrait-nypl-context/) — `charles-burgess-portrait-nypl-context`
 - [Connections BMC — Saginian interview](corpus/connectionsbmc-saginian-interview/) — `connectionsbmc-saginian-interview`
 - [Cormick family tree chart — William × Tamar DAOUDIAN (Persia branch in bold)](corpus/cormick-family-tree-chart-william-tamar-daoudian/) — `cormick-family-tree-chart-william-tamar-daoudian`
@@ -40,13 +43,20 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Early trade of the northern provinces of Persia (document)](corpus/early-trade-northern-provinces-persia-document/) — `early-trade-northern-provinces-persia-document`
 - [Vaqaye'-e Ettefaqiyeh (1851–1861) and the Education of the Iranian Nation in the Middle of the Nineteenth Century](corpus/ebrahimian-vaqaye-ettefaqiyeh-dissertation-2020/) — `ebrahimian-vaqaye-ettefaqiyeh-dissertation-2020`
 - [en-wikipedia-edward-burgess-merchant](corpus/en-wikipedia-edward-burgess-merchant/) — `en-wikipedia-edward-burgess-merchant`
+- [Etemad al-Saltanah chronicles — Burgess khilʿat passages (Ahlulbayt Library search excerpts)](corpus/etemad-saltanah-chronicles-burgess-khilat/) — `etemad-saltanah-chronicles-burgess-khilat`
+- [FO correspondence index 1929 — Saginian / Cormick K13255](corpus/fo-index-1929-saginian-cormick-k13255/) — `fo-index-1929-saginian-cormick-k13255`
 - [Gabriele Yonan - Lest We Perish - Christian Assyrians Turkey and Persia 1996](corpus/gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3/) — `gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3`
 - [Henderson Burgess-Stump Family Tree (spreadsheet)](corpus/henderson-burgess-stump-family-tree/) — `henderson-burgess-stump-family-tree`
 - [Fanny Burgess Bottin Timeline 1854–1938](corpus/henderson-fbb-timeline/) — `henderson-fbb-timeline`
 - [iranica-censorship-karimi-hakkak](corpus/iranica-censorship-karimi-hakkak/) — `iranica-censorship-karimi-hakkak`
 - [Encyclopaedia Iranica — DENTISTRY (dandān-pezeškī) in Persia](corpus/iranica-dentistry/) — `iranica-dentistry`
 - [Encyclopaedia Iranica — Firearms i. History](corpus/iranica-firearms-history/) — `iranica-firearms-history`
+- [Iran Press Archive — Edward Burgess (برجیس صاحب) historiography, 1300–1358 SH](corpus/irdc-edward-burgess-press-historiography/) — `irdc-edward-burgess-press-historiography`
+- [Iran Press Archive (IRDC) — Eshtomp (Stump) search, 20 hits, 1303–1357](corpus/irdc-eshtomp-press-search-2026/) — `irdc-eshtomp-press-search-2026`
+- [IRDC Persia hub name sweep (Dec 2025)](corpus/irdc-persia-hub-sweep-2025/) — `irdc-persia-hub-sweep-2025`
+- [Kāveh (new series, year 2, no. 6, 8 June 1921) — Schindler / Burgess](corpus/kaveh-1921-ns-y2-no6-schindler/) — `kaveh-1921-ns-y2-no6-schindler`
 - [Khazeni Tribes Empire Iran Test](corpus/khazeni-tribes-empire-iran-test/) — `khazeni-tribes-empire-iran-test`
+- [مطبوعات دولتی ایران در عصر قاجار (Kianfar, Payām-e Baharestān 1388)](corpus/kianfar-1388-matbuat-dowlaty-qajar/) — `kianfar-1388-matbuat-dowlaty-qajar`
 - [Lady Mary Sheil, Glimpses of Life and Manners in Persia (1856), Ch. 13 — newspaper passage](corpus/lady-sheil-glimpses-persia-ch13/) — `lady-sheil-glimpses-persia-ch13`
 - [Lior Sternfeld - Reclaiming Their Past Jewish History in Iran Pahlavi early revolution - UT Austin dissertation 2014](corpus/lior-sternfeld-reclaiming-their-past-jewish-hist-bc02d32469/) — `lior-sternfeld-reclaiming-their-past-jewish-hist-bc02d32469`
 - [london-gazette-1870-white-1st-foot](corpus/london-gazette-1870-white-1st-foot/) — `london-gazette-1870-white-1st-foot`
@@ -55,6 +65,9 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Alice Navasargian 2012 - Armenia highlands, Garden of Eden, ancient history (part 3 of 3)](corpus/navasargian-2012-armenia-highlands-garden-eden-part3/) — `navasargian-2012-armenia-highlands-garden-eden-part3`
 - [Alice Navasargian 2012 - Indo-European language family tree and Armenia illustrated (part 1 of 3)](corpus/navasargian-2012-armenia-indo-european-part1/) — `navasargian-2012-armenia-indo-european-part1`
 - [Alice Navasargian 2012 - Armenians in Iran biographies, Djulfa merchants (part 2 of 3)](corpus/navasargian-2012-armenians-iran-djulfa-part2/) — `navasargian-2012-armenians-iran-djulfa-part2`
+- [Nice S. Bartolomeo — baptism Carolus (Charles) Bottin, 1829](corpus/nice-bottin-carlo-baptism-1829/) — `nice-bottin-carlo-baptism-1829`
+- [Nice S. Bartolomeo — baptism Giuliano (Julien) Bottin, 1853](corpus/nice-bottin-giuliano-baptism-1853/) — `nice-bottin-giuliano-baptism-1853`
+- [Nice S. Bartolomeo — baptism Ludovica Bottin, 1833](corpus/nice-bottin-ludovica-baptism-1833/) — `nice-bottin-ludovica-baptism-1833`
 - [NYPL Archives — Burgess family papers (mss 431) — curl snapshot](corpus/nypl-archives-mss-431-curl-mirror/) — `nypl-archives-mss-431-curl-mirror`
 - [NYPL Bulletin Burgess Persian Letters Schwartz - 07 Part VII cholera 1846](corpus/nypl-bulletin-burgess-persian-letters-schwartz-0-0dcabd6825/) — `nypl-bulletin-burgess-persian-letters-schwartz-0-0dcabd6825`
 - [NYPL Bulletin Burgess Persian Letters Schwartz - 04 Part IV Edward to George commercial treaty 1841](corpus/nypl-bulletin-burgess-persian-letters-schwartz-0-2baf06d605/) — `nypl-bulletin-burgess-persian-letters-schwartz-0-2baf06d605`
@@ -72,8 +85,17 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Persian-language research: portrait labelled Portrait of Tamar Saginian (attribution)](corpus/persia-tamar-saginian-portrait-persian-research/) — `persia-tamar-saginian-portrait-persian-research`
 - [The Portfolio (1836) — Charles Burgess, Brief Notice on northern Persia trade, addressed to T. H. Villiers](corpus/portfolio-1836-burgess-brief-notice-persia-villiers/) — `portfolio-1836-burgess-brief-notice-persia-villiers`
 - [Proche-Orient chrétien 1972 — Daoud Khan Saginian / Séguinoff (excerpt)](corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) — `proche-orient-chretien-1972-daoud-khan-saginian-seguinoff`
+- [تاریخ جراید و مجلات ایران جلد ۱ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol1/) — `sadre-hashemi-jarayed-iran-vol1`
+- [تاریخ جراید و مجلات ایران جلد ۲ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol2/) — `sadre-hashemi-jarayed-iran-vol2`
+- [تاریخ جراید و مجلات ایران جلد ۳ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol3/) — `sadre-hashemi-jarayed-iran-vol3`
+- [تاریخ جراید و مجلات ایران جلد ۴ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol4/) — `sadre-hashemi-jarayed-iran-vol4`
 - [Sarpoosh: First Permanent Press in Iran (Iranian press history)](corpus/sarpoosh-first-permanent-press-iran/) — `sarpoosh-first-permanent-press-iran`
 - [SHARP Lingua Franca: Transfer of Typographic Printing Technology to Iran (2023)](corpus/sharp-printing-technology-qajar-iran/) — `sharp-printing-technology-qajar-iran`
+- [Tehran Gazette Nlir1373 Vol01](corpus/tehran-gazette-nlir1373-vol01/) — `tehran-gazette-nlir1373-vol01`
+- [Tehran Gazette Nlir1373 Vol02](corpus/tehran-gazette-nlir1373-vol02/) — `tehran-gazette-nlir1373-vol02`
+- [Tehran Gazette Nlir1373 Vol03](corpus/tehran-gazette-nlir1373-vol03/) — `tehran-gazette-nlir1373-vol03`
+- [Tehran Gazette Nlir1373 Vol04](corpus/tehran-gazette-nlir1373-vol04/) — `tehran-gazette-nlir1373-vol04`
+- [Tehran Gazette — NLIR 1373 vol. 1 (issues 1–130)](corpus/tehran-gazette-vol01-issues-001-130/) — `tehran-gazette-vol01-issues-001-130`
 - [Vicky Uffindell, The Cormick family in Persia, vol. 2 — excerpt (Tabriz cemeteries & Eastwick visit; epidemics; Cormick births and deaths 1860–69)](corpus/uffindell-cormick-persia-v2-epidemics-tabriz-eastwick/) — `uffindell-cormick-persia-v2-epidemics-tabriz-eastwick`
 - [Vicky Uffindell, The Cormick family in Persia, vol. 2 — excerpt (William & Tamar marriage; Lindsay-Bethune visit; family, friends and protection in Tabriz)](corpus/uffindell-cormick-persia-v2-family-friends-1850s/) — `uffindell-cormick-persia-v2-family-friends-1850s`
 - [Vicky Uffindell, The Cormick family in Persia, vol. 2 — excerpt (George Cormick medical training in London & Edinburgh; return to Persia preparations)](corpus/uffindell-cormick-persia-v2-george-medical-education/) — `uffindell-cormick-persia-v2-george-medical-education`
@@ -139,13 +161,16 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Guida Trieste 1931 (excerpt) — Ausonia / A. Zerauschek, Zara](corpus/guida-trieste-1931-zerauschek-ausonia-excerpt/) — `guida-trieste-1931-zerauschek-ausonia-excerpt`
 - [Guida Trieste 1940 (excerpt) — Ausonia / A. Zerauschek, Zara](corpus/guida-trieste-1940-zerauschek-ausonia-excerpt/) — `guida-trieste-1940-zerauschek-ausonia-excerpt`
 - [Guida Trieste 1941 (excerpt) — Ausonia / via Corsica, Zara](corpus/guida-trieste-1941-zerauschek-ausonia-excerpt/) — `guida-trieste-1941-zerauschek-ausonia-excerpt`
+- [Guida di Trieste — Ausonia / A. Zerauschek (1932–1947 IA sweep)](corpus/guida-trieste-ausonia-zerauschek-1932-1947/) — `guida-trieste-ausonia-zerauschek-1932-1947`
 - [HAZU DIZBI — Nin nobles list 1817 (g9bamu9vjedr)](corpus/hazu-dizbi-nin-nobles-list-1817/) — `hazu-dizbi-nin-nobles-list-1817`
 - [Ivna Anzulović: Ninska plemićka obitelj Pritičević i njihova kuća u Novigradu (Starohrvatska prosvjeta III/36, 2009)](corpus/hazu-hrcak-anzulovic-priticevic-nin-noble-family/) — `hazu-hrcak-anzulovic-priticevic-nin-noble-family`
 - [History Walks Venice — Citizen of the Republic of Venice (cittadini overview)](corpus/historywalks-venetian-citizenship/) — `historywalks-venetian-citizenship`
 - [ITS / IRO displaced persons file — Riccardo Zerauschek family, Trieste (1951)](corpus/its-iro-riccardo-zerauschek-1951/) — `its-iro-riccardo-zerauschek-1951`
 - [Il Piccolo (1914-01-01) — Luxardo & Antonio Zerauschek, Zara](corpus/piccolo-1914-01-01-zerauschek-luxardo-ad/) — `piccolo-1914-01-01-zerauschek-luxardo-ad`
+- [Il Piccolo 1923-09-12 — Francesco Addobbati, Zara (IA OCR)](corpus/piccolo-1923-09-12-francesco-addobbati-zara/) — `piccolo-1923-09-12-francesco-addobbati-zara`
 - [Il Piccolo (Trieste) — A. Zerauschek Zara business notice, 27 October 1923](corpus/piccolo-1923-10-27-zerauschek-zara-ad/) — `piccolo-1923-10-27-zerauschek-zara-ad`
 - [Il Piccolo (Oct 1923) — A. Zerauschek Zara ad run](corpus/piccolo-1923-10-zerauschek-zara-ad-run/) — `piccolo-1923-10-zerauschek-zara-ad-run`
+- [Il Piccolo 1962-12-30 — Stefano Addobbati, Camera di Commercio](corpus/piccolo-1962-12-30-stefano-addobbati-camera-commercio/) — `piccolo-1962-12-30-stefano-addobbati-camera-commercio`
 - [Il Piccolo (Trieste) — Antonio Zerauschek death notice, 3 March 1973](corpus/piccolo-1973-03-03-antonio-zerauschek-obituary/) — `piccolo-1973-03-03-antonio-zerauschek-obituary`
 - [Il Piccolo (1978-02-14) — Riccardo Zerauschek death notice](corpus/piccolo-1978-02-14-riccardo-zerauschek-obituary/) — `piccolo-1978-02-14-riccardo-zerauschek-obituary`
 - [Polito IRIS — Adaptive cities (volume completo)](corpus/polito-iris-adaptive-cities-volume-completo/) — `polito-iris-adaptive-cities-volume-completo`
@@ -234,6 +259,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Burial of Jean Jaque Herman Eugen Stump, 10 May 1874, Tallinn Dome Church](corpus/1874-burial-jean-jaque-stump-tallinn/) — `1874-burial-jean-jaque-stump-tallinn`
 - [Baptism of Étienne Marc Theodore Stump, 6 April 1880, Tallinn Dome Church](corpus/1880-baptism-etienne-stump-tallinn/) — `1880-baptism-etienne-stump-tallinn`
 - [The Dental Digest, August 1902 — Étienne Stump mandamus (German-American Dental College)](corpus/1902-dental-digest-etienne-stump-mandamus/) — `1902-dental-digest-etienne-stump-mandamus`
+- [James E. Baum, Hunting the Wild Ass (The Atlantic, August 1931) — Swiss doctor Stump](corpus/atlantic-1931-baum-stump-wild-ass/) — `atlantic-1931-baum-stump-wild-ass`
 - [augustin-stump-baptism-1628](corpus/augustin-stump-baptism-1628/) — `augustin-stump-baptism-1628`
 - [AustriaWiki: Eugen Edmund Erbe](corpus/austria-wiki-eugen-edmund-erbe/) — `austria-wiki-eugen-edmund-erbe`
 - [BBLD: Erbe, Eugen Edmund Eduard (1847-1908)](corpus/bbld-erbe-eugen-edmund-eduard-gnd1173663347/) — `bbld-erbe-eugen-edmund-eduard-gnd1173663347`
@@ -247,6 +273,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [caspar-stump-marriage-anna-schuemperli](corpus/caspar-stump-marriage-anna-schuemperli/) — `caspar-stump-marriage-anna-schuemperli`
 - [conradt-stumpp-burial-1560](corpus/conradt-stumpp-burial-1560/) — `conradt-stumpp-burial-1560`
 - [cunrat-stump-family-1534](corpus/cunrat-stump-family-1534/) — `cunrat-stump-family-1534`
+- [Cabinet minute, 3 Mehr 1297: 1,300 tomans to Dr Eshtomp (Stump) for a dental school](corpus/davoudabadi-1297-eshtomp-dental-school/) — `davoudabadi-1297-eshtomp-dental-school`
 - [Wikipedia (de): Eugen Edmund Erbe](corpus/de-wikipedia-eugen-edmund-erbe/) — `de-wikipedia-eugen-edmund-erbe`
 - [Judge Scores Dental School — Refuses Mandamus for License to a German-American College Graduate (Chicago Tribune, 10 Aug 1902, repr. Dental Register)](corpus/dental-register-stump-mandamus-1902/) — `dental-register-stump-mandamus-1902`
 - [Deutsche Biographie: Hermann Erbe (GND 1203190484)](corpus/deutsche-biographie-hermann-erbe-gnd1203190484/) — `deutsche-biographie-hermann-erbe-gnd1203190484`
@@ -260,16 +287,20 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Wikipedia (et): Carl Friedrich Landesen](corpus/et-wikipedia-carl-friedrich-landesen/) — `et-wikipedia-carl-friedrich-landesen`
 - [Wikipedia (et): Eugen Erbe (sündik)](corpus/et-wikipedia-eugen-erbe-syndik/) — `et-wikipedia-eugen-erbe-syndik`
 - [Forever Russian — Stump extract (Henderson collection)](corpus/forever-russian-stump-extract/) — `forever-russian-stump-extract`
+- [Hamshahri Online, 14 Ordibehesht 1404: Mahmoudieh qanats and Dr Eshtomp (Stump)](corpus/hamshahri-1404-qanat-eshtomp/) — `hamshahri-1404-qanat-eshtomp`
 - [hamshahri-mahmoudieh-stump](corpus/hamshahri-mahmoudieh-stump/) — `hamshahri-mahmoudieh-stump`
 - [hans-conrad-stump-baptism-1697](corpus/hans-conrad-stump-baptism-1697/) — `hans-conrad-stump-baptism-1697`
 - [hans-konrad-stump-baptism-1730](corpus/hans-konrad-stump-baptism-1730/) — `hans-konrad-stump-baptism-1730`
 - [hans-konrad-stump-marriage-anna-jung-1766](corpus/hans-konrad-stump-marriage-anna-jung-1766/) — `hans-konrad-stump-marriage-anna-jung-1766`
 - [HVTG — Kirchgemeinden und Pfarrbücher Thurgau](corpus/hvtg-kirchgemeinden-pfarrbuecher-thurgau/) — `hvtg-kirchgemeinden-pfarrbuecher-thurgau`
+- [Majalleh-ye Daneshkadeh-ye Dandanpezeshki 1344/02/01 — 'Tarikhcheh-ye Dandanpezeshki', pages 279–282 (biography of Dr Étienne Stump)](corpus/irdc-etienne-stump-dental-magazine-1344/) — `irdc-etienne-stump-dental-magazine-1344`
+- [Majalleh-ye Daneshkadeh-ye Dandanpezeshki 1345/02/01 — colleague memoir pp. 18–21](corpus/irdc-etienne-stump-dental-magazine-1345/) — `irdc-etienne-stump-dental-magazine-1345`
 - [jacob-stump-baptism-1606](corpus/jacob-stump-baptism-1606/) — `jacob-stump-baptism-1606`
 - [jacob-stumpp-christening-1594](corpus/jacob-stumpp-christening-1594/) — `jacob-stumpp-christening-1594`
 - [Petition Swiss Political Department Bern Russian Holy Synod church supplies WWI typed scan](corpus/petition-swiss-political-department-bern-russian-ee8fdb0857/) — `petition-swiss-political-department-bern-russian-ee8fdb0857`
 - [RA.EE Fotis: Eugen Erbe portrait record (viewer page)](corpus/raee-fotis-eugen-erbe-portrait-record/) — `raee-fotis-eugen-erbe-portrait-record`
 - [Estonian National Archives (Saaga) — Erbe / Eylandt archival references](corpus/saaga-eaa-erbe-eylandt-archival-refs/) — `saaga-eaa-erbe-eylandt-archival-refs`
+- [Shahr.ir, 1 Tir 1400: Mahmoudieh and Dr Eshtomp (Stump)](corpus/shahr-1400-mahmoudieh-eshtomp/) — `shahr-1400-mahmoudieh-eshtomp`
 - [Thomas Erbe: DGB Erbe surname index (transcript)](corpus/thomas-erbe-deutsches-geschlechterbuch-erbe-index/) — `thomas-erbe-deutsches-geschlechterbuch-erbe-index`
 - [Wikidata entity Q12362430 (Eugen Edmund Eduard Erbe)](corpus/wikidata-eugen-erbe-q12362430/) — `wikidata-eugen-erbe-q12362430`
 
@@ -491,14 +522,19 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Cartilla del Retornado Nº 3 — Nómina de Personas con Prohibición de Ingreso](corpus/cartilla-retornado-prohibicion-ingreso-1985/) — `cartilla-retornado-prohibicion-ingreso-1985`
 - [Estad(i)o Nacional de Chile: más de 400 mujeres detenidas](corpus/cctt-mujeres-estadio-nacional-2018/) — `cctt-mujeres-estadio-nacional-2018`
 - [Freemasonry and fraternalism in the Middle East](corpus/cemoti-intro19-footnote-url/) — `cemoti-intro19-footnote-url`
+- [Chanco — Cerpa birth actas from index hits (1890, 1898)](corpus/chanco-cerpa-birth-actas-2026/) — `chanco-cerpa-birth-actas-2026`
+- [Chanco catalog 14290 — digitized register coverage (Nov 2026)](corpus/chanco-fs-register-coverage-2026/) — `chanco-fs-register-coverage-2026`
 - [Chanco civil registry index — Cerpa × González / Garrido marriages (1900, 1909)](corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/) — `chanco-index-cerpa-gonzalez-marriages-1900-1909`
 - [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/) — `chile-cerpa-line-extension-2026`
 - [Chilean ESCOBAR Family Line Extension: Zoraida Escobar to Pablo Escobar (1746-present)](corpus/chile-escobar-lineage-extension-2026/) — `chile-escobar-lineage-extension-2026`
+- [Francisco Cerpa × Ana Delia González Torres — Chanco marriage index 1909 (entry 59)](corpus/chile-francisco-cerpa-marriage-1909/) — `chile-francisco-cerpa-marriage-1909`
 - [Chilean GONZÁLEZ Family Line Extension: Ana González to José González (1740s-present)](corpus/chile-gonzalez-lineage-extension-2026/) — `chile-gonzalez-lineage-extension-2026`
 - [chile-perez-line-extension-2026](corpus/chile-perez-line-extension-2026/) — `chile-perez-line-extension-2026`
+- [Chanco — Santiago Cerpa × Emperatriz Garrido cluster (I348 parent lead)](corpus/chile-santiago-cerpa-chanco-2026/) — `chile-santiago-cerpa-chanco-2026`
 - [dumartheray-borel-maternal-extension-2026](corpus/dumartheray-borel-maternal-extension-2026/) — `dumartheray-borel-maternal-extension-2026`
 - [Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili) excerpt](corpus/dumin-1998-georgian-princes-saginov/) — `dumin-1998-georgian-princes-saginov`
 - [early-montagnon-montard-lineage-1550s-1630s](corpus/early-montagnon-montard-lineage-1550s-1630s/) — `early-montagnon-montard-lineage-1550s-1630s`
+- [تحلیل گفتمانی اصلاحات امیرکبیر در متون منتخب روزنامه وقایع اتفاقیه](corpus/ensani-2014-discourse-amir-kabir-vaqaye/) — `ensani-2014-discourse-amir-kabir-vaqaye`
 - [Nómina de Exonerados Políticos — Montos Pagados Julio 2010](corpus/exonerados-politicos-transparencia-2010/) — `exonerados-politicos-transparencia-2010`
 - [fa-wikipedia-vaqaye-ettefaqiye](corpus/fa-wikipedia-vaqaye-ettefaqiye/) — `fa-wikipedia-vaqaye-ettefaqiye`
 - [fabian-cerpa-death-1888](corpus/fabian-cerpa-death-1888/) — `fabian-cerpa-death-1888`
@@ -522,6 +558,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
 - [Hungaricana — Kriegs-Marine / Schematismus 1909, pp. 169–172 (Landwehr brigade excerpt)](corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/) — `hungaricana-kriegsmarine-schematismus-1909-pp169-172`
 - [Hungaricana — Militär-Almanach/Schematismus 1887, pp. 471–472 (officer list excerpt)](corpus/hungaricana-militar-almanach-1887-pp471-472/) — `hungaricana-militar-almanach-1887-pp471-472`
+- [IRDC — Eshtomp boundaries 1304–1310 and Mahmoudieh letters 1329](corpus/irdc-eshtomp-boundaries-mahmoudieh-1304-1329/) — `irdc-eshtomp-boundaries-mahmoudieh-1304-1329`
+- [IRDC — Eshtomp heirship (حصر وراثت) notices, Esfand 1330–Ordibehesht 1331](corpus/irdc-eshtomp-estate-notices-1330-1331/) — `irdc-eshtomp-estate-notices-1330-1331`
+- [IRDC — Monsieur Varne memoir (1357) and Eshtomp boundary context](corpus/irdc-eshtomp-monsieur-varne-memoir-1357/) — `irdc-eshtomp-monsieur-varne-memoir-1357`
+- [IRDC — Eshtomp press notices 1303–1353](corpus/irdc-eshtomp-press-notices-1303-1353/) — `irdc-eshtomp-press-notices-1303-1353`
+- [IRDC — WWI arrest of Dr Eshtomp (1915 retrospectives)](corpus/irdc-eshtomp-wwi-arrest-1915-1351/) — `irdc-eshtomp-wwi-arrest-1915-1351`
 - [irishpapermoney-crisis-of-1820](corpus/irishpapermoney-crisis-of-1820/) — `irishpapermoney-crisis-of-1820`
 - [jean-gabriel-dumartheray-baptism-1753](corpus/jean-gabriel-dumartheray-baptism-1753/) — `jean-gabriel-dumartheray-baptism-1753`
 - [jean-jacques-dumartherey-baptism-1643](corpus/jean-jacques-dumartherey-baptism-1643/) — `jean-jacques-dumartherey-baptism-1643`
@@ -547,16 +588,22 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [manuel-perez-death-1890](corpus/manuel-perez-death-1890/) — `manuel-perez-death-1890`
 - [margreth-mockh-baptism-1706](corpus/margreth-mockh-baptism-1706/) — `margreth-mockh-baptism-1706`
 - [Abdollah Mustowfi — Mahmoudieh, Mohammadieh, and Dr. Stemp (Sharh-e Zendegani-ye Man, vol. 1, p. 51)](corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — `mustowfi-mahmoudieh-dr-stemp-dli-508037`
+- [Nice S. Bartolomeo — Baudoin / Barbé surname cluster (browse pass Nov 2026)](corpus/nice-baudoin-giuseppa-search-2026/) — `nice-baudoin-giuseppa-search-2026`
+- [Nice S. Bartolomeo — Gilli / Baudoin follow-up browse (Nov 2026)](corpus/nice-gilli-baudouin-followup-2026/) — `nice-gilli-baudouin-followup-2026`
 - [Report on the Situation of Human Rights in Chile — Chapter VI(a): Right of Residence and Movement](corpus/oas-iachr-chile-1985-residence-movement/) — `oas-iachr-chile-1985-residence-movement`
 - [ÖStA/KA — Personenforschung im Kriegsarchiv (Merkblatt 1868–1918)](corpus/oesta-ka-personenforschung-merkblatt-1868-1918/) — `oesta-ka-personenforschung-merkblatt-1868-1918`
 - [ÖStA — Genealogie im Kriegsarchiv (Dec 2014 leaflet)](corpus/oesta-kriegsarchiv-genealogie-2014/) — `oesta-kriegsarchiv-genealogie-2014`
 - [ÖStA — k.k./k.u.k. Generale 1816–1918 (PDF)](corpus/oesta-kuk-generale-1816-1918/) — `oesta-kuk-generale-1816-1918`
+- [Parral — índice invertido de nacimientos 1910–1925 (FamilySearch)](corpus/parral-index-nacimientos-1910-1925/) — `parral-index-nacimientos-1910-1925`
+- [تاریخچه و معرفی روزنامه ی وقایع اتفاقیه (Shamshad Amiri Khorasani, Parsian Dezh 1391)](corpus/parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye/) — `parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye`
+- [Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals](corpus/petrosyants-2015-1100-armenian-generals/) — `petrosyants-2015-1100-armenian-generals`
 - [Light in Lands of Darkness — Nestorian / Dawood Khan excerpt (Robert Young)](corpus/robert-young-light-lands-darkness-nestorian-1848/) — `robert-young-light-lands-darkness-nestorian-1848`
 - [rosario-mendez-death-1826](corpus/rosario-mendez-death-1826/) — `rosario-mendez-death-1826`
 - [Obituary notices for Samuel Lewis (d. 7 Aug 1967)](corpus/samuel-lewis-obituary-1967/) — `samuel-lewis-obituary-1967`
 - [Simin Daneshvar, Savushun — English trans. M. R. Ghanoonparvar (Mage), pp. 366–367 (Dr. Schtomp, false teeth)](corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) — `savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367`
 - [schuemperli-ancestry-extension-2026](corpus/schuemperli-ancestry-extension-2026/) — `schuemperli-ancestry-extension-2026`
 - [sebastien-montagnon-family-records](corpus/sebastien-montagnon-family-records/) — `sebastien-montagnon-family-records`
+- [Shermazanean 1890 — Nivter azgayin patmutean hamar (EAP180/1/3/225)](corpus/shermazanean-1890-nivter/) — `shermazanean-1890-nivter`
 - [Register of Marriages — St David's Church, Islington, 1912 (pages 6–7, entry 13)](corpus/st-davids-islington-marriage-1912/) — `st-davids-islington-marriage-1912`
 - [UK Companies House — Helia Evans officer appointments (snapshot)](corpus/uk-companies-house-helia-evans-officer-appointments/) — `uk-companies-house-helia-evans-officer-appointments`
 - [Uruguay SID — ACNUR roster of Chilean exiles (Informe 820/RI/86, Oct 1986) — Cerpa Pérez, Helia del Carmen](corpus/uruguay-sid-acnur-exiliados-chilenos-cerpa-perez-1986/) — `uruguay-sid-acnur-exiliados-chilenos-cerpa-perez-1986`
