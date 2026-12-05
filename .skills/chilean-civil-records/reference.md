@@ -18,7 +18,7 @@ All entries found across the entire Chanco births index (DGS 004702560).
 
 | Given name | Entry | Vol | Year | Film page | Internal page | Notes |
 |------------|-------|-----|------|-----------|---------------|-------|
-| Francisco | 119 | 1 | 1917 | 518 | 9 | Same year as Ramón. Named after father? |
+| Francisco | 119 | 1 | 1917 | 518 | 9 | Same year as Ramón. Likely **child** of Francisco×Ana, not 1909 groom — [crop](../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0518-cerpa-francisco-1917-crop.jpg) |
 | Juana María | 93 | 1 | ~1915 | 519 | 11 | Could be theirs — predates 1917 entries |
 | Homero del Carmen | 195 | 1 | ~1915 | 519 | 11 | Could be theirs |
 | Alfredo | 244 | 1 | 1909 | 521 | 15 | Predates marriage — unlikely theirs |
@@ -50,11 +50,15 @@ All entries found across the entire Chanco births index (DGS 004702560).
 
 **Santiago × Imperatriz (1900):** possible father of Francisco Cerpa; conflicts with tree parents Fabián Cerpa (b. 1808) × Engracia Fernandez — needs register entry 8/1900.
 
-**Cerpa × Garrido births (1900):** **Cerpa Garrido, Juan de Dios** (entry 182, vol. 1) — film p. ~193. **Cerpa, Lucinda del Carmen** (entry 292). Links Santiago's marriage to Garrido surname in the next generation.
+**1900 birth index p. 193:** **Capa Garrido, Juan de Dios** (inscrip. **182**) — **not** Cerpa Garrido; [crop](../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0193-capa-garrido-182-crop.jpg). **Cerpa, Lucinda del Carmen** (entry 292) on same page. Do not use 182 to link Santiago×Emperatriz to a Cerpa infant without re-read.
 
 ## G nacimientos index (film pages ~175–180, 179)
 
-Births for **González** etc., years ~1907 → 1895 on these pages. **Ana Delia / Rosalía González Torres** not yet located — continue pages 168–174 for 1885–1894.
+Births for **González** etc., years ~1907 → 1895 on these pages. **Ana Delia González Torres** birth not yet located — Nov 2026 pass: G nacimientos film pp. **174–179**, **191–196** negative; **1912** child actas not on FS ([coverage](../../sources/corpus/chanco-fs-register-coverage-2026/reference.md)). Log: [chanco-index-pass-francisco-ana-2026](../../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md).
+
+## Groom Francisco birth (I348)
+
+No **Cerpa, Francisco** line for **1885–1895** on pages **191–198**, **518–522** yet. **Cerpa, Eulogio** (1891/1, p. 198). SRCEI matrimonio **59/1909** remains primary — [wishlist](../../sources/wishlist/chanco-srcei-certificate-orders.md).
 
 ## Non–FamilySearch workflow
 

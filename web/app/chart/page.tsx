@@ -17,7 +17,7 @@ export default function ChartPage() {
   const tree = loadFamilyTree();
   const root = buildAncestorTree(tree, ANCESTOR_ROOT_ID, FAN_ANCESTOR_TREE_MAX_DEPTH);
   const fanMaxGeneration = maxAncestorRingGeneration(root);
-  const photoInfos = buildPhotoInfoMap(Object.keys(tree.people));
+  const photoInfos = buildPhotoInfoMap(Object.keys(tree.people), { stableUrls: true });
   const centers = CENTER_PEOPLE_IDS.map((id) => tree.people[id]).filter(Boolean);
 
   return (

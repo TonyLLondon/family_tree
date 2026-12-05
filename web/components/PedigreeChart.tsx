@@ -686,6 +686,9 @@ function PedigreeChartLoaded({
 
                 const display = p.displayName ?? n.id;
                 const rawPlace = (p.birthPlace ?? "").trim();
+                const isHypothesis =
+                  typeof p.role === "string" &&
+                  /hypothesis|unconfirmed|pending/i.test(p.role);
                 const cardBg = rawPlace ? chartFillFromBirthPlace(p.birthPlace) : NEUTRAL_CARD_BG;
                 const nameFg = chartNameFillForSegmentFill(cardBg);
                 const mutedFg = chartYearsFillForSegmentFill(cardBg);
@@ -699,8 +702,11 @@ function PedigreeChartLoaded({
                       height={CARD_H}
                       rx={12}
                       fill={cardBg}
-                      stroke={isFocus ? "#0ea5e9" : "rgba(0,0,0,0.12)"}
-                      strokeWidth={isFocus ? 2.5 : 1}
+                      stroke={
+                        isFocus ? "#0ea5e9" : isHypothesis ? "#d97706" : "rgba(0,0,0,0.12)"
+                      }
+                      strokeWidth={isFocus ? 2.5 : isHypothesis ? 2 : 1}
+                      strokeDasharray={isHypothesis && !isFocus ? "6 4" : undefined}
                       filter="url(#pedigree-card-shadow)"
                     />
                     <foreignObject x={0} y={0} width={CARD_W} height={CARD_H}>

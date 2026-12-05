@@ -48,11 +48,9 @@ People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Sagi
 
 ### Galust Shermazanean (1890) — *Nivter azgayin patmutean hamar*
 
-**Full citation:** Galust Shermazanean, *Nivter azgayin patmutean hamar: yereveli hayikazunk i Parskastan* (*Materials for the National History: Distinguished Armenians in Persia*) (Rostov, 1890).
+**Read (pp. 377–380).** Galust Shermazanean, *Nivter azgayin patmutean hamar: yereveli hayikazunk i Parskastan* (*Materials for the National History: Distinguished Armenians in Persia*) (Rostov, 1890). British Library Endangered Archives EAP180/1/3/225, 203 openings, in [shermazanean-1890-nivter](../corpus/shermazanean-1890-nivter/).
 
-**Why needed:** Maeda (2019) cites **pp. 377–380** for the **1811** flight of **Solomon/Solayman Khan** with **David and Zaal Saginean** (wrestling leave, route via Yerevan, conversion after Tabriz). The vault only has Maeda’s English paraphrase — **not** the underlying Armenian. Nearby pages may name **parents**, **regiment**, or **patronymics** for the brothers; worth full OCR/transcription into `sources/corpus/` if a scan surfaces (NALA, Armenia-wide digital libraries, or ILL).
-
-**WorldCat / library keywords:** Shermazanean, Nivter azgayin patmutean hamar, 1890 Rostov.
+Maeda’s pages are chapter **19** (Suleyman Khan Enikolopian), openings `p191.jpg`–`p193.jpg`. [Transcription](../corpus/shermazanean-1890-nivter/transcription-pp377-380-suleyman-saginean.hy.md) · [English](../corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md). **վրացի Դաւիթ Սագինեանց** and younger brother **Զաալ**; no father or patronymic. Parentage work moves to Georgian archives and the Saginov / Saginashvili printed genealogies.
 
 ---
 
@@ -76,6 +74,7 @@ See **[saginashvili-georgian-archives.md](saginashvili-georgian-archives.md)** �
 | `wikipedia-solayman-khan-saham-al-dowleh` | Wikipedia mirror of Solayman Khan article citing Saginean brothers |
 | `connectionsbmc-saginian-interview` | Cormick / Saginian interview — Anna, Tamar, Daoud Khan |
 | `yaghoubian-2014-ethnicity-identity-nationalism-iran` | Yaghoubian (2014) — Ch. 4 Sevak Saginian: David Khan b. 1790 d. 1867, Goorgen Khan, Solayman Khan, Zohrab, burial at Surb Astvatsatsin. Source card: [yaghoubian-2014-ethnicity-identity-nationalism-iran.md](../yaghoubian-2014-ethnicity-identity-nationalism-iran.md) |
+| `shermazanean-1890-nivter` | Rostov 1890, EAP180/1/3/225; pp. 377–380 read: վրացի Դաւիթ Սագինեանց and younger brother Զաալ; no patronymic |
 | `maeda-2019-enikolopians-saginian-flight` | 1811 flight; `reference.md` + snippet transcriptions |
 | `nypl-burgess-appendix-anna-interview` | Anna 1880 testimony; `reference.md` + `transcription.md` |
 | `dumin-1998-georgian-princes-saginov` | Dumin & Chikovani 1998 — Saginov princes excerpt (IA); table 112 David / Zaal |

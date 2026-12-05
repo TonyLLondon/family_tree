@@ -26,7 +26,7 @@ He died in 1867 in Tabriz (Yaghoubian 2014, n. 10) and was buried in the Saginia
 | Religion (in Georgia) | Georgian Orthodox (integrated into Armenian community only after arrival in Iran) |
 | Military service | Russian army, c. 1801–1811, before fleeing to Iran |
 | Flight date | Early 1811, via Yerevan, Akhalkalaki, Gyumri → Tabriz |
-| Related noble family | Possibly related to Georgian noble family Saginashvili (per Maeda 2019) |
+| Related noble family | Possibly related to Georgian noble family Saginashvili (Shermazanean 1890 names **վրացի Դաւիթ Սագինեանց**; Maeda 2019 is the scholarly reading) |
 
 ## Georgian National Archives — relevant fonds
 
@@ -139,11 +139,12 @@ Please let me know any fees for this work in advance. I am happy to pay appropri
 
 SCHOLARLY CONTEXT
 
-The Saginashvili/Saginian family is documented in peer-reviewed scholarship:
+The Saginashvili/Saginian family is documented in:
 
 - Yaghoubian, David N. (2014). Ethnicity, Identity, and the Development of Nationalism in Iran. Syracuse University Press. Chapter 4, pp. 125–127, endnotes 5–11. (Based on oral interviews with Sevak Saginian, 1995–1998. Confirms David Khan born Tbilisi 1790, died Tabriz 1867, and the family lineage through Goorgen Khan, Solayman Khan, and Zohrab.)
 
-- Maeda, Hirotake (2019). “Lives of the Enikolopians.” In Amanat & Ashraf (eds.), The Persianate World. Brill. pp. 169–195. (Names David Saginean and Zaal Saginean as Georgian companions who fled to Iran in 1811.)
+- Shermazanean, Galust (1890). *Nivter azgayin patmutean hamar* (Rostov). pp. 377–380. Names **վրացի Դաւիթ Սագինեանց** and younger brother Zaal; no father or patronymic. Vault: shermazanean-1890-nivter.
+- Maeda, Hirotake (2019). “Lives of the Enikolopians.” In Amanat & Ashraf (eds.), The Persianate World. Brill. pp. 169–195. Scholarly reading of those pages.
 
 - Ra’in, Isma’il. Iraniyan-i Armani (Armenians of Iran). p. 47. (Contains a portrait painting of Sartip David Khan Saginian with a Persian-language caption confirming his military commands and death at age 78.)
 
@@ -162,6 +163,7 @@ Tony Lewis
 ## Scholarly context
 
 The Saginashvili/Saginian family is documented in:
+- **Shermazanean, Galust (1890).** *Nivter azgayin patmutean hamar* (Rostov). pp. 377–380. **վրացի Դաւիթ Սագինեանց** and younger brother Zaal; no father or patronymic. [source card](../shermazanean-1890-nivter.md).
 - **Yaghoubian, David N. (2014).** *Ethnicity, Identity, and the Development of Nationalism in Iran.* Syracuse University Press. Ch. 4, pp. 125–127, nn. 5–11. Source card: [yaghoubian-2014-ethnicity-identity-nationalism-iran.md](../yaghoubian-2014-ethnicity-identity-nationalism-iran.md).
 - **Ra’in, Isma’il.** *Iraniyan-i Armani* (Armenians of Iran). p. 47. Portrait of Sartip David Khan with Persian caption.
 - **Maeda, Hirotake (2019).** "Lives of the Enikolopians." In Amanat & Ashraf (eds.), *The Persianate World*. Brill. pp. 169–195. Source card: [maeda-2019-enikolopians.md](../maeda-2019-enikolopians.md).
@@ -170,5 +172,5 @@ The Saginashvili/Saginian family is documented in:
 
 ## Related wishlist items
 
-- [saginian.md](saginian.md) — hard-copy family memoir, Maeda 2019 (Brill)
+- [saginian.md](saginian.md) — Shermazanean 1890 now read (pp. 377–380, no patronymic); hard-copy family memoir; Maeda 2019 (Brill)
 - [kavkaz-berzhe.md](kavkaz-berzhe.md) — *Kavkaz* newspaper (Tiflis 1846–1918), Saginian/Burgess leads

@@ -37,6 +37,7 @@ Token refresh:
     Open familysearch.org in Chrome → DevTools → Network → any XHR request →
     copy the Authorization header value (after "Bearer ").
     Paste into FS_BEARER_TOKEN below.
+    Or: browser-fleet lease → `python scripts/fs_search.py token-fleet --write --check`
 """
 from __future__ import annotations
 
@@ -53,7 +54,9 @@ from urllib.error import HTTPError
 
 # ── Rate limiting ────────────────────────────────────────────────────────────
 MIN_REQUEST_INTERVAL = 1.5
+MIN_IMAGE_REQUEST_INTERVAL = 2.0
 _last_request_time: float = 0.0
+_last_image_request_time: float = 0.0
 
 # ── Endpoints ────────────────────────────────────────────────────────────────
 CATALOG_SEARCH_URL = "https://www.familysearch.org/service/search/catalog/v3/search"
@@ -61,9 +64,12 @@ RECORDS_SEARCH_URL = "https://www.familysearch.org/service/search/hr/v2/personas
 PLATFORM_RECORDS_URL = "https://www.familysearch.org/platform/records/personas"
 WAYPOINT_URL = "https://www.familysearch.org/platform/records/waypoints"
 DEEPZOOM_URL = "https://sg30p0.familysearch.org/service/records/storage/deepzoomcloud/dz/v1"
+CATALOG_ITEM_URL = "https://www.familysearch.org/service/search/catalog/item"
+# Chile civil registration (Chanco, Parral, etc.) — default for `browse --chile`
+CHILE_CIVIL_COLLECTION = "1630787"
 
-# ── Paste fresh token here - fssessionid ───────────────────────────────────────────────────
-FS_BEARER_TOKEN = "p0-qwBHftkWqIk.rK9BZS6n3bq"
+# Paste fssessionid from DevTools Authorization, or fleet profile cookie fssessionid=…
+FS_BEARER_TOKEN = "p0-76U7Hv1p1jW.euZA3ANtihv"
 
 _BROWSER_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -808,10 +814,20 @@ def _check_image_access(image_ark: str) -> bool:
         return True
 
 
+def _image_rate_limit() -> None:
+    global _last_image_request_time
+    elapsed = time.monotonic() - _last_image_request_time
+    if _last_image_request_time and elapsed < MIN_IMAGE_REQUEST_INTERVAL:
+        wait = MIN_IMAGE_REQUEST_INTERVAL - elapsed
+        print(f"  (image rate-limit: waiting {wait:.1f}s)", file=sys.stderr)
+        time.sleep(wait)
+    _last_image_request_time = time.monotonic()
+
+
 def _download_fs_image(image_ark: str, output_path: str, width: int = 2000) -> str:
     _check_image_access(image_ark)
 
-    _rate_limit()
+    _image_rate_limit()
     url = f"{DEEPZOOM_URL}/{image_ark}/scale?width={width}"
     req = Request(
         url,
@@ -869,6 +885,15 @@ def _get_waypoints(wc: str, cc: str, start: int = 0, count: int = 100) -> dict:
     return _api_get(url, referer="https://www.familysearch.org/")
 
 
+def _image_ark_from_waypoint_page(data: dict) -> str:
+    """Extract the film-frame ARK from a waypoint page response (not breadcrumb waypoints)."""
+    for sd in reversed(data.get("sourceDescriptions", [])):
+        about = sd.get("about", "")
+        if "ark:/61903/3:1:" in about:
+            return about.split("ark:/61903/")[1].split("?")[0]
+    return ""
+
+
 def _parse_waypoint_children(data: dict) -> list[dict]:
     children = []
     for sd in data.get("sourceDescriptions", []):
@@ -898,26 +923,19 @@ def _parse_waypoint_children(data: dict) -> list[dict]:
 def run_browse(args: argparse.Namespace) -> None:
     wc = args.waypoint
     cc = args.collection
+    if getattr(args, "chile", False):
+        cc = CHILE_CIVIL_COLLECTION
 
     pos = getattr(args, "pos", None)
     if pos is not None:
-        data = _get_waypoints(wc, cc, start=pos, count=1)
-        children = _parse_waypoint_children(data)
-        ark = None
-        for child in children:
-            if child["ark"]:
-                ark = child["ark"]
-                break
-        if not ark:
-            for sd in data.get("sourceDescriptions", []):
-                about = sd.get("about", "")
-                if "3:1:" in about:
-                    ark = about.split("ark:/61903/")[1].split("?")[0]
-                    break
+        # FS image offset is 1-based (matches `discover` and catalog URL `i=`); waypoints API `start` is 0-based.
+        api_start = max(0, pos - 1) if pos > 0 else 0
+        data = _get_waypoints(wc, cc, start=api_start, count=1)
+        ark = _image_ark_from_waypoint_page(data)
         if ark:
             cat = getattr(args, "catalog", None) or "664761"
             fs_url = f"https://www.familysearch.org/ark:/61903/{ark}?cat={cat}&i={pos}&lang=en"
-            print(f"Position {pos}")
+            print(f"Position {pos} (waypoint start={api_start})")
             print(f"  ARK: {ark}")
             print(f"  URL: {fs_url}")
             width = getattr(args, "width", None)
@@ -1005,7 +1023,8 @@ def run_discover(args: argparse.Namespace) -> None:
     info = _discover_waypoint_from_ark(ark)
     print(f"Image: {ark}")
     print(f"  Waypoint context: {info['wc']}")
-    print(f"  Position: {info['offset']} of {info['results']}")
+    off = info["offset"]
+    print(f"  Position: {off} of {info['results']}  (browse: --pos {off})")
     if info["prev_ark"]:
         print(f"  Prev: {info['prev_ark']}")
     if info["next_ark"]:
@@ -1051,6 +1070,80 @@ def run_check(args: argparse.Namespace) -> None:
         pass
 
 
+def _harvest_fssessionid_from_fleet(
+    lease_token: str,
+    base_url: str = "http://127.0.0.1:9477",
+) -> str:
+    """Read fssessionid from a browser-fleet tab (familysearch profile)."""
+    fn = r"""() => {
+      const p = document.cookie.split(';').map(s => s.trim())
+        .find(s => s.startsWith('fssessionid='));
+      return p ? p.slice('fssessionid='.length) : '';
+    }"""
+    body = json.dumps({"function": fn}).encode()
+    req = Request(
+        f"{base_url.rstrip('/')}/v1/ops/evaluate",
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "X-Lease-Token": lease_token.strip(),
+        },
+    )
+    with urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read())
+    token = (data.get("value") or "").strip()
+    if not token:
+        raise RuntimeError(
+            "No fssessionid cookie in fleet tab — open familysearch.org while leased."
+        )
+    return token
+
+
+def _write_fs_bearer_token(token: str) -> None:
+    script_path = os.path.join(os.path.dirname(__file__), "fs_search.py")
+    with open(script_path, encoding="utf-8") as f:
+        text = f.read()
+    new_text, n = re.subn(
+        r'FS_BEARER_TOKEN = "[^"]*"',
+        f'FS_BEARER_TOKEN = "{token}"',
+        text,
+        count=1,
+    )
+    if n != 1:
+        raise RuntimeError("Could not update FS_BEARER_TOKEN in fs_search.py")
+    with open(script_path, "w", encoding="utf-8") as f:
+        f.write(new_text)
+
+
+def run_token_fleet(args: argparse.Namespace) -> None:
+    lease = (args.lease or os.environ.get("FS_LEASE") or "").strip()
+    if not lease:
+        default = "/tmp/fs-lease.txt"
+        if os.path.isfile(default):
+            with open(default, encoding="utf-8") as f:
+                lease = f.read().strip()
+    if not lease:
+        print(
+            "ERROR: Pass --lease, set FS_LEASE, or write token to /tmp/fs-lease.txt",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+    try:
+        token = _harvest_fssessionid_from_fleet(lease, args.fleet_url)
+    except (HTTPError, OSError, RuntimeError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        sys.exit(1)
+    if args.write:
+        _write_fs_bearer_token(token)
+        print(f"Updated FS_BEARER_TOKEN in scripts/fs_search.py ({len(token)} chars)")
+    else:
+        print(token)
+    if args.check:
+        global FS_BEARER_TOKEN
+        FS_BEARER_TOKEN = token
+        run_check(argparse.Namespace())
+
+
 # ══════════════════════════════════════════════════════════════════════════════
 #  FILMS  (catalog → film list → waypoint contexts)
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1061,13 +1154,66 @@ CATALOG_DETAIL_URLS = [
 ]
 
 
+def _catalog_item_payload_to_record(payload: dict) -> dict:
+    """Normalize `GET …/catalog/item/{id}` JSON to legacy catalogRecord shape."""
+    src = payload.get("source") or payload
+    authors = [
+        a.get("display_text") or a.get("fullname") or ""
+        for a in src.get("author", [])
+        if isinstance(a, dict)
+    ]
+    items: list[dict] = []
+    for fn in src.get("film_note", []):
+        if not isinstance(fn, dict) or fn.get("type") != "FCONT":
+            continue
+        dgs = (fn.get("digital_film_no") or fn.get("fs_indexed_film_number") or "").strip()
+        text = (fn.get("text") or "").strip()
+        indexed = (fn.get("fs_indexed") or "").upper() == "Y"
+        online = bool(dgs) and (indexed or fn.get("digital_film_rights") != "restricted")
+        items.append({
+            "title": text,
+            "callNumber": fn.get("filmno", ""),
+            "dgsNumber": dgs,
+            "filmNumber": fn.get("filmno", ""),
+            "isOnline": online,
+            "notes": [{"value": fn.get("items", "")}] if fn.get("items") else [],
+        })
+    repo_title = ""
+    for a in src.get("author", []):
+        if isinstance(a, dict) and a.get("type") == "Author":
+            repo_title = a.get("display_text") or a.get("fullname") or ""
+            break
+    return {
+        "title": src.get("display_title") or src.get("title") or "(unknown)",
+        "creator": authors,
+        "repositoryCalls": [{"title": repo_title, "items": items}] if items else [],
+    }
+
+
 def _fetch_catalog_detail(catalog_id: str) -> dict:
     """Fetch catalog record detail by ID, including film/item list.
 
-    Tries multiple API versions since FamilySearch retires endpoints without
-    notice.  Falls back to scraping embedded JSON from the catalog web page.
+    Tries the current item API first, then retired catalogRecord versions.
+    Falls back to scraping embedded JSON from the catalog web page.
     """
-    referer = f"https://www.familysearch.org/search/catalog/{catalog_id}"
+    referer = f"https://www.familysearch.org/en/search/catalog/{catalog_id}"
+
+    _rate_limit()
+    item_url = f"{CATALOG_ITEM_URL}/{catalog_id}"
+    item_req = Request(item_url, headers={
+        **_FS_HEADERS_BASE,
+        "Accept": "application/json",
+        "Authorization": f"Bearer {_token()}",
+        "Referer": referer,
+    })
+    try:
+        with urlopen(item_req) as resp:
+            payload = json.loads(resp.read())
+        if payload.get("source"):
+            return _catalog_item_payload_to_record(payload)
+    except HTTPError as exc:
+        if exc.code not in (404, 403):
+            _handle_http_error(exc)
 
     for base in CATALOG_DETAIL_URLS:
         _rate_limit()
@@ -1298,12 +1444,14 @@ def main() -> None:
         examples:
           %(prog)s browse 9R2H-K61:391644801,392276701              # list register groups
           %(prog)s browse 9R2H-K61:391644801,392276701 --filter mar  # filter by keyword
-          %(prog)s browse <wc> --pos 50                              # get image at position
+          %(prog)s browse <wc> --chile --pos 50                      # Chile civil; pos = FS offset (1-based)
           %(prog)s browse <wc> --pos 50 --width 1600 -o img.jpg      # download it too
     """))
     brw.add_argument("waypoint", help="Waypoint context (e.g. 9R2H-K61:391644801,392276701)")
     brw.add_argument("--collection", default="2040054",
                       help="Collection ID (default: 2040054 = Croatia Church Books)")
+    brw.add_argument("--chile", action="store_true",
+                      help=f"Use Chile civil collection ({CHILE_CIVIL_COLLECTION})")
     brw.add_argument("--catalog", help="Catalog ID for URL construction (default: 664761)")
     brw.add_argument("--filter", help="Filter results by keyword (case-insensitive)")
     brw.add_argument("--pos", type=int, help="Fetch image at this position (0-based)")
@@ -1339,6 +1487,26 @@ def main() -> None:
     # ── check ──────────────────────────────────────────────────────────────
     chk = sub.add_parser("check", help="Verify bearer token is still valid")
     chk.set_defaults(func=run_check)
+
+    # ── token fleet ────────────────────────────────────────────────────────
+    tf = sub.add_parser(
+        "token-fleet",
+        help="Copy fssessionid from browser-fleet into FS_BEARER_TOKEN",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=textwrap.dedent("""\
+        examples:
+          %(prog)s token-fleet --write --check     # update script + verify login
+          FS_LEASE=… %(prog)s token-fleet --write
+    """),
+    )
+    tf.add_argument("--lease", help="Fleet lease token (or FS_LEASE / /tmp/fs-lease.txt)")
+    tf.add_argument("--fleet-url", default="http://127.0.0.1:9477",
+                     help="browser-fleet daemon base URL")
+    tf.add_argument("--write", action="store_true",
+                     help="Write token into scripts/fs_search.py")
+    tf.add_argument("--check", action="store_true",
+                     help="Run check after harvesting (requires --write or uses new token)")
+    tf.set_defaults(func=run_token_fleet)
 
     args = parser.parse_args()
     args.func(args)

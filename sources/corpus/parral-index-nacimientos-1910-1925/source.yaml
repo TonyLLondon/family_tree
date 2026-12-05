@@ -1,0 +1,16 @@
+id: parral-index-nacimientos-1910-1925
+title: "Parral — índice invertido de nacimientos 1910–1925 (FamilySearch)"
+date: 2026-11-03
+language: es
+description: >
+  Sample frames from FamilySearch DGS 4702604 (catalog 96022, film 1219420 items 1–2).
+  Desktop fetch via fs_search.py fetch dgs:004702604.004702604_NNNNN. Confirms Laurencia
+  Pérez Escobar 1912 and sibling index lines; register volumes after ~1902 not home-browsable.
+files:
+  reference_md: reference.md
+  laurencia_index_crop: images/perez-escobar-laurencia-1912-index-libro1-insc532-crop.png
+  laurencia_index_spread: images/perez-escobar-laurencia-1912-index-libro1-insc532.jpg
+remote:
+  catalog_url: https://www.familysearch.org/search/catalog/96022
+  dgs: "4702604"
+  call_number: "1219420"

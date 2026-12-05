@@ -1,0 +1,15 @@
+id: davoudabadi-1297-eshtomp-dental-school
+title: 'Cabinet minute, 3 Mehr 1297: 1,300 tomans to Dr Eshtomp (Stump) for a dental school'
+remote:
+  webpage_url: https://davoudabadi.ir/page/46927405
+fetches:
+- kind: web
+  at: '2026-12-04T16:21:53Z'
+  remote_url: https://davoudabadi.ir/page/46927405
+  sha256: f1d6c9ade0f597b63cd53e0acb2517ff02bca9ecd30bc86e78bbc79020eefb08
+  bytes: 147516
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md
+  translation_en: translation.en.md
+  reference: reference.md

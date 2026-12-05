@@ -13,7 +13,7 @@ High office was therefore not closed to Christians. Ḵosrow Khan Gorjī, an Ar
 
 The case of David/Dāvūd Saginian and the Isfahan army
 
-**Primary source now in corpus:** Hirotake Maeda, “Lives of the Enikolopians” (Brill, 2019) — [corpus/maeda-2019-enikolopians-saginian-flight/reference.md](../../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) — directly records David and Zaal Saginean’s flight from Russian Georgia in 1811, the wrestling pretext, and their adoption of the Grigorian faith in Tabriz. Use the corpus reference for all citations.
+**Primary for 1811 now in corpus:** Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890), pp. 377–380 — [shermazanean-1890-nivter](../../sources/corpus/shermazanean-1890-nivter/reference.md). Maeda 2019 is the scholarly reading of those pages.
 
 Among the best‑documented Armenian officers is Dāvūd (Davit) Khan Saginian, also called Mayor Khan. A contemporary Armenian source identifies him as head of the Isfahan army in the late Fath‑Ali Shah period ￼. During the 1834 Isfahan conflict, when Sayf ol‑Dowleh—Fath‑Ali Shah’s thirty‑ninth son and governor of Isfahan—faced a rebellion led by the powerful cleric Moḥammad Bāqer Shafti, Saginian commanded one wing of the provincial forces. According to the narrative preserved in the Sayf ol‑Dowleh article, the prince divided his army into two contingents: one under David Saginian, which attacked rebel positions outside the city, and the other under his own command that fought Shafti’s forces in the urban quarter of Bīdābād ￼. Saginian’s contingent eventually helped to suppress the rebellion, though the conflict left the city devastated.
 

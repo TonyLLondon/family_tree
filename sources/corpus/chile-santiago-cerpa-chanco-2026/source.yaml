@@ -1,0 +1,28 @@
+id: chile-santiago-cerpa-chanco-2026
+title: "Chanco — Santiago Cerpa × Emperatriz Garrido cluster (I348 parent lead)"
+date: 1874-1900
+language: es
+description: >
+  FamilySearch civil and church indexes for Santiago Cerpa (b. 1874 Chanco),
+  parents Juan de Dios Cerpa × María Mercedes Cancino, spouse Emperatriz Garrido,
+  and infant Juan de Dios Cerpa Garrido (d. 1900). Parallel line to Francisco Cerpa
+  × Bersabé Villegas (Fabián branch); targets parents of Francisco Cerpa (I348).
+files:
+  reference_md: reference.md
+  santiago_birth_image: images/QPZK-THTY-santiago-cerpa-birth-1874.jpg
+  santiago_birth_image_2000: images/santiago-cerpa-birth-1874-ark.jpg
+  transcription_en: transcription-translation.en.md
+  matrimonios_1900_cover: images/matrimonios-1898-1900-pos-0.jpg
+  matrimonios_1900_spread: images/matrimonios-1898-1900-pos-3.jpg
+  defunciones_1900_spread: images/defunciones-1900-pos-46.jpg
+remote:
+  collection: "Chile, Civil Registration, 1880-1933"
+  collection_id: "1630787"
+provenance:
+  discovered: "2026-11-02"
+  method: "fs_search.py records/detail/fetch after Chile Maule priority review"
+  record_ids:
+    - "QPZK-THTY"
+    - "XWP8-TG4W"
+    - "QPZL-BDZ4"
+    - "XWP8-TG4N"

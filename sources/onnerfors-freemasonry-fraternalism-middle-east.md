@@ -35,7 +35,7 @@ Andreas Onnerfors's monograph on Freemasonry across the Middle East, covering Te
 
 ### Reveil de l'Iran (Bidari-ye Iran) — outcome
 
-The 10 attendees grew to 17 three days later; on 23 December 1906 the lodge was formally named **Reveil de l'Iran** (Bidari-ye Iran), opting for the **Scottish rite**. Officially affiliated with the Grand Orient de France in November 1907. Morel became venerable after Lemaire's death in February 1907.
+The 10 attendees grew to 17 three days later; on 23 December 1906 the lodge was formally named **Reveil de l'Iran** (Bidari-ye Iran), opting for the **Scottish rite**. Officially affiliated with the Grand Orient de France in November 1907. Morel became venerable after Lemaire's death in February 1907. Secondary survey (Revue de Téhéran, 2014): **Bottin** as **Premier Surveillant**, Entezam second warden — [research memo](../research/freemasonry-persia-bidari-julien-bottin-2026.md).
 
 ## People linked
 

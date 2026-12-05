@@ -12,7 +12,9 @@ Working log of queries run on this vault. Add rows when new clusters are searche
 | `identifier:portfolio00unkngoog AND Burgess` | 1 | Same — heading *THE LATE T. H. VILLIERS, ESQ. BY C. H. BURGESS* |
 | `identifier:englishamongstpe0000wrig AND Burgess` | 1 | Wright p.266 — Charles son of London banker; Edward hostage on Charles's account |
 | `Daoud Khan Seguinoff Tabriz` | 1 | `proche-orient-chretien_1972_22` p.404 — Daoud Khan Saginian / Séguinoff |
-| `Saginian Cormick` | 33 | `index-to-the-correspondence-of-the-foreign-office_1929_4_s-z` — FO index line K13255/138255/234 |
+| `Saginian Cormick` | 17 | `index-to-the-correspondence-of-the-foreign-office_1929_4_s-z` — **K13255/138255/234** + Turberville **K13255/13255/234** → [corpus](../../sources/corpus/fo-index-1929-saginian-cormick-k13255/) |
+| `Shermazanean Saginian Tabriz` | 0 | Daoud Khan parents — not on IA |
+| `cemet-middle-east-africa-images AND Burgess Tabriz` | 1 | Anna Burgess, widow of Edward, d. 1892 → [corpus](../../sources/corpus/cemet-1938-anna-burgess-edward-tabriz/) |
 | `Armenian Saginian Tabriz` | 32 | Mostly generic; *Proche-Orient* already ingested |
 | `Mustawfi Persia` | 4291 | Geography noise (Lest's *Lands of Eastern Caesar*) |
 | `Stump Persia Tehran` | 33506 | Noise |
@@ -42,6 +44,10 @@ Working log of queries run on this vault. Add rows when new clusters are searche
 | `identifier:sabalichguidaarcheologicadizara AND Addobbati` | 1 | p.562 — Vincenzo Addobbati pedigree (duplicate of vault pp.503–509) |
 | `Addobbati Zara` | 3311 | Sabalich + *Il Piccolo* 1923 Francesco Addobbati |
 | `identifier:Guida_TS-1935 AND Zerauschek` | (scoped) | Ausonia / directory entries — see zerauschek corpus |
+| `identifier:Guida_TS-1932..1947 AND Zerauschek` | 1 each | Batch sweep → [guida-trieste-ausonia-zerauschek-1932-1947](../../sources/corpus/guida-trieste-ausonia-zerauschek-1932-1947/); **1939** also lists Antonio Zerauschek |
+| `Piccolo_1998` / `Tatiana Zerauschek` | 0 | No IA OCR obits for shelved Aldo/Tatiana notices |
+| `Piccolo_1962-12-30 AND Addobbati` | 1 | Stefano Addobbati — Camera di Commercio retirement |
+| `Piccolo_1923-09-12 AND Addobbati` | 1 | Francesco Addobbati, 80, medico, Zara (OCR; verify facsimile) |
 
 ### Essex / London
 
@@ -60,6 +66,34 @@ Working log of queries run on this vault. Add rows when new clusters are searche
 | `Bottin Lyon genealogy` | 4925 | Publisher atlases — not René Bottin family |
 | `Erbe Stump Thurgau` | 3683 | Swiss place-name noise |
 
+### Nice — Bottin / Baudouin (Henriette line, Nov 2026)
+
+| Query | Total | Best hit |
+|-------|-------|----------|
+| `Bottin Baudoin Nice` | 6 | *Almanach national* “Baudoin … Nice” official — **not** family |
+| `Bottin Nice` | 8 | Historian **Michel Bottin** / librairie — not Gen-6 artisans |
+| `Josephine Baudoin` / `Giuseppa Baudoin` | high | Louisiana/Belgium noise |
+| `Biographie niçoise Bottin` | 924 | Token “niçoise”; PDF `bub_gb_7Y4IAQAAIAAJ` grep **0** Bottin/Gilli |
+| `Nice historique Bottin` | 113 | Citations only — fascicles **not** on IA as searchable items |
+| `identifier:RepertorioGenealogicoDelleFamiglieCo` + grep | — | **No** Bottin/Baudoin/Gilli |
+| `identifier:mola-di-nomaglio…` | 1 each | Author entries **Michel Bottin** / **Louis Baudoin** — pointer to **Joseph Casal** (off-IA) |
+
+Memo: [research/nice-bottin-baudouin-internet-archive-2026.md](../../research/nice-bottin-baudouin-internet-archive-2026.md).
+
+### Julien Bottin — Persia / Freemasonry (Nov 2026 re-pass)
+
+| Query | Total | Best hit |
+|-------|-------|----------|
+| `Julien Bottin Tehran` | high | **Noise** (Didot-Bottin, unrelated Julien) |
+| `Bottin Lemaire Morel Tehran` | 560 | `iransconstitutio0000unse` — Alliance committee (duplicate of Onnerfors) |
+| `Entezam Bottin Surveillant` | 5 | `139510_202109` — Bidâri lodge officers (French OCR) |
+| `identifier:iransconstitutio0000unse AND Bottin` | 1 | French engineer + Lemaire |
+| `Echo de Perse Bottin` | 0 | — |
+| `مسیو بوتن` / `بوطن مهندس` | high | **Noise** (مهندس, بوطن = homeland) |
+| Mashruteh wiki (off-IA) | — | [قانون استخدام مسیو بوتن](http://mashruteh.org/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85_%D9%85%D8%B3%DB%8C%D9%88_%D8%A8%D9%88%D8%AA%D9%86) — employment statute only |
+
+Use **Italian + French** Nice variants in Gen-6 queries (`Carlo`, `Giuliano`, `Baudoin Giuseppa`, `Bottan`, `falegname`).
+
 ## High-value identifiers already ingested
 
 | Identifier | Topic | Vault |
@@ -73,10 +107,10 @@ Working log of queries run on this vault. Add rows when new clusters are searche
 
 ## Shelved leads (not yet ingested)
 
-- FO index **K13255** — Saginian / Cormick (TNA file, not IA content)
-- *Il Piccolo* obits Aldo 1992, Tatiana 1998
+- FO index **K13255** — **ingested 2026-11-02** → [fo-index-1929-saginian-cormick-k13255](../../sources/corpus/fo-index-1929-saginian-cormick-k13255/); TNA file content still at Kew
+- *Il Piccolo* obits **Aldo 1992, Tatiana 1998** — **IA full-text 0 hits** (2026-11-02)
 - Sabalich full PDF on IA (vault has pp.503–509 JPGs only)
-- Guida Trieste years 1932–1939, 1942, 1947 (Ausonia continuity)
+- Guida Trieste **1932–1939, 1942, 1947** — **ingested 2026-11-02** → [guida-trieste-ausonia-zerauschek-1932-1947](../../sources/corpus/guida-trieste-ausonia-zerauschek-1932-1947/); **1936** PDF IA HTTP 500
 
 ## Failed / unreliable patterns
 

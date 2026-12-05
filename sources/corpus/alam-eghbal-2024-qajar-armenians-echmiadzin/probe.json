@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-04T08:54:42Z",
+  "source_pdf": "media/publications/persia-iran/Alam-Eghbal-Mehran-2024-Qajar-support-Armenians-Echmiadzin.pdf",
+  "page_count": 15,
+  "total_chars": 55339,
+  "pages_with_text_layer": 15,
+  "image_only_pages": 0,
+  "bundle_scripts": [
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "recommended_tier": "a",
+  "recommendation_reasons": [
+    "15/15 pages have a usable text layer",
+    "single non-RTL script: ['Latin']"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 2450,
+      "image_area_ratio": 0.017,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 2342
+      }
+    },
+    {
+      "n": 2,
+      "char_count": 4068,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3951
+      }
+    },
+    {
+      "n": 3,
+      "char_count": 4148,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3981
+      }
+    },
+    {
+      "n": 4,
+      "char_count": 3957,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3782
+      }
+    },
+    {
+      "n": 5,
+      "char_count": 3613,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3366
+      }
+    },
+    {
+      "n": 6,
+      "char_count": 4048,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3950
+      }
+    },
+    {
+      "n": 7,
+      "char_count": 4041,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3808
+      }
+    },
+    {
+      "n": 8,
+      "char_count": 4039,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3872
+      }
+    },
+    {
+      "n": 9,
+      "char_count": 4030,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3925
+      }
+    },
+    {
+      "n": 10,
+      "char_count": 4482,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 4277
+      }
+    },
+    {
+      "n": 11,
+      "char_count": 3948,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3823
+      }
+    },
+    {
+      "n": 12,
+      "char_count": 3776,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3598
+      }
+    },
+    {
+      "n": 13,
+      "char_count": 4018,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3781
+      }
+    },
+    {
+      "n": 14,
+      "char_count": 3010,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Latin",
+        "Arabic"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 2178,
+        "Arabic": 608
+      }
+    },
+    {
+      "n": 15,
+      "char_count": 1711,
+      "image_area_ratio": 0.006,
+      "scripts": [
+        "Arabic",
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 551,
+        "Arabic": 784
+      }
+    }
+  ]
+}

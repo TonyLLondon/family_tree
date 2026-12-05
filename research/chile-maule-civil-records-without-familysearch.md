@@ -1,6 +1,6 @@
 # Chile Maule civil records — without FamilySearch
 
-Working memo for **Cerpa / González / Pérez / Escobar** Gen 4→5. Primary path: the **Chanco combined index** already on disk (`media/docs/chile-chanco/index-nacimientos-1885-1932/`, 714 pp., DGS 004702560), plus **certificate orders** to the Chilean civil registry.
+Working memo for **Cerpa / González / Pérez / Escobar** Gen 4→5. **Primary path (this household):** the **Chanco combined index** on disk (`media/docs/chile-chanco/index-nacimientos-1885-1932/`, 714 pp., DGS 004702560) + **FamilySearch register volumes** on catalog **14290** where they exist. **SRCEI certificate orders** would settle parentage fastest but are **[not pursued](../sources/wishlist/chanco-srcei-certificate-orders.md)** — documented there for reference only.
 
 ## 1. Local index film (no FS API)
 
@@ -12,7 +12,7 @@ The full index is in the repo. Letter sections interleave **nacimientos → matr
 | **C nacimientos** (earlier years) | 193–198 | 1901 → 1891; bare **Cerpa** + **Cerpa Garrido** |
 | **C matrimonios** | ~365 | Francisco × Ana Delia, entry **59** |
 | **G matrimonios** | ~384–385 | Bride line **González Torres, Rosalía** (entry **57**); Santiago × Imperatriz Garrido (entry **8**, 1900) |
-| **G nacimientos** | ~175–180, 179 | 1907 → 1895; many **González** — no **González Torres, Ana/Rosalía** hit yet in 1885–1909 band |
+| **G nacimientos** | ~174–179, **191–196** | 1909 → 1891; many **González** — no **González Torres, Ana Delia** birth line yet |
 
 Read pages with vision or tone-curve crops; do **not** need FS to search the index.
 
@@ -25,7 +25,7 @@ Indexed acta numbers are enough to request **copia de inscripción** for genealo
 | **P1** | Chanco | Matrimonio | 1909 | 59 | 1 | Francisco Cerpa × Ana Delia González | film p. ~365 |
 | **P1** | Chanco | Matrimonio | 1909 | 57 | 1 | Rosalía González Torres × Francisco Cerpa (bride index) | film p. ~384 |
 | **P1** | Chanco | Matrimonio | 1900 | 8 | 1 | Santiago Cerpa × Imperatriz Garrido | film p. ~385 |
-| **P2** | Chanco | Nacimiento | 1900 | 182 | 1 | Juan de Dios **Cerpa Garrido** | film p. ~193 |
+| **P2** | Chanco | Nacimiento | 1900 | 182 | 1 | Juan de Dios **Capa Garrido** (verify — **not** Cerpa) | film p. ~193 |
 | **P2** | Chanco | Nacimiento | 1900 | 292 | 1 | Lucinda del Carmen Cerpa | film p. ~193 |
 | **P3** | Chanco | Nacimiento | 1891 | 1 | — | Eulogio Cerpa | film p. ~198 |
 | **P3** | Chanco | Nacimiento | 1892 | 46 | — | José María Segundo Cerpa | film p. ~197 |
@@ -50,17 +50,27 @@ These bundles hold transcribed or collaborative-tree data; they do **not** repla
 | [chile-escobar-lineage-extension-2026](../sources/corpus/chile-escobar-lineage-extension-2026/) | Escobar trunk to 1746 |
 | [chile-perez-line-extension-2026](../sources/corpus/chile-perez-line-extension-2026/) | Valentin Pérez × Rosario González line |
 
-**Tree fix (pending primary):** `I348` Francisco Cerpa is linked to **Fabián Cerpa (b. 1808)** via F250 — **generationally impossible** for a 1909 groom. Likely father: **Santiago Cerpa** (m. 1900) or **Francisco Cerpa** (father of Abraham 1890, d. 1895 line).
+**Tree (Nov 2026):** `I348` on **F267** (Juan de Dios × Rosa Mercedes) as **hypothesis** — F250/Fabián link removed. Confirm via **1909 matrimonio acta 59** when available.
 
 ## 4. Parral line (Pérez / Escobar)
 
-No Parral index film in repo yet. Non-FS options:
+**FS catalog:** [96022](https://www.familysearch.org/search/catalog/96022) — *Registros civiles, 1885–1932*, Parral. **Nacimientos** browse ends ~**1901–1902**; **1910–1925 birth index** on DGS **4702604** (home fetch; Laurencia **Libro 1 / inscrip. 532** — [parral-index-nacimientos-1910-1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md)). Register gap as Chanco for **1912** acta image — [parral-fs-register-coverage-2026](../sources/corpus/parral-fs-register-coverage-2026/reference.md).
 
-- Parish registers **1819–1920** (Parral) — order from **Archivo Nacional** / diocesan archive; 1879 baptism index already in corpus.
-- **SRCEI** orders for Laurencia Pérez Escobar (b. 1912 Parral) if a Chilean RUN holder can request familial extract.
+**In repo:** [1879 baptism index](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/) (father **Manuel Jesús** vs tree **F252**); [Manuel Pérez d. 1890](../sources/corpus/manuel-perez-death-1890/) (Valentin filiation); parish catalog **34263** (San José Parral).
+
+Non-FS: **SRCEI** for Laurencia 1912 (wishlist only — household cannot order); Archivo Nacional / diocesan parish **1819–1920**.
 
 ## 5. Next index passes (local only)
 
-- [ ] **G nacimientos** pages 168–174 (1885–1894) for **González Torres** / Ana Delia / Rosalía
-- [ ] **C nacimientos** album 1 (film pp. 5–8) if Francisco born ~1885–1895
-- [ ] **Garrido** marriage/birth sections for Imperatriz’s parents
+- [x] **C nacimientos** pp. **191–198**, **518–522** — no groom **Francisco** hit ([log](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md))
+- [x] **G nacimientos** pp. **174–179**, **191–196** — no **González Torres / Ana Delia** birth hit ([log](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md))
+- [x] ~~**G** pp. **160–172**~~ — **not G section** (D/E/F); closed as wrong slice
+- [x] ~~**C** pp. **188–190**, **199–202**~~ — **not C section** (J/L); **libro 2/3** notes on pp. **192**, **198** still matter for out-of-index volumes
+- [x] **FS catalog 14290:** **no** digitized *Nacimientos* **1904–1932** — **1912** actas **65/82** not browsable ([coverage](../sources/corpus/chanco-fs-register-coverage-2026/reference.md))
+- [x] **FS browse:** index **1898/131** (Isabel Cerpa) — acta on FS ([chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)); **1891/1** Eulogio/Nicolás image pulled
+- [x] **FS browse:** ML28-GPD scout **pos 180–200** + DGS **4701059** samples — no groom **Francisco** on spreads; DGS path works ([actas corpus](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md))
+- [x] **Libro 2/3** index annotations mapped — **register** volumes 2–3 ([actas corpus](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)); **no Cerpa / Francisco** row with index libro **2** on pp. **191–198**, **518–522**
+- [ ] Browse FS **nacimientos libro 2** registers (**4701886** / **4702843**) — **systematic** pass remaining (~451 images on **ML28-GPD**; **~35 frames** sampled Nov 2026, no groom **Francisco** yet)
+- [x] **CLI fixes:** `films 14290`, `browse --chile`, **`browse --pos`** = FS 1-based offset, `token-fleet` for cookie harvest
+- [x] **FS index caveat:** persona **Q24R-TZ42** (Francisco×Bersabé Abraham) points at **1898** acta — see [chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)
+- ~~SRCEI matrimonio 59/1909~~ — [wishlist only](../sources/wishlist/chanco-srcei-certificate-orders.md) (not pursued)

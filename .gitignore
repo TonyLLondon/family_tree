@@ -11,6 +11,7 @@ manual/
 
 web/public/files/
 .vercel
+.env
 .env*.local
 
 projects/*/inbox/*
@@ -33,6 +34,9 @@ media/docs/internet-archive/tehran-gazette/*.pdf
 media/docs/internet-archive/sadre-hashemi-jarayed/
 media/docs/persia-press-farsi/
 
+# Guida di Trieste full IA volumes (excerpts + PNGs in corpus are committed).
+media/docs/internet-archive/zerauschek/*-full-text.pdf
+
 # Legacy 200-page extract facsimiles (~85 MiB). Commit bundle prose/OCR; ship PNGs in a later push.
 sources/corpus/tehran-gazette-vol01-issues-001-130/pages-png/
 # reference.md links those PNGs — commit it together with pages-png/.
@@ -41,6 +45,12 @@ sources/corpus/tehran-gazette-vol01-issues-001-130/reference.md
 # Ingest fleet job specs + state (regenerable).
 projects/ingest_source/jobs/
 projects/ingest_source/history/jobs/
+
+# IRDC harvest session + bulk downloads (see projects/irdc_harvest/runner/.gitignore)
+projects/irdc_harvest/runner/.irdc_lease
+projects/irdc_harvest/runner/.irdc_cookies
+projects/irdc_harvest/runner/.irdc_session.json
+projects/irdc_harvest/runner/out/
 
 # Ad-hoc OCR benchmarks (research only).
 research/tehran-gazette-p025-ocr-bench/

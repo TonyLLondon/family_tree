@@ -1,0 +1,15 @@
+id: atlantic-1931-baum-stump-wild-ass
+title: "James E. Baum, Hunting the Wild Ass (The Atlantic, August 1931) — Swiss doctor Stump"
+remote:
+  webpage_url: https://www.theatlantic.com/magazine/archive/1931/08/hunting-the-wild-ass/650224/
+fetches:
+- kind: web
+  at: '2026-12-04T16:25:00Z'
+  remote_url: https://www.theatlantic.com/magazine/archive/1931/08/hunting-the-wild-ass/650224/
+  note: >
+    Direct HTTP fetch returned 403. The Stump passages in reference.md were
+    taken the same day from a reader rendering of the public article. The full
+    essay is not mirrored here.
+files:
+  reference: reference.md
+  transcription: transcription.md

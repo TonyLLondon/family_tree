@@ -1,0 +1,24 @@
+id: shermazanean-1890-nivter
+title: "Shermazanean 1890 — Nivter azgayin patmutean hamar (EAP180/1/3/225)"
+kind: web
+remote:
+  webpage_url: https://eap.bl.uk/archive-file/EAP180-1-3-225
+  iiif_template: https://images.eap.bl.uk/EAP180/EAP180_1_3_225/{n}.jp2/full/full/0/default.jpg
+files:
+  pages: pages-jpg/p001.jpg
+  transcription_hy: transcription-pp377-380-suleyman-saginean.hy.md
+  translation_en: translation-pp377-380-suleyman-saginean.en.md
+  detail_heading: pages-detail/p377-heading.jpg
+  detail_david: pages-detail/p379-david-zaal.jpg
+  detail_flight: pages-detail/p379-flight.jpg
+  detail_sultan: pages-detail/p380-arrival.jpg
+  detail_church: pages-detail/p380-grigorian.jpg
+notes: >
+  203 JPEG openings from British Library Endangered Archives EAP180/1/3/225.
+  Originals at the Fundamental Scientific Library, Yerevan. The IIIF server
+  returns each full opening at 1200×800; region tiles of pp. 377–380 are in
+  pages-detail/. Most files are two-page spreads. Printed page numbers are in
+  the page header, not in the filename. Image p002.jpg is the title page.
+  Image p203.jpg is printed page 400 (contents). Maeda’s pp. 377–380 are
+  openings p191–p193, chapter 19 (Suleyman Khan Enikolopian). David and Zaal
+  Saginean are named there without a father or patronymic.

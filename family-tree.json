@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 702,
-    "unionCount": 263,
-    "edgeCount": 953,
+    "personCount": 712,
+    "unionCount": 268,
+    "edgeCount": 967,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
@@ -35,9 +35,9 @@
       "spouseUnionIds": [
         "F2"
       ],
-      "personPage": "people/anthony-robert-lewis.md",
       "birthDate": "1982-10-16",
       "birthPlace": "Macclesfield, United Kingdom",
+      "personPage": "people/anthony-robert-lewis.md",
       "sex": "M"
     },
     "I10": {
@@ -47,15 +47,15 @@
       "spouseUnionIds": [
         "F3"
       ],
-      "deathDate": "2006-08-29",
-      "role": "Teacher",
-      "personPage": "people/maureen-catherine-finbarr-white.md",
-      "deathPlace": "Kingston Upon Thames, Surrey, England",
       "birthDate": "1919-06-02",
+      "deathDate": "2006-08-29",
+      "birthPlace": "Madras, India",
+      "deathPlace": "Kingston Upon Thames, Surrey, England",
       "alsoKnownAs": [
         "Maureen White"
       ],
-      "birthPlace": "Madras, India",
+      "personPage": "people/maureen-catherine-finbarr-white.md",
+      "role": "Teacher",
       "sex": "F"
     },
     "I100": {
@@ -65,9 +65,9 @@
       "spouseUnionIds": [
         "F49"
       ],
-      "personPage": "people/may-coolbear-i100.md",
       "birthDate": "1916-01-25",
       "birthPlace": "Southend-on-Sea, Essex, England",
+      "personPage": "people/may-coolbear-i100.md",
       "sex": "F"
     },
     "I101": {
@@ -77,11 +77,11 @@
       "spouseUnionIds": [
         "F50"
       ],
-      "deathDate": "ABT NOV 1954",
-      "personPage": "people/alfred-evans-i101.md",
-      "deathPlace": "Islington, London, England, United Kingdom",
       "birthDate": "1893-02-02",
+      "deathDate": "ABT NOV 1954",
       "birthPlace": "Holborn, London, England",
+      "deathPlace": "Islington, London, England, United Kingdom",
+      "personPage": "people/alfred-evans-i101.md",
       "sex": "M"
     },
     "I102": {
@@ -89,8 +89,8 @@
       "displayName": "Annie FENSOM",
       "birthUnionId": "F103",
       "spouseUnionIds": [],
-      "deathDate": "SEP 1942",
       "birthDate": "JUN 1870",
+      "deathDate": "SEP 1942",
       "birthPlace": "Islington, London, England, United Kingdom",
       "sex": "F"
     },
@@ -101,11 +101,11 @@
       "spouseUnionIds": [
         "F51"
       ],
-      "deathDate": "1928",
-      "personPage": "people/archibald-percy-coolbear.md",
-      "deathPlace": "Hendon, Middlesex, England",
       "birthDate": "1892-03",
+      "deathDate": "1928",
       "birthPlace": "Maldon, Essex, England, United Kingdom",
+      "deathPlace": "Hendon, Middlesex, England",
+      "personPage": "people/archibald-percy-coolbear.md",
       "sex": "M"
     },
     "I104": {
@@ -115,9 +115,9 @@
       "spouseUnionIds": [
         "F51"
       ],
-      "personPage": "people/rosina-a-martin-i104.md",
       "birthDate": "1891",
       "birthPlace": "Orpington, Kent, England",
+      "personPage": "people/rosina-a-martin-i104.md",
       "sex": "F"
     },
     "I105": {
@@ -127,10 +127,10 @@
       "spouseUnionIds": [
         "F52"
       ],
-      "deathDate": "1892",
-      "personPage": "people/george-gridley-coolbear-i105.md",
       "birthDate": "1844",
+      "deathDate": "1892",
       "birthPlace": "Hazeleigh, Essex, England",
+      "personPage": "people/george-gridley-coolbear-i105.md",
       "sex": "M"
     },
     "I106": {
@@ -140,9 +140,9 @@
       "spouseUnionIds": [
         "F52"
       ],
-      "personPage": "people/alma-newcomb-i106.md",
       "birthDate": "Q2 1855",
       "birthPlace": "Tolleshunt Knights, Essex, England",
+      "personPage": "people/alma-newcomb-i106.md",
       "sex": "F"
     },
     "I107": {
@@ -152,9 +152,9 @@
       "spouseUnionIds": [
         "F53"
       ],
-      "personPage": "people/george-coolbear-i107.md",
       "birthDate": "~1823",
       "birthPlace": "Hazeleigh, Essex, England",
+      "personPage": "people/george-coolbear-i107.md",
       "sex": "M"
     },
     "I108": {
@@ -164,9 +164,9 @@
       "spouseUnionIds": [
         "F53"
       ],
-      "personPage": "people/ann-gridley-i108.md",
       "birthDate": "~1825",
       "birthPlace": "Tillingham, Essex, England",
+      "personPage": "people/ann-gridley-i108.md",
       "sex": "F"
     },
     "I109": {
@@ -176,9 +176,9 @@
       "spouseUnionIds": [
         "F54"
       ],
-      "personPage": "people/james-coolbear-i109.md",
       "birthDate": "1797-07-28",
       "birthPlace": "Purleigh, Essex, England, United Kingdom",
+      "personPage": "people/james-coolbear-i109.md",
       "sex": "M"
     },
     "I11": {
@@ -188,12 +188,12 @@
       "spouseUnionIds": [
         "F3"
       ],
-      "deathDate": "1997",
-      "role": "Le Rosey — art and tennis teacher; artist",
-      "personPage": "people/robert-marc-murard-stump.md",
-      "deathPlace": "Lausanne, Switzerland",
       "birthDate": "1910-10-25",
+      "deathDate": "1997",
       "birthPlace": "Tehran, Iran",
+      "deathPlace": "Lausanne, Switzerland",
+      "personPage": "people/robert-marc-murard-stump.md",
+      "role": "Le Rosey — art and tennis teacher; artist",
       "sex": "M"
     },
     "I110": {
@@ -203,9 +203,9 @@
       "spouseUnionIds": [
         "F54"
       ],
-      "personPage": "people/elizabeth-rand-i110.md",
       "birthDate": "1797",
       "birthPlace": "England",
+      "personPage": "people/elizabeth-rand-i110.md",
       "sex": "F"
     },
     "I111": {
@@ -215,9 +215,9 @@
       "spouseUnionIds": [
         "F55"
       ],
-      "personPage": "people/giovanni-battista-boara.md",
       "birthDate": "1780-09-15",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/giovanni-battista-boara.md",
       "sex": "M"
     },
     "I112": {
@@ -227,8 +227,8 @@
       "spouseUnionIds": [
         "F55"
       ],
-      "personPage": "people/giovanna-grabar.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/giovanna-grabar.md",
       "sex": "F"
     },
     "I113": {
@@ -238,8 +238,8 @@
       "spouseUnionIds": [
         "F56"
       ],
-      "personPage": "people/simeone-guiseppe-boara.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/simeone-guiseppe-boara.md",
       "sex": "M"
     },
     "I114": {
@@ -249,8 +249,8 @@
       "spouseUnionIds": [
         "F57"
       ],
-      "personPage": "people/antonio-grabar.md",
       "birthPlace": "Palmanova, Udine, Friuli-Venezia Giulia, Italy",
+      "personPage": "people/antonio-grabar.md",
       "sex": "M"
     },
     "I115": {
@@ -260,14 +260,14 @@
       "spouseUnionIds": [
         "F58"
       ],
-      "deathDate": "1878",
-      "personPage": "people/giuseppe-zerauschek.md",
-      "deathPlace": "before 1878",
       "birthDate": "1807-11-11",
+      "deathDate": "1878",
+      "birthPlace": "Sindol, Carniola",
+      "deathPlace": "before 1878",
       "alsoKnownAs": [
         "Biagio ZERAUSCHEK"
       ],
-      "birthPlace": "Sindol, Carniola",
+      "personPage": "people/giuseppe-zerauschek.md",
       "sex": "M"
     },
     "I116": {
@@ -277,11 +277,11 @@
       "spouseUnionIds": [
         "F58"
       ],
-      "deathDate": "1878",
-      "personPage": "people/antonia-maria-guerino.md",
-      "deathPlace": "before 1878",
       "birthDate": "1825-02-01",
+      "deathDate": "1878",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1878",
+      "personPage": "people/antonia-maria-guerino.md",
       "sex": "F"
     },
     "I117": {
@@ -291,8 +291,8 @@
       "spouseUnionIds": [
         "F57"
       ],
-      "personPage": "people/antonia-polettit.md",
       "birthPlace": "Brescia, Lombardy, Italy",
+      "personPage": "people/antonia-polettit.md",
       "sex": "F"
     },
     "I118": {
@@ -302,12 +302,12 @@
       "spouseUnionIds": [
         "F59"
       ],
-      "deathDate": "1929-06-12",
-      "role": "National School Teacher",
-      "personPage": "people/cornelius-oshea.md",
-      "deathPlace": "Little Sisters of the Poor, Cork City, Ireland",
       "birthDate": "1856",
+      "deathDate": "1929-06-12",
       "birthPlace": "Inchigeelagh, County Cork, Ireland",
+      "deathPlace": "Little Sisters of the Poor, Cork City, Ireland",
+      "personPage": "people/cornelius-oshea.md",
+      "role": "National School Teacher",
       "sex": "M"
     },
     "I119": {
@@ -317,10 +317,10 @@
       "spouseUnionIds": [
         "F59"
       ],
-      "deathDate": "1956",
-      "personPage": "people/catherine-enright.md",
       "birthDate": "1865",
+      "deathDate": "1956",
       "birthPlace": "County Cork, Ireland",
+      "personPage": "people/catherine-enright.md",
       "sex": "F"
     },
     "I12": {
@@ -330,13 +330,13 @@
       "spouseUnionIds": [
         "F8"
       ],
-      "deathDate": "1953-03-24",
-      "burialPlace": "East Sheen Cemetery, London SW14",
-      "role": "O.B.E.",
-      "personPage": "people/gerald-sebastian-white.md",
-      "deathPlace": "Wandsworth, London",
       "birthDate": "1878-02-12",
+      "burialPlace": "East Sheen Cemetery, London SW14",
+      "deathDate": "1953-03-24",
       "birthPlace": "Jabalpur, Bengal, India",
+      "deathPlace": "Wandsworth, London",
+      "personPage": "people/gerald-sebastian-white.md",
+      "role": "O.B.E.",
       "sex": "M"
     },
     "I120": {
@@ -346,8 +346,8 @@
       "spouseUnionIds": [
         "F60"
       ],
-      "personPage": "people/enright.md",
       "birthPlace": "Ireland",
+      "personPage": "people/enright.md",
       "sex": "M"
     },
     "I121": {
@@ -357,9 +357,9 @@
       "spouseUnionIds": [
         "F60"
       ],
-      "personPage": "people/catherine.md",
       "birthDate": "ABT 1832",
       "birthPlace": "Ireland",
+      "personPage": "people/catherine.md",
       "sex": "F"
     },
     "I122": {
@@ -369,8 +369,8 @@
       "spouseUnionIds": [
         "F61"
       ],
-      "personPage": "people/pietro-paolo-coltelli.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/pietro-paolo-coltelli.md",
       "sex": "M"
     },
     "I123": {
@@ -380,8 +380,8 @@
       "spouseUnionIds": [
         "F61"
       ],
-      "personPage": "people/perina-sandri.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/perina-sandri.md",
       "sex": "F"
     },
     "I124": {
@@ -391,11 +391,11 @@
       "spouseUnionIds": [
         "F15"
       ],
-      "deathDate": "1811",
-      "personPage": "people/maddelena-plarino.md",
-      "deathPlace": "before 1811",
       "birthDate": "1736",
+      "deathDate": "1811",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1811",
+      "personPage": "people/maddelena-plarino.md",
       "sex": "F"
     },
     "I125": {
@@ -405,14 +405,14 @@
       "spouseUnionIds": [
         "F16"
       ],
-      "deathDate": "1749",
-      "personPage": "people/margherita-lanfranchi.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1715-12-26",
+      "deathDate": "1749",
+      "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
       "alsoKnownAs": [
         "Regina Margaritta Lanfranchi"
       ],
-      "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/margherita-lanfranchi.md",
       "sex": "F"
     },
     "I126": {
@@ -422,11 +422,11 @@
       "spouseUnionIds": [
         "F56"
       ],
-      "deathDate": "1819",
-      "personPage": "people/maria-teresa-robustella.md",
-      "deathPlace": "before 1819",
       "birthDate": "1743-09-04",
+      "deathDate": "1819",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1819",
+      "personPage": "people/maria-teresa-robustella.md",
       "sex": "F"
     },
     "I127": {
@@ -436,8 +436,8 @@
       "spouseUnionIds": [
         "F62"
       ],
-      "personPage": "people/giuseppe-boara.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/giuseppe-boara.md",
       "sex": "M"
     },
     "I128": {
@@ -447,8 +447,8 @@
       "spouseUnionIds": [
         "F63"
       ],
-      "personPage": "people/marco-robustella.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/marco-robustella.md",
       "sex": "M"
     },
     "I129": {
@@ -459,9 +459,9 @@
         "F64"
       ],
       "deathDate": "1766",
-      "personPage": "people/pietro-plarino.md",
-      "deathPlace": "before 1766",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1766",
+      "personPage": "people/pietro-plarino.md",
       "sex": "M"
     },
     "I13": {
@@ -471,10 +471,10 @@
       "spouseUnionIds": [
         "F8"
       ],
-      "deathDate": "1968-11",
-      "personPage": "people/mary-oshea.md",
       "birthDate": "1893-02-19",
+      "deathDate": "1968-11",
       "birthPlace": "Monkstown, County Cork, Ireland",
+      "personPage": "people/mary-oshea.md",
       "sex": "F"
     },
     "I130": {
@@ -485,9 +485,9 @@
         "F65"
       ],
       "deathDate": "1777",
-      "personPage": "people/antonio-coltelli.md",
-      "deathPlace": "before 1777",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1777",
+      "personPage": "people/antonio-coltelli.md",
       "sex": "M"
     },
     "I131": {
@@ -498,9 +498,9 @@
         "F66"
       ],
       "deathDate": "1777",
-      "personPage": "people/giacomo-sandri.md",
-      "deathPlace": "before 1777",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1777",
+      "personPage": "people/giacomo-sandri.md",
       "sex": "M"
     },
     "I132": {
@@ -539,12 +539,12 @@
       "spouseUnionIds": [
         "F67"
       ],
-      "deathDate": "1931",
-      "role": "Military surgeon",
-      "personPage": "people/william-obyrne-white.md",
-      "deathPlace": "Tralee, County Kerry, Ireland",
       "birthDate": "1844-05",
+      "deathDate": "1931",
       "birthPlace": "Carlow Town, County Carlow, Ireland",
+      "deathPlace": "Tralee, County Kerry, Ireland",
+      "personPage": "people/william-obyrne-white.md",
+      "role": "Military surgeon",
       "sex": "M"
     },
     "I136": {
@@ -554,11 +554,11 @@
       "spouseUnionIds": [
         "F67"
       ],
-      "deathDate": "1937",
-      "personPage": "people/catherine-mary-roche.md",
-      "deathPlace": "Tralee, Kerry, Ireland",
       "birthDate": "1841",
+      "deathDate": "1937",
       "birthPlace": "Dublin, Ireland",
+      "deathPlace": "Tralee, Kerry, Ireland",
+      "personPage": "people/catherine-mary-roche.md",
       "sex": "F"
     },
     "I137": {
@@ -568,23 +568,25 @@
       "spouseUnionIds": [
         "F68"
       ],
-      "deathDate": "1894-04-14",
-      "role": "Crown Solicitor for the County and City of Limerick; senior partner, William Roche & Sons, Solicitors, 72 Harcourt Street, Dublin",
-      "personPage": "people/william-roche.md",
-      "deathPlace": "Dublin, Ireland",
       "birthDate": "~1806",
+      "deathDate": "1894-04-14",
       "birthPlace": "Limerick, Ireland",
+      "deathPlace": "Dublin, Ireland",
+      "personPage": "people/william-roche.md",
+      "role": "Crown Solicitor for the County and City of Limerick; senior partner, William Roche & Sons, Solicitors, 72 Harcourt Street, Dublin",
       "sex": "M"
     },
     "I138": {
       "id": "I138",
       "displayName": "Charles BOTTIN",
-      "birthUnionId": null,
+      "birthUnionId": "F270",
       "spouseUnionIds": [
         "F69"
       ],
+      "birthDate": "1829-05-06",
+      "birthPlace": "Nice, Saint-Barthélemy",
       "personPage": "people/charles-bottin.md",
-      "birthPlace": "Nice, France",
+      "role": "Carolus b. 1829 S. Bartolomeo; Carlo falegname on Julien 1853 act",
       "sex": "M"
     },
     "I139": {
@@ -594,12 +596,12 @@
       "spouseUnionIds": [
         "F69"
       ],
-      "personPage": "people/josephine-baudouin.md",
+      "birthPlace": "France",
       "alsoKnownAs": [
         "Josephine Baudouin",
         "Josèphe Baudoin"
       ],
-      "birthPlace": "France",
+      "personPage": "people/josephine-baudouin.md",
       "sex": "F"
     },
     "I14": {
@@ -609,17 +611,17 @@
       "spouseUnionIds": [
         "F5"
       ],
+      "birthDate": "1889-06-24",
       "deathDate": "1973-02-28",
-      "nationality": "Italian Kingdom",
-      "role": "Trader, banker, landowner; cigarettes",
-      "personPage": "people/antonio-zerauschek.md",
+      "birthPlace": "Zara, Dalmatia",
       "deathPlace": "Florence, Italy",
       "era": "Interwar",
-      "birthDate": "1889-06-24",
       "alsoKnownAs": [
         "Tonci"
       ],
-      "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/antonio-zerauschek.md",
+      "role": "Trader, banker, landowner; cigarettes",
+      "nationality": "Italian Kingdom",
       "sex": "M"
     },
     "I140": {
@@ -629,16 +631,16 @@
       "spouseUnionIds": [
         "F70"
       ],
-      "deathDate": "1903-04-03",
-      "personPage": "people/marc-francois-stump.md",
-      "deathPlace": "Yverdon-les-Bains, Switzerland",
       "birthDate": "1834-03-10",
+      "deathDate": "1903-04-03",
+      "birthPlace": "Erlen, Thurgau, Switzerland",
+      "deathPlace": "Yverdon-les-Bains, Switzerland",
       "alsoKnownAs": [
         "Markus Franz Stump",
         "Marcus Franz Stump",
         "Marc François Stump"
       ],
-      "birthPlace": "Erlen, Thurgau, Switzerland",
+      "personPage": "people/marc-francois-stump.md",
       "sex": "M"
     },
     "I141": {
@@ -648,11 +650,11 @@
       "spouseUnionIds": [
         "F70"
       ],
-      "deathDate": "1894-10-15",
-      "personPage": "people/olga-caroline-erbe.md",
-      "deathPlace": "Tallinn, Estonia",
       "birthDate": "1844-11-11",
+      "deathDate": "1894-10-15",
       "birthPlace": "St. Petersburg, Russia",
+      "deathPlace": "Tallinn, Estonia",
+      "personPage": "people/olga-caroline-erbe.md",
       "sex": "F"
     },
     "I142": {
@@ -662,9 +664,9 @@
       "spouseUnionIds": [
         "F71"
       ],
-      "personPage": "people/hans-jacob-stump-1800.md",
       "birthDate": "1800-06-15",
       "birthPlace": "Riedt bei Erlen, Thurgau, Switzerland",
+      "personPage": "people/hans-jacob-stump-1800.md",
       "sex": "M"
     },
     "I143": {
@@ -674,13 +676,13 @@
       "spouseUnionIds": [
         "F71"
       ],
-      "personPage": "people/jeanne-benigne-montagnon.md",
       "birthDate": "1805-07-15",
+      "birthPlace": "Vaud, Switzerland",
       "alsoKnownAs": [
         "Jeanne Benigne Montagnon",
         "Jeanne Bonigne"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jeanne-benigne-montagnon.md",
       "sex": "F"
     },
     "I144": {
@@ -690,11 +692,11 @@
       "spouseUnionIds": [
         "F72"
       ],
-      "deathDate": "1807-12-18",
-      "personPage": "people/hans-ulrich-stump.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1767-10-25",
+      "deathDate": "1807-12-18",
       "birthPlace": "Riedt bei Erlen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/hans-ulrich-stump.md",
       "sex": "M"
     },
     "I145": {
@@ -704,8 +706,8 @@
       "spouseUnionIds": [
         "F72"
       ],
-      "personPage": "people/anna-margaretha-hagg.md",
       "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/anna-margaretha-hagg.md",
       "sex": "F"
     },
     "I146": {
@@ -715,15 +717,15 @@
       "spouseUnionIds": [
         "F73"
       ],
-      "deathDate": "1774-12-31",
-      "personPage": "people/hs-konrad-stump.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1730-10-30",
+      "deathDate": "1774-12-31",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "alsoKnownAs": [
         "Hans Conrad Stump",
         "Hans Konrad Stump"
       ],
-      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/hs-konrad-stump.md",
       "sex": "M"
     },
     "I147": {
@@ -733,15 +735,15 @@
       "spouseUnionIds": [
         "F73"
       ],
-      "deathDate": "1807-12-18",
-      "personPage": "people/anna-margaretha-jung.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1731-04-05",
+      "deathDate": "1807-12-18",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "alsoKnownAs": [
         "Anna Margreth Jung",
         "Margaretha Jung"
       ],
-      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/anna-margaretha-jung.md",
       "sex": "F"
     },
     "I148": {
@@ -752,11 +754,11 @@
         "F74",
         "F249"
       ],
-      "deathDate": "ABT 1735",
-      "personPage": "people/hans-conrad-stump.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1702",
+      "deathDate": "ABT 1735",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/hans-conrad-stump.md",
       "sex": "M"
     },
     "I149": {
@@ -766,8 +768,8 @@
       "spouseUnionIds": [
         "F74"
       ],
-      "personPage": "people/anna-barbel-kaegi.md",
       "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/anna-barbel-kaegi.md",
       "sex": "F"
     },
     "I15": {
@@ -777,11 +779,11 @@
       "spouseUnionIds": [
         "F5"
       ],
-      "deathDate": "1971-09-13",
-      "personPage": "people/ester-addobbati.md",
-      "deathPlace": "Florence, Italy",
       "birthDate": "1896-05-16",
+      "deathDate": "1971-09-13",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Florence, Italy",
+      "personPage": "people/ester-addobbati.md",
       "sex": "F"
     },
     "I150": {
@@ -791,8 +793,8 @@
       "spouseUnionIds": [
         "F75"
       ],
-      "personPage": "people/hans-jacob-jung.md",
       "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/hans-jacob-jung.md",
       "sex": "M"
     },
     "I151": {
@@ -802,11 +804,11 @@
       "spouseUnionIds": [
         "F76"
       ],
-      "deathDate": "1706-01-21",
-      "personPage": "people/hans-jacob-stump-1674.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1674-09-13",
+      "deathDate": "1706-01-21",
       "birthPlace": "Buchackern, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/hans-jacob-stump-1674.md",
       "sex": "M"
     },
     "I152": {
@@ -826,11 +828,11 @@
       "spouseUnionIds": [
         "F77"
       ],
-      "deathDate": "1679-02-27",
-      "personPage": "people/augustin-stumpf.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1639-04-28",
+      "deathDate": "1679-02-27",
       "birthPlace": "Buchackern, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/augustin-stumpf.md",
       "sex": "M"
     },
     "I154": {
@@ -870,11 +872,11 @@
       "spouseUnionIds": [
         "F79"
       ],
-      "deathDate": "1666-08-16",
-      "personPage": "people/aenderli-heinrich.md",
-      "deathPlace": "Heldswil, Thurgau, Switzerland",
       "birthDate": "1623",
+      "deathDate": "1666-08-16",
       "birthPlace": "Heldswil, Thurgau, Switzerland",
+      "deathPlace": "Heldswil, Thurgau, Switzerland",
+      "personPage": "people/aenderli-heinrich.md",
       "sex": "M"
     },
     "I158": {
@@ -894,11 +896,11 @@
       "spouseUnionIds": [
         "F80"
       ],
-      "deathDate": "1670-10-28",
-      "personPage": "people/andreas-heinrich.md",
-      "deathPlace": "Heldswil, Thurgau, Switzerland",
       "birthDate": "1594-01-23",
+      "deathDate": "1670-10-28",
       "birthPlace": "Heldswil, Thurgau, Switzerland",
+      "deathPlace": "Heldswil, Thurgau, Switzerland",
+      "personPage": "people/andreas-heinrich.md",
       "sex": "M"
     },
     "I16": {
@@ -908,23 +910,24 @@
       "spouseUnionIds": [
         "F6"
       ],
-      "deathDate": "1951-11-01",
+      "birthDate": "1880-03-07",
       "burialPlace": "Tehran Protestant Cemetery",
-      "nationality": "Swiss",
-      "role": "Dentist; early modern dentistry and training in Iran",
-      "personPage": "people/etienne-stump.md",
+      "deathDate": "1951-11-01",
+      "birthPlace": "Tallinn, Estonia",
       "deathPlace": "Tehran, Iran",
       "era": "Late Qajar–Pahlavi Iran",
-      "birthDate": "1880-03-07",
       "alsoKnownAs": [
         "Etienne Marc Theodore Stump",
         "Atkin Stump",
         "Ashtump",
         "Ashtamp / Eshtamp / Eshtump (Persian popular & literary)",
         "Dr. Schtomp (English trans. Ghanoonparvar, *Savushun*)",
-        "Ostump / Ostamp / Ostemp (Persian transliterations in memoirs)"
+        "Ostump / Ostamp / Ostemp (Persian transliterations in memoirs)",
+        "Eshtomp / اشتمپ / اشتومپ (Iran Press Archive and the 1297 cabinet minute)"
       ],
-      "birthPlace": "Tallinn, Estonia",
+      "personPage": "people/etienne-stump.md",
+      "role": "Dentist; early modern dentistry and training in Iran",
+      "nationality": "Swiss",
       "sex": "M"
     },
     "I160": {
@@ -944,9 +947,9 @@
       "spouseUnionIds": [
         "F81"
       ],
+      "birthDate": "1563",
       "deathDate": "1628-09-21",
       "personPage": "people/jacob-heinrich.md",
-      "birthDate": "1563",
       "sex": "M"
     },
     "I162": {
@@ -966,9 +969,9 @@
       "spouseUnionIds": [
         "F82"
       ],
-      "personPage": "people/caspar-stumpp.md",
       "birthDate": "1596-10-26",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/caspar-stumpp.md",
       "sex": "M"
     },
     "I164": {
@@ -978,9 +981,9 @@
       "spouseUnionIds": [
         "F82"
       ],
-      "personPage": "people/anna-schuemperli.md",
       "birthDate": "1608-02-28",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/anna-schuemperli.md",
       "sex": "F"
     },
     "I165": {
@@ -990,10 +993,10 @@
       "spouseUnionIds": [
         "F83"
       ],
-      "deathDate": "1629-10-07",
-      "personPage": "people/blaesi-stump.md",
       "birthDate": "ABT 1565",
+      "deathDate": "1629-10-07",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/blaesi-stump.md",
       "sex": "M"
     },
     "I166": {
@@ -1003,8 +1006,8 @@
       "spouseUnionIds": [
         "F83"
       ],
-      "personPage": "people/madalena-bruewschwyler.md",
       "birthDate": "1569",
+      "personPage": "people/madalena-bruewschwyler.md",
       "sex": "F"
     },
     "I167": {
@@ -1044,11 +1047,11 @@
       "spouseUnionIds": [
         "F7"
       ],
-      "deathDate": "1967-08-07",
-      "personPage": "people/samuel-lewis.md",
-      "deathPlace": "Maesyffynnon, Aberaman, Glamorganshire, Wales",
       "birthDate": "1887-06-23",
+      "deathDate": "1967-08-07",
       "birthPlace": "Aberdare, Merthyr Tydfil, Glamorganshire, Wales",
+      "deathPlace": "Maesyffynnon, Aberaman, Glamorganshire, Wales",
+      "personPage": "people/samuel-lewis.md",
       "sex": "M"
     },
     "I170": {
@@ -1088,14 +1091,14 @@
       "spouseUnionIds": [
         "F87"
       ],
-      "deathDate": "1925-05",
-      "personPage": "people/david-john-lewis-1857.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1857-08-11",
+      "deathDate": "1925-05",
+      "birthPlace": "Aberavon, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "alsoKnownAs": [
         "David J. Lewis (census)"
       ],
-      "birthPlace": "Aberavon, Glamorganshire, Wales",
+      "personPage": "people/david-john-lewis-1857.md",
       "sex": "M"
     },
     "I174": {
@@ -1105,11 +1108,11 @@
       "spouseUnionIds": [
         "F87"
       ],
-      "deathDate": "1920",
-      "personPage": "people/catherine-griffiths.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1862",
+      "deathDate": "1920",
       "birthPlace": "Aberdare, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/catherine-griffiths.md",
       "sex": "F"
     },
     "I175": {
@@ -1119,11 +1122,11 @@
       "spouseUnionIds": [
         "F88"
       ],
-      "deathDate": "1907",
-      "personPage": "people/david-cushen.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1853-07-28",
+      "deathDate": "1907",
       "birthPlace": "Dowlais, Merthyr Tydfil, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/david-cushen.md",
       "sex": "M"
     },
     "I176": {
@@ -1133,11 +1136,11 @@
       "spouseUnionIds": [
         "F88"
       ],
-      "deathDate": "ABT FEB 1925",
-      "personPage": "people/mary-morgan.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1854",
+      "deathDate": "ABT FEB 1925",
       "birthPlace": "Dowlais, Merthyr Tydfil, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/mary-morgan.md",
       "sex": "F"
     },
     "I177": {
@@ -1147,11 +1150,11 @@
       "spouseUnionIds": [
         "F89"
       ],
-      "deathDate": "1889-07",
-      "personPage": "people/thomas-cushen.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1821",
+      "deathDate": "1889-07",
       "birthPlace": "Cork, County Cork, Ireland",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/thomas-cushen.md",
       "sex": "M"
     },
     "I178": {
@@ -1161,11 +1164,11 @@
       "spouseUnionIds": [
         "F89"
       ],
-      "deathDate": "1875-07",
-      "personPage": "people/ann-mainwaring.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1826-06-10",
+      "deathDate": "1875-07",
       "birthPlace": "Swansea, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/ann-mainwaring.md",
       "sex": "F"
     },
     "I179": {
@@ -1175,11 +1178,11 @@
       "spouseUnionIds": [
         "F90"
       ],
-      "deathDate": "~1848",
-      "personPage": "people/evan-mainwaring.md",
-      "deathPlace": "Swansea, Glamorganshire, Wales",
       "birthDate": "~1781",
+      "deathDate": "~1848",
       "birthPlace": "Swansea, Glamorganshire, Wales",
+      "deathPlace": "Swansea, Glamorganshire, Wales",
+      "personPage": "people/evan-mainwaring.md",
       "sex": "M"
     },
     "I18": {
@@ -1189,10 +1192,10 @@
       "spouseUnionIds": [
         "F9"
       ],
-      "deathDate": "2024",
-      "personPage": "people/joseph-evans-i18.md",
       "birthDate": "1940-08-28",
+      "deathDate": "2024",
       "birthPlace": "Holborn, London, England",
+      "personPage": "people/joseph-evans-i18.md",
       "sex": "M"
     },
     "I180": {
@@ -1202,11 +1205,11 @@
       "spouseUnionIds": [
         "F90"
       ],
-      "deathDate": "1841",
-      "personPage": "people/margaret-mainwaring-i180.md",
-      "deathPlace": "Swansea, Glamorganshire, Wales",
       "birthDate": "ABT 1785",
+      "deathDate": "1841",
       "birthPlace": "Swansea, Glamorganshire, Wales",
+      "deathPlace": "Swansea, Glamorganshire, Wales",
+      "personPage": "people/margaret-mainwaring-i180.md",
       "sex": "F"
     },
     "I181": {
@@ -1226,11 +1229,11 @@
       "spouseUnionIds": [
         "F92"
       ],
-      "deathDate": "1803-09-15",
-      "personPage": "people/hans-conrad-haag.md",
-      "deathPlace": "Hüttwilen, Thurgau, Switzerland",
       "birthDate": "1742-06-24",
+      "deathDate": "1803-09-15",
       "birthPlace": "Hüttwilen, Thurgau, Switzerland",
+      "deathPlace": "Hüttwilen, Thurgau, Switzerland",
+      "personPage": "people/hans-conrad-haag.md",
       "sex": "M"
     },
     "I183": {
@@ -1240,9 +1243,9 @@
       "spouseUnionIds": [
         "F92"
       ],
-      "personPage": "people/margaretha-freyenmuth.md",
       "birthDate": "1743-09-15",
       "birthPlace": "Wigoltingen, Thurgau, Switzerland",
+      "personPage": "people/margaretha-freyenmuth.md",
       "sex": "F"
     },
     "I184": {
@@ -1252,9 +1255,9 @@
       "spouseUnionIds": [
         "F93"
       ],
-      "personPage": "people/james-newcomb-i184.md",
       "birthDate": "~1823",
       "birthPlace": "Essex, England",
+      "personPage": "people/james-newcomb-i184.md",
       "sex": "M"
     },
     "I185": {
@@ -1264,9 +1267,9 @@
       "spouseUnionIds": [
         "F93"
       ],
-      "personPage": "people/susannah-south-i185.md",
       "birthDate": "~1824",
       "birthPlace": "Essex, England",
+      "personPage": "people/susannah-south-i185.md",
       "sex": "F"
     },
     "I186": {
@@ -1276,9 +1279,9 @@
       "spouseUnionIds": [
         "F94"
       ],
-      "personPage": "people/william-newcomb-i186.md",
       "birthDate": "~1793",
       "birthPlace": "Essex, England",
+      "personPage": "people/william-newcomb-i186.md",
       "sex": "M"
     },
     "I187": {
@@ -1288,10 +1291,10 @@
       "spouseUnionIds": [
         "F94"
       ],
-      "deathDate": "Q2 1867",
-      "personPage": "people/elizabeth-newcomb-i187.md",
       "birthDate": "~1792",
+      "deathDate": "Q2 1867",
       "birthPlace": "Witham, Essex, England",
+      "personPage": "people/elizabeth-newcomb-i187.md",
       "sex": "F"
     },
     "I188": {
@@ -1301,9 +1304,9 @@
       "spouseUnionIds": [
         "F95"
       ],
-      "personPage": "people/james-coolbear-i188.md",
       "birthDate": "1770",
       "birthPlace": "Purleigh, Essex, England, United Kingdom",
+      "personPage": "people/james-coolbear-i188.md",
       "sex": "M"
     },
     "I189": {
@@ -1313,11 +1316,11 @@
       "spouseUnionIds": [
         "F95"
       ],
-      "deathDate": "1836-12-11",
-      "personPage": "people/hannah-harrington-i189.md",
-      "deathPlace": "Purleigh, Essex, England, United Kingdom",
       "birthDate": "1774",
+      "deathDate": "1836-12-11",
       "birthPlace": "Purleigh, Essex, England, United Kingdom",
+      "deathPlace": "Purleigh, Essex, England, United Kingdom",
+      "personPage": "people/hannah-harrington-i189.md",
       "sex": "F"
     },
     "I19": {
@@ -1327,13 +1330,13 @@
       "spouseUnionIds": [
         "F9"
       ],
-      "deathDate": "2025",
-      "personPage": "people/helia-cerpa-perez.md",
       "birthDate": "1943-06-04",
+      "deathDate": "2025",
+      "birthPlace": "Parral, Linares, Maule, Chile",
       "alsoKnownAs": [
         "Helia del Carmen Cerpa Pérez"
       ],
-      "birthPlace": "Parral, Linares, Maule, Chile",
+      "personPage": "people/helia-cerpa-perez.md",
       "sex": "F"
     },
     "I190": {
@@ -1343,9 +1346,9 @@
       "spouseUnionIds": [
         "F96"
       ],
+      "birthDate": "1675",
       "deathDate": "WFT Est 1686-1770",
       "personPage": "people/joseph-ayrey.md",
-      "birthDate": "1675",
       "sex": "M"
     },
     "I191": {
@@ -1355,10 +1358,10 @@
       "spouseUnionIds": [
         "F96"
       ],
-      "deathDate": "WFT Est 1686-1776",
-      "personPage": "people/ann-braithwaite.md",
       "birthDate": "1663-09-21",
+      "deathDate": "WFT Est 1686-1776",
       "birthPlace": "Swarthmoor, Lancashire, England",
+      "personPage": "people/ann-braithwaite.md",
       "sex": "F"
     },
     "I192": {
@@ -1368,10 +1371,10 @@
       "spouseUnionIds": [
         "F97"
       ],
-      "deathDate": "1683-11-16",
-      "personPage": "people/richard-ayray.md",
       "birthDate": "ABT 1634",
+      "deathDate": "1683-11-16",
       "birthPlace": "Shap, Westmorland, England",
+      "personPage": "people/richard-ayray.md",
       "sex": "M"
     },
     "I193": {
@@ -1381,9 +1384,9 @@
       "spouseUnionIds": [
         "F97"
       ],
-      "personPage": "people/mary-whitehead.md",
       "birthDate": "ABT 1637",
       "birthPlace": "Shap, Westmorland, England",
+      "personPage": "people/mary-whitehead.md",
       "sex": "F"
     },
     "I194": {
@@ -1391,11 +1394,11 @@
       "displayName": "Richard Braithwaite",
       "birthUnionId": "F99",
       "spouseUnionIds": [],
-      "deathDate": "1679-04-14",
-      "personPage": "people/richard-braithwaite.md",
-      "deathPlace": "Windermere, Westmorland",
       "birthDate": "1621-05-19",
+      "deathDate": "1679-04-14",
       "birthPlace": "Cartmel, Lancashire, England",
+      "deathPlace": "Windermere, Westmorland",
+      "personPage": "people/richard-braithwaite.md",
       "sex": "M"
     },
     "I195": {
@@ -1406,11 +1409,11 @@
         "F99",
         "F205"
       ],
-      "deathDate": "1673-05-04",
-      "personPage": "people/richard-braithwaite-2.md",
-      "deathPlace": "East Appleton, Catterick, Yorkshire, England",
       "birthDate": "1588",
+      "deathDate": "1673-05-04",
       "birthPlace": "Burneside, Westmorland, England",
+      "deathPlace": "East Appleton, Catterick, Yorkshire, England",
+      "personPage": "people/richard-braithwaite-2.md",
       "sex": "M"
     },
     "I196": {
@@ -1420,11 +1423,11 @@
       "spouseUnionIds": [
         "F99"
       ],
-      "deathDate": "1633-03-07",
-      "personPage": "people/lady-frances-lawson.md",
-      "deathPlace": "Catterick, Yorkshire, England",
       "birthDate": "ABT 1597",
+      "deathDate": "1633-03-07",
       "birthPlace": "Neesham, Durham, England",
+      "deathPlace": "Catterick, Yorkshire, England",
+      "personPage": "people/lady-frances-lawson.md",
       "sex": "F"
     },
     "I197": {
@@ -1434,11 +1437,11 @@
       "spouseUnionIds": [
         "F100"
       ],
-      "deathDate": "1610",
-      "personPage": "people/thomas-braithwait-of-worcop.md",
-      "deathPlace": "Burneside, Westmorland, England",
       "birthDate": "ABT 1537",
+      "deathDate": "1610",
       "birthPlace": "Burneside, Westmorland, England",
+      "deathPlace": "Burneside, Westmorland, England",
+      "personPage": "people/thomas-braithwait-of-worcop.md",
       "sex": "M"
     },
     "I198": {
@@ -1448,10 +1451,10 @@
       "spouseUnionIds": [
         "F100"
       ],
-      "personPage": "people/dorothy-bindlose.md",
-      "deathPlace": "Burneshead, Westmorland, England",
       "birthDate": "ABT 1544",
       "birthPlace": "Haulston, Westmorland, England",
+      "deathPlace": "Burneshead, Westmorland, England",
+      "personPage": "people/dorothy-bindlose.md",
       "sex": "F"
     },
     "I199": {
@@ -1461,9 +1464,9 @@
       "spouseUnionIds": [
         "F101"
       ],
-      "personPage": "people/robert-braithwait.md",
       "birthDate": "ABT 1511",
       "birthPlace": "Ambleside, Westmorland, England",
+      "personPage": "people/robert-braithwait.md",
       "sex": "M"
     },
     "I2": {
@@ -1473,11 +1476,11 @@
       "spouseUnionIds": [
         "F1"
       ],
-      "deathDate": "2024-04-21",
-      "personPage": "people/ivor-anthony-samuel-lewis.md",
-      "deathPlace": "Bolsena, Italy",
       "birthDate": "1951-12-04",
+      "deathDate": "2024-04-21",
       "birthPlace": "Florence, Italy",
+      "deathPlace": "Bolsena, Italy",
+      "personPage": "people/ivor-anthony-samuel-lewis.md",
       "sex": "M"
     },
     "I20": {
@@ -1487,12 +1490,12 @@
       "spouseUnionIds": [
         "F10"
       ],
-      "deathDate": "1919-04-08",
-      "role": "Imperial Royal senior postal officer",
-      "personPage": "people/pietro-pio-addobbati.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1852-05-05",
+      "deathDate": "1919-04-08",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/pietro-pio-addobbati.md",
+      "role": "Imperial Royal senior postal officer",
       "sex": "M"
     },
     "I200": {
@@ -1502,9 +1505,9 @@
       "spouseUnionIds": [
         "F101"
       ],
-      "personPage": "people/alice-williamson.md",
       "birthDate": "ABT 1514",
       "birthPlace": "Millbeck, Cumberland, England",
+      "personPage": "people/alice-williamson.md",
       "sex": "F"
     },
     "I201": {
@@ -1514,11 +1517,11 @@
       "spouseUnionIds": [
         "F102"
       ],
-      "deathDate": "1589",
-      "personPage": "people/robert-bindlosse.md",
-      "deathPlace": "Carnforth, Lancaster, Lancashire, England, United Kingdom",
       "birthDate": "1511",
+      "deathDate": "1589",
       "birthPlace": "Borwick, Lancaster, Lancashire, England, United Kingdom",
+      "deathPlace": "Carnforth, Lancaster, Lancashire, England, United Kingdom",
+      "personPage": "people/robert-bindlosse.md",
       "sex": "M"
     },
     "I202": {
@@ -1528,9 +1531,9 @@
       "spouseUnionIds": [
         "F103"
       ],
-      "personPage": "people/david-fensom-i202.md",
       "birthDate": "ABT 1836",
       "birthPlace": "Luton, Hertfordshire, England",
+      "personPage": "people/david-fensom-i202.md",
       "sex": "M"
     },
     "I203": {
@@ -1540,11 +1543,11 @@
       "spouseUnionIds": [
         "F103"
       ],
-      "deathDate": "1921",
-      "personPage": "people/georgiana-grindlay-i203.md",
-      "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
       "birthDate": "1835-06-14",
+      "deathDate": "1921",
       "birthPlace": "Middlesex, England, United Kingdom",
+      "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
+      "personPage": "people/georgiana-grindlay-i203.md",
       "sex": "F"
     },
     "I204": {
@@ -1563,9 +1566,9 @@
       "spouseUnionIds": [
         "F107"
       ],
-      "personPage": "people/georgina-fensom-i205.md",
       "birthDate": "ABT 1862",
       "birthPlace": "Barnsbury, Islington, London, England",
+      "personPage": "people/georgina-fensom-i205.md",
       "sex": "F"
     },
     "I206": {
@@ -1575,10 +1578,10 @@
       "spouseUnionIds": [
         "F106"
       ],
-      "deathDate": "JUN 1929",
-      "deathPlace": "Islington, London, England, United Kingdom",
       "birthDate": "OCT 1864",
+      "deathDate": "JUN 1929",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "deathPlace": "Islington, London, England, United Kingdom",
       "sex": "M"
     },
     "I207": {
@@ -1588,10 +1591,10 @@
       "spouseUnionIds": [
         "F108"
       ],
-      "deathDate": "1906",
-      "deathPlace": "England, United Kingdom",
       "birthDate": "ABT 1875",
+      "deathDate": "1906",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "deathPlace": "England, United Kingdom",
       "sex": "F"
     },
     "I208": {
@@ -1623,10 +1626,10 @@
       "spouseUnionIds": [
         "F10"
       ],
-      "deathDate": "1937",
-      "personPage": "people/ottilia-anna-vincenza-boara.md",
       "birthDate": "1865-04-14",
+      "deathDate": "1937",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/ottilia-anna-vincenza-boara.md",
       "sex": "F"
     },
     "I210": {
@@ -1658,8 +1661,8 @@
       ],
       "birthDate": "1851",
       "birthPlace": "Shepton Mallet, Somerset, England",
-      "sex": "M",
-      "personPage": "people/joseph-barnes-i212.md"
+      "personPage": "people/joseph-barnes-i212.md",
+      "sex": "M"
     },
     "I213": {
       "id": "I213",
@@ -1736,14 +1739,14 @@
         "F11",
         "F204"
       ],
-      "deathDate": "1896-04-03",
-      "personPage": "people/simeone-vincenzo-boara.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1820-07-23",
+      "deathDate": "1896-04-03",
+      "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
       "alsoKnownAs": [
         "Šimun Boara"
       ],
-      "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/simeone-vincenzo-boara.md",
       "sex": "M"
     },
     "I220": {
@@ -1753,10 +1756,10 @@
       "spouseUnionIds": [
         "F109"
       ],
-      "deathDate": "1964-03-05",
-      "deathPlace": "Oxfordshire, England, United Kingdom",
       "birthDate": "ABT 1876",
+      "deathDate": "1964-03-05",
       "birthPlace": "England, United Kingdom",
+      "deathPlace": "Oxfordshire, England, United Kingdom",
       "sex": "M"
     },
     "I221": {
@@ -1836,9 +1839,9 @@
       "spouseUnionIds": [
         "F113"
       ],
-      "personPage": "people/thomas-martin-i229.md",
       "birthDate": "1858",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "personPage": "people/thomas-martin-i229.md",
       "sex": "M"
     },
     "I23": {
@@ -1848,11 +1851,11 @@
       "spouseUnionIds": [
         "F12"
       ],
-      "deathDate": "1888-12-29",
-      "personPage": "people/pietro-paolo-addobbati.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1815-04-27",
+      "deathDate": "1888-12-29",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/pietro-paolo-addobbati.md",
       "sex": "M"
     },
     "I230": {
@@ -1862,9 +1865,9 @@
       "spouseUnionIds": [
         "F113"
       ],
-      "personPage": "people/elizabeth-moran-i230.md",
       "birthDate": "1871",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "personPage": "people/elizabeth-moran-i230.md",
       "sex": "F"
     },
     "I231": {
@@ -1874,8 +1877,8 @@
       "spouseUnionIds": [
         "F114"
       ],
-      "personPage": "people/william-martin-i231.md",
       "birthPlace": "London, England",
+      "personPage": "people/william-martin-i231.md",
       "sex": "M"
     },
     "I232": {
@@ -1885,8 +1888,8 @@
       "spouseUnionIds": [
         "F115"
       ],
-      "personPage": "people/william-moran-i232.md",
       "birthPlace": "London, England",
+      "personPage": "people/william-moran-i232.md",
       "sex": "M"
     },
     "I233": {
@@ -1894,9 +1897,9 @@
       "displayName": "Elizabeth MORAN",
       "birthUnionId": "F116",
       "spouseUnionIds": [],
-      "personPage": "people/elizabeth-moran-i233.md",
       "birthDate": "1871",
       "birthPlace": "Holloway, Middlesex, England",
+      "personPage": "people/elizabeth-moran-i233.md",
       "sex": "F"
     },
     "I234": {
@@ -1906,9 +1909,9 @@
       "spouseUnionIds": [
         "F116"
       ],
-      "personPage": "people/hannah-walton-i234.md",
       "birthDate": "1846",
       "birthPlace": "Eynesbury, Huntingdonshire, England, United Kingdom",
+      "personPage": "people/hannah-walton-i234.md",
       "sex": "F"
     },
     "I235": {
@@ -1918,9 +1921,9 @@
       "spouseUnionIds": [
         "F116"
       ],
-      "personPage": "people/william-moran-i235.md",
       "birthDate": "1848",
       "birthPlace": "St Neots, Huntingdonshire, England, United Kingdom",
+      "personPage": "people/william-moran-i235.md",
       "sex": "M"
     },
     "I236": {
@@ -1936,9 +1939,9 @@
       "displayName": "James MORAN",
       "birthUnionId": "F116",
       "spouseUnionIds": [],
-      "personPage": "people/james-moran-i237.md",
       "birthDate": "1877",
       "birthPlace": "St Neots, Huntingdonshire, England, United Kingdom",
+      "personPage": "people/james-moran-i237.md",
       "sex": "M"
     },
     "I238": {
@@ -1946,9 +1949,9 @@
       "displayName": "Emma MORAN",
       "birthUnionId": "F116",
       "spouseUnionIds": [],
-      "personPage": "people/emma-moran-i238.md",
       "birthDate": "1881",
       "birthPlace": "Holloway, Middlesex, England",
+      "personPage": "people/emma-moran-i238.md",
       "sex": "F"
     },
     "I239": {
@@ -1966,11 +1969,11 @@
       "spouseUnionIds": [
         "F12"
       ],
-      "deathDate": "1908-03-10",
-      "personPage": "people/geralda-rovero-brizzi.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1825-07-12",
+      "deathDate": "1908-03-10",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/geralda-rovero-brizzi.md",
       "sex": "F"
     },
     "I240": {
@@ -1986,9 +1989,9 @@
       "displayName": "William WALTON",
       "birthUnionId": "F116",
       "spouseUnionIds": [],
-      "personPage": "people/william-walton-i241.md",
       "birthDate": "1868",
       "birthPlace": "St Neots, Huntingdonshire, England, United Kingdom",
+      "personPage": "people/william-walton-i241.md",
       "sex": "M"
     },
     "I242": {
@@ -2072,10 +2075,10 @@
       "spouseUnionIds": [
         "F13"
       ],
-      "deathDate": "1899",
-      "personPage": "people/antonio-zerauschek-senior.md",
       "birthDate": "1850-03-15",
+      "deathDate": "1899",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/antonio-zerauschek-senior.md",
       "sex": "M"
     },
     "I250": {
@@ -2127,10 +2130,10 @@
       "spouseUnionIds": [
         "F126"
       ],
-      "deathDate": "1922",
-      "deathPlace": "Eynesbury, Huntingdonshire, England, United Kingdom",
       "birthDate": "1840",
+      "deathDate": "1922",
       "birthPlace": "Eynesbury, Huntingdonshire, England, United Kingdom",
+      "deathPlace": "Eynesbury, Huntingdonshire, England, United Kingdom",
       "sex": "F"
     },
     "I255": {
@@ -2189,10 +2192,10 @@
       "spouseUnionIds": [
         "F13"
       ],
-      "deathDate": "1923",
-      "personPage": "people/anna-herenda.md",
       "birthDate": "1859-02-14",
+      "deathDate": "1923",
       "birthPlace": "Pago, Zara, Dalmatia, Austria",
+      "personPage": "people/anna-herenda.md",
       "sex": "F"
     },
     "I260": {
@@ -2231,10 +2234,10 @@
       "spouseUnionIds": [
         "F120"
       ],
-      "deathDate": "1844",
-      "deathPlace": "Eaton Socon, Bedfordshire, England, United Kingdom",
       "birthDate": "1747",
+      "deathDate": "1844",
       "birthPlace": "Stevington, Bedfordshire, England",
+      "deathPlace": "Eaton Socon, Bedfordshire, England, United Kingdom",
       "sex": "M"
     },
     "I264": {
@@ -2307,13 +2310,13 @@
       "spouseUnionIds": [
         "F11"
       ],
-      "deathDate": "1902-12-11",
-      "personPage": "people/vittoria-elisa-carobbi.md",
       "birthDate": "1828-10-10",
+      "deathDate": "1902-12-11",
+      "birthPlace": "Zara, Dalmatia",
       "alsoKnownAs": [
         "Elisa"
       ],
-      "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/vittoria-elisa-carobbi.md",
       "sex": "F"
     },
     "I270": {
@@ -2332,9 +2335,9 @@
       "spouseUnionIds": [
         "F132"
       ],
+      "birthDate": "1764",
       "deathDate": "JUL 1844",
       "deathPlace": "Eaton Ford, Bedfordshire, England",
-      "birthDate": "1764",
       "sex": "M"
     },
     "I272": {
@@ -2425,15 +2428,15 @@
       "spouseUnionIds": [
         "F7"
       ],
-      "deathDate": "1972-11",
-      "personPage": "people/elizabeth-lilian-cushen.md",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1886-08-21",
+      "deathDate": "1972-11",
+      "birthPlace": "Dowlais, Merthyr Tydfil, Glamorganshire, Wales",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "alsoKnownAs": [
         "Lily Cushen",
         "Lily Lynch"
       ],
-      "birthPlace": "Dowlais, Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/elizabeth-lilian-cushen.md",
       "sex": "F"
     },
     "I280": {
@@ -2506,9 +2509,9 @@
       "spouseUnionIds": [
         "F135"
       ],
-      "personPage": "people/edward-ridsdale.md",
       "birthDate": "1735",
       "birthPlace": "Yorkshire, England",
+      "personPage": "people/edward-ridsdale.md",
       "sex": "M"
     },
     "I288": {
@@ -2518,8 +2521,8 @@
       "spouseUnionIds": [
         "F135"
       ],
-      "personPage": "people/elizabeth-romley.md",
       "birthPlace": "England",
+      "personPage": "people/elizabeth-romley.md",
       "sex": "F"
     },
     "I289": {
@@ -2529,9 +2532,9 @@
       "spouseUnionIds": [
         "F136"
       ],
-      "personPage": "people/william-evans-i289.md",
       "birthDate": "Q1 1857",
       "birthPlace": "Islington, London, England",
+      "personPage": "people/william-evans-i289.md",
       "sex": "M"
     },
     "I29": {
@@ -2541,11 +2544,11 @@
       "spouseUnionIds": [
         "F14"
       ],
-      "deathDate": "1839-01-28",
-      "personPage": "people/vincenzo-giovanni-domenico-valentino-addobbati.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1781-03-24",
+      "deathDate": "1839-01-28",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/vincenzo-giovanni-domenico-valentino-addobbati.md",
       "sex": "M"
     },
     "I291": {
@@ -2555,11 +2558,11 @@
       "spouseUnionIds": [
         "F50"
       ],
-      "deathDate": "ABT FEB 1972",
-      "personPage": "people/annie-fensom-i291.md",
-      "deathPlace": "Islington, London, England, United Kingdom",
       "birthDate": "1893-01-29",
+      "deathDate": "ABT FEB 1972",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "deathPlace": "Islington, London, England, United Kingdom",
+      "personPage": "people/annie-fensom-i291.md",
       "sex": "F"
     },
     "I292": {
@@ -2569,11 +2572,11 @@
       "spouseUnionIds": [
         "F137"
       ],
-      "deathDate": "JUN 1929",
-      "personPage": "people/david-william-fensom-i292.md",
-      "deathPlace": "Islington, London, England, United Kingdom",
       "birthDate": "OCT 1864",
+      "deathDate": "JUN 1929",
       "birthPlace": "Islington, London, England, United Kingdom",
+      "deathPlace": "Islington, London, England, United Kingdom",
+      "personPage": "people/david-william-fensom-i292.md",
       "sex": "M"
     },
     "I293": {
@@ -2583,9 +2586,9 @@
       "spouseUnionIds": [
         "F137"
       ],
-      "personPage": "people/minnie-pope-i293.md",
       "birthDate": "1865",
       "birthPlace": "Cranbrook, Kent, England",
+      "personPage": "people/minnie-pope-i293.md",
       "sex": "F"
     },
     "I581": {
@@ -2685,9 +2688,9 @@
       "spouseUnionIds": [
         "F138"
       ],
-      "personPage": "people/david-fensom-i202.md",
       "birthDate": "ABT 1836",
       "birthPlace": "Luton, Hertfordshire, England",
+      "personPage": "people/david-fensom-i202.md",
       "sex": "M"
     },
     "I295": {
@@ -2697,11 +2700,11 @@
       "spouseUnionIds": [
         "F138"
       ],
-      "deathDate": "1921",
-      "personPage": "people/georgiana-grindlay-i203.md",
-      "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
       "birthDate": "1835-06-14",
+      "deathDate": "1921",
       "birthPlace": "Middlesex, England, United Kingdom",
+      "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
+      "personPage": "people/georgiana-grindlay-i203.md",
       "sex": "F"
     },
     "I296": {
@@ -2711,11 +2714,11 @@
       "spouseUnionIds": [
         "F139"
       ],
-      "deathDate": "1887-05-25",
-      "personPage": "people/george-pope-i296.md",
-      "deathPlace": "Middlesex, England, United Kingdom",
       "birthDate": "~1825",
+      "deathDate": "1887-05-25",
       "birthPlace": "Cranbrook, Kent, England",
+      "deathPlace": "Middlesex, England, United Kingdom",
+      "personPage": "people/george-pope-i296.md",
       "sex": "M"
     },
     "I591": {
@@ -2725,9 +2728,9 @@
       "spouseUnionIds": [
         "F211"
       ],
-      "personPage": "people/william-pope-i591.md",
       "birthDate": "~1801",
       "birthPlace": "Kent, England",
+      "personPage": "people/william-pope-i591.md",
       "sex": "M"
     },
     "I592": {
@@ -2737,9 +2740,9 @@
       "spouseUnionIds": [
         "F211"
       ],
-      "personPage": "people/sarah-pope-i592.md",
       "birthDate": "~1806",
       "birthPlace": "Kent, England",
+      "personPage": "people/sarah-pope-i592.md",
       "sex": "F"
     },
     "I593": {
@@ -2776,9 +2779,9 @@
       "spouseUnionIds": [
         "F212"
       ],
-      "personPage": "people/peter-martin-i596.md",
       "birthDate": "ABT 1840",
       "birthPlace": "Bexley, Kent, England",
+      "personPage": "people/peter-martin-i596.md",
       "sex": "M"
     },
     "I597": {
@@ -2788,9 +2791,9 @@
       "spouseUnionIds": [
         "F212"
       ],
-      "personPage": "people/clara-webb-i597.md",
       "birthDate": "ABT 1851",
       "birthPlace": "St Paul's Cray, Kent, England",
+      "personPage": "people/clara-webb-i597.md",
       "sex": "F"
     },
     "I297": {
@@ -2800,9 +2803,9 @@
       "spouseUnionIds": [
         "F139"
       ],
-      "personPage": "people/sarah-ann-quaife-i297.md",
       "birthDate": "~1828",
       "birthPlace": "Cranbrook, Kent, England",
+      "personPage": "people/sarah-ann-quaife-i297.md",
       "sex": "F"
     },
     "I298": {
@@ -2812,12 +2815,12 @@
       "spouseUnionIds": [
         "F140"
       ],
-      "deathDate": "1872-01-22",
-      "role": "Domschloßvogt",
-      "personPage": "people/hermann-eberhard-erbe.md",
-      "deathPlace": "Rīga, Vidzeme, Latvia",
       "birthDate": "1814-09-03",
+      "deathDate": "1872-01-22",
       "birthPlace": "Rakvere Linn, Estonia",
+      "deathPlace": "Rīga, Vidzeme, Latvia",
+      "personPage": "people/hermann-eberhard-erbe.md",
+      "role": "Domschloßvogt",
       "sex": "M"
     },
     "I299": {
@@ -2827,11 +2830,11 @@
       "spouseUnionIds": [
         "F140"
       ],
-      "deathDate": "1872-07-14",
-      "personPage": "people/emilie-ida-eylandt.md",
-      "deathPlace": "Tallinn, Estonia",
       "birthDate": "1812-03-20",
+      "deathDate": "1872-07-14",
       "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Tallinn, Estonia",
+      "personPage": "people/emilie-ida-eylandt.md",
       "sex": "F"
     },
     "I3": {
@@ -2841,9 +2844,9 @@
       "spouseUnionIds": [
         "F1"
       ],
-      "personPage": "people/catherine-stump.md",
       "birthDate": "1949-12-13",
       "birthPlace": "Richmond, Surrey",
+      "personPage": "people/catherine-stump.md",
       "sex": "F"
     },
     "I30": {
@@ -2853,11 +2856,11 @@
       "spouseUnionIds": [
         "F15"
       ],
-      "deathDate": "1811",
-      "personPage": "people/luigi-anzolo-alloisio-addobbati.md",
-      "deathPlace": "before 1811",
       "birthDate": "1744-10-01",
+      "deathDate": "1811",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1811",
+      "personPage": "people/luigi-anzolo-alloisio-addobbati.md",
       "sex": "M"
     },
     "I300": {
@@ -2867,15 +2870,15 @@
       "spouseUnionIds": [
         "F141"
       ],
-      "deathDate": "1841-10-28",
-      "role": "Shulinspektor in Parnu; Tit. Rath.",
-      "personPage": "people/johann-georg-sigismund-erbe.md",
-      "deathPlace": "Pernau, Kreis Pernau, Livland, Russiches",
       "birthDate": "1771-05-26",
+      "deathDate": "1841-10-28",
+      "birthPlace": "Gotha, Thuringen, Germany",
+      "deathPlace": "Pernau, Kreis Pernau, Livland, Russiches",
       "alsoKnownAs": [
         "Georg Sigismund Erbe"
       ],
-      "birthPlace": "Gotha, Thuringen, Germany",
+      "personPage": "people/johann-georg-sigismund-erbe.md",
+      "role": "Shulinspektor in Parnu; Tit. Rath.",
       "sex": "M"
     },
     "I301": {
@@ -2885,14 +2888,14 @@
       "spouseUnionIds": [
         "F141"
       ],
-      "deathDate": "1850-08-29",
-      "personPage": "people/caroline-sophie-heimberger.md",
-      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "birthDate": "1781-06-14",
+      "deathDate": "1850-08-29",
+      "birthPlace": "Gotha, Thüringen, Germany",
+      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "alsoKnownAs": [
         "Dorothea"
       ],
-      "birthPlace": "Gotha, Thüringen, Germany",
+      "personPage": "people/caroline-sophie-heimberger.md",
       "sex": "F"
     },
     "I302": {
@@ -2902,16 +2905,16 @@
       "spouseUnionIds": [
         "F142"
       ],
-      "deathDate": "1831-08-07",
-      "role": "Schneidermeister",
-      "personPage": "people/johan-jacob-eylandt.md",
-      "deathPlace": "Reval",
       "birthDate": "1774-02-11",
+      "deathDate": "1831-08-07",
+      "birthPlace": "Leal",
+      "deathPlace": "Reval",
       "alsoKnownAs": [
         "Johann Jakob Eylandt",
         "Jacob Eyland"
       ],
-      "birthPlace": "Leal",
+      "personPage": "people/johan-jacob-eylandt.md",
+      "role": "Schneidermeister",
       "sex": "M"
     },
     "I303": {
@@ -2921,11 +2924,11 @@
       "spouseUnionIds": [
         "F142"
       ],
-      "deathDate": "1823-02-23",
-      "personPage": "people/maria-elisabeth-busse.md",
-      "deathPlace": "Reval",
       "birthDate": "1779-03",
+      "deathDate": "1823-02-23",
       "birthPlace": "Viljandi",
+      "deathPlace": "Reval",
+      "personPage": "people/maria-elisabeth-busse.md",
       "sex": "F"
     },
     "I304": {
@@ -2935,11 +2938,11 @@
       "spouseUnionIds": [
         "F143"
       ],
-      "deathDate": "1826-03-31",
-      "personPage": "people/carl-gustav-eylandt.md",
-      "deathPlace": "Viljandi",
       "birthDate": "1743-09-25",
+      "deathDate": "1826-03-31",
       "birthPlace": "Haggers",
+      "deathPlace": "Viljandi",
+      "personPage": "people/carl-gustav-eylandt.md",
       "sex": "M"
     },
     "I305": {
@@ -2949,11 +2952,11 @@
       "spouseUnionIds": [
         "F143"
       ],
-      "deathDate": "1819",
-      "personPage": "people/margarete-elisabeth-wiedau.md",
-      "deathPlace": "Kirrefer, Livland, Estonia",
       "birthDate": "1744",
+      "deathDate": "1819",
       "birthPlace": "Haggers",
+      "deathPlace": "Kirrefer, Livland, Estonia",
+      "personPage": "people/margarete-elisabeth-wiedau.md",
       "sex": "F"
     },
     "I306": {
@@ -2964,11 +2967,11 @@
         "F144",
         "F201"
       ],
-      "deathDate": "1803-03",
-      "personPage": "people/ernst-gottlieb-busse.md",
-      "deathPlace": "Viljandi",
       "birthDate": "1748-05-08",
+      "deathDate": "1803-03",
       "birthPlace": "Tallinn",
+      "deathPlace": "Viljandi",
+      "personPage": "people/ernst-gottlieb-busse.md",
       "sex": "M"
     },
     "I307": {
@@ -2978,11 +2981,11 @@
       "spouseUnionIds": [
         "F144"
       ],
-      "deathDate": "1790",
-      "personPage": "people/anna-christina-schittmar.md",
-      "deathPlace": "Viljandi County, Estonia",
       "birthDate": "1757",
+      "deathDate": "1790",
       "birthPlace": "Estonia",
+      "deathPlace": "Viljandi County, Estonia",
+      "personPage": "people/anna-christina-schittmar.md",
       "sex": "F"
     },
     "I308": {
@@ -2992,14 +2995,14 @@
       "spouseUnionIds": [
         "F145"
       ],
-      "deathDate": "1757-03-19",
-      "personPage": "people/georg-busse.md",
-      "deathPlace": "Tallinn",
       "birthDate": "1727-10-23",
+      "deathDate": "1757-03-19",
+      "birthPlace": "Tallinn",
+      "deathPlace": "Tallinn",
       "alsoKnownAs": [
         "Jürgen Busse (Geni)"
       ],
-      "birthPlace": "Tallinn",
+      "personPage": "people/georg-busse.md",
       "sex": "M"
     },
     "I309": {
@@ -3009,11 +3012,11 @@
       "spouseUnionIds": [
         "F145"
       ],
-      "personPage": "people/margaretha-elisabeth-bischanz.md",
+      "birthPlace": "Estonia",
       "alsoKnownAs": [
         "Bischantz (Geni)"
       ],
-      "birthPlace": "Estonia",
+      "personPage": "people/margaretha-elisabeth-bischanz.md",
       "sex": "F"
     },
     "I31": {
@@ -3024,9 +3027,9 @@
         "F16",
         "F208"
       ],
-      "personPage": "people/d-daniele-addobbati.md",
       "birthDate": "1702",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/d-daniele-addobbati.md",
       "sex": "M"
     },
     "I310": {
@@ -3046,9 +3049,9 @@
       "spouseUnionIds": [
         "F147"
       ],
-      "personPage": "people/anna-christina.md",
       "birthDate": "1730",
       "birthPlace": "Tallinn, Estonia",
+      "personPage": "people/anna-christina.md",
       "sex": "F"
     },
     "I312": {
@@ -3058,11 +3061,11 @@
       "spouseUnionIds": [
         "F148"
       ],
-      "deathDate": "1766-11-20",
-      "personPage": "people/caspar-martin-i-eylandt.md",
-      "deathPlace": "Kirrefer",
       "birthDate": "1713",
+      "deathDate": "1766-11-20",
       "birthPlace": "Riga",
+      "deathPlace": "Kirrefer",
+      "personPage": "people/caspar-martin-i-eylandt.md",
       "sex": "M"
     },
     "I313": {
@@ -3072,9 +3075,9 @@
       "spouseUnionIds": [
         "F148"
       ],
-      "personPage": "people/hedwig-helene-busch.md",
       "birthDate": "1705",
       "birthPlace": "Haiba'scher Krug, Haggers, Livland, Estonia",
+      "personPage": "people/hedwig-helene-busch.md",
       "sex": "F"
     },
     "I314": {
@@ -3084,9 +3087,9 @@
       "spouseUnionIds": [
         "F149"
       ],
-      "personPage": "people/sigmund-johann-bartholomaus-erbe.md",
       "birthDate": "1746-11-07",
       "birthPlace": "Ohrdruf, Gotha, Germany",
+      "personPage": "people/sigmund-johann-bartholomaus-erbe.md",
       "sex": "M"
     },
     "I315": {
@@ -3096,10 +3099,10 @@
       "spouseUnionIds": [
         "F149"
       ],
-      "deathDate": "1803-08-28",
-      "personPage": "people/johanna-magdalena-schultz.md",
       "birthDate": "1749-10-23",
+      "deathDate": "1803-08-28",
       "birthPlace": "Ohrdruf, Germany",
+      "personPage": "people/johanna-magdalena-schultz.md",
       "sex": "F"
     },
     "I316": {
@@ -3109,9 +3112,9 @@
       "spouseUnionIds": [
         "F150"
       ],
-      "personPage": "people/georg-christian-erbe.md",
       "birthDate": "1714-10-28",
       "birthPlace": "Ohrdruf, Germany",
+      "personPage": "people/georg-christian-erbe.md",
       "sex": "M"
     },
     "I317": {
@@ -3121,8 +3124,8 @@
       "spouseUnionIds": [
         "F150"
       ],
-      "personPage": "people/catharia-dorothea-korber.md",
       "birthPlace": "Germany",
+      "personPage": "people/catharia-dorothea-korber.md",
       "sex": "F"
     },
     "I318": {
@@ -3132,8 +3135,8 @@
       "spouseUnionIds": [
         "F151"
       ],
-      "personPage": "people/johann-andreas-schultz.md",
       "birthPlace": "Ohrdruf, Germany",
+      "personPage": "people/johann-andreas-schultz.md",
       "sex": "M"
     },
     "I319": {
@@ -3143,8 +3146,8 @@
       "spouseUnionIds": [
         "F151"
       ],
-      "personPage": "people/anna-magdalena.md",
       "birthPlace": "Ohrdruf, Germany",
+      "personPage": "people/anna-magdalena.md",
       "sex": "F"
     },
     "I32": {
@@ -3154,8 +3157,8 @@
       "spouseUnionIds": [
         "F17"
       ],
-      "personPage": "people/d-ioanes-addobbati.md",
       "birthDate": "1676",
+      "personPage": "people/d-ioanes-addobbati.md",
       "sex": "M"
     },
     "I320": {
@@ -3165,9 +3168,9 @@
       "spouseUnionIds": [
         "F152"
       ],
-      "personPage": "people/hanns-erbe.md",
       "birthDate": "1680",
       "birthPlace": "Schweinau",
+      "personPage": "people/hanns-erbe.md",
       "sex": "M"
     },
     "I321": {
@@ -3177,8 +3180,8 @@
       "spouseUnionIds": [
         "F152"
       ],
-      "personPage": "people/catharina-elisabeth-nabgten.md",
       "birthDate": "1684",
+      "personPage": "people/catharina-elisabeth-nabgten.md",
       "sex": "F"
     },
     "I322": {
@@ -3198,11 +3201,11 @@
       "spouseUnionIds": [
         "F154"
       ],
-      "deathDate": "AFT 1537",
-      "personPage": "people/richard-braithwait.md",
-      "deathPlace": "Ambleside, Westmorland, England, United Kingdom",
       "birthDate": "ABT 1485",
+      "deathDate": "AFT 1537",
       "birthPlace": "Ambleside, Westmorland, England, United Kingdom",
+      "deathPlace": "Ambleside, Westmorland, England, United Kingdom",
+      "personPage": "people/richard-braithwait.md",
       "sex": "M"
     },
     "I324": {
@@ -3212,9 +3215,9 @@
       "spouseUnionIds": [
         "F154"
       ],
-      "personPage": "people/anne-sandys.md",
       "birthDate": "ABT 1488",
       "birthPlace": "Esthwaite, Lancashire, England",
+      "personPage": "people/anne-sandys.md",
       "sex": "F"
     },
     "I325": {
@@ -3224,11 +3227,11 @@
       "spouseUnionIds": [
         "F155"
       ],
-      "deathDate": "AFT 1494",
-      "personPage": "people/thomas-braythwayte.md",
-      "deathPlace": "Brathay, Lancashire, England",
       "birthDate": "ABT 1459",
+      "deathDate": "AFT 1494",
       "birthPlace": "Brathay, Lancashire, England",
+      "deathPlace": "Brathay, Lancashire, England",
+      "personPage": "people/thomas-braythwayte.md",
       "sex": "M"
     },
     "I326": {
@@ -3238,22 +3241,23 @@
       "spouseUnionIds": [
         "F156"
       ],
+      "birthDate": "1790",
       "deathDate": "1864/1865 or 1867, Tabriz",
-      "role": "Sartip",
-      "personPage": "people/daoud-khan-saginian.md",
+      "birthPlace": "Tbilisi, Georgia",
       "deathPlace": "Tabriz, Iran (buried Surb Astvatsatsin)",
       "era": "Qajar",
-      "birthDate": "1790",
       "alsoKnownAs": [
         "Mayor Khan",
         "David Saginian",
         "David Saginean",
+        "Դաւիթ Սագինեանց (Shermazanean 1890)",
         "David Saginskilli",
         "Seguinoff (Anna's 1880 romanisation)",
         "Sākinyān / ساکینیان (Persian)",
         "Davit Khan Saginian"
       ],
-      "birthPlace": "Tbilisi, Georgia",
+      "personPage": "people/daoud-khan-saginian.md",
+      "role": "Sartip",
       "sex": "M"
     },
     "I327": {
@@ -3263,11 +3267,11 @@
       "spouseUnionIds": [
         "F157"
       ],
-      "deathDate": "1866-06-26",
-      "personPage": "people/matthew-esmond-white.md",
-      "deathPlace": "Carlow, Carlow, County Carlow, Ireland",
       "birthDate": "1802",
+      "deathDate": "1866-06-26",
       "birthPlace": "Wexford, County Wexford, Ireland",
+      "deathPlace": "Carlow, Carlow, County Carlow, Ireland",
+      "personPage": "people/matthew-esmond-white.md",
       "sex": "M"
     },
     "I328": {
@@ -3277,11 +3281,11 @@
       "spouseUnionIds": [
         "F157"
       ],
-      "deathDate": "1856",
-      "personPage": "people/catherine-byrne.md",
-      "deathPlace": "County Carlow, Ireland",
       "birthDate": "1801",
+      "deathDate": "1856",
       "birthPlace": "County Wicklow, Ireland",
+      "deathPlace": "County Carlow, Ireland",
+      "personPage": "people/catherine-byrne.md",
       "sex": "F"
     },
     "I329": {
@@ -3291,9 +3295,9 @@
       "spouseUnionIds": [
         "F158"
       ],
-      "personPage": "people/mathew-white.md",
       "birthDate": "1755",
       "birthPlace": "Ireland",
+      "personPage": "people/mathew-white.md",
       "sex": "M"
     },
     "I33": {
@@ -3303,8 +3307,8 @@
       "spouseUnionIds": [
         "F18"
       ],
-      "personPage": "people/d-daniel-addobbati.md",
       "birthDate": "1651",
+      "personPage": "people/d-daniel-addobbati.md",
       "sex": "M"
     },
     "I330": {
@@ -3314,10 +3318,10 @@
       "spouseUnionIds": [
         "F158"
       ],
-      "deathDate": "1824",
-      "personPage": "people/mary-esmonde.md",
       "birthDate": "1760",
+      "deathDate": "1824",
       "birthPlace": "Ballynastra, Ireland",
+      "personPage": "people/mary-esmonde.md",
       "sex": "F"
     },
     "I331": {
@@ -3325,10 +3329,10 @@
       "displayName": "Edward BOTTIN",
       "birthUnionId": "F38",
       "spouseUnionIds": [],
-      "role": "Son of Julien Bottin & Fanny Burgess",
-      "personPage": "people/edward-bottin.md",
       "birthDate": "1891",
       "birthPlace": "Tehran, Iran",
+      "personPage": "people/edward-bottin.md",
+      "role": "Son of Julien Bottin & Fanny Burgess",
       "sex": "M"
     },
     "I332": {
@@ -3336,13 +3340,13 @@
       "displayName": "Alice BOTTIN",
       "birthUnionId": "F38",
       "spouseUnionIds": [],
-      "role": "Daughter of Julien Bottin & Fanny Burgess; married Ladislas Majewski",
-      "personPage": "people/alice-bottin.md",
       "birthDate": "1889",
+      "birthPlace": "Tehran, Iran",
       "alsoKnownAs": [
         "Alice Bottin"
       ],
-      "birthPlace": "Tehran, Iran",
+      "personPage": "people/alice-bottin.md",
+      "role": "Daughter of Julien Bottin & Fanny Burgess; married Ladislas Majewski",
       "sex": "F"
     },
     "I333": {
@@ -3386,12 +3390,12 @@
       "displayName": "Mary LEWIS",
       "birthUnionId": "F87",
       "spouseUnionIds": [],
-      "personPage": "people/mary-ann-lewis.md",
       "birthDate": "1886",
+      "birthPlace": "Aberdare, Merthyr Tydfil, Glamorganshire, Wales",
       "alsoKnownAs": [
         "Miss M. A. Lewis (postcard)"
       ],
-      "birthPlace": "Aberdare, Merthyr Tydfil, Glamorganshire, Wales",
+      "personPage": "people/mary-ann-lewis.md",
       "sex": "F"
     },
     "I338": {
@@ -3399,10 +3403,10 @@
       "displayName": "John BURGESS",
       "birthUnionId": "F39",
       "spouseUnionIds": [],
-      "deathDate": "1855",
-      "deathPlace": "Tehran, Iran",
       "birthDate": "1854",
+      "deathDate": "1855",
       "birthPlace": "Tehran, Iran",
+      "deathPlace": "Tehran, Iran",
       "sex": "M"
     },
     "I339": {
@@ -3412,8 +3416,8 @@
       "spouseUnionIds": [
         "F63"
       ],
-      "personPage": "people/francesca-arcolin.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/francesca-arcolin.md",
       "sex": "F"
     },
     "I34": {
@@ -3423,8 +3427,8 @@
       "spouseUnionIds": [
         "F19"
       ],
-      "personPage": "people/d-ivanes-baptista-addobbati.md",
       "birthDate": "1630",
+      "personPage": "people/d-ivanes-baptista-addobbati.md",
       "sex": "M"
     },
     "I340": {
@@ -3445,12 +3449,12 @@
       "spouseUnionIds": [
         "F160"
       ],
-      "deathDate": "1855-12-15",
-      "role": "Banker",
-      "personPage": "people/thomas-roche.md",
-      "deathPlace": "George's Street, Limerick, Ireland",
       "birthDate": "~1769",
+      "deathDate": "1855-12-15",
       "birthPlace": "Limerick, Ireland",
+      "deathPlace": "George's Street, Limerick, Ireland",
+      "personPage": "people/thomas-roche.md",
+      "role": "Banker",
       "sex": "M"
     },
     "I342": {
@@ -3460,11 +3464,11 @@
       "spouseUnionIds": [
         "F160"
       ],
-      "deathDate": "1849-03-22",
-      "personPage": "people/hellen-ankettle.md",
-      "deathPlace": "George's Street, Limerick, Ireland",
       "birthDate": "~1772",
+      "deathDate": "1849-03-22",
       "birthPlace": "Dingle, Kerry, Ireland",
+      "deathPlace": "George's Street, Limerick, Ireland",
+      "personPage": "people/hellen-ankettle.md",
       "sex": "F"
     },
     "I343": {
@@ -3472,10 +3476,10 @@
       "displayName": "Lawrence WHITE",
       "birthUnionId": "F158",
       "spouseUnionIds": [],
-      "deathDate": "FEB 1845",
-      "deathPlace": "Ireland",
       "birthDate": "ABT 1777",
+      "deathDate": "FEB 1845",
       "birthPlace": "Wexford, County Wexford, Ireland",
+      "deathPlace": "Ireland",
       "sex": "M"
     },
     "I344": {
@@ -3485,9 +3489,9 @@
       "spouseUnionIds": [
         "F161"
       ],
-      "personPage": "people/lawrence-white.md",
       "birthDate": "ABT 1732",
       "birthPlace": "Scarnagh Cross Roads, County Wexford, Ireland",
+      "personPage": "people/lawrence-white.md",
       "sex": "M"
     },
     "I345": {
@@ -3497,9 +3501,9 @@
       "spouseUnionIds": [
         "F161"
       ],
-      "personPage": "people/jane-lee.md",
       "birthDate": "ABT 1735",
       "birthPlace": "Ireland",
+      "personPage": "people/jane-lee.md",
       "sex": "F"
     },
     "I346": {
@@ -3509,14 +3513,14 @@
       "spouseUnionIds": [
         "F162"
       ],
-      "deathDate": "1966",
-      "personPage": "people/miguel-cerpa-gonzalez-i346.md",
       "birthDate": "1912",
+      "deathDate": "1966",
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile",
       "alsoKnownAs": [
         "Miguel Luis Cerpa González",
         "Manuel Antonio Cerpa González"
       ],
-      "birthPlace": "Chanco, Cauquenes, Maule, Chile",
+      "personPage": "people/miguel-cerpa-gonzalez-i346.md",
       "sex": "M"
     },
     "I347": {
@@ -3526,25 +3530,26 @@
       "spouseUnionIds": [
         "F162"
       ],
-      "deathDate": "2002-12-09",
-      "personPage": "people/laurencia-perez-escobar-i347.md",
-      "deathPlace": "Coquimbo, Chile",
       "birthDate": "1912-07-16",
+      "deathDate": "2002-12-09",
+      "birthPlace": "Parral, Linares, Maule, Chile",
+      "deathPlace": "Coquimbo, Chile",
       "alsoKnownAs": [
         "Laurencia del Carmen Perez Escobar"
       ],
-      "birthPlace": "Parral, Linares, Maule, Chile",
+      "personPage": "people/laurencia-perez-escobar-i347.md",
       "sex": "F"
     },
     "I348": {
       "id": "I348",
       "displayName": "Francisco CERPA",
-      "birthUnionId": "F250",
+      "birthUnionId": "F267",
       "spouseUnionIds": [
         "F163"
       ],
-      "personPage": "people/francisco-cerpa-i348.md",
       "birthPlace": "Chile",
+      "personPage": "people/francisco-cerpa-i348.md",
+      "role": "Parentage hypothesis — Juan de Dios branch; confirm via acta 59/1909",
       "sex": "M"
     },
     "I349": {
@@ -3554,11 +3559,12 @@
       "spouseUnionIds": [
         "F163"
       ],
-      "personPage": "people/ana-gonzalez-i349.md",
-      "alsoKnownAs": [
-        "Ana González"
-      ],
       "birthPlace": "Chile",
+      "alsoKnownAs": [
+        "Ana González",
+        "González Torres"
+      ],
+      "personPage": "people/ana-gonzalez-i349.md",
       "sex": "F"
     },
     "I35": {
@@ -3568,8 +3574,8 @@
       "spouseUnionIds": [
         "F20"
       ],
-      "personPage": "people/d-jacobus-addobbati.md",
       "birthDate": "1610",
+      "personPage": "people/d-jacobus-addobbati.md",
       "sex": "M"
     },
     "I350": {
@@ -3579,9 +3585,10 @@
       "spouseUnionIds": [
         "F164"
       ],
-      "personPage": "people/francisco-antonio-perez-i350.md",
       "birthDate": "1882",
       "birthPlace": "Chile",
+      "personPage": "people/francisco-antonio-perez-i350.md",
+      "role": "Parentage hypothesis — Valentin × Rosario; 1879 baptism names Manuel Jesús; confirm via acta",
       "sex": "M"
     },
     "I351": {
@@ -3591,9 +3598,9 @@
       "spouseUnionIds": [
         "F164"
       ],
-      "personPage": "people/zoraida-escobar-i351.md",
       "birthDate": "1885",
       "birthPlace": "Chile",
+      "personPage": "people/zoraida-escobar-i351.md",
       "sex": "F"
     },
     "I352": {
@@ -3601,12 +3608,12 @@
       "displayName": "Miguel Cerpa Pérez",
       "birthUnionId": "F162",
       "spouseUnionIds": [],
-      "deathDate": "2015-10-11",
-      "personPage": "people/miguel-cerpa-perez-i352.md",
       "birthDate": "1948-03-04",
+      "deathDate": "2015-10-11",
       "alsoKnownAs": [
         "Miguel Antonio Cerpa Pérez"
       ],
+      "personPage": "people/miguel-cerpa-perez-i352.md",
       "sex": "M"
     },
     "I353": {
@@ -3622,12 +3629,12 @@
       "displayName": "Narciso Cerpa Gonzales",
       "birthUnionId": "F163",
       "spouseUnionIds": [],
-      "deathDate": "2009",
-      "personPage": "people/narciso-cerpa-gonzales-i354.md",
       "birthDate": "1912",
+      "deathDate": "2009",
       "alsoKnownAs": [
         "Narciso Antonio Cerpa Gonzales"
       ],
+      "personPage": "people/narciso-cerpa-gonzales-i354.md",
       "sex": "M"
     },
     "I355": {
@@ -3637,10 +3644,10 @@
       "spouseUnionIds": [
         "F165"
       ],
-      "deathDate": "2010-01-03",
-      "deathPlace": "Brighton, Brighton and Hove, England, United Kingdom",
       "birthDate": "1945-02-18",
+      "deathDate": "2010-01-03",
       "birthPlace": "Hertfordshire, England, United Kingdom",
+      "deathPlace": "Brighton, Brighton and Hove, England, United Kingdom",
       "sex": "M"
     },
     "I356": {
@@ -3650,10 +3657,10 @@
       "spouseUnionIds": [
         "F166"
       ],
-      "deathDate": "1631-10-20",
-      "personPage": "people/james-lawson-of-nesham-abbey.md",
       "birthDate": "1568",
+      "deathDate": "1631-10-20",
       "birthPlace": "Neesham, Durham, England, United Kingdom",
+      "personPage": "people/james-lawson-of-nesham-abbey.md",
       "sex": "M"
     },
     "I357": {
@@ -3667,10 +3674,10 @@
         "F197",
         "F198"
       ],
-      "personPage": "people/jane-conyers.md",
-      "deathPlace": "England, United Kingdom",
       "birthDate": "1570",
       "birthPlace": "Sockburn, Durham, England",
+      "deathPlace": "England, United Kingdom",
+      "personPage": "people/jane-conyers.md",
       "sex": "F"
     },
     "I358": {
@@ -3681,11 +3688,11 @@
         "F167",
         "F203"
       ],
-      "deathDate": "1804-02-12",
-      "personPage": "people/stephen-john-roche.md",
-      "deathPlace": "Limerick, Munster, Ireland",
       "birthDate": "1724-12-05",
+      "deathDate": "1804-02-12",
       "birthPlace": "County Limerick, Ireland",
+      "deathPlace": "Limerick, Munster, Ireland",
+      "personPage": "people/stephen-john-roche.md",
       "sex": "M"
     },
     "I359": {
@@ -3696,9 +3703,9 @@
         "F167"
       ],
       "deathDate": "1786-11-08",
-      "personPage": "people/sarah-obryen.md",
-      "deathPlace": "Ireland",
       "birthPlace": "Moyvanine and Clounties, Limerick, Ireland",
+      "deathPlace": "Ireland",
+      "personPage": "people/sarah-obryen.md",
       "sex": "F"
     },
     "I36": {
@@ -3708,8 +3715,8 @@
       "spouseUnionIds": [
         "F21"
       ],
-      "personPage": "people/d-joanes-baptista-addobbati.md",
       "birthDate": "1559",
+      "personPage": "people/d-joanes-baptista-addobbati.md",
       "sex": "M"
     },
     "I360": {
@@ -3719,9 +3726,9 @@
       "spouseUnionIds": [
         "F68"
       ],
-      "personPage": "people/eliza-knight.md",
-      "deathPlace": "County Limerick, Ireland",
       "birthPlace": "Brickfield, Limerick, Ireland",
+      "deathPlace": "County Limerick, Ireland",
+      "personPage": "people/eliza-knight.md",
       "sex": "F"
     },
     "I361": {
@@ -3731,8 +3738,8 @@
       "spouseUnionIds": [
         "F168"
       ],
-      "personPage": "people/john-ankettle.md",
       "birthPlace": "County Limerick, Ireland",
+      "personPage": "people/john-ankettle.md",
       "sex": "M"
     },
     "I362": {
@@ -3742,9 +3749,9 @@
       "spouseUnionIds": [
         "F169"
       ],
-      "role": "Chief of the O'Bryens of Arran; lineal descendant of Brian Boru",
-      "personPage": "people/john-obryen.md",
       "birthPlace": "Moyvanine and Clounties, County Limerick, Ireland",
+      "personPage": "people/john-obryen.md",
+      "role": "Chief of the O'Bryens of Arran; lineal descendant of Brian Boru",
       "sex": "M"
     },
     "I363": {
@@ -3755,12 +3762,12 @@
         "F170",
         "F202"
       ],
-      "deathDate": "1760-01-18",
-      "role": "Merchant prince, Limerick; West Indies trader",
-      "personPage": "people/john-lysaght-roche.md",
-      "deathPlace": "Limerick, Munster, Ireland",
       "birthDate": "1688",
+      "deathDate": "1760-01-18",
       "birthPlace": "Limerick City, County Limerick, barony of Connello Lower, Munster",
+      "deathPlace": "Limerick, Munster, Ireland",
+      "personPage": "people/john-lysaght-roche.md",
+      "role": "Merchant prince, Limerick; West Indies trader",
       "sex": "M"
     },
     "I364": {
@@ -3770,14 +3777,14 @@
       "spouseUnionIds": [
         "F170"
       ],
-      "deathDate": "1760-01-18",
-      "personPage": "people/anna-stackpole.md",
-      "deathPlace": "County Limerick, Ireland",
       "birthDate": "1689",
+      "deathDate": "1760-01-18",
+      "birthPlace": "Mount Cashel, Clare, Ireland",
+      "deathPlace": "County Limerick, Ireland",
       "alsoKnownAs": [
         "Anne Roche (born Stacpoole) (Geni)"
       ],
-      "birthPlace": "Mount Cashel, Clare, Ireland",
+      "personPage": "people/anna-stackpole.md",
       "sex": "F"
     },
     "I365": {
@@ -3787,11 +3794,11 @@
       "spouseUnionIds": [
         "F171"
       ],
-      "deathDate": "1715-12-04",
-      "personPage": "people/philip-of-limerick-stackpole.md",
-      "deathPlace": "Pery, Limerick, Ireland",
       "birthDate": "1644",
+      "deathDate": "1715-12-04",
       "birthPlace": "Ireland",
+      "deathPlace": "Pery, Limerick, Ireland",
+      "personPage": "people/philip-of-limerick-stackpole.md",
       "sex": "M"
     },
     "I366": {
@@ -3801,11 +3808,11 @@
       "spouseUnionIds": [
         "F171"
       ],
-      "deathDate": "1717-05-03",
-      "personPage": "people/christian-jane-creagh.md",
-      "deathPlace": "County Limerick, Ireland",
       "birthDate": "1658",
+      "deathDate": "1717-05-03",
       "birthPlace": "Clare, Ireland",
+      "deathPlace": "County Limerick, Ireland",
+      "personPage": "people/christian-jane-creagh.md",
       "sex": "F"
     },
     "I367": {
@@ -3815,16 +3822,16 @@
       "spouseUnionIds": [
         "F172"
       ],
-      "deathDate": "AFT 1688",
-      "role": "Last Roche of Castletown-Roche; forfeited under William III",
-      "personPage": "people/stephen-omoore-roche.md",
-      "deathPlace": "Pallas, County Limerick, Ireland",
       "birthDate": "~1660",
+      "deathDate": "AFT 1688",
+      "birthPlace": "Castletown-Roche, County Cork, Ireland",
+      "deathPlace": "Pallas, County Limerick, Ireland",
       "alsoKnownAs": [
         "Dov (Geni)",
         "Stephen Roche \"the Black\""
       ],
-      "birthPlace": "Castletown-Roche, County Cork, Ireland",
+      "personPage": "people/stephen-omoore-roche.md",
+      "role": "Last Roche of Castletown-Roche; forfeited under William III",
       "sex": "M"
     },
     "I368": {
@@ -3834,13 +3841,13 @@
       "spouseUnionIds": [
         "F172"
       ],
-      "personPage": "people/anastasia-lysagt-burke.md",
-      "deathPlace": "Ireland",
       "birthDate": "1665",
+      "birthPlace": "Limerick, County Limerick, Ireland",
+      "deathPlace": "Ireland",
       "alsoKnownAs": [
         "Anastatia Roche (born Lysaght) (Geni)"
       ],
-      "birthPlace": "Limerick, County Limerick, Ireland",
+      "personPage": "people/anastasia-lysagt-burke.md",
       "sex": "F"
     },
     "I369": {
@@ -3850,11 +3857,11 @@
       "spouseUnionIds": [
         "F173"
       ],
-      "deathDate": "~1690",
-      "personPage": "people/robert-roche.md",
-      "deathPlace": "Ireland",
       "birthDate": "~1631",
+      "deathDate": "~1690",
       "birthPlace": "Castletown-Roche, County Cork, Ireland",
+      "deathPlace": "Ireland",
+      "personPage": "people/robert-roche.md",
       "sex": "M"
     },
     "I37": {
@@ -3864,8 +3871,8 @@
       "spouseUnionIds": [
         "F22"
       ],
-      "personPage": "people/d-joannes-aloysious-addobbati.md",
       "birthDate": "1511",
+      "personPage": "people/d-joannes-aloysious-addobbati.md",
       "sex": "M"
     },
     "I370": {
@@ -3875,11 +3882,11 @@
       "spouseUnionIds": [
         "F173"
       ],
-      "deathDate": "~1689",
-      "personPage": "people/juliana-omoore.md",
-      "deathPlace": "Ireland",
       "birthDate": "~1636",
+      "deathDate": "~1689",
       "birthPlace": "Ballina, County Kildare, Ireland",
+      "deathPlace": "Ireland",
+      "personPage": "people/juliana-omoore.md",
       "sex": "F"
     },
     "I371": {
@@ -3889,10 +3896,10 @@
       "spouseUnionIds": [
         "F174"
       ],
-      "role": "Member of the Catholic Parliament, Kilkenny, 1641; descended from the Viscounts Fermoy",
-      "personPage": "people/john-roche.md",
       "birthDate": "~1600",
       "birthPlace": "Castletown-Roche, County Cork, Ireland",
+      "personPage": "people/john-roche.md",
+      "role": "Member of the Catholic Parliament, Kilkenny, 1641; descended from the Viscounts Fermoy",
       "sex": "M"
     },
     "I372": {
@@ -3902,8 +3909,8 @@
       "spouseUnionIds": [
         "F175"
       ],
-      "personPage": "people/james-stackpole.md",
       "birthDate": "1622",
+      "personPage": "people/james-stackpole.md",
       "sex": "M"
     },
     "I373": {
@@ -3984,8 +3991,8 @@
       "spouseUnionIds": [
         "F23"
       ],
-      "personPage": "people/pietro-addobbati.md",
       "birthDate": "1495",
+      "personPage": "people/pietro-addobbati.md",
       "sex": "M"
     },
     "I380": {
@@ -3995,9 +4002,9 @@
       "spouseUnionIds": [
         "F180"
       ],
-      "personPage": "people/christopher-knight.md",
       "birthDate": "ABT 1746",
       "birthPlace": "Brickfield, Limerick, Ireland",
+      "personPage": "people/christopher-knight.md",
       "sex": "M"
     },
     "I381": {
@@ -4007,9 +4014,9 @@
       "spouseUnionIds": [
         "F180"
       ],
-      "personPage": "people/lacy.md",
       "birthDate": "ABT 1748",
       "birthPlace": "Limerick, County Limerick, Ireland",
+      "personPage": "people/lacy.md",
       "sex": "F"
     },
     "I382": {
@@ -4017,11 +4024,11 @@
       "displayName": "María Pérez Escobar",
       "birthUnionId": "F164",
       "spouseUnionIds": [],
-      "personPage": "people/maria-perez-escobar-i382.md",
       "birthDate": "1915",
       "alsoKnownAs": [
         "María Estela Pérez Escobar"
       ],
+      "personPage": "people/maria-perez-escobar-i382.md",
       "sex": "F"
     },
     "I383": {
@@ -4029,8 +4036,8 @@
       "displayName": "Madeline O'SHEA",
       "birthUnionId": "F59",
       "spouseUnionIds": [],
-      "deathDate": "1977",
       "birthDate": "1897",
+      "deathDate": "1977",
       "birthPlace": "Cork, County Cork, Ireland",
       "sex": "F"
     },
@@ -4039,8 +4046,8 @@
       "displayName": "Teresa Rose O'SHEA",
       "birthUnionId": "F59",
       "spouseUnionIds": [],
-      "deathDate": "1974",
       "birthDate": "1894",
+      "deathDate": "1974",
       "birthPlace": "Cork, County Cork, Ireland",
       "sex": "F"
     },
@@ -4051,17 +4058,19 @@
       "spouseUnionIds": [
         "F181"
       ],
-      "deathDate": "1899-05-21",
-      "role": "Youngest Saginian sister; married into Qajar court medicine",
-      "personPage": "people/tamar-saginian.md",
-      "deathPlace": "UK",
-      "era": "Qajar",
       "birthDate": "1832",
+      "deathDate": "1899-05-21",
+      "birthPlace": "Tabrīz, Iran",
+      "deathPlace": "London, UK",
+      "era": "Qajar",
       "alsoKnownAs": [
         "Tamar Daoudian",
+        "Tamar DAOUDIAN (Cormick family tree chart)",
+        "Tamara Khanum (Armen Saginian 2022 memoir — same person; memoir errs on parentage)",
         "تامار (Persian Wikipedia form of her given name)"
       ],
-      "birthPlace": "Tabrīz, Iran",
+      "personPage": "people/tamar-saginian.md",
+      "role": "Youngest Saginian sister; married into Qajar court medicine",
       "sex": "F"
     },
     "I386": {
@@ -4071,16 +4080,17 @@
       "spouseUnionIds": [
         "F181"
       ],
-      "deathDate": "1877",
-      "role": "Royal physician; modernization of medicine in Persia",
-      "personPage": "people/william-cormick.md",
-      "era": "Qajar",
       "birthDate": "1822",
-      "birthDateAlt": "1819-07-19",
-      "alsoKnownAs": [
-        "Irish-Armenian physician (born Tabriz)"
-      ],
+      "deathDate": "1877",
       "birthPlace": "Tabriz, Iran",
+      "birthDateAlt": "1819-07-19",
+      "era": "Qajar",
+      "alsoKnownAs": [
+        "Irish-Armenian physician (born Tabriz)",
+        "Dr. William McCormick (Armen Saginian 2022; Hovnatanian caption \"McCormic\")"
+      ],
+      "personPage": "people/william-cormick.md",
+      "role": "Royal physician; modernization of medicine in Persia",
       "sex": "M"
     },
     "I387": {
@@ -4091,9 +4101,9 @@
         "F182"
       ],
       "deathDate": "1850",
-      "personPage": "people/biagio-zerauschek.md",
-      "deathPlace": "before 1850",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "before 1850",
+      "personPage": "people/biagio-zerauschek.md",
       "sex": "M"
     },
     "I388": {
@@ -4103,8 +4113,8 @@
       "spouseUnionIds": [
         "F182"
       ],
-      "personPage": "people/maria-schinkouz.md",
       "birthPlace": "Vinodol, Croatia",
+      "personPage": "people/maria-schinkouz.md",
       "sex": "F"
     },
     "I389": {
@@ -4114,8 +4124,8 @@
       "spouseUnionIds": [
         "F183"
       ],
-      "personPage": "people/antonio-guerino.md",
       "birthPlace": "Venice, Italy",
+      "personPage": "people/antonio-guerino.md",
       "sex": "M"
     },
     "I39": {
@@ -4123,14 +4133,14 @@
       "displayName": "Peter LEWIS",
       "birthUnionId": "F4",
       "spouseUnionIds": [],
-      "nationality": "British",
-      "personPage": "people/peter-martin-lewis.md",
       "birthDate": "1953-07-14",
+      "birthPlace": "Chipata, Eastern, Zambia",
       "alsoKnownAs": [
         "Peter Martin Lewis",
         "Peter Morgan Lewis"
       ],
-      "birthPlace": "Chipata, Eastern, Zambia",
+      "personPage": "people/peter-martin-lewis.md",
+      "nationality": "British",
       "sex": "M"
     },
     "I390": {
@@ -4140,8 +4150,8 @@
       "spouseUnionIds": [
         "F183"
       ],
-      "personPage": "people/maria-zuajetto.md",
       "birthPlace": "Venice, Italy",
+      "personPage": "people/maria-zuajetto.md",
       "sex": "F"
     },
     "I391": {
@@ -4151,8 +4161,8 @@
       "spouseUnionIds": [
         "F184"
       ],
-      "personPage": "people/giovanni-erenda.md",
       "birthPlace": "Pago, Zara, Dalmatia, Austria",
+      "personPage": "people/giovanni-erenda.md",
       "sex": "M"
     },
     "I392": {
@@ -4162,8 +4172,8 @@
       "spouseUnionIds": [
         "F184"
       ],
-      "personPage": "people/giuseppina-magassich.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/giuseppina-magassich.md",
       "sex": "F"
     },
     "I393": {
@@ -4171,11 +4181,11 @@
       "displayName": "Luise STUMP",
       "birthUnionId": "F71",
       "spouseUnionIds": [],
-      "deathDate": "1910-03-08",
-      "personPage": "people/luise-elizabeta-stump.md",
-      "deathPlace": "Tallinn, Estonia",
       "birthDate": "1837-07-11",
+      "deathDate": "1910-03-08",
       "birthPlace": "Erlen, Thurgau, Switzerland",
+      "deathPlace": "Tallinn, Estonia",
+      "personPage": "people/luise-elizabeta-stump.md",
       "sex": "F"
     },
     "I394": {
@@ -4183,8 +4193,8 @@
       "displayName": "Theodore STUMP",
       "birthUnionId": "F6",
       "spouseUnionIds": [],
-      "personPage": "people/theodore-stump.md",
       "birthDate": "1911",
+      "personPage": "people/theodore-stump.md",
       "sex": "M"
     },
     "I395": {
@@ -4194,11 +4204,11 @@
       "spouseUnionIds": [
         "F185"
       ],
-      "deathDate": "2013-11-20",
-      "personPage": "people/jacques-stump.md",
-      "deathPlace": "Villars sur Ollon, Switzerland",
       "birthDate": "1920-02-10",
+      "deathDate": "2013-11-20",
       "birthPlace": "Morges, Switzerland",
+      "deathPlace": "Villars sur Ollon, Switzerland",
+      "personPage": "people/jacques-stump.md",
       "sex": "M"
     },
     "I396": {
@@ -4206,8 +4216,8 @@
       "displayName": "Jean STUMP",
       "birthUnionId": "F6",
       "spouseUnionIds": [],
-      "personPage": "people/jean-stump.md",
       "birthDate": "1929",
+      "personPage": "people/jean-stump.md",
       "sex": "M"
     },
     "I397": {
@@ -4215,11 +4225,11 @@
       "displayName": "Irene STUMP",
       "birthUnionId": "F6",
       "spouseUnionIds": [],
-      "personPage": "people/irene-stump.md",
       "birthDate": "1917",
       "alsoKnownAs": [
         "Loulou"
       ],
+      "personPage": "people/irene-stump.md",
       "sex": "F"
     },
     "I398": {
@@ -4227,15 +4237,15 @@
       "displayName": "Jean Jacque Herman Eugen STUMP",
       "birthUnionId": "F70",
       "spouseUnionIds": [],
-      "deathDate": "1874-05-07",
-      "personPage": "people/jean-jacque-stump.md",
-      "deathPlace": "Tallinn, Estonia",
       "birthDate": "1869-06-24",
+      "deathDate": "1874-05-07",
+      "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Tallinn, Estonia",
       "alsoKnownAs": [
         "Jean Jaque Herman Eugen Stump",
         "Jean Jaque Herm. Eugen Stump"
       ],
-      "birthPlace": "Tallinn, Estonia",
+      "personPage": "people/jean-jacque-stump.md",
       "sex": "M"
     },
     "I399": {
@@ -4245,14 +4255,14 @@
       "spouseUnionIds": [
         "F206"
       ],
-      "deathDate": "1935-06-13",
-      "personPage": "people/arthur-roger-stump.md",
-      "deathPlace": "Berlin, Germany",
       "birthDate": "1871-02-25",
+      "deathDate": "1935-06-13",
+      "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Berlin, Germany",
       "alsoKnownAs": [
         "Roger Stump"
       ],
-      "birthPlace": "Tallinn, Estonia",
+      "personPage": "people/arthur-roger-stump.md",
       "sex": "M"
     },
     "I4": {
@@ -4271,8 +4281,8 @@
       "spouseUnionIds": [
         "F37"
       ],
-      "deathDate": "2013",
       "birthDate": "1955-12-18",
+      "deathDate": "2013",
       "sex": "M"
     },
     "I400": {
@@ -4282,14 +4292,14 @@
       "spouseUnionIds": [
         "F207"
       ],
-      "deathDate": "1910",
-      "personPage": "people/marguerite-emilie-stump.md",
-      "deathPlace": "Latvia",
       "birthDate": "1872-11-29",
+      "deathDate": "1910",
+      "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Latvia",
       "alsoKnownAs": [
         "Margarite Emilie Stump"
       ],
-      "birthPlace": "Tallinn, Estonia",
+      "personPage": "people/marguerite-emilie-stump.md",
       "sex": "F"
     },
     "I401": {
@@ -4297,11 +4307,11 @@
       "displayName": "Antoinette STUMP",
       "birthUnionId": "F70",
       "spouseUnionIds": [],
-      "deathDate": "1881-04-29",
-      "personPage": "people/antoinette-stump.md",
-      "deathPlace": "Tallinn, Estonia",
       "birthDate": "1873-12-13",
+      "deathDate": "1881-04-29",
       "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Tallinn, Estonia",
+      "personPage": "people/antoinette-stump.md",
       "sex": "F"
     },
     "I402": {
@@ -4309,10 +4319,10 @@
       "displayName": "René BOTTIN",
       "birthUnionId": "F38",
       "spouseUnionIds": [],
-      "role": "Son of Julien Bottin & Fanny Burgess",
-      "personPage": "people/rene-bottin.md",
       "birthDate": "1892",
       "birthPlace": "Tehran, Iran",
+      "personPage": "people/rene-bottin.md",
+      "role": "Son of Julien Bottin & Fanny Burgess",
       "sex": "M"
     },
     "I403": {
@@ -4320,10 +4330,10 @@
       "displayName": "George BOTTIN",
       "birthUnionId": "F38",
       "spouseUnionIds": [],
-      "role": "Son of Julien Bottin & Fanny Burgess",
-      "personPage": "people/george-bottin.md",
       "birthDate": "1895",
       "birthPlace": "Tehran, Iran",
+      "personPage": "people/george-bottin.md",
+      "role": "Son of Julien Bottin & Fanny Burgess",
       "sex": "M"
     },
     "I404": {
@@ -4338,8 +4348,8 @@
       "displayName": "Jacky STUMP",
       "birthUnionId": "F185",
       "spouseUnionIds": [],
-      "deathDate": "1991",
-      "birthDate": "1954"
+      "birthDate": "1954",
+      "deathDate": "1991"
     },
     "I406": {
       "id": "I406",
@@ -4348,8 +4358,8 @@
       "spouseUnionIds": [
         "F185"
       ],
-      "deathDate": "1980",
       "birthDate": "1926",
+      "deathDate": "1980",
       "sex": "F"
     },
     "I408": {
@@ -4374,10 +4384,10 @@
       "spouseUnionIds": [
         "F165"
       ],
-      "deathDate": "2019-09-04",
-      "deathPlace": "Kilkenny, County Kilkenny, Ireland",
       "birthDate": "1948-10-03",
+      "deathDate": "2019-09-04",
       "birthPlace": "Sirmione, Province of Brescia, Lombardy, Italy",
+      "deathPlace": "Kilkenny, County Kilkenny, Ireland",
       "sex": "F"
     },
     "I410": {
@@ -4385,8 +4395,8 @@
       "displayName": "William WHITE",
       "birthUnionId": "F67",
       "spouseUnionIds": [],
-      "deathDate": "1954",
       "birthDate": "1870",
+      "deathDate": "1954",
       "sex": "M"
     },
     "I411": {
@@ -4414,9 +4424,9 @@
       "spouseUnionIds": [
         "F187"
       ],
-      "personPage": "people/keziah-morgan.md",
       "birthDate": "1824-03-07",
       "birthPlace": "Nantyglo, Aberystruth, Monmouthshire, Wales",
+      "personPage": "people/keziah-morgan.md",
       "sex": "M"
     },
     "I414": {
@@ -4426,9 +4436,9 @@
       "spouseUnionIds": [
         "F187"
       ],
-      "personPage": "people/jane-morgan-dowlais.md",
       "birthDate": "~1828",
       "birthPlace": "Dowlais, Glamorgan, Wales",
+      "personPage": "people/jane-morgan-dowlais.md",
       "sex": "F"
     },
     "I606": {
@@ -4438,12 +4448,12 @@
       "spouseUnionIds": [
         "F217"
       ],
-      "deathDate": "1862-12-26",
-      "burialPlace": "Aberystruth",
-      "personPage": "people/thomas-morgan-nantyglo.md",
-      "deathPlace": "Aberystruth, Monmouthshire, Wales",
       "birthDate": "1794-02-15",
+      "burialPlace": "Aberystruth",
+      "deathDate": "1862-12-26",
       "birthPlace": "Llywel, Brecknockshire, Wales",
+      "deathPlace": "Aberystruth, Monmouthshire, Wales",
+      "personPage": "people/thomas-morgan-nantyglo.md",
       "sex": "M"
     },
     "I607": {
@@ -4453,10 +4463,10 @@
       "spouseUnionIds": [
         "F217"
       ],
-      "deathDate": "~1825",
-      "personPage": "people/charlotte-davies-aberystruth.md",
       "birthDate": "~1800",
+      "deathDate": "~1825",
       "birthPlace": "Aberystruth, Monmouthshire, Wales",
+      "personPage": "people/charlotte-davies-aberystruth.md",
       "sex": "F"
     },
     "I415": {
@@ -4491,10 +4501,10 @@
       "displayName": "Catherine Cushen",
       "birthUnionId": "F88",
       "spouseUnionIds": [],
-      "deathDate": "ABT NOV 1907",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1883",
+      "deathDate": "ABT NOV 1907",
       "birthPlace": "Dowlais, Glamorganshire, Wales, United Kingdom",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "sex": "F"
     },
     "I419": {
@@ -4539,9 +4549,9 @@
       "spouseUnionIds": [
         "F188"
       ],
-      "personPage": "people/thomas-griffiths.md",
       "birthDate": "1830-06-16",
       "birthPlace": "Llywel",
+      "personPage": "people/thomas-griffiths.md",
       "sex": "M"
     },
     "I423": {
@@ -4551,12 +4561,12 @@
       "spouseUnionIds": [
         "F188"
       ],
-      "personPage": "people/anne-morgan.md",
       "birthDate": "1829",
+      "birthPlace": "Llanfair, Carmarthenshire, Wales",
       "alsoKnownAs": [
         "Anne GRIFFITHS"
       ],
-      "birthPlace": "Llanfair, Carmarthenshire, Wales",
+      "personPage": "people/anne-morgan.md",
       "sex": "F"
     },
     "I424": {
@@ -4593,11 +4603,11 @@
       "spouseUnionIds": [
         "F189"
       ],
-      "deathDate": "1872",
-      "personPage": "people/lewis-lewis.md",
-      "deathPlace": "Port Talbot, Aberavon, Glamorganshire, Wales",
       "birthDate": "1813",
+      "deathDate": "1872",
       "birthPlace": "Briton Ferry, Glamorganshire, Wales",
+      "deathPlace": "Port Talbot, Aberavon, Glamorganshire, Wales",
+      "personPage": "people/lewis-lewis.md",
       "sex": "M"
     },
     "I428": {
@@ -4607,9 +4617,9 @@
       "spouseUnionIds": [
         "F189"
       ],
-      "personPage": "people/rachel-james.md",
       "birthDate": "1825",
       "birthPlace": "Llanarthne, Carmarthenshire, Wales",
+      "personPage": "people/rachel-james.md",
       "sex": "F"
     },
     "I429": {
@@ -4673,9 +4683,9 @@
       "spouseUnionIds": [
         "F190"
       ],
-      "personPage": "people/alfred-evans-i434.md",
       "birthDate": "ABT 1821",
       "birthPlace": "Shoreditch, London, England",
+      "personPage": "people/alfred-evans-i434.md",
       "sex": "M"
     },
     "I435": {
@@ -4685,10 +4695,10 @@
       "spouseUnionIds": [
         "F191"
       ],
-      "deathDate": "1904-03-12",
-      "deathPlace": "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex",
       "birthDate": "ABT 1838",
+      "deathDate": "1904-03-12",
       "birthPlace": "London, Middlesex, England",
+      "deathPlace": "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex",
       "sex": "M"
     },
     "I436": {
@@ -4698,10 +4708,10 @@
       "spouseUnionIds": [
         "F191"
       ],
-      "deathDate": "APR 1882",
-      "deathPlace": "Holborn, London, England",
       "birthDate": "ABT 1845",
+      "deathDate": "APR 1882",
       "birthPlace": "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex",
+      "deathPlace": "Holborn, London, England",
       "sex": "F"
     },
     "I437": {
@@ -4709,10 +4719,10 @@
       "displayName": "William Spencer",
       "birthUnionId": "F191",
       "spouseUnionIds": [],
-      "deathDate": "1915-01-15",
-      "deathPlace": "Shoreditch, Middlesex, England",
       "birthDate": "1865-10-24",
+      "deathDate": "1915-01-15",
       "birthPlace": "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex",
+      "deathPlace": "Shoreditch, Middlesex, England",
       "sex": "M"
     },
     "I438": {
@@ -4795,8 +4805,8 @@
       "spouseUnionIds": [
         "F192"
       ],
-      "deathDate": "OCT 1858",
       "birthDate": "1815",
+      "deathDate": "OCT 1858",
       "birthPlace": "St Andrew's, Middlesex, England, United Kingdom",
       "sex": "F"
     },
@@ -4884,10 +4894,10 @@
       "displayName": "Thomas CUSHEN",
       "birthUnionId": "F89",
       "spouseUnionIds": [],
-      "deathDate": "ABT NOV 1900",
-      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "birthDate": "1851",
+      "deathDate": "ABT NOV 1900",
       "birthPlace": "Dowlais, Glamorganshire, Wales, United Kingdom",
+      "deathPlace": "Merthyr Tydfil, Glamorganshire, Wales",
       "sex": "M"
     },
     "I455": {
@@ -4913,10 +4923,10 @@
       "displayName": "William CUSHEN",
       "birthUnionId": "F89",
       "spouseUnionIds": [],
-      "deathDate": "1887",
-      "deathPlace": "Dowlais, Glamorganshire, Wales, United Kingdom",
       "birthDate": "1864",
+      "deathDate": "1887",
       "birthPlace": "Glamorganshire, Wales, United Kingdom",
+      "deathPlace": "Dowlais, Glamorganshire, Wales, United Kingdom",
       "sex": "M"
     },
     "I458": {
@@ -4944,10 +4954,10 @@
       "spouseUnionIds": [
         "F24"
       ],
-      "deathDate": "2000-09-02",
-      "deathPlace": "Florence, Italy",
       "birthDate": "1921-09-05",
+      "deathDate": "2000-09-02",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Florence, Italy",
       "sex": "F"
     },
     "I460": {
@@ -4957,10 +4967,10 @@
       "spouseUnionIds": [
         "F29"
       ],
-      "deathDate": "1846-05-07",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1789-07-13",
+      "deathDate": "1846-05-07",
       "birthPlace": "Genoa, Metropolitan City of Genoa, Liguria, Italy",
+      "deathPlace": "Zara, Dalmatia",
       "sex": "F"
     },
     "I461": {
@@ -4970,8 +4980,8 @@
       "spouseUnionIds": [
         "F28"
       ],
-      "deathDate": "1881-02-14",
       "birthDate": "1817-12-14",
+      "deathDate": "1881-02-14",
       "birthPlace": "Split, Općina Split, Split-Dalmatia County, Croatia",
       "sex": "F"
     },
@@ -4980,10 +4990,10 @@
       "displayName": "Bartolomeo Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1881-01-01",
-      "deathPlace": "Trieste, Friuli-Venezia Giulia, Italy",
       "birthDate": "1807-07-08",
+      "deathDate": "1881-01-01",
       "birthPlace": "Santa Margherita Ligure, Liguria, Italy",
+      "deathPlace": "Trieste, Friuli-Venezia Giulia, Italy",
       "sex": "M"
     },
     "I463": {
@@ -4991,8 +5001,8 @@
       "displayName": "Giovanni Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1912-02-13",
       "birthDate": "1829-05-15",
+      "deathDate": "1912-02-13",
       "sex": "M"
     },
     "I464": {
@@ -5000,8 +5010,8 @@
       "displayName": "Emanuel Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1865-09-08",
       "birthDate": "1809-11-24",
+      "deathDate": "1865-09-08",
       "birthPlace": "Santa Margherita Ligure, Liguria, Italia",
       "sex": "M"
     },
@@ -5010,8 +5020,8 @@
       "displayName": "Rosa Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1888-10-17",
       "birthDate": "1812-03-03",
+      "deathDate": "1888-10-17",
       "sex": "F"
     },
     "I466": {
@@ -5043,8 +5053,8 @@
       "displayName": "Urbano Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1899-07-27",
       "birthDate": "1825-01-21",
+      "deathDate": "1899-07-27",
       "sex": "M"
     },
     "I47": {
@@ -5054,8 +5064,8 @@
       "spouseUnionIds": [
         "F35"
       ],
-      "deathDate": "2012-11-22",
       "birthDate": "1927-07-28",
+      "deathDate": "2012-11-22",
       "birthPlace": "Zara, Dalmatia",
       "sex": "M"
     },
@@ -5064,8 +5074,8 @@
       "displayName": "Giuseppe Luxardo",
       "birthUnionId": "F29",
       "spouseUnionIds": [],
-      "deathDate": "1828-05-20",
       "birthDate": "1827-01-10",
+      "deathDate": "1828-05-20",
       "sex": "M"
     },
     "I471": {
@@ -5081,8 +5091,8 @@
       "displayName": "Girolamo Luxardo",
       "birthUnionId": "F28",
       "spouseUnionIds": [],
-      "deathDate": "1850-04-20",
       "birthDate": "ABT 1850-04-20",
+      "deathDate": "1850-04-20",
       "sex": "M"
     },
     "I473": {
@@ -5090,8 +5100,8 @@
       "displayName": "Demetrio Luxardo",
       "birthUnionId": "F28",
       "spouseUnionIds": [],
-      "deathDate": "1906-12-25",
       "birthDate": "1852-08-17",
+      "deathDate": "1906-12-25",
       "birthPlace": "Trieste, Provincia di Trieste, Friuli-Venezia Giulia, Italy",
       "sex": "M"
     },
@@ -5100,8 +5110,8 @@
       "displayName": "Michelangelo Luxardo",
       "birthUnionId": "F28",
       "spouseUnionIds": [],
-      "deathDate": "1934-01-20",
       "birthDate": "1857-09-29",
+      "deathDate": "1934-01-20",
       "birthPlace": "Zara, Dalmatia",
       "sex": "M"
     },
@@ -5110,10 +5120,10 @@
       "displayName": "Elena LUXARDO",
       "birthUnionId": "F28",
       "spouseUnionIds": [],
-      "deathDate": "1934-08-06",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1864-02-08",
+      "deathDate": "1934-08-06",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
       "sex": "F"
     },
     "I476": {
@@ -5133,10 +5143,10 @@
       "spouseUnionIds": [
         "F194"
       ],
-      "deathDate": "1610",
-      "personPage": "people/john-conyers.md",
       "birthDate": "1550",
+      "deathDate": "1610",
       "birthPlace": "Sockburn, Northumberland, England",
+      "personPage": "people/john-conyers.md",
       "sex": "M"
     },
     "I478": {
@@ -5146,10 +5156,10 @@
       "spouseUnionIds": [
         "F194"
       ],
-      "deathDate": "1597-02-12",
-      "personPage": "people/agnes-bowes.md",
       "birthDate": "ABT 1548",
+      "deathDate": "1597-02-12",
       "birthPlace": "Sockburn, Yorkshire, England",
+      "personPage": "people/agnes-bowes.md",
       "sex": "F"
     },
     "I479": {
@@ -5157,10 +5167,10 @@
       "displayName": "Eleanor CONYERS",
       "birthUnionId": "F194",
       "spouseUnionIds": [],
-      "deathDate": "1611",
-      "deathPlace": "Kirkenewton, Fowberry, Northumberland, England",
       "birthDate": "ABT 1570",
+      "deathDate": "1611",
       "birthPlace": "Sockburn, Northumberland, England",
+      "deathPlace": "Kirkenewton, Fowberry, Northumberland, England",
       "sex": "F"
     },
     "I48": {
@@ -5178,8 +5188,8 @@
       "displayName": "Elizabeth Conyers",
       "birthUnionId": "F194",
       "spouseUnionIds": [],
-      "deathDate": "1632-01-03",
       "birthDate": "ABT 1571",
+      "deathDate": "1632-01-03",
       "birthPlace": "Sockburn, Yorkshire, England",
       "sex": "F"
     },
@@ -5209,10 +5219,10 @@
       "displayName": "Sir. John",
       "birthUnionId": "F194",
       "spouseUnionIds": [],
-      "deathDate": "1634-06-30",
-      "deathPlace": "East Riding, Yorkshire, England",
       "birthDate": "1570",
+      "deathDate": "1634-06-30",
       "birthPlace": "Sockburn, Durham, England",
+      "deathPlace": "East Riding, Yorkshire, England",
       "sex": "M"
     },
     "I485": {
@@ -5263,10 +5273,10 @@
       "spouseUnionIds": [
         "F24"
       ],
-      "deathDate": "2003-05-04",
-      "deathPlace": "Florence, Italy",
       "birthDate": "1920-11-08",
+      "deathDate": "2003-05-04",
       "birthPlace": "Palermo, Palermo, Sicily, Italy",
+      "deathPlace": "Florence, Italy",
       "sex": "M"
     },
     "I490": {
@@ -5320,10 +5330,10 @@
       "displayName": "Giuseppe Kirchmayer",
       "birthUnionId": "F199",
       "spouseUnionIds": [],
-      "deathDate": "1942-02-21",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1877-02-27",
+      "deathDate": "1942-02-21",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
       "sex": "M"
     },
     "I496": {
@@ -5331,10 +5341,10 @@
       "displayName": "Pio Kirchmayer",
       "birthUnionId": "F199",
       "spouseUnionIds": [],
-      "deathDate": "1878-02-21",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1878-02-12",
+      "deathDate": "1878-02-21",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
       "sex": "M"
     },
     "I497": {
@@ -5351,8 +5361,8 @@
       "displayName": "Giovanni Kirchmayer",
       "birthUnionId": "F199",
       "spouseUnionIds": [],
-      "deathDate": "1963-10-24",
       "birthDate": "1882-12-10",
+      "deathDate": "1963-10-24",
       "birthPlace": "Zara, Dalmatia",
       "sex": "M"
     },
@@ -5361,8 +5371,8 @@
       "displayName": "Karl ERBE",
       "birthUnionId": "F141",
       "spouseUnionIds": [],
-      "deathDate": "1852",
       "birthDate": "1808-08-29",
+      "deathDate": "1852",
       "birthPlace": "Rakvere Linn, Estonia",
       "sex": "M"
     },
@@ -5373,12 +5383,12 @@
       "spouseUnionIds": [
         "F2"
       ],
-      "personPage": "people/jacqueline-caroline-evans-i5.md",
       "birthDate": "1983-09-13",
+      "birthPlace": "Camden, London, England",
       "alsoKnownAs": [
         "Jacqueline Evans"
       ],
-      "birthPlace": "Camden, London, England",
+      "personPage": "people/jacqueline-caroline-evans-i5.md",
       "sex": "F"
     },
     "I50": {
@@ -5388,10 +5398,10 @@
       "spouseUnionIds": [
         "F25"
       ],
-      "deathDate": "2004-04-15",
-      "deathPlace": "Florence, Italy",
       "birthDate": "1950-08-05",
+      "deathDate": "2004-04-15",
       "birthPlace": "Florence, Italy",
+      "deathPlace": "Florence, Italy",
       "sex": "F"
     },
     "I500": {
@@ -5399,10 +5409,10 @@
       "displayName": "Mathilde ERBE",
       "birthUnionId": "F141",
       "spouseUnionIds": [],
-      "deathDate": "1892-09-29",
-      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "birthDate": "1810-09-17",
+      "deathDate": "1892-09-29",
       "birthPlace": "Rakvere Linn, Estonia",
+      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "sex": "F"
     },
     "I501": {
@@ -5410,10 +5420,10 @@
       "displayName": "Carl ERBE",
       "birthUnionId": "F141",
       "spouseUnionIds": [],
-      "deathDate": "1872-04-16",
-      "deathPlace": "Haapsalu Linn, Haapsalu linn, Estonia",
       "birthDate": "1812-05-30",
+      "deathDate": "1872-04-16",
       "birthPlace": "Rakvere Linn, Estonia",
+      "deathPlace": "Haapsalu Linn, Haapsalu linn, Estonia",
       "sex": "M"
     },
     "I502": {
@@ -5421,10 +5431,10 @@
       "displayName": "Alexander* ERBE",
       "birthUnionId": "F141",
       "spouseUnionIds": [],
-      "deathDate": "1882-12-09",
-      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "birthDate": "1818-09-15",
+      "deathDate": "1882-12-09",
       "birthPlace": "Pärnu, Pärnu linn, Estonia",
+      "deathPlace": "Rīga, Rīga, Vidzeme, Latvia",
       "sex": "M"
     },
     "I503": {
@@ -5432,10 +5442,10 @@
       "displayName": "Emil ERBE",
       "birthUnionId": "F140",
       "spouseUnionIds": [],
-      "deathDate": "1881",
-      "deathPlace": "Khabarovsk, Russia",
       "birthDate": "ABT 1841",
+      "deathDate": "1881",
       "birthPlace": "Saint Petersburg, Russia",
+      "deathPlace": "Khabarovsk, Russia",
       "sex": "M"
     },
     "I504": {
@@ -5452,15 +5462,15 @@
       "displayName": "Eugen ERBE",
       "birthUnionId": "F140",
       "spouseUnionIds": [],
-      "deathDate": "1908-01-22",
-      "role": "Jurist; Tallinna linnanõunik ja aselinnapea",
-      "personPage": "people/eugen-edmund-erbe.md",
-      "deathPlace": "Reval",
       "birthDate": "1847-11-05",
+      "deathDate": "1908-01-22",
+      "birthPlace": "Reval",
+      "deathPlace": "Reval",
       "alsoKnownAs": [
         "Eugen Edmund Eduard Erbe"
       ],
-      "birthPlace": "Reval",
+      "personPage": "people/eugen-edmund-erbe.md",
+      "role": "Jurist; Tallinna linnanõunik ja aselinnapea",
       "sex": "M"
     },
     "I506": {
@@ -5477,10 +5487,10 @@
       "displayName": "Karl ERBE",
       "birthUnionId": "F140",
       "spouseUnionIds": [],
-      "deathDate": "1886",
-      "deathPlace": "Moscow, Russia",
       "birthDate": "1851-06-06",
+      "deathDate": "1886",
       "birthPlace": "Reval (Tallinn), Harjumaa",
+      "deathPlace": "Moscow, Russia",
       "sex": "M"
     },
     "I508": {
@@ -5488,10 +5498,10 @@
       "displayName": "Alexander ERBE",
       "birthUnionId": "F140",
       "spouseUnionIds": [],
-      "deathDate": "1909",
-      "deathPlace": "Ivanovo, Russia",
       "birthDate": "1853-12-18",
+      "deathDate": "1909",
       "birthPlace": "Reval (Tallinn), Harjumaa",
+      "deathPlace": "Ivanovo, Russia",
       "sex": "M"
     },
     "I509": {
@@ -5517,10 +5527,10 @@
       "displayName": "Christina Eylandt",
       "birthUnionId": "F143",
       "spouseUnionIds": [],
-      "deathDate": "1835-04-29",
-      "deathPlace": "Fellin=Viljandi, Viljandi Parish, Viljandi County, Estonia",
       "birthDate": "ABT 1767",
+      "deathDate": "1835-04-29",
       "birthPlace": "Lihula, Lihula Parish, Lääne County, Estonia",
+      "deathPlace": "Fellin=Viljandi, Viljandi Parish, Viljandi County, Estonia",
       "sex": "F"
     },
     "I511": {
@@ -5555,10 +5565,10 @@
       "displayName": "Hans Eiland",
       "birthUnionId": "F143",
       "spouseUnionIds": [],
-      "deathDate": "1791-06-12",
-      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "birthDate": "1790-12-22",
+      "deathDate": "1791-06-12",
       "birthPlace": "Kirbla Parish, Lääne County, Estonia",
+      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "sex": "M"
     },
     "I515": {
@@ -5602,10 +5612,10 @@
       "displayName": "Amalia Eiland",
       "birthUnionId": "F143",
       "spouseUnionIds": [],
-      "deathDate": "1795-03-25",
-      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "birthDate": "1792-11-18",
+      "deathDate": "1795-03-25",
       "birthPlace": "Kirbla Parish, Lääne County, Estonia",
+      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "sex": "F"
     },
     "I52": {
@@ -5613,8 +5623,8 @@
       "displayName": "Alain QUINN",
       "birthUnionId": "F25",
       "spouseUnionIds": [],
-      "deathDate": "2016-07-26",
       "birthDate": "1982-11-13",
+      "deathDate": "2016-07-26",
       "sex": "M"
     },
     "I520": {
@@ -5622,10 +5632,10 @@
       "displayName": "Eleonora Eiland",
       "birthUnionId": "F143",
       "spouseUnionIds": [],
-      "deathDate": "1795-03-24",
-      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "birthDate": "1794-01-16",
+      "deathDate": "1795-03-24",
       "birthPlace": "Kirbla Parish, Lääne County, Estonia",
+      "deathPlace": "Kirbla Parish, Lääne County, Estonia",
       "sex": "F"
     },
     "I521": {
@@ -5642,10 +5652,10 @@
       "displayName": "Jakob Eylandt",
       "birthUnionId": "F142",
       "spouseUnionIds": [],
-      "deathDate": "ABT 1865",
-      "deathPlace": "Dorogobuzh, Russia",
       "birthDate": "1820-03-14",
+      "deathDate": "ABT 1865",
       "birthPlace": "Talinn, Estonia",
+      "deathPlace": "Dorogobuzh, Russia",
       "sex": "M"
     },
     "I523": {
@@ -5662,8 +5672,8 @@
       "displayName": "Elisabeth Eylandt",
       "birthUnionId": "F142",
       "spouseUnionIds": [],
-      "deathDate": "BET 1845 AND 1850",
       "birthDate": "1804-06-20",
+      "deathDate": "BET 1845 AND 1850",
       "birthPlace": "Talinn, Estonia",
       "sex": "F"
     },
@@ -5681,10 +5691,10 @@
       "displayName": "Johann Eylandt",
       "birthUnionId": "F142",
       "spouseUnionIds": [],
-      "deathDate": "1890-06-28",
-      "deathPlace": "Talinn, Estonia",
       "birthDate": "1821-05-10",
+      "deathDate": "1890-06-28",
       "birthPlace": "Reval (Tallinn), Harju County, Estonia",
+      "deathPlace": "Talinn, Estonia",
       "sex": "M"
     },
     "I527": {
@@ -5701,10 +5711,10 @@
       "displayName": "Therese Eylandt",
       "birthUnionId": "F142",
       "spouseUnionIds": [],
-      "deathDate": "1856-01-10",
-      "deathPlace": "Haapsalu Linn, Haapsalu linn, Estonia",
       "birthDate": "1813-12-17",
+      "deathDate": "1856-01-10",
       "birthPlace": "Talinn, Estonia",
+      "deathPlace": "Haapsalu Linn, Haapsalu linn, Estonia",
       "sex": "F"
     },
     "I529": {
@@ -5714,11 +5724,11 @@
       "spouseUnionIds": [
         "F200"
       ],
-      "deathDate": "1607",
-      "personPage": "people/henry-lawson-of-nesham-abbey.md",
-      "deathPlace": "Durham, Durham, England",
       "birthDate": "1530",
+      "deathDate": "1607",
       "birthPlace": "Durham, Durham, England",
+      "deathPlace": "Durham, Durham, England",
+      "personPage": "people/henry-lawson-of-nesham-abbey.md",
       "sex": "M"
     },
     "I53": {
@@ -5726,10 +5736,10 @@
       "displayName": "Pietro ADDOBBATI",
       "birthUnionId": "F10",
       "spouseUnionIds": [],
-      "deathDate": "1930-09-11",
-      "deathPlace": "Trieste, Provincia di Trieste, Friuli-Venezia Giulia, Italy",
       "birthDate": "1891-05-20",
+      "deathDate": "1930-09-11",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Trieste, Provincia di Trieste, Friuli-Venezia Giulia, Italy",
       "sex": "M"
     },
     "I530": {
@@ -5739,11 +5749,11 @@
       "spouseUnionIds": [
         "F200"
       ],
-      "deathDate": "1580",
-      "personPage": "people/frances-conyers.md",
-      "deathPlace": "Bath, Somerset, England",
       "birthDate": "1532",
+      "deathDate": "1580",
       "birthPlace": "Layton, Durham, England",
+      "deathPlace": "Bath, Somerset, England",
+      "personPage": "people/frances-conyers.md",
       "sex": "F"
     },
     "I531": {
@@ -5759,8 +5769,8 @@
       "displayName": "Ann Lawson",
       "birthUnionId": "F200",
       "spouseUnionIds": [],
-      "deathDate": "1565",
       "birthDate": "1565",
+      "deathDate": "1565",
       "sex": "F"
     },
     "I533": {
@@ -5784,8 +5794,8 @@
       "displayName": "Barbara Lawson",
       "birthUnionId": "F200",
       "spouseUnionIds": [],
-      "deathDate": "1572",
       "birthDate": "1571",
+      "deathDate": "1572",
       "sex": "F"
     },
     "I536": {
@@ -5801,8 +5811,8 @@
       "displayName": "Thomas Lawson",
       "birthUnionId": "F200",
       "spouseUnionIds": [],
-      "deathDate": "1576",
       "birthDate": "1575",
+      "deathDate": "1576",
       "sex": "M"
     },
     "I538": {
@@ -5810,10 +5820,10 @@
       "displayName": "James Unknown",
       "birthUnionId": "F200",
       "spouseUnionIds": [],
-      "deathDate": "1631-10-20",
-      "deathPlace": "England, United Kingdom",
       "birthDate": "JUL 1575",
+      "deathDate": "1631-10-20",
       "birthPlace": "Neesham, Durham, England, United Kingdom",
+      "deathPlace": "England, United Kingdom",
       "sex": "M"
     },
     "I539": {
@@ -5831,11 +5841,11 @@
       "spouseUnionIds": [
         "F27"
       ],
-      "deathDate": "1926-06-20",
-      "personPage": "people/simeone-gilberto-addobbati.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1851-02-04",
+      "deathDate": "1926-06-20",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/simeone-gilberto-addobbati.md",
       "sex": "M"
     },
     "I540": {
@@ -5898,10 +5908,10 @@
       "displayName": "Christian Busse",
       "birthUnionId": "F145",
       "spouseUnionIds": [],
-      "deathDate": "1807-05-28",
-      "deathPlace": "Talinn, Estonia",
       "birthDate": "1745-04-25",
+      "deathDate": "1807-05-28",
       "birthPlace": "Talinn, Estonia",
+      "deathPlace": "Talinn, Estonia",
       "sex": "M"
     },
     "I548": {
@@ -5920,8 +5930,8 @@
       "spouseUnionIds": [
         "F201"
       ],
-      "deathDate": "BEF 1834",
       "birthDate": "ABT 1769",
+      "deathDate": "BEF 1834",
       "birthPlace": "Võnnu Parish, Tartu County, Estonia",
       "sex": "F"
     },
@@ -5932,11 +5942,11 @@
       "spouseUnionIds": [
         "F14"
       ],
-      "deathDate": "1851-03-13",
-      "personPage": "people/domenica-vincenza-coltelli.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1786-04-04",
+      "deathDate": "1851-03-13",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/domenica-vincenza-coltelli.md",
       "sex": "F"
     },
     "I550": {
@@ -5944,10 +5954,10 @@
       "displayName": "Anna Busse",
       "birthUnionId": "F201",
       "spouseUnionIds": [],
-      "deathDate": "1870-03-31",
-      "deathPlace": "Talinn, Estonia",
       "birthDate": "1792-10-30",
+      "deathDate": "1870-03-31",
       "birthPlace": "Viljandi (Fellin), Viljandi County, Estonia",
+      "deathPlace": "Talinn, Estonia",
       "sex": "F"
     },
     "I551": {
@@ -5990,10 +6000,10 @@
       "spouseUnionIds": [
         "F203"
       ],
-      "deathDate": "DEC 1821",
-      "deathPlace": "Limerick, County Limerick, Ireland",
       "birthDate": "ABT 1730",
+      "deathDate": "DEC 1821",
       "birthPlace": "County Limerick, Ireland",
+      "deathPlace": "Limerick, County Limerick, Ireland",
       "sex": "F"
     },
     "I556": {
@@ -6001,9 +6011,9 @@
       "displayName": "Anne Roche",
       "birthUnionId": "F203",
       "spouseUnionIds": [],
-      "deathPlace": "County Waterford, Ireland",
       "birthDate": "ABT 1756",
       "birthPlace": "County Limerick, Ireland",
+      "deathPlace": "County Waterford, Ireland",
       "sex": "F"
     },
     "I557": {
@@ -6011,10 +6021,10 @@
       "displayName": "Alice Brathwayt",
       "birthUnionId": "F99",
       "spouseUnionIds": [],
-      "deathDate": "1666-05-23",
-      "deathPlace": "Burton-in-wirral, Cheshire, England",
       "birthDate": "1623-09-25",
+      "deathDate": "1666-05-23",
       "birthPlace": "Kendal, Cumbria, England, United Kingdom",
+      "deathPlace": "Burton-in-wirral, Cheshire, England",
       "sex": "F"
     },
     "I558": {
@@ -6042,8 +6052,8 @@
       "spouseUnionIds": [
         "F26"
       ],
-      "personPage": "people/giuseppe-rovaro-brizzi.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/giuseppe-rovaro-brizzi.md",
       "sex": "M"
     },
     "I560": {
@@ -6062,11 +6072,11 @@
       "spouseUnionIds": [
         "F206"
       ],
-      "deathDate": "1920-03-11",
-      "personPage": "people/lydia-siebert.md",
-      "deathPlace": "Grebblo, Novgorod Province, Russia",
       "birthDate": "1873-07-06",
+      "deathDate": "1920-03-11",
       "birthPlace": "Tallinn, Estonia",
+      "deathPlace": "Grebblo, Novgorod Province, Russia",
+      "personPage": "people/lydia-siebert.md",
       "sex": "F"
     },
     "I562": {
@@ -6076,11 +6086,11 @@
       "spouseUnionIds": [
         "F207"
       ],
-      "personPage": "people/cuno-von-frey.md",
       "alsoKnownAs": [
         "Cuno Alphons von Frey",
         "Kuno von Frey"
       ],
+      "personPage": "people/cuno-von-frey.md",
       "sex": "M"
     },
     "I563": {
@@ -6142,8 +6152,8 @@
       "spouseUnionIds": [
         "F26"
       ],
-      "personPage": "people/anastasia-castellanich.md",
       "birthPlace": "Zara, Dalmatia",
+      "personPage": "people/anastasia-castellanich.md",
       "sex": "F"
     },
     "I570": {
@@ -6184,11 +6194,11 @@
       "spouseUnionIds": [
         "F209"
       ],
-      "deathDate": "1881",
-      "personPage": "people/michael-shea-i574.md",
-      "deathPlace": "County Cork, Ireland",
       "birthDate": "1811",
+      "deathDate": "1881",
       "birthPlace": "County Cork, Ireland",
+      "deathPlace": "County Cork, Ireland",
+      "personPage": "people/michael-shea-i574.md",
       "sex": "M"
     },
     "I575": {
@@ -6198,11 +6208,11 @@
       "spouseUnionIds": [
         "F209"
       ],
-      "deathDate": "1893",
-      "personPage": "people/norry-buckley-i575.md",
-      "deathPlace": "County Cork, Ireland",
       "birthDate": "1821",
+      "deathDate": "1893",
       "birthPlace": "County Cork, Ireland",
+      "deathPlace": "County Cork, Ireland",
+      "personPage": "people/norry-buckley-i575.md",
       "sex": "F"
     },
     "I58": {
@@ -6212,8 +6222,8 @@
       "spouseUnionIds": [
         "F27"
       ],
-      "deathDate": "1943-12-27",
       "birthDate": "1863-03-31",
+      "deathDate": "1943-12-27",
       "birthPlace": "Zara, Dalmatia",
       "sex": "F"
     },
@@ -6224,8 +6234,8 @@
       "spouseUnionIds": [
         "F28"
       ],
-      "deathDate": "1882-12-07",
       "birthDate": "1815-01-12",
+      "deathDate": "1882-12-07",
       "birthPlace": "Genoa, Metropolitan City of Genoa, Liguria, Italy",
       "sex": "M"
     },
@@ -6234,9 +6244,9 @@
       "displayName": "Sloan LEWIS",
       "birthUnionId": "F2",
       "spouseUnionIds": [],
-      "personPage": "people/sloan-carmen-lewis.md",
       "birthDate": "2018-09-29",
       "birthPlace": "Los Gatos, California, United States",
+      "personPage": "people/sloan-carmen-lewis.md",
       "sex": "F"
     },
     "I60": {
@@ -6246,10 +6256,10 @@
       "spouseUnionIds": [
         "F29"
       ],
-      "deathDate": "1865-09-08",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1784-09-29",
+      "deathDate": "1865-09-08",
       "birthPlace": "Genoa, Metropolitan City of Genoa, Liguria, Italy",
+      "deathPlace": "Zara, Dalmatia",
       "sex": "M"
     },
     "I61": {
@@ -6280,9 +6290,9 @@
         "F31"
       ],
       "deathDate": "1866-04-05",
-      "personPage": "people/casimiro-carobbi.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthPlace": "Senj, Lika-Senj, Croatia",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/casimiro-carobbi.md",
       "sex": "M"
     },
     "I64": {
@@ -6292,11 +6302,11 @@
       "spouseUnionIds": [
         "F31"
       ],
-      "deathDate": "1860-04-24",
-      "personPage": "people/marianna-billicich.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1795",
+      "deathDate": "1860-04-24",
       "birthPlace": "Cattaro, Dalmatia, Austria",
+      "deathPlace": "Zara, Dalmatia",
+      "personPage": "people/marianna-billicich.md",
       "sex": "F"
     },
     "I65": {
@@ -6307,9 +6317,9 @@
         "F32"
       ],
       "deathDate": "1822",
-      "personPage": "people/giovanni-battista-carobbi.md",
-      "deathPlace": "before 1822",
       "birthPlace": "Croatia",
+      "deathPlace": "before 1822",
+      "personPage": "people/giovanni-battista-carobbi.md",
       "sex": "M"
     },
     "I66": {
@@ -6320,9 +6330,9 @@
         "F33"
       ],
       "deathDate": "1828",
-      "personPage": "people/jakov-bilicic.md",
-      "deathPlace": "about 1828",
       "birthPlace": "Cattaro, Dalmatia",
+      "deathPlace": "about 1828",
+      "personPage": "people/jakov-bilicic.md",
       "sex": "M"
     },
     "I67": {
@@ -6330,8 +6340,8 @@
       "displayName": "Roberto ZERAUSCHEK",
       "birthUnionId": "F13",
       "spouseUnionIds": [],
-      "deathDate": "1964-06-05",
       "birthDate": "1891-01-07",
+      "deathDate": "1964-06-05",
       "sex": "M"
     },
     "I68": {
@@ -6353,9 +6363,9 @@
       "displayName": "Archer LEWIS",
       "birthUnionId": "F2",
       "spouseUnionIds": [],
-      "personPage": "people/archer-lewis.md",
       "birthDate": "2016-10-14",
       "birthPlace": "Los Gatos, California, United States",
+      "personPage": "people/archer-lewis.md",
       "sex": "M"
     },
     "I70": {
@@ -6387,10 +6397,10 @@
       "displayName": "Brynmor LEWIS",
       "birthUnionId": "F7",
       "spouseUnionIds": [],
-      "nationality": "British",
-      "personPage": "people/brynmor-keith-lewis.md",
       "birthDate": "1934",
       "birthPlace": "Merthyr Tydfil, Glamorgan, Wales, United Kingdom",
+      "personPage": "people/brynmor-keith-lewis.md",
+      "nationality": "British",
       "sex": "M"
     },
     "I74": {
@@ -6407,14 +6417,14 @@
       "displayName": "Pietro ADDOBBATI",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "deathDate": "1832-11-04",
-      "role": "Lawyer, Knight of the Golden Spur, noble of Nin",
-      "personPage": "people/dr-pietro-addobbati.md",
-      "deathPlace": "Zara, Dalmatia",
       "birthDate": "1769",
+      "deathDate": "1832-11-04",
+      "deathPlace": "Zara, Dalmatia",
       "alsoKnownAs": [
         "Dr. Petar Addobbati"
       ],
+      "personPage": "people/dr-pietro-addobbati.md",
+      "role": "Lawyer, Knight of the Golden Spur, noble of Nin",
       "sex": "M"
     },
     "I76": {
@@ -6424,16 +6434,16 @@
       "spouseUnionIds": [
         "F6"
       ],
-      "deathDate": "1961-06-26",
-      "role": "Daughter of Fanny + Julien; married Étienne Stump",
-      "personPage": "people/henriette-bottin.md",
-      "era": "Qajar – Pahlavi transition",
       "birthDate": "1886-03-06",
+      "deathDate": "1961-06-26",
+      "birthPlace": "Tehran, Persia",
       "birthDateAlt": "1888-06-26",
+      "era": "Qajar – Pahlavi transition",
       "alsoKnownAs": [
         "Henriette Louise Bottin"
       ],
-      "birthPlace": "Tehran, Persia",
+      "personPage": "people/henriette-bottin.md",
+      "role": "Daughter of Fanny + Julien; married Étienne Stump",
       "sex": "F"
     },
     "I77": {
@@ -6443,12 +6453,12 @@
       "spouseUnionIds": [
         "F38"
       ],
-      "nationality": "French",
-      "role": "Engineer; Ministry of War",
-      "personPage": "people/julien-bottin.md",
+      "birthDate": "1853-06-29",
+      "birthPlace": "Nice, Saint-Barthélemy",
       "era": "Late Qajar – early 20th c.",
-      "birthDate": "1853-07-01",
-      "birthPlace": "Saint Barthélemy, Nice, France",
+      "personPage": "people/julien-bottin.md",
+      "role": "Engineer; Ministry of War",
+      "nationality": "French",
       "sex": "M"
     },
     "I78": {
@@ -6458,17 +6468,17 @@
       "spouseUnionIds": [
         "F38"
       ],
-      "deathDate": "1938-11-06",
+      "birthDate": "1854-06-09",
       "burialPlace": "Tehran Protestant Cemetery",
-      "role": "Daughter of Anna + Edward; married Julien Bottin",
-      "personPage": "people/fanny-burgess.md",
+      "deathDate": "1938-11-06",
+      "birthPlace": "Tehran, Iran",
       "deathPlace": "Tehran, Iran",
       "era": "Late Qajar",
-      "birthDate": "1854-06-09",
       "alsoKnownAs": [
         "Fanny Burgess Bottin"
       ],
-      "birthPlace": "Tehran, Iran",
+      "personPage": "people/fanny-burgess.md",
+      "role": "Daughter of Anna + Edward; married Julien Bottin",
       "sex": "F"
     },
     "I79": {
@@ -6478,18 +6488,18 @@
       "spouseUnionIds": [
         "F39"
       ],
-      "deathDate": "1855-06-18",
+      "birthDate": "1810",
       "burialPlace": "Armenian cemetery outside the walls of Tabriz",
-      "nationality": "British",
-      "role": "Merchant, translator, King's Dragoman and Interpreter of Oriental Languages, founding editor of Iran's state gazette, publisher of Iran's first confidential intelligence bulletin, Iran's first press censor",
-      "personPage": "people/edward-burgess.md",
+      "deathDate": "1855-06-18",
+      "birthPlace": "England",
       "deathPlace": "Tabriz, Iran",
       "era": "Qajar",
-      "birthDate": "1810",
       "alsoKnownAs": [
         "Berjīs Ṣāḥeb (برجیس صاحب)"
       ],
-      "birthPlace": "England",
+      "personPage": "people/edward-burgess.md",
+      "role": "Merchant, translator, King's Dragoman and Interpreter of Oriental Languages, founding editor of Iran's state gazette, publisher of Iran's first confidential intelligence bulletin, Iran's first press censor",
+      "nationality": "British",
       "sex": "M"
     },
     "I8": {
@@ -6500,14 +6510,14 @@
         "F4",
         "F36"
       ],
-      "deathDate": "2000-08-22",
-      "burialPlace": "Sirmione, Province of Brescia, Lombardy, Italy",
-      "nationality": "British",
-      "role": "Major / District Commissioner / Under Secretary",
-      "personPage": "people/david-john-lewis.md",
-      "deathPlace": "Brighton and Hove, Sussex, England, United Kingdom",
       "birthDate": "1918-10-02",
+      "burialPlace": "Sirmione, Province of Brescia, Lombardy, Italy",
+      "deathDate": "2000-08-22",
       "birthPlace": "Merthyr Tydfil, Glamorgan, Wales, United Kingdom",
+      "deathPlace": "Brighton and Hove, Sussex, England, United Kingdom",
+      "personPage": "people/david-john-lewis.md",
+      "role": "Major / District Commissioner / Under Secretary",
+      "nationality": "British",
       "sex": "M"
     },
     "I80": {
@@ -6517,14 +6527,14 @@
       "spouseUnionIds": [
         "F39"
       ],
-      "role": "Court and diplomatic circles",
-      "personPage": "people/anna-saginian.md",
-      "era": "Qajar",
       "birthDate": "~1830",
-      "birthDateAlt": "1815",
+      "deathDate": "8 January 1892, Tehran",
       "birthPlace": "Tabrīz, Iran",
-      "deathDate": "1892-01-08",
       "deathPlace": "Tehran, Iran",
+      "birthDateAlt": "1815",
+      "era": "Qajar",
+      "personPage": "people/anna-saginian.md",
+      "role": "Court and diplomatic circles",
       "sex": "F"
     },
     "I81": {
@@ -6534,12 +6544,12 @@
       "spouseUnionIds": [
         "F40"
       ],
-      "deathDate": "1863",
-      "role": "Banker, economist, editor",
-      "personPage": "people/henry-burgess.md",
-      "deathPlace": "City of London",
       "birthDate": "1780-07-07",
+      "deathDate": "1863",
       "birthPlace": "Hinckley, Leicestershire, England",
+      "deathPlace": "City of London",
+      "personPage": "people/henry-burgess.md",
+      "role": "Banker, economist, editor",
       "sex": "M"
     },
     "I82": {
@@ -6549,11 +6559,11 @@
       "spouseUnionIds": [
         "F40"
       ],
-      "deathDate": "1847",
-      "personPage": "people/frances-ridsdale.md",
-      "deathPlace": "Brighton, Sussex",
       "birthDate": "1784-06-10",
+      "deathDate": "1847",
       "birthPlace": "Wakefield, All Saints, Yorkshire, England",
+      "deathPlace": "Brighton, Sussex",
+      "personPage": "people/frances-ridsdale.md",
       "sex": "F"
     },
     "I83": {
@@ -6561,8 +6571,8 @@
       "displayName": "Charles BURGESS",
       "birthUnionId": "F40",
       "spouseUnionIds": [],
-      "deathDate": "1854",
       "birthDate": "1805",
+      "deathDate": "1854",
       "sex": "M"
     },
     "I84": {
@@ -6570,8 +6580,8 @@
       "displayName": "Joseph BURGESS",
       "birthUnionId": "F40",
       "spouseUnionIds": [],
-      "deathDate": "1832",
       "birthDate": "1813",
+      "deathDate": "1832",
       "sex": "M"
     },
     "I85": {
@@ -6579,8 +6589,8 @@
       "displayName": "George BURGESS",
       "birthUnionId": "F40",
       "spouseUnionIds": [],
-      "deathDate": "1900",
       "birthDate": "1817",
+      "deathDate": "1900",
       "sex": "M"
     },
     "I86": {
@@ -6590,11 +6600,11 @@
       "spouseUnionIds": [
         "F41"
       ],
-      "deathDate": "1807-03-26",
-      "personPage": "people/joseph-burgess.md",
-      "deathPlace": "Leicester, Leicestershire",
       "birthDate": "1735-11-14",
+      "deathDate": "1807-03-26",
       "birthPlace": "Leicester, Leicestershire, England",
+      "deathPlace": "Leicester, Leicestershire",
+      "personPage": "people/joseph-burgess.md",
       "sex": "M"
     },
     "I87": {
@@ -6604,10 +6614,10 @@
       "spouseUnionIds": [
         "F41"
       ],
-      "deathDate": "1828",
-      "personPage": "people/sarah-airey.md",
       "birthDate": "1741-02-22",
+      "deathDate": "1828",
       "birthPlace": "Kendal, Westmorland, England",
+      "personPage": "people/sarah-airey.md",
       "sex": "F"
     },
     "I88": {
@@ -6617,10 +6627,10 @@
       "spouseUnionIds": [
         "F42"
       ],
-      "deathDate": "1777-08-31",
-      "personPage": "people/joseph-airey.md",
       "birthDate": "1701-04-10",
+      "deathDate": "1777-08-31",
       "birthPlace": "England",
+      "personPage": "people/joseph-airey.md",
       "sex": "M"
     },
     "I89": {
@@ -6630,10 +6640,10 @@
       "spouseUnionIds": [
         "F42"
       ],
-      "deathDate": "1774-02-23",
-      "personPage": "people/sarah-grave.md",
       "birthDate": "1704-02-28",
+      "deathDate": "1774-02-23",
       "birthPlace": "England",
+      "personPage": "people/sarah-grave.md",
       "sex": "F"
     },
     "I9": {
@@ -6643,12 +6653,12 @@
       "spouseUnionIds": [
         "F4"
       ],
-      "deathDate": "2000-12-20",
-      "burialPlace": "Sirmione, Province of Brescia, Lombardy, Italy",
-      "personPage": "people/fulvia-ottilia-antonia-zerauschek.md",
-      "deathPlace": "Hove, The City of Brighton and Hove, England, United Kingdom",
       "birthDate": "1923-11-10",
+      "burialPlace": "Sirmione, Province of Brescia, Lombardy, Italy",
+      "deathDate": "2000-12-20",
       "birthPlace": "Zara, Dalmatia",
+      "deathPlace": "Hove, The City of Brighton and Hove, England, United Kingdom",
+      "personPage": "people/fulvia-ottilia-antonia-zerauschek.md",
       "sex": "F"
     },
     "I90": {
@@ -6658,9 +6668,9 @@
       "spouseUnionIds": [
         "F43"
       ],
+      "birthDate": "1671",
       "deathDate": "1722-11",
       "personPage": "people/joseph-grave.md",
-      "birthDate": "1671",
       "sex": "M"
     },
     "I91": {
@@ -6670,9 +6680,9 @@
       "spouseUnionIds": [
         "F43"
       ],
+      "birthDate": "1679-06-14",
       "deathDate": "1709-05-07",
       "personPage": "people/sarah-becke.md",
-      "birthDate": "1679-06-14",
       "sex": "F"
     },
     "I92": {
@@ -6682,12 +6692,12 @@
       "spouseUnionIds": [
         "F44"
       ],
-      "deathDate": "1708-06",
-      "burialPlace": "Westmorland, England",
-      "personPage": "people/thomas-grave.md",
-      "deathPlace": "Orest Head, Westmorland, England",
       "birthDate": "1633",
+      "burialPlace": "Westmorland, England",
+      "deathDate": "1708-06",
       "birthPlace": "Westmorland, England",
+      "deathPlace": "Orest Head, Westmorland, England",
+      "personPage": "people/thomas-grave.md",
       "sex": "M"
     },
     "I93": {
@@ -6697,11 +6707,11 @@
       "spouseUnionIds": [
         "F45"
       ],
-      "deathDate": "1641",
-      "personPage": "people/william-grave.md",
-      "deathPlace": "Hugill, Westmorland",
       "birthDate": "1587",
+      "deathDate": "1641",
       "birthPlace": "Kendal, Westmorland, England",
+      "deathPlace": "Hugill, Westmorland",
+      "personPage": "people/william-grave.md",
       "sex": "M"
     },
     "I94": {
@@ -6711,9 +6721,9 @@
       "spouseUnionIds": [
         "F46"
       ],
-      "personPage": "people/john-grave.md",
       "birthDate": "1560",
       "birthPlace": "Westmorland, England",
+      "personPage": "people/john-grave.md",
       "sex": "M"
     },
     "I95": {
@@ -6723,11 +6733,11 @@
       "spouseUnionIds": [
         "F45"
       ],
-      "deathDate": "1670-07",
-      "personPage": "people/elizabeth-mackereth.md",
-      "deathPlace": "Kendal, Westmorland, England",
       "birthDate": "1584-11",
+      "deathDate": "1670-07",
       "birthPlace": "Kendal, Westmorland, England",
+      "deathPlace": "Kendal, Westmorland, England",
+      "personPage": "people/elizabeth-mackereth.md",
       "sex": "F"
     },
     "I96": {
@@ -6737,11 +6747,11 @@
       "spouseUnionIds": [
         "F47"
       ],
-      "deathDate": "1611-12-09",
-      "personPage": "people/robert-mackereth.md",
-      "deathPlace": "Kendal, Westmorland, England",
       "birthDate": "APR 1559",
+      "deathDate": "1611-12-09",
       "birthPlace": "Kendal, Westmorland, England",
+      "deathPlace": "Kendal, Westmorland, England",
+      "personPage": "people/robert-mackereth.md",
       "sex": "M"
     },
     "I97": {
@@ -6771,13 +6781,13 @@
       "spouseUnionIds": [
         "F49"
       ],
-      "deathDate": "2024",
-      "personPage": "people/joseph-evans-i99.md",
       "birthDate": "ABT SEP 1914",
+      "deathDate": "2024",
+      "birthPlace": "Holborn, London, England",
       "alsoKnownAs": [
         "Joseph David Evans"
       ],
-      "birthPlace": "Holborn, London, England",
+      "personPage": "people/joseph-evans-i99.md",
       "sex": "M"
     },
     "I576": {
@@ -6785,9 +6795,9 @@
       "displayName": "Alfred Charles EVANS",
       "birthUnionId": "F50",
       "spouseUnionIds": [],
-      "personPage": "people/alfred-charles-evans-i576.md",
       "birthDate": "ABT APR 1913",
       "birthPlace": "Islington, London, England",
+      "personPage": "people/alfred-charles-evans-i576.md",
       "sex": "M"
     },
     "I577": {
@@ -6795,9 +6805,9 @@
       "displayName": "Annie EVANS",
       "birthUnionId": "F50",
       "spouseUnionIds": [],
-      "personPage": "people/annie-evans-i577.md",
       "birthDate": "ABT APR 1917",
       "birthPlace": "Islington, London, England",
+      "personPage": "people/annie-evans-i577.md",
       "sex": "F"
     },
     "I578": {
@@ -6807,9 +6817,9 @@
       "spouseUnionIds": [
         "F136"
       ],
-      "personPage": "people/dorothea-knecht.md",
       "birthDate": "Q1 1861",
       "birthPlace": "Islington, London, England",
+      "personPage": "people/dorothea-knecht.md",
       "sex": "F"
     },
     "I579": {
@@ -6819,15 +6829,15 @@
       "spouseUnionIds": [
         "F210"
       ],
-      "deathDate": "1898-09-28",
-      "personPage": "people/george-knecht.md",
-      "deathPlace": "Paddington, London, England",
       "birthDate": "ABT 1815",
+      "deathDate": "1898-09-28",
+      "birthPlace": "Wasserlos, Alzenau, Unterfranken, Bavaria, Germany",
+      "deathPlace": "Paddington, London, England",
       "alsoKnownAs": [
         "Johann George Knecht",
         "George Theodore Knecht (probate listing)"
       ],
-      "birthPlace": "Wasserlos, Alzenau, Unterfranken, Bavaria, Germany",
+      "personPage": "people/george-knecht.md",
       "sex": "M"
     },
     "I580": {
@@ -6837,14 +6847,14 @@
       "spouseUnionIds": [
         "F210"
       ],
-      "personPage": "people/eliza-knecht.md",
       "birthDate": "ABT 1828",
+      "birthPlace": "Bethnal Green, London, England",
       "alsoKnownAs": [
         "Sarah Eliza Victoria Knecht",
         "Eliza Thorbourn",
         "Eliza Knecht"
       ],
-      "birthPlace": "Bethnal Green, London, England",
+      "personPage": "people/eliza-knecht.md",
       "sex": "F"
     },
     "I598": {
@@ -6854,11 +6864,11 @@
       "spouseUnionIds": [
         "F213"
       ],
-      "deathDate": "Q2 1863",
-      "personPage": "people/james-glasscock-i598.md",
-      "deathPlace": "Bethnal Green, London, England",
       "birthDate": "ABT 1794",
+      "deathDate": "Q2 1863",
       "birthPlace": "Stepney, London, England",
+      "deathPlace": "Bethnal Green, London, England",
+      "personPage": "people/james-glasscock-i598.md",
       "sex": "M"
     },
     "I599": {
@@ -6868,9 +6878,9 @@
       "spouseUnionIds": [
         "F213"
       ],
-      "personPage": "people/sarah-ann-holles-i599.md",
       "birthDate": "~1809",
       "birthPlace": "Bethnal Green, London, England",
+      "personPage": "people/sarah-ann-holles-i599.md",
       "sex": "F"
     },
     "I600": {
@@ -6880,9 +6890,9 @@
       "spouseUnionIds": [
         "F214"
       ],
-      "personPage": "people/john-glasscock-i600.md",
       "birthDate": "1773-02-14",
       "birthPlace": "Whitechapel, London, England",
+      "personPage": "people/john-glasscock-i600.md",
       "sex": "M"
     },
     "I601": {
@@ -6902,9 +6912,9 @@
       "spouseUnionIds": [
         "F215"
       ],
-      "personPage": "people/abraham-glasscock-i602.md",
       "birthDate": "ABT 1735",
       "birthPlace": "Bishop's Stortford, Hertfordshire, England",
+      "personPage": "people/abraham-glasscock-i602.md",
       "sex": "M"
     },
     "I603": {
@@ -6924,11 +6934,11 @@
       "spouseUnionIds": [
         "F216"
       ],
-      "deathDate": "~1738",
-      "personPage": "people/abraham-glascock-i604.md",
-      "deathPlace": "Bishop's Stortford, Hertfordshire, England",
       "birthDate": "~1703",
+      "deathDate": "~1738",
       "birthPlace": "Bishop's Stortford, Hertfordshire, England",
+      "deathPlace": "Bishop's Stortford, Hertfordshire, England",
+      "personPage": "people/abraham-glascock-i604.md",
       "sex": "M"
     },
     "I605": {
@@ -6948,9 +6958,9 @@
       "spouseUnionIds": [
         "F190"
       ],
-      "personPage": "people/catherine-burton-evans-i608.md",
       "birthDate": "ABT 1824",
       "birthPlace": "Clapton, Hackney, London, England",
+      "personPage": "people/catherine-burton-evans-i608.md",
       "sex": "F"
     },
     "I609": {
@@ -6960,9 +6970,9 @@
       "spouseUnionIds": [
         "F218"
       ],
-      "personPage": "people/david-lewis-briton-ferry.md",
       "birthDate": "1794-01-07",
       "birthPlace": "Briton Ferry, Glamorganshire, Wales",
+      "personPage": "people/david-lewis-briton-ferry.md",
       "sex": "M"
     },
     "I610": {
@@ -6972,8 +6982,8 @@
       "spouseUnionIds": [
         "F218"
       ],
-      "personPage": "people/ann-davies-briton-ferry.md",
       "birthPlace": "Briton Ferry, Glamorganshire, Wales",
+      "personPage": "people/ann-davies-briton-ferry.md",
       "sex": "F"
     },
     "I611": {
@@ -6983,8 +6993,8 @@
       "spouseUnionIds": [
         "F219"
       ],
-      "personPage": "people/william-lewis-briton-ferry.md",
       "birthPlace": "Briton Ferry, Glamorganshire, Wales",
+      "personPage": "people/william-lewis-briton-ferry.md",
       "sex": "M"
     },
     "I612": {
@@ -7004,9 +7014,9 @@
       "spouseUnionIds": [
         "F220"
       ],
-      "personPage": "people/william-stephen-llandybie.md",
       "birthDate": "1790-05-09",
       "birthPlace": "Llandybie, Carmarthenshire, Wales",
+      "personPage": "people/william-stephen-llandybie.md",
       "sex": "M"
     },
     "I614": {
@@ -7016,8 +7026,8 @@
       "spouseUnionIds": [
         "F220"
       ],
-      "personPage": "people/mary-stephen-i614.md",
       "birthPlace": "Carmarthenshire, Wales",
+      "personPage": "people/mary-stephen-i614.md",
       "sex": "F"
     },
     "I615": {
@@ -7027,8 +7037,8 @@
       "spouseUnionIds": [
         "F221"
       ],
-      "personPage": "people/thomas-stephen-llandybie.md",
       "birthPlace": "Llandybie, Carmarthenshire, Wales",
+      "personPage": "people/thomas-stephen-llandybie.md",
       "sex": "M"
     },
     "I616": {
@@ -7048,11 +7058,11 @@
       "spouseUnionIds": [
         "F98"
       ],
-      "deathDate": "1681-03-04",
-      "personPage": "people/george-brathwaite.md",
-      "deathPlace": "Swarthmoor, Lancashire, England",
       "birthDate": "1637-05-07",
+      "deathDate": "1681-03-04",
       "birthPlace": "Hawkshead, Lancashire, England",
+      "deathPlace": "Swarthmoor, Lancashire, England",
+      "personPage": "people/george-brathwaite.md",
       "sex": "M"
     },
     "I618": {
@@ -7063,9 +7073,9 @@
         "F98"
       ],
       "deathDate": "1694-07-05",
-      "personPage": "people/agnes-benson.md",
-      "deathPlace": "Swarthmoor, Lancashire, England",
       "birthPlace": "Longriggs, Lancashire, England",
+      "deathPlace": "Swarthmoor, Lancashire, England",
+      "personPage": "people/agnes-benson.md",
       "sex": "F"
     },
     "I619": {
@@ -7075,11 +7085,11 @@
       "spouseUnionIds": [
         "F222"
       ],
-      "deathDate": "1689-10-25",
-      "personPage": "people/william-brathwaite-hawkshead.md",
-      "deathPlace": "Swarthmoor, Lancashire, England",
       "birthDate": "1614-10-02",
+      "deathDate": "1689-10-25",
       "birthPlace": "Hawkshead, Lancashire, England",
+      "deathPlace": "Swarthmoor, Lancashire, England",
+      "personPage": "people/william-brathwaite-hawkshead.md",
       "sex": "M"
     },
     "I620": {
@@ -7097,12 +7107,12 @@
       "displayName": "James ROCHE",
       "birthUnionId": "F167",
       "spouseUnionIds": [],
-      "deathDate": "1853-04-01",
-      "role": "Banker",
-      "personPage": "people/james-roche.md",
-      "deathPlace": "Glanmire Road, Cork, Ireland",
       "birthDate": "1770-12-30",
+      "deathDate": "1853-04-01",
       "birthPlace": "Limerick, Ireland",
+      "deathPlace": "Glanmire Road, Cork, Ireland",
+      "personPage": "people/james-roche.md",
+      "role": "Banker",
       "sex": "M"
     },
     "I622": {
@@ -7112,8 +7122,8 @@
       "spouseUnionIds": [
         "F223"
       ],
-      "personPage": "people/louis-montagnon.md",
       "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/louis-montagnon.md",
       "sex": "M"
     },
     "I623": {
@@ -7123,9 +7133,9 @@
       "spouseUnionIds": [
         "F223"
       ],
-      "personPage": "people/jeanne-francoise-dumartheray.md",
       "birthDate": "1775",
       "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jeanne-francoise-dumartheray.md",
       "sex": "F"
     },
     "I624": {
@@ -7135,15 +7145,15 @@
       "spouseUnionIds": [
         "F224"
       ],
-      "deathDate": "1786-02-04",
-      "personPage": "people/jean-francois-louis-montagnon.md",
-      "deathPlace": "Aubonne, Vaud, Switzerland",
       "birthDate": "~1737",
+      "deathDate": "1786-02-04",
+      "birthPlace": "Aubonne, Vaud, Switzerland",
+      "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
         "Jean Louis Montagnon",
         "J Louis Montagnon"
       ],
-      "birthPlace": "Aubonne, Vaud, Switzerland",
+      "personPage": "people/jean-francois-louis-montagnon.md",
       "sex": "M"
     },
     "I625": {
@@ -7153,14 +7163,14 @@
       "spouseUnionIds": [
         "F224"
       ],
-      "personPage": "people/jaqueline-suzanne-chenevard.md",
       "birthDate": "1732-10-26",
+      "birthPlace": "Céligny, Geneva, Switzerland",
       "alsoKnownAs": [
         "Susanne Cheneveau",
         "Suzanne Chenevard",
         "Susanne Chanevaz"
       ],
-      "birthPlace": "Céligny, Geneva, Switzerland",
+      "personPage": "people/jaqueline-suzanne-chenevard.md",
       "sex": "F"
     },
     "I626": {
@@ -7170,8 +7180,8 @@
       "spouseUnionIds": [
         "F225"
       ],
-      "personPage": "people/jean-gabriel-nicolas-dumartheray.md",
       "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jean-gabriel-nicolas-dumartheray.md",
       "sex": "M"
     },
     "I627": {
@@ -7181,11 +7191,11 @@
       "spouseUnionIds": [
         "F225"
       ],
-      "personPage": "people/jeanne-elisabeth-borel.md",
+      "birthPlace": "Vaud, Switzerland",
       "alsoKnownAs": [
         "Elisabeth Borrel"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jeanne-elisabeth-borel.md",
       "sex": "F"
     },
     "I628": {
@@ -7195,8 +7205,8 @@
       "spouseUnionIds": [
         "F226"
       ],
-      "personPage": "people/johann-conrad-haag.md",
       "birthPlace": "Hüttwilen, Thurgau, Switzerland",
+      "personPage": "people/johann-conrad-haag.md",
       "sex": "M"
     },
     "I629": {
@@ -7206,11 +7216,11 @@
       "spouseUnionIds": [
         "F226"
       ],
-      "personPage": "people/anna-barbara-erbig.md",
+      "birthPlace": "Thurgau, Switzerland",
       "alsoKnownAs": [
         "Anna Barbara Erb"
       ],
-      "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/anna-barbara-erbig.md",
       "sex": "F"
     },
     "I632": {
@@ -7220,8 +7230,8 @@
       "spouseUnionIds": [
         "F75"
       ],
-      "personPage": "people/maria-keller.md",
       "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/maria-keller.md",
       "sex": "F"
     },
     "I633": {
@@ -7231,8 +7241,8 @@
       "spouseUnionIds": [
         "F228"
       ],
-      "personPage": "people/hans-jacob-freyenmuth.md",
       "birthPlace": "Wigoltingen, Thurgau, Switzerland",
+      "personPage": "people/hans-jacob-freyenmuth.md",
       "sex": "M"
     },
     "I634": {
@@ -7242,8 +7252,8 @@
       "spouseUnionIds": [
         "F228"
       ],
-      "personPage": "people/anna-margaretha-keller.md",
       "birthPlace": "Thurgau, Switzerland",
+      "personPage": "people/anna-margaretha-keller.md",
       "sex": "F"
     },
     "I635": {
@@ -7253,8 +7263,8 @@
       "spouseUnionIds": [
         "F229"
       ],
-      "personPage": "people/jaques-dumartheray.md",
       "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jaques-dumartheray.md",
       "sex": "M"
     },
     "I636": {
@@ -7264,8 +7274,8 @@
       "spouseUnionIds": [
         "F230"
       ],
-      "personPage": "people/gabriel-borel.md",
       "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/gabriel-borel.md",
       "sex": "M"
     },
     "I637": {
@@ -7275,11 +7285,11 @@
       "spouseUnionIds": [
         "F231"
       ],
-      "deathDate": "1737-03-05",
-      "personPage": "people/jean-pierre-montagnon.md",
-      "deathPlace": "Aubonne, Vaud, Switzerland",
       "birthDate": "1692",
+      "deathDate": "1737-03-05",
       "birthPlace": "Aubonne, Vaud, Switzerland",
+      "deathPlace": "Aubonne, Vaud, Switzerland",
+      "personPage": "people/jean-pierre-montagnon.md",
       "sex": "M"
     },
     "I638": {
@@ -7289,14 +7299,14 @@
       "spouseUnionIds": [
         "F231"
       ],
-      "deathDate": "1753-12-04",
-      "personPage": "people/jeane-elizabeth-cusin.md",
-      "deathPlace": "Aubonne, Vaud, Switzerland",
       "birthDate": "1685",
+      "deathDate": "1753-12-04",
+      "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
         "Jeanne Cusin",
         "Jeane Elizabeth Cuzin"
       ],
+      "personPage": "people/jeane-elizabeth-cusin.md",
       "sex": "F"
     },
     "I639": {
@@ -7306,11 +7316,11 @@
       "spouseUnionIds": [
         "F232"
       ],
-      "deathDate": "1747-12-02",
-      "personPage": "people/benjamin-chenevard.md",
-      "deathPlace": "Céligny, Geneva, Switzerland",
       "birthDate": "~1688",
+      "deathDate": "1747-12-02",
       "birthPlace": "Céligny, Geneva, Switzerland",
+      "deathPlace": "Céligny, Geneva, Switzerland",
+      "personPage": "people/benjamin-chenevard.md",
       "sex": "M"
     },
     "I640": {
@@ -7320,12 +7330,12 @@
       "spouseUnionIds": [
         "F232"
       ],
-      "personPage": "people/christine-nerfin.md",
       "alsoKnownAs": [
         "Christiene Narphin",
         "Christine Narfin",
         "Christine Nerpin"
       ],
+      "personPage": "people/christine-nerfin.md",
       "sex": "F"
     },
     "I641": {
@@ -7335,11 +7345,11 @@
       "spouseUnionIds": [
         "F233"
       ],
-      "deathDate": "1733-07-24",
-      "personPage": "people/antoine-chenevard.md",
-      "deathPlace": "Céligny, Geneva, Switzerland",
       "birthDate": "1657",
+      "deathDate": "1733-07-24",
       "birthPlace": "Céligny, Geneva, Switzerland",
+      "deathPlace": "Céligny, Geneva, Switzerland",
+      "personPage": "people/antoine-chenevard.md",
       "sex": "M"
     },
     "I642": {
@@ -7369,8 +7379,8 @@
       "spouseUnionIds": [
         "F235"
       ],
-      "personPage": "people/bernard-chenevard.md",
       "birthPlace": "Céligny, Geneva, Switzerland",
+      "personPage": "people/bernard-chenevard.md",
       "sex": "M"
     },
     "I645": {
@@ -7390,14 +7400,14 @@
       "spouseUnionIds": [
         "F237"
       ],
-      "deathDate": "1732-09-15",
-      "personPage": "people/jean-francois-montagnon-1666.md",
-      "deathPlace": "Aubonne, Vaud, Switzerland",
       "birthDate": "~1667",
+      "deathDate": "1732-09-15",
+      "birthPlace": "Vaud, Switzerland",
+      "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
         "François Montagnon"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "personPage": "people/jean-francois-montagnon-1666.md",
       "sex": "M"
     },
     "I647": {
@@ -7407,13 +7417,13 @@
       "spouseUnionIds": [
         "F237"
       ],
-      "deathDate": "1742-07-11",
-      "personPage": "people/jeane-marechal.md",
-      "deathPlace": "Aubonne, Vaud, Switzerland",
       "birthDate": "1665",
+      "deathDate": "1742-07-11",
+      "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
         "Jeane Marechal Montagnon"
       ],
+      "personPage": "people/jeane-marechal.md",
       "sex": "F"
     },
     "I648": {
@@ -7431,9 +7441,9 @@
       "displayName": "Juana de Dios CERPA GONZALEZ",
       "birthUnionId": "F163",
       "spouseUnionIds": [],
-      "personPage": "people/juana-de-dios-cerpa-gonzalez.md",
       "birthDate": "1912",
       "birthPlace": "Chanco, Cauquenes, Maule, Chile",
+      "personPage": "people/juana-de-dios-cerpa-gonzalez.md",
       "sex": "F"
     },
     "I650": {
@@ -7443,9 +7453,9 @@
       "spouseUnionIds": [
         "F239"
       ],
-      "personPage": "people/samuel-martin-i650.md",
       "birthDate": "ABT 1805",
       "birthPlace": "Bexley, Kent, England",
+      "personPage": "people/samuel-martin-i650.md",
       "sex": "M"
     },
     "I651": {
@@ -7455,8 +7465,8 @@
       "spouseUnionIds": [
         "F239"
       ],
-      "personPage": "people/marianne-martin-i651.md",
       "birthPlace": "Kent, England",
+      "personPage": "people/marianne-martin-i651.md",
       "sex": "F"
     },
     "I652": {
@@ -7466,9 +7476,9 @@
       "spouseUnionIds": [
         "F240"
       ],
-      "personPage": "people/richard-webb-i652.md",
       "birthDate": "ABT 1827",
       "birthPlace": "Eynsford, Kent, England",
+      "personPage": "people/richard-webb-i652.md",
       "sex": "M"
     },
     "I653": {
@@ -7478,9 +7488,9 @@
       "spouseUnionIds": [
         "F240"
       ],
-      "personPage": "people/charlotte-willoughby-i653.md",
       "birthDate": "ABT 1832",
       "birthPlace": "St Paul's Cray, Kent, England",
+      "personPage": "people/charlotte-willoughby-i653.md",
       "sex": "F"
     },
     "I654": {
@@ -7490,11 +7500,11 @@
       "spouseUnionIds": [
         "F241"
       ],
-      "deathDate": "~1857",
-      "personPage": "people/david-griffiths-llywel.md",
-      "deathPlace": "Llywel, Brecknockshire, Wales",
       "birthDate": "~1776",
+      "deathDate": "~1857",
       "birthPlace": "Llywel, Brecknockshire, Wales",
+      "deathPlace": "Llywel, Brecknockshire, Wales",
+      "personPage": "people/david-griffiths-llywel.md",
       "sex": "M"
     },
     "I655": {
@@ -7504,12 +7514,12 @@
       "spouseUnionIds": [
         "F241"
       ],
-      "personPage": "people/margaret-griffiths-mother.md",
       "birthDate": "~1787",
+      "birthPlace": "Cayo",
       "alsoKnownAs": [
         "Margaret GRIFFITHS"
       ],
-      "birthPlace": "Cayo",
+      "personPage": "people/margaret-griffiths-mother.md",
       "sex": "F"
     },
     "I657": {
@@ -7519,9 +7529,9 @@
       "spouseUnionIds": [
         "F242"
       ],
-      "personPage": "people/william-morgan-llanfairarybryn.md",
       "birthDate": "1795-09-15",
       "birthPlace": "Llywel, Breconshire, Wales",
+      "personPage": "people/william-morgan-llanfairarybryn.md",
       "sex": "M"
     },
     "I658": {
@@ -7531,15 +7541,15 @@
       "spouseUnionIds": [
         "F242"
       ],
-      "deathDate": "1887-06-27",
-      "burialPlace": "St Fagan's, Aberdare",
-      "personPage": "people/sarah-morgan.md",
-      "deathPlace": "Aberdare, Glamorganshire, Wales",
       "birthDate": "~1806",
+      "burialPlace": "St Fagan's, Aberdare",
+      "deathDate": "1887-06-27",
+      "birthPlace": "Builth, Brecknockshire / Llanddaysaint, Carmarthenshire, Wales",
+      "deathPlace": "Aberdare, Glamorganshire, Wales",
       "alsoKnownAs": [
         "Sarah Morgan"
       ],
-      "birthPlace": "Builth, Brecknockshire / Llanddaysaint, Carmarthenshire, Wales",
+      "personPage": "people/sarah-morgan.md",
       "sex": "F"
     },
     "I659": {
@@ -7549,9 +7559,9 @@
       "spouseUnionIds": [
         "F243"
       ],
-      "personPage": "people/morgan-morgans-llywel.md",
       "birthDate": "1776-12-27",
       "birthPlace": "Llywel, Breconshire, Wales",
+      "personPage": "people/morgan-morgans-llywel.md",
       "sex": "M"
     },
     "I660": {
@@ -7589,10 +7599,10 @@
       "displayName": "Margaret GRIFFITHS",
       "birthUnionId": "F188",
       "spouseUnionIds": [],
-      "deathDate": "1863-12-02",
-      "deathPlace": "Aberdare, Glamorganshire, Wales",
       "birthDate": "1855",
+      "deathDate": "1863-12-02",
       "birthPlace": "Aberdare, Glamorganshire, Wales",
+      "deathPlace": "Aberdare, Glamorganshire, Wales",
       "sex": "F"
     },
     "I680": {
@@ -7622,11 +7632,11 @@
       "spouseUnionIds": [
         "F246"
       ],
-      "deathDate": "1647-05-27",
-      "personPage": "people/hanssen-stump-1580.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "c.1580",
+      "deathDate": "1647-05-27",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/hanssen-stump-1580.md",
       "sex": "M"
     },
     "I683": {
@@ -7646,11 +7656,11 @@
       "spouseUnionIds": [
         "F247"
       ],
-      "deathDate": "c.1654",
-      "personPage": "people/jacob-stump-1606.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1606-10-23",
+      "deathDate": "c.1654",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/jacob-stump-1606.md",
       "sex": "M"
     },
     "I685": {
@@ -7670,11 +7680,11 @@
       "spouseUnionIds": [
         "F248"
       ],
-      "deathDate": "1729-12-09",
-      "personPage": "people/caspar-stump-1662.md",
-      "deathPlace": "Sulgen, Thurgau, Switzerland",
       "birthDate": "1662-11-27",
+      "deathDate": "1729-12-09",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "deathPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/caspar-stump-1662.md",
       "sex": "M"
     },
     "I687": {
@@ -7694,13 +7704,13 @@
       "spouseUnionIds": [
         "F249"
       ],
-      "personPage": "people/elssbeth-straub.md",
       "birthDate": "c.1705",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
       "alsoKnownAs": [
         "Elisabeth Straub",
         "Elssbeth Straub"
       ],
-      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "personPage": "people/elssbeth-straub.md",
       "sex": "F"
     },
     "I689": {
@@ -7710,10 +7720,10 @@
       "spouseUnionIds": [
         "F250"
       ],
-      "deathDate": "1888",
-      "personPage": "people/fabian-cerpa-1808.md",
       "birthDate": "1808",
+      "deathDate": "1888",
       "birthPlace": "Chile",
+      "personPage": "people/fabian-cerpa-1808.md",
       "sex": "M"
     },
     "I690": {
@@ -7723,8 +7733,8 @@
       "spouseUnionIds": [
         "F250"
       ],
-      "personPage": "people/engracia-fernandez.md",
       "birthPlace": "Chile",
+      "personPage": "people/engracia-fernandez.md",
       "sex": "F"
     },
     "I693": {
@@ -7734,10 +7744,10 @@
       "spouseUnionIds": [
         "F251"
       ],
-      "deathDate": "1898-10-20",
-      "personPage": "people/juan-gonzalez-cardenas-1838.md",
       "birthDate": "1838",
+      "deathDate": "1898-10-20",
       "birthPlace": "Chile",
+      "personPage": "people/juan-gonzalez-cardenas-1838.md",
       "sex": "M"
     },
     "I694": {
@@ -7747,8 +7757,8 @@
       "spouseUnionIds": [
         "F255"
       ],
-      "personPage": "people/pabla-cardenas.md",
       "birthPlace": "Chile",
+      "personPage": "people/pabla-cardenas.md",
       "sex": "F"
     },
     "I700": {
@@ -7758,11 +7768,11 @@
       "spouseUnionIds": [
         "F252"
       ],
-      "deathDate": "1892-09-05",
-      "personPage": "people/valentin-perez-1827.md",
-      "deathPlace": "Quirihue, Ñuble, Chile",
       "birthDate": "~1817",
+      "deathDate": "1892-09-05",
       "birthPlace": "Chile",
+      "deathPlace": "Quirihue, Ñuble, Chile",
+      "personPage": "people/valentin-perez-1827.md",
       "sex": "M"
     },
     "I701": {
@@ -7772,10 +7782,10 @@
       "spouseUnionIds": [
         "F266"
       ],
-      "deathDate": "1877-03-25",
-      "personPage": "people/isabel-mora.md",
       "birthDate": "1787",
+      "deathDate": "1877-03-25",
       "birthPlace": "Chile",
+      "personPage": "people/isabel-mora.md",
       "sex": "F"
     },
     "I708": {
@@ -7785,10 +7795,10 @@
       "spouseUnionIds": [
         "F253"
       ],
-      "deathDate": "1895-03-29",
-      "personPage": "people/felipe-escobar-1810.md",
       "birthDate": "1810",
+      "deathDate": "1895-03-29",
       "birthPlace": "Chile",
+      "personPage": "people/felipe-escobar-1810.md",
       "sex": "M"
     },
     "I709": {
@@ -7798,8 +7808,8 @@
       "spouseUnionIds": [
         "F253"
       ],
-      "personPage": "people/rosario-urrutia-i709.md",
       "birthPlace": "Chile",
+      "personPage": "people/rosario-urrutia-i709.md",
       "sex": "F"
     },
     "I691": {
@@ -7809,9 +7819,9 @@
       "spouseUnionIds": [
         "F254"
       ],
-      "personPage": "people/justo-cerpa.md",
       "birthDate": "1775",
       "birthPlace": "Chile",
+      "personPage": "people/justo-cerpa.md",
       "sex": "M"
     },
     "I692": {
@@ -7821,8 +7831,8 @@
       "spouseUnionIds": [
         "F254"
       ],
-      "personPage": "people/rosario-mendez.md",
       "birthPlace": "Chile",
+      "personPage": "people/rosario-mendez.md",
       "sex": "F"
     },
     "I695": {
@@ -7832,10 +7842,10 @@
       "spouseUnionIds": [
         "F255"
       ],
-      "deathDate": "1878",
-      "personPage": "people/pablo-gonzalez-1798.md",
       "birthDate": "1798",
+      "deathDate": "1878",
       "birthPlace": "Chile",
+      "personPage": "people/pablo-gonzalez-1798.md",
       "sex": "M"
     },
     "I696": {
@@ -7845,8 +7855,8 @@
       "spouseUnionIds": [
         "F256"
       ],
-      "personPage": "people/prudencia-arancibia-i696.md",
       "birthPlace": "Chile",
+      "personPage": "people/prudencia-arancibia-i696.md",
       "sex": "F"
     },
     "I702": {
@@ -7856,10 +7866,10 @@
       "spouseUnionIds": [
         "F266"
       ],
-      "deathDate": "1856",
-      "personPage": "people/ignacio-perez-1806.md",
       "birthDate": "1806",
+      "deathDate": "1856",
       "birthPlace": "Chile",
+      "personPage": "people/ignacio-perez-1806.md",
       "sex": "M"
     },
     "I703": {
@@ -7869,8 +7879,8 @@
       "spouseUnionIds": [
         "F260"
       ],
-      "personPage": "people/pascuala-villanueva.md",
       "birthPlace": "Chile",
+      "personPage": "people/pascuala-villanueva.md",
       "sex": "F"
     },
     "I710": {
@@ -7880,9 +7890,9 @@
       "spouseUnionIds": [
         "F257"
       ],
-      "personPage": "people/teodoro-escobar-1786.md",
       "birthDate": "1786",
       "birthPlace": "Chile",
+      "personPage": "people/teodoro-escobar-1786.md",
       "sex": "M"
     },
     "I711": {
@@ -7892,8 +7902,8 @@
       "spouseUnionIds": [
         "F257"
       ],
-      "personPage": "people/rosa-segura-i711.md",
       "birthPlace": "Chile",
+      "personPage": "people/rosa-segura-i711.md",
       "sex": "F"
     },
     "I697": {
@@ -7903,10 +7913,10 @@
       "spouseUnionIds": [
         "F256"
       ],
-      "deathDate": "1842",
-      "personPage": "people/pedro-gonzalez-1782.md",
       "birthDate": "1782",
+      "deathDate": "1842",
       "birthPlace": "Chile",
+      "personPage": "people/pedro-gonzalez-1782.md",
       "sex": "M"
     },
     "I698": {
@@ -7926,9 +7936,9 @@
       "spouseUnionIds": [
         "F259"
       ],
-      "personPage": "people/jose-gonzalez-1780s.md",
       "birthDate": "1780",
       "birthPlace": "Chile",
+      "personPage": "people/jose-gonzalez-1780s.md",
       "sex": "M"
     },
     "I720": {
@@ -7938,9 +7948,9 @@
       "spouseUnionIds": [
         "F263"
       ],
-      "personPage": "people/juan-mendez-1750s.md",
       "birthDate": "1750",
       "birthPlace": "Chile",
+      "personPage": "people/juan-mendez-1750s.md",
       "sex": "M"
     },
     "I704": {
@@ -7950,10 +7960,10 @@
       "spouseUnionIds": [
         "F260"
       ],
-      "deathDate": "1845",
-      "personPage": "people/simon-perez-1763.md",
       "birthDate": "1763",
+      "deathDate": "1845",
       "birthPlace": "Chile",
+      "personPage": "people/simon-perez-1763.md",
       "sex": "M"
     },
     "I705": {
@@ -7961,8 +7971,8 @@
       "displayName": "María Antonia Herrera",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "personPage": "people/maria-antonia-herrera.md",
       "birthPlace": "Chile",
+      "personPage": "people/maria-antonia-herrera.md",
       "sex": "F"
     },
     "I706": {
@@ -7972,9 +7982,9 @@
       "spouseUnionIds": [
         "F261"
       ],
-      "personPage": "people/juan-perez-1690s.md",
       "birthDate": "1690",
       "birthPlace": "Chile",
+      "personPage": "people/juan-perez-1690s.md",
       "sex": "M"
     },
     "I707": {
@@ -7984,8 +7994,8 @@
       "spouseUnionIds": [
         "F261"
       ],
-      "personPage": "people/catalina-vasquez.md",
       "birthPlace": "Chile",
+      "personPage": "people/catalina-vasquez.md",
       "sex": "F"
     },
     "I712": {
@@ -7995,9 +8005,9 @@
       "spouseUnionIds": [
         "F262"
       ],
-      "personPage": "people/pablo-escobar-1746.md",
       "birthDate": "1720",
       "birthPlace": "Chile",
+      "personPage": "people/pablo-escobar-1746.md",
       "sex": "M"
     },
     "I713": {
@@ -8007,8 +8017,8 @@
       "spouseUnionIds": [
         "F262"
       ],
-      "personPage": "people/antonia-oruna-i713.md",
       "birthPlace": "Chile",
+      "personPage": "people/antonia-oruna-i713.md",
       "sex": "F"
     },
     "I725": {
@@ -8028,8 +8038,8 @@
       "spouseUnionIds": [
         "F263"
       ],
-      "personPage": "people/nieves-castillo.md",
       "birthPlace": "Chile",
+      "personPage": "people/nieves-castillo.md",
       "sex": "F"
     },
     "I722": {
@@ -8039,9 +8049,9 @@
       "spouseUnionIds": [
         "F264"
       ],
-      "personPage": "people/pedro-lorca-1770s.md",
       "birthDate": "1770",
       "birthPlace": "Chile",
+      "personPage": "people/pedro-lorca-1770s.md",
       "sex": "M"
     },
     "I723": {
@@ -8051,8 +8061,8 @@
       "spouseUnionIds": [
         "F264"
       ],
-      "personPage": "people/carlos-cerpa-1720s.md",
       "birthPlace": "Chile",
+      "personPage": "people/carlos-cerpa-1720s.md",
       "sex": "F"
     },
     "I730": {
@@ -8060,9 +8070,9 @@
       "displayName": "Isidro Mora",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "personPage": "people/isidro-mora-1750s.md",
       "birthDate": "~1750",
       "birthPlace": "Chile",
+      "personPage": "people/isidro-mora-1750s.md",
       "sex": "M"
     },
     "I731": {
@@ -8070,9 +8080,9 @@
       "displayName": "Maria Estrada",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "personPage": "people/maria-estrada-1760s.md",
       "birthDate": "~1760",
       "birthPlace": "Chile",
+      "personPage": "people/maria-estrada-1760s.md",
       "sex": "F"
     },
     "I732": {
@@ -8082,9 +8092,9 @@
       "spouseUnionIds": [
         "F252"
       ],
-      "personPage": "people/rosario-gonzalez-valentin-wife.md",
       "birthDate": "~1830",
       "birthPlace": "Chile",
+      "personPage": "people/rosario-gonzalez-valentin-wife.md",
       "sex": "F"
     },
     "I726": {
@@ -8092,9 +8102,9 @@
       "displayName": "Mabricio Marianjel",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "personPage": "people/mabricio-marianjel.md",
-      "birthDateAlt": "~1820",
       "birthPlace": "Chile",
+      "birthDateAlt": "~1820",
+      "personPage": "people/mabricio-marianjel.md",
       "sex": "M"
     },
     "I733": {
@@ -8102,14 +8112,150 @@
       "displayName": "Isabel Mora (civil persona Q2SG-D46H)",
       "birthUnionId": null,
       "spouseUnionIds": [],
-      "deathDate": "1888-10-16",
-      "personPage": "people/isabel-mora-ranquil-1858.md",
-      "deathPlace": "Ránquil",
       "birthDate": "~1858",
+      "deathDate": "1888-10-16",
+      "birthPlace": "Chile",
+      "deathPlace": "Ránquil",
       "alsoKnownAs": [
         "Isabel Mora Flores (handwriting on civil film — see corpus)"
       ],
+      "personPage": "people/isabel-mora-ranquil-1858.md",
+      "sex": "F"
+    },
+    "I734": {
+      "id": "I734",
+      "displayName": "Santiago CERPA",
+      "birthUnionId": "F267",
+      "spouseUnionIds": [
+        "F268"
+      ],
+      "birthDate": "1874",
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile",
+      "personPage": "people/santiago-cerpa-1874-chanco.md",
+      "role": "Working hypothesis — Juan de Dios branch (1900 acta)",
+      "sex": "M"
+    },
+    "I735": {
+      "id": "I735",
+      "displayName": "Emperatriz GARRIDO",
+      "birthUnionId": "F269",
+      "spouseUnionIds": [
+        "F268"
+      ],
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile",
+      "personPage": "people/emperatriz-garrido-chanco.md",
+      "sex": "F"
+    },
+    "I736": {
+      "id": "I736",
+      "displayName": "Juan de Dios CERPA",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F267"
+      ],
       "birthPlace": "Chile",
+      "personPage": "people/juan-de-dios-cerpa-chanco.md",
+      "sex": "M"
+    },
+    "I737": {
+      "id": "I737",
+      "displayName": "Rosa Mercedes CANCINO",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F267"
+      ],
+      "birthPlace": "Chile",
+      "alsoKnownAs": [
+        "María Mercedes Cancino"
+      ],
+      "personPage": "people/rosa-mercedes-cancino-chanco.md",
+      "sex": "F"
+    },
+    "I738": {
+      "id": "I738",
+      "displayName": "Rudecindo GARRIDO",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F269"
+      ],
+      "birthPlace": "Chile",
+      "personPage": "people/rudecindo-garrido-chanco.md",
+      "sex": "M"
+    },
+    "I739": {
+      "id": "I739",
+      "displayName": "María Casimira VEGA",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F269"
+      ],
+      "birthPlace": "Chile",
+      "personPage": "people/maria-casimira-vega-chanco.md",
+      "sex": "F"
+    },
+    "I740": {
+      "id": "I740",
+      "displayName": "Jean-Baptiste BOTTIN",
+      "birthUnionId": "F271",
+      "spouseUnionIds": [
+        "F270"
+      ],
+      "birthPlace": "Nice, Saint-Barthélemy, France",
+      "alsoKnownAs": [
+        "Giovanni Battista Bottin",
+        "Joannes Baptista Bottan"
+      ],
+      "personPage": "people/jean-baptiste-bottin-nice.md",
+      "role": "Parent of Charles (1829 act); second union Masia 1833 — confirm marriage",
+      "sex": "M"
+    },
+    "I741": {
+      "id": "I741",
+      "displayName": "Françoise GILLI",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F270"
+      ],
+      "birthPlace": "Nice, Saint-Barthélemy, France",
+      "alsoKnownAs": [
+        "Francesca Gilli",
+        "Francisca Gilli",
+        "Joannina Gilli"
+      ],
+      "personPage": "people/francesca-gilli-bottin-nice.md",
+      "role": "Mother of Charles (1829 twin baptism act)",
+      "sex": "F"
+    },
+    "I742": {
+      "id": "I742",
+      "displayName": "Joanne Battista BOTTIN",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F271"
+      ],
+      "birthPlace": "Nice, Saint-Barthélemy, France",
+      "alsoKnownAs": [
+        "Joannes Baptista Bottin",
+        "Giovanni Battista Bottin"
+      ],
+      "personPage": "people/joanne-baptiste-bottin-pere-nice.md",
+      "role": "Father of Jean-Baptiste I740 (1816 act, reg. pp. 245–246)",
+      "sex": "M"
+    },
+    "I743": {
+      "id": "I743",
+      "displayName": "Brigitte STOUDO",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F271"
+      ],
+      "birthPlace": "Nice, Saint-Barthélemy, France",
+      "alsoKnownAs": [
+        "Birgitta Baptista Stoaudo",
+        "Birgitta Baptista Stoudo"
+      ],
+      "personPage": "people/brigitte-stoudo-nice.md",
+      "role": "Mother of Jean-Baptiste I740 (1816 act, reg. pp. 245–246)",
       "sex": "F"
     }
   },
@@ -10963,9 +11109,7 @@
         "I689",
         "I690"
       ],
-      "childIds": [
-        "I348"
-      ],
+      "childIds": [],
       "marriageDate": null
     },
     "F251": {
@@ -11128,6 +11272,60 @@
       ],
       "childIds": [
         "I700"
+      ],
+      "marriageDate": null
+    },
+    "F267": {
+      "id": "F267",
+      "partnerIds": [
+        "I736",
+        "I737"
+      ],
+      "childIds": [
+        "I734",
+        "I348"
+      ],
+      "marriageDate": null
+    },
+    "F268": {
+      "id": "F268",
+      "partnerIds": [
+        "I734",
+        "I735"
+      ],
+      "childIds": [],
+      "marriageDate": "1900"
+    },
+    "F269": {
+      "id": "F269",
+      "partnerIds": [
+        "I738",
+        "I739"
+      ],
+      "childIds": [
+        "I735"
+      ],
+      "marriageDate": null
+    },
+    "F270": {
+      "id": "F270",
+      "partnerIds": [
+        "I740",
+        "I741"
+      ],
+      "childIds": [
+        "I138"
+      ],
+      "marriageDate": null
+    },
+    "F271": {
+      "id": "F271",
+      "partnerIds": [
+        "I742",
+        "I743"
+      ],
+      "childIds": [
+        "I740"
       ],
       "marriageDate": null
     }
@@ -16212,6 +16410,86 @@
         "kind": "union",
         "label": "",
         "marriageDate": null
+      },
+      {
+        "id": "I734",
+        "kind": "person",
+        "label": "Santiago CERPA"
+      },
+      {
+        "id": "I735",
+        "kind": "person",
+        "label": "Emperatriz GARRIDO"
+      },
+      {
+        "id": "I736",
+        "kind": "person",
+        "label": "Juan de Dios CERPA"
+      },
+      {
+        "id": "I737",
+        "kind": "person",
+        "label": "Rosa Mercedes CANCINO"
+      },
+      {
+        "id": "I738",
+        "kind": "person",
+        "label": "Rudecindo GARRIDO"
+      },
+      {
+        "id": "I739",
+        "kind": "person",
+        "label": "María Casimira VEGA"
+      },
+      {
+        "id": "F267",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F268",
+        "kind": "union",
+        "label": "",
+        "marriageDate": "1900"
+      },
+      {
+        "id": "F269",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I740",
+        "kind": "person",
+        "label": "Jean-Baptiste BOTTIN"
+      },
+      {
+        "id": "I741",
+        "kind": "person",
+        "label": "Françoise GILLI"
+      },
+      {
+        "id": "F270",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I742",
+        "kind": "person",
+        "label": "Joanne Battista BOTTIN"
+      },
+      {
+        "id": "I743",
+        "kind": "person",
+        "label": "Brigitte STOUDO"
+      },
+      {
+        "id": "F271",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       }
     ],
     "edges": [
@@ -20743,11 +21021,6 @@
         "kind": "spouse"
       },
       {
-        "from": "F250",
-        "to": "I348",
-        "kind": "descent"
-      },
-      {
         "from": "I693",
         "to": "F251",
         "kind": "spouse"
@@ -20966,6 +21239,81 @@
         "from": "I732",
         "to": "F252",
         "kind": "spouse"
+      },
+      {
+        "from": "I736",
+        "to": "F267",
+        "kind": "spouse"
+      },
+      {
+        "from": "I737",
+        "to": "F267",
+        "kind": "spouse"
+      },
+      {
+        "from": "F267",
+        "to": "I734",
+        "kind": "descent"
+      },
+      {
+        "from": "F267",
+        "to": "I348",
+        "kind": "descent"
+      },
+      {
+        "from": "I734",
+        "to": "F268",
+        "kind": "spouse"
+      },
+      {
+        "from": "I735",
+        "to": "F268",
+        "kind": "spouse"
+      },
+      {
+        "from": "I738",
+        "to": "F269",
+        "kind": "spouse"
+      },
+      {
+        "from": "I739",
+        "to": "F269",
+        "kind": "spouse"
+      },
+      {
+        "from": "F269",
+        "to": "I735",
+        "kind": "descent"
+      },
+      {
+        "from": "I740",
+        "to": "F270",
+        "kind": "spouse"
+      },
+      {
+        "from": "I741",
+        "to": "F270",
+        "kind": "spouse"
+      },
+      {
+        "from": "F270",
+        "to": "I138",
+        "kind": "descent"
+      },
+      {
+        "from": "I742",
+        "to": "F271",
+        "kind": "spouse"
+      },
+      {
+        "from": "I743",
+        "to": "F271",
+        "kind": "spouse"
+      },
+      {
+        "from": "F271",
+        "to": "I740",
+        "kind": "descent"
       }
     ]
   }

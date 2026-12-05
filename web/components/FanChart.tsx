@@ -223,6 +223,117 @@ function truncateNameSmart(name: string, maxLen: number): string {
   return truncateChars(t, maxLen);
 }
 
+/** Round layout inputs so SSR (Node) and hydration (browser) pick the same label mode and truncation. */
+function stableDim(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+type WedgeLabelLayout =
+  | {
+      kind: "radial";
+      rotDeg: number;
+      fs: number;
+      yearFs: number;
+      nameText: string;
+      yearSuffix: string;
+      radialTextLift: number;
+    }
+  | {
+      kind: "stacked";
+      fontSize: number;
+      nameLines: string[];
+      years: string;
+      regionShort: string;
+      showRegionOnWedge: boolean;
+      textYStart: number;
+      regionY: number;
+      regionFs: number;
+    };
+
+function computeWedgeLabelLayout(input: {
+  generation: number;
+  span: number;
+  inner: number;
+  outer: number;
+  startAngle: number;
+  endAngle: number;
+  showPhoto: boolean;
+  photoR: number;
+  name: string;
+  birthYear: string;
+  years: string;
+  regionShort: string;
+  cy: number;
+}): WedgeLabelLayout {
+  const inner = stableDim(input.inner);
+  const outer = stableDim(input.outer);
+  const band = stableDim(outer - inner);
+  const rm = stableDim((inner + outer) / 2);
+  const arcLen = stableDim(input.span * rm);
+
+  const tightRadial = arcLen < 92 || input.generation >= 5;
+
+  if (tightRadial) {
+    const veryTight = arcLen < 40 || (input.generation >= 6 && arcLen < 58);
+    const fsRaw = Math.min(
+      11,
+      Math.max(veryTight ? 5.5 : 6, Math.min(band * 0.34, arcLen * (veryTight ? 0.22 : 0.28))),
+    );
+    const fs = Math.round(fsRaw * 2) / 2;
+    const charW = fs * 0.52;
+    const radialBudget = band * 0.86;
+    const maxChars = Math.max(veryTight ? 3 : 4, Math.floor(radialBudget / charW));
+    const yearFs = Math.max(6, Math.min(fs, fs - 1));
+    const inlineYears = input.birthYear
+      ? input.birthYear
+      : input.years
+        ? truncateChars(input.years.replace(/^b\.\s*/, ""), Math.max(4, maxChars - 4))
+        : "";
+    const yearSuffix = inlineYears ? ` ${inlineYears}` : "";
+    const nameBudget = Math.max(4, maxChars - yearSuffix.length);
+    const radialTextLift = input.showPhoto ? input.photoR + 6 : 0;
+    const rotDeg = Math.round(labelRotationRadial(input.startAngle, input.endAngle) * 10) / 10;
+
+    return {
+      kind: "radial",
+      rotDeg,
+      fs,
+      yearFs,
+      nameText: truncateNameSmart(input.name, nameBudget),
+      yearSuffix,
+      radialTextLift,
+    };
+  }
+
+  const fontSizeRaw = Math.min(
+    input.generation <= 2 ? 18 : input.generation <= 3 ? 16 : input.generation <= 5 ? 14 : 12,
+    Math.max(8, arcLen / 7.5),
+  );
+  const fontSize = Math.round(fontSizeRaw * 2) / 2;
+  const maxChars = Math.max(6, Math.floor(arcLen / (fontSize * 0.52)));
+  const nameLines = splitName(input.name, maxChars);
+  const photoR = input.showPhoto ? input.photoR : 0;
+  const textYStart = input.showPhoto
+    ? input.cy + photoR + 8
+    : input.cy - (nameLines.length * (fontSize + 2)) / 2 + fontSize / 2;
+  const regionFs = Math.max(7, fontSize - 3);
+  const showRegionOnWedge = Boolean(input.regionShort) && band >= 80;
+  const regionY =
+    textYStart + nameLines.length * (fontSize + 2) + (input.years ? fontSize : 0) + 1;
+
+  return {
+    kind: "stacked",
+    fontSize,
+    nameLines,
+    years: input.years,
+    regionShort: input.regionShort,
+    showRegionOnWedge,
+    textYStart,
+    regionY,
+    regionFs,
+  };
+}
+
 /* ── URL state persistence ───────────────────────── */
 
 function readUrlTransform(): d3.ZoomTransform | null {
@@ -339,25 +450,14 @@ function GenerationControls({
 
 function ChartLegend() {
   const [open, setOpen] = useState(false);
-  const [hasAutoExpanded, setHasAutoExpanded] = useState(false);
 
-  const containerRef = useCallback(
-    (node: HTMLDivElement | null) => {
-      if (!node || hasAutoExpanded) return;
-      const mq = window.matchMedia("(min-width: 640px)");
-      if (mq.matches) {
-        setOpen(true);
-        setHasAutoExpanded(true);
-      }
-    },
-    [hasAutoExpanded],
-  );
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 640px)");
+    if (mq.matches) setOpen(true);
+  }, []);
 
   return (
-    <div
-      ref={containerRef}
-      className="absolute bottom-3 left-3 z-10 rounded-lg border border-zinc-200 bg-white/90 shadow-sm backdrop-blur"
-    >
+    <div className="absolute bottom-3 left-3 z-10 rounded-lg border border-zinc-200 bg-white/90 shadow-sm backdrop-blur">
       <button
         type="button"
         className="flex w-full items-center gap-1.5 px-3 py-1.5 text-left"
@@ -577,14 +677,15 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                 const photoZoom = pInfo?.zoom ?? 1;
                 const name = s.person?.displayName ?? "?";
                 const years = yearRange(s.person);
+                const birthYear = fmtDate(s.person?.birthDate);
                 const span = s.endAngle - s.startAngle;
                 const fill = chartFillFromBirthPlace(s.person?.birthPlace);
                 const nameFill = chartNameFillForSegmentFill(fill);
                 const yearsFill = chartYearsFillForSegmentFill(fill);
-                const rm = (inner + outer) / 2;
-                const arcLen = span * rm;
-                const band = outer - inner;
-                const arcLenOuter = span * outer;
+                const band = stableDim(outer - inner);
+                const rm = stableDim((inner + outer) / 2);
+                const arcLen = stableDim(span * rm);
+                const arcLenOuter = stableDim(span * outer);
                 const photoR =
                   photo == null
                     ? 0
@@ -592,70 +693,61 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                         3.5,
                         Math.min(44, band * 0.44, arcLen * 0.34, arcLenOuter * 0.3),
                       );
-                const tightRadial = arcLen < 92 || s.generation >= 5;
-                const veryTight = arcLen < 40 || (s.generation >= 6 && arcLen < 58);
                 const showPhoto = Boolean(photo) && band >= 5 && photoR >= 3.5;
                 const regionShort = regionShortLabelFromBirthPlace(s.person?.birthPlace);
                 const tooltip = [name, years, s.person?.birthPlace].filter(Boolean).join(" · ");
 
+                const labelLayout = computeWedgeLabelLayout({
+                  generation: s.generation,
+                  span,
+                  inner,
+                  outer,
+                  startAngle: s.startAngle,
+                  endAngle: s.endAngle,
+                  showPhoto,
+                  photoR,
+                  name,
+                  birthYear,
+                  years,
+                  regionShort,
+                  cy,
+                });
+
                 let labelBody: ReactNode;
 
-                if (tightRadial) {
-                  const rotDeg = labelRotationRadial(s.startAngle, s.endAngle);
-                  const fs = Math.min(
-                    11,
-                    Math.max(veryTight ? 5.5 : 6, Math.min(band * 0.34, arcLen * (veryTight ? 0.22 : 0.28))),
-                  );
-                  const charW = fs * 0.52;
-                  const radialBudget = band * 0.86;
-                  const maxChars = Math.max(veryTight ? 3 : 4, Math.floor(radialBudget / charW));
-                  const displayName = truncateNameSmart(name, maxChars);
-                  const yearFs = Math.max(4.5, fs - 2);
-                  const showYearsOnWedge = Boolean(years) && !veryTight && arcLen >= 48 && band >= 22;
-
-                  const radialTextLift = showPhoto ? photoR + 6 : 0;
+                if (labelLayout.kind === "radial") {
                   labelBody = (
-                    <g transform={`translate(${cx},${cy}) rotate(${rotDeg})`} style={{ pointerEvents: "none" }}>
+                    <g transform={`translate(${cx},${cy}) rotate(${labelLayout.rotDeg})`} style={{ pointerEvents: "none" }}>
                       <text
                         textAnchor="middle"
                         dominantBaseline="middle"
-                        y={(showYearsOnWedge ? -yearFs * 0.55 : 0) - radialTextLift}
-                        fontSize={fs}
+                        y={-labelLayout.radialTextLift}
+                        fontSize={labelLayout.fs}
                         fontWeight={600}
                         fill={nameFill}
                       >
-                        {displayName}
+                        <tspan fontWeight={600} fill={nameFill}>
+                          {labelLayout.nameText}
+                        </tspan>
+                        {labelLayout.yearSuffix.trim() ? (
+                          <tspan fontWeight={500} fill={yearsFill} fontSize={labelLayout.yearFs}>
+                            {labelLayout.yearSuffix}
+                          </tspan>
+                        ) : null}
                       </text>
-                      {showYearsOnWedge ? (
-                        <text
-                          textAnchor="middle"
-                          dominantBaseline="middle"
-                          y={fs * 0.65 - radialTextLift}
-                          fontSize={yearFs}
-                          fontWeight={400}
-                          fill={yearsFill}
-                        >
-                          {truncateChars(years, Math.max(4, maxChars + 2))}
-                        </text>
-                      ) : null}
                     </g>
                   );
                 } else {
-                  const fontSize = Math.min(
-                    s.generation <= 2 ? 18 : s.generation <= 3 ? 16 : s.generation <= 5 ? 14 : 12,
-                    Math.max(8, arcLen / 7.5),
-                  );
-                  const maxChars = Math.max(6, Math.floor(arcLen / (fontSize * 0.52)));
-                  const nameLines = splitName(name, maxChars);
-                  const textYStart = showPhoto ? cy + photoR + 8 : cy - (nameLines.length * (fontSize + 2)) / 2 + fontSize / 2;
-
-                  const regionFs = Math.max(7, fontSize - 3);
-                  const showRegionOnWedge = Boolean(regionShort) && band >= 80;
-                  const regionY =
-                    textYStart +
-                    nameLines.length * (fontSize + 2) +
-                    (years ? fontSize : 0) +
-                    1;
+                  const {
+                    fontSize,
+                    nameLines,
+                    years: yearsText,
+                    showRegionOnWedge,
+                    textYStart,
+                    regionY,
+                    regionFs,
+                    regionShort: regionLabel,
+                  } = labelLayout;
 
                   labelBody = (
                     <>
@@ -673,7 +765,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           {line}
                         </text>
                       ))}
-                      {years ? (
+                      {yearsText ? (
                         <text
                           x={cx}
                           y={textYStart + nameLines.length * (fontSize + 2) + 1}
@@ -683,7 +775,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           fill={yearsFill}
                           style={{ pointerEvents: "none" }}
                         >
-                          {years}
+                          {yearsText}
                         </text>
                       ) : null}
                       {showRegionOnWedge ? (
@@ -698,7 +790,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           opacity={0.85}
                           style={{ pointerEvents: "none" }}
                         >
-                          {regionShort}
+                          {regionLabel}
                         </text>
                       ) : null}
                     </>
@@ -929,7 +1021,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                     const rootZoom = pInfo?.zoom ?? 1;
                     const years = yearRange(p);
                     const ring = chartStrokeFromBirthPlace(p.birthPlace);
-                    const shortName = name.length > 22 ? `${name.slice(0, 21)}…` : name;
+                    const shortName = truncateNameSmart(name, 22);
                     const photoY = photo ? 108 : 6;
                     const yearsY = photo ? 128 : 26;
                     return (

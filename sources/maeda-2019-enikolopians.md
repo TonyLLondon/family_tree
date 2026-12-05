@@ -18,7 +18,7 @@ Scholarly chapter tracing the Enikolopian/Enikolopiant family across Georgia and
 
 ## Key evidence for Saginian line
 
-Now in the vault: [full record](corpus/maeda-2019-enikolopians-saginian-flight/) — rendered facsimiles (all 27 pages), focused snippets of the Saginean passages, and commentary. The following is based on direct reading of the text:
+Now in the vault: [full record](corpus/maeda-2019-enikolopians-saginian-flight/) — rendered facsimiles (all 27 pages), focused snippets of the Saginean passages, and commentary. The Armenian book Maeda cites is also in the vault: [Shermazanean 1890, pp. 377–380](shermazanean-1890-nivter.md). The following is based on direct reading of Maeda:
 
 - **David Saginean and Zaal Saginean** are identified at **p. 189** as Georgian brothers who fled Russia with Solomon/Solayman Khan in early **1811**, motivated by fear of forced relocation to Russia and religious conversion.
 - The departure pretext is recorded in **note 72 (p. 189)**: Solomon and David asked their senior Russian officer for permission to visit Tbilisi; "The officer thought they wished to participate in **wrestling** and permitted them to go."
@@ -42,4 +42,5 @@ Now in the vault: [full record](corpus/maeda-2019-enikolopians-saginian-flight/)
 
 ## See also
 
+- [shermazanean-1890-nivter.md](shermazanean-1890-nivter.md) — the Armenian book this chapter cites for pp. 377–380
 - [wikipedia-solayman-khan-saham-al-dowleh.md](wikipedia-solayman-khan-saham-al-dowleh.md) — Wikipedia article that cites this chapter; mirrored locally at [full record](corpus/wikipedia-solayman-khan-saham-al-dowleh/)

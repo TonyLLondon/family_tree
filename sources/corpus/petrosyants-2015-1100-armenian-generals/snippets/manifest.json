@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "tier-c-snippets",
+  "variant": "C",
+  "generated_at": "2026-12-04T12:20:51Z",
+  "slug": "petrosyants-2015-1100-armenian-generals",
+  "source_pdf": "media/publications/persia-iran/Petrosyants-Ghazaryan-2015-1100-Armenian-Generals-and-Admirals.pdf",
+  "page_count": 604,
+  "dpi": 200,
+  "focus": {
+    "terms": [
+      "Saginyan",
+      "Saginov"
+    ],
+    "match": "substring",
+    "context": 0
+  },
+  "hits": [
+    {
+      "id": "h001",
+      "anchor_page": 17,
+      "rendered_pages": [
+        17
+      ],
+      "terms": [
+        "Saginov"
+      ],
+      "source": "text_layer",
+      "preview": "…eral Magalov, two Manvclovs, two Markozovs, two Mgebrovs, three Melikovs, four Saginovs, Lieutenant General Salagov, Major General Sarajev, two Sumbatovs, four Tarkha…",
+      "evidence_file": "snippets/p017.evidence.txt",
+      "image_files": [
+        "pages-png/p017.png"
+      ]
+    },
+    {
+      "id": "h002",
+      "anchor_page": 82,
+      "rendered_pages": [
+        82
+      ],
+      "terms": [
+        "Saginyan"
+      ],
+      "source": "text_layer",
+      "preview": "…as the Commander of Iran's Southern Brigade. SAGINYAN DAVID KHAN Khan of the Iranian Army (General, 19…",
+      "evidence_file": "snippets/p082.evidence.txt",
+      "image_files": [
+        "pages-png/p082.png"
+      ]
+    }
+  ],
+  "rendered_pages": [
+    17,
+    82
+  ],
+  "agent_instructions": {
+    "task": "For each hit, look at the PNGs listed in `image_files` and write the transcribed text into `transcription.snippets.md` under a section heading per hit. Use the rendered PNGs as the source of truth — the `preview` and `evidence_file` are search aids only (text layers misread old typefaces; OCR misreads even more).",
+    "expected_outputs": [
+      "transcription.snippets.md  (per-hit transcribed text)",
+      "translation.en.md  (English translation if any non-English content)",
+      "reference.md  (English commentary, IDs, dates, links to people/*.md)"
+    ],
+    "snippet_format": "## Hit hNNN — p.<anchor> — match: <terms>\n\n<transcribed text exactly as on page>\n\n[image: ../../sources/corpus/<slug>/pages-png/p<anchor>.png]",
+    "frontmatter_template": {
+      "language": "<iso-639-1>",
+      "source_file": "media/publications/persia-iran/Petrosyants-Ghazaryan-2015-1100-Armenian-Generals-and-Admirals.pdf",
+      "source_pages": "list of anchor pages",
+      "transcriber": "agent",
+      "agent_model": "<model name>",
+      "agent_date": "<utc timestamp>",
+      "agent_locked": false,
+      "verified": false
+    },
+    "do_not_overwrite": "Files whose frontmatter has `transcriber: human` OR `agent_locked: true` must be left untouched.",
+    "log_when_done": "Append a `stage: vision` entry to source.yaml under `extractions:`, naming the files written and the agent_model."
+  }
+}

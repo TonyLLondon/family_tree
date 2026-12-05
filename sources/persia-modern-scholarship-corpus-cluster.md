@@ -10,7 +10,8 @@ Academic and reference PDFs ingested for **Qajar / Pahlavi** context, **minoriti
 | Denis Wright — *The English Amongst the Persians* (Burgess excerpt, Tier B scan) | [full record](corpus/denis-wright-english-amongst-persians-burgess/) |
 | Rufus Anderson — *History of the missions* vol. I (1872; American Board; Nestorian / Urmia narrative) | [source card](rufus-anderson-1872-history-missions-oriental-churches.md) · [corpus `reference.md` (Dawood Khan extracts)](corpus/rufus-anderson-1872-history-missions-oriental-churches/reference.md) |
 | Vicky Uffindell — *The Cormick family in Persia* vol. 2 (2018 imprint; BL photocopy excerpts, OCR provisional) | Four source records (see **Uffindell** below). |
-| Maeda 2019 — Enikolopians / Saginean flight (focused snippets + facsimiles) | [full record](corpus/maeda-2019-enikolopians-saginian-flight/) |
+| Shermazanean 1890 — *Nivter* pp. 377–380 (David and Zaal Saginean; EAP180/1/3/225) | [source card](shermazanean-1890-nivter.md) · [full record](corpus/shermazanean-1890-nivter/) |
+| Maeda 2019 — Enikolopians / Saginean flight (scholarly reading of those pages) | [full record](corpus/maeda-2019-enikolopians-saginian-flight/) |
 | Adrian O'Sullivan — espionage & counterintelligence, occupied Persia | [full record](corpus/adrian-osullivan-espionage-and-counterintelligen-3234f4d10b/) |
 | Arash Khazeni — tribes & empire on Iran's margins | [full record](corpus/arash-khazeni-tribes-and-empire-on-the-margins-o-3d7bd7babf/) |
 | David Yaghoubian — ethnicity, identity, nationalism | [full record](corpus/david-yaghoubian-ethnicity-identity-and-national-00eefee0c9/) |

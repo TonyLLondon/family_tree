@@ -1,0 +1,21 @@
+slug: chile-francisco-cerpa-marriage-1909
+title: Francisco Cerpa × Ana Delia González Torres — Chanco marriage index 1909 (entry 59)
+notes: >
+  Combined index only; Matrimonios Chanco Año 1909 register volume is not on
+  FamilySearch catalog 14290 (latest digitized matrimonios film ends at 1901).
+files:
+  index_groom_c_1909: images/index-matrimonios-C-1909-pos361.jpg
+  index_bride_g_1909: images/index-matrimonios-G-pos380.jpg
+remote:
+  catalog_id: "14290"
+  collection_id: "1630787"
+  index_dgs: "004702560"
+  index_waypoint: "MLKB-PTL:125170701,125827302,125262001"
+  index_groom:
+    dgs_page: 365
+    browse_pos: 361
+    ark: "3:1:939K-PS95-8X"
+  index_bride:
+    dgs_page: 384
+    browse_pos: 380
+    ark: "3:1:939K-PS9P-JV"

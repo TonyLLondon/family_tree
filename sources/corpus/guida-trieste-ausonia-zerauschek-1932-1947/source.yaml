@@ -1,0 +1,16 @@
+id: guida-trieste-ausonia-zerauschek-1932-1947
+title: "Guida di Trieste — Ausonia / A. Zerauschek (1932–1947 IA sweep)"
+description: >
+  Batch Internet Archive full-text sweep of Guida_TS volumes for the Ausonia /
+  A. Zerauschek di Zara listing (rag. Vincenzo Grassi). Excerpt PDFs and PNGs
+  under media/docs/internet-archive/zerauschek/. Guida_TS-1936 download failed
+  on IA (HTTP 500) at time of sweep.
+language: it
+date: "2026-11-02"
+remote:
+  webpage_url: https://archive.org/search?query=Guida_TS-1935
+files:
+  reference: reference.md
+people:
+  - name: Antonio Zerauschek
+    treeId: I14

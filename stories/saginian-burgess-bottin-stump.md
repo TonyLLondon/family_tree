@@ -8,11 +8,11 @@
 
 In early 1811, two brothers deserted the Russian army.
 
-[Daoud Khan Saginian](../people/daoud-khan-saginian.md) and his brother **Zaal** — Georgian officers born under the surname **Saginskilli** (also transliterated *Saginean*; related to the noble Saginashvili clan) — faced a choice: forced relocation and religious conversion under the empire that had absorbed their homeland, or flight. They chose flight. With their companion Solayman Khan Saham al-Dowleh they crossed south through Yerevan, Akhalkalaki, and Gyumri, reaching **Tabriz** and the army of Crown Prince **Abbas Mirza**. They never went back.
+[Daoud Khan Saginian](../people/daoud-khan-saginian.md) and his younger brother **Zaal** — Georgian officers born under the surname **Saginskilli** (Armenian *Saginean*) — faced a rumour of relocation and conversion, or flight. They chose flight. Solomon, in debt for his mother’s funeral, asked his heart-companion David because Zaal knew the secret roads. At **Barekendan** the two of them obtained leave as if for **koshti** wrestling, then all four rode **Tiflis → Akhalkalaki → Gyumri → Yerevan → Tabriz**. Abbas Mirza granted Solomon and David the rank of **sultan (captain)** in the artillery. They never went back. The Armenian telling is Galust Shermazanean, *Nivter* (Rostov, 1890), pp. 377–380 ([English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md)). Full visual: [The wrestling leave](saginian-1811-koshti-flight.md).
 
 Daoud Khan rose fast. He served under Fath-Ali Shah Qajar and his sons, commanded troops under **Sayf ol-Dowleh**, and led a division during the **1834 Isfahan conflict**. Armenian military literature calls him "head of the Isfahan army." Over the following decades he integrated fully into the Armenian community in Iran. The surname shifted to the Armenian form **Saginian**. He married an Armenian woman. His daughters, Anna and Tamar, were raised Armenian. Georgia became an origin story, not an identity.
 
-A British missionary, Dr. Joseph Wolff, met him in Tabriz in 1843 and called him "a genuine Georgian… Colonel in the Russian service." Four pages later, at departure, Wolff wrote "Daoud Khan the Armenian" — both entries in [*Narrative of a Mission to Bokhara*](../sources/narrative-mission-bokhara.md) (1845), Ch. XXVI. The scholarly account of the 1811 flight — wrestling pretext, route, Grigorian adoption in Tabriz — is in [Maeda 2019](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md): [snippets](../sources/corpus/maeda-2019-enikolopians-saginian-flight/transcription.snippets.md) · *The Persianate World*, Brill.
+A British missionary, Dr. Joseph Wolff, met him in Tabriz in 1845 and called him "a genuine Georgian… Colonel in the Russian service." Four pages later, at departure, Wolff wrote "Daoud Khan the Armenian" — both entries in [*Narrative of a Mission to Bokhara*](../sources/narrative-mission-bokhara.md) (1845), Ch. XXVI. Shermazanean still saw David and Zaal at the Armenian church in his own lifetime; their sons were baptized as Armenians. Maeda 2019 is the scholarly reading of those pages ([Maeda](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md)).
 
 The **Saginian** surname on Daoud Khan himself — not only on his daughters — is confirmed in French mission scholarship: footnote **(125)** in *Proche-Orient chrétien* (1972) names **Daoud (ou David) Khan Saginian (ou Séguinoff)** de Tabriz and lists **Anna** as his daughter. That closes the loop on Anna’s 1880 NYPL appendix, where the interviewer wrote **Seguinoff** for the same name. [source card](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md) · [topic — Was Anna a Saginian?](../topics/was-anna-saginian.md)
 
@@ -77,6 +77,7 @@ Four generations, each at a different pressure point of Iranian modernization:
 
 ## All key links
 
+- [Shermazanean 1890 — *Nivter* pp. 377–380](../sources/shermazanean-1890-nivter.md) — 1811 flight, koshti leave, sultan/captain, Armenian church
 - [NYPL Burgess papers](https://archives.nypl.org/mss/431)
 - [Cormick + Anna / Tamar / Daoud](https://connectionsbmc.wordpress.com/2013/01/14/134/)
 - [William Cormick (Wikipedia)](https://en.wikipedia.org/wiki/William_Cormick)

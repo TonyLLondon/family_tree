@@ -24,7 +24,7 @@ Bottin was a member of the **Orient de Tehran**, a lodge operating under **Spani
 
 ## Founding of Réveil de l'Iran (1906–1907)
 
-On **29 November 1906**, Bottin, Lemaire, and Morel convened a founding meeting for a new lodge in Tehran. By December the group had **seventeen members**. On **23 December 1906** they formally constituted the **Réveil de l'Iran** (*Bidari-ye Iran*), operating under the **Scottish rite** and chartered by the **Grand Orient de France**. The lodge received official recognition in **November 1907**.
+On **29 November 1906**, Lemaire hosted **ten** French and Persian masons at his house — including **Bottin** and **Morel**. Three days later **seventeen** met at Hakim al-Molk’s house and voted for **Grand Orient** affiliation. On **23 December 1906** they formally constituted the **Réveil de l'Iran** (*Bidari-ye Iran*), operating under the **Scottish rite** and chartered by the **Grand Orient de France**. The lodge received official recognition in **November 1907**. Historical surveys name **Bottin** as **Premier Surveillant** (first warden) with **Entezam al-Saltaneh** as second warden — see [research memo](../research/freemasonry-persia-bidari-julien-bottin-2026.md).
 
 The timing is critical: the **Constitutional Revolution** was underway. The first Majles had convened in October 1906. Masonic networks in Tehran — overlapping with constitutionalist, francophone, and modernizing circles — became channels for political organization. Bayat characterizes Persian masonry in this period as a "fragmented modernising force," not the unified conspiracy imagined by the court.
 
@@ -45,3 +45,4 @@ The Iranian scholar **Thierry Zarcone** draws a parallel between masonic lodges 
 ## Narrative
 
 - [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md) — §3
+- [Réveil de l'Iran: Freemasonry in Qajar Tehran and Julien Bottin](../stories/freemasonry-tehran-bidari-julien-bottin.md) — scrollytelling (10 pages): faramoushkhâneh, Alliance, Orient de Tehran, founding ten, Bidâri-ye Irân, tarikat, June 1908

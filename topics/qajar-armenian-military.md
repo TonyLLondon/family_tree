@@ -18,9 +18,9 @@ The pipeline produced a distinct social stratum: Christian officers serving a Mu
 
 ![Tabriz city gate — Flandin, mid-nineteenth century](../media/context/tabriz-qajar/tabriz-city-gate-flandin.jpg)
 
-His origins are **Georgian**. He fled to Persia in **1811** with **Zaal Saginskilli** (*Zaal Saginean*) and **Solayman Khan Saham al-Dowleh**. The best-documented account in this vault: [Maeda 2019 — reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [snippets](../sources/corpus/maeda-2019-enikolopians-saginian-flight/transcription.snippets.md) (Shermazanian via Maeda: religious motive, **wrestling** pretext for leave from Russian service, route **Yerevan → Akhalkalaki → Giumri → Tabriz**, adoption of **Grigorian** practice after arrival, children raised Armenian). For how that reconciles Anna’s Armenian self-description with Wolff’s “genuine Georgian,” see [Was Anna a Saginian?](was-anna-saginian.md).
+His origins are **Georgian**. He fled to Persia in **1811** with his younger brother **Zaal Saginskilli** (*Zaal Saginean*) and **Solayman Khan Saham al-Dowleh**. Shermazanean (1890, pp. 377–380) has him already Solomon’s fellow-servant in the **Russian army**; at Barekendan they asked leave as if for **koshti** wrestling, then rode to Tabriz. Abbas Mirza granted Solomon and David the Qajar rank of **sultan (captain)** in the **artillery**. [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [sultan page](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-arrival.jpg). Maeda 2019 is the scholarly reading of the same pages. For how that church life sits with Wolff’s “genuine Georgian,” see [Was Anna a Saginian?](was-anna-saginian.md).
 
-Whether he had prior Russian army service is debated: the missionary **Joseph Wolff** recorded him in **1843** as "Colonel in Russian service," while other sources describe him simply as "Daoud Khan the Armenian." [Wolff (1845)](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md) — Ch. XXVI.
+Joseph Wolff still called him in **1845** a "Colonel in Russian service" and, later in the same chapter, "Daoud Khan the Armenian." [Wolff (1845)](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md) — Ch. XXVI.
 
 The key military episode is the **1834 Isfahan conflict**. When **Sayf ol-Dowleh** (a Qajar prince governing Isfahan) divided his army, one division was placed under **David (Daoud) Saginian**. Armenian military literature records him as "head of the Isfahan army." A portrait caption in the family archive states he died aged **seventy-eight**.
 
@@ -51,14 +51,17 @@ The Armenian military role in Qajar Persia parallels other Christian minorities 
 
 | Thread | Where to read |
 |--------|----------------|
-| 1811 flight, Saginean brothers, wrestling, Grigorian/Armenian identity | [Maeda 2019 — reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [snippets](../sources/corpus/maeda-2019-enikolopians-saginian-flight/transcription.snippets.md) |
+| 1811 flight, koshti leave, sultan/captain in the artillery, Armenian church | [Shermazanean 1890 — English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [Maeda 2019](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) |
 | Wolff on Daoud Khan (Georgian / "the Armenian") | [Wolff 1845 — extract](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md) |
 | Vitals / Tabriz burial (descendant oral history) | [Yaghoubian 2014 — PDF extract](../sources/corpus/david-yaghoubian-ethnicity-identity-and-national-00eefee0c9/extracted.pdf.md) |
+| Mayor Khan / head of the Isfahan army (Der-Hovhannisian p. 307, via 2024 article) | [Alam & Eghbal Mehran 2024 — reference](../sources/corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/reference.md) |
+| Shiraz and Isfahan command, death at 78 (Saginyan entry) | [Petrosyants & Ghazaryan 2015 — reference](../sources/corpus/petrosyants-2015-1100-armenian-generals/reference.md) |
 | Anna's 1880 interview (father in Shah's service) | [NYPL appendix — extract](../sources/corpus/nypl-burgess-appendix-anna-interview/extracted.pdf.md) |
 
 | Source | Location |
 |--------|----------|
-| Maeda 2019 — Enikolopians / Saginean flight | [reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [source card](../sources/maeda-2019-enikolopians.md) |
+| Shermazanean 1890 — *Nivter* pp. 377–380 | [source card](../sources/shermazanean-1890-nivter.md) · [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) |
+| Maeda 2019 — Enikolopians / Saginean flight (scholarly reading) | [reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [source card](../sources/maeda-2019-enikolopians.md) |
 | Identity synthesis (Anna, Tamar, Daoud) | [Was Anna a Saginian?](was-anna-saginian.md) |
 | Working note — Armenian officers essay | [research/iran-qajar/armenian-officers-qajar-military.md](../research/iran-qajar/armenian-officers-qajar-military.md) |
 | Connections BMC — Saginian/Cormick interview | [source card](../sources/connectionsbmc-saginian-interview.md) · [full record](../sources/corpus/connectionsbmc-saginian-interview/) |
@@ -70,4 +73,5 @@ The Armenian military role in Qajar Persia parallels other Christian minorities 
 
 ## Narrative
 
+- [The wrestling leave](../stories/saginian-1811-koshti-flight.md) — 1811 koshti pretext to Abbas Mirza
 - [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md) — §1

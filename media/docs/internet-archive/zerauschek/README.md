@@ -22,6 +22,9 @@ Working PDFs and page PNGs from [Internet Archive](https://archive.org) for **An
 | `piccolo-1973-03-03.pdf` | [piccolo-1973-03-03-antonio-zerauschek-obituary](../../sources/piccolo-1973-03-03-antonio-zerauschek-obituary.md) |
 | `piccolo-1978-02-14.pdf` | [piccolo-1978-02-14-riccardo-zerauschek-obituary](../../sources/piccolo-1978-02-14-riccardo-zerauschek-obituary.md) |
 | `quaderni-crs-rovigno-24.pdf` | [quaderni-crs-rovigno-24-zerauschek-zara-industry](../../sources/quaderni-crs-rovigno-24-zerauschek-zara-industry.md) |
+| `guida-trieste-1932`–`1947` Ausonia excerpts (batch) | [guida-trieste-ausonia-zerauschek-1932-1947](../../sources/guida-trieste-ausonia-zerauschek-1932-1947.md) |
+| `piccolo-1923-09-12` page 6 facsimile | [piccolo-1923-09-12-francesco-addobbati-zara](../../sources/piccolo-1923-09-12-francesco-addobbati-zara.md) |
+| `piccolo-1962-12-30` Stefano Addobbati | [piccolo-1962-12-30-stefano-addobbati-camera-commercio](../../sources/piccolo-1962-12-30-stefano-addobbati-camera-commercio.md) |
 
 **Hub:** [topics/zara-italy-dalmatia.md](../../topics/zara-italy-dalmatia.md) · **Person:** [people/antonio-zerauschek.md](../../people/antonio-zerauschek.md)
 

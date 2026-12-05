@@ -9,7 +9,7 @@
 
 ## Original Document
 
-**Original image:** [images/Q24B-2DYS-perez-family-death-record.png](images/Q24B-2DYS-perez-family-death-record.png)
+**Original image:** [images/Q24B-2DYS-perez-family-death-record.png](images/Q24B-2DYS-perez-family-death-record.png) · **Register page (Nov 2026):** [images/Q24B-2DYS-register.jpg](images/Q24B-2DYS-register.jpg)
 
 ## Transcription from Original Register (Spanish)
 

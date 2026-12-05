@@ -13,6 +13,7 @@ Each folder is one **ingested source**: provenance in `source.yaml`, plus whatev
 | `cormick-man-who-met-bab-connections` | PDF | *Báb* article, part 1 (*Connections*) |
 | `cormick-man-who-met-bab-connections-2` | PDF | *Báb* article, part 2 |
 | `narrative-mission-bokhara` | PDF | *Narrative of a mission to Bokhara* (large book) |
+| `shermazanean-1890-nivter` | Web / JPEG | Galust Shermazanean, *Nivter* (Rostov, 1890); EAP180/1/3/225; pp. 377–380 transcribed (David and Zaal Saginean) |
 | `medical-times-gazette-1878-vol2-july-december` | PDF | *Medical Times and Gazette* vol. 2 Jul–Dec 1878 (very large) |
 | `nypl-burgess-appendix-anna-interview` | PDF | NYPL bulletin appendix — Anna / Daoud Khan |
 | `nypl-burgess-bulletin-pdf` | PDF | Henderson NYPL bulletin PDF |

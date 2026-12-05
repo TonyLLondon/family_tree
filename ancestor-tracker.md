@@ -156,7 +156,7 @@ Ahnentafel chart tracking every direct ancestor. Father of person *n* = slot 2*n
 | 81 | Jeanne Bénigne | **MONTAGNON** | 1805–? | Vaud, Switzerland | Montagnon | I143 | [page](people/jeanne-benigne-montagnon.md) |
 | 82 | Hermann | **ERBE** | 1814–1872 | Rakvere, Estonia | Erbe | I298 | [page](people/hermann-eberhard-erbe.md) |
 | 83 | Emilie | **EYLANDT** | 1812–1872 | Tallinn, Estonia | Erbe | I299 | [page](people/emilie-ida-eylandt.md) |
-| 84 | Charles | **BOTTIN** | ?–? | France | Bottin | I138 | [page](people/charles-bottin.md) |
+| 84 | Charles | **BOTTIN** | 1829–? | Nice, S. Bartolomeo | Bottin | I138 | [page](people/charles-bottin.md) |
 | 85 | Josephine | **BAUDOUIN** | ?–? | France | Bottin | I139 | [page](people/josephine-baudouin.md) |
 | 86 | Edward | **BURGESS** | 1810–1855 | England → Persia | Burgess | I79 | [page](people/edward-burgess.md) |
 | 87 | Anna | **SAGINIAN** | ~1830–1892 | Tabrīz, Iran | Saginian | I80 | [page](people/anna-saginian.md) |
@@ -549,12 +549,13 @@ Morgan Morgans and Lettice appear at **two positions** in the chart: slots 268�
 
 | Slots | Surname | Gen stops at | What's missing |
 |-------|---------|-------------|----------------|
-| 56–63 | **CERPA / GONZÁLEZ / PÉREZ / ESCOBAR** | Gen 5 | Parents of Francisco Cerpa and Ana González; parents of Francisco Pérez and Zoraida Escobar — Chilean civil records. **Progress:** Francisco × Ana Delia marriage index confirmed (1909, entry 59); bride also indexed as **Rosalía González Torres** ([Chanco marriage index](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/)). **Lead:** Santiago Cerpa × Imperatriz Garrido (1900, entry 8) as possible Francisco's father — conflicts with tree Fabián × Engracia. **Hub:** [Evans × Cerpa-Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md) · [Chile research memo](../research/chile-maule-civil-records-without-familysearch.md). |
-| 84–85 | **BOTTIN / BAUDOUIN** | Gen 6 | No dates or details — French civil records |
+| 56–63 | **CERPA / GONZÁLEZ / PÉREZ / ESCOBAR** | Gen 5 | **Cerpa (Francisco I348):** `family-tree.json` **F267** — [Juan de Dios Cerpa](people/juan-de-dios-cerpa-chanco.md) × [Rosa Mercedes Cancino](people/rosa-mercedes-cancino-chanco.md) → Francisco + [Santiago](people/santiago-cerpa-1874-chanco.md) (**🔗⚠** sibling hypothesis until acta 59/1909). **1900 acta** confirms Santiago’s parents; **1909 index** confirms Francisco × Ana Delia (entry 59). Fabián × Engracia (**F250**) no longer parents of I348. **Blocker:** 1909 register acta (SRCEI). **González / Pérez / Escobar** slots unchanged. **Hub:** [Evans × Cerpa-Pérez](../topics/evans-cerpa-perez-london-chile.md) · [1909 index corpus](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md) |
+| 85 | **BAUDOUIN** (Giuseppa) | Gen 6 | Baptism + parents still open — S. Bartolomeo indexes / collateral Baudoin cluster |
+| 168–169 | **BOTTIN / STOUDO** | Gen 7 | **I742** × **I743** — **1816** + **1825** Maria Theresia act (~90%) — own baptisms / marriage not yet on film |
 | 92–95 | **SHEA / BUCKLEY / ENRIGHT** | Gen 6 | Cork parish records |
 | 96–111 | **EVANS / FENSOM / KNECHT / GLASSCOCK / POPE / COOLBEAR / MARTIN / WEBB** | Gen 7–9 | All Gen 6 slots now filled; deeper Gen 7+ gaps remain for London, Essex & Kent parish records |
 | 270–271 | **WATKINS** (Sarah's parents) | Gen 8 | Sarah Watkins' baptism ~1806, Builth or Llanddaysaint. **Builth registers not indexed** online; images restricted to FS Centers. Marriage bond (FS `QGK5-FVXB`) may name her father. |
-| 348–349 | **SAGINIAN** (Daoud Khan's parents) | Gen 8 | Slots unfilled for [Daoud Khan Saginian](../people/daoud-khan-saginian.md) (I326, b. ~1790 Tbilisi). **P1:** Shermazanean 1890 Armenian text; Georgian National Archives query; IA excerpt [Dumin & Chikovani 1998 p. 197](https://archive.org/details/4-1998_202212/page/197/mode/1up). |
+| 348–349 | **SAGINIAN** (Daoud Khan's parents) | Gen 8 | Slots unfilled for [Daoud Khan Saginian](../people/daoud-khan-saginian.md) (I326, b. ~1790 Tbilisi). **P1 read:** [Shermazanean 1890](../sources/shermazanean-1890-nivter.md) pp. 377–380 names **վրացի Դաւիթ Սագինեանց** and younger brother **Զաալ**; no father or patronymic. Next: Georgian National Archives query; IA excerpt [Dumin & Chikovani 1998 p. 197](https://archive.org/details/4-1998_202212/page/197/mode/1up). |
 
 ### Unconfirmed links
 

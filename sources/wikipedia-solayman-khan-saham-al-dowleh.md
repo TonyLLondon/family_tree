@@ -7,7 +7,7 @@ corpus: wikipedia-solayman-khan-saham-al-dowleh
 
 # Solayman Khan Saham al-Dowleh (Wikipedia)
 
-Wikipedia article on Solayman Khan Saham al-Dowleh (1782/83–January 1853), an Armenian-Georgian nobleman who served as a government official in Qajar Iran. Primary scholarly source is Maeda 2019 — **Now in the vault:** [full record](corpus/maeda-2019-enikolopians-saginian-flight/) — [reference](corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [snippets](corpus/maeda-2019-enikolopians-saginian-flight/transcription.snippets.md). Cite the source record rather than this Wikipedia article for all genealogical assertions about David/Zaal Saginean.
+Wikipedia article on Solayman Khan Saham al-Dowleh (1782/83–January 1853), an Armenian-Georgian nobleman who served as a government official in Qajar Iran. The Armenian original for the 1811 flight is [Shermazanean 1890, pp. 377–380](shermazanean-1890-nivter.md). Scholarly reading: Maeda 2019 — [full record](corpus/maeda-2019-enikolopians-saginian-flight/). Cite those rather than this Wikipedia article for David/Zaal Saginean.
 
 ## Key passage for Saginian line
 
@@ -17,6 +17,7 @@ This confirms the Georgian origin and 1811 arrival in Iran of **David Saginean**
 
 ## People linked
 
+- [Solayman Khan Saham al-Dowleh](../people/solayman-khan-saham-al-dowleh.md) — person page (Solomon Enikolopian)
 - [Daoud Khan Saginian](../people/daoud-khan-saginian.md) — David Saginean; Georgian-born, fled to Iran 1811
 - [Anna Saginian](../people/anna-saginian.md) — daughter
 - [Tamar Saginian](../people/tamar-saginian.md) — daughter

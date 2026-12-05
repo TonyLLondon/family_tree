@@ -4,6 +4,7 @@ treeId: I350
 gedcom: "@I350@"
 born: 1882
 sex: male
+research_status: unconfirmed_parent
 spouses:
   - zoraida-escobar-i351
 children:
@@ -25,5 +26,7 @@ When Laurencia was born (1912), Francisco was 30 years old.
 
 ## Open questions
 
-- Paper trail in **Parral / Linares** for birth (~1882), marriage, and children.
+- **Identity vs 1879 baptism:** [Parral parish index](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md) names father **Manuel Jesús** (1879); the tree places Francisco on **Valentin Pérez** × **Rosario González** (**F252**). Same man or homonym — resolve on parish image or civil acta before changing `family-tree.json`.
+- **Birth year:** collaborative tree **1882** vs baptism **1879** if the acta is the same Francisco Antonio.
+- Civil trail in **Parral** for marriage to [Zoraida Escobar](zoraida-escobar-i351.md) and children — Laurencia index **1912**, **Libro 1**, inscrip. **532** ([parral-index-nacimientos-1910-1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md)); full **1912** register not on FS browse — [parral-fs-register-coverage-2026](../sources/corpus/parral-fs-register-coverage-2026/reference.md).
 - Person pages for Jorge Antonio (1918) and María Lucinda (1919) when tree IDs exist.

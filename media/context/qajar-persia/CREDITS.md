@@ -85,6 +85,17 @@ line moved through; none depict a named relative.
 
 ---
 
+## Museum reference — Kashmiri shawl (khilʿat type)
+
+Illustrates the kind of **imported Kashmiri pashmina shawl** Qajar courts often gave as **خلعت** (not Edward’s exact piece).
+
+| File | Source | Rights |
+|------|--------|--------|
+| `kashmiri-shawl-boteh-cma-1952.190.jpg` | Cleveland Museum of Art, **Shawl with boteh**, Kashmir, **1820–1830**, acc. **1952.190** — [collection record](https://www.clevelandart.org/art/1952.190) | **CC0** (Cleveland Open Access) |
+| `kashmiri-shawl-moon-boteh-reference.jpg` | Reference photo of a **moon shawl** (*chand-dar*) with large **boteh** — used in [burgess-gazette-khilat](../../stories/burgess-gazette-khilat.md) scrolly; **confirm museum/source before reuse outside the family site** | Pending full attribution |
+
+---
+
 ## Provenance & method
 
 Each plate was located inside the source PDF (downloaded from the Internet

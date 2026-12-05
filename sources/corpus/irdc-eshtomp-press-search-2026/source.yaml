@@ -1,0 +1,16 @@
+id: irdc-eshtomp-press-search-2026
+title: "Iran Press Archive (IRDC) — Eshtomp (Stump) search, 20 hits, 1303–1357"
+remote:
+  webpage_url: https://archive.irdc.ir/search?q=%D8%A7%D8%B4%D8%AA%D9%85%D9%BE
+  garden_search_url: https://archive.irdc.ir/search?q=%D8%A8%D8%A7%D8%BA+%D8%A7%D8%B4%D8%AA%D9%85%D9%BE
+fetches:
+- kind: web
+  at: '2026-12-04T16:19:00Z'
+  remote_url: https://archive.irdc.ir/search?q=%D8%A7%D8%B4%D8%AA%D9%85%D9%BE
+  note: >
+    Public search HTML, 20 results. Record pages expose date, newspaper title,
+    and a preview image. Full OCR is behind a login. Snippets in reference.md
+    are the public search excerpts (machine OCR, uncorrected). A second search
+    for باغ اشتمپ returned four hits, all already in this list.
+files:
+  reference: reference.md

@@ -100,7 +100,10 @@ export function focalToObjectPosition(focal: [number, number]): string {
 }
 
 /** Build a map of person-id → { url, focal } for the chart, resolving both string and object entries. */
-export function buildPhotoInfoMap(personIds: string[]): Record<string, PhotoInfo | null> {
+export function buildPhotoInfoMap(
+  personIds: string[],
+  opts?: { /** Skip `?v=mtime` so SSR HTML matches hydration (chart fan). */ stableUrls?: boolean },
+): Record<string, PhotoInfo | null> {
   const raw = loadRawPhotoMap();
   const out: Record<string, PhotoInfo | null> = {};
   for (const id of personIds) {
@@ -109,7 +112,9 @@ export function buildPhotoInfoMap(personIds: string[]): Record<string, PhotoInfo
       out[id] = null;
       continue;
     }
-    const url = photoRepoFilePublicUrl(parsed.src);
+    const url = opts?.stableUrls
+      ? photoPublicPath(parsed.src)
+      : photoRepoFilePublicUrl(parsed.src);
     if (!url) {
       out[id] = null;
       continue;

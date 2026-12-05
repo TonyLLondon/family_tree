@@ -9,9 +9,9 @@ Indexed twice in the **G** and **C** marriage sections:
 | Index view | Entry | Year | Text |
 |------------|-------|------|------|
 | Groom (C section) | 59 | 1909 | **Cerpa, Francisco** con **González, Ana Delia** |
-| Bride (G section) | 57 / vol. 1 | 1909 | **González Torres, Rosalía** con **Cerpa, Francisco** |
+| Bride (G section) | 59 / vol. 1 | 1909 | **González Torres, Ana Delia** con **Cerpa, Francisco** |
 
-The **entry number matches** (59). The bride appears as **Ana Delia González** on the groom's line and **Rosalía González Torres** on the bride's line — likely the same woman (use name **Ana Delia**; **Torres** may be maternal surname). Full register image for entry 59 not yet digitised on FamilySearch.
+Both index lines show entry **59**, libro **1**, año **1909**. Use **Ana Delia**; **Torres** is the indexed maternal surname. FamilySearch facsimiles (correct browse positions): [chile-francisco-cerpa-marriage-1909](../chile-francisco-cerpa-marriage-1909/reference.md). Full register acta not yet digitised on FamilySearch (no Matrimonios 1909 film on catalog 14290).
 
 **Facsimiles:** [groom index crop](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) · [bride index crop](../../../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg)
 

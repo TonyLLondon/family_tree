@@ -92,6 +92,17 @@ Parents of [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md) (**F1
 
 **FamilySearch (2026):** Laurencia's tree person [GJ1B-GS3](https://www.familysearch.org/tree/person/details/GJ1B-GS3) yielded full names, corrected birth date, death date and place (Coquimbo), parent surnames (Avejares, Escobar Muñoz), and two additional siblings (Jorge Antonio, María Lucinda). Civil registration images are the next step — browse by **comuna** in FamilySearch catalog, match parents in civil or parish books, then order **certificados** from the correct oficina or use the historical civil archive where applicable.
 
+### Chile FS priority (Nov 2026)
+
+| Line | Status | Next action |
+|------|--------|-------------|
+| **Cerpa (I348)** | Tree **F267**: [Juan de Dios](people/juan-de-dios-cerpa-chanco.md) × [Rosa Mercedes Cancino](people/rosa-mercedes-cancino-chanco.md) → Francisco + [Santiago](people/santiago-cerpa-1874-chanco.md) (**hypothesis**). [1909 index corpus](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md) · [1900 acta](../sources/corpus/chile-santiago-cerpa-chanco-2026/reference.md) · [Fabián branch](../sources/corpus/chile-cerpa-line-extension-2026/reference.md) (separate line) | Confirm Francisco filiation: **1909 register acta 59** (SRCEI; not on FS catalog 14290) |
+| **González (I349)** | Marriage index only; tree parents [Juan González Cardenas](../people/juan-gonzalez-cardenas-1838.md) from death [Q241-2CJ8](https://www.familysearch.org/ark:/61903/1:1:Q241-2CJ8) (Rinconada, Ñuble) | FS search **González Torres** female births Chanco ~1885–1895; confirm Ana Delia ≠ infant baptisms dated 1904+ |
+| **Pérez (I350)** | Parish baptism [6DZ1-RX9Z](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md) — father **Manuel Jesús**, not tree “Tránsito” | Parral **Linares, Chile** civil/parish browse; disambiguate from FS “Parral, Peru” noise |
+| **Escobar (I351)** | Escobar extension corpus to 1746; Maule civil thin | Same Parral browse; MORA parish images still [center-only wishlist](../sources/wishlist/chile-mora-parish-films-fsc.md) |
+
+CLI: `python3 scripts/fs_search.py check` then `records` / `detail` / `fetch` (token in `scripts/fs_search.py`).
+
 ### Online research (Chile) — Maule & national
 
 | Resource | URL | Use |

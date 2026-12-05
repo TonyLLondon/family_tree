@@ -1,0 +1,24 @@
+id: irdc-etienne-stump-dental-magazine-1344
+title: "Majalleh-ye Daneshkadeh-ye Dandanpezeshki 1344/02/01 — 'Tarikhcheh-ye Dandanpezeshki', pages 279–282 (biography of Dr Étienne Stump)"
+remote:
+  record_url: https://archive.irdc.ir/records/01M5F2RHTN9E7RC7YXWA0GEVS8
+  manifest_url: https://archive.irdc.ir/content/01M5F2RHTN9E7RC7YXWA0GEVS8/manifest
+provenance:
+  record_id: 01M5F2RHTN9E7RC7YXWA0GEVS8
+  archive: "Iran Press Archive (آرشیو مطبوعات ایران) — Islamic Revolution Document Center (IRDC)"
+  publication: "مجله دانشکده دندانپزشکی (Majalleh-ye Daneshkadeh-ye Dandanpezeshki)"
+  series: "تاریخچه دندانپزشکی (Tarikhcheh-ye Dandanpezeshki — History of Dentistry)"
+  issue_date_sh: "1344/02/01"
+  issue_date_gregorian: "21 April 1965"
+  pages_in_magazine: "279–282"
+  pages_in_record: "575–578"
+  harvest_method: "projects/irdc_harvest runner — authenticated IIIF image download + server OCR"
+  images: "projects/irdc_harvest/runner/out/01M5F2RHTN9E7RC7YXWA0GEVS8/images/page-575.jpg … page-578.jpg (gitignored)"
+  ocr: "projects/irdc_harvest/runner/out/01M5F2RHTN9E7RC7YXWA0GEVS8/ocr/page-575.txt … page-578.txt (gitignored)"
+files:
+  reference: reference.md
+  transcription_fa: transcription.fa.md
+  translation_en: translation.en.md
+  portrait: media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg
+  page_575: media/docs/irdc-etienne-stump-dental-magazine-1344-page-575.jpg
+  ficd_diploma: media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg

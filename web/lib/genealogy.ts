@@ -11,6 +11,7 @@ export type Person = {
   deathPlace?: string;
   burialPlace?: string;
   alsoKnownAs?: string[];
+  role?: string;
 };
 
 export type Union = {

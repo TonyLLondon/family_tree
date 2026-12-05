@@ -91,8 +91,12 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
   },
   {
     id: "france",
-    label: "France",
-    test: (n) => /\bfrance\b/.test(n),
+    label: "France (incl. Nice)",
+    test: (n) =>
+      /\bfrance\b/.test(n) ||
+      /\bnice\b/.test(n) ||
+      /\bnizza\b/.test(n) ||
+      /\balpes-maritimes\b/.test(n),
     base: "#2563EB",
   },
   {

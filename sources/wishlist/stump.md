@@ -34,6 +34,11 @@ Person: [Étienne Stump](../../people/etienne-stump.md). Annotated English walkt
 | `estonian-biographical-center-stump-family-resear-856c90185e` | EBC commissioned report — Tallinn Stump family (2005) | `extracted.pdf.md`, `source.yaml` |
 | `dental-register-stump-mandamus-1902` | Chicago Tribune mandamus ruling (1902) | `transcription.en.md`, `extracted.pdf.md`, `source.yaml` |
 | `1902-dental-digest-etienne-stump-mandamus` | *Dental Digest* Aug 1902 — full mandamus coverage (IA) | `transcription.md`, `source.yaml`; PNGs in `media/docs/internet-archive/etienne-stump/` |
+| `davoudabadi-1297-eshtomp-dental-school` | Cabinet minute, 3 Mehr 1297: 1,300 tomans, guardhouse opposite the British Embassy | `extracted.web.md`, `translation.en.md`, `reference.md` |
+| `irdc-eshtomp-press-search-2026` | Iran Press Archive search اشتمپ — 20 public snippets, 1303–1357 | `reference.md` (full OCR behind login) |
+| `atlantic-1931-baum-stump-wild-ass` | Baum, *The Atlantic*, Aug 1931 — Swiss doctor Stump, ~30 years in Persia | `reference.md` (site returned 403; quotations only) |
+| `hamshahri-1404-qanat-eshtomp` | Hamshahri, 14 Ordibehesht 1404 — qanats, 90,000 tomans | `extracted.web.md`, `translation.en.md` |
+| `shahr-1400-mahmoudieh-eshtomp` | Shahr.ir, 1 Tir 1400 — lots, wife’s 2 hectares, early 1330s | `extracted.web.md`, `translation.en.md` |
 
 ---
 
@@ -165,7 +170,11 @@ The core biographical source for Stump per Iranica bibliography. Contains: natio
 
 ## Not acquirable (physical archives only)
 
-- **National Archives of Iran** — 1334 AH document: Stump & Stepanian dental school proposal to Ministry of Education
+- **National Archives of Iran** — file **297/34821**, dated 1334 AH in the Mirsaeedi/Dandane chain: Stump & Stepanian dental school proposal to the Ministry of Education. Call number not confirmed against the archive. See [dandane-mirsaeedi-eshtomp.md](../dandane-mirsaeedi-eshtomp.md).
+- **Iran Press Archive** — logged-in harvest complete for the core اشتمپ cluster (estate, boundaries, press, WWI, dental memoirs). Index: [irdc-eshtomp-press-search-2026](../corpus/irdc-eshtomp-press-search-2026/reference.md).
+- **Primary MoJ / Rasmi gazette for Ahmad Shah cash suit (1346)** — quoted in *Ettelaʿat* 29 Esfand 1346 but **not** in IRDC OCR under اشتمپ. Next steps: [gazette search memo](../../research/irdc-eshtomp-ahmadshah-suit-1346-gazette-search.md) · [digital archives & sign-ups](../../research/iran-digital-archives-for-stump.md) (start with **SANA**).
+- **Identity of Haj Morteza Khan** (co-plaintiff in 1346 suit) — no second IRDC hit; may need Tehran civil court branches 1 & 7 files once case number is known.
+- **Dandane** — Saeed Mirsaeedi, 1 Esfand 1396, <https://dandane.ir/%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%d8%b4%d8%aa%d9%88%d9%85%d9%be/> returned HTTP 418 on 4 December 2026.
 - **Tehran dental faculty journal** — Dr. Mohsen Sayyah's memoirs (meeting Stump c. 1927)
 - ***Nasvan* magazine** (1922) — Stump's own article on dental hygiene (reproduced in Yazdi's book)
 - **Majles proceedings** — MP's claim about Stump's automobile (1912)

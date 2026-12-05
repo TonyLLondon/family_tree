@@ -1,0 +1,61 @@
+id: petrosyants-2015-1100-armenian-generals
+title: "Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals"
+kind: pdf
+isbn: 978-9939-0-1381-7
+date: "2015"
+pages: "592"
+files:
+  media_reference: media/publications/persia-iran/Petrosyants-Ghazaryan-2015-1100-Armenian-Generals-and-Admirals.pdf
+  snippets: transcription.snippets.md
+  translation: translation.en.md
+  reference: reference.md
+extractions:
+- at: '2026-12-04T12:20:51Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms:
+  - Saginyan
+  - Saginov
+  hits: 2
+  pages: 2
+  dpi: 200
+  files_written:
+  - pages-png/p017.png
+  - pages-png/p082.png
+  - snippets/manifest.json
+  - snippets/p017.evidence.txt
+  - snippets/p082.evidence.txt
+- at: '2026-12-04T12:21:00Z'
+  stage: vision
+  tier: c
+  variant: C
+  agent_model: grok-4.7
+  files_written:
+  - transcription.snippets.md
+  - translation.en.md
+  - reference.md
+  verified: false
+focus:
+  terms:
+  - Saginyan
+  - Saginov
+  match: substring
+  context: 0
+tier_c:
+  variant: C
+  hits:
+  - page: 17
+    terms:
+    - Saginov
+    preview: …eral Magalov, two Manvclovs, two Markozovs, two Mgebrovs, three Melikovs, four Saginovs, Lieutenant General Salagov, Major General Sarajev, two Sumbatovs, four Tarkha…
+    source: text_layer
+  - page: 82
+    terms:
+    - Saginyan
+    preview: …as the Commander of Iran's Southern Brigade. SAGINYAN DAVID KHAN Khan of the Iranian Army (General, 19…
+    source: text_layer
+  rendered_pages:
+  - 17
+  - 82

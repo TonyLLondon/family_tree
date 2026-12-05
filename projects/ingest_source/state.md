@@ -2,7 +2,7 @@
 
 Live snapshot. Rewritten by the runner after each pass; safe to hand-edit between runs.
 
-**Last updated:** 2026-10-09T16:58Z
+**Last updated:** 2026-12-04T12:21Z
 
 ## Inbox queue (`inbox/`)
 
@@ -30,6 +30,8 @@ _(currently: 0 — the `verified:` frontmatter convention is new; nothing predat
 
 | When (UTC) | Slug | Tier | Notes |
 |------------|------|------|-------|
+| 2026-12-04T12:21Z | `petrosyants-2015-1100-armenian-generals` | C | 604-page English encyclopedia. Focus `Saginyan`/`Saginov`: book pp. 15 and 80. David Khan Saginyan entry transcribed from the page image. |
+| 2026-12-04T08:54Z | `alam-eghbal-2024-qajar-armenians-echmiadzin` | A | 15-page English journal article (text layer). `transcription.en.md` + agent `reference.md`. Names David Khan Saginian via Der-Hovhannisian p. 307. |
 | 2026-04-19T07:30Z | `bottin-contract` | B render | First end-to-end test of `extract_source.py` (then `extract_pdf.py`). Pages PNG + manifest. Existing French/English transcription-translation.en.md untouched. |
 
 ## Background mechanical jobs

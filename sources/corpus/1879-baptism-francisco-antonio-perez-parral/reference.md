@@ -7,7 +7,7 @@ record_url: https://www.familysearch.org/ark:/61903/1:1:6DZ1-RX9Z
 
 # Baptism — Francisco Antonio Pérez, 15 November 1879, Parral
 
-FamilySearch indexed record from Chilean Catholic parish registers. This baptism may correspond to Francisco Antonio Pérez Escobar, the maternal grandfather of Helia Cerpa Pérez. The birth year (1879) and location (Parral, Linares) are consistent with the FamilySearch tree data, though the parents listed in the index are not yet reconciled with the tree's claimed parents (Tránsito Pérez and Mercedes Escobar).
+FamilySearch indexed record from Chilean Catholic parish registers. This baptism may correspond to Francisco Antonio Pérez (tree **I350**), father of Laurencia Pérez Escobar. The location (Parral, Linares) fits; the birth year (**1879**) is **three years earlier** than the collaborative tree’s **1882**. The index names father **Manuel Jesús** (surname not captured), not **Valentin Pérez** × **Rosario González** (**F252** in `family-tree.json`).
 
 | Field | Value |
 |-------|-------|

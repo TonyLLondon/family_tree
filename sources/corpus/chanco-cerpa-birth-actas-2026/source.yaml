@@ -1,0 +1,12 @@
+id: chanco-cerpa-birth-actas-2026
+title: "Chanco — Cerpa birth actas from index hits (1890, 1898)"
+date: 1890-1898
+language: es
+description: >
+  FamilySearch register images for index-backed Chanco nacimientos:
+  Eulogio/Nicolas line (1890/1891) and Isabel (1898 inscrip. 131).
+  Supports libro 2/3 index pass; does not identify I348 groom Francisco.
+files:
+  reference_md: reference.md
+  isabel_1898: images/isabel-cerpa-birth-1898-Q24R-NBVC.jpg
+  eulogio_1890: images/eulogio-cerpa-birth-1890-Q24R-TZ58.jpg

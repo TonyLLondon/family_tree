@@ -1,0 +1,15 @@
+id: hamshahri-1404-qanat-eshtomp
+title: 'Hamshahri Online, 14 Ordibehesht 1404: Mahmoudieh qanats and Dr Eshtomp (Stump)'
+remote:
+  webpage_url: https://www.hamshahrionline.ir/news/942426/
+fetches:
+- kind: web
+  at: '2026-12-04T16:21:52Z'
+  remote_url: https://www.hamshahrionline.ir/news/942426/
+  sha256: 6f436a0337423dcae0ee59365c4e2288bf904105b97c93dcae9f603b2be659ca
+  bytes: 125842
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md
+  translation_en: translation.en.md
+  reference: reference.md

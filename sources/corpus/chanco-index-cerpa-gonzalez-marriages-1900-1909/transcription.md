@@ -12,7 +12,7 @@
 
 **Índice (novia, letra G):**
 
-> Año 1909 — González Torres, Rosalía con Cerpa, Francisco — 59 / 1
+> Año 1909 — González Torres, Ana Delia con Cerpa, Francisco — 59 / 1
 
 ---
 

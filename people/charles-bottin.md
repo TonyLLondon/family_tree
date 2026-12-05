@@ -3,40 +3,47 @@ name: Charles Bottin
 treeId: I138
 gedcom: "@I138@"
 sex: male
-birth_place: Nice, France
+born: 1829-05-06
+birth_place: Nice, Saint-Barthélemy (S. Bartolomeo), France
+occupation: Carpenter (falegname)
+father: jean-baptiste-bottin-nice
+mother: francesca-gilli-bottin-nice
 spouses:
   - josephine-baudouin
 children:
   - julien-bottin
+research_status: primary_birth_act
 ---
 
 # Charles Bottin
 
-Father of [Julien Bottin](julien-bottin.md). Named on the AGAM index entry for Julien's birth at **NICE Saint Barthélemy**, 1 July 1853 (Ancestry screenshot under Evidence).
+Father of [Julien Bottin](julien-bottin.md). Parish registers name him **Carolus** at baptism (**1829**) and **Carlo** when Julien was baptised (**1853**); he **signed** the 1853 act as **Bottin Carlo**, *falegname* (carpenter), domiciled **S. Bartolomeo**, Nice.
 
 ## Life
 
-- Resident of Nice, parish of **Saint Barthélemy**, in 1853. Birth place and dates unknown — the Nice civil registers for Saint-Barthélemy (FamilySearch catalog 173771, 1814–1860, available online but unindexed) may contain his own birth, his marriage to Josèphe Baudouin, and possibly other children.
-- No indexed records found on FamilySearch for a Charles Bottin in Nice or Alpes-Maritimes in the right period; the pre-1860 Sardinian-era registers are not indexed.
+- Born **6 May 1829**, baptised **7 May 1829**, parish **S. Bartolomeo**, Nice — **Carolus Bottan**, twin with **Isabella**; parents [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) and [Françoise Gilli](francesca-gilli-bottin-nice.md) on the primary act ([1829 baptism](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md)). Julien’s **1853** act names the same man as **Carlo** at age 24 in the same parish ([1853 baptism](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)).
+- Carpenter (*falegname*) by **1853**. Marriage to **Giuseppa Baudoin** still **not** located in S. Bartolomeo **1850–1853** matrimoni on DGS **9101673** ([research memo](../research/nice-bottin-baudouin-familysearch-2026.md)).
 
 ## Family
 
-- Wife: [Josèphe Baudouin](josephine-baudouin.md) (per AGAM index spelling; also rendered "Josephine Baudouin" in other sources).
-- Son: [Julien Bottin](julien-bottin.md) (b. 1 Jul 1853, Nice Saint Barthélemy).
+- Parents: [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) · [Françoise Gilli](francesca-gilli-bottin-nice.md).
+- Wife: [Josèphe Baudouin](josephine-baudouin.md) (register **Baudoin Giuseppa**, 1853).
+- Son: [Julien Bottin](julien-bottin.md) (b. 29 Jun 1853, bapt. 1 Jul 1853, Nice Saint-Barthélemy).
+- Twin sister **Isabella** (1829 act); not yet traced in later records.
 
 ## Evidence
 
-- [Ancestry — Julien Bottin birth 1853 Nice, parents Charles Bottin & Josèphe Baudoin](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png) — AGAM text-only index (*Alpes-Maritimes, France Births & Christenings, 1575-1906*).
-- **Tree id:** **I138**.
+- [Charles (Carolus) baptism 1829](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md) · [source card](../sources/nice-bottin-carlo-baptism-1829.md).
+- [Julien (Giuliano) baptism 1853 — Carlo named as father](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md) · [source card](../sources/nice-bottin-giuliano-baptism-1853.md).
+- [Ancestry — AGAM index 1853](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png).
+- **Tree id:** **I138**. Parents in chart: **I740** (Jean-Baptiste), **I741** (Françoise Gilli).
 
 ## Research leads
 
-- **FamilySearch catalog 173771** — Registres de l'état civil, 1814–1860, Saint-Barthélemy (Nice). Available online. Browse for the Bottin–Baudouin marriage (likely 1840s–1850s) and Charles's own birth (likely 1820s–1830s).
-- **FamilySearch catalog 205179** — Registres de l'état civil de Nice, 1558–1902. Broader collection covering all Nice parishes after consolidation.
-- **Archives départementales des Alpes-Maritimes** online portal — may have digitised registers with better indexing than FamilySearch.
+- **Bottin–Baudouin marriage** — likely outside S. Bartolomeo **9101673** (1850–1853 negative); try other Nice parishes (**catalog 205179**, AD06).
+- **FamilySearch catalog 173771** — further collateral on DGS **9101848** / **9102904**.
 
 ## Open questions
 
-- Charles's own birth date, place, and parents.
-- Marriage date to Josèphe Baudouin.
-- Other children besides Julien.
+- Marriage date and place to [Josèphe Baudouin](josephine-baudouin.md).
+- Other children besides Julien; fate of twin **Isabella** (1829).

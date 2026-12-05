@@ -164,7 +164,9 @@ For **letter C births**, the index is split across two physical albums:
 the C section's higher volume of entries. The missing years may be in a third
 physical book that was not filmed or is on pages not yet identified.
 
-For **letter C marriages**: pages ~360–370 area.
+For **letter C marriages**: DGS pages ~360–370 area.
+
+**DGS page vs browse position:** On the combined index waypoint `MLKB-PTL:125170701,125827302,125262001` (709 images), `fs_search.py browse --pos N` is **not** the same as DGS page **N** — use **`pos ≈ dgs_page − 4`** (e.g. Cerpa 1909 groom index: DGS **365** → pos **361**, ARK `3:1:939K-PS95-8X`). Deepzoom `dgs:004702560.004702560_XXXXX` still uses DGS page numbers.
 
 For **letter C deaths**: pages ~480–490 area.
 

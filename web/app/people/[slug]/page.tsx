@@ -16,16 +16,40 @@ export function generateStaticParams() {
   return getPeopleSlugs().map((slug) => ({ slug }));
 }
 
+function yearFromTreeDate(d: string | undefined): string | null {
+  if (!d) return null;
+  const m = d.match(/^(\d{4})/);
+  return m ? m[1] : null;
+}
+
+function personYearLabel(person: Person): string | null {
+  const b = yearFromTreeDate(person.birthDate);
+  const d = yearFromTreeDate(person.deathDate);
+  if (b && d) return `${b}–${d}`;
+  if (b) return `b. ${b}`;
+  if (d) return `d. ${d}`;
+  return null;
+}
+
 function PersonLink({ person }: { person: Person }) {
   const slug = personSlugFromPage(person.personPage);
+  const years = personYearLabel(person);
+  const inner = (
+    <>
+      {person.displayName}
+      {years ? (
+        <span className="font-normal text-zinc-400"> · {years}</span>
+      ) : null}
+    </>
+  );
   if (slug) {
     return (
       <Link href={`/people/${slug}`} className="text-sky-700 hover:underline">
-        {person.displayName}
+        {inner}
       </Link>
     );
   }
-  return <span className="text-zinc-600">{person.displayName}</span>;
+  return <span className="text-zinc-600">{inner}</span>;
 }
 
 type Vitals = {
@@ -118,7 +142,14 @@ export default async function PersonPage({ params }: Props) {
     person?.displayName || formalName || slug.replace(/-/g, " ");
   const subtitle =
     formalName && formalName !== title ? formalName : null;
-  const role = typeof parsed.data.role === "string" ? parsed.data.role : null;
+  const role =
+    typeof parsed.data.role === "string"
+      ? parsed.data.role
+      : typeof person?.role === "string"
+        ? person.role
+        : null;
+  const researchStatus =
+    typeof parsed.data.research_status === "string" ? parsed.data.research_status : null;
   const treeId = typeof parsed.data.treeId === "string" ? parsed.data.treeId : person?.id;
   const pInfo = treeId ? photoInfoForPerson(treeId) : null;
   const photo = pInfo?.url ?? null;
@@ -141,6 +172,14 @@ export default async function PersonPage({ params }: Props) {
         <span className="mx-1.5">/</span>
         <span className="text-zinc-600">{title}</span>
       </nav>
+
+      {researchStatus && /hypothesis|unconfirmed|pending/i.test(researchStatus) ? (
+        <p className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
+          Research status:{" "}
+          <span className="font-medium">{researchStatus.replace(/_/g, " ")}</span> — tree
+          topology may change when primary records arrive.
+        </p>
+      ) : null}
 
       {/* Hero card */}
       <section className="mb-10 overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm">

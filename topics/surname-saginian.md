@@ -18,7 +18,7 @@ The **Armenian form Saginian** adopts the standard Armenian patronymic suffix **
 
 ## The name transformation
 
-The shift from *Saginskilli* to *Saginian* is not merely orthographic — it represents a deliberate communal re-identification. When **[Daoud Khan Saginian](../people/daoud-khan-saginian.md)** and his brother Zaal deserted the Russian army in 1811 and fled south to Qajar Iran, they were Georgian Christians entering a predominantly Shia Muslim state. They integrated into Iran's Armenian community — the established Christian minority with its own churches, schools, merchants, and social networks — rather than maintaining a separate Georgian identity. The surname change was part of that integration.
+The shift from *Saginskilli* to *Saginian* is a communal re-identification. When **[Daoud Khan Saginian](../people/daoud-khan-saginian.md)** and his younger brother Zaal left Russian service in 1811 and rode south to Qajar Iran, they were Georgian Christians entering a predominantly Shia Muslim state. Galust Shermazanean’s *Nivter* (Rostov, 1890) names the elder **վրացի Դաւիթ Սագինեանց**. Solomon and David obtained leave at Barekendan as if for koshti wrestling; Abbas Mirza then posted them as sultan (captain) in the Tabriz artillery. Shermazanean still saw them Sunday by Sunday at the Armenian church, and writes that their sons were baptized as Armenians. That church life is the bridge into Iran’s Armenian community — churches, schools, merchants, and social networks. The surname change was part of that integration. [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [church page](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-grigorian.jpg)
 
 The British missionary Dr. Joseph Wolff, meeting Daoud Khan in Tabriz in 1843, called him "a genuine Georgian… Colonel in the Russian service." Four pages later in the same book, at departure, Wolff wrote "Daoud Khan the Armenian" — both identities coexisting within a single encounter. (*Narrative of a Mission to Bokhara*, 1845, Ch. XXVI.)
 
@@ -36,7 +36,7 @@ For decades the vault inferred **Saginian** from Tamar’s portraits and **DAOUD
 |------|----------|---------|
 | **Saginskilli** | Georgian | Original military/clan name; used in Russian army records |
 | **Saginashvili** | Georgian | Alternative transliteration of the same clan |
-| **Saginean** | Armenian (archaic) | Transitional transliteration |
+| **Saginean** / **Սագինեանց** | Armenian (1890) | Shermazanean, *Nivter*, pp. 377–380: **վրացի Դաւիթ Սագինեանց** |
 | **Saginian** | Armenian | Standard form used in Iran and by descendants |
 | **Séguinoff / Seguinoff** | French / English transcript | Alternate romanisation of **Saginian** on **Daoud Khan** (*Proche-Orient* 1972, footnote 125); Anna’s NYPL appendix spelling |
 | **Saginov** / **Сагинов** | Russian (imperial) | Russified register spelling used from the mid-19th century for the same princely house |
@@ -101,6 +101,7 @@ Through the Burgess → Bottin → Stump chain, the Saginian surname connects to
 - [Persia — Saginian → Burgess → Bottin → Stump](persia.md)
 - [Qajar Armenian military](qajar-armenian-military.md)
 - [NYPL Burgess Papers archive](nypl-burgess-papers-archive.md)
+- Story: [The wrestling leave](../stories/saginian-1811-koshti-flight.md) — 1811 koshti pretext, Abbas Mirza, sultan/captain
 - Story: [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md)
 - Topic: [Was Anna a Saginian?](../topics/was-anna-saginian.md) — *Proche-Orient* footnote (125) as smoking gun
 - Source: [*Proche-Orient chrétien* 1972 — Daoud Khan Saginian / Séguinoff](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md)
@@ -110,4 +111,5 @@ Through the Burgess → Bottin → Stump chain, the Saginian surname connects to
 ### See also
 
 - [Armeniapedia — Dictionary of Armenian surnames (S)](https://www.armeniapedia.org/wiki/Dictionary_of_Armenian_Surnames_S)
-- Maeda (2019), *The Persianate World*, Brill, pp. 189–195 — scholarly account of the 1811 flight
+- [Shermazanean 1890 — *Nivter*, pp. 377–380](../sources/shermazanean-1890-nivter.md) — **վրացի Դաւիթ Սագինեանց**; sons baptized as Armenians
+- Maeda (2019), *The Persianate World*, Brill, pp. 189–195 — scholarly reading of those pages

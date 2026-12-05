@@ -1,0 +1,15 @@
+id: shahr-1400-mahmoudieh-eshtomp
+title: 'Shahr.ir, 1 Tir 1400: Mahmoudieh and Dr Eshtomp (Stump)'
+remote:
+  webpage_url: https://shahr.ir/news/11307/
+fetches:
+- kind: web
+  at: '2026-12-04T16:21:53Z'
+  remote_url: https://shahr.ir/news/11307/
+  sha256: febfa136fdb37424e6a2a3ba035757926132ca2c79265e7ac9db8493fd86cca4
+  bytes: 73307
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md
+  translation_en: translation.en.md
+  reference: reference.md

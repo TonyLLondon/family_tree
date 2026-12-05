@@ -95,7 +95,18 @@ function resolveVaultHref(currentFileRelPosix, raw) {
     return `/vault/research/${joined.slice("research/".length, -".md".length)}${hashSuffix}`;
   }
 
-  if (joined.startsWith("sources/corpus/")) {
+  if (
+    joined.startsWith("archive/") ||
+    joined.startsWith("media/") ||
+    joined.startsWith("scripts/") ||
+    /\.(ged|json|pdf|png|jpe?g|jfif|tif|tiff|webp|gif|xml|html|txt|yaml)$/i.test(
+      joined,
+    )
+  ) {
+    return `/files/${joined.split("/").map(encodeURIComponent).join("/")}${hashSuffix}`;
+  }
+
+  if (joined.startsWith("sources/corpus/") && /\.md$/i.test(joined)) {
     const rest = joined.slice("sources/corpus/".length);
     const slug = rest.split("/")[0];
     if (slug) return `/sources/${encodeURIComponent(slug)}${hashSuffix}`;
@@ -109,17 +120,6 @@ function resolveVaultHref(currentFileRelPosix, raw) {
     const inner = joined.slice("sources/".length, -".md".length);
     const segments = inner.split("/").map((s) => encodeURIComponent(s));
     return `/sources/${segments.join("/")}${hashSuffix}`;
-  }
-
-  if (
-    joined.startsWith("archive/") ||
-    joined.startsWith("media/") ||
-    joined.startsWith("scripts/") ||
-    /\.(ged|json|pdf|png|jpe?g|jfif|tif|tiff|webp|gif|xml|html|txt)$/i.test(
-      joined,
-    )
-  ) {
-    return `/files/${joined.split("/").map(encodeURIComponent).join("/")}${hashSuffix}`;
   }
 
   return undefined;

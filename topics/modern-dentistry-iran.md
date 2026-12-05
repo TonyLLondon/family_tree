@@ -28,6 +28,9 @@ The **Beytoote/Sayyah** synthesis and **Najm-Abadi** provide the clearest accoun
 - **1904**: **Atabak-e A'zam** (Amin al-Soltan) and **Mokhbar al-Saltaneh Hedayat** travel to New York; they hire Stump.
 - Stump arrives in Tehran and becomes **Atabak's personal dentist**. After the **assassination of Atabak** in **1907**, he stays on and transitions to serving **Ahmad Shah**.
 - His clinic stood at the intersection of **Manuchehri** and **Ferdowsi** streets; he maintained a garden at **Fisherabad–Iranshahr**.
+- **26 September 1918** (3 Mehr 1297): the Council of Ministers approved **1,300 tomans** for **Dr Eshtomp, dentist**, to finish rebuilding the ruined state guardhouse opposite the British Embassy as a dental school ([cabinet minute](../sources/davoudabadi-1297-eshtomp-dental-school.md)).
+- **August 1931**: James E. Baum, in *The Atlantic*, was sent by the Tehran legations to “a Swiss doctor, Stump,” in Persia almost thirty years and still in practice ([Baum](../sources/atlantic-1931-baum-stump-wild-ass.md)).
+- Press boundaries: *Iran*, Mordad and Aban **1304**, “garden and mansion of Dr Eshtomp” west of Monsieur Varne’s garden; *Majalleh-ye rasmi*, Khordad **1310**, “Eshtomp’s arch” north of Ala al-Dowleh ([Iran Press Archive](../sources/irdc-eshtomp-press-search-2026.md)).
 
 **Elgood** credits Stump as the **first dentistry teacher at the Dar al-Fonun** — though the exact dates and curriculum are not well documented.
 
@@ -35,7 +38,7 @@ The **Beytoote/Sayyah** synthesis and **Najm-Abadi** provide the clearest accoun
 
 **Dr Mohsen Sayyah** (writing c. **1927**) describes Stump as one of only **three qualified dentists** in Tehran at that time. The others were Melczarski and Stepanian. The relationship with **Melczarski** was competitive:
 
-- **1916 (1334 AH)**: Stump and Stepanian jointly proposed a dental school to the **Ministry of Education** — a proposal that predates the founding of the school eventually established under Melczarski's leadership.
+- **1916 (1334 AH)**: Stump and Stepanian jointly proposed a dental school to the **Ministry of Education** — a proposal that predates the founding of the school eventually established under Melczarski's leadership. Secondary syntheses cite National Archives file **297/34821** for that paper; the file has not been read here ([Dandane card](../sources/dandane-mirsaeedi-eshtomp.md)). The **1918** cabinet minute above is a separate, read decision: money to rebuild a guardhouse as a school.
 - Sayyah suggests Stump was **excluded from the examining board** and the founding of the formal dental school, possibly through Melczarski's influence.
 
 The **TUMS Faculty of Dentistry** historical booklet acknowledges Stump's role in the institutional narrative.
@@ -62,9 +65,12 @@ Sayyah also records that Stump built a "magnificent villa in old [Mahmoudieh](ma
 
 | Source | Location |
 |--------|----------|
-| Encyclopaedia Iranica — "Dentistry" | [source card](../sources/iranica-dentistry.md) · [full record](../sources/corpus/iranica-dentistry/) |
+| Encyclopaedia Iranica — "Dentistry" | [full record](../sources/corpus/iranica-dentistry/) |
 | Beytoote / Sayyah / Najm-Abadi synthesis | [Beytoote source record](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/) · [translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) |
 | Hamshahri — Mahmoudieh / Stump (2022) | [source card](../sources/hamshahri-mahmoudieh-stump.md) · [translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md) |
+| Cabinet minute, 3 Mehr 1297 | [source card](../sources/davoudabadi-1297-eshtomp-dental-school.md) |
+| Iran Press Archive — اشتمپ | [source card](../sources/irdc-eshtomp-press-search-2026.md) |
+| Baum, *The Atlantic*, August 1931 | [source card](../sources/atlantic-1931-baum-stump-wild-ass.md) |
 | TUMS Faculty of Dentistry history booklet | [PDF](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf) |
 
 ## Narrative

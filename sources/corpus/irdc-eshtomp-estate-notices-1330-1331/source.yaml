@@ -1,0 +1,33 @@
+id: irdc-eshtomp-estate-notices-1330-1331
+title: "IRDC — Eshtomp heirship (حصر وراثت) notices, Esfand 1330–Ordibehesht 1331"
+remote:
+  archive: https://archive.irdc.ir/
+provenance:
+  harvest_method: projects/irdc_harvest runner (Dec 2025)
+  records:
+    - record_id: 01M5EK5VAEAMJB6BQBAPCWQ6QY
+      publication: Asr
+      issue_date_sh: "1330/12/17"
+      page: 3
+    - record_id: 01M5EPA2M9E6PX0ADGGWXQ1HQC
+      publication: Ruznameh-ye rasmi
+      issue_date_sh: "1330/12/21"
+      page: 19
+    - record_id: 01M5F31CGXAY3TC8P28W4VWWCZ
+      note: "Republication; OCR اشتوپ — same formula as EPA2 (not separately transcribed here)"
+    - record_id: 01M5EM144KDJNF07Q75CG4EJ39
+      publication: Iran
+      issue_date_sh: "1331/02/16"
+      page: 2
+    - record_id: 01M4RQ9NFW5P5WJCXYPTFNWMN8
+      publication: Ruznameh-ye rasmi
+      issue_date_sh: "1331/02/21"
+      page: 27
+files:
+  reference: reference.md
+  transcription_fa: transcription.fa.md
+  translation_en: translation.en.md
+  scan_iran_1331: media/docs/irdc-eshtomp-estate-iran-1331-page-02.jpg
+  scan_rasmi_1330: media/docs/irdc-eshtomp-estate-rasmi-1330-page-19.jpg
+  scan_rasmi_1331: media/docs/irdc-eshtomp-estate-rasmi-1331-page-27.jpg
+  scan_asr_1330: media/docs/irdc-eshtomp-estate-asr-1330-page-03.jpg

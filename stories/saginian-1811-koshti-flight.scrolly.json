@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "The wrestling leave",
+    "subtitle": "David asked for carnival leave and promised not to wrestle. By the next night he was riding to Abbas Mirza — and a captain’s rank in the guns.",
+    "era": "1795 – 1811"
+  },
+  "scrollyStepCount": 9,
+  "steps": [
+    {
+      "era": "Tbilisi, 1795",
+      "media": {
+        "src": "media/context/caucasus-1811/sack-tbilisi-miniature-saba-folio-1810.jpg",
+        "alt": "Persian miniature of the capture of Tbilisi: a smoking walled city, defenders cut down, Qajar cavalry and trumpeters on the hill",
+        "caption": "Capture of Tbilisi, 1795 — folio from Saba’s Shahinshahnama, dated 1810.",
+        "focal": [0.5, 0.5]
+      }
+    },
+    {
+      "era": "A soldier of the Tsar",
+      "media": {
+        "src": "media/context/caucasus-1811/haxthausen-view-tiflis-1854.jpg",
+        "alt": "Lithograph of Tbilisi across the river, churches and houses climbing the hills",
+        "caption": "Tbilisi — August von Haxthausen, Transcaucasia (1854). The garrison city David knew.",
+        "focal": [0.5, 0.42]
+      }
+    },
+    {
+      "era": "The rumour",
+      "media": {
+        "src": "media/context/caucasus-1811/haxthausen-georgian-nobleman-house-tiflis-1854.jpg",
+        "alt": "Lithograph of a Georgian nobleman’s house with carved wooden balconies in Tbilisi",
+        "caption": "Georgian nobleman’s house, Tbilisi — Haxthausen, 1854. Church, kin, and empire in the same street.",
+        "focal": [0.5, 0.55]
+      }
+    },
+    {
+      "era": "The wrestling leave",
+      "media": {
+        "src": "media/context/caucasus-1811/porter-circassian-dress-1810.jpg",
+        "alt": "Watercolour of a Circassian man in papakha, chokha with gazyrs, and riding boots",
+        "caption": "Circassian in common dress — Robert Ker Porter, 1810. Caucasus costume of the men officers took for carnival fighters.",
+        "focal": [0.5, 0.45]
+      }
+    },
+    {
+      "era": "Four rode out",
+      "media": {
+        "src": "media/context/caucasus-1811/porter-ananuri-1821.jpg",
+        "alt": "Watercolour of a fortress on a crag above a river, with two travelers and a dog on the bank",
+        "caption": "View of Ananuri — Robert Ker Porter, from his travels of 1817–1820 (published 1821). Mountain tracks toward Gyumri.",
+        "focal": [0.5, 0.5]
+      }
+    },
+    {
+      "era": "The sirdar at Yerevan",
+      "media": {
+        "src": "media/context/caucasus-1811/erivan-fortress-haxthausen.jpg",
+        "alt": "Nineteenth-century view of the Erivan fortress and bridge over the river, mountains behind",
+        "caption": "Erivan fortress and bridge — Haxthausen, 1854. Hussein Khan the sirdar tried to keep them.",
+        "focal": [0.5, 0.42]
+      }
+    },
+    {
+      "era": "Tabriz",
+      "media": {
+        "src": "media/context/caucasus-1811/abbas-mirza-youth.jpg",
+        "alt": "Oil portrait of Abbas Mirza as a young Qajar prince, jewelled coat and black lambskin hat",
+        "caption": "Abbas Mirza — early nineteenth-century portrait. Aghalar presented them after Rostom’s funeral.",
+        "focal": [0.5, 0.22]
+      }
+    },
+    {
+      "era": "Captain David",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-city-gate-flandin.jpg",
+        "alt": "Lithograph of a city gate at Tabriz with figures in the street",
+        "caption": "City gate, Tabriz — Eugène Flandin, lithograph from his visit of 1839–1841.",
+        "focal": [0.5, 0.5]
+      }
+    },
+    {
+      "era": "The Armenian church",
+      "media": {
+        "src": "media/context/tabriz-qajar/shoghakat-church-exterior-historic.jpg",
+        "alt": "Historic photograph of Shoghakat Church at the Armenian cemetery in Tabriz",
+        "caption": "Shoghakat Church, Tabriz Armenian cemetery — historic photograph. The church life David and Zaal kept after the ride.",
+        "focal": [0.5, 0.45]
+      }
+    }
+  ]
+}

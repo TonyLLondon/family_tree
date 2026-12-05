@@ -1,0 +1,28 @@
+id: alam-eghbal-2024-qajar-armenians-echmiadzin
+title: "Alam & Eghbal Mehran (2024) — Qajar support for Armenians subject to Echmiadzin"
+kind: pdf
+journal: American Journal of Religious, Culture, and Archaeological Studies
+volume: "1"
+issue: "5"
+date: 2024-12
+pages: "38-52"
+license: CC-BY 4.0
+files:
+  media_reference: media/publications/persia-iran/Alam-Eghbal-Mehran-2024-Qajar-support-Armenians-Echmiadzin.pdf
+  transcription: transcription.en.md
+  reference: reference.md
+extractions:
+- at: '2026-12-04T08:54:43Z'
+  stage: triage
+  tier: a
+  engine: pymupdf get_text(sort=True) + wrap-join
+  pages: 15
+  files_written:
+  - transcription.en.md
+- at: '2026-12-04T08:55:00Z'
+  stage: vision
+  tier: a
+  agent_model: grok-4.7
+  files_written:
+  - reference.md
+  verified: false

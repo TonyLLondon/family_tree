@@ -70,7 +70,12 @@ function resolveFileOnlyHref(currentFileRelPosix: string, raw: string): string |
   if (joined.startsWith("sources/media/")) {
     joined = joined.slice("sources/".length);
   }
-  if (joined.startsWith("media/") || joined.startsWith("archive/")) {
+  if (
+    joined.startsWith("media/") ||
+    joined.startsWith("archive/") ||
+    (joined.startsWith("sources/corpus/") &&
+      /\.(pdf|png|jpe?g|jfif|tif|tiff|webp|gif)$/i.test(joined))
+  ) {
     return toFilesUrl(joined);
   }
   return undefined;
@@ -150,7 +155,17 @@ export function resolveVaultHref(currentFileRelPosix: string, raw: string): stri
     return `/vault/research/${joined.slice("research/".length, -".md".length)}${hashSuffix}`;
   }
 
-  if (joined.startsWith("sources/corpus/")) {
+  if (
+    joined.startsWith("archive/") ||
+    joined.startsWith("media/") ||
+    joined.startsWith("scripts/") ||
+    /\.(ged|json|pdf|png|jpe?g|jfif|tif|tiff|webp|gif|xml|html|txt|yaml)$/i.test(joined)
+  ) {
+    return `${toFilesUrl(joined)}${hashSuffix}`;
+  }
+
+  // Corpus bundle markdown → source hub; images/PDFs under corpus/ stay on `/files/…` (handled above).
+  if (joined.startsWith("sources/corpus/") && /\.md$/i.test(joined)) {
     const rest = joined.slice("sources/corpus/".length);
     const slug = rest.split("/")[0];
     if (slug) return `/sources/${encodeURIComponent(slug)}${hashSuffix}`;
@@ -160,15 +175,6 @@ export function resolveVaultHref(currentFileRelPosix: string, raw: string): stri
     const inner = joined.slice("sources/".length, -".md".length);
     const segments = inner.split("/").map((s) => encodeURIComponent(s));
     return `/sources/${segments.join("/")}${hashSuffix}`;
-  }
-
-  if (
-    joined.startsWith("archive/") ||
-    joined.startsWith("media/") ||
-    joined.startsWith("scripts/") ||
-    /\.(ged|json|pdf|png|jpe?g|jfif|tif|tiff|webp|gif|xml|html|txt)$/i.test(joined)
-  ) {
-    return `${toFilesUrl(joined)}${hashSuffix}`;
   }
 
   return undefined;

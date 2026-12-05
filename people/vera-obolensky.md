@@ -58,13 +58,14 @@ After **Prince Yuri** died (**c. 1925**, malaria), **[Étienne Stump](etienne-st
 ### Mahmoudieh guesthouse
 
 - [*Forever Russian* — transcription (ch. 1 & 9)](../sources/corpus/forever-russian-stump-extract/transcription.md) — **primary** account: 40+ cabins, company guests, bureaucracy, Armenian assistant, Stump owner.
-- [Étienne Stump](etienne-stump.md) — Mahmoudieh guesthouse section; dentistry vs. estate.
+- [Étienne Stump](etienne-stump.md) — Mahmoudieh guesthouse section; dentistry vs. estate. The 1952 official gazette names **بانو ایرن مارگریت دوره اشتمپ** (Irene Margaret Doré Eshtomp) in a power-of-attorney notice. That line is filed on his page. Vera’s name in this file remains Obolensky, née Nemtchinova.
 - [Mahmoudieh house](../topics/mahmoudieh-house.md) · [Hamshahri 2022](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md) · [Mustawfi email](../sources/mustawfi-mahmoudieh-stump.md).
 - [Mahmoudieh photographs](../media/albums/etienne-house/) (26 images, Henderson album).
 - [Portrait — Vera & Georges](../media/collections/stump-etienne/vera-obolensky-and-georges.png).
 
 ### Memoir, press, and genealogy
 
+- **Iran Press Archive (December 2026):** logged-in search found **no** OCR hit for **ویرا اوبولنسکی**, **نمتچینوا**, **Vera Obolensky**, or **Obolensky Tehran**. Hits on **اوبولنسکی** / **ابولنسکی** are unrelated (fiction, science, dance). Tehran press evidence for Vera still rests on [*Forever Russian*](../sources/corpus/forever-russian-stump-extract/transcription.md) and Western obituaries; the 1952 gazette line names **Irene Margaret Doré Eshtomp** on [Étienne’s page](etienne-stump.md), not Vera.
 - **Georges Obolensky**, *Forever Russian: Memoirs of a Vagabond Prince* (AuthorHouse, 2013, 176 pp; ISBN 978-1-4817-1476-1 e-book, 978-1-4817-1477-8 softcover, 978-1-4817-1475-4 hardcover) — primary source for the guesthouse, flight to Iran, Yuri's death, marriage to Stump. Available on [Google Books](https://books.google.com/books?id=R5W3uYvAhasC) (partial preview), [AuthorHouse](https://www.authorhouse.com/en/bookstore/bookdetails/435293-Forever-Russian), and [Everand](https://www.everand.com/author/423146008/Georges-Obolensky).
 - **NYT death notice (14 Nov 1974):** [NYT death notice (14 Nov 1974)](../sources/corpus/vera-obolensky-death-notice-nytimes-2644e85dac/) — PDF is image-only; read visually at [media/albums/henderson/Vera Obolensky death notice NYTimes.pdf](../media/albums/henderson/Vera%20Obolensky%20death%20notice%20NYTimes.pdf).
 - **"Princess Obolensky" ProQuest capture (NYT, 14 Nov 1974, p. 50):** [Princess Obolensky ProQuest capture](../sources/corpus/princess-obolensky-abbcc58ed8/) — full-page ProQuest scan of the same death notice; transcribed from image at [media/collections/stump-etienne/Princess Obolensky.pdf](../media/collections/stump-etienne/Princess%20Obolensky.pdf). Confirms age 79, son Georges, two grandchildren, and Tolstoy connection.
