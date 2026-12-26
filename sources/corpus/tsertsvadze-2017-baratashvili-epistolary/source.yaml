@@ -1,0 +1,42 @@
+id: tsertsvadze-2017-baratashvili-epistolary
+title: 'Maia Tsertsvadze 2017 dissertation: Baratashvili epistolary heritage'
+remote: {}
+fetches:
+- kind: pdf
+  at: '2026-12-26T14:00:33Z'
+  sha256: c563ae3a3be8ad5f71f2e009f2781a843b6e5f412b98421a99c3d2998fe757ed
+  bytes: 2184694
+  media_reference: media/publications/georgia/Tsertsvadze-2017-Baratashvili-epistolary-dissertation.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/georgia/Tsertsvadze-2017-Baratashvili-epistolary-dissertation.pdf
+  transcription: transcription.snippets.md
+  translation: translation.en.md
+  reference: reference.md
+tier_c:
+  variant: C
+  rendered_pages:
+  - 28
+  - 50
+  - 53
+  - 54
+  - 55
+  - 56
+extractions:
+- at: '2026-12-26T14:01:05Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 6
+  dpi: 180
+  files_written:
+  - pages-png/p028.png
+  - pages-png/p050.png
+  - pages-png/p053.png
+  - pages-png/p054.png
+  - pages-png/p055.png
+  - pages-png/p056.png
+  - snippets/manifest.json

@@ -10,3 +10,13 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   media_reference: media/collections/burgess-persian-letters/2020-10-01 Sartip David Sakinian.pdf
+extractions:
+- at: '2026-12-26T13:30:21Z'
+  stage: render
+  tier: b
+  engine: pymupdf rasterise + manifest (vision handoff)
+  pages: 1
+  dpi: 200
+  files_written:
+  - pages-png/p001.png
+  - pages-png/manifest.json

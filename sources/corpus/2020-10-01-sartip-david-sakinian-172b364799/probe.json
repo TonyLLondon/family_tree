@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-26T13:30:20Z",
+  "source_pdf": "media/collections/burgess-persian-letters/2020-10-01 Sartip David Sakinian.pdf",
+  "page_count": 1,
+  "total_chars": 19,
+  "pages_with_text_layer": 0,
+  "image_only_pages": 1,
+  "bundle_scripts": [
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "recommended_tier": "b",
+  "recommendation_reasons": [
+    "1/1 pages look image-only"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 19,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3
+      }
+    }
+  ]
+}

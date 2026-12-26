@@ -1,0 +1,13 @@
+id: geogen-saginashvili-aznauri
+title: 'Geogen: Saginashvili aznauri register'
+remote:
+  webpage_url: https://www.geogen.ge/en/treasurege/13/83/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:15Z'
+  remote_url: https://www.geogen.ge/en/treasurege/13/83/
+  sha256: 9a47c902b49648a86a5c7f03dcc54d3761abd13d952cb3cca73659b4a239fb92
+  bytes: 34463
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

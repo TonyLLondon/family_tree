@@ -1,0 +1,14 @@
+id: navasargian-site-books
+title: Alice Navasargian books page
+remote:
+  webpage_url: https://alicenavasargian.com/books.html
+fetches:
+- kind: web
+  at: '2026-12-26T13:59:43Z'
+  remote_url: https://alicenavasargian.com/books.html
+  sha256: 5450202195135e3368991fa3a98f93782a0415502661765521d54011093f945a
+  bytes: 7005
+  http_last_modified: Mon, 10 Apr 2017 18:47:27 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

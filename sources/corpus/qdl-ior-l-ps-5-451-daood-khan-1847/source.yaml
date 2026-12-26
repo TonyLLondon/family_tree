@@ -1,0 +1,19 @@
+id: qdl-ior-l-ps-5-451-daood-khan-1847
+title: IOR/L/PS/5/451 ff. 53r–60v — Daood Khan and the Nestorians of Oroomiah (June 1847)
+kind: images
+remote:
+  webpage_url: https://www.qdl.qa/en/archive/81055/vdc_100153828290.0x000001
+files:
+  media_reference: media/docs/qdl/ior-l-ps-5-451/f053r-folio53r-item105.jpg
+  credits: media/docs/qdl/ior-l-ps-5-451/CREDITS.md
+notes: QDL catalogue HTML returned 403 to curl on 2026-12-26. Sixteen folio JPEGs were saved from the Qatar Digital Library viewer into media/docs/qdl/ior-l-ps-5-451/.
+extractions:
+- at: '2026-12-26T13:50:00Z'
+  stage: vision
+  tier: b
+  agent_model: composer
+  files_written:
+  - transcription.snippets.md
+  - translation.en.md
+  - reference.md
+  verified: false

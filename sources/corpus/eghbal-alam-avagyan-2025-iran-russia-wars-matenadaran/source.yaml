@@ -1,0 +1,45 @@
+id: eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran
+title: Eghbal Mehran, Alam and Avagyan (2025) — Iranian Armenians in the Iran-Russia Wars
+remote: {}
+fetches:
+- kind: pdf
+  at: '2026-12-26T13:21:52Z'
+  sha256: 1b363885dfcd8a31320122a77506cbb3e4aa96526af74e42b9dff561696742cc
+  bytes: 295589
+  media_reference: media/publications/persia-iran/Eghbal-Alam-Avagyan-2025-Iran-Russia-Wars-Matenadaran.pdf
+- kind: pdf
+  at: '2026-12-26T13:32:44Z'
+  sha256: 1b363885dfcd8a31320122a77506cbb3e4aa96526af74e42b9dff561696742cc
+  bytes: 295589
+  media_reference: media/publications/persia-iran/Eghbal-Alam-Avagyan-2025-Iran-Russia-Wars-Matenadaran.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/persia-iran/Eghbal-Alam-Avagyan-2025-Iran-Russia-Wars-Matenadaran.pdf
+extractions:
+- at: '2026-12-26T13:23:56Z'
+  stage: triage
+  tier: a
+  engine: pymupdf get_text(sort=True) + wrap-join
+  pages: 7
+  files_written:
+  - transcription.md
+- at: '2026-12-26T13:45:51Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 3
+  dpi: 200
+  files_written:
+  - pages-png/p001.png
+  - pages-png/p002.png
+  - pages-png/p003.png
+  - snippets/manifest.json
+tier_c:
+  variant: C
+  rendered_pages:
+  - 1
+  - 2
+  - 3

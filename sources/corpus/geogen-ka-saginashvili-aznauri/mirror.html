@@ -1,0 +1,518 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+<head>
+<title>Georgian Genealogy</title>
+
+
+<link rel="stylesheet" type="text/css" href="/css/geogen.css"/>
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" href="/css/ie6.css"/>
+<![endif]-->
+<link rel="icon" href="/favicon.ico" type="image/x-icon"/>
+<link rel="stylesheet" type="text/css" href="/css/thickbox.css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<link rel="stylesheet" type="text/css" href="/css/dd.css" />
+
+<script type="text/javascript" src="/js/jquery.js"></script>
+<script type="text/javascript" src="/js/uncompressed.jquery.dd.js"></script>
+<script type="text/javascript" src="/js/thickbox.js"></script>
+<script type="text/javascript">jQuery.noConflict();</script>
+<script type="text/javascript" src="/js/tools.js"></script>
+
+<script type="text/javascript">
+/*jQuery.noConflict();*/
+var ol = function() { 	var b;
+	if ((b = document.getElementById('body')) && ((b.clientHeight+55)<document.documentElement.clientHeight))
+		document.getElementById('footer').className = "footer-absolute";
+	else if(document.getElementById('footer'))
+		document.getElementById('footer').className = "";	
+		
+}
+window.onload = ol;
+window.onresize = ol;
+window.prefix = "/ge";
+</script>
+</head>
+<body>
+    <div id="all">
+            <div id="header">         
+                    <a  href="/ge/"><img src="/images/geogen_logo.jpg" border="0"/></a>              
+            </div>
+            <div id="home">           
+                <div id="menu">
+        <div id="empty_search"></div>
+        <div id ="search_zone">
+            <form name="fsrch" method="post" action="/ge/search/">
+                <input type="image" class="ico_search" src="/images/genealogy-ELEMENTS-loupe-16x17.jpg" width="16" height="17" alt="Submit"/>
+                <input name="srch" type="text" class="input" placeholder="ჩაწერეთ თქვენი გვარი"/>
+            </form>
+        </div>
+    <div id="link-languages">
+            <a href="/ge/treasurege/13/83/"><img src="/images/genealogy-ELEMENTS-georgia-24x19.jpg" alt="GE" /></a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/en/treasurege/13/83/"><img src="/images/genealogy-ELEMENTS-england-24x19.jpg" alt="EN" /></a>
+                &nbsp;&nbsp;&nbsp;
+                <a href="/ru/treasurege/13/83/"><img src="/images/genealogy-ELEMENTS-russia-24x19.jpg" alt="RU" /></a>
+    </div>
+        <ul id="servimenu">
+            
+                <li id="servimenu-1" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/our_service/">რას გთავაზობთ</a>
+                </li>
+            
+        </ul>
+        <ul id="mainmenu">
+            
+                <li id="mainmenu-1" class="active">
+                        <a href="/ge/">მთავარი გვერდი</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-2" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/history_surnames/">გვარების ისტორია</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/origin_princes/">თავადთა გვარების წარმომავლობა</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/origin_gentry/">აზნაურთა გვარების წარმომავლობა</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/list_surnames/">გვარების სია</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/georgian_kingdom/">აღწერა სამეფოსა საქართველოსა</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/sayings_and_legends/">თქმულებები და ლეგენდები ქართულ გვარებზე</a></td>                                        
+                                    </tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-3" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/surnames_families/">გვარები და ოჯახები</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/list_of_princes/">თავადთა ოჯახების სია</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/list_of_gentry/">აზნაურთა ოჯახების სია</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_imerethi/">გვარები იმერეთში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_ratcha/">გვარები რაჭაში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_megrelia/">გვარები სამეგრელოში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_georgian_jews/">ქართველ ებრაელთა გვარები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_guria/">გვარები გურიაში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_atchara/">გვარები აჭარაში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_lechkhumi/">გვარები ლეჩხუმში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_svaneti/">გვარები სვანეთსა და კოდორის ხეობაში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_kakhethi/">გვარები კახეთში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_qarthli/">გვარები ქართლში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/surnames_families/surnames_samtskhe/">გვარები სამცხე-ჯავახეთში, კოლაში, არტაანში, ტაოსა და ბორჯომის ხეობაში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/history_surnames/wide_spread_surnames/">ყველაზე გავრცელებული ქართული გვარები</a></td>                                        
+                                    </tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-4" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/bibliography/">ბიბლიოგრაფია</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/bibliography/books/">წიგნები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/bibliography/articles/">სტატიები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/bibliography/individual_surnames/">ცალკეული გვარები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/bibliography/coat_of_arms/">ქართული საგვარეულო გერბები</a></td>                                        
+                                    </tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-5" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/main_nationalities_georgia/">საქართველოს ძირითადი მოსახლეობა</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/azerbaijanians/">აზერბაიჯანელები საქართველოში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/abkhazians/">აფხაზები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/greeks/">ბერძნები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/germans/">გერმანელები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/jews/">ებრაელები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/osethians/">ოსები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/russians/">რუსები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/armenians/">სომხები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/ukrainians/">უკრაინელები, ბელორუსები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/georgians/">ქართველები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/qists/">ქისტები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/main_nationalities_georgia/kurds/">ქურთები</a></td>                                        
+                                    </tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-6" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/georgian_archives/">საქართველოს არქივები</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-7" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/various/">სხვადასხვა</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/donation/">დახმარება</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/family_diploma/">საგვარეულო სიგელი</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/brief_guide/">მოკლე გენეალოგიური მეგზური</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/seek_grant/">ვეძებთ გრანტს</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/genealogy_georgians/">ქართველების გენეალოგია</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/archival_documents/">საარქივო დოკუმენტები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/georgian_antiquities/"> საქართველოს სიძველენი</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/legal_monuments/">ქართული სამართლის ძეგლები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/tbethi_synodal_records/">ტბეთის სულთა მატიანე</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/charters_blood/">სასისხლო სიგელები</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/historic_documents/">ისტორიული საბუთები...</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/chronicles/">ქრონიკები...</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/surnames_eighteenth_century/">გვარები მეთვრამეტე საუკუნეში</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/tree_maker/">გენეალოგიური ხის შესაქმნელი პროგრამა</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/platan/">ჭადარი</a></td>                                        
+                                    </tr>
+                                
+                                    <tr>
+                                        <td><a href="/ge/various/advertisement/">რეკლამა</a></td>                                        
+                                    </tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-8" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/send_your_request/">გამოგზავნეთ თქვენი მოთხოვნა</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-9" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/our_banners/">ჩვენი ბანერები</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-10" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/links/">ბმულები</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+                <li id="mainmenu-11" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/note_tranlisteration/">შენიშვნები ტრანსლიტერაციისთვის</a>
+                        <div>
+                            <table>
+                            <tr>
+                                
+                            </tr>
+                            </table>
+                        </div>
+                </li>
+            
+        </ul>
+
+        <ul id="fnmenu">
+            
+                <li id="fnmenu-1" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/woman/">ქალის სახელები</a>
+                        <div>
+                                <table class="fnmenu_row">
+                                    <tr>
+                                        
+                                    </tr>
+                                </table>
+                        </div>
+                </li>
+            
+                <li id="fnmenu-2" onmouseover="this.className='hover'" onmouseout="this.className=''">
+                        <a href="/ge/man/">ვაჟის სახელები</a>
+                        <div>
+                                <table class="fnmenu_row">
+                                    <tr>
+                                        
+                                    </tr>
+                                </table>
+                        </div>
+                </li>
+            
+        </ul>
+        <div id="menu_pub">
+            <a href="http://guriansoft.com" target="_blank" alt="Advertise Here" ><img src="/pub/encart_gpdefpps.png"/></a>
+        </div>
+</div>
+
+                <!--
+To change this template, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+
+<div id="mainBlock">     
+    <div id="main_header">
+        <div id="header_tree">
+            <!-- <a href="/ge/various/platan/"></a> -->
+            <!--<a href="/ge/various/platan/">
+                <img src="/images/genealogy-ELEMENTS-tree.png" alt width="84" height="84" 
+                     onmouseover="this.src='/images/genealogy-ELEMENTS-tree-HOVER.png'"
+                     onmouseout="this.src='/images/genealogy-ELEMENTS-tree.png'">
+            </a>   -->        
+        </div>   
+        <div id="header_title">
+            აზნაურთა გვარების წარმომავლობა
+        </div>
+    </div>
+    <div id="main_content">
+        <div id="content_text">
+          <!--  -->
+          <!DOCTYPE html>
+<div class="alphabet">
+    <script>
+        var jsurl = location.pathname;
+        var lang = jsurl.substr(1,2);
+        var a = jsurl.substr(15,2);
+        if (lang=="ge"){             for ($i=4304;$i<=4336;$i++) {             document.write('<a class="aso" href="/ge/treasurege/'+a+'/'+$i+'/">' + String.fromCharCode($i)+'</a>');
+            if (String.fromCharCode($i) != String.fromCharCode(4336)) document.write(" | ");
+            }
+        }
+        else if (lang=="en"){             for ($i=65;$i<=90;$i++) {             document.write('<a class="aso" href="/en/treasurege/'+a+'/'+$i+'/">' + String.fromCharCode($i)+'</a>');
+            if (String.fromCharCode($i) != String.fromCharCode(90)) document.write(" | ");
+            }           
+        }
+        else {             for ($i=65;$i<=90;$i++) {             document.write('<a class="aso" href="/ru/treasurege/'+a+'/'+$i+'/">' + String.fromCharCode($i)+'</a>');
+            if (String.fromCharCode($i) != String.fromCharCode(90)) document.write(" | ");
+            }             
+        }
+    </script>
+</div>
+<br />
+<br />
+
+<table class="grid">
+    
+</table>
+        </div>
+    </div>  
+   <div id="footer-main">
+       <div id="footer_main_1">
+           <div id="your_request">
+               <a style="font-weight: bold;" href="mailto:geogen@geogen.ge?subject=Contact%20from%20the%20Website">გამოგზავნეთ მოთხოვნა :</a>
+           </div>
+           <div id="text_gliss">
+               <marquee width="90%" class="text_big" scrollamount="3">&nbsp;&nbsp;მოთხოვნის გამოგზავნამდე გთხოვთ იხილოთ რას გთავაზობთ</marquee>
+           </div>
+       </div>
+       <div id="footer_main_2">
+           <div id="copyright_main">
+                   ყველა უფლება დაცულია © 1994-2026 ქართული გენეალოგია  
+           </div>
+           <div id="text_w_sm">
+                    <script src="http://top.ge/cgi-bin/cod?100+5614"></script>
+                    <noscript>
+                    <a target=_top href="http://top.ge/cgi-bin/showtop?5614">
+                    <img src="http://counter.top.ge/cgi-bin/count?ID:5614+JS:12+REFERER:http://geogen.ge/+RESOLUTION:1600X900+DEPT:32+RAND:0.14018956036306918" alt="TOP.GE" /></a>
+                    </noscript>
+           </div>
+       </div>    
+     </div>
+</div>   
+                <div id="main_advise">
+                    <!--
+To change this template, choose Tools | Templates
+and open the template in the editor.
+-->
+
+    <div id="menu_pub_1">
+        <a href="/ge/various/advertisement/"><img src="/pub/advertise_here.gif"/></a>
+    </div>
+    <div id="menu_pub_2">
+        <a href="http://guriansoft.com" target="_blank"><img src="/pub/gurian_soft.png"/></a>
+    </div>
+    <div id="menu_pub_3"> 
+        <!-- <a href="http://gurian3d.com" target="_blank" ><img src="/pub/g3d.gif"/></a> -->
+    </div>   
+
+   
+                </div>
+            </div>
+    </div>
+</body>
+</html>

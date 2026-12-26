@@ -10,3 +10,22 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   media_reference: media/publications/persia-iran/Alice Navasargian 2012 - Armenians in Iran biographies Djulfa merchants part 2 of 3.pdf
+tier_c:
+  variant: C
+  rendered_pages:
+  - 173
+  - 177
+extractions:
+- at: '2026-12-26T13:30:17Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 2
+  dpi: 180
+  files_written:
+  - pages-png/p173.png
+  - pages-png/p177.png
+  - snippets/manifest.json

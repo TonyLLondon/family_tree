@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-26T13:45:28Z",
+  "source_pdf": "media/publications/persia-iran/Dr. Cormick_ The man who met the Báb – Connections.pdf",
+  "page_count": 22,
+  "total_chars": 28476,
+  "pages_with_text_layer": 18,
+  "image_only_pages": 0,
+  "bundle_scripts": [
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "recommended_tier": "a",
+  "recommendation_reasons": [
+    "18/22 pages have a usable text layer",
+    "single non-RTL script: ['Latin']"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 1458,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1358
+      }
+    },
+    {
+      "n": 2,
+      "char_count": 741,
+      "image_area_ratio": 0.504,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 665
+      }
+    },
+    {
+      "n": 3,
+      "char_count": 3692,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 3481
+      }
+    },
+    {
+      "n": 4,
+      "char_count": 461,
+      "image_area_ratio": 0.527,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 390
+      }
+    },
+    {
+      "n": 5,
+      "char_count": 974,
+      "image_area_ratio": 0.375,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 880
+      }
+    },
+    {
+      "n": 6,
+      "char_count": 1702,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1607
+      }
+    },
+    {
+      "n": 7,
+      "char_count": 215,
+      "image_area_ratio": 0.512,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 156
+      }
+    },
+    {
+      "n": 8,
+      "char_count": 2003,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1900
+      }
+    },
+    {
+      "n": 9,
+      "char_count": 765,
+      "image_area_ratio": 0.496,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 693
+      }
+    },
+    {
+      "n": 10,
+      "char_count": 1690,
+      "image_area_ratio": 0.244,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1551
+      }
+    },
+    {
+      "n": 11,
+      "char_count": 1123,
+      "image_area_ratio": 0.436,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1003
+      }
+    },
+    {
+      "n": 12,
+      "char_count": 1400,
+      "image_area_ratio": 0.312,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1267
+      }
+    },
+    {
+      "n": 13,
+      "char_count": 1813,
+      "image_area_ratio": 0.218,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1541
+      }
+    },
+    {
+      "n": 14,
+      "char_count": 2370,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1896
+      }
+    },
+    {
+      "n": 15,
+      "char_count": 1989,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1787
+      }
+    },
+    {
+      "n": 16,
+      "char_count": 2059,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1869
+      }
+    },
+    {
+      "n": 17,
+      "char_count": 2154,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1979
+      }
+    },
+    {
+      "n": 18,
+      "char_count": 1439,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1217
+      }
+    },
+    {
+      "n": 19,
+      "char_count": 107,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 69
+      }
+    },
+    {
+      "n": 20,
+      "char_count": 107,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 69
+      }
+    },
+    {
+      "n": 21,
+      "char_count": 107,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 69
+      }
+    },
+    {
+      "n": 22,
+      "char_count": 107,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 69
+      }
+    }
+  ]
+}

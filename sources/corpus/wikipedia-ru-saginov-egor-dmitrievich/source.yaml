@@ -1,0 +1,14 @@
+id: wikipedia-ru-saginov-egor-dmitrievich
+title: 'Russian Wikipedia: Сагинов, Егор Дмитриевич'
+remote:
+  webpage_url: https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%95%D0%B3%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+  fetch_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%95%D0%B3%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:27Z'
+  remote_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%95%D0%B3%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+  sha256: 313c9d04f2570ac48e30940502bfac8cee35f88a34f8855410b7e720b1c85bbe
+  bytes: 20078
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

@@ -1,0 +1,14 @@
+id: nobility-pro-saginashvili
+title: 'Nobility.pro: Saginashvili princely house'
+remote:
+  webpage_url: https://nobility.pro/ru/istoriya-roda/saginashvili
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:22Z'
+  remote_url: https://nobility.pro/ru/istoriya-roda/saginashvili
+  sha256: 4f5fee661ac7452940632e8c466fafbe278036f9911a5d84341e6f79fe0cdcc8
+  bytes: 4230
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md
+  note: '2026-12-26 first fetch was the bot-check interstitial; later preview-browser capture replaced mirror and extract with the article text'

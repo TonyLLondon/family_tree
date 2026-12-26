@@ -13,6 +13,12 @@ Thin topical cards in **`sources/*.md`** (work- or site-oriented filenames). Lin
 **Cluster hubs** (many `corpus/<slug>/` on one page): [nypl-burgess-corpus-cluster.md](nypl-burgess-corpus-cluster.md), [lewis-white-roche-ireland-corpus-cluster.md](lewis-white-roche-ireland-corpus-cluster.md), [missions-bahai-babi-corpus-cluster.md](missions-bahai-babi-corpus-cluster.md), [persia-modern-scholarship-corpus-cluster.md](persia-modern-scholarship-corpus-cluster.md), [baltic-erbe-stump-corpus-cluster.md](baltic-erbe-stump-corpus-cluster.md), [wright-burials-persia-corpus.md](wright-burials-persia-corpus.md).
 
 - [rufus-anderson-1872-history-missions-oriental-churches.md](rufus-anderson-1872-history-missions-oriental-churches.md) — American Board *History of the missions* (1872); Daoud Khan / Nestorian Urmia extracts in [corpus/…/reference.md](corpus/rufus-anderson-1872-history-missions-oriental-churches/reference.md).
+- [ter-hovhaneants-1880-patmutiwn-nor-jughayu.md](ter-hovhaneants-1880-patmutiwn-nor-jughayu.md) — Armenian original for Mayor Khan / Isfahan army.
+- [qdl-ior-l-ps-5-451-daood-khan-1847.md](qdl-ior-l-ps-5-451-daood-khan-1847.md) — 1847 Nestorian superintendence.
+- [minasyan-2003-role-armenians-persian-army.md](minasyan-2003-role-armenians-persian-army.md) — 1811 Saginov flight.
+- [lessona-i-babi-1881.md](lessona-i-babi-1881.md) — Daud kan in Tabriz, 1862.
+- [tsertsvadze-baratashvili-saginashvili.md](tsertsvadze-baratashvili-saginashvili.md) — aznauri Saginashvili house; parentage still open.
+- [saginian-register-web-captures.md](saginian-register-web-captures.md) — remaining collaborative pages from the 26 December 2026 register close-out.
 
 ## Manual / working extracts
 

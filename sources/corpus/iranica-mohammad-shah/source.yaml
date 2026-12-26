@@ -1,0 +1,13 @@
+id: iranica-mohammad-shah
+title: 'Encyclopaedia Iranica: Mohammad Shah Qajar'
+remote:
+  webpage_url: https://www.iranicaonline.org/articles/mohammad-shah/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:21Z'
+  remote_url: https://www.iranicaonline.org/articles/mohammad-shah/
+  sha256: 9198173e93c58d620a08cb93231abea3d37fba75a27ce0ef4e77b7ba82354100
+  bytes: 416953
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

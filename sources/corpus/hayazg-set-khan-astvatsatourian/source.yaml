@@ -1,0 +1,14 @@
+id: hayazg-set-khan-astvatsatourian
+title: 'Hayazg: Set Khan Astvatsatourian'
+remote:
+  webpage_url: https://ru.hayazg.info/%D0%90%D1%81%D1%82%D0%B2%D0%B0%D1%86%D0%B0%D1%82%D1%83%D1%80%D1%8F%D0%BD_%D0%A1%D0%B5%D1%82_%D0%A5%D0%B0%D0%BD
+fetches:
+- kind: web
+  at: '2026-12-26T13:59:03Z'
+  remote_url: https://ru.hayazg.info/%D0%90%D1%81%D1%82%D0%B2%D0%B0%D1%86%D0%B0%D1%82%D1%83%D1%80%D1%8F%D0%BD_%D0%A1%D0%B5%D1%82_%D0%A5%D0%B0%D0%BD
+  sha256: 813adac194ae6d24621edd275cd4d1c882ca8aead2a2a566450689c8809e6da6
+  bytes: 43463
+  http_last_modified: Sat, 05 Dec 2026 23:41:22 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

@@ -1,0 +1,14 @@
+id: nplg-alexander-saginashvili
+title: 'NPLG biographical dictionary: Alexander Saginov / Saginashvili'
+kind: web
+remote:
+  webpage_url: http://www.nplg.gov.ge/bios/en/00012814/
+files:
+  mirror: mirror.html
+  web_markdown: extracted.web.md
+fetches:
+- kind: web
+  at: '2026-12-26T14:00:01Z'
+  sha256: c82a03f2e56342a86839db0c1ae7d39a56bcc02792b09232fc334a50eaa81a4c
+  remote_url: http://www.nplg.gov.ge/bios/en/00012814/
+  note: httpx ingest returned 410; curl saved the live HTML

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "kind": "tier-c-snippets",
+  "variant": "C+",
+  "generated_at": "2026-12-26T13:25:55Z",
+  "slug": "ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1",
+  "source_pdf": "media/docs/internet-archive/saginian/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1.pdf",
+  "page_count": 528,
+  "dpi": 180,
+  "focus": {
+    "terms": [],
+    "match": "substring",
+    "context": 1
+  },
+  "hits": [],
+  "rendered_pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "agent_instructions": {
+    "task": "For each hit, look at the PNGs listed in `image_files` and write the transcribed text into `transcription.snippets.md` under a section heading per hit. Use the rendered PNGs as the source of truth — the `preview` and `evidence_file` are search aids only (text layers misread old typefaces; OCR misreads even more).",
+    "expected_outputs": [
+      "transcription.snippets.md  (per-hit transcribed text)",
+      "translation.en.md  (English translation if any non-English content)",
+      "reference.md  (English commentary, IDs, dates, links to people/*.md)"
+    ],
+    "snippet_format": "## Hit hNNN — p.<anchor> — match: <terms>\n\n<transcribed text exactly as on page>\n\n[image: ../../sources/corpus/<slug>/pages-png/p<anchor>.png]",
+    "frontmatter_template": {
+      "language": "<iso-639-1>",
+      "source_file": "media/docs/internet-archive/saginian/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1.pdf",
+      "source_pages": "list of anchor pages",
+      "transcriber": "agent",
+      "agent_model": "<model name>",
+      "agent_date": "<utc timestamp>",
+      "agent_locked": false,
+      "verified": false
+    },
+    "do_not_overwrite": "Files whose frontmatter has `transcriber: human` OR `agent_locked: true` must be left untouched.",
+    "log_when_done": "Append a `stage: vision` entry to source.yaml under `extractions:`, naming the files written and the agent_model."
+  }
+}

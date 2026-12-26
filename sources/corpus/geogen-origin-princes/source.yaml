@@ -1,0 +1,13 @@
+id: geogen-origin-princes
+title: 'Geogen: origin of princely surnames'
+remote:
+  webpage_url: https://www.geogen.ge/en/history_surnames/origin_princes/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:15Z'
+  remote_url: https://www.geogen.ge/en/history_surnames/origin_princes/
+  sha256: 5b48e074b5ea4c2489bc07ab3b7763c58df42b1d966dc37f5b12eb1135b7ec78
+  bytes: 35880
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

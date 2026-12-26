@@ -1,0 +1,13 @@
+id: imperialgerold-saginov-princely
+title: 'Imperial Gerold: titled families — Saginov (Saginashvili)'
+remote:
+  webpage_url: http://en.imperialgerold.ru/titled-family-of-the-holy-roman-and-russian-empires/
+fetches:
+- kind: web
+  at: '2026-12-26T13:59:05Z'
+  remote_url: http://en.imperialgerold.ru/titled-family-of-the-holy-roman-and-russian-empires/
+  sha256: 81a62f12e1b64a525233039cd2d1bfa1e26b5b4ea4aed85c7878a0607f72d548
+  bytes: 93686
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

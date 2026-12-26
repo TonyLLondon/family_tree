@@ -1,0 +1,16 @@
+id: wikipedia-sayf-ol-dowleh
+title: 'Wikipedia: Sayf ol-Dowleh'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Sayf_ol-Dowleh
+  fetch_url: https://en.wikipedia.org/api/rest_v1/page/html/Sayf_ol-Dowleh
+fetches:
+- kind: web
+  at: '2026-12-26T13:45:28Z'
+  remote_url: https://en.wikipedia.org/api/rest_v1/page/html/Sayf_ol-Dowleh
+  sha256: 8b1e01b467609010b16da6d5f9cd5d277df7f280cc30ffdf3db9b7ce6ac6f292
+  bytes: 160870
+  http_last_modified: Tue, 08 Dec 2026 18:36:59 GMT
+  http_etag: W/"1390080670/89d5662e-f362-11f1-be88-65019ed50725/view"
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

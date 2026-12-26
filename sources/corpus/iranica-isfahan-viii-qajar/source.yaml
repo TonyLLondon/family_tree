@@ -1,0 +1,13 @@
+id: iranica-isfahan-viii-qajar
+title: 'Encyclopaedia Iranica: Isfahan viii. Qajar Period'
+remote:
+  webpage_url: https://www.iranicaonline.org/articles/isfahan-viii-qajar-period/
+fetches:
+- kind: web
+  at: '2026-12-26T13:59:07Z'
+  remote_url: https://www.iranicaonline.org/articles/isfahan-viii-qajar-period/
+  sha256: e35f2d8036df2d8ac1699fbc0eb50c5f6429b3f1c4d4e88f7d2b652be42ed2fc
+  bytes: 506163
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

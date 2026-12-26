@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-26T13:45:49Z",
+  "source_pdf": "media/publications/persia-iran/Minasyan-2003-Role-Armenians-Persian-Army.pdf",
+  "page_count": 12,
+  "total_chars": 26174,
+  "pages_with_text_layer": 12,
+  "image_only_pages": 0,
+  "bundle_scripts": [
+    "Cyrillic",
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": true,
+  "recommended_tier": "b",
+  "recommendation_reasons": [
+    "multi-script document: ['Cyrillic', 'Latin']"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 2007,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 1819,
+        "Latin": 30
+      }
+    },
+    {
+      "n": 2,
+      "char_count": 2413,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2115,
+        "Latin": 64
+      }
+    },
+    {
+      "n": 3,
+      "char_count": 2563,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic",
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2179,
+        "Latin": 127
+      }
+    },
+    {
+      "n": 4,
+      "char_count": 2310,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2067,
+        "Latin": 25
+      }
+    },
+    {
+      "n": 5,
+      "char_count": 2384,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic",
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 1960,
+        "Latin": 138
+      }
+    },
+    {
+      "n": 6,
+      "char_count": 2360,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2029,
+        "Latin": 22
+      }
+    },
+    {
+      "n": 7,
+      "char_count": 2349,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2046,
+        "Latin": 28
+      }
+    },
+    {
+      "n": 8,
+      "char_count": 2257,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2006,
+        "Latin": 15
+      }
+    },
+    {
+      "n": 9,
+      "char_count": 2416,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic",
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 1964,
+        "Latin": 195
+      }
+    },
+    {
+      "n": 10,
+      "char_count": 2330,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 2143,
+        "Latin": 9
+      }
+    },
+    {
+      "n": 11,
+      "char_count": 1902,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 190,
+        "Latin": 413
+      }
+    },
+    {
+      "n": 12,
+      "char_count": 883,
+      "image_area_ratio": 1.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Cyrillic": 13,
+        "Latin": 820
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "kind": "vision-handoff",
+  "generated_at": "2026-12-26T13:30:21Z",
+  "slug": "2020-10-01-sartip-david-sakinian-172b364799",
+  "source_pdf": "media/collections/burgess-persian-letters/2020-10-01 Sartip David Sakinian.pdf",
+  "dpi": 200,
+  "page_count": 1,
+  "bundle_scripts": [
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "pages": [
+    {
+      "n": 1,
+      "image": "pages-png/p001.png",
+      "scripts_detected": [
+        "Latin"
+      ],
+      "char_count": 19,
+      "image_area_ratio": 1.0
+    }
+  ],
+  "agent_instructions": {
+    "task": "Read every PNG in pages-png/ and write the expected output files into the same bundle directory. Each output gets YAML frontmatter with `language:` (ISO 639-1) and `transcriber:` (\"agent\" or \"human\"). Set `agent_locked: true` once the file is final to prevent re-overwrites.",
+    "expected_outputs": [
+      "transcription.<lang>.md (Latin-script; pick fr/it/de/la/en as appropriate)",
+      "translation.en.md (English translation of the document)",
+      "reference.md (English commentary: structured fields, cross-confirmations, links to people/*.md, genealogical position)"
+    ],
+    "do_not_overwrite": "Files whose frontmatter has `transcriber: human` OR `agent_locked: true` must be left untouched.",
+    "image_links_in_md": "Reference page facsimiles via repo-relative paths (e.g. ../../sources/corpus/<slug>/pages-png/p001.png) so the web app can render them.",
+    "frontmatter_template": {
+      "language": "<iso-639-1>",
+      "source_file": "media/collections/burgess-persian-letters/2020-10-01 Sartip David Sakinian.pdf",
+      "source_pages": "1-N",
+      "transcriber": "agent",
+      "agent_model": "<model name>",
+      "agent_date": "<utc timestamp>",
+      "agent_locked": false,
+      "verified": false
+    },
+    "log_when_done": "Append a `stage: vision` entry to source.yaml under `extractions:`, naming the files written and the agent_model used."
+  }
+}

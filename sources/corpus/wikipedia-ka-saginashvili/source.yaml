@@ -1,0 +1,13 @@
+id: wikipedia-ka-saginashvili
+title: 'Georgian Wikipedia: საგინაშვილები'
+remote:
+  webpage_url: https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%92%E1%83%98%E1%83%9C%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98
+fetches:
+- kind: web
+  at: '2026-12-26T13:46:41Z'
+  remote_url: https://ka.wikipedia.org/api/rest_v1/page/html/%E1%83%A1%E1%83%90%E1%83%92%E1%83%98%E1%83%9C%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98
+  sha256: e662c8da202f5699d9741aa7fa739e354789d0434228107812d8574da3dd7d7a
+  bytes: 11543
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

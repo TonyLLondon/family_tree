@@ -1,0 +1,14 @@
+id: wikipedia-eskandar-khan-setkhanian
+title: 'Wikipedia: Eskandar Khan Setkhanian'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Eskandar_Khan_Setkhanian
+fetches:
+- kind: web
+  at: '2026-12-26T13:57:22Z'
+  remote_url: https://en.wikipedia.org/wiki/Eskandar_Khan_Setkhanian
+  sha256: 30d13a99365ada18420c5fbe3e1b0b4a5cfe6414ef80dff3eefd723cbd824856
+  bytes: 150960
+  http_last_modified: Mon, 21 Dec 2026 04:07:22 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

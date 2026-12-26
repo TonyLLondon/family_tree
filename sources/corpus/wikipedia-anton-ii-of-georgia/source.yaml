@@ -1,0 +1,14 @@
+id: wikipedia-anton-ii-of-georgia
+title: 'Wikipedia: Anton II of Georgia'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Anton_II_of_Georgia
+  fetch_url: https://en.wikipedia.org/api/rest_v1/page/html/Anton_II_of_Georgia
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:44Z'
+  remote_url: https://en.wikipedia.org/api/rest_v1/page/html/Anton_II_of_Georgia
+  sha256: b9ac89838532e4f3038f87b517ca694c8263e9dd6ef6fc108e165f1f4da0fc6b
+  bytes: 101192
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

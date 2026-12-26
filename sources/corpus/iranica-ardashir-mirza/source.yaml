@@ -1,0 +1,13 @@
+id: iranica-ardashir-mirza
+title: 'Encyclopaedia Iranica: Ardashir Mirza'
+remote:
+  webpage_url: https://www.iranicaonline.org/articles/ardasir-mirza-rokn-al-dawla/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:20Z'
+  remote_url: https://www.iranicaonline.org/articles/ardasir-mirza-rokn-al-dawla/
+  sha256: b3e1d766ce483cec715a35d93acdf657f3ae81f933b7af4a9af6cb11b96f42fe
+  bytes: 376959
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

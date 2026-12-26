@@ -1,0 +1,14 @@
+id: payman-minasyan-role-armenians-iranian-army
+title: 'Peyman: Sergey Minasyan, The Role of Armenians in the Iranian Army (Persian translation)'
+remote:
+  webpage_url: https://paymanonline.ir/%d9%86%d9%82%d8%b4-%d8%a7%d8%b1%d8%a7%d9%85%d9%86%d9%87-%d8%af%d8%b1-%d8%a7%d8%b1%d8%aa%d8%b4-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/
+fetches:
+- kind: web
+  at: '2026-12-26T13:22:30Z'
+  remote_url: https://paymanonline.ir/%d9%86%d9%82%d8%b4-%d8%a7%d8%b1%d8%a7%d9%85%d9%86%d9%87-%d8%af%d8%b1-%d8%a7%d8%b1%d8%aa%d8%b4-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/
+  sha256: ecbf7a2e50da910fd87d3dba4f97977568fa584a82c9c38171f60c9a0109c4a9
+  bytes: 168577
+  http_etag: '"260099-1798291348;gz"'
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

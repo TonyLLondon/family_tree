@@ -1,0 +1,14 @@
+id: wikipedia-ka-alexander-saginashvili
+title: 'Georgian Wikipedia: Alexander Saginashvili'
+remote:
+  webpage_url: https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%94_%E1%83%A1%E1%83%90%E1%83%92%E1%83%98%E1%83%9C%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98
+fetches:
+- kind: web
+  at: '2026-12-26T13:57:28Z'
+  remote_url: https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%94_%E1%83%A1%E1%83%90%E1%83%92%E1%83%98%E1%83%9C%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98
+  sha256: b0f3de34ba442bb490d813534ed2e4938224781cbf99a61e85149b61bd068cb1
+  bytes: 89622
+  http_last_modified: Sat, 12 Dec 2026 13:53:33 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

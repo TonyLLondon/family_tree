@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-26T13:45:51Z",
+  "source_pdf": "media/publications/persia-iran/Eghbal-Alam-Avagyan-2025-Iran-Russia-Wars-Matenadaran.pdf",
+  "page_count": 7,
+  "total_chars": 30776,
+  "pages_with_text_layer": 7,
+  "image_only_pages": 0,
+  "bundle_scripts": [
+    "Latin"
+  ],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "recommended_tier": "a",
+  "recommendation_reasons": [
+    "7/7 pages have a usable text layer",
+    "single non-RTL script: ['Latin']"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 2883,
+      "image_area_ratio": 0.008,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 2708
+      }
+    },
+    {
+      "n": 2,
+      "char_count": 5163,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 4930
+      }
+    },
+    {
+      "n": 3,
+      "char_count": 5353,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 5080
+      }
+    },
+    {
+      "n": 4,
+      "char_count": 5579,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 5318
+      }
+    },
+    {
+      "n": 5,
+      "char_count": 5164,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 4940
+      }
+    },
+    {
+      "n": 6,
+      "char_count": 4634,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 4496
+      }
+    },
+    {
+      "n": 7,
+      "char_count": 2000,
+      "image_area_ratio": 0.0,
+      "scripts": [
+        "Latin"
+      ],
+      "scripts_raw_counts": {
+        "Latin": 1345,
+        "Cyrillic": 60
+      }
+    }
+  ]
+}

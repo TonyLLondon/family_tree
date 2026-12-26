@@ -20,3 +20,52 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   media_reference: media/publications/persia-iran/Dr. Cormick_ The man who met the Báb – Connections.pdf
+tier_c:
+  variant: C
+  rendered_pages:
+  - 7
+  - 10
+  - 11
+  - 12
+  - 16
+  - 22
+extractions:
+- at: '2026-12-26T13:34:59Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 3
+  dpi: 160
+  files_written:
+  - pages-png/p007.png
+  - pages-png/p012.png
+  - pages-png/p022.png
+  - snippets/manifest.json
+- at: '2026-12-26T13:40:32Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 1
+  dpi: 140
+  files_written:
+  - pages-png/p016.png
+  - snippets/manifest.json
+- at: '2026-12-26T13:45:28Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 2
+  dpi: 220
+  files_written:
+  - pages-png/p010.png
+  - pages-png/p011.png
+  - snippets/manifest.json

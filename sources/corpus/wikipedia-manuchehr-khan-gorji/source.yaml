@@ -1,0 +1,14 @@
+id: wikipedia-manuchehr-khan-gorji
+title: 'Wikipedia: Manuchehr Khan Gorji'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Manuchehr_Khan_Gorji
+  fetch_url: https://en.wikipedia.org/api/rest_v1/page/html/Manuchehr_Khan_Gorji
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:38Z'
+  remote_url: https://en.wikipedia.org/api/rest_v1/page/html/Manuchehr_Khan_Gorji
+  sha256: 492dd2ce4be7ff6b857d825f1bd4c9ac5c4550a97c008428c1f57e139a266481
+  bytes: 122849
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

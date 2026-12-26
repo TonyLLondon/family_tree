@@ -1,0 +1,14 @@
+id: wikipedia-ru-saginov-alexander-dmitrievich
+title: 'Russian Wikipedia: Сагинов, Александр Дмитриевич'
+remote:
+  webpage_url: https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+  fetch_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:21Z'
+  remote_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87
+  sha256: b1628c78118d0988d3f2966f19d01e355cfe7638a43993e3403cc1d41cb2fad9
+  bytes: 28556
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

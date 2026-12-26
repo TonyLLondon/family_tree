@@ -1,0 +1,13 @@
+id: russia-armenia-arpachai-99920
+title: 'Russia-Armenia: Battle of Arpachai (Saginov as Tiflis Armenian)'
+remote:
+  webpage_url: https://russia-armenia.info/node/99920
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:18Z'
+  remote_url: https://russia-armenia.info/node/99920
+  sha256: f3ad7d4755f1997d2093b14533da50dd2d456ce643e3567c421511a2f84638b6
+  bytes: 112183
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

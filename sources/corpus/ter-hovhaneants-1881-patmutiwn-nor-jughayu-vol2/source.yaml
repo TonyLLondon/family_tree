@@ -1,0 +1,12 @@
+id: ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2
+title: Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 2 (New Julfa, 1881)
+remote: {}
+fetches:
+- kind: pdf
+  at: '2026-12-26T13:21:51Z'
+  sha256: 47f46ec97128a248fc075ee41f1bd886c814ccaa5635635926108a0455bed679
+  bytes: 19294721
+  media_reference: media/docs/internet-archive/saginian/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/docs/internet-archive/saginian/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2.pdf

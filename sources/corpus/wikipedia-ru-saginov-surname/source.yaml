@@ -1,0 +1,14 @@
+id: wikipedia-ru-saginov-surname
+title: 'Russian Wikipedia: Сагинов (surname)'
+remote:
+  webpage_url: https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2
+  fetch_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:32Z'
+  remote_url: https://ru.wikipedia.org/api/rest_v1/page/html/%D0%A1%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2
+  sha256: cb92ce288590fa37a83cb5c03833ea9289eb00d255e1ff155bf7bb7b13dae44b
+  bytes: 11870
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

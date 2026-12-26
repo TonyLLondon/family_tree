@@ -48,6 +48,7 @@ projects/ingest_source/history/jobs/
 
 # IRDC harvest session + bulk downloads (see projects/irdc_harvest/runner/.gitignore)
 projects/irdc_harvest/runner/.irdc_lease
+projects/ra_harvest/runner/.ra_lease
 projects/irdc_harvest/runner/.irdc_cookies
 projects/irdc_harvest/runner/.irdc_session.json
 projects/irdc_harvest/runner/out/

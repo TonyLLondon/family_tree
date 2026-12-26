@@ -1,0 +1,143 @@
+id: ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1
+title: Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)
+kind: pdf
+remote:
+  webpage_url: https://archive.org/details/patmutiwnnorjug00hovhgoog
+fetches:
+- kind: pdf
+  at: '2026-12-26T13:22:25Z'
+  sha256: b1917f71b8bcc642706870497f64977e91a4e14da6224d7733486e4ba8f2a1d5
+  bytes: 25809303
+  media_reference: media/docs/internet-archive/saginian/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1.pdf
+  remote_url: https://archive.org/details/patmutiwnnorjug00hovhgoog
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/docs/internet-archive/saginian/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1.pdf
+tier_c:
+  variant: C+
+  rendered_pages:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 308
+  - 427
+  - 428
+  - 429
+  - 452
+  - 453
+  - 454
+  - 455
+  - 456
+  - 457
+  - 458
+  - 459
+  - 460
+  - 461
+  - 462
+  - 495
+  - 496
+  - 497
+  - 498
+  - 499
+  - 500
+  - 501
+extractions:
+- at: '2026-12-26T13:23:22Z'
+  stage: render
+  tier: c
+  variant: C+
+  engine: pymupdf rasterise + tier-c snippets manifest (index=ocr_index)
+  focus_terms: []
+  hits: 0
+  pages: 25
+  dpi: 200
+  files_written:
+  - pages-png/p001.png
+  - pages-png/p002.png
+  - pages-png/p003.png
+  - pages-png/p004.png
+  - pages-png/p427.png
+  - pages-png/p428.png
+  - pages-png/p429.png
+  - pages-png/p452.png
+  - pages-png/p453.png
+  - pages-png/p454.png
+  - pages-png/p455.png
+  - pages-png/p456.png
+  - pages-png/p457.png
+  - pages-png/p458.png
+  - pages-png/p459.png
+  - pages-png/p460.png
+  - pages-png/p461.png
+  - pages-png/p462.png
+  - pages-png/p495.png
+  - pages-png/p496.png
+  - pages-png/p497.png
+  - pages-png/p498.png
+  - pages-png/p499.png
+  - pages-png/p500.png
+  - pages-png/p501.png
+  - snippets/manifest.json
+- at: '2026-12-26T13:24:48Z'
+  stage: render
+  tier: c
+  variant: C+
+  engine: pymupdf rasterise + tier-c snippets manifest (index=ocr_index)
+  focus_terms: []
+  hits: 0
+  pages: 24
+  dpi: 280
+  files_written:
+  - pages-png/p002.png
+  - pages-png/p003.png
+  - pages-png/p308.png
+  - pages-png/p427.png
+  - pages-png/p428.png
+  - pages-png/p429.png
+  - pages-png/p452.png
+  - pages-png/p453.png
+  - pages-png/p454.png
+  - pages-png/p455.png
+  - pages-png/p456.png
+  - pages-png/p457.png
+  - pages-png/p458.png
+  - pages-png/p459.png
+  - pages-png/p460.png
+  - pages-png/p461.png
+  - pages-png/p462.png
+  - pages-png/p495.png
+  - pages-png/p496.png
+  - pages-png/p497.png
+  - pages-png/p498.png
+  - pages-png/p499.png
+  - pages-png/p500.png
+  - pages-png/p501.png
+  - snippets/manifest.json
+- at: '2026-12-26T13:25:55Z'
+  stage: render
+  tier: c
+  variant: C+
+  engine: pymupdf rasterise + tier-c snippets manifest (index=ocr_index)
+  focus_terms: []
+  hits: 0
+  pages: 8
+  dpi: 180
+  files_written:
+  - pages-png/p005.png
+  - pages-png/p006.png
+  - pages-png/p007.png
+  - pages-png/p008.png
+  - pages-png/p009.png
+  - pages-png/p010.png
+  - pages-png/p011.png
+  - pages-png/p012.png
+  - snippets/manifest.json

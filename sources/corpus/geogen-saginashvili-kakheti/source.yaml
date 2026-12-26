@@ -1,0 +1,13 @@
+id: geogen-saginashvili-kakheti
+title: 'Geogen: Saginashvili in Kakheti'
+remote:
+  webpage_url: https://www.geogen.ge/en/treasurege/82/83/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:14Z'
+  remote_url: https://www.geogen.ge/en/treasurege/82/83/
+  sha256: 1d0519103656b4897b960eda5446753f1ea28f239965bc6dc34a288787b4c2ff
+  bytes: 104999
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

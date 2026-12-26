@@ -1,0 +1,69 @@
+id: minasyan-2003-role-armenians-persian-army
+title: Sergey Minasyan (2003) — The Role of Armenians in the Persian Army in the First Half of the 19th Century
+remote: {}
+fetches:
+- kind: pdf
+  at: '2026-12-26T13:21:54Z'
+  sha256: 0ebe250048ba90eb99b7dda15a154ebad54341d1df93fccaf92cede931e031fb
+  bytes: 1651924
+  media_reference: media/publications/persia-iran/Minasyan-2003-Role-Armenians-Persian-Army.pdf
+- kind: pdf
+  at: '2026-12-26T13:32:46Z'
+  sha256: 0ebe250048ba90eb99b7dda15a154ebad54341d1df93fccaf92cede931e031fb
+  bytes: 1651924
+  media_reference: media/publications/persia-iran/Minasyan-2003-Role-Armenians-Persian-Army.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/persia-iran/Minasyan-2003-Role-Armenians-Persian-Army.pdf
+tier_c:
+  variant: C
+  rendered_pages:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+extractions:
+- at: '2026-12-26T13:23:55Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 2
+  dpi: 200
+  files_written:
+  - pages-png/p001.png
+  - pages-png/p005.png
+  - snippets/manifest.json
+- at: '2026-12-26T13:45:51Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 12
+  dpi: 200
+  files_written:
+  - pages-png/p001.png
+  - pages-png/p002.png
+  - pages-png/p003.png
+  - pages-png/p004.png
+  - pages-png/p005.png
+  - pages-png/p006.png
+  - pages-png/p007.png
+  - pages-png/p008.png
+  - pages-png/p009.png
+  - pages-png/p010.png
+  - pages-png/p011.png
+  - pages-png/p012.png
+  - snippets/manifest.json

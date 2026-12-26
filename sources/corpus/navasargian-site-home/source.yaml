@@ -1,0 +1,14 @@
+id: navasargian-site-home
+title: Alice Navasargian personal site
+remote:
+  webpage_url: https://alicenavasargian.com/
+fetches:
+- kind: web
+  at: '2026-12-26T13:59:06Z'
+  remote_url: https://alicenavasargian.com/
+  sha256: 2b651c190786c7e5abdeca77fa8cc493a6814ed7258f6be697b898bff8028911
+  bytes: 2444
+  http_last_modified: Fri, 18 Aug 2017 04:50:29 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

@@ -10,3 +10,20 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   media_reference: media/collections/burgess-persian-letters/2020-10-01 Sartip David Sakinian 2.pdf
+tier_c:
+  variant: C+
+  rendered_pages:
+  - 1
+extractions:
+- at: '2026-12-26T13:35:00Z'
+  stage: render
+  tier: c
+  variant: C+
+  engine: pymupdf rasterise + tier-c snippets manifest (index=ocr_index)
+  focus_terms: []
+  hits: 0
+  pages: 1
+  dpi: 180
+  files_written:
+  - pages-png/p001.png
+  - snippets/manifest.json

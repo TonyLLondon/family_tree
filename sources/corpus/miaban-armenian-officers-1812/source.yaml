@@ -1,0 +1,13 @@
+id: miaban-armenian-officers-1812
+title: 'Miaban: Armenian officers of 1812'
+remote:
+  webpage_url: https://miaban.ru/arm-1812-1/
+fetches:
+- kind: web
+  at: '2026-12-26T13:30:17Z'
+  remote_url: https://miaban.ru/arm-1812-1/
+  sha256: 785c61fb79bdce7949311cf322408635aadc60e456584b91b47cd53470a382c1
+  bytes: 98387
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

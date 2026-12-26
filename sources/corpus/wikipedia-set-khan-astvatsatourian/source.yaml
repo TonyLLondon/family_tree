@@ -1,0 +1,14 @@
+id: wikipedia-set-khan-astvatsatourian
+title: 'Wikipedia: Set Khan Astvatsatourian'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Set_Khan_Astvatsatourian
+fetches:
+- kind: web
+  at: '2026-12-26T13:52:54Z'
+  remote_url: https://en.wikipedia.org/wiki/Set_Khan_Astvatsatourian
+  sha256: d7878eeddaae0dfd807af1b26f07ff7c182442b20c0f9ba22e2a57447908a234
+  bytes: 120066
+  http_last_modified: Mon, 21 Dec 2026 04:07:21 GMT
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

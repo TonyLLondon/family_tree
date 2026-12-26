@@ -1,0 +1,54 @@
+id: zssu-2018-nikoloz-baratashvili
+title: Nikoloz Baratashvili anniversary volume (Zugdidi, 2018/2023)
+remote: {}
+fetches:
+- kind: pdf
+  at: '2026-12-26T14:00:18Z'
+  sha256: a0fff7aa9082b8c2888f6eb2b9a87af1cadc4c26ac19d53151e3a0334b1a2338
+  bytes: 3468794
+  media_reference: media/publications/georgia/ZSSU-2018-Nikoloz-Baratashvili-conference-volume.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/georgia/ZSSU-2018-Nikoloz-Baratashvili-conference-volume.pdf
+  transcription: transcription.snippets.md
+  translation: translation.en.md
+  reference: reference.md
+tier_c:
+  variant: C
+  rendered_pages:
+  - 154
+  - 155
+  - 156
+  - 157
+  - 158
+  - 159
+  - 160
+  - 161
+  - 162
+  - 163
+  - 164
+  - 165
+extractions:
+- at: '2026-12-26T14:01:07Z'
+  stage: render
+  tier: c
+  variant: C
+  engine: pymupdf rasterise + tier-c snippets manifest (index=text_layer)
+  focus_terms: []
+  hits: 0
+  pages: 12
+  dpi: 160
+  files_written:
+  - pages-png/p154.png
+  - pages-png/p155.png
+  - pages-png/p156.png
+  - pages-png/p157.png
+  - pages-png/p158.png
+  - pages-png/p159.png
+  - pages-png/p160.png
+  - pages-png/p161.png
+  - pages-png/p162.png
+  - pages-png/p163.png
+  - pages-png/p164.png
+  - pages-png/p165.png
+  - snippets/manifest.json

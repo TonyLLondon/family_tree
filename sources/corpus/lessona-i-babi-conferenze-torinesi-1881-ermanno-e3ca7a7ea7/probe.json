@@ -1,0 +1,494 @@
+{
+  "schema": 1,
+  "probed_at": "2026-12-26T13:32:41Z",
+  "source_pdf": "media/publications/babi-bahai/Lessona - I Babi - Conferenze Torinesi 1881 Ermanno Loescher Torino.pdf",
+  "page_count": 68,
+  "total_chars": 0,
+  "pages_with_text_layer": 0,
+  "image_only_pages": 68,
+  "bundle_scripts": [],
+  "is_rtl": false,
+  "is_multi_script": false,
+  "recommended_tier": "b",
+  "recommendation_reasons": [
+    "68/68 pages look image-only"
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 2,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 3,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 4,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 5,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 6,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 7,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 8,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 9,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 10,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 11,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 12,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 13,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 14,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 15,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 16,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 17,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 18,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 19,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 20,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 21,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 22,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 23,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 24,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 25,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 26,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 27,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 28,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 29,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 30,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 31,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 32,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 33,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 34,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 35,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 36,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 37,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 38,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 39,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 40,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 41,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 42,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 43,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 44,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 45,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 46,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 47,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 48,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 49,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 50,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 51,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 52,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 53,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 54,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 55,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 56,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 57,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 58,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 59,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 60,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 61,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 62,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 63,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 64,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 65,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 66,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 67,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    },
+    {
+      "n": 68,
+      "char_count": 0,
+      "image_area_ratio": 1.0,
+      "scripts": [],
+      "scripts_raw_counts": {}
+    }
+  ]
+}

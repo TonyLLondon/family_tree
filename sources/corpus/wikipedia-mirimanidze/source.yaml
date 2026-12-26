@@ -1,0 +1,14 @@
+id: wikipedia-mirimanidze
+title: 'Wikipedia: Mirimanidze'
+remote:
+  webpage_url: https://en.wikipedia.org/wiki/Mirimanidze
+  fetch_url: https://en.wikipedia.org/api/rest_v1/page/html/Mirimanidze
+fetches:
+- kind: web
+  at: '2026-12-26T13:47:50Z'
+  remote_url: https://en.wikipedia.org/api/rest_v1/page/html/Mirimanidze
+  sha256: 5dc40536b744dc74e3544c2fd4c647a73e4897c24126ff7d5eab3515a411c4c7
+  bytes: 41132
+files:
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md
