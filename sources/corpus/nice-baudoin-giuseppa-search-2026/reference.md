@@ -191,7 +191,7 @@ Other sample acts: **Maddalena Baudoin** mother, act **269** [158](images/sj1654
 
 **Burial ↔ fetch (within register spreads only, ~0.5 fetch/page in sampled bands):** **10→8**, **200→382**, **400→278** (new volume), **550→570**, **600→630** — do not extrapolate across volume breaks.
 
-**Session refresh:** [policies/familysearch-session-harvest.md](../../../policies/familysearch-session-harvest.md) and [research/browser-fleet.md](../../../research/browser-fleet.md) → **`scripts/fs_session_harvest.py`** (or signed-in profile + `token-fleet --write --check`).
+**Session refresh:** [research/browser-fleet.md](../../../research/browser-fleet.md) → **`scripts/fs_session_harvest.py`** (repo policy `familysearch-session-harvest`; or signed-in profile + `token-fleet --write --check`).
 
 **Thérèse Carles (JB × Carles 1825) — burial index negative (1825–1837):** full **C** sweep on typed burial index (**668–673**, **670**, **720**, plus earlier bands **215–275**, **505–545**) — **Carles** lines sampled include **Antoinette** (**1825**, pag. **44**), **Angeline** (**1826**, pag. **78**), **Marguerite née Isard** (**1828**, pag. **159**), **Elisabeth née Caravello** (**1830**, pag. **277**), **Catherine de Hyacinte** (**1835**, pag. **539**), **Marie de Joseph** (**1837**, pag. **705**) — **no Thérèse Carles** (nor **épouse Baudoin**). Supports **same woman alive** through **≥1835** (cf. **9101622** **Barthélemy 1835**). If she died later, hunt **≥1838** **C** index / register. Indexed FS **`records`** burial search (**Carles**, Nice **1828**) — no on-target hit.
 
