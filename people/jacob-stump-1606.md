@@ -19,7 +19,7 @@ children:
 
 # Jacob Stump (c. 1606)
 
-**Jacob Stump** (baptized 23 October 1606) was the son of [Hanssen Stump](hanssen-stump-1580.md) and [Annae Rued](annae-rued.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Barbel Cuntz](barbel-cuntz.md) and became the father of [Augustin Stump](augustin-stump-1628.md) (baptized 1628), representing Generation 15 in the Swiss STUMP lineage and extending the family's documented presence in Sulgen back to the early 1600s.
+**Jacob Stump** (baptized 23 October 1606) was the son of [Hanssen Stump](hanssen-stump-1580.md) and [Annae Rued](annae-rued.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Barbel Cuntz](barbel-cuntz.md). The published tree places [Augustin Stumpf](augustin-stumpf.md) (**I153**) as their son. A Sulgen baptism on 22 December 1628 names a child Augustin, son of Jacob Stump and Barbel Cuntz; that child is kept on a [hypothesis page](augustin-stump-1628.md) while I153 still carries the 1639–1679 dates.
 
 ## Life
 
@@ -27,7 +27,7 @@ children:
 
 **c. 1625** — Marriage to [Barbel Cuntz](barbel-cuntz.md).
 
-**22 Dec 1628** — Birth of son [Augustin Stump](augustin-stump-1628.md) in Sulgen (Jacob age 22).
+**22 Dec 1628** — A Sulgen baptism names Augustin, son of Jacob Stump and Barbel Cuntz.
 
 **c. 1654** — Died **Sulgen** (probable death record 20 Sep 1654 per FamilySearch 68VT-BJQB).
 
@@ -41,7 +41,8 @@ children:
 - Wife: [Barbel Cuntz](barbel-cuntz.md) - established local family
 
 **Children:**
-- [Augustin Stump](augustin-stump-1628.md) (baptized 22 Dec 1628) - continued STUMP lineage for 84 years (1628-1713)
+- Published son: [Augustin Stumpf](augustin-stumpf.md)
+- Hypothesis child from the 1628 baptism: [Augustin Stump (b. 1628)](augustin-stump-1628.md)
 
 **Extended Lineage Through Son:**
 - Grandson: [Caspar Stump](caspar-stump-1662.md) (baptized 1662)

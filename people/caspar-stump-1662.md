@@ -19,11 +19,11 @@ mother: barbara-rutershauer
 
 # Caspar Stump (b. 1662)
 
-**Caspar Stump** (baptized 27 November 1662) was the son of [Augustin Stump](augustin-stump-1628.md) and [Barbel Rutershausser](barbel-rutershausser.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Dorothea Brueschwiler](dorothea-brueschwiler.md) and became the father of [Hans Conrad Stump](hans-conrad-stump-1697.md), representing Generation 12 in the Swiss STUMP lineage spanning the mid-17th to early 18th century.
+**Caspar Stump** (baptized 27 November 1662) was the son of **Augustin Stump** and **Barbel Rutershausser** in **Sulgen**, **Thurgau**, **Switzerland**. The published tree places that father as [Augustin Stumpf](augustin-stumpf.md) (**I153**). A separate Sulgen baptism in 1628 belongs to [Augustin Stump (b. 1628)](augustin-stump-1628.md); joining that child to Caspar’s father is still held. He married [Dorothea Brueschwiler](dorothea-brueschwiler.md) and became the father of [Hans Conrad Stump](hans-conrad-stump-1697.md).
 
 ## Life
 
-**27 Nov 1662** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of [Augustin Stump](augustin-stump-1628.md) and [Barbel Rutershausser](barbel-rutershausser.md).
+**27 Nov 1662** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of Augustin Stump and [Barbel Rutershausser](barbel-rutershausser.md).
 
 **c. 1685** — Marriage to [Dorothea Brueschwiler](dorothea-brueschwiler.md).
 
@@ -34,8 +34,8 @@ mother: barbara-rutershauer
 ## Family
 
 **Parents:**
-- Father: [Augustin Stump](augustin-stump-1628.md) (baptized 1628, d. 1713)
-- Mother: [Barbel Rutershausser](barbel-rutershausser.md) - established local family
+- Father: published as [Augustin Stumpf](augustin-stumpf.md); the 1662 baptism names Augustin Stump
+- Mother: [Barbel Rutershausser](barbel-rutershausser.md)
 
 **Marriage:**
 - Wife: [Dorothea Brueschwiler](dorothea-brueschwiler.md) - from established Sulgen Brueschwiler family
@@ -51,9 +51,8 @@ mother: barbara-rutershauer
 ## Evidence
 
 **Primary Sources:**
-- **Baptism record:** Caspar Stump, 27 Nov 1662, Sulgen, parents Augustin Stump & Barbel Rutershausser · [reference](../sources/corpus/caspar-stump-baptism-1662/reference.md) · FamilySearch FV8G-V29
-- **Death records:** Caspar Stump, Dec 1729, Sulgen · FamilySearch 68VT-N5V2 and FVK8-YWG
-- **Son's baptism:** Hans Conrad Stump (30 May 1697) with parents Caspar Stump & Dorothea Brueschwiler
+- **Baptism record:** Caspar Stump, 27 Nov 1662, Sulgen, parents Augustin Stump and Barbel Rutershausser · [reference](../sources/corpus/caspar-stump-baptism-1662/reference.md)
+- **Son's baptism:** Hans Conrad Stump (30 May 1697) with parents Caspar Stump and Dorothea Brueschwiler · [reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md)
 
 ## Research Notes (2026-04-11)
 

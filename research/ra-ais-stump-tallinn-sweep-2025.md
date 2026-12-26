@@ -21,7 +21,7 @@
 
 | Ref | Dates | Reading room | AIS view id (sample) | Notes |
 |-----|-------|--------------|----------------------|--------|
-| **EAA.402.2.24638** | 1865 | Tartu | `110701052392` area | Marc **Tartu University** exam file (EBC primary) |
+| **EAA.402.2.24638** | 1865 | Tartu | [200250523875](https://ais.ra.ee/en/description-unit/view?id=200250523875) | Marc **Tartu University** exam file — **not SAAGA**; **VAU copy order in draft** (Dec 2025) |
 | **EAA.858.1.6674** | 1882–1885 | Tartu | — | **Tamberg** v. **Hofrat Mare Stump** & **Olga** (*injuriarum*) |
 | **EAA.105.1.2432** | 1895 | Tartu | — | **Olga Stump** heirs / inheritance (Russian title) |
 | **EAA.105.1.4532**, **.4572**, **.9261** | 1898–1900 | Tartu | — | **Mühlberg** v. **M. Stump** (tin workshop / repair costs) — EBC Tatari property |
@@ -81,13 +81,21 @@ EBC cited **Ministry of Internal Affairs fond 131** for parishioner registers; i
 
 ---
 
+## Progress log
+
+| Date | Action |
+|------|--------|
+| 2025-12-05 | **SAAGA harvest** — [toerne-stump-genealogy-card-eaa-4918-1-1863](../sources/corpus/toerne-stump-genealogy-card-eaa-4918-1-1863/) (20 PNG frames). Runner: [projects/ra_harvest](../projects/ra_harvest/README.md). |
+| 2025-12-05 | **VAU draft** (3 lines, copy order €0.80/image, genealogical purpose): **EAA.402.2.24638**, **EAA.105.1.2432**, **EAA.2113.1.272** — awaiting **Compose** + payment in VAU ([draft](https://www.ra.ee/vau/index.php/en/order/index?scope=clientDraft)). |
+| 2026-03-30 | **FamilySearch** Dome images already in [media/docs/tallinn-stump/](../media/docs/tallinn-stump/) + corpus bundles (`1868-marriage-*`, `1880-baptism-etienne-*`, …). |
+
 ## Next actions (priority)
 
-1. **SAAGA / VAU order** — **TLA.237.2** volume covering **1868** marriage and **1880** Étienne baptism; compare to EBC transcript (images as corpus bundle).
-2. **Court packets** — **EAA.105.1.2432** (Olga estate **1895**), **EAA.858.1.6674** (Tamberg), one **Mühlberg** file — property boundaries for Tatari/Mere.
-3. **DIGAR** — **Louise Stump** obit **1910** (EBC: *Revaler Beobachter* / *Revalsche Zeitung* nr. 52) for named mourners in Moscow & **Teheran**.
-4. **EAA.402.2.24638** — Marc’s **1865** Tartu exam papers (may duplicate EBC quotation).
-5. **Harvest tooling** — when coding: mirror `irdc_harvest` with **multi-origin** fleet (`www.ra.ee` VAUSESSION + plain `httpx` for AIS GET); see prior recon in chat (2025-12-05).
+1. **VAU** — user **Compose** + pay the three draft copy orders; add phone on VAU account if prompted.
+2. **TLA.237.2** in AIS — check which marriage/birth volume is SAAGA-digitized (if any) for RA-native scans beyond FamilySearch.
+3. **Court packet** — **EAA.858.1.6674** (Tamberg v Marc & Olga) not yet ordered.
+4. **DIGAR** — **Louise Stump** obit **1910** for Moscow / **Teheran** mourners.
+5. Transcribe **Törne card** frames for any Stump lines that touch Tallinn.
 
 ---
 

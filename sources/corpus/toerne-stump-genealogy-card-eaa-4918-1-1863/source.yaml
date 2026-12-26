@@ -1,0 +1,13 @@
+id: toerne-stump-genealogy-card-eaa-4918-1-1863
+title: "Törne genealogy card — Stump, Sturm, Sturtz, Stürzver (EAA.4918.1.1863)"
+remote:
+  webpage_url: https://ais.ra.ee/en/description-unit/view?id=200000126589
+  saaga_purl: https://www.ra.ee/dgs/_purl.php?shc=EAA.4918.1.1863
+fetches:
+- kind: image
+  at: "2026-12-05T22:00:00Z"
+  source: SAAGA via VAU session (browser-fleet harvest)
+  note: 20 frames; research-copy PNGs from dgs/image.php
+files:
+  transcription: reference.md
+  images_dir: images/
