@@ -1,0 +1,31 @@
+---
+treeId: I748
+display_name: Sofanor Escobar
+sex: male
+birth_place: Linares, Maule, Chile
+children:
+  - zoraida-escobar-i351
+spouses:
+  - lorenza-munoz-i749
+---
+
+# Sofanor Escobar
+
+**Sofanor Escobar** is named as father of **[Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md)** on her **25 April 1886** baptism at **Linares, Linares, Maule** ([corpus](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md), record **6ZH2-ZBRV**).
+
+The published tree previously placed **[Felipe Escobar](felipe-escobar-1810.md)** as Soraida’s father; the Linares parish acta supersedes that hypothesis for **I351**.
+
+## Family
+
+- Wife: [Lorenza Muñoz](lorenza-munoz-i749.md).
+- Daughter: [Soraida / Zoraida Escobar](zoraida-escobar-i351.md).
+
+## Evidence
+
+- Baptism of Soraida del Carmen Escobar, 1886 — [soraida-escobar-baptism-1886-linares](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md).
+- Tree id **I748** — union **F253**.
+
+## Open questions
+
+- Sofanor’s own baptism, marriage to Lorenza Muñoz, and link to other Linares **Escobar** lines (godparent **Soledad Escobar** on Soraida’s acta).
+- Whether this branch connects to **[Felipe Escobar](felipe-escobar-1810.md)**’s Petorca/Aconcagua line at a higher generation.

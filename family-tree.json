@@ -3562,11 +3562,13 @@
       "spouseUnionIds": [
         "F164"
       ],
-      "birthDate": "1885",
-      "birthPlace": "Chile",
+      "birthDate": "1885-11-25",
+      "birthPlace": "Linares, Maule, Chile",
       "personPage": "people/zoraida-escobar-i351.md",
       "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "alsoKnownAs": [
+        "Soraida del Carmen Escobar Muñoz"
+      ]
     },
     "I352": {
       "id": "I352",
@@ -7762,7 +7764,6 @@
       "displayName": "Felipe Escobar",
       "birthUnionId": "F257",
       "spouseUnionIds": [
-        "F253",
         "F274"
       ],
       "birthDate": "1810",
@@ -7771,6 +7772,28 @@
       "personPage": "people/felipe-escobar-1810.md",
       "sex": "M",
       "deathPlace": "Aconcagua, Chile"
+    },
+    "I748": {
+      "id": "I748",
+      "displayName": "Sofanor Escobar",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F253"
+      ],
+      "birthPlace": "Linares, Maule, Chile",
+      "personPage": "people/sofanor-escobar-linares.md",
+      "sex": "M"
+    },
+    "I749": {
+      "id": "I749",
+      "displayName": "Lorenza Muñoz",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F253"
+      ],
+      "birthPlace": "Chile",
+      "personPage": "people/lorenza-munoz-i749.md",
+      "sex": "F"
     },
     "I709": {
       "id": "I709",
@@ -11147,7 +11170,8 @@
     "F253": {
       "id": "F253",
       "partnerIds": [
-        "I708"
+        "I748",
+        "I749"
       ],
       "childIds": [
         "I351"
@@ -14936,6 +14960,16 @@
         "id": "I747",
         "kind": "person",
         "label": "Rosa Rivera"
+      },
+      {
+        "id": "I748",
+        "kind": "person",
+        "label": "Sofanor Escobar"
+      },
+      {
+        "id": "I749",
+        "kind": "person",
+        "label": "Lorenza Muñoz"
       },
       {
         "id": "F1",
@@ -21099,7 +21133,12 @@
         "kind": "descent"
       },
       {
-        "from": "I708",
+        "from": "I748",
+        "to": "F253",
+        "kind": "spouse"
+      },
+      {
+        "from": "I749",
         "to": "F253",
         "kind": "spouse"
       },

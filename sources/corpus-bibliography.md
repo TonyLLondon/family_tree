@@ -630,6 +630,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [schuemperli-ancestry-extension-2026](corpus/schuemperli-ancestry-extension-2026/) — `schuemperli-ancestry-extension-2026`
 - [sebastien-montagnon-family-records](corpus/sebastien-montagnon-family-records/) — `sebastien-montagnon-family-records`
 - [Shermazanean 1890 — Nivter azgayin patmutean hamar (EAP180/1/3/225)](corpus/shermazanean-1890-nivter/) — `shermazanean-1890-nivter`
+- [Soraida del Carmen Escobar — Linares baptism 1886](corpus/soraida-escobar-baptism-1886-linares/) — `soraida-escobar-baptism-1886-linares`
 - [Register of Marriages — St David's Church, Islington, 1912 (pages 6–7, entry 13)](corpus/st-davids-islington-marriage-1912/) — `st-davids-islington-marriage-1912`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)](corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/) — `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 2 (New Julfa, 1881)](corpus/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2/) — `ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2`

@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 343
+**Total distinct people on this walk:** 338
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -67,7 +67,7 @@
 | `I13` | Mary O'SHEA | `people/mary-oshea.md` | yes |
 | `I104` | Rosina A MARTIN | `people/rosina-a-martin-i104.md` | yes |
 | `I17` | Samuel LEWIS | `people/samuel-lewis.md` | yes |
-| `I351` | Zoraida ESCOBAR 🔗⚠ | `people/zoraida-escobar-i351.md` | yes |
+| `I351` | Zoraida ESCOBAR | `people/zoraida-escobar-i351.md` | yes |
 
 ## Generation 5
 
@@ -85,12 +85,12 @@
 | `I173` | David LEWIS | `people/david-john-lewis-1857.md` | yes |
 | `I578` | Dorothea KNECHT | `people/dorothea-knecht.md` | yes |
 | `I78` | Fanny BURGESS | `people/fanny-burgess.md` | yes |
-| `I708` | Felipe Escobar | `people/felipe-escobar-1810.md` | yes |
 | `I105` | George COOLBEAR | `people/george-gridley-coolbear-i105.md` | yes |
 | `I693` | Juan González Cardenas | `people/juan-gonzalez-cardenas-1838.md` | yes |
 | `I736` | Juan de Dios CERPA | `people/juan-de-dios-cerpa-chanco.md` | yes |
 | `I77` | Julien BOTTIN | `people/julien-bottin.md` | yes |
 | `I136` | Katie ROCHE | `people/catherine-mary-roche.md` | yes |
+| `I749` | Lorenza Muñoz | `people/lorenza-munoz-i749.md` | yes |
 | `I725` | Maria Ynes Parra | `people/maria-ynes-parra.md` | yes |
 | `I140` | Markus STUMP | `people/marc-francois-stump.md` | yes |
 | `I176` | Mary MORGAN | `people/mary-morgan.md` | yes |
@@ -101,6 +101,7 @@
 | `I20` | Pietro ADDOBBATI | `people/pietro-pio-addobbati.md` | yes |
 | `I737` | Rosa Mercedes CANCINO | `people/rosa-mercedes-cancino-chanco.md` | yes |
 | `I732` | Rosario Gonzalez | `people/rosario-gonzalez-valentin-wife.md` | yes |
+| `I748` | Sofanor Escobar | `people/sofanor-escobar-linares.md` | yes |
 | `I700` | Valentin Perez | `people/valentin-perez-1827.md` | yes |
 | `I289` | William EVANS | `people/william-evans-i289.md` | yes |
 | `I135` | William WHITE | `people/william-obyrne-white.md` | yes |
@@ -153,12 +154,10 @@
 | `I23` | Pietro ADDOBBATI | `people/pietro-paolo-addobbati.md` | yes |
 | `I428` | Rachel STEPHEN | `people/rachel-james.md` | yes |
 | `I652` | Richard WEBB | `people/richard-webb-i652.md` | yes |
-| `I709` | Rosario Urrutia | `people/rosario-urrutia-i709.md` | yes |
 | `I650` | Samuel MARTIN | `people/samuel-martin-i650.md` | yes |
 | `I297` | Sarah Ann QUAIFE | `people/sarah-ann-quaife-i297.md` | yes |
 | `I22` | Simeone BOARA | `people/simeone-vincenzo-boara.md` | yes |
 | `I185` | Susannah SOUTH | `people/susannah-south-i185.md` | yes |
-| `I710` | Teodoro Escobar 🔗⚠ | `people/teodoro-escobar-1786.md` | yes |
 | `I177` | Thomas CUSHEN | `people/thomas-cushen.md` | yes |
 | `I422` | Thomas GRIFFITHS | `people/thomas-griffiths.md` | yes |
 | `I27` | Vittoria CAROBBI | `people/vittoria-elisa-carobbi.md` | yes |
@@ -211,11 +210,9 @@
 | `I330` | Mary ESMONDE | `people/mary-esmonde.md` | yes |
 | `I614` | Mary STEPHEN | `people/mary-stephen-i614.md` | yes |
 | `I329` | Mathew WHITE | `people/mathew-white.md` | yes |
-| `I746` | Pablo Thimoteo Escobar | `people/pablo-thimoteo-escobar-1746.md` | yes |
 | `I703` | Pascuala Villanueva | `people/pascuala-villanueva.md` | yes |
 | `I697` | Pedro González | `people/pedro-gonzalez-1782.md` | yes |
 | `I696` | Prudencia Arancibia | `people/prudencia-arancibia-i696.md` | yes |
-| `I711` | Rosa Segura | `people/rosa-segura-i711.md` | yes |
 | `I599` | Sarah Ann HOLLES | `people/sarah-ann-holles-i599.md` | yes |
 | `I592` | Sarah POPE | `people/sarah-pope-i592.md` | yes |
 | `I658` | Sarah WATKINS | `people/sarah-morgan.md` | yes |
@@ -236,7 +233,6 @@
 |------|------|----------------------|----------|
 | `I147` | Anna Margaretha JUNG | `people/anna-margaretha-jung.md` | yes |
 | `I307` | Anna SCHITTMAR | `people/anna-christina-schittmar.md` | yes |
-| `I713` | Antonia Oruna | `people/antonia-oruna-i713.md` | yes |
 | `I117` | Antonia POLETTIT | `people/antonia-polettit.md` | yes |
 | `I114` | Antonio GRABAR | `people/antonio-grabar.md` | yes |
 | `I743` | Brigitte STOUDO | `people/brigitte-stoudo-nice.md` | yes |
@@ -276,7 +272,6 @@
 | `I183` | Margaretha FREYENMUTH | `people/margaretha-freyenmuth.md` | yes |
 | `I126` | Maria ROBUSTELLA | `people/maria-teresa-robustella.md` | yes |
 | `I659` | Morgan MORGANS 🔗⚠ | `people/morgan-morgans-llywel.md` | yes |
-| `I712` | Pablo Escobar (patriarch) | `people/pablo-escobar-1746.md` | yes |
 | `I123` | Perina SANDRI | `people/perina-sandri.md` | yes |
 | `I122` | Pietro COLTELLI | `people/pietro-paolo-coltelli.md` | yes |
 | `I87` | Sarah AIREY | `people/sarah-airey.md` | yes |
@@ -444,7 +439,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **335** / **343**
+- Person files that exist today: **330** / **338**
 - Missing articles: **8**
 
 ---
