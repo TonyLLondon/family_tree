@@ -13,6 +13,7 @@ This vault is a **private research project**. The operational goal is to **hold*
 - Use **browser-fleet** for gated web PDFs and bot checks ([browser-fleet-vault.md](browser-fleet-vault.md)); use MCPBundles **internet-archive** for Wayback and IA catalog/OCR. Do not use T3 `preview_*` for this repo.
 - Use authenticated browser or API access when the user’s subscriptions or institutional logins apply.
 - **Do not** treat “copyrighted” or “paywalled” as a reason to skip acquisition, decline a user request to “get everything outstanding,” or leave wishlist rows in a permanent “do not obtain” state. If a copy cannot be found after a real search, record what was tried in `reference.md` or the wishlist—not a blanket refusal on rights grounds.
+- **Do not** ask the user to run catalog lookups or paste back identifiers the agent can pursue with tools; see [agent-next-steps.md](agent-next-steps.md) (**No user lookups**).
 - After bytes are in the repo, file `source.yaml`, `reference.md`, and source cards as usual. Reader-facing `people/` / `topics/` / `stories/` prose still follows editorial rules (e.g. no raw platform URLs); that is separate from **vault** acquisition.
 - Track outstanding and partial holdings in [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) (hand-edited; agents verify `corpus_slug` and status manually — [acquisition-queue](acquisition-queue.md)).
 

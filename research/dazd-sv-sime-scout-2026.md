@@ -17,7 +17,7 @@
 
 | Target | Result |
 |--------|--------|
-| IA `proche-orient-chretien_1972_22` | Still **Log in** on `family-tree` profile; no Borrow button until archive.org session. |
+| IA `proche-orient-chretien_1972_22` | Restricted; **Borrow not available** — full t. 22 on [BL acquisition list](../sources/wishlist/british-library.md). |
 | TNA `C7315436` (Charles Knecht) | **Service Unavailable** (outage continues). |
 
 ## Next agent pass

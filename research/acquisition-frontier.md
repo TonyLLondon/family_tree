@@ -6,7 +6,7 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 
 **Remote** = practical agent path without Kew visit, FSC film, or retail: **IA** (Internet Archive borrow/download), **TNA** (Discovery viewer / catalogue download when API up), **FS** (`fs_search` / home browse), **portal** (DAZD, Arolsen, archivommdh, etc.).
 
-**Browser:** vault acquisition uses **browser-fleet** (`mcpbundles local call browser-fleet …`), not harness `preview_*` — [policies/browser-fleet-vault.md](../policies/browser-fleet-vault.md). IA restricted PDFs: log in once on the **`family-tree`** profile, **Borrow**, save to `manual/` then ingest.
+**Browser:** vault acquisition uses **browser-fleet** (`mcpbundles local call browser-fleet …`), not harness `preview_*` — [policies/browser-fleet-vault.md](../policies/browser-fleet-vault.md). Some IA items are restricted with **no Borrow** — use BL playbook ([british-library.md](../sources/wishlist/british-library.md)).
 
 | `id` | Title | Playbook | Remote |
 |------|--------|----------|--------|
@@ -33,7 +33,7 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 | Status | `id` | Remote | Note |
 |--------|------|--------|------|
 | `partial` | `boara-dazd-sv-sime-parish-registers` | **Portal** DAZD | Marriage **1849** in [corpus](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/); baptisms/deaths still on [INV.1528 MKR / 2061 MKM](dazd-sv-sime-scout-2026.md) |
-| `partial` | `proche-orient-chretien-1972-vol22-full` | **IA borrow** (browser-fleet) | `proche-orient-chretien_1972_22` — curl **401**; fleet **2026-12-26** shows **Log in**, no Borrow until IA session on `family-tree` profile |
+| `partial` | `proche-orient-chretien-1972-vol22-full` | **Portal** / ILL | IA borrow N/A; BL **6850.605500** has no 1972 on shelf — [bl-proche-orient-catalog-2026.md](bl-proche-orient-catalog-2026.md); Dialnet / NYPL \*ZAN-1540 |
 | `partial` | `armen-saginian-2022-full-pdf` | **IA** grep | Chapter facsimiles held |
 | `partial` | `wright-1977-burials-british-persia-complete` | **IA** / Hathi | Excerpt held |
 | `partial` | `mustawfi-sharh-zendegani-persian-full` | **IA** / DLI | DLI slice held |

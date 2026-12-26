@@ -7,6 +7,25 @@ status: approved
 
 Every AI reply in this repository ends with **Proposed next steps**. Those items are **agent work**, not a checklist for the user.
 
+## No user lookups (entire reply)
+
+Agents **do not** delegate research chores to the user in the main body, in **Proposed next steps**, or in sign-offs.
+
+**Banned** (and close variants):
+
+- “Look up … in Explore / WorldCat / … and paste the shelfmark / URL.”
+- “When you have X, send it / tell me.”
+- “You can search …” as a substitute for the agent running the search.
+- “Confirm on your end …” for facts the agent can fetch with vault tooling (curl, `fs_search.py`, browser-fleet, IA metadata, public catalog APIs).
+
+**Required instead:**
+
+- Run the lookup in-thread (or schedule the next **agent** pass): write results into `reference.md`, playbooks, `research/`, or queue `notes`.
+- If a catalogue blocks bots (**403**, login wall), say what failed, what was tried, and put the **next agent attempt** in **Proposed next steps** (e.g. browser-fleet on Explore)—not homework for the user.
+- Physical reading-room visits stay in wishlists and `blocked` rows; agents document **what** to request on shelf, not “go find the call number yourself.”
+
+See also [source-acquisition.md](source-acquisition.md) (agents pursue sources; record attempts in the vault).
+
 ## What to list
 
 Each step must be something the **agent** can do in a follow-on turn without requiring the user to travel, spend money, sign in on the user's behalf outside configured tools, or contact a third party.

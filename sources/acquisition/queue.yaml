@@ -27,7 +27,8 @@ items:
     status: partial
     priority: P2
     corpus_slug: proche-orient-chretien-1972-daoud-khan-saginian-seguinoff
-    legacy_ref: sources/wishlist/saginian.md
+    legacy_ref: sources/wishlist/british-library.md
+    notes: Excerpts ingested; IA borrow N/A. BL 6850.605500 lacks t.22 on shelf (2026-12-26 catalogue) — research/bl-proche-orient-catalog-2026.md; try Dialnet/publisher/NYPL microfilm. saginian.md.
     signals:
       requires_pdf: true
 

@@ -82,6 +82,16 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 ---
 
+### *Proche-Orient chrétien* t. 22 (1972) — **partial** (full volume → **BL**)
+
+**Held:** footnote **(125)** + Sarparast passage — [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/reference.md) · IA item https://archive.org/details/proche-orient-chretien_1972_22 (**Borrow not available**).
+
+**Full volume:** no open PDF — [research/proche-orient-remote-access-2026.md](../../research/proche-orient-remote-access-2026.md). BL **6850.605500** lacks 1972 on shelf ([BL memo](../../research/bl-proche-orient-catalog-2026.md)). Best catalogue hit for **1972:** NYPL microfilm **\*ZAN-1540** (t. 1–35, 1951–1985).
+
+**Queue:** `proche-orient-chretien-1972-vol22-full` → `partial`; `legacy_ref` → `british-library.md`.
+
+---
+
 ### TNA FO 749/34 — Cormick × Tamar marriage (1850) — **P1**
 
 **Reference:** Tabriz consulate **Register of Marriages f. 1** — **William Cormick × Tamar**, **1850** (named in Uffindell vol. 2 bibliog). Primary civil record for Tamar's patronymic and marriage date; complements the family chart **DAOUDIAN** and Rev. William Stocking's role.
