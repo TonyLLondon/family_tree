@@ -41,6 +41,7 @@ Token refresh (preferred):
 Manual / already signed in:
     browser-fleet profile `familysearch` → `python scripts/fs_search.py token-fleet --write --check`
     Or DevTools Authorization Bearer on familysearch.org (paste into FS_BEARER_TOKEN).
+    For a live fleet cookie without editing this file: export FS_SESSION_BEARER=…
 """
 from __future__ import annotations
 
