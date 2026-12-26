@@ -659,7 +659,7 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Slot | Person | Issue | Resolution |
 |------|--------|-------|------------|
-| 28–31 | Francisco Cerpa, Ana González, Francisco Pérez, Zoraida Escobar | Parent links on the JSON walk are unconfirmed | Chilean civil registers / baptism actas |
+| 28–30 | Francisco Cerpa, Ana González, Francisco Pérez | Parent links on the JSON walk are unconfirmed | Chanco 1909 acta; Parral civil; González birth libro 3 |
 | 58 | Juan González Cardenas (I693) | Death names father Pablo; Illapel 1878 burial may be a different Pablo | Record joining Rinconada and Illapel |
 | 124 | Teodoro Escobar (I710) | 1786 Petorca baptism vs Teodoro named on Felipe’s 1895 death; 1786 father named only Pablo Escobar | Parish image / later record |
 | 268 | Morgan Morgans (I659) | Linked to William via 1795 baptism at Llywel; 1776 baptism is plausible match but patronymic names are common | Corroboration from Llywel burial register or land records |
