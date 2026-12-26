@@ -1,5 +1,6 @@
 version: 1
-# Hand-maintained acquisition targets. Held sources: sources/corpus/ and sources/master-source-list.md.
+# Outstanding acquisition targets only (open · partial · blocked).
+# Rows removed once ingested or deliberately dropped; inventory: sources/corpus/ + sources/master-source-list.md.
 items:
   # —— Saginian / Persia ——
   - id: tna-fo-749-34-cormick-tamar-marriage-1850
@@ -30,20 +31,6 @@ items:
     signals:
       requires_pdf: true
 
-  - id: missionary-herald-1849-vol45-pp26-29
-    title: Missionary Herald vol. 45 (1849) pp. 26–29
-    status: closed
-    closed_reason: IA issue 1849-01 ingested; David Khan letter on printed pp. 26–31 — corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/
-    priority: P2
-    legacy_ref: sources/wishlist/saginian.md
-    corpus_slug: missionary-herald-1849-vol45-nestorian-patriarch-hostility
-
-  - id: maeda-2019-enikolopians-full-chapter
-    title: Maeda 2019 — full Brill chapter PDF
-    status: partial
-    corpus_slug: maeda-2019-enikolopians-saginian-flight
-    legacy_ref: sources/wishlist/saginian.md
-
   - id: armen-saginian-2022-full-pdf
     title: Armen Saginian (2022 memoir) — full PDF/epub
     status: partial
@@ -57,12 +44,6 @@ items:
     status: open
     priority: P2
     legacy_ref: sources/wishlist/enikolopian-1811-conversion-rumour-russian-records.md
-
-  - id: tna-fo-daoud-khan-nestorian-1845
-    title: TNA FO — Daoud Khan Nestorian appointment (1845)
-    status: closed
-    closed_reason: Narrative closure from Anderson, Uffindell, mission cluster; no FO bundle pursued.
-    legacy_ref: sources/wishlist/saginian.md
 
   # —— Burgess / TNA & BL ——
   - id: burgess-tabriz-consulate-vital-registers
@@ -82,13 +63,6 @@ items:
     status: open
     priority: P3
     legacy_ref: sources/wishlist/burgess-tna-persia.md
-
-  - id: prob-11-1865-205-john-cormick-will
-    title: PROB 11/1865/205 — Will of Dr John Cormick (1836)
-    status: closed
-    closed_reason: Held — corpus/cormick-john-will-1836/ + media/docs/cormick-john-will-1836-prob-11-1865-205.pdf
-    legacy_ref: sources/wishlist/burgess-tna-persia.md
-    corpus_slug: cormick-john-will-1836
 
   - id: fo-881-confidential-print-persia
     title: TNA FO 881 — Confidential Print, Persia
@@ -118,26 +92,10 @@ items:
     signals:
       requires_pdf: true
 
-  - id: burgess-adamiyat-amir-kabir-scan
-    title: Adamiyat — Amīr Kabīr va Īrān (full scan / Marker pass)
-    status: partial
-    legacy_ref: sources/wishlist/burgess-farsi-persia-pdfs.md
-
-  - id: burgess-sadre-hashemi-jarayed-vols
-    title: Ṣadr Hāshimī — Jarāyed o majallāt (vols 1–4) — Marker / corpus
-    status: partial
-    legacy_ref: sources/wishlist/burgess-farsi-persia-pdfs.md
-
   - id: burgess-farsi-press-history-monographs
     title: Farsi Qajar press-history monographs (Rezvani, Modares thesis, etc.)
     status: open
     legacy_ref: sources/wishlist/burgess-farsi-persia-pdfs.md
-
-  - id: tehran-gazette-nlir1373-pdfs
-    title: NLIR 1373 Vaqaye four-volume PDFs
-    status: closed
-    closed_reason: Held under media/docs/internet-archive/tehran-gazette/; acquisition closed 2026-10-08.
-    legacy_ref: sources/wishlist/tehran-gazette-nlir1373.md
 
   - id: tehran-gazette-marker-fleet-vol2
     title: Tehran Gazette — Marker fleet on vol. 2 (Edward / issue 131+)
@@ -516,18 +474,6 @@ items:
   - id: helia-evans-marriage-1982-gro
     title: Evans × Cerpa Pérez marriage 1982 — GRO certificate
     status: open
-    legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md
-
-  - id: chanco-srcei-certificate-orders
-    title: Chile SRCEI — certificate orders from UK
-    status: closed
-    closed_reason: SRCEI certificate orders out of vault scope; agent acquisition via FS index/browse and open row chanco-francisco-cerpa-marriage-acta-1909.
-    legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md
-
-  - id: helia-camarines-de-mujeres-2019
-    title: Camarines de Mujeres (2019) — Helia name search
-    status: closed
-    closed_reason: IA full text grep found no Cerpa hit (Jun 2026).
     legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md
 
   # —— Switzerland ——

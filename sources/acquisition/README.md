@@ -1,6 +1,6 @@
 # Acquisition queue
 
-Hand-maintained list of **outstanding** sources to obtain, finish, block, or close. **Do not list held corpus here** — see [`../master-source-list.md`](../master-source-list.md) and `sources/corpus/`.
+Hand-maintained list of **outstanding** sources (`open`, `partial`, `blocked` only). Remove rows when ingested or dropped; do not archive `closed` rows in this file. **Do not list held corpus here** — see [`../master-source-list.md`](../master-source-list.md) and `sources/corpus/`.
 
 Narrative playbooks stay in [`../wishlist/`](../wishlist/). Add a row when you commit to tracking a named source; link with `legacy_ref`.
 
@@ -20,25 +20,18 @@ Narrative playbooks stay in [`../wishlist/`](../wishlist/). Add a row when you c
 | `signals.media_globs` | Repo-relative globs (e.g. Tehran gazette PDFs in `media/`). |
 | `blocked_reason` / `closed_reason` | Why not pursuing. Name **agent** paths (IA, catalog, `fs_search` index) vs **playbook** paths (`sources/wishlist/british-library.md`, `familysearch-centre.md`); do not phrase as user errands — [agent-next-steps](../../policies/agent-next-steps.md). |
 
-Optional after a check: `computed_status`, `last_checked`, `check_notes` (informational only).
+## Upkeep
 
-## Commands
+1. Edit `queue.yaml` directly (do not auto-generate from wishlist headings).
+2. After ingest, set `corpus_slug` and `status: partial` or `closed`, or delete the row when the target is fully satisfied.
+3. Agents verify `corpus_slug` / PDF / globs by **reading the repo** — see policy **Agent verification**.
+
+## Quick views (ad hoc)
 
 ```bash
-# Summary: manual counts + optional drift vs corpus_slug
-.venv/bin/python scripts/acquisition_queue_check.py
+# Count by status (illustrative)
+rg '^    status:' sources/acquisition/queue.yaml | sort | uniq -c
 
-# Open / partial / blocked rows, priorities first
-.venv/bin/python scripts/acquisition_queue_check.py --actionable
-
-# Refresh computed_* fields on each row
-.venv/bin/python scripts/acquisition_queue_check.py --apply
+# Open P1 rows
+rg -B5 'priority: P1' sources/acquisition/queue.yaml | rg -A2 'id:'
 ```
-
-The checker does **not** search the vault by keywords. It only tests `corpus_slug` (and `requires_pdf` / `media_globs`).
-
-## Adding rows
-
-1. Edit `queue.yaml` (do not auto-generate from wishlist headings).
-2. After ingest, set `corpus_slug` and `status: held` or `partial`.
-3. Run `acquisition_queue_check.py` if you want a corpus sanity check.

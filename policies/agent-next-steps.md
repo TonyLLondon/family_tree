@@ -15,7 +15,7 @@ Good examples:
 
 - Update `sources/acquisition/queue.yaml`, wishlist hubs, or corpus `reference.md`.
 - Search the vault, Internet Archive metadata, FamilySearch **indexed** text via `fs_search.py`, or public catalogues via curl/browser when policy allows.
-- Ingest, transcribe, integrate evidence into `people/` / `topics/`, run validators or `acquisition_queue_check.py`.
+- Ingest, transcribe, integrate evidence into `people/` / `topics/`, run validators, and manually reconcile `sources/acquisition/queue.yaml` against corpus when acquisition work changes.
 - Draft or revise policies, playbooks, and research memos in-repo.
 - Propose a policy change (per [self-improving.md](self-improving.md)).
 

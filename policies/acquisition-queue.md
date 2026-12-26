@@ -12,7 +12,7 @@ Named sources to **obtain**, **finish**, or **close** are tracked in **`sources/
 | Path | Role |
 |------|------|
 | [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) | **Canonical queue** — one hand-edited row per trackable source. |
-| [`sources/acquisition/README.md`](../sources/acquisition/README.md) | Field reference and checker usage. |
+| [`sources/acquisition/README.md`](../sources/acquisition/README.md) | Field reference and manual upkeep. |
 | [`sources/wishlist/`](../sources/wishlist/) | Research memos, URLs, archive notes. |
 | [`sources/corpus/<slug>/`](../sources/corpus/README.md) | Held evidence after ingest. |
 | [`sources/master-source-list.md`](../sources/master-source-list.md) | Human map of what is in the vault. |
@@ -30,10 +30,20 @@ Named sources to **obtain**, **finish**, or **close** are tracked in **`sources/
 ## Workflow
 
 1. Add or update a row in `queue.yaml` when you commit to tracking a source.
-2. Optionally run **`scripts/acquisition_queue_check.py`** — it only verifies `corpus_slug` / PDF / `media_globs`, not keyword guesses.
-3. On ingest: file corpus, set `corpus_slug`, set `held` or `partial`.
-4. Keep wishlist prose; use `legacy_ref` to link. Do not delete wishlist files until the row is `held`, `blocked`, or `closed` and notes are folded into corpus or master-source-list.
-5. In `blocked_reason` / `closed_reason`, separate **agent** attempts from human visit playbooks; see [agent-next-steps.md](agent-next-steps.md).
+2. On ingest: file corpus, set `corpus_slug`, keep `partial` while the named target is incomplete, then **remove the row** when satisfied (inventory lives in corpus + master-source-list). Use `blocked` while a remote agent path still exists; use `closed` only briefly before removing, or record the decision in the wishlist playbook instead.
+3. The queue file lists **outstanding** work only — do not keep finished or abandoned rows for history. Keep wishlist prose; use `legacy_ref` to link.
+4. In `blocked_reason` / `closed_reason`, separate **agent** attempts from human visit playbooks; see [agent-next-steps.md](agent-next-steps.md).
+
+## Agent verification (no queue script)
+
+There is **no** automated queue checker. When work touches the queue or an acquisition target, the agent **manually** confirms:
+
+- `corpus_slug` points at `sources/corpus/<slug>/` with `source.yaml` (and opens `reference.md` / extracts when judging completeness).
+- `signals.requires_pdf` rows: canonical PDF exists at `files.media_reference` or `original.pdf`.
+- `signals.media_globs`: paths exist under the repo root.
+- `status` matches intent (`partial` vs `closed` after ingest, `blocked` with a honest `blocked_reason`).
+
+For a session overview, read `queue.yaml` and filter by `status` / `priority` in the editor or with ad-hoc `rg` — do not add a replacement batch script without approval.
 
 ## Relation to source acquisition
 
