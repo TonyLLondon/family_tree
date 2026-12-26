@@ -42,7 +42,9 @@ Index spelling on p. 520: **Cerpa Gonsales** (clerical **z** for **González**) 
 
 **Misleading slice (corrected):** film pp. **160–172** are **D**, **E**, **F** sections — not G nacimientos.
 
-**Still open:** G births **1885–1890** (may sit in **libro 2/3** notes on pp. **173**, **192**); parish/civil outside Chanco; bride indexed only on **G matrimonios** line ([entry 59](../chanco-index-cerpa-gonzalez-marriages-1900-1909/reference.md)).
+**Libro 3 redirects (film pass 26 Dec 2026):** G nacimientos index ends **Al libro No 3** on film p. **192** (1891 section); F band on p. **173** also ends **Al libro No 3**. Births **1885–1890** for **González Torres, Ana Delia** may only appear in **register libro 3** (not on this index reel); see film [page-0192.jpg](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0192.jpg).
+
+**Still open:** parish/civil outside Chanco; bride indexed only on **G matrimonios** line ([entry 59](../chanco-index-cerpa-gonzalez-marriages-1900-1909/reference.md)); **1909 matrimonio acta** for both parents’ names.
 
 ## Correction — 1900 birth index line 182
 

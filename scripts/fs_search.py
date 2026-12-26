@@ -103,7 +103,7 @@ def _rate_limit() -> None:
 
 
 def _token() -> str:
-    return FS_BEARER_TOKEN.strip()
+    return (os.environ.get("FS_SESSION_BEARER") or FS_BEARER_TOKEN).strip()
 
 
 def _handle_http_error(exc: HTTPError) -> None:
