@@ -31,6 +31,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `source-acquisition` | [policies/source-acquisition.md](policies/source-acquisition.md) | Private research vault: pursue and ingest sources; do not skip work on copyright/paywall labels alone. |
 | `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
 | `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
+| `acquisition-queue` | [policies/acquisition-queue.md](policies/acquisition-queue.md) | Track sources in `sources/acquisition/queue.yaml`; reconcile with `acquisition_queue_check.py`. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
@@ -60,7 +61,7 @@ Scripts (below) handle **sync, ingest, and validation**. They do not replace ope
 
 ## Sources: corpus bundles
 
-Path: `sources/corpus/<slug>/` — inventory: [sources/corpus/README.md](sources/corpus/README.md). **Held map:** [sources/master-source-list.md](sources/master-source-list.md). **Acquisitions to pursue:** [sources/wishlist/README.md](sources/wishlist/README.md).
+Path: `sources/corpus/<slug>/` — inventory: [sources/corpus/README.md](sources/corpus/README.md). **Held map:** [sources/master-source-list.md](sources/master-source-list.md). **Acquisition queue:** [sources/acquisition/queue.yaml](sources/acquisition/queue.yaml) (hand-maintained; `scripts/acquisition_queue_check.py` verifies `corpus_slug` only). **Playbooks:** [sources/wishlist/README.md](sources/wishlist/README.md).
 
 | File | Meaning |
 |------|---------|
@@ -100,6 +101,7 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `batch_pdf_extract.py` — run `ingest_source.py pdf` for each row in `sources/corpus/pdf-ingest-manifest.yaml` (use `.venv/bin/python scripts/batch_pdf_extract.py`).
 - `ingest_all_media_pdfs.py` — ingest `media/**/*.pdf` not yet in corpus; **default easy tier** skips charts, NYPL scan folders `…/1/`–`9/`, and PDFs **>12 MiB**; `--all` for full sweep (`--dry-run`, `--limit N`).
 - `source_coverage_report.py` — corpus bundles vs `sources/**/*.md` link coverage (excludes `sources/wishlist/`).
+- `acquisition_queue_check.py` — verify queue `corpus_slug` / `requires_pdf` / `media_globs` against the vault (`--apply`, `--actionable`, `--json`).
 - `generate_corpus_bibliography.py` — regenerate `sources/corpus-bibliography.md` (one inbound link per `corpus/<slug>/`).
 - `corpus_extract_health.py` — optional inventory of thin machine extracts (still **read** `transcription*` / `translation*` / `reference.md` / PDFs in the bundle).
 - `marker_reextract.py` — re-extract broken `extracted.pdf.md` files using **marker-pdf** (Surya OCR). Handles image-only scans, RTL scripts (Farsi/Arabic), multi-column layouts, and Google Books doubled-text artifacts that `pymupdf4llm` cannot. Single: `--slug <slug>`; batch: `--manifest sources/corpus/reextract-manifest.yaml`. Use `--force-ocr` for image-only PDFs, `--backup` to keep old `.bak`. Manifest (`reextract-manifest.yaml`) lists all broken files with strategy/priority.

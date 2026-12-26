@@ -1,4 +1,5 @@
 # Wishlist — Helia Cerpa Pérez & Chilean exile sources
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md`.
 
 Outstanding sources for [Helia Cerpa-Pérez](../../people/helia-cerpa-perez.md) (`I19`). Current evidence establishes three documentary milestones: detention at the Estadio Nacional (1973), formal ban from re-entering Chile (1985), and decades of Camden housing advocacy (2010–2023). The gaps are in between.
 

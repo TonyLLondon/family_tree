@@ -1,4 +1,5 @@
 # Étienne Stump — held sources & wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/stump.md`.
 
 Person: [Étienne Stump](../../people/etienne-stump.md). Annotated English walkthrough of the Beytoote article: [translation.en.md](../../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md).
 

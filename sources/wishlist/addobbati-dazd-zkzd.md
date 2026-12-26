@@ -1,4 +1,5 @@
 # Wishlist — Addobbati (Zara / Nin): primary parchments & portals
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/addobbati-dazd-zkzd.md`.
 
 Full **Latin text** of the **1745** Bergamo nobility instrument and the **1786** Bishop Stratik parchment is **not** in corpus—only summaries and citations in secondary work and the DAZd analytical inventory.
 

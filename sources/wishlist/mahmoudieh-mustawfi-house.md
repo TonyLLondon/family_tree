@@ -1,4 +1,5 @@
 # Mahmoudieh house / Mustawfi / Qajar Tehran — wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/mahmoudieh-mustawfi-house.md`.
 
 **Provenance:** The vault’s narrative summary comes from a **2008 email from Shireen Mahdavi to John Henderson** (saved as HTML/XML under `media/albums/etienne-house/`). **Primary citation:** [corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/](../corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — Mustowfi vol. 1, p. 51.
 

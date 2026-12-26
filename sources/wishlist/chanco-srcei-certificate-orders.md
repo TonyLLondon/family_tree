@@ -1,8 +1,9 @@
 # Wishlist — Chanco civil actas (SRCEI / Registro Civil)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md`.
 
 **Status: not pursued.** Household cannot practically order **copias de inscripción** from Chile (Registro Civil / Archivo Histórico RC) from the UK. Keep this file as **what would settle open tree questions** if a relative in Chile, a paid agent, or a future trip made it possible.
 
-**Working path without orders:** local **index film** (repo) + **FamilySearch browse** where register volumes *are* digitized + parish/FSC where restricted. See [chile-maule-civil-records-without-familysearch](../../research/chile-maule-civil-records-without-familysearch.md) §5.
+**Working path without orders:** local **index film** (repo) + **FamilySearch browse** where register volumes *are* digitized. See [chile-maule-civil-records-without-familysearch](../../research/chile-maule-civil-records-without-familysearch.md) §5.
 
 ---
 
@@ -71,6 +72,14 @@ Groom **Francisco (I348)** birth: **no index line yet** — [index pass log](../
 Ana Delia **González Torres** birth: not on G index pages **173–179**; continue **~160–172**.
 
 ---
+
+## Plantilla correo (español) — matrimonio 59/1909
+
+> Solicito copia de inscripción de **matrimonio** para investigación genealógica (árbol familiar).  
+> **Circunscripción:** Chanco, departamento Cauquenes, región del Maule.  
+> **Año:** 1909 · **Número de inscripción:** 59 · **Libro:** 1.  
+> **Contrayentes:** Francisco Cerpa y Ana Delia González (índice: González Torres, Ana Delia).  
+> Agradezco indicación de costo y forma de pago desde el extranjero si aplica.
 
 ## Contacts (reference only)
 

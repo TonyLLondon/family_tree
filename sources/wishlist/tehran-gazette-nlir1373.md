@@ -1,4 +1,5 @@
 # Wishlist — NLIR 1373 *Vaqāyeʿ-e Ettefāqiye*
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/tehran-gazette-nlir1373.md`.
 
 **Held:** four PDFs (**3,243** pp) — [INVENTORY.md](../../media/docs/internet-archive/tehran-gazette/INVENTORY.md). **IA / Asmane acquisition closed** 2026-10-08 — [research/tehran-gazette-ia-acquisition.md](../../research/tehran-gazette-ia-acquisition.md).
 

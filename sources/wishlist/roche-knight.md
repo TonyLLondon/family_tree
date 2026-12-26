@@ -1,4 +1,5 @@
 # Wishlist — Catherine Mary Roche parentage (William Roche × Eliza Knight)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/roche-knight.md`.
 
 Person: [Catherine Mary Roche](../../people/catherine-mary-roche.md). Father: [William Roche](../../people/william-roche.md). Mother: [Eliza Knight](../../people/eliza-knight.md).
 

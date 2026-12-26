@@ -1,4 +1,5 @@
 # David John Lewis — Libya / Tripolitania sources wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/david-john-lewis-libya.md`.
 
 Person: [David John Lewis](../../people/david-john-lewis.md) · Topic: [British Administration of Tripolitania and the Rise of King Idris](../../topics/libya-tripolitania-british-administration.md)
 

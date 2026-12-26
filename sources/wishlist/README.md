@@ -1,5 +1,7 @@
 # Source wishlists
 
+**Queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — hand-maintained targets ([policy](../../policies/acquisition-queue.md)). This folder holds **playbooks** (URLs, archive notes); add matching rows in the queue when you track a source.
+
 Sources **not yet** in corpus (or only partly used): URLs to open, books to buy, archives to contact. **Held inventory:** [../master-source-list.md](../master-source-list.md).
 
 | Topic | File |
@@ -10,6 +12,8 @@ Sources **not yet** in corpus (or only partly used): URLs to open, books to buy,
 
 | White / India lines — AMD service record, Madras HC tenure, Cecilia Street, Irish Grants Committee | [white-india.md](white-india.md) |
 | Burgess / TNA & BL — Tabriz consulate registers, FO 60/248/449 correspondence, Cormick will, cholera reports | [burgess-tna-persia.md](burgess-tna-persia.md) |
+| Burgess — Farsi PDFs / Qajar press history (ensani, Ṣadr Hāshimī, Rezvani) | [burgess-farsi-persia-pdfs.md](burgess-farsi-persia-pdfs.md) |
+| Francisco Pérez × Soraida Escobar — civil marriage ~1910–1911 (Parral / Linares) | [francisco-perez-soraida-marriage-1910.md](francisco-perez-soraida-marriage-1910.md) |
 | NLIR 1373 *Vaqāyeʿ-e Ettefāqiye* — complete 4-vol PDF vs 9-bundle gap (`vagaye-4`), Asmane Ketab / NLAI | [tehran-gazette-nlir1373.md](tehran-gazette-nlir1373.md) |
 | Roche / Knight — prove Catherine Mary Roche’s parents (primary records) | [roche-knight.md](roche-knight.md) |
 | Boara / Carobbi — Sv. Šime parish registers (DAZD), Kotor marriage, Senj origins, assessore docs, Portale Antenati | [boara-carobbi-zara.md](boara-carobbi-zara.md) |

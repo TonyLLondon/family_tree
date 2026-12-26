@@ -1,4 +1,5 @@
 # David John Lewis — Keep Britain Tidy sources wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/david-john-lewis-kbt.md`.
 
 Person: [David John Lewis](../../people/david-john-lewis.md)
 

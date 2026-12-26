@@ -1,4 +1,5 @@
 # Wishlist — Boara / Carobbi (Zara): parish records, civil registers, Senj origins
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/boara-carobbi-zara.md`.
 
 The Boara–Carobbi union (**F11**, 8 Aug 1849, Sv. Šime, Zara) is well documented in the legacy export, Geni, and Fulvia's 1996 memoir, but **primary records** are not yet in corpus. The memoir names five of eight children; three remain unidentified. The Carobbi path from Senj → Kotor → Zara is undocumented in primary sources.
 

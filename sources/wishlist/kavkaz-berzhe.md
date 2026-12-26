@@ -1,4 +1,5 @@
 # Kavkaz newspaper & Adolf Berzhe — wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/kavkaz-berzhe.md`.
 
 Lines: [Persia](../../topics/persia.md).
 

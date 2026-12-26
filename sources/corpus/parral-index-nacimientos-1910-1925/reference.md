@@ -40,7 +40,7 @@ FamilySearch collaborative tree **GJ1B-GS3** gives birth **16 July 1912** Parral
 
 Reel marker at DGS frame **431**: *MATRIMONIOS*, item **3** ([matrimonio marker](images/matrimonio-probe-00430.jpg)).
 
-**Sweep 26 Dec 2026:** [matrimonio-sweep-2026/](images/matrimonio-sweep-2026/) (frames **450–680** — mostly **nacimientos**). **[matrimonio-p-1910-2026/](images/matrimonio-p-1910-2026/)** — matrimonio index frames **356–405** (50 images; `make fs-check` then `fetch`). **P** tab **385–388** covers **1927 → 1918**; frames **396+** are **R/S** — **no P / 1910–11** yet. Marriage line **open** — [map](../parral-matrimonio-index-dgs-map-2026/reference.md), [wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md).
+**Sweep 26 Dec 2026:** [matrimonio-sweep-2026/](images/matrimonio-sweep-2026/) (frames **450–680** — mostly **nacimientos**). **[matrimonio-p-1910-2026/](images/matrimonio-p-1910-2026/)** — matrimonio index **330–339**, **340–415**, **432–435** (70+ images; `make fs-check` then `fetch dgs:004702604.004702604_NNNNN`). **P** tab **[388](images/matrimonio-p-1910-2026/frame-00388.jpg)** floors at **1918**; item **3** ends at [431](images/matrimonio-probe-00430.jpg). **No 1910–11** matrimonio line — [map](../parral-matrimonio-index-dgs-map-2026/reference.md), [wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md), [Linares FS coverage](../linares-fs-register-coverage-2026/reference.md).
 
 ## Related
 

@@ -1,4 +1,5 @@
 # Wishlist — White / India sources
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/white-india.md`.
 
 Sources needed to deepen the William O'Byrne White and Gerald Sebastian White research.
 

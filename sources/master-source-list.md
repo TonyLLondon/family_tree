@@ -1,6 +1,6 @@
 # Master source list (inventory)
 
-One map of **where evidence lives** in this vault. Per-topic shopping lists live under [wishlist/](wishlist/).
+One map of **where evidence lives** in this vault. **Structured acquisition queue:** [acquisition/queue.yaml](acquisition/queue.yaml). Per-topic playbooks: [wishlist/](wishlist/).
 
 ## Ingested corpus
 

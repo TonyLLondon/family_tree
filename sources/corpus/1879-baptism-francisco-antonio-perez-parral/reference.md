@@ -19,9 +19,15 @@ FamilySearch indexed record from Chilean Catholic parish registers. This baptism
 | **Godfather** | Baldomero Mesa |
 | **Other** | Felipe Concha; Altricia del Carmen Pérez |
 
-The indexed transcription splits the name awkwardly ("Anto- Nio") suggesting a line break in the original register. The parent name "Manuel Jesús" does not match the FamilySearch tree which gives the father as "Tránsito Pérez" — this needs to be resolved by reading the original image (currently restricted to FamilySearch Centers, collection 3405096).
+The indexed transcription splits the name awkwardly ("Anto- Nio") suggesting a line break in the original register. The parent name "Manuel Jesús" does not match the FamilySearch tree which gives the father as "Tránsito Pérez" — resolve on the parish facsimile before changing `family-tree.json` parents (**F252**).
 
-Image restricted to FamilySearch Centers / affiliate libraries.
+| Capture | Detail |
+|---------|--------|
+| Image ARK | `3:1:3Q9M-CSQJ-9921-Y` |
+| Film | Catalog **34263** · **Bautismos 1876-1880** · DGS **7847626** |
+| Home `fetch` | **403** (26 Dec 2026) — FamilySearch Center / affiliate |
+
+**FSC steps:** [parral-parish-fs-coverage-2026](../parral-parish-fs-coverage-2026/reference.md) · target file `images/baptism-1879-francisco-perez.jpg` in this bundle.
 
 ## People
 

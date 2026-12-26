@@ -28,7 +28,13 @@ Same reel mixes **inverted nacimientos** (single-name + año + libro + inscrip.)
 | **387** | 1920–1923 |
 | **388** | 1918–1919 |
 
-**1910–1911** does **not** appear on **P** spreads **384–388** or extension frames **396–405**. No **Pérez** × **Escobar** couple on **388** (closest: *Pérez Fuentes, Juan E.* × *Castro García* 1918). Indexed civil marriage search (Maule **1910**, spouse **Escobar** / **Soraida**, place **Parral**) returns **no** marriage persona. Next: **Linares** civil matrimonio index ([wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md)); spellings **Avejares**, **Muñoz**, **Zoraida**.
+**1910–1911** does **not** appear on **P** spreads **384–388** or extension frames **396–405**. Frame **[388](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/frame-00388.jpg)** is the **P** tab floor: **1920 → 1918** only; older **P** years are absent on this reel.
+
+### Matrimonio index year floor (~1918)
+
+Letter-by-letter spreads in item **3** (frames ~**340–420**, before the *MATRIMONIOS* title board at **431**) each run **newest → ~1918** — e.g. **J** [351](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00351.jpg), **G** [352](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00352.jpg), **P** [387–388](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/frame-00387.jpg). No **1910–1917** matrimonio *con* sheets were found in frames **330–339**, **356–415**, or **388**.
+
+No **Pérez** × **Escobar** couple on **388** (closest: *Pérez Fuentes* lines **1918–1920**). Chile civil indexed search (`collection **1630787**`, Parral **1910**, spouse **Escobar**) → **0** hits. **Linares** city catalog **96018** has no digitized matrimonios after **1903** — [linares-fs-register-coverage-2026](../linares-fs-register-coverage-2026/reference.md). Spellings **Avejares**, **Muñoz**, **Zoraida**; SRCEI if FS never adds register/index.
 
 Session: `make fs-check` / `fs_session_env.sh` — see policy slug `familysearch-session-harvest` (Dec 2026).
 

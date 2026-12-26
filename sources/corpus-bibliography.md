@@ -599,6 +599,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Naturalisation certificate of George Knecht, 1864](corpus/knecht-george-naturalisation-1864/) — `knecht-george-naturalisation-1864`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`
 - [L'Adige — Lewis lace collection sold to Provincia di Trento (Dec 2006, two articles)](corpus/ladige-2006-lewis-lace-collection-trento/) — `ladige-2006-lewis-lace-collection-trento`
+- [Linares (city) catalog 96018 — digitized civil register coverage (Dec 2026)](corpus/linares-fs-register-coverage-2026/) — `linares-fs-register-coverage-2026`
+- [Linares San Ambrosio parish catalog 17546 — FS coverage (Dec 2026)](corpus/linares-parish-fs-coverage-2026/) — `linares-parish-fs-coverage-2026`
 - [loc-authority-keep-britain-tidy-group](corpus/loc-authority-keep-britain-tidy-group/) — `loc-authority-keep-britain-tidy-group`
 - [luxardo-history](corpus/luxardo-history/) — `luxardo-history`
 - [mabricio-marianjel-isabel-mora-death-1888](corpus/mabricio-marianjel-isabel-mora-death-1888/) — `mabricio-marianjel-isabel-mora-death-1888`
@@ -619,6 +621,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [pablo-thimoteo-escobar-baptism-1746](corpus/pablo-thimoteo-escobar-baptism-1746/) — `pablo-thimoteo-escobar-baptism-1746`
 - [Parral — índice invertido de nacimientos 1910–1925 (FamilySearch)](corpus/parral-index-nacimientos-1910-1925/) — `parral-index-nacimientos-1910-1925`
 - [Parral DGS 4702604 — matrimonio vs nacimientos index map (2026)](corpus/parral-matrimonio-index-dgs-map-2026/) — `parral-matrimonio-index-dgs-map-2026`
+- [Parral San José parish catalog 34263 — FS coverage (Dec 2026)](corpus/parral-parish-fs-coverage-2026/) — `parral-parish-fs-coverage-2026`
 - [تاریخچه و معرفی روزنامه ی وقایع اتفاقیه (Shamshad Amiri Khorasani, Parsian Dezh 1391)](corpus/parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye/) — `parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye`
 - [Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals](corpus/petrosyants-2015-1100-armenian-generals/) — `petrosyants-2015-1100-armenian-generals`
 - [IOR/L/PS/5/451 ff. 53r–60v — Daood Khan and the Nestorians of Oroomiah (June 1847)](corpus/qdl-ior-l-ps-5-451-daood-khan-1847/) — `qdl-ior-l-ps-5-451-daood-khan-1847`

@@ -1,4 +1,5 @@
 # David John Lewis — military sources wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/david-john-lewis-military.md`.
 
 Person: [David John Lewis](../../people/david-john-lewis.md) · Narrative: [Sicily to the Po, and the U.S. Silver Star](../../stories/david-john-lewis-italy-1945-silver-star.md)
 

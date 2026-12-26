@@ -1,4 +1,7 @@
 # Wishlist — Chile MORA line: parish register **images** (FamilySearch Center)
+**Status:** Centre visits **not pursued** (queue rows closed Dec 2026). Kept as reference if access changes.
+
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/chile-mora-parish-films-fsc.md`.
 
 Some **Chile, Catholic Church Records** films are **not** downloadable from a normal home FamilySearch session: the API returns **centre-only** / **403** on DeepZoom even with a valid bearer token.
 

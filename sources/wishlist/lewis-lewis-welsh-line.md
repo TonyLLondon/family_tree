@@ -1,4 +1,5 @@
 # Lewis Lewis — Welsh paternal line: outstanding records
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/lewis-lewis-welsh-line.md`.
 
 ## Lewis × Rachel marriage — RESOLVED
 

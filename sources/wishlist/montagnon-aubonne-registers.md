@@ -1,4 +1,5 @@
 # Montagnon — Aubonne Reformed church register images (FamilySearch Center visit)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/montagnon-aubonne-registers.md`.
 
 **Goal:** Confirm Jean François Montagnon (b. ~1667, d. 1732) as father of Jean Pierre Montagnon (b. 1692, d. 1737) by viewing the original Aubonne baptismal register for the 1690s.
 

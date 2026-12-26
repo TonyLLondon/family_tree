@@ -1,4 +1,5 @@
 # Wishlist — Burgess / TNA & British Library (Persia)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/burgess-tna-persia.md`.
 
 Sources at The National Archives (Kew) and the British Library relating to Edward Burgess, his consular work in Tabriz, and his colleague Dr John Cormick. Identified via TNA Discovery API, April 2026.
 

@@ -1,4 +1,5 @@
 # Erbe / Eylandt — Baltic German line (archival leads)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/erbe-baltic-german-line.md`.
 
 **Already local:** BBLD / Wikipedia / DIGAR *Revalsche Zeitung* **23 Jan 1908** nr. **19** PDF, RA.EE Fotis viewer HTML, Wikidata JSON — see [../erbe-baltic-german-web-references.md](../erbe-baltic-german-web-references.md#local-corpus-offline-mirrors).
 

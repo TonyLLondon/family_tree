@@ -11,6 +11,7 @@ Excerpt from *Proche Orient chrétien*, vol. 22 (1972), footnote **(125)** and a
 | Internet Archive identifier | `proche-orient-chretien_1972_22` |
 | Item page | https://archive.org/details/proche-orient-chretien_1972_22 |
 | Full PDF | https://archive.org/download/proche-orient-chretien_1972_22/proche-orient-chretien_1972_22.pdf |
+| Local PDF | **Not held** — IA item is `access-restricted-item` / `printdisabled` (curl returns **401/403** without borrow). Acquire via signed-in IA **Borrow** (1-hour loan), then save to `media/docs/internet-archive/saginian/proche-orient-chretien-1972-vol22.pdf` and re-run ingest. |
 | Page (viewer) | https://archive.org/details/proche-orient-chretien_1972_22/page/404/mode/1up |
 | Footnote PNG | [proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png](../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png) |
 | Sarparast prose PNG | [proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png](../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png) |

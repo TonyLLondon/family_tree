@@ -1,5 +1,8 @@
 # Saginian line — held sources & wishlist
 
+
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/saginian.md`.
+
 People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Saginian](../../people/anna-saginian.md) · [Tamar Saginian](../../people/tamar-saginian.md).
 
 **Portrait attribution sweep:** [persia-tamar-saginian-portrait-persian-research](../persia-tamar-saginian-portrait-persian-research.md) · [extract](../corpus/persia-tamar-saginian-portrait-persian-research/extracted.pdf.md) · [memo](../../research/iran-qajar/tamar-saginian-portrait-persian-research.md).
@@ -50,7 +53,6 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 | Item | Status |
 |------|--------|
-| Persian 2000 translation of Ter Hovhaneants / Darhohanian, *Tarikh-e Jolfa* | Copyrighted modern translation. The Armenian original is now in the vault. Do not pirate the 2000 Persian printing. |
 | Full Armen Saginian 2022 PDF | Three chapter spreads are held. Full ebook still useful for searchable text. |
 | NYPL Burgess MSS 431, unread folders | Finding aid held. Reading-room or paid reproduction still needed for unread folders. |
 | Tabriz Surb Astvatsatsin cemetery / mausoleum register | No open scan located. Death-year conflict (late 1864/early 1865 vs 1867) still open. |
@@ -65,6 +67,16 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 ---
 
 ## Wishlist — to acquire
+
+### Persian 2000 *Tarikh-e Jolfa* (Der Hovhāniān / Darhohanian) — **P2**
+
+**Work:** Hārutun Der Hovhāniān, *Tāriḵ-e Jolfā-ye Eṣfahān*, tr. L. Mināsiān and M. Faridani, Tehran, 2000 (solar 1379). Same text as Ter Hovhaneants; Iranian scholarship cites **Persian p. 307** (Mayor Khan). Armenian original vol. 1 is [in the vault](../ter-hovhaneants-1880-patmutiwn-nor-jughayu.md); this printing aligns footnote pagination with Alam/Eghbal and similar articles.
+
+**Target corpus:** `sources/corpus/tarikh-e-jolfa-esfahan-2000-persian/` (PDF + ingest + `reference.md`).
+
+**Acquisition:** [source-acquisition policy](../../policies/source-acquisition.md) — locate full PDF or ebook (IA, library scan, retail, user purchase) and ingest.
+
+---
 
 ### TNA FO 749/34 — Cormick × Tamar marriage (1850) — **P1**
 

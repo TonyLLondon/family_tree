@@ -1,4 +1,5 @@
 # Griffiths / Davies Welsh line — source wishlist
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md`.
 
 Sources needed to push deeper on the David Griffiths × Margaret Davies line (Llywel, Brecknockshire / Cayo, Carmarthenshire).
 

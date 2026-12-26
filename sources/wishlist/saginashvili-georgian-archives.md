@@ -1,4 +1,5 @@
 # Saginashvili — Georgian National Archives remote research request
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/saginashvili-georgian-archives.md`.
 
 **Goal:** Trace the Saginashvili (საგინაშვილი) family in Tbilisi-area church and civil records before Daoud Khan's 1811 flight to Iran, and identify his parents.
 

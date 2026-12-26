@@ -1,4 +1,5 @@
 # Glasscock / Knecht line — outstanding records
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/glasscock-knecht-line.md`.
 
 ## Abraham Glasscock (bapt. 1735, Bishop's Stortford) — baptism register image
 

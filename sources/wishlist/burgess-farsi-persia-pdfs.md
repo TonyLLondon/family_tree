@@ -1,4 +1,5 @@
 # Wishlist — Farsi PDFs / web sources on Edward Burgess in Persia
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/burgess-farsi-persia-pdfs.md`.
 
 **Searched 2026-10-08 (updated same evening):** Internet Archive, Google `filetype:pdf`, ensani.ir direct downloads, Picofile (browser). **No dedicated Farsi biography** of **Edward Burgess (برجیس صاحب)**. Name collisions still dominate (`برجیس` Urdu, Montesquieu, Edward Browne, etc.). **Several free Farsi PDFs** name him in the **Qajar press / Amir Kabir** context (see **Acquired to `manual/burgess-farsi-probe/`** and **IA press-history** below).
 

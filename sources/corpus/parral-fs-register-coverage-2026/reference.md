@@ -27,7 +27,8 @@ Indexed civil search with parents (`records --surname Perez --given Laurencia --
 |--------|------|
 | **Laurencia 1912 index** | [parral-index-nacimientos-1910-1925](../parral-index-nacimientos-1910-1925/reference.md) |
 | **Valentin filiation** (Manuel Pérez d. 1890) | [manuel-perez-death-1890](../manuel-perez-death-1890/reference.md) |
-| **1879 baptism index** (Francisco Antonio?) | [1879-baptism-francisco-antonio-perez-parral](../1879-baptism-francisco-antonio-perez-parral/reference.md) · parish film **34263** (FSC-restricted images) |
+| **1879 baptism index** (Francisco Antonio?) | [1879-baptism](../1879-baptism-francisco-antonio-perez-parral/reference.md) · parish **34263** / [parish coverage Dec 2026](../parral-parish-fs-coverage-2026/reference.md) (FSC **403** home) |
+| **Francisco × Soraida matrimonio ~1910–11** | Civil index gap + parish **matrimonios** cap **1904** — [wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md) |
 | **Pre-~1902 nacimientos** | Catalog 96022 birth volumes |
 | **Francisco ~1882 birth** | Index + browse **4697125–4696399** etc. when inscription known |
 

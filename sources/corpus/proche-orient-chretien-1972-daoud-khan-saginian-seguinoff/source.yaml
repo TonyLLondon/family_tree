@@ -6,7 +6,7 @@ remote:
 fetches:
 - kind: pdf
   at: '2026-06-19T09:00:00Z'
-  note: "Page PNGs only in repo; full journal PDF on IA (~25 MB)."
+  note: "Page PNGs only in repo; full journal PDF on IA (~26 MB) but print-disabled — borrow required (2026-12-26 curl 401/403)."
 files:
   footnote_png: media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png
   sarparast_png: media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png

@@ -1,4 +1,5 @@
 # 1811 conversion rumour — Russian military & church records
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/enikolopian-1811-conversion-rumour-russian-records.md`.
 
 Lines: [Persia](../../topics/persia.md) · [Daoud Khan](../../people/daoud-khan-saginian.md) · [Solayman Khan](../../people/solayman-khan-saham-al-dowleh.md).
 

@@ -1,4 +1,5 @@
 # Wishlist — Riccardo Zerauschek (post-1947 Trieste, HNK Split, Arolsen follow-up)
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md`.
 
 Person: [Riccardo Zerauschek](../../people/riccardo-zerauschek.md). Wife: [Tatiana Machiedo](../../people/tatiana-machiedo.md).
 

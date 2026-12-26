@@ -14,10 +14,11 @@ This vault is a **private research project**. The operational goal is to **hold*
 - Use authenticated browser or API access when the user’s subscriptions or institutional logins apply.
 - **Do not** treat “copyrighted” or “paywalled” as a reason to skip acquisition, decline a user request to “get everything outstanding,” or leave wishlist rows in a permanent “do not obtain” state. If a copy cannot be found after a real search, record what was tried in `reference.md` or the wishlist—not a blanket refusal on rights grounds.
 - After bytes are in the repo, file `source.yaml`, `reference.md`, and source cards as usual. Reader-facing `people/` / `topics/` / `stories/` prose still follows editorial rules (e.g. no raw platform URLs); that is separate from **vault** acquisition.
+- Track outstanding and partial holdings in [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) (hand-edited; optional `scripts/acquisition_queue_check.py` for `corpus_slug` checks — [acquisition-queue](acquisition-queue.md)).
 
 ## Distinction
 
 | Layer | Acquisition |
 |-------|-------------|
-| **Vault** (`sources/corpus/`, `media/`, `research/`, wishlist) | Maximize holdings for genealogy work. |
+| **Vault** (`sources/corpus/`, `media/`, `research/`, `sources/acquisition/`, wishlist) | Maximize holdings for genealogy work. |
 | **Published site** (`web/`) | Serves what the build copies; does not limit what the private vault may store. |

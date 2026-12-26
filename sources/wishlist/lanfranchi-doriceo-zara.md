@@ -1,4 +1,5 @@
 # Wishlist — Lanfranchi / Doriceo (Zara): Santa 1707 birth contradiction
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/lanfranchi-doriceo-zara.md`.
 
 The 1707 marriage record (`Marriage Lanfranchi Doriceo Zara 1707.jpg`) names the bride as **Francesca Doriceo** (d/o late Giovanni Doriceo), married 4 June 1707 to **Francesco Lanfranchi** (Diocese of Bergamo). Six months later, the Santa Lanfranchi birth entry (8 Dec 1707) names the mother as **"Maria Scapallina"** — a different woman. Francesco is the only securely attested early Lanfranchi male across three independent records. The "Maria Scapallina" reading is MEDIUM confidence in difficult cursive. See `research/image-based-corrections.md` §28 and §28b for full analysis.
 
