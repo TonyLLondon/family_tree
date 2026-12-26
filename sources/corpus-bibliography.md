@@ -618,6 +618,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [pablo-gonzalez-burial-1878](corpus/pablo-gonzalez-burial-1878/) — `pablo-gonzalez-burial-1878`
 - [pablo-thimoteo-escobar-baptism-1746](corpus/pablo-thimoteo-escobar-baptism-1746/) — `pablo-thimoteo-escobar-baptism-1746`
 - [Parral — índice invertido de nacimientos 1910–1925 (FamilySearch)](corpus/parral-index-nacimientos-1910-1925/) — `parral-index-nacimientos-1910-1925`
+- [Parral DGS 4702604 — matrimonio vs nacimientos index map (2026)](corpus/parral-matrimonio-index-dgs-map-2026/) — `parral-matrimonio-index-dgs-map-2026`
 - [تاریخچه و معرفی روزنامه ی وقایع اتفاقیه (Shamshad Amiri Khorasani, Parsian Dezh 1391)](corpus/parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye/) — `parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye`
 - [Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals](corpus/petrosyants-2015-1100-armenian-generals/) — `petrosyants-2015-1100-armenian-generals`
 - [IOR/L/PS/5/451 ff. 53r–60v — Daood Khan and the Nestorians of Oroomiah (June 1847)](corpus/qdl-ior-l-ps-5-451-daood-khan-1847/) — `qdl-ior-l-ps-5-451-daood-khan-1847`
@@ -630,6 +631,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [schuemperli-ancestry-extension-2026](corpus/schuemperli-ancestry-extension-2026/) — `schuemperli-ancestry-extension-2026`
 - [sebastien-montagnon-family-records](corpus/sebastien-montagnon-family-records/) — `sebastien-montagnon-family-records`
 - [Shermazanean 1890 — Nivter azgayin patmutean hamar (EAP180/1/3/225)](corpus/shermazanean-1890-nivter/) — `shermazanean-1890-nivter`
+- [Sofanor Escobar — Uldarico baptism index 1901 Parral](corpus/sofanor-escobar-uldrico-parral-1901/) — `sofanor-escobar-uldrico-parral-1901`
 - [Soraida del Carmen Escobar — Linares baptism 1886](corpus/soraida-escobar-baptism-1886-linares/) — `soraida-escobar-baptism-1886-linares`
 - [Register of Marriages — St David's Church, Islington, 1912 (pages 6–7, entry 13)](corpus/st-davids-islington-marriage-1912/) — `st-davids-islington-marriage-1912`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)](corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/) — `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1`

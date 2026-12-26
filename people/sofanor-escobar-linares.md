@@ -28,4 +28,5 @@ The published tree previously placed **[Felipe Escobar](felipe-escobar-1810.md)*
 ## Open questions
 
 - Sofanor’s own baptism, marriage to Lorenza Muñoz, and link to other Linares **Escobar** lines (godparent **Soledad Escobar** on Soraida’s acta).
+- **1901 Parral** child **Uldarico** indexed with Sofanor × **Juana del Carmen Valdez** — [corpus](../sources/corpus/sofanor-escobar-uldrico-parral-1901/reference.md) (same given name, different mother; not merged).
 - Whether this branch connects to **[Felipe Escobar](felipe-escobar-1810.md)**’s Petorca/Aconcagua line at a higher generation.
