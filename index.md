@@ -1,5 +1,7 @@
 # The Lewis Line — vault
 
+**Checkout:** The only working copy of this repository is **`Documents/Projects/family_tree`** on this machine. Ignore `~/.treehouse/` (Treehouse / Firstmate worktree pools) and any `firstmate/projects/family_tree` mirror—they were November 2026 agent experiments, not this vault.
+
 | Area | Purpose |
 |------|---------|
 | [topics/persia.md](topics/persia.md) | Persia-line hub: outline, Mermaid sketch, registers, source table |
