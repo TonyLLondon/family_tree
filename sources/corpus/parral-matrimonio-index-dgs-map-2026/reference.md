@@ -14,16 +14,28 @@ Same reel mixes **inverted nacimientos** (single-name + año + libro + inscrip.)
 | **355** | **F** | 1918 | [00355](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00355.jpg) |
 | **400** | **S** | 1928 | [00400](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00400.jpg) |
 | **420** | **V** | 1922–1924 | [00420](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00420.jpg) |
+| **356–395** | **L–R** (mixed) | 1918–1932 | Full sweep [matrimonio-p-1910-2026/](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/) (40 frames, 26 Dec 2026) |
 
 **Target:** **Francisco Pérez × Soraida/Soraida Escobar** (~**1910–1911**) — **P** tab on the *matrimonio* volume, not the nacimientos **P** slice at frame **~850**.
 
-**Gap:** No November probe between **355** and **400**; December 2026 `fs_search.py fetch` on this DGS returned **403** (session/IP) even when signed in via fleet — retry with `FS_SESSION_BEARER` or fleet relay. Estimated matrimonio **P** block: frames **~360–395** (between **F** and **S**).
+### Matrimonio **P** years on reel (from sweep)
+
+| Frames (approx.) | Years on spread |
+|------------------|-----------------|
+| **385** | 1927 |
+| **386** | 1923–1926 |
+| **387** | 1920–1923 |
+| **388** | 1918–1919 |
+
+**1910–1911** does **not** appear on those **P** spreads. No line matching **Pérez** groom + **Escobar** bride on **388** (closest: *Pérez Fuentes, Juan E.* × *Castro García* 1918). Either the **1910–1911** *P* sheet is another DGS frame (not yet located), the marriage was registered outside **Parral**, or the index line uses a spelling not yet matched (e.g. *Avejares*, *Muñoz*).
+
+Session: `make fs-check` / `fs_session_env.sh` — see policy slug `familysearch-session-harvest` (Dec 2026).
 
 ## Nacimientos inverted index (single name)
 
 | DGS frame (approx.) | Letter | Years | Example |
 |---------------------|--------|-------|---------|
-| **470** | **I** | 1910 | [sweep frame-00470](../parral-index-nacimientos-1910-1925/images/matrimonio-sweep-2026/frame-00470.jpg) |
+| **470** | **I** (**nacimientos**, not matrimonio) | 1910–1911 | [sweep frame-00470](../parral-index-nacimientos-1910-1925/images/matrimonio-sweep-2026/frame-00470.jpg) — libro/ins. columns; do not use for **P** matrimonio |
 | **620** | **O** | 1901–1904 | [00620](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00620.jpg) |
 | **840–850** | **N** / **P** | 1910–1912 | [00840](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00840.jpg) · [00850](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00850.jpg) |
 
