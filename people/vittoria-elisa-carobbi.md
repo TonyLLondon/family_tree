@@ -48,7 +48,7 @@ Vittoria survived Simeone by six years (he died 1896; she died 1902) and witness
 - **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/). — eight children, Boara inheritance dispute, Casimiro and Carmela.
 - **Handwritten family tree (NTree01):** [media/docs/fulvia-family-tree-file/NTree01.jpg](../media/docs/fulvia-family-tree-file/NTree01.jpg) — Fulvia's hand; all eight children named and dated.
 - **Marriage register of daughter Ottilia, Entry N. 8, 12 Feb 1890:** "Carobbi Vittoria, da Zara, Cattolica, Civile, Vivente" — [reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
-- **Marriage register, Zara, 8 Aug 1849:** [reference](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md) — her marriage to Simeone Vincenzo Boara (F11).
+- **Marriage register, Sv. Šime, 8 Aug 1849:** [DAZD INV.1529](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/reference.md) — Carobbi Vittoria × Boara Simeone; parents Casimiro Carobbi (I.R. navigation agent) & Maria Pillibich (F11).
 - [Addobbati, Dalmatia, Habsburg](../stories/addobbati-dalmatian-habsburg.md).
 
 ## Wishlist

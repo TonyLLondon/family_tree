@@ -23,6 +23,8 @@ The Boara–Carobbi union (**F11**, 8 Aug 1849, Sv. Šime, Zara) is well documen
 | Death register, Simeone Boara, **3 Apr 1896** | Confirm date, occupation at death, burial |
 | Marriage or baptism entries pre-1849 | Resolve the **Lucia Bozich** question (legacy export NOTE in F11 — first wife or data error?) |
 
+**Digital inventory (DAZD portal, 2026-12-26):** fond **HR–DAZD–378** — [Town zadar](https://www.dazd.hr/en/books/register-books?mjesto=zadar). Codes: **MKR** baptisms · **MKV** marriages · **MKM** deaths. **Marriage 8 Aug 1849** in **INV.BR.1529 MKV** — [corpus](../corpus/boara-carobbi-sv-sime-marriage-1849/reference.md). Still open: **1528 / 1802 MKR** (children), **2061 MKM** (Simeone 1896), **2214** (Vittoria 1902). Detail: [research/dazd-sv-sime-scout-2026.md](../../research/dazd-sv-sime-scout-2026.md).
+
 **Access:**
 
 - **Fond guide (scout 2026-12-26):** [HR–DAZD–378 Matične knjige](https://vodic.dazd.hr/dazd-0378/) lists **Zadar–Sveti Šime** — [research/dazd-sv-sime-scout-2026.md](../../research/dazd-sv-sime-scout-2026.md).

@@ -7,7 +7,10 @@
 | Resource | Finding |
 |----------|---------|
 | [Vodič fond 0378](https://vodic.dazd.hr/dazd-0378/) | **HR–DAZD–378** *Matične knjige (1565.–1949.)* — inventory lists **Zadar–Sveti Šime** among parishes (with Sveti Stošija, Sveti Ilija, Građansko stanje, etc.). Target for 1849 marriage and Boara baptisms. |
-| [Digital books — register-books](https://www.dazd.hr/en/books/register-books) | **REGISTER BOOKS** hub; locality filter **ZADAR105** → `?mjesto=zadar` (hundreds of parish-place codes, not parish-name search). `#searchInput` did not surface “Šimun” as a label in one pass — use fond guide + place codes or reading-room inventory. |
+| [Digital books — register-books](https://www.dazd.hr/en/books/register-books?mjesto=zadar) | **HR-DAZD-378** (~2,400 registers; portal copy confirms fond). **ZADAR105** lists **INV.BR.1527–1530, 1802–1804, 1853–1854, 2059, 2061, 2135, 2214** for **Zadar–Sv.Šime** (curl scrape 2026-12-26). |
+| DAZD volume codes | **MKR** = baptisms (*rođenih*); **MKV** = marriages (*vjenčanih*); **MKM** = deaths (*mrtvih*). |
+| Boara / Carobbi targets | **8 Aug 1849 marriage** — **captured** in [INV.BR.1529 MKV](https://www.dazd.hr/en/pregled/invbr1529/invbr1529zadar-svsimemkv1832-1857) folio 45 (`DSC_9877`) → corpus [boara-carobbi-sv-sime-marriage-1849](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/). **Children baptisms ~1850–1870** → [1528 MKR](https://www.dazd.hr/en/pregled/invbr1528/invbr1528zadar-svsimemkr1845-1856), [1802 MKR](https://www.dazd.hr/en/pregled/invbr1802/invbr1802zadar-svsimemkr1857-1865). **Deaths:** Simeone **3 Apr 1896** → [2061 MKM](https://www.dazd.hr/en/pregled/invbr2061/invbr2061zadar-svsimemkm1875-1896); Vittoria **11 Dec 1902** → [2214 MKV](https://www.dazd.hr/en/pregled/invbr2214/invbr2214zadar-svsimemkv1885-1909) (death index volume label — verify folio). |
+| Portal search UI | `#searchInput` on register-books did not surface “Šimun” in one fleet pass — inventory table is browse-only under **Town – zadar**. |
 | [Diocese guide](https://vodic-nadbiskupija.dazd.hr/) | Site search **Boara** → no hits; **Šimun** → noisy family-fond matches, not župni registar. |
 
 ## Other lines (same session)

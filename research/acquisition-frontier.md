@@ -2,7 +2,7 @@
 
 Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) — **open** rows with `priority: P1` only. Regenerate by reading the queue; no script.
 
-**As of:** 2026-12-26 · **86** outstanding rows total (`77` open · `5` partial · `4` blocked).
+**As of:** 2026-12-26 · **86** outstanding rows total (`76` open · `6` partial · `4` blocked).
 
 **Remote** = practical agent path without Kew visit, FSC film, or retail: **IA** (Internet Archive borrow/download), **TNA** (Discovery viewer / catalogue download when API up), **FS** (`fs_search` / home browse), **portal** (DAZD, Arolsen, archivommdh, etc.).
 
@@ -17,7 +17,6 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 | `naturalisation-papers-glasscock-knecht` | Naturalisation papers (Glasscock / Knecht) | [glasscock-knecht-line.md](../sources/wishlist/glasscock-knecht-line.md) | **TNA** — George **held** ([corpus](../sources/corpus/knecht-george-naturalisation-1864/)); Charles **HO 1/157/6219** (`C7315436`) digitised |
 | `abraham-glasscock-bishops-stortford-registers` | Abraham Glasscock — Bishop's Stortford registers | [glasscock-knecht-line.md](../sources/wishlist/glasscock-knecht-line.md) | **FS** / county RO catalogs |
 | `roche-catherine-dublin-baptism-c1841` | Catherine Mary Roche — Dublin RC baptism ~1841 | [roche-knight.md](../sources/wishlist/roche-knight.md) | **Portal** Irish Genealogy / NLI |
-| `boara-dazd-sv-sime-parish-registers` | DAZD — Sv. Šime parish registers | [boara-carobbi-zara.md](../sources/wishlist/boara-carobbi-zara.md) | **Portal** [DAZD books](https://www.dazd.hr/en/books) |
 | `addobbati-dazd-parchments-1745-1786` | DAZD — Addobbati parchments | [addobbati-dazd-zkzd.md](../sources/wishlist/addobbati-dazd-zkzd.md) | **Portal** DAZD + ZKZd |
 | `lanfranchi-santa-1707-birth-paleography` | Lanfranchi — Santa 1707 birth re-read | [lanfranchi-doriceo-zara.md](../sources/wishlist/lanfranchi-doriceo-zara.md) | **Portal** DAZD / Antenati |
 | `riccardo-arolsen-follow-up` | Riccardo — Arolsen after S-1920 | [riccardo-zerauschek-iro-trieste-hnk.md](../sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md) | **Portal** arolsen-archives.org |
@@ -33,6 +32,7 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 
 | Status | `id` | Remote | Note |
 |--------|------|--------|------|
+| `partial` | `boara-dazd-sv-sime-parish-registers` | **Portal** DAZD | Marriage **1849** in [corpus](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/); baptisms/deaths still on [INV.1528 MKR / 2061 MKM](dazd-sv-sime-scout-2026.md) |
 | `partial` | `proche-orient-chretien-1972-vol22-full` | **IA borrow** (browser-fleet) | `proche-orient-chretien_1972_22` — curl **401**; fleet **2026-12-26** shows **Log in**, no Borrow until IA session on `family-tree` profile |
 | `partial` | `armen-saginian-2022-full-pdf` | **IA** grep | Chapter facsimiles held |
 | `partial` | `wright-1977-burials-british-persia-complete` | **IA** / Hathi | Excerpt held |

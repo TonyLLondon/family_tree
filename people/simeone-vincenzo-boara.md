@@ -56,13 +56,13 @@ The marriage church, **Sv. Šime** (Church of Saint Simeon), is one of Zadar's m
 - **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/). — "landowners and intellectuals, very much Italians", eight children, inheritance dispute.
 - **Handwritten family tree (NTree01):** [media/docs/fulvia-family-tree-file/NTree01.jpg](../media/docs/fulvia-family-tree-file/NTree01.jpg) — Fulvia's hand; shows all eight Boara children with dates for Bate (1851–1924), Casimiro (1852–1931), Carmela (1858–1934); married names for Evelina (m. Velzek) and Artemia (m. Giuseppe Kirmayer).
 - **Marriage register of daughter Ottilia, Entry N. 8, 12 Feb 1890:** "Boara Simeone, da Zara, Cattolico, Possidente, Civile, Vivente" — [reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
-- **Marriage register (Simeone Boara × Vittoria Carobbi), Zara, 8 Aug 1849:** [reference](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md) — couple Simeone × Vittoria (F11).
+- **Marriage register (Simeone Boara × Vittoria Carobbi), Sv. Šime, 8 Aug 1849:** [DAZD INV.1529](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/reference.md) — primary folio; parents Giov. Battista Boara & Giovanna Natur; witnesses incl. Carobbi Antonio (F11).
 - **Boara sibling/family birth and marriage images (untranscribed):** [Birth Artemia Boara Zara 1850](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Artemia%20Boara%20Zara%201850.jpg), [Birth Evelina Boara Zara 1861](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Evelina%20Boara%20Zara%201861.jpg), [Marriage Kirchmayer Boara Zara 1869](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Kirchmayer%20Boara%20Zara%201869.jpg), [Marriage Velzek Boara Zara 1886](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Velzek%20Boara%20Zara%201886.jpg), [Birth Giovanni Francesco Velzek Spalato 1860](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Giovanni%20Francesco%20Velzek%20Spalato%201860.jpg).
 - [Zerauschek — Zadar](../stories/zerauschek-zadar.md) · [Addobbati, Dalmatia, Habsburg](../stories/addobbati-dalmatian-habsburg.md).
 
 ## Wishlist
 
-- **DAZD Sv. Šime parish registers** — marriage record of 8 Aug 1849; baptism records for all eight children (would resolve the three unnamed). Access: [dazd.hr/en/books](https://www.dazd.hr/en/books).
+- **DAZD Sv. Šime parish registers** — baptism records for all eight children. Marriage **1849** held in [corpus](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/). Access: [dazd.hr/en/books/register-books?mjesto=zadar](https://www.dazd.hr/en/books/register-books?mjesto=zadar).
 - **Portale Antenati** — [antenati.cultura.gov.it](https://antenati.cultura.gov.it) — Italian state digitization of civil registers; some Dalmatian records appear here.
 - **Lucia Bozich** — Sv. Šime marriage registers pre-1849 to determine whether she was a deceased first wife or a data error in a working-tree note field.
 - **@S12@ original** — locate and image the source document behind the 1855 and 1891 assessore snapshots.

@@ -292,9 +292,11 @@ items:
   # —— Zara / Adriatic ——
   - id: boara-dazd-sv-sime-parish-registers
     title: DAZD — Sv. Šime parish registers (Boara / Carobbi)
-    status: open
+    status: partial
     priority: P1
+    corpus_slug: boara-carobbi-sv-sime-marriage-1849
     legacy_ref: sources/wishlist/boara-carobbi-zara.md
+    notes: Marriage 1849 ingested (INV.1529 MKV); baptisms + deaths still outstanding.
 
   - id: carobbi-kotor-marriage-1820
     title: Kotor — Casimiro Carobbi × Marianna Billicich marriage 1820
