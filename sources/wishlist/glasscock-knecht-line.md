@@ -74,10 +74,9 @@ Johann George Knecht from Hesse-Nassau (or Bavaria per naturalisation). His exac
 
 | Record | Reference | Priority |
 |--------|-----------|----------|
-| **George Knecht naturalisation 1864** | TNA **HO 1/117/4524** (ID: C7313741) | **Critical** — digitised, freely viewable at TNA. Says "from Bavaria" (conflicts with "Hesse-Nassau" on censuses). Should contain birth date, birthplace, arrival year, address, profession, character references. |
+| **George Knecht naturalisation 1864** | TNA **HO 1/117/4524** (ID: C7313741) | **Held** — [corpus](../corpus/knecht-george-naturalisation-1864/) · [PDF](../../media/docs/knecht-george-naturalisation-1864-ho-1-117-4524.pdf). |
 
-View online: <https://discovery.nationalarchives.gov.uk/details/r/C7313741#imageViewerLink>
-Download: <https://www.nationalarchives.gov.uk/catalogue/download?ref=HO+1/117/4524>
+Charles (1869): <https://discovery.nationalarchives.gov.uk/details/r/C7315436#imageViewerLink> — TNA Discovery API returned **503** 2026-12-26; retry viewer download when site is up.
 
 ### Charles Knecht — possible relative
 
