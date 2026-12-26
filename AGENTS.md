@@ -28,6 +28,9 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `identity-validator` | [policies/identity-validator.md](policies/identity-validator.md) | Vault check fails on identity, topology, vitals, tracker, or coverage drift. |
 | `published-confidence` | [policies/published-confidence.md](policies/published-confidence.md) | JSON may hold an unconfirmed parent link; the mark must stay visible. |
 | `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | Refresh `fs_search.py` bearer token via `.env` + browser-fleet; image access rules. |
+| `source-acquisition` | [policies/source-acquisition.md](policies/source-acquisition.md) | Private research vault: pursue and ingest sources; do not skip work on copyright/paywall labels alone. |
+| `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
+| `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
@@ -254,9 +257,9 @@ Tree person IDs (e.g. `GW1S-CGK`, Geni numeric IDs) are kept in the corpus `refe
 
 ## Browser (when curl / IA metadata is not enough)
 
-**browser-fleet (headed Chrome, authenticated harvests):** [research/browser-fleet.md](research/browser-fleet.md) — embedded MCP via `mcpbundles local call browser-fleet …`; health = `fleet_doctor` (no Desktop restart when it passes). FamilySearch CLI token: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md).
+**browser-fleet (default for this vault):** [research/browser-fleet.md](research/browser-fleet.md) — `mcpbundles local call browser-fleet fleet_doctor` then `fleet_acquire` / `fleet_navigate` / `fleet_snapshot`. Policy: [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md). **Do not use T3/Cursor `preview_*` tools** for family_tree browser work. FamilySearch token: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md). Wayback / IA books: MCPBundles **`internet-archive`** server (not fleet).
 
-**MCPBundles Hub browser** (Picofile, shop pages, ad-hoc navigation): table below. Do not use Playwright headless or macOS `open` for vault browser work.
+**MCPBundles Hub browser** (Picofile, some shop pages): table below. Do not use Playwright headless or macOS `open` for vault browser work.
 
 | Rule | Detail |
 |------|--------|
@@ -281,7 +284,7 @@ mcpbundles call browser-navigate-d4c --as mcpbundles_prod --server browser -- ur
 
 This is core agent guidance in `AGENTS.md`, not a policy file.
 
-Every AI reply in this repository ends with **Proposed next steps**: a short list of concrete follow-on actions the user can approve, skip, or redirect. If the current task is finished, say so and still name the next useful vault or research step.
+Every AI reply in this repository ends with **Proposed next steps**: a short list of concrete follow-on actions the user can approve, skip, or redirect. If the current task is finished, say so and still name the next useful vault or research step. Do not use proposed next steps (or sign-offs) to ask to **push** or **deploy** unless the user brought up shipping; see [policies/incremental-local-commits.md](policies/incremental-local-commits.md).
 
 ## Conventions
 
