@@ -1,7 +1,6 @@
 ---
 name: Thoma Mock
 display_name: Thomas MOCK (early 1600s)
-treeId: thoma-mock
 also_known_as:
   - Thomas Mock
   - Thomas Mockh
@@ -12,6 +11,7 @@ spouses:
   - anna-sprenger
 children:
   - johannes-mockh-1662
+status: hypothesis
 ---
 
 # Thoma Mock (early 1600s)

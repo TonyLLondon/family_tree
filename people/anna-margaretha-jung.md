@@ -19,8 +19,6 @@ spouses:
   - hs-konrad-stump
 children:
   - hans-ulrich-stump
-  - hans-conrad-stump-1769
-  - hans-jacob-stump-1770
 ---
 
 # Anna Margaretha Jung
@@ -68,7 +66,7 @@ children:
 - **Children's baptisms:** Hans Ulrich (1767), Hans Conrad (1769), Hans Jacob (1770) with parents Hans Conrad Stump & Anna Margaretha Jung
 
 **Genealogical IDs:**
-- **Tree id:** **I147** — unions **F73**, **F75**; FamilySearch **KFRC-6JP**
+- **Tree id:** **I147** — unions **F73**, **F272**; FamilySearch **KFRC-6JP**
 
 ## Research Notes (2026-04-11)
 

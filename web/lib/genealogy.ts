@@ -12,6 +12,7 @@ export type Person = {
   burialPlace?: string;
   alsoKnownAs?: string[];
   role?: string;
+  birthLinkStatus?: string;
 };
 
 export type Union = {

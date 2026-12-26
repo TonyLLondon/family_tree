@@ -1,7 +1,6 @@
 ---
 name: Johannes Mockh
 display_name: Johannes MOCKH (1662-1736)
-treeId: johannes-mockh-1662
 born: 1661-09-27
 birth_place: Sulgen, Thurgau, Switzerland
 christened: 1661-09-27
@@ -15,6 +14,7 @@ spouses:
   - margaretha-schoenholtzer
 children:
   - margreth-mockh
+status: hypothesis
 ---
 
 # Johannes Mockh (1662-1736)

@@ -11,13 +11,6 @@ spouses:
   - helena-bruewschwyler
 children:
   - caspar-stumpp
-  - jacob-stumpp-1594
-  - ursula-stumpp-1591
-  - ursula-stumpp-1593
-  - blaesi-stumpp-1601
-  - ursula-stumpp-1599
-father: conradt-stumpp # Cunrat/Conradt Stump (c. 1500-1560)
-mother: margreth-zaellerin
 ---
 
 # Blaesi Stump

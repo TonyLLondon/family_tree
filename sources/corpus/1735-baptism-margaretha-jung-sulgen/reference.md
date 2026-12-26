@@ -7,7 +7,7 @@ record_url: https://www.familysearch.org/ark:/61903/1:1:FVKB-M51
 
 # Baptism — Margreth Jung, 24 July 1735, Sulgen
 
-FamilySearch indexed record from the Swiss baptism registers. This is the baptism of Anna Margaretha Jung, wife of Hans Konrad Stump (I146) and Marc François Stump's paternal great-grandmother.
+FamilySearch indexed record from the Swiss baptism registers. This is the baptism of **Margreth Jung**, daughter of Hanss Jacob Jung and Maria Keller. The 1731 baptism of Anna Margaretha Jung, wife of Hans Konrad Stump, names Hanss Ulrich Jung and Margreth Mockh as parents.
 
 | Field | Value |
 |-------|-------|
@@ -21,10 +21,10 @@ This record identifies the wife of Hans Jacob Jung (I150) as **Maria Keller** �
 
 A duplicate record exists: [68VP-D2B1](https://www.familysearch.org/ark:/61903/1:1:68VP-D2B1) (collection 4138674, "Hss Jacob Jung" + "Maria Keller").
 
-Anna Margaretha Jung first married Hans Ulrich Altwigg (children in Sulgen 1758–1760), then married Hans Konrad Stump on 19 June 1766 (children 1767–1770+). She was buried 18 December 1807 at Sulgen — the same day as her son Hans Ulrich Stump.
+This 1735 Margreth is a different Sulgen Jung daughter from Anna Margaretha Jung (baptized 1731), who married Hans Konrad Stump in 1766.
 
 ## People
 
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — son
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — grandson
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — great-grandson
+- [Hans Jacob Jung](../../people/hans-jacob-jung.md) — father
+- [Maria Keller](../../people/maria-keller.md) — mother
+- [Anna Margaretha Jung](../../people/anna-margaretha-jung.md) — 1731 baptism names different parents

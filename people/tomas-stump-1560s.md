@@ -1,7 +1,6 @@
 ---
 name: Tomas Stump (c. 1560s)
 display_name: Tomas STUMP (c. 1560s)
-treeId: tomas-stump-1560s
 born: c.1560
 birth_place: Sulgen, Thurgau, Switzerland
 died: c.1629
@@ -9,6 +8,7 @@ death_place: Thurgau, Switzerland
 sex: male
 children:
   - ulrich-stump-1629
+status: hypothesis
 ---
 
 # Tomas Stump (c. 1560s)

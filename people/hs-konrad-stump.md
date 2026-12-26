@@ -19,13 +19,11 @@ spouses:
   - anna-margaretha-jung
 children:
   - hans-ulrich-stump
-  - hans-conrad-stump-1769
-  - hans-jacob-stump-1770
 ---
 
 # Hs. Konrad Stump (b. 1730)
 
-**Hans Konrad Stump** (baptized 30 October 1730) was the son of [Hans Conrad Stump Sr.](hans-conrad-stump-sr.md) and [Elssbeth Straub](elssbeth-straub.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Anna Margaretha Jung](anna-margaretha-jung.md) in 1766 and became the father of [Hans Ulrich Stump](hans-ulrich-stump.md), continuing the Swiss STUMP lineage through the late 18th century.
+**Hans Konrad Stump** (baptized 30 October 1730) was the son of [Hans Conrad Stump](hans-conrad-stump-1697.md) and [Elssbeth Straub](elssbeth-straub.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Anna Margaretha Jung](anna-margaretha-jung.md) in 1766 and became the father of [Hans Ulrich Stump](hans-ulrich-stump.md), continuing the Swiss STUMP lineage through the late 18th century.
 
 ## Life
 

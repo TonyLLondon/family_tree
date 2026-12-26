@@ -149,7 +149,11 @@ export default async function PersonPage({ params }: Props) {
         ? person.role
         : null;
   const researchStatus =
-    typeof parsed.data.research_status === "string" ? parsed.data.research_status : null;
+    typeof parsed.data.research_status === "string"
+      ? parsed.data.research_status
+      : person?.birthLinkStatus === "unconfirmed"
+        ? "unconfirmed parent"
+        : null;
   const treeId = typeof parsed.data.treeId === "string" ? parsed.data.treeId : person?.id;
   const pInfo = treeId ? photoInfoForPerson(treeId) : null;
   const photo = pInfo?.url ?? null;
@@ -221,6 +225,11 @@ export default async function PersonPage({ params }: Props) {
             {hasFamily && (
               <div className="flex flex-col gap-2 border-t border-zinc-100 pt-3">
                 <FamilyLinks label="Parents" people={[father, mother]} />
+                {person?.birthLinkStatus === "unconfirmed" ? (
+                  <p className="text-sm text-amber-800">
+                    Parent link unconfirmed — shown on the published tree until a record settles it.
+                  </p>
+                ) : null}
                 <FamilyLinks
                   label={spouses.length === 1 ? "Spouse" : "Spouses"}
                   people={spouses}

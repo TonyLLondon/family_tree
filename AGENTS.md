@@ -4,11 +4,31 @@
 
 | Asset | Role |
 |-------|------|
-| `family-tree.json` | **Single source of truth** for structured tree (web app). **Schema 2:** topology + rich optional fields (vitals, `alsoKnownAs`, `personPage`, etc.). **Master workflow:** edit JSON and/or `people/*.md` (`treeId`), then run `scripts/sync_family_tree_json.py` (vault overwrites, existing JSON preserved for unset fields). Validate: `scripts/validate_family_tree_json.py`. |
+| `family-tree.json` | **Single source of truth** for structured tree (web app). **Schema 2:** topology + rich optional fields (vitals, `alsoKnownAs`, `personPage`, `birthLinkStatus`, etc.). **Master workflow:** edit JSON for topology and published vitals; `people/*.md` (`treeId`) may fill empty JSON fields via `scripts/sync_family_tree_json.py`. Sync does not overwrite a JSON vital that is already set, and does not move parents. Validate: `scripts/validate_family_tree_json.py` and `scripts/validate_vault_identity.py`. |
 | `people/*.md` | One file per person; YAML frontmatter + prose + links. Planning: `ancestor-coverage-list.md`, `person-pages-extension-plan.md`. |
-| `ancestor-tracker.md` | **Ahnentafel ancestor chart** rooted at Archer/Sloan Lewis. Tracks every known direct-ancestor slot using standard genealogical numbering (father = 2n, mother = 2n+1). Coverage summary table, per-generation listings, surname index by region, and prioritised dead-ends list. Currently 302 known ancestors across 17 generations. See **Research approach** below. |
-| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). **`web/photo-map.json`** maps tree id → repo-relative image path (e.g. `media/images/portraits/…`) for chart + person sidebar. Dev: `cd web && npm install && npm run dev`. Deploy: see **Deployment (Vercel)** section below. See `web/README.md`. |
+| `ancestor-tracker.md` | **Ahnentafel ancestor chart** rooted at Archer/Sloan Lewis. Tracks every known direct-ancestor slot using standard genealogical numbering (father = 2n, mother = 2n+1). Generated from the JSON ancestor walk by `scripts/generate_ancestor_tracker.py`. Dead-end commentary and research notes stay hand-kept. Unconfirmed parent links are marked 🔗⚠. See **Research approach** below. |
+| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). **`web/photo-map.json`** maps tree id → repo-relative image path (e.g. `media/images/portraits/…`) for chart + person sidebar. Dev: `cd web && npm install && npm run dev`. **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
 | `projects/` | **Per-project operational folders.** Each is a self-contained workflow with its own `AGENTS.md` (playbook), `state.md` (live dashboard), `inbox/` (gitignored raw drops), `runner/` (scripts), `history/logs.md` (project changelog). Outputs land in canonical repo paths (`sources/corpus/`, `media/`, …). First instance: [`projects/ingest_source/`](projects/ingest_source/AGENTS.md) — source intake + transcription pipeline (probe → Tier A text-layer / Tier B full render / Tier C selective hits + `snippets/` → vision pass → publish). New long-running workflows should follow the same pattern. |
+| `policies/` | **Approved operating policies.** One markdown file per policy: `policies/<slug>.md`. See **Policies** below. |
+
+## Policies
+
+Approved policies live in [`policies/`](policies/). Each policy has a **slug**; the file name is that slug plus `.md`.
+
+| Slug | File | Role |
+|------|------|------|
+| `self-improving` | [policies/self-improving.md](policies/self-improving.md) | AI threads must propose policies; a proposal is unused until approved. |
+| `published-tree-identity` | [policies/published-tree-identity.md](policies/published-tree-identity.md) | One published person, one JSON id, one page; never reuse an id. |
+| `evidence-over-files` | [policies/evidence-over-files.md](policies/evidence-over-files.md) | A primary record beats JSON, YAML, tracker, and older pages. |
+| `hypothesis-pages` | [policies/hypothesis-pages.md](policies/hypothesis-pages.md) | Unlinked research pages may exist without a `treeId`. |
+| `generated-tracker` | [policies/generated-tracker.md](policies/generated-tracker.md) | `ancestor-tracker.md` is generated from JSON, not kept as a second tree. |
+| `json-topology` | [policies/json-topology.md](policies/json-topology.md) | Parent, spouse, and child links live in JSON; YAML kin must match. |
+| `json-vitals` | [policies/json-vitals.md](policies/json-vitals.md) | Published vitals live in JSON; YAML only fills blanks. |
+| `generated-coverage` | [policies/generated-coverage.md](policies/generated-coverage.md) | Coverage list is the JSON ancestor walk, not the GEDCOM. |
+| `identity-validator` | [policies/identity-validator.md](policies/identity-validator.md) | Vault check fails on identity, topology, vitals, tracker, or coverage drift. |
+| `published-confidence` | [policies/published-confidence.md](policies/published-confidence.md) | JSON may hold an unconfirmed parent link; the mark must stay visible. |
+
+Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
 ## Primary workflow (read → write)
 
@@ -29,6 +49,7 @@ Scripts (below) handle **sync, ingest, and validation**. They do not replace ope
 | `topics/` | Places, institutions, themes, and regional family hubs (`topics/index.md` hub). Includes former "line hubs" (Persia, Zara, Lewis/Stump, Evans/Cerpa-Pérez). |
 | `sources/*.md` | **Citation cards**: short summary, links to people, pointer into corpus. Optional YAML `corpus:` + `kind: pdf\|web`. |
 | `index.md` | Vault map (tables for `media/` layout). |
+| `policies/` | Approved policies, one file per slug (`policies/<slug>.md`). Working vault, not reader-facing genealogy. |
 | `manual/` | **Inbox** for raw drops: **read**, then **move** cited images and source documents into **`media/`** or **`sources/corpus/<slug>/`**, and integrate prose into `people/`, `stories/`, etc.—**never delete** the binaries; only **relocate** them. See `manual/README.md`. |
 
 **Regional hubs (in `topics/`):** `topics/persia.md` (Persia trunk); `topics/zara-italy-dalmatia.md` (Zara); `topics/evans-cerpa-perez-london-chile.md` (London Evans × Chile).
@@ -68,7 +89,9 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 **Vault prose and markdown:** do not add unmaintained repo-wide “rewrite” scripts over `people/`, `topics/`, `stories/`, or `sources/corpus/` (regex sweeps, batch find-replace tools, etc.). Prefer deliberate, reviewable edits—e.g. focused chat sessions or small hand-edited diffs—so tone, links, and evidence stay accurate.
 
 - `validate_family_tree_json.py` — validate `family-tree.json` (schema 1 or 2).
-- `sync_family_tree_json.py` — apply `people/*.md` (`treeId`) + keep hand-edited JSON fields. Vault-only (no GEDCOM). `merge_gedcom_vitals_into_family_tree.py` is a backward-compatible wrapper.
+- `validate_vault_identity.py` — fail on slug `treeId`s, YAML/JSON parent or vital disagreement, tracker drift, or coverage-list drift.
+- `sync_family_tree_json.py` — fill empty JSON vitals from `people/*.md` (`treeId`); JSON wins when a field is already set. Does not move topology or overwrite display names. Vault-only (no GEDCOM). `merge_gedcom_vitals_into_family_tree.py` is a backward-compatible wrapper.
+- `generate_ancestor_tracker.py` — rebuild ancestor slot tables in `ancestor-tracker.md` from the JSON walk; preserve dead-end commentary.
 - `ingest_source.py` — corpus PDF/web ingest + provenance (`--no-page-markers` to skip `<!-- page N -->` breaks). **Web:** optional `--public-url` when `--url` is a fetch-only endpoint (e.g. MediaWiki REST HTML); **403** from Wikimedia falls back to **curl** for the same URL.
 - `batch_pdf_extract.py` — run `ingest_source.py pdf` for each row in `sources/corpus/pdf-ingest-manifest.yaml` (use `.venv/bin/python scripts/batch_pdf_extract.py`).
 - `ingest_all_media_pdfs.py` — ingest `media/**/*.pdf` not yet in corpus; **default easy tier** skips charts, NYPL scan folders `…/1/`–`9/`, and PDFs **>12 MiB**; `--all` for full sweep (`--dry-run`, `--limit N`).
@@ -76,7 +99,9 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `generate_corpus_bibliography.py` — regenerate `sources/corpus-bibliography.md` (one inbound link per `corpus/<slug>/`).
 - `corpus_extract_health.py` — optional inventory of thin machine extracts (still **read** `transcription*` / `translation*` / `reference.md` / PDFs in the bundle).
 - `marker_reextract.py` — re-extract broken `extracted.pdf.md` files using **marker-pdf** (Surya OCR). Handles image-only scans, RTL scripts (Farsi/Arabic), multi-column layouts, and Google Books doubled-text artifacts that `pymupdf4llm` cannot. Single: `--slug <slug>`; batch: `--manifest sources/corpus/reextract-manifest.yaml`. Use `--force-ocr` for image-only PDFs, `--backup` to keep old `.bak`. Manifest (`reextract-manifest.yaml`) lists all broken files with strategy/priority.
-- `generate_ancestor_coverage_list.py`, `validate_family_tree_json.py` — tooling; read before changing outputs.
+- `generate_ancestor_coverage_list.py` — rebuild `people/ancestor-coverage-list.md` from the JSON ancestor walk rooted at Archer `I7` and Sloan `I6`.
+
+**Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (corpus `reference.md` links), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
 
 ## Deployment (Vercel)
 
@@ -84,7 +109,26 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 
 **GitHub repo:** `TonyLLondon/family_tree` (private). Vercel auto-deploys on every push to `main`.
 
-**Pre-push (repo root):** `make preflight` — same first two steps as Vercel `npm run build` (corpus link check + `copy-static-files.mjs`). `make preflight-full` adds `validate_family_tree_json.py`. `make build` runs the full production build locally.
+### Pre-deploy preflight (`Makefile`)
+
+Vercel runs `web/package.json` **`build`** in order:
+
+1. `web/scripts/check-markdown-links.mjs` — every `sources/corpus/<slug>/reference.md` internal link must resolve (same rules as `web/lib/vaultLinks.ts`); path-like link text ending in `.md` fails the build.
+2. `web/scripts/copy-static-files.mjs` — copies `media/`, `sources/corpus/`, and repo-root `family-tree.json` into `web/public/files/`.
+3. `next build`
+
+If step 1 fails, the deployment never updates production (no new static copy, no SSG). **Run preflight before pushing large vault or corpus changes to `main`.**
+
+From the **repository root** (not `web/`):
+
+| Target | What it runs |
+|--------|----------------|
+| `make preflight` | Steps **1–2** only — Vercel-aligned, usually tens of seconds |
+| `make preflight-full` | `preflight` + `scripts/validate_family_tree_json.py` (needs `.venv`) |
+| `make build` | Full steps **1–3** — local production build (`cd web && npm run build`) |
+| `make check-links` | Corpus link check only |
+| `make check-copy` | Static file mirror only |
+| `make help` | Lists targets |
 
 **Vercel project settings:**
 
@@ -190,7 +234,7 @@ Treat **reader-facing genealogy** as distinct from **working vault** material.
 | Audience / role | Paths | Voice |
 |-----------------|-------|--------|
 | **Prose & engagement** | `people/*.md`, `topics/*.md`, `stories/*.md` | Continuous prose: clear biographical or topical writing that a non-genealogist can read. Lead with people, places, and story; explain context in plain language. |
-| **Working vault** | `research/`, `manual/`, `index.md`, `sources/*.md` cards, `sources/corpus/*` extracts | Operational detail is fine: tables, filing codes, wishlists, GEDCOM/file-level provenance, sync notes, “next steps.” |
+| **Working vault** | `research/`, `manual/`, `index.md`, `policies/`, `sources/*.md` cards, `sources/corpus/*` extracts | Operational detail is fine: tables, filing codes, wishlists, GEDCOM/file-level provenance, sync notes, “next steps.” |
 
 **Banned in reader-facing prose (`people/`, `topics/`, `stories/`):** corrective “It is **X**, not **Y**” / “This is **A**, not **B**” sentences (and close variants). State what the evidence shows; avoid preachy negation and AI-style contrast framing.
 
@@ -229,6 +273,12 @@ mcpbundles call browser-navigate-d4c --as mcpbundles_prod --server browser -- ur
 ```
 
 **Tehran Gazette / NLIR 1373:** IA often lacks our PDF filenames — see [research/tehran-gazette-ia-acquisition.md](research/tehran-gazette-ia-acquisition.md) and [sources/wishlist/tehran-gazette-nlir1373.md](sources/wishlist/tehran-gazette-nlir1373.md). Browser target: [Asmane Ketab 4-vol listing](https://asmaneketab.ir/product/%d8%b1%d9%88%d8%b2%d9%86%d8%a7%d9%85%d9%87-%d9%88%d9%82%d8%a7%db%8c%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%db%8c%d9%87/) → Picofile `vaqetefie.rar`.
+
+## Closing messages
+
+This is core agent guidance in `AGENTS.md`, not a policy file.
+
+Every AI reply in this repository ends with **Proposed next steps**: a short list of concrete follow-on actions the user can approve, skip, or redirect. If the current task is finished, say so and still name the next useful vault or research step.
 
 ## Conventions
 

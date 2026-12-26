@@ -5,24 +5,22 @@ gedcom: "@I150@"
 sex: male
 spouses:
   - maria-keller
-children:
-  - anna-margaretha-jung
 ---
 
 # Hans Jacob Jung
 
-Hans Jacob Jung of Sulgen, Thurgau, was the father of [Anna Margaretha Jung](anna-margaretha-jung.md). His wife was **Maria Keller**, identified from their daughter Margaretha's baptism record (FVKB-M51, 24 July 1735 at Sulgen). The working tree had I150 as a single-parent stub in union F75 with no wife — Maria Keller fills that gap.
+Hans Jacob Jung of Sulgen, Thurgau, was the husband of **Maria Keller**. Their daughter **Margreth Jung** was baptized on **24 July 1735** at Sulgen (FVKB-M51). [Anna Margaretha Jung](anna-margaretha-jung.md), baptized in 1731, is the daughter of [Hanss Ulrich Jung](hanss-ulrich-jung.md) and [Margreth Mockh](margreth-mockh.md).
 
 ## Family
 
-- Wife: Maria Keller.
-- Children include [Anna Margaretha Jung](anna-margaretha-jung.md) per F75.
+- Wife: [Maria Keller](maria-keller.md).
+- Daughter: Margreth Jung, baptized 24 July 1735, Sulgen.
 
 ## Evidence
 
 | Record | Event | Source record |
 |--------|-------|--------|
-| FVKB-M51 | Daughter's baptism — 24 Jul 1735, Sulgen | [reference](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md) |
+| FVKB-M51 | Daughter Margreth's baptism — 24 Jul 1735, Sulgen | [reference](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md) |
 
 **treeId** **I150** — union F75.
 

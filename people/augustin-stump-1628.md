@@ -1,7 +1,6 @@
 ---
 name: Augustin Stump (1628)
 display_name: Augustin STUMP (b. 1628)
-treeId: augustin-stump-1628
 born: 1628-12-22
 birth_place: Sulgen, Thurgau, Switzerland
 christened: 1628-12-22
@@ -15,6 +14,7 @@ spouses:
   - barbel-rutershausser
 children:
   - caspar-stump-1662
+status: hypothesis
 ---
 
 # Augustin Stump (b. 1628)

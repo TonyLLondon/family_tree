@@ -13,8 +13,6 @@ spouses:
   - eliza-knecht
 children:
   - dorothea-knecht
-  - george-theodore-knecht
-  - eliza-sarah-victoria-knecht
 ---
 
 # George Knecht (c. 1815–1898)

@@ -1,19 +1,17 @@
 ---
 name: Hanss Ulrich Jung  
 display_name: Hans Ulrich JUNG (early 1700s)
-treeId: hanss-ulrich-jung
 also_known_as:
   - Hans Ulrich Jung
   - Hanss Ulrich Jung
 born: c.1700
 birth_place: Sulgen, Thurgau, Switzerland
 sex: male
-father: johannes-jung-1667
-mother: barbara-muntz
 spouses:
   - margreth-mockh
 children:
   - anna-margaretha-jung
+treeId: I744
 ---
 
 # Hanss Ulrich Jung (early 1700s)

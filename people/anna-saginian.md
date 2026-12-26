@@ -10,8 +10,6 @@ sex: female
 ethnicity: Armenian
 role: Court and diplomatic circles (via marriage to Edward Burgess); in Leicester by 1880
 era: Qajar
-father: daoud-khan-saginian
-mother: unknown
 spouses:
   - edward-burgess
 children:
@@ -20,6 +18,7 @@ siblings:
   - tamar-saginian
 marriage_1851: edward-burgess
 generation: 2
+father: daoud-khan-saginian
 ---
 
 # Anna Saginian

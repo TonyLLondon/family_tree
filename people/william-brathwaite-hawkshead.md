@@ -4,7 +4,6 @@ treeId: I619
 born: 1614-10-02
 born_place: Hawkshead, Lancashire, England
 sex: male
-father: william-brathwaite-senior
 spouses:
   - sibell-mackreth
 children:

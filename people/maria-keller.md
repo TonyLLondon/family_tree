@@ -4,18 +4,16 @@ treeId: I632
 sex: female
 spouses:
   - hans-jacob-jung
-children:
-  - anna-margaretha-jung
 ---
 
 # Maria Keller
 
-Maria Keller was the wife of [Hans Jacob Jung](hans-jacob-jung.md) and mother of [Anna Margaretha Jung](anna-margaretha-jung.md) (b. 24 Jul 1735, Sulgen). She is identified in her daughter's baptism record at Sulgen (FVKB-M51).
+Maria Keller was the wife of [Hans Jacob Jung](hans-jacob-jung.md) and mother of **Margreth Jung**, baptized **24 July 1735** at Sulgen. She is named in that daughter's baptism record (FVKB-M51). [Anna Margaretha Jung](anna-margaretha-jung.md), baptized in 1731, is the daughter of [Hanss Ulrich Jung](hanss-ulrich-jung.md) and [Margreth Mockh](margreth-mockh.md).
 
 ## Family
 
 - Husband: [Hans Jacob Jung](hans-jacob-jung.md)
-- Daughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (b. 1735, Sulgen, Thurgau)
+- Daughter: Margreth Jung (baptized 24 July 1735, Sulgen)
 
 ## Evidence
 

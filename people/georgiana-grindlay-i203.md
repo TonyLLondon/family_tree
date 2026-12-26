@@ -9,9 +9,8 @@ sex: female
 spouses:
   - david-fensom-i202
 children:
-  - david-william-fensom-i292
   - georgina-fensom-i205
-  - annie-fensom-i291
+  - david-william-fensom-i292
 ---
 
 # Georgiana Talbot Grindlay

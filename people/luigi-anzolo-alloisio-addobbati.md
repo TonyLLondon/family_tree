@@ -13,6 +13,7 @@ spouses:
   - maddelena-plarino
 children:
   - vincenzo-giovanni-domenico-valentino-addobbati
+  - dr-pietro-addobbati
 ---
 
 # Luigi Anzolo Alloisio Addobbati

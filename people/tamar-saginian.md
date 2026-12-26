@@ -15,13 +15,12 @@ sex: female
 ethnicity: Armenian
 role: Youngest Saginian sister; married into Qajar court medicine (Dr. Cormick Jr., born Tabriz)
 era: Qajar
-father: daoud-khan-saginian
-mother: unknown
 siblings:
   - anna-saginian
 spouses:
   - william-cormick
 generation: 2
+father: daoud-khan-saginian
 ---
 
 # Tamar Saginian

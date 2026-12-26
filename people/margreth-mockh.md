@@ -1,7 +1,6 @@
 ---
 name: Margreth Mockh
 display_name: Margreth MOCKH (early 1700s)  
-treeId: margreth-mockh
 also_known_as:
   - Margaretha Mockh
   - Margreth Mock
@@ -10,12 +9,11 @@ birth_place: Sulgen, Thurgau, Switzerland
 christened: 1706-01-10
 christening_place: Sulgen, Thurgau, Switzerland
 sex: female
-father: johannes-mockh-1662
-mother: margaretha-schoenholtzer
 spouses:
   - hanss-ulrich-jung
 children:
   - anna-margaretha-jung
+treeId: I745
 ---
 
 # Margreth Mockh (early 1700s)

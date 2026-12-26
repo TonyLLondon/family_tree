@@ -1,7 +1,6 @@
 ---
 name: Barbel Schmidhusser
 display_name: Barbel SCHMIDHUSSER (early 1600s)
-treeId: barbel-schmidhusser
 also_known_as:
   - Barbara Schmidhusser
   - Barbel Schmidhauser
@@ -12,6 +11,7 @@ spouses:
   - barttli-jung
 children:
   - hanss-jung
+status: hypothesis
 ---
 
 # Barbel Schmidhusser (early 1600s)

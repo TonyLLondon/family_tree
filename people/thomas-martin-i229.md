@@ -8,8 +8,6 @@ sex: male
 father: william-martin-i231
 spouses:
   - elizabeth-moran-i230
-children:
-  - rosina-a-martin-i104
 ---
 
 # Thomas Martin

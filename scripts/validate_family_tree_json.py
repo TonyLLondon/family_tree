@@ -158,6 +158,7 @@ def main() -> int:
         "role",
         "era",
         "personPage",
+        "birthLinkStatus",
     })
     for pid, rec in people.items():
         if rec.get("id") != pid:
@@ -184,6 +185,13 @@ def main() -> int:
                 if v is not None and not isinstance(v, str):
                     print(f"people[{pid}] {sk} must be string or null", file=sys.stderr)
                     errs += 1
+            bls = rec.get("birthLinkStatus")
+            if bls is not None and bls != "unconfirmed":
+                print(
+                    f"people[{pid}] birthLinkStatus must be 'unconfirmed' or omitted",
+                    file=sys.stderr,
+                )
+                errs += 1
         bu = rec.get("birthUnionId")
         if bu is not None and bu not in unions:
             print(f"people[{pid}] birthUnionId {bu!r} missing from unions", file=sys.stderr)
@@ -278,8 +286,8 @@ def main() -> int:
             "(same as ahnentafel walk; not spouses unless they are a parent in a birth union)."
         )
         print(
-            "Note: duplicate individuals in JSON (e.g. Fensom I202 vs I294) can leave "
-            "real ancestors listed as ‘outside’ until unions are merged."
+            "Note: duplicate individuals in JSON can leave real ancestors listed as "
+            "‘outside’ until unions are merged."
         )
         print(f"In closure: {len(direct)} individuals (roots {', '.join(roots)})")
         print(

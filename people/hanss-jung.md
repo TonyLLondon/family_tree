@@ -1,7 +1,6 @@
 ---
 name: Hanss Jung
 display_name: Hans JUNG (c. 1640s)
-treeId: hanss-jung
 also_known_as:
   - Hans Jung
 born: 1631-05-19
@@ -15,6 +14,7 @@ spouses:
   - anna-marstetter
 children:
   - johannes-jung-1667
+status: hypothesis
 ---
 
 # Hans Jung (c. 1640s)

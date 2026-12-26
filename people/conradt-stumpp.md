@@ -1,6 +1,5 @@
 ---
 name: Conradt Stumpp  
-treeId: conradt-stumpp-1560
 born: c. 1500-1510
 died: 1560-08-11
 death_place: Switzerland (likely Thurgau region)
@@ -10,6 +9,7 @@ children:
   - elsbeth-stump-1534 # confirmed daughter (as Cunrat Stump)
 spouse: margreth-zaellerin # potential wife
 alsoKnownAs: Cunrat Stump
+status: hypothesis
 ---
 
 # Conradt Stumpp (c. 1490-1560)

@@ -6,7 +6,7 @@ sex: female
 spouses:
   - jacob-stump-1606
 children:
-  - augustin-stump-1628
+  - augustin-stumpf
 ---
 
 # Barbel Cuntz

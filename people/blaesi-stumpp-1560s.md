@@ -1,7 +1,6 @@
 ---
 name: Blaesi Stumpp (c. 1560s)
 display_name: Blaesi STUMPP (c. 1560s)
-treeId: blaesi-stumpp-1560s
 born: c.1560
 birth_place: Sulgen, Thurgau, Switzerland
 died: 1629-10-07
@@ -17,6 +16,7 @@ children:
   - caspar-stumpp-1596
   - ursula-stumpp-1599
   - blaesi-stumpp-1601
+status: hypothesis
 ---
 
 # Blaesi Stumpp (c. 1560s)

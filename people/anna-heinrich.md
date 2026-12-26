@@ -7,19 +7,16 @@ father: johannes-heinrich
 mother: anna-duenner
 spouses:
   - hans-jacob-stump-1674
-children:
-  - hans-conrad-stump
 ---
 
 # Anna Heinrich
 
-**Anna Heinrich** married [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md) and was mother of [Hans Conrad Stump (b. 1702)](hans-conrad-stump.md). Birth and death details are not in the working-tree excerpt. Parents: [Johannes Heinrich](johannes-heinrich.md) and [Anna Duenner](anna-duenner.md).
+**Anna Heinrich** married [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md). Birth and death details are not in the working-tree excerpt. Parents: [Johannes Heinrich](johannes-heinrich.md) and [Anna Duenner](anna-duenner.md).
 
 ## Family
 
 - Husband: [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md).
 - Parents: [Johannes Heinrich](johannes-heinrich.md); [Anna Duenner](anna-duenner.md).
-- Children: [Hans Conrad Stump (b. 1702)](hans-conrad-stump.md).
 
 ## Evidence
 

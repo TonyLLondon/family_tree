@@ -8,8 +8,6 @@ sex: female
 father: william-moran-i232
 spouses:
   - thomas-martin-i229
-children:
-  - rosina-a-martin-i104
 ---
 
 # Elizabeth Moran

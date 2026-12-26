@@ -1,7 +1,6 @@
 ---
 name: Barttli Jung
 display_name: Barttli JUNG (early 1600s)
-treeId: barttli-jung
 also_known_as:
   - Bartholomew Jung
   - Bartel Jung
@@ -12,6 +11,7 @@ spouses:
   - barbel-schmidhusser
 children:
   - hanss-jung
+status: hypothesis
 ---
 
 # Barttli Jung (early 1600s)

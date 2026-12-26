@@ -9,12 +9,12 @@ christening_place: Sulgen, Thurgau, Switzerland
 died: 1729-12-09
 death_place: Sulgen, Thurgau, Switzerland
 sex: male
-father: augustin-stump-1628
-mother: barbel-rutershausser
 spouses:
   - dorothea-brueschwiler
 children:
   - hans-conrad-stump-1697
+father: augustin-stumpf
+mother: barbara-rutershauer
 ---
 
 # Caspar Stump (b. 1662)

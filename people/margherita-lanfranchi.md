@@ -7,8 +7,6 @@ birth_place: Zara, Dalmatia
 died: 1749
 death_place: Zara, Dalmatia
 sex: female
-father: francesco-lanfranchi
-mother: margaritta-doriceo
 spouses:
   - d-daniele-addobbati
 children:

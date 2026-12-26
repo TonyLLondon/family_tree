@@ -175,7 +175,7 @@ export function buildBloodlineData(tree: FamilyTree): BloodlineData {
   const allIds = [
     "I1", "I2", "I3", "I5", "I6", "I7", "I9", "I11", "I15", "I16", "I20", "I23", "I29",
     "I30", "I31", "I32", "I33", "I34", "I35", "I36", "I37", "I38",
-    "I140", "I142", "I144", "I146", "I148", "I151", "I153", "I163", "I165",
+    "I140", "I142", "I144", "I146", "I148", "I686", "I153", "I684", "I682",
   ];
   const photos = buildPhotoInfoMap(allIds);
   const n = (id: string, role: string, places?: string) => makeNode(tree, id, role, photos, places);
@@ -265,17 +265,17 @@ export function buildBloodlineData(tree: FamilyTree): BloodlineData {
       addobbati: n("I30", "Procurator & Head, University of Citizens", "Zara"),
     },
     {
-      era: "1702",
+      era: "1697 – 1702",
       leftBg: KONSTANZ_1633,
       rightBg: ZARA_SANDRART,
-      stump: n("I148", "", "Thurgau"),
+      stump: n("I148", "", "Sulgen, Thurgau"),
       addobbati: n("I31", "Citizen of Zara", "Bergamo → Zara"),
     },
     {
-      era: "1674 – 1676",
+      era: "1662 – 1676",
       leftBg: THURGAU_LANDSCAPE,
       rightBg: NIN_GATE,
-      stump: n("I151", "", "Buchackern, Thurgau"),
+      stump: n("I686", "", "Sulgen, Thurgau"),
       addobbati: n("I32", "Captain of Cuirassiers", "Venetian Dalmatia"),
     },
     {
@@ -286,17 +286,17 @@ export function buildBloodlineData(tree: FamilyTree): BloodlineData {
       addobbati: n("I33", "", "Zara"),
     },
     {
-      era: "1596 – 1630",
+      era: "1606 – 1630",
       leftBg: SWISS_MERIAN,
       rightBg: ZARA_SANDRART,
-      stump: n("I163", "", "Buchackern, Thurgau"),
+      stump: n("I684", "", "Sulgen, Thurgau"),
       addobbati: n("I34", "Notary", "Zara"),
     },
     {
-      era: "1565 – 1610",
+      era: "1580 – 1610",
       leftBg: KONSTANZ_1633,
       rightBg: BERGAMO_1450,
-      stump: n("I165", "Earliest known Stump", "Sulgen, Thurgau"),
+      stump: n("I682", "Earliest known Stump", "Sulgen, Thurgau"),
       addobbati: n("I35", "Notary, created citizen", "Bergamo → Zara"),
     },
     {

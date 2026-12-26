@@ -8,8 +8,6 @@ died: 1807-03-26
 death_place: Leicester, Leicestershire
 sex: male
 occupation: Farmer and Frasier
-father: john-burgess
-mother: hannah-burgess
 spouses:
   - sarah-airey
 children:

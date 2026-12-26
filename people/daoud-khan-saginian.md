@@ -18,17 +18,12 @@ sex: male
 ethnicity: Georgian-born; integrated into Armenian community in Iran
 role: Sartip (Brigadier General); commander of Qajar forces in Shiraz and Isfahan under Fath Ali Shah
 era: Qajar
-father: unknown
-mother: unknown
 siblings:
   - Zaal Saginskilli / Zaal Saginean (brother)
-children:
-  - Goorgen Khan Saginian (oldest son; sarhang/colonel; died in his 40s — Yaghoubian 2014)
-  - anna-saginian (eldest daughter)
-  - tamar-saginian (youngest daughter)
-  - two unnamed merchant brothers (predeceased Anna by 1880)
-  - two unnamed sisters (incl. widow of Aga Pedros)
 generation: 1
+children:
+  - anna-saginian
+  - tamar-saginian
 ---
 
 # Daoud Khan Saginian ("Mayor Khan")

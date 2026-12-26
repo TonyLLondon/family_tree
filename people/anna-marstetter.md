@@ -1,7 +1,6 @@
 ---
 name: Anna Marstetter
 display_name: Anna MARSTETTER (c. 1645)
-treeId: anna-marstetter
 born: c.1645
 birth_place: Sulgen, Thurgau, Switzerland
 sex: female
@@ -9,6 +8,7 @@ spouses:
   - hanss-jung
 children:
   - johannes-jung-1667
+status: hypothesis
 ---
 
 # Anna Marstetter (c. 1645)

@@ -7,12 +7,12 @@ birth_place: Zara, Dalmatia
 died: 1811
 death_place: before 1811
 sex: female
-father: pietro-plarino
-mother: margherita-canova
 spouses:
   - luigi-anzolo-alloisio-addobbati
 children:
   - vincenzo-giovanni-domenico-valentino-addobbati
+  - dr-pietro-addobbati
+father: pietro-plarino
 ---
 
 # Maddelena Plarino

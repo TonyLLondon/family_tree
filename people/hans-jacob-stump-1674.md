@@ -12,13 +12,11 @@ father: augustin-stumpf
 mother: barbara-rutershauer
 spouses:
   - anna-heinrich
-children:
-  - hans-conrad-stump
 ---
 
 # Hans Jacob Stump (b. 1674)
 
-This is the **earlier** **Hans Jacob** on the strict **Sulgen** line: father of [Hans Conrad Stump (b. 1702)](hans-conrad-stump.md). The working tree reuses the same full name for his descendant [Hans Jacob Stump (b. 1800)](hans-jacob-stump-1800.md) on **Marc**’s branch—two different men, two different centuries.
+**Hans Jacob Stump** (baptized 13 September 1674) of **Buchackern** and **Sulgen** married [Anna Heinrich](anna-heinrich.md) in 1701. The 1697 Sulgen baptism of [Hans Conrad Stump](hans-conrad-stump-1697.md) names [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md) as that child’s parents. The working tree reuses the same full name for the later [Hans Jacob Stump (b. 1800)](hans-jacob-stump-1800.md) on **Marc**’s branch.
 
 ## Life
 
@@ -30,7 +28,6 @@ This is the **earlier** **Hans Jacob** on the strict **Sulgen** line: father of 
 
 - Wife: [Anna Heinrich](anna-heinrich.md).
 - Parents: [Augustin Stumpf](augustin-stumpf.md); [Barbara Rutershauer](barbara-rutershauer.md).
-- Children: [Hans Conrad Stump (b. 1702)](hans-conrad-stump.md).
 
 ## Evidence
 

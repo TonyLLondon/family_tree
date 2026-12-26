@@ -5,13 +5,10 @@ gedcom: "@I163@"
 born: 1596-10-26
 birth_place: Sulgen, Thurgau, Switzerland
 sex: male
-father: blaesi-stump
-mother: helena-bruewschwyler
 spouses:
   - anna-schuemperli
-children:
-  - augustin-stumpf
-  - blasius-stump-1631
+father: blaesi-stump
+mother: madalena-bruewschwyler
 ---
 
 # Caspar Stumpp

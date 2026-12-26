@@ -7,12 +7,12 @@ birth_place: Buchackern, Thurgau, Switzerland
 died: 1679-02-27
 death_place: Sulgen, Thurgau, Switzerland
 sex: male
-father: caspar-stumpp
-mother: anna-schuemperli
 spouses:
   - barbara-rutershauer
 children:
   - hans-jacob-stump-1674
+father: jacob-stump-1606
+mother: barbel-cuntz
 ---
 
 # Augustin Stumpf

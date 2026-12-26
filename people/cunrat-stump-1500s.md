@@ -1,7 +1,6 @@
 ---
 name: Cunrat Stump (early 1500s)
 display_name: Cunrat STUMP (c. 1500-1510)
-treeId: cunrat-stump-1500s
 born: c.1500-1510
 birth_place: Zürich area, Switzerland
 died: 1560-08-11
@@ -12,6 +11,7 @@ spouses:
   - margreth-zaellerin
 children:
   - elsbeth-stump-1534
+status: hypothesis
 ---
 
 # Cunrat Stump (c. 1500-1510)

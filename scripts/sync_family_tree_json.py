@@ -2,20 +2,22 @@
 """
 Sync optional person fields into family-tree.json from people/*.md frontmatter.
 
-family-tree.json is the sole structured master. This script applies vault
-frontmatter (people/*.md with treeId) on top of whatever is already in the JSON,
-preserving hand-edited fields.
+family-tree.json is the sole structured master. This script fills empty JSON
+fields from vault frontmatter (people/*.md with treeId). A JSON vital that is
+already set is left unchanged. Display names are not overwritten. Topology is
+not moved.
 
 Order per person:
-  1. Keep existing optional keys already in JSON (hand edits preserved).
-  2. Apply people/*.md frontmatter for matching treeId — any key present in YAML overwrites.
+  1. Keep existing optional keys already in JSON.
+  2. Fill a blank JSON field from people/*.md frontmatter for the matching treeId.
+  3. Set personPage from the matching page when JSON has none.
 
   .venv/bin/python scripts/sync_family_tree_json.py
   .venv/bin/python scripts/sync_family_tree_json.py --dry-run
 
-YAML → JSON (when set in frontmatter):
+YAML → JSON (only when the JSON field is empty):
   born, died, birth_place, death_place, sex, also_known_as, nationality, burial, role, era,
-  born_alt → birthDateAlt, display_name → displayName (optional override)
+  born_alt → birthDateAlt
 
 See AGENTS.md and meta.coverage in family-tree.json after run.
 """
@@ -49,7 +51,6 @@ SYNC_KEYS = frozenset(
         "burialPlace",
         "role",
         "era",
-        "displayNameOverride",
         "personPage",
     }
 )
@@ -142,12 +143,6 @@ def vault_record_from_file(path: Path) -> tuple[str, dict] | None:
     if alt_b:
         rec["birthDateAlt"] = alt_b
 
-    disp_raw = fm.get("display_name")
-    if isinstance(disp_raw, str):
-        disp = disp_raw.strip()
-        if disp and disp.lower() != "unknown":
-            rec["displayNameOverride"] = disp
-
     rec["personPage"] = f"people/{path.name}"
     return tid, rec
 
@@ -169,16 +164,17 @@ def is_empty(v) -> bool:
 
 
 def merge_person(existing: dict, vault: dict) -> dict:
-    """Merge: existing JSON fields preserved, then vault overwrites."""
-    out: dict = {}
-    for k in SYNC_KEYS:
-        if k in existing and not is_empty(existing[k]):
-            out[k] = existing[k]
-
+    """Keep JSON values; fill blanks from YAML. Do not overwrite displayName."""
+    out = dict(existing)
     for k, v in vault.items():
-        if not is_empty(v):
+        if k not in SYNC_KEYS or is_empty(v):
+            continue
+        if k == "personPage":
+            if is_empty(out.get("personPage")):
+                out["personPage"] = v
+            continue
+        if is_empty(out.get(k)):
             out[k] = v
-
     return out
 
 
@@ -203,37 +199,28 @@ def main() -> int:
         if v:
             n_vault += 1
         merged = merge_person(rec, v)
-
-        for k in list(rec.keys()):
-            if k in SYNC_KEYS:
-                del rec[k]
-        for k, val in merged.items():
-            if k == "displayNameOverride":
-                continue
-            if not is_empty(val):
-                rec[k] = val
-        ovr = merged.get("displayNameOverride")
-        if ovr:
-            rec["displayName"] = ovr
+        rec.clear()
+        rec.update(merged)
 
     data["schemaVersion"] = 2
     meta = data.setdefault("meta", {})
     cov = meta.setdefault("coverage", {})
     cov["perPersonFields"] = [
         "id",
-        "displayName — overridden when people/*.md sets display_name",
+        "displayName",
         "birthUnionId",
         "spouseUnionIds",
         "personPage — repo-relative people/*.md when treeId set",
         "sex, birthDate, deathDate, birthPlace, deathPlace (optional)",
         "birthDateAlt — alternate birth from research",
         "alsoKnownAs[], nationality, role, era, burialPlace (optional)",
+        "birthLinkStatus — unconfirmed when the parent link is still held",
     ]
     cov.pop("omittedFromGedcom", None)
     cov["intent"] = (
         "family-tree.json is the sole structured master. "
-        "people/*.md frontmatter (treeId) updates optional fields via sync. "
-        "Narrative and citations stay in Markdown and sources/."
+        "people/*.md frontmatter (treeId) fills empty optional fields via sync. "
+        "JSON vitals win when already set. Narrative and citations stay in Markdown and sources/."
     )
     meta["note"] = (
         "Sole authoritative structured tree for this repository and web app. "

@@ -1,22 +1,23 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 712,
-    "unionCount": 268,
-    "edgeCount": 967,
+    "personCount": 711,
+    "unionCount": 267,
+    "edgeCount": 965,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
       "lineageGraph": "Full set of individuals and family unions from the 2020 RootsMagic/MyHeritage export: same person and family counts as that .ged (571 INDI, 206 FAM).",
       "perPersonFields": [
         "id",
-        "displayName — overridden when people/*.md sets display_name",
+        "displayName",
         "birthUnionId",
         "spouseUnionIds",
         "personPage — repo-relative people/*.md when treeId set",
         "sex, birthDate, deathDate, birthPlace, deathPlace (optional)",
         "birthDateAlt — alternate birth from research",
-        "alsoKnownAs[], nationality, role, era, burialPlace (optional)"
+        "alsoKnownAs[], nationality, role, era, burialPlace (optional)",
+        "birthLinkStatus — unconfirmed when the parent link is still held"
       ],
       "perUnionFields": [
         "id",
@@ -24,7 +25,7 @@
         "childIds",
         "marriageDate (when present in GED MARR)"
       ],
-      "intent": "family-tree.json is the sole structured master. people/*.md frontmatter (treeId) updates optional fields via sync. Narrative and citations stay in Markdown and sources/."
+      "intent": "family-tree.json is the sole structured master. people/*.md frontmatter (treeId) fills empty optional fields via sync. JSON vitals win when already set. Narrative and citations stay in Markdown and sources/."
     }
   },
   "people": {
@@ -731,7 +732,7 @@
     "I147": {
       "id": "I147",
       "displayName": "Anna Margaretha JUNG",
-      "birthUnionId": "F75",
+      "birthUnionId": "F272",
       "spouseUnionIds": [
         "F73"
       ],
@@ -748,17 +749,17 @@
     },
     "I148": {
       "id": "I148",
-      "displayName": "Hans Conrad STUMP (b. 1702)",
+      "displayName": "Hans Conrad STUMP (b. 1697)",
       "birthUnionId": "F248",
       "spouseUnionIds": [
         "F74",
         "F249"
       ],
-      "birthDate": "1702",
-      "deathDate": "ABT 1735",
+      "birthDate": "1697-05-30",
+      "deathDate": "c.1735",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
       "deathPlace": "Sulgen, Thurgau, Switzerland",
-      "personPage": "people/hans-conrad-stump.md",
+      "personPage": "people/hans-conrad-stump-1697.md",
       "sex": "M"
     },
     "I149": {
@@ -833,7 +834,8 @@
       "birthPlace": "Buchackern, Thurgau, Switzerland",
       "deathPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/augustin-stumpf.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I154": {
       "id": "I154",
@@ -1571,19 +1573,6 @@
       "personPage": "people/georgina-fensom-i205.md",
       "sex": "F"
     },
-    "I206": {
-      "id": "I206",
-      "displayName": "David Fensom",
-      "birthUnionId": "F103",
-      "spouseUnionIds": [
-        "F106"
-      ],
-      "birthDate": "OCT 1864",
-      "deathDate": "JUN 1929",
-      "birthPlace": "Islington, London, England, United Kingdom",
-      "deathPlace": "Islington, London, England, United Kingdom",
-      "sex": "M"
-    },
     "I207": {
       "id": "I207",
       "displayName": "Ellen Fensom",
@@ -1668,9 +1657,7 @@
       "id": "I213",
       "displayName": "Minnie POPE",
       "birthUnionId": null,
-      "spouseUnionIds": [
-        "F106"
-      ],
+      "spouseUnionIds": [],
       "birthDate": "1864",
       "birthPlace": "Hammersmith, Fulham, London & Middlesex, England, London, Middlesex",
       "sex": "F"
@@ -2568,7 +2555,7 @@
     "I292": {
       "id": "I292",
       "displayName": "David FENSOM",
-      "birthUnionId": "F138",
+      "birthUnionId": "F103",
       "spouseUnionIds": [
         "F137"
       ],
@@ -2679,32 +2666,6 @@
       "spouseUnionIds": [],
       "birthDate": "ABT 1908",
       "birthPlace": "Islington, London, England",
-      "sex": "F"
-    },
-    "I294": {
-      "id": "I294",
-      "displayName": "David FENSOM",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F138"
-      ],
-      "birthDate": "ABT 1836",
-      "birthPlace": "Luton, Hertfordshire, England",
-      "personPage": "people/david-fensom-i202.md",
-      "sex": "M"
-    },
-    "I295": {
-      "id": "I295",
-      "displayName": "Georgiana GRINDLAY",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F138"
-      ],
-      "birthDate": "1835-06-14",
-      "deathDate": "1921",
-      "birthPlace": "Middlesex, England, United Kingdom",
-      "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
-      "personPage": "people/georgiana-grindlay-i203.md",
       "sex": "F"
     },
     "I296": {
@@ -3550,7 +3511,8 @@
       "birthPlace": "Chile",
       "personPage": "people/francisco-cerpa-i348.md",
       "role": "Parentage hypothesis — Juan de Dios branch; confirm via acta 59/1909",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I349": {
       "id": "I349",
@@ -3565,7 +3527,8 @@
         "González Torres"
       ],
       "personPage": "people/ana-gonzalez-i349.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I35": {
       "id": "I35",
@@ -3589,7 +3552,8 @@
       "birthPlace": "Chile",
       "personPage": "people/francisco-antonio-perez-i350.md",
       "role": "Parentage hypothesis — Valentin × Rosario; 1879 baptism names Manuel Jesús; confirm via acta",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I351": {
       "id": "I351",
@@ -3601,7 +3565,8 @@
       "birthDate": "1885",
       "birthPlace": "Chile",
       "personPage": "people/zoraida-escobar-i351.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I352": {
       "id": "I352",
@@ -6415,7 +6380,7 @@
     "I75": {
       "id": "I75",
       "displayName": "Pietro ADDOBBATI",
-      "birthUnionId": null,
+      "birthUnionId": "F15",
       "spouseUnionIds": [],
       "birthDate": "1769",
       "deathDate": "1832-11-04",
@@ -7290,7 +7255,8 @@
       "birthPlace": "Aubonne, Vaud, Switzerland",
       "deathPlace": "Aubonne, Vaud, Switzerland",
       "personPage": "people/jean-pierre-montagnon.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I638": {
       "id": "I638",
@@ -7562,7 +7528,8 @@
       "birthDate": "1776-12-27",
       "birthPlace": "Llywel, Breconshire, Wales",
       "personPage": "people/morgan-morgans-llywel.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I660": {
       "id": "I660",
@@ -7685,7 +7652,8 @@
       "birthPlace": "Sulgen, Thurgau, Switzerland",
       "deathPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/caspar-stump-1662.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I687": {
       "id": "I687",
@@ -8257,6 +8225,38 @@
       "personPage": "people/brigitte-stoudo-nice.md",
       "role": "Mother of Jean-Baptiste I740 (1816 act, reg. pp. 245–246)",
       "sex": "F"
+    },
+    "I744": {
+      "id": "I744",
+      "displayName": "Hanss Ulrich JUNG",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F272"
+      ],
+      "birthDate": "c.1700",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "alsoKnownAs": [
+        "Hans Ulrich Jung",
+        "Hanss Ulrich Jung"
+      ],
+      "personPage": "people/hanss-ulrich-jung.md",
+      "sex": "M"
+    },
+    "I745": {
+      "id": "I745",
+      "displayName": "Margreth MOCKH",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F272"
+      ],
+      "birthDate": "1706-01-10",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "alsoKnownAs": [
+        "Margaretha Mockh",
+        "Margreth Mock"
+      ],
+      "personPage": "people/margreth-mockh.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -8325,7 +8325,7 @@
       ],
       "childIds": [
         "I205",
-        "I206",
+        "I292",
         "I102",
         "I207",
         "I209"
@@ -8358,15 +8358,6 @@
         "I219"
       ],
       "marriageDate": "14 JUN 1821"
-    },
-    "F106": {
-      "id": "F106",
-      "partnerIds": [
-        "I206",
-        "I213"
-      ],
-      "childIds": [],
-      "marriageDate": "8 AUG 1886"
     },
     "F107": {
       "id": "F107",
@@ -8748,17 +8739,6 @@
       ],
       "marriageDate": "8 AUG 1886"
     },
-    "F138": {
-      "id": "F138",
-      "partnerIds": [
-        "I294",
-        "I295"
-      ],
-      "childIds": [
-        "I292"
-      ],
-      "marriageDate": null
-    },
     "F139": {
       "id": "F139",
       "partnerIds": [
@@ -8929,7 +8909,8 @@
         "I124"
       ],
       "childIds": [
-        "I29"
+        "I29",
+        "I75"
       ],
       "marriageDate": "4 APR 1766"
     },
@@ -10410,9 +10391,7 @@
         "I150",
         "I632"
       ],
-      "childIds": [
-        "I147"
-      ],
+      "childIds": [],
       "marriageDate": null
     },
     "F76": {
@@ -11328,6 +11307,17 @@
         "I740"
       ],
       "marriageDate": null
+    },
+    "F272": {
+      "id": "F272",
+      "partnerIds": [
+        "I744",
+        "I745"
+      ],
+      "childIds": [
+        "I147"
+      ],
+      "marriageDate": null
     }
   },
   "graph": {
@@ -11928,11 +11918,6 @@
         "label": "Georgina Elizabeth Fensom"
       },
       {
-        "id": "I206",
-        "kind": "person",
-        "label": "David William Fensom"
-      },
-      {
         "id": "I207",
         "kind": "person",
         "label": "Ellen Fensom"
@@ -12456,16 +12441,6 @@
         "id": "I293",
         "kind": "person",
         "label": "Minnie Flora POPE"
-      },
-      {
-        "id": "I294",
-        "kind": "person",
-        "label": "David FENSOM"
-      },
-      {
-        "id": "I295",
-        "kind": "person",
-        "label": "Georgiana Talbot GRINDLAY"
       },
       {
         "id": "I296",
@@ -14281,12 +14256,6 @@
         "marriageDate": "14 JUN 1821"
       },
       {
-        "id": "F106",
-        "kind": "union",
-        "label": "8 AUG 1886",
-        "marriageDate": "8 AUG 1886"
-      },
-      {
         "id": "F107",
         "kind": "union",
         "label": "31 MAR 1906",
@@ -14489,12 +14458,6 @@
         "kind": "union",
         "label": "8 AUG 1886",
         "marriageDate": "8 AUG 1886"
-      },
-      {
-        "id": "F138",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
       },
       {
         "id": "F139",
@@ -16490,6 +16453,22 @@
         "kind": "union",
         "label": "",
         "marriageDate": null
+      },
+      {
+        "id": "I744",
+        "kind": "person",
+        "label": "Hanss Ulrich JUNG"
+      },
+      {
+        "id": "I745",
+        "kind": "person",
+        "label": "Margreth MOCKH"
+      },
+      {
+        "id": "F272",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       }
     ],
     "edges": [
@@ -16595,11 +16574,6 @@
       },
       {
         "from": "F103",
-        "to": "I206",
-        "kind": "descent"
-      },
-      {
-        "from": "F103",
         "to": "I102",
         "kind": "descent"
       },
@@ -16667,16 +16641,6 @@
         "from": "F105",
         "to": "I219",
         "kind": "descent"
-      },
-      {
-        "from": "I206",
-        "to": "F106",
-        "kind": "spouse"
-      },
-      {
-        "from": "I213",
-        "to": "F106",
-        "kind": "spouse"
       },
       {
         "from": "I212",
@@ -17306,21 +17270,6 @@
       {
         "from": "F137",
         "to": "I590",
-        "kind": "descent"
-      },
-      {
-        "from": "I294",
-        "to": "F138",
-        "kind": "spouse"
-      },
-      {
-        "from": "I295",
-        "to": "F138",
-        "kind": "spouse"
-      },
-      {
-        "from": "F138",
-        "to": "I292",
         "kind": "descent"
       },
       {
@@ -19909,11 +19858,6 @@
         "kind": "spouse"
       },
       {
-        "from": "F75",
-        "to": "I147",
-        "kind": "descent"
-      },
-      {
         "from": "I151",
         "to": "F76",
         "kind": "spouse"
@@ -21313,6 +21257,31 @@
       {
         "from": "F271",
         "to": "I740",
+        "kind": "descent"
+      },
+      {
+        "from": "F103",
+        "to": "I292",
+        "kind": "descent"
+      },
+      {
+        "from": "F15",
+        "to": "I75",
+        "kind": "descent"
+      },
+      {
+        "from": "I744",
+        "to": "F272",
+        "kind": "spouse"
+      },
+      {
+        "from": "I745",
+        "to": "F272",
+        "kind": "spouse"
+      },
+      {
+        "from": "F272",
+        "to": "I147",
         "kind": "descent"
       }
     ]

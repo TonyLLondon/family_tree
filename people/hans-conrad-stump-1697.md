@@ -1,7 +1,7 @@
 ---
 name: Hans Conrad Stump (1697)
 display_name: Hans Conrad STUMP (b. 1697)
-treeId: hans-conrad-stump-1697
+treeId: I148
 born: 1697-05-30
 birth_place: Sulgen, Thurgau, Switzerland
 christened: 1697-05-30
@@ -16,8 +16,6 @@ spouses:
   - barbel-kreys
   - elssbeth-straub
 children:
-  - hans-conrad-stump-1729-jul
-  - hans-conrad-stump-1729-may
   - hs-konrad-stump
 ---
 

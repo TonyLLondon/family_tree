@@ -9,8 +9,6 @@ father: zacharias-schuemperli
 mother: barbel-weber
 spouses:
   - caspar-stumpp
-children:
-  - augustin-stumpf
 ---
 
 # Anna Schuemperli

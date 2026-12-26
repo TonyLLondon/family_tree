@@ -9,8 +9,6 @@ death_place: Windermere, Westmorland
 sex: male
 father: richard-braithwaite-2
 mother: lady-frances-lawson
-children:
-  - ann-braithwaite
 ---
 
 # Richard Braithwaite

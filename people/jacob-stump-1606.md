@@ -14,7 +14,7 @@ mother: annae-rued
 spouses:
   - barbel-cuntz
 children:
-  - augustin-stump-1628
+  - augustin-stumpf
 ---
 
 # Jacob Stump (c. 1606)

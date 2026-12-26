@@ -1,7 +1,6 @@
 ---
 name: Anna Sprenger
 display_name: Anna SPRENGER (c. 1635)
-treeId: anna-sprenger
 born: c.1635
 birth_place: Sulgen, Thurgau, Switzerland
 sex: female
@@ -9,6 +8,7 @@ spouses:
   - thoma-mock
 children:
   - johannes-mockh-1662
+status: hypothesis
 ---
 
 # Anna Sprenger (c. 1635)

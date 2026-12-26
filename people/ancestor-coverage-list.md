@@ -1,351 +1,455 @@
 # Ancestor coverage list (strict parent chain)
 
-**Anchor:** Anthony Robert (Tony) Lewis — **tree id** **`I1`** ([Structured family tree](../family-tree.json)).
+**Anchor:** Archer Lewis (`I7`) and Sloan Lewis (`I6`). Walk is `family-tree.json` `birthUnionId` → parents.
 
-**Rule:** Only people who appear as **father or mother** walking up from the anchor through each person’s recorded parents in that tree. No siblings, no spouses except as they are themselves ancestors, and no parallel lines that are not on the path to **I1**.
+**Rule:** Only people who appear as **father or mother** walking up from the anchors. No siblings, and no spouses except as they are themselves ancestors.
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct ancestors on this list:** 226
+**Total distinct people on this walk:** 342
 
-**`people/` target** = manual map or generated slug; **Has page?** = file exists today under `people/`.
+**JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
 ---
 
 ## Generation 0
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I1` | Anthony Robert /LEWIS/ | `people/anthony-robert-lewis.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I7` | Archer LEWIS | `people/archer-lewis.md` | yes |
+| `I6` | Sloan LEWIS | `people/sloan-carmen-lewis.md` | yes |
 
 ## Generation 1
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I3` | Catherine /STUMP/ | `people/catherine-stump.md` | yes |
-| `I2` | Ivor Anthony Samuel /LEWIS/ | `people/ivor-anthony-samuel-lewis.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I5` | Jacquie EVANS | `people/jacqueline-caroline-evans-i5.md` | yes |
+| `I1` | Tony LEWIS | `people/anthony-robert-lewis.md` | yes |
 
 ## Generation 2
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I8` | David John /LEWIS/ | `people/david-john-lewis.md` | yes |
-| `I9` | Fulvia Ottilia Antonia /ZERAUSCHEK/ | `people/fulvia-ottilia-antonia-zerauschek.md` | yes |
-| `I10` | Maureen Catherine Finbarr /WHITE/ | `people/maureen-catherine-finbarr-white.md` | yes |
-| `I11` | Robert Marc Murard /STUMP/ | `people/robert-marc-murard-stump.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I19` | Helia CERPA-PEREZ | `people/helia-cerpa-perez.md` | yes |
+| `I2` | Ivor LEWIS | `people/ivor-anthony-samuel-lewis.md` | yes |
+| `I18` | Joseph EVANS | `people/joseph-evans-i18.md` | yes |
+| `I3` | Kitty STUMP | `people/catherine-stump.md` | yes |
 
 ## Generation 3
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I14` | Antonio /ZERAUSCHEK/ | `people/antonio-zerauschek.md` | yes |
-| `I28` | Elizabeth Lilian /CUSHEN/ | `people/elizabeth-lilian-cushen.md` | yes |
-| `I15` | Ester /ADDOBBATI/ | `people/ester-addobbati.md` | yes |
-| `I16` | Etienne Marc Theodore /STUMP/ | `people/etienne-stump.md` | yes |
-| `I12` | Gerald Sebastian /WHITE/ | `people/gerald-sebastian-white.md` | yes |
-| `I76` | Henriette Louise /BOTTIN/ | `people/henriette-bottin.md` | yes |
-| `I13` | Mary /O'SHEA/ | `people/mary-oshea.md` | yes |
-| `I17` | Samuel /LEWIS/ | `people/samuel-lewis.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I8` | David LEWIS | `people/david-john-lewis.md` | yes |
+| `I9` | Fulvia ZERAUSCHEK | `people/fulvia-ottilia-antonia-zerauschek.md` | yes |
+| `I99` | Joseph EVANS | `people/joseph-evans-i99.md` | yes |
+| `I347` | Laurencia PEREZ ESCOBAR | `people/laurencia-perez-escobar-i347.md` | yes |
+| `I100` | May COOLBEAR | `people/may-coolbear-i100.md` | yes |
+| `I346` | Miguel CERPA GONZALEZ | `people/miguel-cerpa-gonzalez-i346.md` | yes |
+| `I10` | Molly WHITE | `people/maureen-catherine-finbarr-white.md` | yes |
+| `I11` | Robert STUMP | `people/robert-marc-murard-stump.md` | yes |
 
 ## Generation 4
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I26` | Anna /HERENDA/ | `people/anna-herenda.md` | yes |
-| `I25` | Antonio /ZERAUSCHEK/ | `people/antonio-zerauschek-senior.md` | yes |
-| `I119` | Catherine /ENRIGHT/ | `people/catherine-enright.md` | yes |
-| `I174` | Catherine /GRIFFITHS/ | `people/catherine-griffiths.md` | yes |
-| `I136` | Catherine Mary /ROCHE/ | `people/catherine-mary-roche.md` | yes |
-| `I118` | Cornelius /O'SHEA/ | `people/cornelius-oshea.md` | yes |
-| `I175` | David /CUSHEN/ | `people/david-cushen.md` | yes |
-| `I173` | David John /LEWIS/ | `people/david-john-lewis-1857.md` | yes |
-| `I78` | Frances /BURGESS/ | `people/fanny-burgess.md` | yes |
-| `I77` | Julien /BOTTIN/ | `people/julien-bottin.md` | yes |
-| `I140` | Marc Francois /STUMP/ | `people/marc-francois-stump.md` | yes |
-| `I176` | Mary /MORGAN/ | `people/mary-morgan.md` | yes |
-| `I141` | Olga Caroline /ERBE/ | `people/olga-caroline-erbe.md` | yes |
-| `I21` | Ottilia Anna Vincenza /BOARA/ | `people/ottilia-anna-vincenza-boara.md` | yes |
-| `I20` | Pietro Pio /ADDOBBATI/ | `people/pietro-pio-addobbati.md` | yes |
-| `I135` | William O'Byrne /WHITE/ | `people/william-obyrne-white.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I101` | Alfred EVANS | `people/alfred-evans-i101.md` | yes |
+| `I349` | Ana Delia GONZÁLEZ 🔗⚠ | `people/ana-gonzalez-i349.md` | yes |
+| `I291` | Annie FENSOM | `people/annie-fensom-i291.md` | yes |
+| `I14` | Antonio ZERAUSCHEK | `people/antonio-zerauschek.md` | yes |
+| `I103` | Archibald COOLBEAR | `people/archibald-percy-coolbear.md` | yes |
+| `I15` | Ester ADDOBBATI | `people/ester-addobbati.md` | yes |
+| `I16` | Etienne STUMP | `people/etienne-stump.md` | yes |
+| `I348` | Francisco CERPA 🔗⚠ | `people/francisco-cerpa-i348.md` | yes |
+| `I350` | Francisco PEREZ 🔗⚠ | `people/francisco-antonio-perez-i350.md` | yes |
+| `I12` | Gerald WHITE | `people/gerald-sebastian-white.md` | yes |
+| `I76` | Henriette BOTTIN | `people/henriette-bottin.md` | yes |
+| `I28` | Lily CUSHEN | `people/elizabeth-lilian-cushen.md` | yes |
+| `I13` | Mary O'SHEA | `people/mary-oshea.md` | yes |
+| `I104` | Rosina A MARTIN | `people/rosina-a-martin-i104.md` | yes |
+| `I17` | Samuel LEWIS | `people/samuel-lewis.md` | yes |
+| `I351` | Zoraida ESCOBAR 🔗⚠ | `people/zoraida-escobar-i351.md` | yes |
 
 ## Generation 5
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I120` | /ENRIGHT/ | `people/enright.md` | yes |
-| `I413` | Keziah /MORGAN/ | `people/keziah-morgan.md` | yes |
-| `I414` | Jane /MORGAN/ | `people/jane-morgan-dowlais.md` | yes |
-| `I606` | Thomas /MORGAN/ | `people/thomas-morgan-nantyglo.md` | yes |
-| `I607` | Charlotte /DAVIES/ | `people/charlotte-davies-aberystruth.md` | yes |
-| `I178` | Ann /MAINWARING/ | `people/ann-mainwaring.md` | yes |
-| `I80` | Anna /SAGINIAN/ | `people/anna-saginian.md` | yes |
-| `I423` | Anne MORGAN // | `people/anne-morgan.md` | yes |
-| `I116` | Antonia Maria /GUERINO/ | `people/antonia-maria-guerino.md` | yes |
-| `I121` | Catherine // | `people/catherine.md` | yes |
-| `I328` | Catherine /BYRNE/ | `people/catherine-byrne.md` | yes |
-| `I138` | Charles /BOTTIN/ | `people/charles-bottin.md` | yes |
-| `I79` | Edward /BURGESS/ | `people/edward-burgess.md` | yes |
-| `I360` | Eliza /KNIGHT/ | `people/eliza-knight.md` | yes |
-| `I299` | Emilie Ida /EYLANDT/ | `people/emilie-ida-eylandt.md` | yes |
-| `I24` | Geralda /ROVERO BRIZZI/ | `people/geralda-rovero-brizzi.md` | yes |
-| `I391` | Giovanni /ERENDA/ | `people/giovanni-erenda.md` | yes |
-| `I115` | Giuseppe /ZERAUSCHEK/ | `people/giuseppe-zerauschek.md` | yes |
-| `I392` | Giuseppina /MAGASSICH/ | `people/giuseppina-magassich.md` | yes |
-| `I142` | Hans Jacob /STUMP/ | `people/hans-jacob-stump-1800.md` | yes |
-| `I298` | Hermann Eberhard /ERBE/ | `people/hermann-eberhard-erbe.md` | yes |
-| `I143` | Jeanne Benigne /MONTAGNON/ | `people/jeanne-benigne-montagnon.md` | yes |
-| `I139` | Josephine /BAUDOUIN/ | `people/josephine-baudouin.md` | yes |
-| `I427` | Lewis /LEWIS/ | `people/lewis-lewis.md` | yes |
-| `I327` | Matthew Esmond /WHITE/ | `people/matthew-esmond-white.md` | yes |
-| `I23` | Pietro Paolo /ADDOBBATI/ | `people/pietro-paolo-addobbati.md` | yes |
-| `I428` | Rachel /STEPHEN/ | `people/rachel-james.md` | yes |
-| `I22` | Simeone Vincenzo /BOARA/ | `people/simeone-vincenzo-boara.md` | yes |
-| `I177` | Thomas /CUSHEN/ | `people/thomas-cushen.md` | yes |
-| `I422` | Thomas /GRIFFITHS/ | `people/thomas-griffiths.md` | yes |
-| `I654` | David /GRIFFITHS/ | `people/david-griffiths-llywel.md` | yes |
-| `I655` | Margaret // | `people/margaret-griffiths-mother.md` | yes |
-| `I657` | William /MORGAN/ | `people/william-morgan-llanfairarybryn.md` | yes |
-| `I658` | Sarah /WATKINS/ (MORGAN) | `people/sarah-morgan.md` | yes |
-| `I659` | Morgan /MORGANS/ | `people/morgan-morgans-llywel.md` | yes |
-| `I660` | Lettuce // | `people/lettuce-llywel.md` | yes |
-| `I609` | David /LEWIS/ | `people/david-lewis-briton-ferry.md` | yes |
-| `I610` | Ann /DAVIES/ | `people/ann-davies-briton-ferry.md` | yes |
-| `I613` | William /STEPHEN/ | `people/william-stephen-llandybie.md` | yes |
-| `I614` | Mary /STEPHEN/ | `people/mary-stephen-i614.md` | yes |
-| `I611` | William /LEWIS/ | `people/william-lewis-briton-ferry.md` | yes |
-| `I612` | Catherine /REES/ | `people/catherine-rees-briton-ferry.md` | yes |
-| `I615` | Thomas /STEPHEN/ | `people/thomas-stephen-llandybie.md` | yes |
-| `I661` | Morgan // | — | no |
-| `I662` | Rachel // | — | no |
-| `I27` | Vittoria Elisa /CAROBBI/ | `people/vittoria-elisa-carobbi.md` | yes |
-| `I137` | William /ROCHE/ | `people/william-roche.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I106` | Alma NEWCOMB | `people/alma-newcomb-i106.md` | yes |
+| `I26` | Anna HERENDA | `people/anna-herenda.md` | yes |
+| `I25` | Antonio ZERAUSCHEK | `people/antonio-zerauschek-senior.md` | yes |
+| `I119` | Catherine ENRIGHT | `people/catherine-enright.md` | yes |
+| `I174` | Catherine GRIFFITHS | `people/catherine-griffiths.md` | yes |
+| `I597` | Clara WEBB | `people/clara-webb-i597.md` | yes |
+| `I118` | Cornelius O'SHEA | `people/cornelius-oshea.md` | yes |
+| `I175` | David CUSHEN | `people/david-cushen.md` | yes |
+| `I292` | David FENSOM | `people/david-william-fensom-i292.md` | yes |
+| `I173` | David LEWIS | `people/david-john-lewis-1857.md` | yes |
+| `I578` | Dorothea KNECHT | `people/dorothea-knecht.md` | yes |
+| `I78` | Fanny BURGESS | `people/fanny-burgess.md` | yes |
+| `I708` | Felipe Escobar | `people/felipe-escobar-1810.md` | yes |
+| `I105` | George COOLBEAR | `people/george-gridley-coolbear-i105.md` | yes |
+| `I693` | Juan González Cardenas | `people/juan-gonzalez-cardenas-1838.md` | yes |
+| `I736` | Juan de Dios CERPA | `people/juan-de-dios-cerpa-chanco.md` | yes |
+| `I77` | Julien BOTTIN | `people/julien-bottin.md` | yes |
+| `I136` | Katie ROCHE | `people/catherine-mary-roche.md` | yes |
+| `I725` | Maria Ynes Parra | `people/maria-ynes-parra.md` | yes |
+| `I140` | Markus STUMP | `people/marc-francois-stump.md` | yes |
+| `I176` | Mary MORGAN | `people/mary-morgan.md` | yes |
+| `I293` | Minnie Flora POPE | `people/minnie-pope-i293.md` | yes |
+| `I141` | Olga ERBE | `people/olga-caroline-erbe.md` | yes |
+| `I21` | Ottilia BOARA | `people/ottilia-anna-vincenza-boara.md` | yes |
+| `I596` | Peter MARTIN | `people/peter-martin-i596.md` | yes |
+| `I20` | Pietro ADDOBBATI | `people/pietro-pio-addobbati.md` | yes |
+| `I737` | Rosa Mercedes CANCINO | `people/rosa-mercedes-cancino-chanco.md` | yes |
+| `I732` | Rosario Gonzalez | `people/rosario-gonzalez-valentin-wife.md` | yes |
+| `I709` | Rosario Urrutia | `people/rosario-urrutia-i709.md` | yes |
+| `I700` | Valentin Perez | `people/valentin-perez-1827.md` | yes |
+| `I289` | William EVANS | `people/william-evans-i289.md` | yes |
+| `I135` | William WHITE | `people/william-obyrne-white.md` | yes |
 
 ## Generation 6
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I55` | (Domenica) Vincenza /COLTELLI/ | `people/domenica-vincenza-coltelli.md` | yes |
-| `I57` | Anastasia /CASTELLANICH/ | `people/anastasia-castellanich.md` | yes |
-| `I145` | Anna Margaretha /HAGG/ | `people/anna-margaretha-hagg.md` | yes |
-| `I389` | Antonio /GUERINO/ | `people/antonio-guerino.md` | yes |
-| `I387` | Biagio /ZERAUSCHEK/ | `people/biagio-zerauschek.md` | yes |
-| `I301` | Caroline Sophie /HEIMBERGER/ | `people/caroline-sophie-heimberger.md` | yes |
-| `I63` | Casimiro /CAROBBI/ | `people/casimiro-carobbi.md` | yes |
-| `I380` | Christopher /KNIGHT/ | `people/christopher-knight.md` | yes |
-| `I326` | David Khan /SAGINIAN/ | `people/daoud-khan-saginian.md` | yes |
-| `I82` | Frances /RIDSDALE/ | `people/frances-ridsdale.md` | yes |
-| `I112` | Giovanna /GRABAR/ | `people/giovanna-grabar.md` | yes |
-| `I111` | Giovanni Battista /BOARA/ | `people/giovanni-battista-boara.md` | yes |
-| `I56` | Giuseppe /ROVARO BRIZZI/ | `people/giuseppe-rovaro-brizzi.md` | yes |
-| `I144` | Hans Ulrich /STUMP/ | `people/hans-ulrich-stump.md` | yes |
-| `I342` | Hellen /ANKETTLE/ | `people/hellen-ankettle.md` | yes |
-| `I81` | Henry /BURGESS/ | `people/henry-burgess.md` | yes |
-| `I302` | Johan Jacob /EYLANDT/ | `people/johan-jacob-eylandt.md` | yes |
-| `I300` | Johann Georg Sigismund /ERBE/ | `people/johann-georg-sigismund-erbe.md` | yes |
-| `I381` | Lacy // | `people/lacy.md` | yes |
-| `I388` | Maria /SCHINKOUZ/ | `people/maria-schinkouz.md` | yes |
-| `I390` | Maria /ZUAJETTO/ | `people/maria-zuajetto.md` | yes |
-| `I303` | Maria Elisabeth /BUSSE/ | `people/maria-elisabeth-busse.md` | yes |
-| `I64` | Marianna /BILLICICH/ | `people/marianna-billicich.md` | yes |
-| `I330` | Mary /ESMONDE/ | `people/mary-esmonde.md` | yes |
-| `I180` | Margaret /MAINWARING/ | `people/margaret-mainwaring-i180.md` | yes |
-| `I329` | Mathew /WHITE/ | `people/mathew-white.md` | yes |
-| `I179` | Evan /MAINWARING/ | `people/evan-mainwaring.md` | yes |
-| `I341` | Thomas /ROCHE/ | `people/thomas-roche.md` | yes |
-| `I29` | Vincenzo Giovanni Domenico Valentino /ADDOBBATI/ | `people/vincenzo-giovanni-domenico-valentino-addobbati.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I434` | Alfred EVANS | `people/alfred-evans-i434.md` | yes |
+| `I108` | Ann GRIDLEY | `people/ann-gridley-i108.md` | yes |
+| `I178` | Ann MAINWARING | `people/ann-mainwaring.md` | yes |
+| `I80` | Anna SAGINIAN | `people/anna-saginian.md` | yes |
+| `I423` | Anne MORGAN | `people/anne-morgan.md` | yes |
+| `I116` | Antonia GUERINO | `people/antonia-maria-guerino.md` | yes |
+| `I121` | Catherine | `people/catherine.md` | yes |
+| `I608` | Catherine BURTON | `people/catherine-burton-evans-i608.md` | yes |
+| `I328` | Catherine BYRNE | `people/catherine-byrne.md` | yes |
+| `I138` | Charles BOTTIN | `people/charles-bottin.md` | yes |
+| `I653` | Charlotte WILLOUGHBY | `people/charlotte-willoughby-i653.md` | yes |
+| `I202` | David Fensom | `people/david-fensom-i202.md` | yes |
+| `I120` | ENRIGHT | `people/enright.md` | yes |
+| `I79` | Edward BURGESS | `people/edward-burgess.md` | yes |
+| `I360` | Eliza KNIGHT | `people/eliza-knight.md` | yes |
+| `I580` | Eliza Sarah GLASSCOCK | `people/eliza-knecht.md` | yes |
+| `I299` | Emilie EYLANDT | `people/emilie-ida-eylandt.md` | yes |
+| `I107` | George COOLBEAR | `people/george-coolbear-i107.md` | yes |
+| `I579` | George KNECHT | `people/george-knecht.md` | yes |
+| `I296` | George POPE | `people/george-pope-i296.md` | yes |
+| `I203` | Georgiana Grindlay | `people/georgiana-grindlay-i203.md` | yes |
+| `I24` | Geralda ROVERO BRIZZI | `people/geralda-rovero-brizzi.md` | yes |
+| `I391` | Giovanni ERENDA | `people/giovanni-erenda.md` | yes |
+| `I115` | Giuseppe ZERAUSCHEK | `people/giuseppe-zerauschek.md` | yes |
+| `I392` | Giuseppina MAGASSICH | `people/giuseppina-magassich.md` | yes |
+| `I142` | Hans Jacob STUMP (b. 1800) | `people/hans-jacob-stump-1800.md` | yes |
+| `I298` | Hermann ERBE | `people/hermann-eberhard-erbe.md` | yes |
+| `I702` | Ignacio Perez | `people/ignacio-perez-1806.md` | yes |
+| `I701` | Isabel Mora | `people/isabel-mora.md` | yes |
+| `I184` | James NEWCOMB | `people/james-newcomb-i184.md` | yes |
+| `I414` | Jane MORGAN | `people/jane-morgan-dowlais.md` | yes |
+| `I143` | Jeanne Bénigne MONTAGNON | `people/jeanne-benigne-montagnon.md` | yes |
+| `I139` | Josephine BAUDOUIN | `people/josephine-baudouin.md` | yes |
+| `I413` | Keziah MORGAN | `people/keziah-morgan.md` | yes |
+| `I427` | Lewis LEWIS | `people/lewis-lewis.md` | yes |
+| `I651` | Marianne MARTIN | `people/marianne-martin-i651.md` | yes |
+| `I327` | Matthew WHITE | `people/matthew-esmond-white.md` | yes |
+| `I574` | Michael SHEA | `people/michael-shea-i574.md` | yes |
+| `I575` | Norry BUCKLEY | `people/norry-buckley-i575.md` | yes |
+| `I694` | Pabla Cardenas | `people/pabla-cardenas.md` | yes |
+| `I695` | Pablo González | `people/pablo-gonzalez-1798.md` | yes |
+| `I23` | Pietro ADDOBBATI | `people/pietro-paolo-addobbati.md` | yes |
+| `I428` | Rachel STEPHEN | `people/rachel-james.md` | yes |
+| `I652` | Richard WEBB | `people/richard-webb-i652.md` | yes |
+| `I711` | Rosa Segura | `people/rosa-segura-i711.md` | yes |
+| `I650` | Samuel MARTIN | `people/samuel-martin-i650.md` | yes |
+| `I297` | Sarah Ann QUAIFE | `people/sarah-ann-quaife-i297.md` | yes |
+| `I22` | Simeone BOARA | `people/simeone-vincenzo-boara.md` | yes |
+| `I185` | Susannah SOUTH | `people/susannah-south-i185.md` | yes |
+| `I710` | Teodoro Escobar | `people/teodoro-escobar-1786.md` | yes |
+| `I177` | Thomas CUSHEN | `people/thomas-cushen.md` | yes |
+| `I422` | Thomas GRIFFITHS | `people/thomas-griffiths.md` | yes |
+| `I27` | Vittoria CAROBBI | `people/vittoria-elisa-carobbi.md` | yes |
+| `I137` | William ROCHE | `people/william-roche.md` | yes |
 
 ## Generation 7
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I307` | Anna Christina /SCHITTMAR/ | `people/anna-christina-schittmar.md` | yes |
-| `I147` | Anna Margaretha /JUNG/ | `people/anna-margaretha-jung.md` | yes |
-| `I117` | Antonia /POLETTIT/ | `people/antonia-polettit.md` | yes |
-| `I114` | Antonio /GRABAR/ | `people/antonio-grabar.md` | yes |
-| `I304` | Carl Gustav /EYLANDT/ | `people/carl-gustav-eylandt.md` | yes |
-| `I287` | Edward /RIDSDALE/ | `people/edward-ridsdale.md` | yes |
-| `I288` | Elizabeth /ROMLEY/ | `people/elizabeth-romley.md` | yes |
-| `I306` | Ernst Gottlieb /BUSSE/ | `people/ernst-gottlieb-busse.md` | yes |
-| `I65` | Giovanni Battista /CAROBBI/ | `people/giovanni-battista-carobbi.md` | yes |
-| `I182` | Hans Conrad /HAAG/ | `people/hans-conrad-haag.md` | yes |
-| `I146` | Hs. Konrad /Stump/ | `people/hs-konrad-stump.md` | yes |
-| `I66` | Jakov /BILICIC/ | `people/jakov-bilicic.md` | yes |
-| `I345` | Jane /LEE/ | `people/jane-lee.md` | yes |
-| `I315` | Johanna Magdalena /SCHULTZ/ | `people/johanna-magdalena-schultz.md` | yes |
-| `I361` | John /ANKETTLE/ | `people/john-ankettle.md` | yes |
-| `I86` | Joseph /BURGESS/ | `people/joseph-burgess.md` | yes |
-| `I344` | Lawrence /WHITE/ | `people/lawrence-white.md` | yes |
-| `I30` | Luigi Anzolo Alloisio /ADDOBBATI/ | `people/luigi-anzolo-alloisio-addobbati.md` | yes |
-| `I124` | Maddelena /PLARINO/ | `people/maddelena-plarino.md` | yes |
-| `I305` | Margarete Elisabeth /WIEDAU/ | `people/margarete-elisabeth-wiedau.md` | yes |
-| `I183` | Margaretha /FREYENMUTH/ | `people/margaretha-freyenmuth.md` | yes |
-| `I126` | Maria Teresa /ROBUSTELLA/ | `people/maria-teresa-robustella.md` | yes |
-| `I123` | Perina /SANDRI/ | `people/perina-sandri.md` | yes |
-| `I122` | Pietro Paolo /COLTELLI/ | `people/pietro-paolo-coltelli.md` | yes |
-| `I87` | Sarah /AIREY/ | `people/sarah-airey.md` | yes |
-| `I359` | Sarah /O'Bryen/ | `people/sarah-obryen.md` | yes |
-| `I314` | Sigmund Johann Bartholomaus /ERBE/ | `people/sigmund-johann-bartholomaus-erbe.md` | yes |
-| `I113` | Simeone Guiseppe /BOARA/ | `people/simeone-guiseppe-boara.md` | yes |
-| `I358` | Stephen John /Roche/ | `people/stephen-john-roche.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I55` | (Domenica) COLTELLI | `people/domenica-vincenza-coltelli.md` | yes |
+| `I57` | Anastasia CASTELLANICH | `people/anastasia-castellanich.md` | yes |
+| `I211` | Ann Brown | — | **no** |
+| `I610` | Ann DAVIES | `people/ann-davies-briton-ferry.md` | yes |
+| `I145` | Anna HAGG | `people/anna-margaretha-hagg.md` | yes |
+| `I713` | Antonia Oruna | `people/antonia-oruna-i713.md` | yes |
+| `I389` | Antonio GUERINO | `people/antonio-guerino.md` | yes |
+| `I387` | Biagio ZERAUSCHEK | `people/biagio-zerauschek.md` | yes |
+| `I301` | Caroline HEIMBERGER | `people/caroline-sophie-heimberger.md` | yes |
+| `I63` | Casimiro CAROBBI | `people/casimiro-carobbi.md` | yes |
+| `I607` | Charlotte DAVIES | `people/charlotte-davies-aberystruth.md` | yes |
+| `I380` | Christopher KNIGHT | `people/christopher-knight.md` | yes |
+| `I654` | David GRIFFITHS | `people/david-griffiths-llywel.md` | yes |
+| `I609` | David LEWIS | `people/david-lewis-briton-ferry.md` | yes |
+| `I326` | David SAGINIAN | `people/daoud-khan-saginian.md` | yes |
+| `I187` | Elizabeth NEWCOMB | `people/elizabeth-newcomb-i187.md` | yes |
+| `I110` | Elizabeth RAND | `people/elizabeth-rand-i110.md` | yes |
+| `I208` | Elizabeth TALBOT | — | **no** |
+| `I179` | Evan MAINWARING | `people/evan-mainwaring.md` | yes |
+| `I82` | Frances RIDSDALE | `people/frances-ridsdale.md` | yes |
+| `I741` | Françoise GILLI | `people/francesca-gilli-bottin-nice.md` | yes |
+| `I112` | Giovanna GRABAR | `people/giovanna-grabar.md` | yes |
+| `I111` | Giovanni BOARA | `people/giovanni-battista-boara.md` | yes |
+| `I56` | Giuseppe ROVARO BRIZZI | `people/giuseppe-rovaro-brizzi.md` | yes |
+| `I144` | Hans Ulrich STUMP | `people/hans-ulrich-stump.md` | yes |
+| `I342` | Hellen ANKETTLE | `people/hellen-ankettle.md` | yes |
+| `I81` | Henry BURGESS | `people/henry-burgess.md` | yes |
+| `I109` | James COOLBEAR | `people/james-coolbear-i109.md` | yes |
+| `I598` | James GLASSCOCK | `people/james-glasscock-i598.md` | yes |
+| `I740` | Jean-Baptiste BOTTIN | `people/jean-baptiste-bottin-nice.md` | yes |
+| `I623` | Jeanne Françoise DUMARTHERAY | `people/jeanne-francoise-dumartheray.md` | yes |
+| `I302` | Johan EYLANDT | `people/johan-jacob-eylandt.md` | yes |
+| `I300` | Johann ERBE | `people/johann-georg-sigismund-erbe.md` | yes |
+| `I381` | Lacy | `people/lacy.md` | yes |
+| `I622` | Louis MONTAGNON | `people/louis-montagnon.md` | yes |
+| `I655` | Margaret DAVIES | `people/margaret-griffiths-mother.md` | yes |
+| `I180` | Margaret MAINWARING | `people/margaret-mainwaring-i180.md` | yes |
+| `I303` | Maria BUSSE | `people/maria-elisabeth-busse.md` | yes |
+| `I388` | Maria SCHINKOUZ | `people/maria-schinkouz.md` | yes |
+| `I390` | Maria ZUAJETTO | `people/maria-zuajetto.md` | yes |
+| `I64` | Marianna BILLICICH | `people/marianna-billicich.md` | yes |
+| `I330` | Mary ESMONDE | `people/mary-esmonde.md` | yes |
+| `I614` | Mary STEPHEN | `people/mary-stephen-i614.md` | yes |
+| `I329` | Mathew WHITE | `people/mathew-white.md` | yes |
+| `I712` | Pablo Escobar (patriarch) | `people/pablo-escobar-1746.md` | yes |
+| `I703` | Pascuala Villanueva | `people/pascuala-villanueva.md` | yes |
+| `I697` | Pedro González | `people/pedro-gonzalez-1782.md` | yes |
+| `I696` | Prudencia Arancibia | `people/prudencia-arancibia-i696.md` | yes |
+| `I599` | Sarah Ann HOLLES | `people/sarah-ann-holles-i599.md` | yes |
+| `I592` | Sarah POPE | `people/sarah-pope-i592.md` | yes |
+| `I658` | Sarah WATKINS | `people/sarah-morgan.md` | yes |
+| `I704` | Simon Perez | `people/simon-perez-1763.md` | yes |
+| `I606` | Thomas MORGAN | `people/thomas-morgan-nantyglo.md` | yes |
+| `I341` | Thomas ROCHE | `people/thomas-roche.md` | yes |
+| `I29` | Vincenzo ADDOBBATI | `people/vincenzo-giovanni-domenico-valentino-addobbati.md` | yes |
+| `I210` | William Fensom | — | **no** |
+| `I204` | William Grindley | — | **no** |
+| `I657` | William MORGAN | `people/william-morgan-llanfairarybryn.md` | yes |
+| `I186` | William NEWCOMB | `people/william-newcomb-i186.md` | yes |
+| `I591` | William POPE | `people/william-pope-i591.md` | yes |
+| `I613` | William STEPHEN | `people/william-stephen-llandybie.md` | yes |
 
 ## Generation 8
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I319` | Anna /MAGDALENA/ | `people/anna-magdalena.md` | yes |
-| `I364` | Anna /Stackpole/ | `people/anna-stackpole.md` | yes |
-| `I149` | Anna Barbel /KAEGI/ | `people/anna-barbel-kaegi.md` | yes |
-| `I311` | Anna Christina // | `people/anna-christina.md` | yes |
-| `I130` | Antonio /COLTELLI/ | `people/antonio-coltelli.md` | yes |
-| `I312` | Caspar Martin I. /EYLANDT/ | `people/caspar-martin-i-eylandt.md` | yes |
-| `I317` | Catharia Dorothea /KORBER/ | `people/catharia-dorothea-korber.md` | yes |
-| `I31` | D. Daniele /ADDOBBATI/ | `people/d-daniele-addobbati.md` | yes |
-| `I339` | Francesca /ARCOLIN/ | `people/francesca-arcolin.md` | yes |
-| `I308` | Georg /BUSSE/ | `people/georg-busse.md` | yes |
-| `I316` | Georg Christian /ERBE/ | `people/georg-christian-erbe.md` | yes |
-| `I131` | Giacomo /SANDRI/ | `people/giacomo-sandri.md` | yes |
-| `I127` | Giuseppe /BOARA/ | `people/giuseppe-boara.md` | yes |
-| `I148` | Hans Conrad /STUMP/ | `people/hans-conrad-stump.md` | yes |
-| `I150` | Hans Jacob /JUNG/ | `people/hans-jacob-jung.md` | yes |
-| `I313` | Hedwig Helene /BUSCH/ | `people/hedwig-helene-busch.md` | yes |
-| `I318` | Johann Andreas /SCHULTZ/ | `people/johann-andreas-schultz.md` | yes |
-| `I362` | John /O'Bryen/ | `people/john-obryen.md` | yes |
-| `I363` | John Lysaght /Roche/ | `people/john-lysaght-roche.md` | yes |
-| `I88` | Joseph /AIREY/ | `people/joseph-airey.md` | yes |
-| `I128` | Marco /ROBUSTELLA/ | `people/marco-robustella.md` | yes |
-| `I309` | Margaretha Elisabeth /BISCHANZ/ | `people/margaretha-elisabeth-bischanz.md` | yes |
-| `I125` | Margherita /LANFRANCHI/ | `people/margherita-lanfranchi.md` | yes |
-| `I129` | Pietro /PLARINO/ | `people/pietro-plarino.md` | yes |
-| `I89` | Sarah /GRAVE/ | `people/sarah-grave.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I147` | Anna Margaretha JUNG | `people/anna-margaretha-jung.md` | yes |
+| `I307` | Anna SCHITTMAR | `people/anna-christina-schittmar.md` | yes |
+| `I117` | Antonia POLETTIT | `people/antonia-polettit.md` | yes |
+| `I114` | Antonio GRABAR | `people/antonio-grabar.md` | yes |
+| `I743` | Brigitte STOUDO | `people/brigitte-stoudo-nice.md` | yes |
+| `I304` | Carl EYLANDT | `people/carl-gustav-eylandt.md` | yes |
+| `I707` | Catalina Vásquez | `people/catalina-vasquez.md` | yes |
+| `I612` | Catherine REES | `people/catherine-rees-briton-ferry.md` | yes |
+| `I287` | Edward RIDSDALE | `people/edward-ridsdale.md` | yes |
+| `I222` | Elizabeth | — | **no** |
+| `I288` | Elizabeth ROMLEY | `people/elizabeth-romley.md` | yes |
+| `I306` | Ernst BUSSE | `people/ernst-gottlieb-busse.md` | yes |
+| `I65` | Giovanni CAROBBI | `people/giovanni-battista-carobbi.md` | yes |
+| `I189` | Hannah Harrington | `people/hannah-harrington-i189.md` | yes |
+| `I182` | Hans Conrad HAAG | `people/hans-conrad-haag.md` | yes |
+| `I146` | Hans Konrad STUMP (b. 1730) | `people/hs-konrad-stump.md` | yes |
+| `I66` | Jakov BILICIC | `people/jakov-bilicic.md` | yes |
+| `I188` | James COOLBEAR | `people/james-coolbear-i188.md` | yes |
+| `I345` | Jane LEE | `people/jane-lee.md` | yes |
+| `I616` | Jane STEPHEN | `people/jane-stephen-i616.md` | yes |
+| `I625` | Jaqueline Suzanne CHENEVARD | `people/jaqueline-suzanne-chenevard.md` | yes |
+| `I624` | Jean François Louis MONTAGNON | `people/jean-francois-louis-montagnon.md` | yes |
+| `I626` | Jean Gabriel Nicolas DUMARTHERAY | `people/jean-gabriel-nicolas-dumartheray.md` | yes |
+| `I627` | Jeanne Elisabeth BOREL | `people/jeanne-elisabeth-borel.md` | yes |
+| `I742` | Joanne Battista BOTTIN | `people/joanne-baptiste-bottin-pere-nice.md` | yes |
+| `I315` | Johanna SCHULTZ | `people/johanna-magdalena-schultz.md` | yes |
+| `I361` | John ANKETTLE | `people/john-ankettle.md` | yes |
+| `I600` | John GLASSCOCK | `people/john-glasscock-i600.md` | yes |
+| `I86` | Joseph BURGESS | `people/joseph-burgess.md` | yes |
+| `I699` | José González | `people/jose-gonzalez-1780s.md` | yes |
+| `I720` | Juan Mendez | `people/juan-mendez-1750s.md` | yes |
+| `I706` | Juan Perez | `people/juan-perez-1690s.md` | yes |
+| `I344` | Lawrence WHITE | `people/lawrence-white.md` | yes |
+| `I221` | Lenard Brown | — | **no** |
+| `I660` | Lettuce | `people/lettuce-llywel.md` | yes |
+| `I30` | Luigi ADDOBBATI | `people/luigi-anzolo-alloisio-addobbati.md` | yes |
+| `I124` | Maddelena PLARINO | `people/maddelena-plarino.md` | yes |
+| `I305` | Margarete WIEDAU | `people/margarete-elisabeth-wiedau.md` | yes |
+| `I183` | Margaretha FREYENMUTH | `people/margaretha-freyenmuth.md` | yes |
+| `I126` | Maria ROBUSTELLA | `people/maria-teresa-robustella.md` | yes |
+| `I659` | Morgan MORGANS 🔗⚠ | `people/morgan-morgans-llywel.md` | yes |
+| `I123` | Perina SANDRI | `people/perina-sandri.md` | yes |
+| `I122` | Pietro COLTELLI | `people/pietro-paolo-coltelli.md` | yes |
+| `I87` | Sarah AIREY | `people/sarah-airey.md` | yes |
+| `I601` | Sarah GLASSCOCK | `people/sarah-glasscock-i601.md` | yes |
+| `I359` | Sarah O'Bryen | `people/sarah-obryen.md` | yes |
+| `I314` | Sigmund ERBE | `people/sigmund-johann-bartholomaus-erbe.md` | yes |
+| `I113` | Simeone BOARA | `people/simeone-guiseppe-boara.md` | yes |
+| `I358` | Stephen Roche | `people/stephen-john-roche.md` | yes |
+| `I615` | Thomas STEPHEN | `people/thomas-stephen-llandybie.md` | yes |
+| `I611` | William LEWIS | `people/william-lewis-briton-ferry.md` | yes |
 
 ## Generation 9
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I368` | Anastasia /Lysagt Burke/ | `people/anastasia-lysagt-burke.md` | yes |
-| `I191` | Ann /Braithwaite/ | `people/ann-braithwaite.md` | yes |
-| `I152` | Anna /HEINRICH/ | `people/anna-heinrich.md` | yes |
-| `I321` | Catharina Elisabeth /Nabgten/ | `people/catharina-elisabeth-nabgten.md` | yes |
-| `I366` | Christian Jane /Creagh/ | `people/christian-jane-creagh.md` | yes |
-| `I32` | D. Ioanes /ADDOBBATI/ | `people/d-ioanes-addobbati.md` | yes |
-| `I181` | Daniel /Kaeg/ | `people/daniel-kaeg.md` | yes |
-| `I320` | Hanns /ERBE/ | `people/hanns-erbe.md` | yes |
-| `I151` | Hans Jacob /STUMP/ | `people/hans-jacob-stump-1674.md` | yes |
-| `I310` | Hinrich /BISCHANZ/ | `people/hinrich-bischanz.md` | yes |
-| `I190` | Joseph /AYREY/ | `people/joseph-ayrey.md` | yes |
-| `I90` | Joseph /GRAVE/ | `people/joseph-grave.md` | yes |
-| `I340` | Pasquale /ARCOLIN/ | `people/pasquale-arcolin.md` | yes |
-| `I365` | Philip of Limerick /Stackpole/ | `people/philip-of-limerick-stackpole.md` | yes |
-| `I91` | Sarah /BECKE/ | `people/sarah-becke.md` | yes |
-| `I367` | Stephen O'Moore /Roche/ | `people/stephen-omoore-roche.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I602` | Abraham GLASSCOCK | `people/abraham-glasscock-i602.md` | yes |
+| `I228` | Ann | — | **no** |
+| `I629` | Anna Barbara ERBIG | `people/anna-barbara-erbig.md` | yes |
+| `I311` | Anna Christina | `people/anna-christina.md` | yes |
+| `I319` | Anna MAGDALENA | `people/anna-magdalena.md` | yes |
+| `I634` | Anna Margaretha KELLER | `people/anna-margaretha-keller.md` | yes |
+| `I364` | Anna Stackpole | `people/anna-stackpole.md` | yes |
+| `I130` | Antonio COLTELLI | `people/antonio-coltelli.md` | yes |
+| `I639` | Benjamin CHENEVARD | `people/benjamin-chenevard.md` | yes |
+| `I312` | Caspar EYLANDT | `people/caspar-martin-i-eylandt.md` | yes |
+| `I317` | Catharia KORBER | `people/catharia-dorothea-korber.md` | yes |
+| `I640` | Christine NERFIN | `people/christine-nerfin.md` | yes |
+| `I31` | Daniele ADDOBBATI | `people/d-daniele-addobbati.md` | yes |
+| `I688` | Elssbeth STRAUB (early 1700s) | `people/elssbeth-straub.md` | yes |
+| `I339` | Francesca ARCOLIN | `people/francesca-arcolin.md` | yes |
+| `I636` | Gabriel BOREL | `people/gabriel-borel.md` | yes |
+| `I308` | Georg BUSSE | `people/georg-busse.md` | yes |
+| `I316` | Georg ERBE | `people/georg-christian-erbe.md` | yes |
+| `I131` | Giacomo SANDRI | `people/giacomo-sandri.md` | yes |
+| `I127` | Giuseppe BOARA | `people/giuseppe-boara.md` | yes |
+| `I148` | Hans Conrad STUMP (b. 1697) | `people/hans-conrad-stump-1697.md` | yes |
+| `I633` | Hans Jacob FREYENMUTH | `people/hans-jacob-freyenmuth.md` | yes |
+| `I744` | Hanss Ulrich JUNG | `people/hanss-ulrich-jung.md` | yes |
+| `I313` | Hedwig BUSCH | `people/hedwig-helene-busch.md` | yes |
+| `I635` | Jaques DUMARTHERAY | `people/jaques-dumartheray.md` | yes |
+| `I637` | Jean Pierre MONTAGNON 🔗⚠ | `people/jean-pierre-montagnon.md` | yes |
+| `I638` | Jeane Elizabeth CUSIN | `people/jeane-elizabeth-cusin.md` | yes |
+| `I628` | Johann Conrad HAAG | `people/johann-conrad-haag.md` | yes |
+| `I318` | Johann SCHULTZ | `people/johann-andreas-schultz.md` | yes |
+| `I362` | John O'Bryen | `people/john-obryen.md` | yes |
+| `I363` | John Roche | `people/john-lysaght-roche.md` | yes |
+| `I88` | Joseph AIREY | `people/joseph-airey.md` | yes |
+| `I128` | Marco ROBUSTELLA | `people/marco-robustella.md` | yes |
+| `I309` | Margaretha BISCHANZ | `people/margaretha-elisabeth-bischanz.md` | yes |
+| `I125` | Margherita LANFRANCHI | `people/margherita-lanfranchi.md` | yes |
+| `I745` | Margreth MOCKH | `people/margreth-mockh.md` | yes |
+| `I603` | Mary THOMPSON | `people/mary-thompson-i603.md` | yes |
+| `I661` | Morgan | `people/morgan-i661.md` | yes |
+| `I129` | Pietro PLARINO | `people/pietro-plarino.md` | yes |
+| `I662` | Rachel | `people/rachel-i662.md` | yes |
+| `I89` | Sarah GRAVE | `people/sarah-grave.md` | yes |
+| `I227` | William Brown | — | **no** |
 
 ## Generation 10
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I377` | /BURKE/ | `people/burke.md` | yes |
-| `I156` | Anna /DUENNER/ | `people/anna-duenner.md` | yes |
-| `I153` | Augustin /Stumpf/ | `people/augustin-stumpf.md` | yes |
-| `I154` | Barbara /RUTERSHAUER/ | `people/barbara-rutershauer.md` | yes |
-| `I373` | Christian /MacMahon/ | `people/christian-macmahon.md` | yes |
-| `I33` | D. Daniel /ADDOBBATI/ | `people/d-daniel-addobbati.md` | yes |
-| `I372` | James /Stackpole/ | `people/james-stackpole.md` | yes |
-| `I133` | Jane // | `people/jane.md` | yes |
-| `I155` | Johannes /HEINRICH/ | `people/johannes-heinrich.md` | yes |
-| `I370` | Juliana /O'Moore/ | `people/juliana-omoore.md` | yes |
-| `I193` | Mary /WHITEHEAD/ | `people/mary-whitehead.md` | yes |
-| `I192` | Richard /AYRAY/ | `people/richard-ayray.md` | yes |
-| `I194` | Richard /Braithwaite/ | `people/richard-braithwaite.md` | yes |
-| `I369` | Robert /Roche/ | `people/robert-roche.md` | yes |
-| `I92` | Thomas /GRAVE/ | `people/thomas-grave.md` | yes |
-| `I378` | Thomas /Lysagt Burke/ | `people/thomas-lysagt-burke.md` | yes |
-| `I322` | Vater /ERBE/ | `people/vater-erbe.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I604` | Abraham GLASCOCK | `people/abraham-glascock-i604.md` | yes |
+| `I368` | Anastasia Burke | `people/anastasia-lysagt-burke.md` | yes |
+| `I191` | Ann Braithwaite | `people/ann-braithwaite.md` | yes |
+| `I681` | Anna Margaretha BOHM | `people/anna-margaretha-bohm.md` | yes |
+| `I641` | Antoine CHENEVARD | `people/antoine-chenevard.md` | yes |
+| `I686` | Caspar STUMP (b. 1662) 🔗⚠ | `people/caspar-stump-1662.md` | yes |
+| `I321` | Catharina Nabgten | `people/catharina-elisabeth-nabgten.md` | yes |
+| `I366` | Christian Creagh | `people/christian-jane-creagh.md` | yes |
+| `I687` | Dorothea BRUESCHWILER | `people/dorothea-brueschwiler.md` | yes |
+| `I643` | Françoise MESTRAL | `people/francoise-mestral.md` | yes |
+| `I680` | George BUSSE | `people/george-busse-elder.md` | yes |
+| `I320` | Hanns ERBE | `people/hanns-erbe.md` | yes |
+| `I310` | Hinrich BISCHANZ | `people/hinrich-bischanz.md` | yes |
+| `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
+| `I32` | Ioanes ADDOBBATI | `people/d-ioanes-addobbati.md` | yes |
+| `I646` | Jean François MONTAGNON | `people/jean-francois-montagnon-1666.md` | yes |
+| `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
+| `I190` | Joseph AYREY | `people/joseph-ayrey.md` | yes |
+| `I90` | Joseph GRAVE | `people/joseph-grave.md` | yes |
+| `I340` | Pasquale ARCOLIN | `people/pasquale-arcolin.md` | yes |
+| `I365` | Philip Stackpole | `people/philip-of-limerick-stackpole.md` | yes |
+| `I91` | Sarah BECKE | `people/sarah-becke.md` | yes |
+| `I367` | Stephen Roche | `people/stephen-omoore-roche.md` | yes |
+| `I605` | Wife of Abraham GLASCOCK | `people/wife-of-abraham-glascock-i605.md` | yes |
 
 ## Generation 11
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I157` | Aenderli /HEINRICH/ | `people/aenderli-heinrich.md` | yes |
-| `I379` | Alexander /O'Moore/ | `people/alexander-omoore.md` | yes |
-| `I158` | Anna /LAUCHENAUER/ | `people/anna-lauchenauer.md` | yes |
-| `I164` | Anna /SCHUEMPERLI/ | `people/anna-schuemperli.md` | yes |
-| `I163` | Caspar /Stumpp/ | `people/caspar-stumpp.md` | yes |
-| `I34` | D. Ivanes Baptista /ADDOBBATI/ | `people/d-ivanes-baptista-addobbati.md` | yes |
-| `I376` | Denis /MacMahon/ | `people/denis-macmahon.md` | yes |
-| `I95` | Elizabeth /MACKERETH/ | `people/elizabeth-mackereth.md` | yes |
-| `I169` | Hans /RUTISHAUSER/ | `people/hans-rutishauser.md` | yes |
-| `I371` | John /Roche/ | `people/john-roche.md` | yes |
-| `I196` | Lady Frances /Lawson/ | `people/lady-frances-lawson.md` | yes |
-| `I374` | Nicholas /Stackpole/ | `people/nicholas-stackpole.md` | yes |
-| `I375` | Phillis /Fox/ | `people/phillis-fox.md` | yes |
-| `I195` | Richard /Braithwaite/ | `people/richard-braithwaite-2.md` | yes |
-| `I93` | William /GRAVE/ | `people/william-grave.md` | yes |
-| `I170` | Wybrata /ROCKENBASS/ | `people/wybrata-rockenbass.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I618` | Agnes Benson | `people/agnes-benson.md` | yes |
+| `I153` | Augustin STUMP (b. 1628) 🔗⚠ | `people/augustin-stumpf.md` | yes |
+| `I377` | BURKE | `people/burke.md` | yes |
+| `I154` | Barbara RUTERSHAUER | `people/barbara-rutershauer.md` | yes |
+| `I644` | Bernard CHENEVARD | `people/bernard-chenevard.md` | yes |
+| `I373` | Christian MacMahon | `people/christian-macmahon.md` | yes |
+| `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
+| `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
+| `I617` | George Brathwaite | `people/george-brathwaite.md` | yes |
+| `I372` | James Stackpole | `people/james-stackpole.md` | yes |
+| `I133` | Jane | `people/jane.md` | yes |
+| `I648` | Jean MONTAGNON | `people/jean-montagnon.md` | yes |
+| `I370` | Juliana O'Moore | `people/juliana-omoore.md` | yes |
+| `I193` | Mary WHITEHEAD | `people/mary-whitehead.md` | yes |
+| `I192` | Richard AYRAY | `people/richard-ayray.md` | yes |
+| `I369` | Robert Roche | `people/robert-roche.md` | yes |
+| `I378` | Thomas Burke | `people/thomas-lysagt-burke.md` | yes |
+| `I92` | Thomas GRAVE | `people/thomas-grave.md` | yes |
+| `I322` | Vater ERBE | `people/vater-erbe.md` | yes |
 
 ## Generation 12
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I172` | Adelheit /CLAARER/ | `people/adelheit-claarer.md` | yes |
-| `I159` | Andreas /HEINRICH/ | `people/andreas-heinrich.md` | yes |
-| `I160` | Anna /EPPER/ | `people/anna-epper.md` | yes |
-| `I168` | Barbel /WEBER/ | `people/barbel-weber.md` | yes |
-| `I165` | Blaesi /STUMP/ | `people/blaesi-stump.md` | yes |
-| `I35` | D. Jacobus /ADDOBBATI/ | `people/d-jacobus-addobbati.md` | yes |
-| `I198` | Dorothy /BINDLOSE/ | `people/dorothy-bindlose.md` | yes |
-| `I356` | James /Lawson, of Nesham Abbey/ | `people/james-lawson-of-nesham-abbey.md` | yes |
-| `I357` | Jane /CONYERS/ | `people/jane-conyers.md` | yes |
-| `I134` | Jennett // | `people/jennett.md` | yes |
-| `I94` | John /GRAVE/ | `people/john-grave.md` | yes |
-| `I166` | Madalena /BRUEWSCHWYLER/ | `people/madalena-bruewschwyler.md` | yes |
-| `I97` | Margaret /SHAW/ | `people/margaret-shaw.md` | yes |
-| `I96` | Robert /MACKERETH/ | `people/robert-mackereth.md` | yes |
-| `I197` | Thomas /Braithwait, of Worcop/ | `people/thomas-braithwait-of-worcop.md` | yes |
-| `I171` | Wendel /RUTISHAUSER/ | `people/wendel-rutishauser.md` | yes |
-| `I167` | Zacharias /SCHUEMPERLI/ | `people/zacharias-schuemperli.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I379` | Alexander O'Moore | `people/alexander-omoore.md` | yes |
+| `I685` | Barbel CUNTZ | `people/barbel-cuntz.md` | yes |
+| `I376` | Denis MacMahon | `people/denis-macmahon.md` | yes |
+| `I95` | Elizabeth MACKERETH | `people/elizabeth-mackereth.md` | yes |
+| `I169` | Hans RUTISHAUSER | `people/hans-rutishauser.md` | yes |
+| `I34` | Ivanes Baptista ADDOBBATI | `people/d-ivanes-baptista-addobbati.md` | yes |
+| `I684` | Jacob STUMP (c. 1606) | `people/jacob-stump-1606.md` | yes |
+| `I371` | John Roche | `people/john-roche.md` | yes |
+| `I374` | Nicholas Stackpole | `people/nicholas-stackpole.md` | yes |
+| `I375` | Phillis Fox | `people/phillis-fox.md` | yes |
+| `I620` | Sibell Mackreth | `people/sibell-mackreth.md` | yes |
+| `I619` | William Brathwaite | `people/william-brathwaite-hawkshead.md` | yes |
+| `I93` | William GRAVE | `people/william-grave.md` | yes |
+| `I170` | Wybrata ROCKENBASS | `people/wybrata-rockenbass.md` | yes |
 
 ## Generation 13
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I478` | Agnes /Bowes/ | `people/agnes-bowes.md` | yes |
-| `I200` | Alice /WILLIAMSON/ | `people/alice-williamson.md` | yes |
-| `I36` | D. Joanes Baptista /ADDOBBATI/ | `people/d-joanes-baptista-addobbati.md` | yes |
-| `I530` | Frances /Conyers/ | `people/frances-conyers.md` | yes |
-| `I529` | Henry /Lawson, of Nesham Abbey/ | `people/henry-lawson-of-nesham-abbey.md` | yes |
-| `I161` | Jacob /HEINRICH/ | `people/jacob-heinrich.md` | yes |
-| `I477` | John /Conyers/ | `people/john-conyers.md` | yes |
-| `I201` | Robert /BINDLOSSE/ | `people/robert-bindlosse.md` | yes |
-| `I199` | Robert /Braithwait/ | `people/robert-braithwait.md` | yes |
-| `I98` | Robert /MACKERETH/ | `people/robert-mackereth-2.md` | yes |
-| `I162` | Ursula /RUTERSHAUS/ | `people/ursula-rutershaus.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I172` | Adelheit CLAARER | `people/adelheit-claarer.md` | yes |
+| `I683` | Annae RUED | `people/annae-rued.md` | yes |
+| `I682` | Hanssen STUMP (c. 1580) | `people/hanssen-stump-1580.md` | yes |
+| `I35` | Jacobus ADDOBBATI | `people/d-jacobus-addobbati.md` | yes |
+| `I134` | Jennett | `people/jennett.md` | yes |
+| `I94` | John GRAVE | `people/john-grave.md` | yes |
+| `I97` | Margaret SHAW | `people/margaret-shaw.md` | yes |
+| `I96` | Robert MACKERETH | `people/robert-mackereth.md` | yes |
+| `I171` | Wendel RUTISHAUSER | `people/wendel-rutishauser.md` | yes |
 
 ## Generation 14
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I324` | Anne /Sandys/ | `people/anne-sandys.md` | yes |
-| `I37` | D. Joannes Aloysious /ADDOBBATI/ | `people/d-joannes-aloysious-addobbati.md` | yes |
-| `I323` | Richard /Braithwait/ | `people/richard-braithwait.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I36` | Ioanes Baptista ADDOBBATI | `people/d-joanes-baptista-addobbati.md` | yes |
+| `I98` | Robert MACKERETH | `people/robert-mackereth-2.md` | yes |
 
 ## Generation 15
 
-| Id | Name (graph) | Target `people/` file | Has page? |
-|--------|---------------|----------------------|----------|
-| `I38` | Pietro /ADDOBBATI/ | `people/pietro-addobbati.md` | yes |
-| `I325` | Thomas /Braythwayte/ | `people/thomas-braythwayte.md` | yes |
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I37` | Joannes Aloysious ADDOBBATI | `people/d-joannes-aloysious-addobbati.md` | yes |
+
+## Generation 16
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I38` | Pietro ADDOBBATI | `people/pietro-addobbati.md` | yes |
 
 ---
 
 ## Coverage snapshot
 
-- Person files that exist today: **226** / **226**
-- Missing articles: **0**
+- Person files that exist today: **334** / **342**
+- Missing articles: **8**
 
 ---
 
 ## Regenerate
 
 ```bash
-python scripts/generate_ancestor_coverage_list.py
+.venv/bin/python scripts/generate_ancestor_coverage_list.py
 ```

@@ -1,7 +1,6 @@
 ---
 name: Barbara Muntz
 display_name: Barbara MUNTZ (c. 1675)
-treeId: barbara-muntz
 born: c.1675
 birth_place: Sulgen, Thurgau, Switzerland
 sex: female
@@ -10,6 +9,7 @@ spouses:
   - johannes-jung-1667
 children:
   - hanss-ulrich-jung
+status: hypothesis
 ---
 
 # Barbara Muntz (c. 1675)

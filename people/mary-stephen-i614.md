@@ -6,7 +6,7 @@ birth_place: Carmarthenshire, Wales
 spouses:
   - william-stephen-i613
 children:
-  - rachel-stephen-i428
+  - rachel-james
 ---
 
 # Mary Stephen

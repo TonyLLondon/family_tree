@@ -687,8 +687,9 @@ function PedigreeChartLoaded({
                 const display = p.displayName ?? n.id;
                 const rawPlace = (p.birthPlace ?? "").trim();
                 const isHypothesis =
-                  typeof p.role === "string" &&
-                  /hypothesis|unconfirmed|pending/i.test(p.role);
+                  p.birthLinkStatus === "unconfirmed" ||
+                  (typeof p.role === "string" &&
+                    /hypothesis|unconfirmed|pending/i.test(p.role));
                 const cardBg = rawPlace ? chartFillFromBirthPlace(p.birthPlace) : NEUTRAL_CARD_BG;
                 const nameFg = chartNameFillForSegmentFill(cardBg);
                 const mutedFg = chartYearsFillForSegmentFill(cardBg);

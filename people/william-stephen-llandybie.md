@@ -7,7 +7,7 @@ sex: male
 spouses:
   - mary-stephen-i614
 children:
-  - rachel-stephen-i428
+  - rachel-james
 ---
 
 # William Stephen

@@ -1,7 +1,6 @@
 ---
 name: Margaretha Schoenholtzer
 display_name: Margaretha SCHOENHOLTZER (c. 1675)
-treeId: margaretha-schoenholtzer
 born: c.1675
 birth_place: Sulgen, Thurgau, Switzerland
 sex: female
@@ -9,6 +8,7 @@ spouses:
   - johannes-mockh-1662
 children:
   - margreth-mockh
+status: hypothesis
 ---
 
 # Margaretha Schoenholtzer (c. 1675)

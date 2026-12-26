@@ -15,11 +15,11 @@ help:
 	@echo "  3. next build"
 	@echo ""
 	@echo "  make preflight       — steps 1–2 (same fast gates Vercel hits first)"
-	@echo "  make preflight-full  — preflight + family-tree.json validate"
+	@echo "  make preflight-full  — preflight + family-tree.json and vault identity validate"
 	@echo "  make build           — full step 1–3 (local production build)"
 	@echo "  make check-links     — corpus reference.md links only"
 	@echo "  make check-copy      — mirror media/corpus into web/public/files"
-	@echo "  make check-tree      — validate_family_tree_json.py"
+	@echo "  make check-tree      — validate_family_tree_json.py + validate_vault_identity.py"
 	@echo "  make lint            — eslint (web/)"
 
 # Matches Vercel through static copy; catches link + missing copy-source failures before push.
@@ -42,6 +42,7 @@ check-tree:
 		exit 1; \
 	}
 	$(PYTHON) scripts/validate_family_tree_json.py
+	$(PYTHON) scripts/validate_vault_identity.py
 
 build:
 	cd $(WEB) && npm run build

@@ -7,13 +7,13 @@ birth_place: Aberdare, Glamorganshire, Wales
 died: 1920
 death_place: Merthyr Tydfil, Glamorganshire, Wales
 sex: female
-father: thomas-griffiths
-mother: anne
 spouses:
   - david-john-lewis-1857
 children:
   - mary-ann-lewis
   - samuel-lewis
+father: thomas-griffiths
+mother: anne-morgan
 ---
 
 # Catherine Griffiths

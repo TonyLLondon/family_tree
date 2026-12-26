@@ -7,9 +7,8 @@ sex: male
 spouses:
   - georgiana-grindlay-i203
 children:
-  - david-william-fensom-i292
   - georgina-fensom-i205
-  - annie-fensom-i291
+  - david-william-fensom-i292
 ---
 
 # David Fensom
@@ -38,4 +37,3 @@ By **1891** his son David William was living two doors down at **11 Eden Grove**
 - 1891 Census for David Sr directly (he'd be ~55, possibly already on Eden Grove).
 - Marriage certificate (18 June 1861) — would confirm Georgiana's maiden name and both fathers.
 - Death date and place.
-- The relationship between I202 and I294 in the working tree — these appear to be the same person entered twice, with I294 as a parent of I292 (David William Fensom) through F138. The canonical entry is I202 with children through F103.

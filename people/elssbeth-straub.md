@@ -9,27 +9,27 @@ born: c.1705
 birth_place: Sulgen, Thurgau, Switzerland
 sex: female
 spouses:
-  - hans-conrad-stump-sr
+  - hans-conrad-stump-1697
 children:
   - hs-konrad-stump
 ---
 
 # Elssbeth Straub (early 1700s)
 
-**Elssbeth Straub** was a Swiss woman from **Sulgen**, **Thurgau** who married [Hans Conrad Stump Sr.](hans-conrad-stump-sr.md) in the early 18th century. She became the mother of [Hans Konrad Stump](hs-konrad-stump.md) (baptized 1730), establishing the maternal lineage in Generation 10 of the Swiss STUMP family.
+**Elssbeth Straub** was a Swiss woman from **Sulgen**, **Thurgau** who married [Hans Conrad Stump](hans-conrad-stump-1697.md). She is named as the mother of [Hans Konrad Stump](hs-konrad-stump.md) in his 1730 baptism.
 
 ## Life
 
 **c. 1705** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from marriage and children's dates).
 
-**c. 1725** — Marriage to [Hans Conrad Stump Sr.](hans-conrad-stump-sr.md).
+**c. 1725** — Marriage to [Hans Conrad Stump](hans-conrad-stump-1697.md).
 
 **30 Oct 1730** — Birth of son [Hans Konrad Stump](hs-konrad-stump.md) in Sulgen.
 
 ## Family
 
 **Marriage:**
-- Husband: [Hans Conrad Stump Sr.](hans-conrad-stump-sr.md) (b. c. 1700)
+- Husband: [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 1697)
 
 **Children:**
 - [Hans Konrad Stump](hs-konrad-stump.md) (baptized 30 Oct 1730, Sulgen) - continued the STUMP lineage

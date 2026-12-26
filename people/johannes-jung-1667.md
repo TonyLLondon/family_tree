@@ -1,7 +1,6 @@
 ---
 name: Johannes Jung
 display_name: Johannes JUNG (1667-1726)
-treeId: johannes-jung-1667
 also_known_as:
   - Johanness Jung
 born: 1667-08-11
@@ -17,6 +16,7 @@ spouses:
   - barbara-muntz
 children:
   - hanss-ulrich-jung
+status: hypothesis
 ---
 
 # Johannes Jung (1667-1726)

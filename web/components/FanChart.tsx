@@ -695,7 +695,14 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                       );
                 const showPhoto = Boolean(photo) && band >= 5 && photoR >= 3.5;
                 const regionShort = regionShortLabelFromBirthPlace(s.person?.birthPlace);
-                const tooltip = [name, years, s.person?.birthPlace].filter(Boolean).join(" · ");
+                const tooltip = [
+                  name,
+                  years,
+                  s.person?.birthPlace,
+                  s.person?.birthLinkStatus === "unconfirmed" ? "parent link unconfirmed" : null,
+                ]
+                  .filter(Boolean)
+                  .join(" · ");
 
                 const labelLayout = computeWedgeLabelLayout({
                   generation: s.generation,
