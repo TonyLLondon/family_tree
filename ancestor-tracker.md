@@ -27,10 +27,10 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 2 | Grandparents | 4 | 4 | 100% | 4 | 4 |
 | 3 | Great-grandparents | 8 | 8 | 100% | 8 | 8 |
 | 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
-| 5 | 3×great | 32 | 32 | 100% | 28 | 32 |
+| 5 | 3×great | 32 | 31 | 97% | 28 | 31 |
 | 6 | 4×great | 64 | 54 | 84% | 46 | 54 |
 | 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
-| 8 | 6×great | 256 | 53 | 21% | 33 | 51 |
+| 8 | 6×great | 256 | 55 | 21% | 34 | 53 |
 | 9 | 7×great | 512 | 44 | 9% | 22 | 42 |
 | 10 | 8×great | 1024 | 24 | 2% | 17 | 24 |
 | 11 | 9×great | 2048 | 19 | 1% | 10 | 19 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 345 ancestor slots across 17 generations.** (341 unique individuals.)
+**Total: 346 ancestor slots across 17 generations.** (342 unique individuals.)
 
 ---
 
@@ -135,7 +135,6 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 60 | Valentin | **Perez** | ~1817–1892 | Chile | — | I700 | [page](people/valentin-perez-1827.md) |
 | 61 | Rosario | **Gonzalez** | ~1830– | Chile | — | I732 | [page](people/rosario-gonzalez-valentin-wife.md) |
 | 62 | Felipe | **Escobar** | 1810–1895 | Chile | — | I708 | [page](people/felipe-escobar-1810.md) |
-| 63 | Rosario | **Urrutia** | ?–? | Chile | — | I709 | [page](people/rosario-urrutia-i709.md) |
 
 ## Generation 6 — 4×great-grandparents
 
@@ -193,8 +192,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 117 | Pabla | **Cardenas** | ?–? | Chile | — | I694 | [page](people/pabla-cardenas.md) |
 | 120 | Ignacio | **Perez** | 1806–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
 | 121 | Isabel | **Mora** | 1787–1877 | Chile | — | I701 | [page](people/isabel-mora.md) |
-| 124 | Teodoro | **Escobar** | 1786– | Chile | — | I710 | [page](people/teodoro-escobar-1786.md) |
-| 125 | Rosa | **Segura** | ?–? | Chile | — | I711 | [page](people/rosa-segura-i711.md) |
+| 124 | Teodoro 🔗⚠ | **Escobar** | 1786– | Petorca, Aconcagua, Chile | — | I710 | [page](people/teodoro-escobar-1786.md) |
+| 125 | Rosario | **Urrutia** | ?–? | Chile | — | I709 | [page](people/rosario-urrutia-i709.md) |
 
 ## Generations 7– — deep ancestry (known slots only)
 
@@ -263,10 +262,10 @@ From here only known ancestors are listed. Empty slots omitted.
 | 233 | Prudencia | **Arancibia** | ?–? | Chile | I696 | [page](people/prudencia-arancibia-i696.md) |
 | 240 | Simon | **Perez** | 1763–1845 | Chile | I704 | [page](people/simon-perez-1763.md) |
 | 241 | Pascuala | **Villanueva** | ?–? | Chile | I703 | [page](people/pascuala-villanueva.md) |
-| 248 | Pablo | **Escobar** | 1720– | Chile | I712 | [page](people/pablo-escobar-1746.md) |
-| 249 | Antonia | **Oruna** | ?–? | Chile | I713 | [page](people/antonia-oruna-i713.md) |
+| 248 | Pablo Thimoteo | **Escobar** | 1746– | Santiago, Chile | I746 | [page](people/pablo-thimoteo-escobar-1746.md) |
+| 249 | Rosa | **Segura** | ?–? | Chile | I711 | [page](people/rosa-segura-i711.md) |
 
-### Generation 8 (53 of 256 known)
+### Generation 8 (55 of 256 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -323,6 +322,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 465 | Juan | **Mendez** | 1750– | Chile | I720 | [page](people/juan-mendez-1750s.md) |
 | 480 | Juan | **Perez** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **Vásquez** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
+| 496 | Pablo | **Escobar** | 1720– | Chile | I712 | [page](people/pablo-escobar-1746.md) |
+| 497 | Antonia | **Oruna** | ?–? | Chile | I713 | [page](people/antonia-oruna-i713.md) |
 
 ### Generation 9 (44 of 512 known)
 
@@ -407,7 +408,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 2432 | Daniel | **ADDOBBATI** | 1651– | ? | I33 | [page](people/d-daniel-addobbati.md) |
-| 2560 | Augustin 🔗⚠ | **STUMP** | 1639–1679 | Buchackern, Thurgau, Switzerland | I153 | [page](people/augustin-stumpf.md) |
+| 2560 | Augustin 🔗⚠ | **STUMPF** | 1639–1679 | Buchackern, Thurgau, Switzerland | I153 | [page](people/augustin-stumpf.md) |
 | 2561 | Barbara | **RUTERSHAUER** | ?–? | ? | I154 | [page](people/barbara-rutershauer.md) |
 | 2592 | Jean | **MONTAGNON** | ?–? | ? | I648 | [page](people/jean-montagnon.md) |
 | 2600 | Bernard | **CHENEVARD** | ?–? | Céligny, Geneva, Switzerland | I644 | [page](people/bernard-chenevard.md) |
@@ -538,7 +539,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **ERBIG** | Gen 9 | 1 | 645 |
 | **ERENDA** | Gen 6 | 1 | 74 |
 | **ESCOBAR** | Gen 4 | 1 | 31 |
-| **Escobar** | Gen 7 | 3 | 62 |
+| **Escobar** | Gen 8 | 4 | 62 |
 | **ESMONDE** | Gen 7 | 1 | 177 |
 | **EVANS** | Gen 6 | 6 | 3 |
 | **EYLANDT** | Gen 9 | 4 | 83 |
@@ -594,7 +595,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **O'Bryen** | Gen 9 | 2 | 361 |
 | **O'Moore** | Gen 12 | 2 | 2881 |
 | **O'SHEA** | Gen 5 | 2 | 23 |
-| **Oruna** | Gen 7 | 1 | 249 |
+| **Oruna** | Gen 8 | 1 | 497 |
 | **Parra** | Gen 5 | 1 | 59 |
 | **PEREZ** | Gen 4 | 1 | 30 |
 | **Perez** | Gen 8 | 4 | 60 |
@@ -621,7 +622,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **SCHINKOUZ** | Gen 7 | 1 | 145 |
 | **SCHITTMAR** | Gen 8 | 1 | 335 |
 | **SCHULTZ** | Gen 9 | 2 | 329 |
-| **Segura** | Gen 6 | 1 | 125 |
+| **Segura** | Gen 7 | 1 | 249 |
 | **SHAW** | Gen 13 | 1 | 11059 |
 | **SHEA** | Gen 6 | 1 | 92 |
 | **SOUTH** | Gen 6 | 1 | 107 |
@@ -629,10 +630,11 @@ From here only known ancestors are listed. Empty slots omitted.
 | **STEPHEN** | Gen 8 | 5 | 65 |
 | **STOUDO** | Gen 8 | 1 | 337 |
 | **STRAUB** | Gen 9 | 1 | 641 |
-| **STUMP** | Gen 13 | 12 | 5 |
+| **STUMP** | Gen 13 | 11 | 5 |
+| **STUMPF** | Gen 11 | 1 | 2560 |
 | **TALBOT** | Gen 7 | 1 | 203 |
 | **THOMPSON** | Gen 9 | 1 | 793 |
-| **Urrutia** | Gen 5 | 1 | 63 |
+| **Urrutia** | Gen 6 | 1 | 125 |
 | **Villanueva** | Gen 7 | 1 | 241 |
 | **Vásquez** | Gen 8 | 1 | 481 |
 | **WATKINS** | Gen 7 | 1 | 135 |
@@ -652,7 +654,7 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Slots | Surname | Gen stops at | What's missing |
 |-------|---------|-------------|----------------|
-| 56–63 | **CERPA / GONZÁLEZ / PÉREZ / ESCOBAR** | Gen 5 | These slots are now on the JSON walk and marked 🔗⚠. **Cerpa (Francisco I348):** **F267** — [Juan de Dios Cerpa](people/juan-de-dios-cerpa-chanco.md) × [Rosa Mercedes Cancino](people/rosa-mercedes-cancino-chanco.md) → Francisco + [Santiago](people/santiago-cerpa-1874-chanco.md) (sibling hypothesis until acta 59/1909). **1900 acta** confirms Santiago’s parents; **1909 index** confirms Francisco × Ana Delia (entry 59). **Blocker:** 1909 register acta (SRCEI). González / Pérez / Escobar parent links are likewise unconfirmed. **Hub:** [Evans × Cerpa-Pérez](topics/evans-cerpa-perez-london-chile.md) · [1909 index corpus](sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md) |
+| 56–63 | **CERPA / GONZÁLEZ / PÉREZ / ESCOBAR** | Gen 5 | **Cerpa (Francisco I348):** **F267** remains a sibling hypothesis until acta 59/1909. **González (Ana I349):** Juan × Maria Ynes stay unconfirmed as her parents. **Pérez (Francisco I350):** 1879 baptism names father Manuel Jesús. **Escobar (Zoraida I351):** father slot is Felipe I708; mother slot 63 is empty. Felipe’s 1895 death names wife Rosa Rivera, mother Rosario Urrutia. **Hub:** [Evans × Cerpa-Pérez](topics/evans-cerpa-perez-london-chile.md) |
 | 85 | **BAUDOUIN** (Giuseppa) | Gen 6 | Baptism + parents still open — S. Bartolomeo indexes / collateral Baudoin cluster |
 | 168–169 | **BOTTIN / STOUDO** | Gen 7 | **I742** × **I743** — **1816** + **1825** Maria Theresia act (~90%) — own baptisms / marriage not yet on film |
 | 92–95 | **SHEA / BUCKLEY / ENRIGHT** | Gen 6 | Cork parish records |
@@ -665,6 +667,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | Slot | Person | Issue | Resolution |
 |------|--------|-------|------------|
 | 28–31 | Francisco Cerpa, Ana González, Francisco Pérez, Zoraida Escobar | Parent links on the JSON walk are unconfirmed | Chilean civil registers / baptism actas |
+| 58 | Juan González Cardenas (I693) | Death names father Pablo; Illapel 1878 burial may be a different Pablo | Record joining Rinconada and Illapel |
+| 124 | Teodoro Escobar (I710) | 1786 Petorca baptism vs Teodoro named on Felipe’s 1895 death; 1786 father named only Pablo Escobar | Parish image / later record |
 | 268 | Morgan Morgans (I659) | Linked to William via 1795 baptism at Llywel; 1776 baptism is plausible match but patronymic names are common | Corroboration from Llywel burial register or land records |
 | 648 | Jean Pierre MONTAGNON | Link to parents (1296–1297) is circumstantial | [FamilySearch Center visit](sources/wishlist/montagnon-aubonne-registers.md) |
 | 1280 | Caspar Stump (I686) | Published as son of Augustin I153; 1628 Augustin identity remains held | Sulgen baptisms and household reconstruction |

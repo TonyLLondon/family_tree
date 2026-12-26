@@ -25,6 +25,8 @@ She was the wife of [Francisco Antonio Pérez Avejares](francisco-antonio-perez-
 - FamilySearch tree (via **GJ1B-GS3**) — "Soraida del Carmen Escobar Muñoz", b. 1885.
 - Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
+The published tree currently places [Felipe Escobar](felipe-escobar-1810.md) as her father. That link is unconfirmed. Felipe’s 1895 Aconcagua death registration names wife [Rosa Rivera](rosa-rivera-i747.md) and does not name Zoraida. The FamilySearch form **Escobar Muñoz** is a lead for a mother named Muñoz until a Maule acta is filed.
+
 ## Open questions
 
 - Civil registration image to confirm spelling (Soraida vs Zoraida) and full birth date.

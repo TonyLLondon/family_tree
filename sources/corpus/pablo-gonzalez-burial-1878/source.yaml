@@ -1,0 +1,24 @@
+remote:
+  familysearch_id: "6B44-1364"
+  primary_url: "https://www.familysearch.org/ark:/61903/1:1:6B44-1364"
+  collection: "Chile, Catholic Church Records, 1633-2015"
+  dgs: "007855563_001_M9CQ-6Q3"
+  image: "90"
+
+record_type: "burial"
+index_captured: "2026-12-26"
+
+index:
+  name: "Pablo Gonzalez"
+  sex: "Male"
+  age: 80
+  birth_year: 1798
+  death_date: "1878-11-25"
+  burial_date: "1878-11-26"
+  burial_place: "Illapel, Coquimbo, Chile"
+  father: "Pedro Gonzalez"
+  mother: "Prudencia Arancibia"
+  spouse: "Maria Saavedra"
+
+files:
+  reference: reference.md

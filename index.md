@@ -9,6 +9,7 @@
 | [topics/](topics/index.md) | Places, institutions, cross-cutting themes |
 | [sources/](sources/) | Citation cards · ingested records under [sources/corpus/](sources/corpus/) · [sources/corpus-bibliography.md](sources/corpus-bibliography.md) (slug index) |
 | [manual/](manual/README.md) | Inbox: **move** cited images and source docs into `people/` prose, source records, or `media/`—**never delete** them, only relocate |
+| [research/browser-fleet.md](research/browser-fleet.md) | Headed Chrome / MCPBundles **browser-fleet** (FamilySearch, IRDC, SAAGA) |
 | [research/](research/README.md) | Working memos — drain into `people/`, `stories/`, `sources/` |
 | [media/](media/) | Evidence files — see **Media layout** below |
 | [archive/](archive/index.md) | Legacy desktop exports, Gramps/RootsMagic, **[sun-chart PDFs/PPTX](archive/sun-charts/)**, text notes, personal files |

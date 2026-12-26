@@ -888,7 +888,7 @@ def run_token_mint(args: argparse.Namespace) -> None:
         if proc.returncode != 0:
             print(proc.stderr or proc.stdout, file=sys.stderr)
             raise SystemExit(
-                "browser-fleet acquire failed — is `browser-fleet serve` running on 9477?"
+                "browser-fleet acquire failed — see research/browser-fleet.md (MCPBundles embedded fleet or serve on 9477)"
             )
         lease = str(json.loads(proc.stdout).get("lease_token") or "").strip()
         if not lease:

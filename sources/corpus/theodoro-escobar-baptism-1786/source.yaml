@@ -1,0 +1,22 @@
+remote:
+  familysearch_id: "FJ9D-RGQ"
+  primary_url: "https://www.familysearch.org/ark:/61903/1:1:FJ9D-RGQ"
+  collection: "Chile, Baptisms, 1585-1932"
+  batch: "C62008-1"
+  film: "777880"
+  dgs: "007685071_002_M93W-VG4"
+  image: "215"
+
+record_type: "baptism"
+index_captured: "2026-12-26"
+
+index:
+  name: "Theodoro Escobar"
+  sex: "Male"
+  christening_date: "1786-04-30"
+  christening_place: "Petorca, Aconcagua, Chile"
+  father: "Pablo Escobar"
+  mother: "Rosa Segura"
+
+files:
+  reference: reference.md

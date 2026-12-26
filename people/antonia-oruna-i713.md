@@ -7,16 +7,21 @@ sex: female
 spouses:
   - pablo-escobar-1746
 children:
-  - teodoro-escobar-1786
+  - pablo-thimoteo-escobar-1746
 ---
 
 # Antonia Oruna
 
-**Antonia Oruna** is recorded as wife of **[Pablo Escobar](pablo-escobar-1746.md)** (“patriarch” slot in the tree); their son **[Teodoro Escobar](teodoro-escobar-1786.md)** continues toward **[Felipe Escobar](felipe-escobar-1810.md)** and the **Escobar** ancestry of **[Zoraida Escobar](zoraida-escobar-i351.md)**.
+**Antonia Oruna** is named as mother of **[Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md)**, christened **25 January 1746** at El Sagrario, Santiago. The baptism index names the father as **[Pablo Escobar](pablo-escobar-1746.md)** ([baptism index](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md)).
 
-Surnames in Chilean colonial indexes vary (**Oruña**, **Aruna**, etc.); reconcile spellings when parish or civil images are filed in `sources/corpus/`.
+Surnames in Chilean colonial indexes vary (**Oruña**, **Aruna**, and similar forms).
 
 ## Family
 
 - Husband: [Pablo Escobar](pablo-escobar-1746.md).
-- Son: [Teodoro Escobar](teodoro-escobar-1786.md).
+- Son: [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md).
+
+## Evidence
+
+- Pablo Thimoteo Escobar baptism, Santiago, 1746 — [corpus](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md).
+- Tree id **I713**.

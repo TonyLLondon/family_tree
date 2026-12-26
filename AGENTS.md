@@ -27,6 +27,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `generated-coverage` | [policies/generated-coverage.md](policies/generated-coverage.md) | Coverage list is the JSON ancestor walk, not the GEDCOM. |
 | `identity-validator` | [policies/identity-validator.md](policies/identity-validator.md) | Vault check fails on identity, topology, vitals, tracker, or coverage drift. |
 | `published-confidence` | [policies/published-confidence.md](policies/published-confidence.md) | JSON may hold an unconfirmed parent link; the mark must stay visible. |
+| `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | Refresh `fs_search.py` bearer token via `.env` + browser-fleet; image access rules. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
@@ -225,7 +226,7 @@ The project works **generation by generation, parent by parent**, pushing each d
 
 **Priorities:** Shallow dead ends first — lines that stop earliest offer the most generational gain per research effort. The tracker's "Dead ends" section ranks these. Currently the shallowest lines are the Chilean (Cerpa/Pérez/González/Escobar, Gen 4–5) and French (Bottin/Baudouin, Gen 6).
 
-**Tools:** `scripts/fs_search.py` queries FamilySearch historical records via CLI (catalog, records, detail, image subcommands). Bearer token from browser DevTools; never stored in env vars. Swiss church record images are restricted to FamilySearch Centers; indexed text data is captured in `sources/corpus/<slug>/reference.md` regardless.
+**Tools:** `scripts/fs_search.py` queries FamilySearch (catalog, records, detail, image). Session refresh: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `.env` credentials + `scripts/fs_session_harvest.py` or signed-in fleet profile + `token-fleet`. Passwords stay gitignored; bearer token is local in `fs_search.py`. Center-only films need a browser relay; indexed text still lands in `sources/corpus/<slug>/reference.md` when images are blocked.
 
 ## Editorial voice
 
@@ -253,7 +254,9 @@ Tree person IDs (e.g. `GW1S-CGK`, Geni numeric IDs) are kept in the corpus `refe
 
 ## Browser (when curl / IA metadata is not enough)
 
-Use the **MCPBundles Local Browser** for gated downloads (Picofile, shop “free PDF” pages, FamilySearch token copy), not Playwright headless or macOS `open`.
+**browser-fleet (headed Chrome, authenticated harvests):** [research/browser-fleet.md](research/browser-fleet.md) — embedded MCP via `mcpbundles local call browser-fleet …`; health = `fleet_doctor` (no Desktop restart when it passes). FamilySearch CLI token: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md).
+
+**MCPBundles Hub browser** (Picofile, shop pages, ad-hoc navigation): table below. Do not use Playwright headless or macOS `open` for vault browser work.
 
 | Rule | Detail |
 |------|--------|

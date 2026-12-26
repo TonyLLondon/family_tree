@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 711,
-    "unionCount": 267,
-    "edgeCount": 965,
+    "personCount": 713,
+    "unionCount": 269,
+    "edgeCount": 969,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
@@ -824,7 +824,7 @@
     },
     "I153": {
       "id": "I153",
-      "displayName": "Augustin STUMP (b. 1628)",
+      "displayName": "Augustin STUMPF",
       "birthUnionId": "F247",
       "spouseUnionIds": [
         "F77"
@@ -7713,10 +7713,11 @@
         "F251"
       ],
       "birthDate": "1838",
-      "deathDate": "1898-10-20",
+      "deathDate": "1898-08-04",
       "birthPlace": "Chile",
       "personPage": "people/juan-gonzalez-cardenas-1838.md",
-      "sex": "M"
+      "sex": "M",
+      "deathPlace": "Rinconada, Ñuble, Chile"
     },
     "I694": {
       "id": "I694",
@@ -7761,20 +7762,22 @@
       "displayName": "Felipe Escobar",
       "birthUnionId": "F257",
       "spouseUnionIds": [
-        "F253"
+        "F253",
+        "F274"
       ],
       "birthDate": "1810",
-      "deathDate": "1895-03-29",
+      "deathDate": "1895-02-18",
       "birthPlace": "Chile",
       "personPage": "people/felipe-escobar-1810.md",
-      "sex": "M"
+      "sex": "M",
+      "deathPlace": "Aconcagua, Chile"
     },
     "I709": {
       "id": "I709",
       "displayName": "Rosario Urrutia",
       "birthUnionId": null,
       "spouseUnionIds": [
-        "F253"
+        "F257"
       ],
       "birthPlace": "Chile",
       "personPage": "people/rosario-urrutia-i709.md",
@@ -7811,10 +7814,11 @@
         "F255"
       ],
       "birthDate": "1798",
-      "deathDate": "1878",
+      "deathDate": "1878-11-25",
       "birthPlace": "Chile",
       "personPage": "people/pablo-gonzalez-1798.md",
-      "sex": "M"
+      "sex": "M",
+      "deathPlace": "Illapel, Coquimbo, Chile"
     },
     "I696": {
       "id": "I696",
@@ -7854,21 +7858,22 @@
     "I710": {
       "id": "I710",
       "displayName": "Teodoro Escobar",
-      "birthUnionId": "F262",
+      "birthUnionId": "F273",
       "spouseUnionIds": [
         "F257"
       ],
-      "birthDate": "1786",
-      "birthPlace": "Chile",
+      "birthDate": "1786-04-30",
+      "birthPlace": "Petorca, Aconcagua, Chile",
       "personPage": "people/teodoro-escobar-1786.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I711": {
       "id": "I711",
       "displayName": "Rosa Segura",
       "birthUnionId": null,
       "spouseUnionIds": [
-        "F257"
+        "F273"
       ],
       "birthPlace": "Chile",
       "personPage": "people/rosa-segura-i711.md",
@@ -8256,6 +8261,32 @@
         "Margreth Mock"
       ],
       "personPage": "people/margreth-mockh.md",
+      "sex": "F"
+    },
+    "I746": {
+      "id": "I746",
+      "displayName": "Pablo Thimoteo Escobar",
+      "birthUnionId": "F262",
+      "spouseUnionIds": [
+        "F273"
+      ],
+      "birthDate": "1746-01-25",
+      "birthPlace": "Santiago, Chile",
+      "personPage": "people/pablo-thimoteo-escobar-1746.md",
+      "sex": "M",
+      "alsoKnownAs": [
+        "Pablo Escobar"
+      ]
+    },
+    "I747": {
+      "id": "I747",
+      "displayName": "Rosa Rivera",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F274"
+      ],
+      "birthPlace": "Chile",
+      "personPage": "people/rosa-rivera-i747.md",
       "sex": "F"
     }
   },
@@ -11116,8 +11147,7 @@
     "F253": {
       "id": "F253",
       "partnerIds": [
-        "I708",
-        "I709"
+        "I708"
       ],
       "childIds": [
         "I351"
@@ -11161,7 +11191,7 @@
       "id": "F257",
       "partnerIds": [
         "I710",
-        "I711"
+        "I709"
       ],
       "childIds": [
         "I708"
@@ -11219,7 +11249,7 @@
         "I713"
       ],
       "childIds": [
-        "I710"
+        "I746"
       ],
       "marriageDate": null
     },
@@ -11317,6 +11347,26 @@
       "childIds": [
         "I147"
       ],
+      "marriageDate": null
+    },
+    "F273": {
+      "id": "F273",
+      "partnerIds": [
+        "I746",
+        "I711"
+      ],
+      "childIds": [
+        "I710"
+      ],
+      "marriageDate": null
+    },
+    "F274": {
+      "id": "F274",
+      "partnerIds": [
+        "I708",
+        "I747"
+      ],
+      "childIds": [],
       "marriageDate": null
     }
   },
@@ -12383,6 +12433,16 @@
         "label": "Annie FENSOM"
       },
       {
+        "id": "I292",
+        "kind": "person",
+        "label": "David William FENSOM"
+      },
+      {
+        "id": "I293",
+        "kind": "person",
+        "label": "Minnie Flora POPE"
+      },
+      {
         "id": "I581",
         "kind": "person",
         "label": "David FENSOM"
@@ -12433,19 +12493,44 @@
         "label": "Allen FENSOM"
       },
       {
-        "id": "I292",
-        "kind": "person",
-        "label": "David William FENSOM"
-      },
-      {
-        "id": "I293",
-        "kind": "person",
-        "label": "Minnie Flora POPE"
-      },
-      {
         "id": "I296",
         "kind": "person",
         "label": "George POPE"
+      },
+      {
+        "id": "I591",
+        "kind": "person",
+        "label": "William POPE"
+      },
+      {
+        "id": "I592",
+        "kind": "person",
+        "label": "Sarah POPE"
+      },
+      {
+        "id": "I593",
+        "kind": "person",
+        "label": "Archibald COOLBEAR Jr"
+      },
+      {
+        "id": "I594",
+        "kind": "person",
+        "label": "Henry Charles COOLBEAR"
+      },
+      {
+        "id": "I595",
+        "kind": "person",
+        "label": "Irene COOLBEAR"
+      },
+      {
+        "id": "I596",
+        "kind": "person",
+        "label": "Peter MARTIN"
+      },
+      {
+        "id": "I597",
+        "kind": "person",
+        "label": "Clara WEBB"
       },
       {
         "id": "I297",
@@ -13101,6 +13186,16 @@
         "id": "I414",
         "kind": "person",
         "label": "Jane MORGAN"
+      },
+      {
+        "id": "I606",
+        "kind": "person",
+        "label": "Thomas MORGAN"
+      },
+      {
+        "id": "I607",
+        "kind": "person",
+        "label": "Charlotte DAVIES"
       },
       {
         "id": "I415",
@@ -13978,6 +14073,21 @@
         "label": "Anna Barbara Haag"
       },
       {
+        "id": "I573",
+        "kind": "person",
+        "label": "Laura TORI"
+      },
+      {
+        "id": "I574",
+        "kind": "person",
+        "label": "Michael SHEA"
+      },
+      {
+        "id": "I575",
+        "kind": "person",
+        "label": "Norry BUCKLEY"
+      },
+      {
         "id": "I58",
         "kind": "person",
         "label": "Elisabetta Emilia Maria LUXARDO"
@@ -14206,6 +14316,626 @@
         "id": "I99",
         "kind": "person",
         "label": "Joseph David EVANS"
+      },
+      {
+        "id": "I576",
+        "kind": "person",
+        "label": "Alfred Charles EVANS"
+      },
+      {
+        "id": "I577",
+        "kind": "person",
+        "label": "Annie EVANS"
+      },
+      {
+        "id": "I578",
+        "kind": "person",
+        "label": "Dorothea KNECHT"
+      },
+      {
+        "id": "I579",
+        "kind": "person",
+        "label": "George KNECHT"
+      },
+      {
+        "id": "I580",
+        "kind": "person",
+        "label": "Eliza Sarah GLASSCOCK"
+      },
+      {
+        "id": "I598",
+        "kind": "person",
+        "label": "James GLASSCOCK"
+      },
+      {
+        "id": "I599",
+        "kind": "person",
+        "label": "Sarah Ann HOLLES"
+      },
+      {
+        "id": "I600",
+        "kind": "person",
+        "label": "John GLASSCOCK"
+      },
+      {
+        "id": "I601",
+        "kind": "person",
+        "label": "Sarah GLASSCOCK"
+      },
+      {
+        "id": "I602",
+        "kind": "person",
+        "label": "Abraham GLASSCOCK"
+      },
+      {
+        "id": "I603",
+        "kind": "person",
+        "label": "Mary THOMPSON"
+      },
+      {
+        "id": "I604",
+        "kind": "person",
+        "label": "Abraham GLASCOCK"
+      },
+      {
+        "id": "I605",
+        "kind": "person",
+        "label": "Wife of Abraham GLASCOCK"
+      },
+      {
+        "id": "I608",
+        "kind": "person",
+        "label": "Catherine BURTON"
+      },
+      {
+        "id": "I609",
+        "kind": "person",
+        "label": "David LEWIS"
+      },
+      {
+        "id": "I610",
+        "kind": "person",
+        "label": "Ann DAVIES"
+      },
+      {
+        "id": "I611",
+        "kind": "person",
+        "label": "William LEWIS"
+      },
+      {
+        "id": "I612",
+        "kind": "person",
+        "label": "Catherine REES"
+      },
+      {
+        "id": "I613",
+        "kind": "person",
+        "label": "William STEPHEN"
+      },
+      {
+        "id": "I614",
+        "kind": "person",
+        "label": "Mary STEPHEN"
+      },
+      {
+        "id": "I615",
+        "kind": "person",
+        "label": "Thomas STEPHEN"
+      },
+      {
+        "id": "I616",
+        "kind": "person",
+        "label": "Jane STEPHEN"
+      },
+      {
+        "id": "I617",
+        "kind": "person",
+        "label": "George Brathwaite"
+      },
+      {
+        "id": "I618",
+        "kind": "person",
+        "label": "Agnes Benson"
+      },
+      {
+        "id": "I619",
+        "kind": "person",
+        "label": "William Brathwaite"
+      },
+      {
+        "id": "I620",
+        "kind": "person",
+        "label": "Sibell Mackreth"
+      },
+      {
+        "id": "I621",
+        "kind": "person",
+        "label": "James ROCHE"
+      },
+      {
+        "id": "I622",
+        "kind": "person",
+        "label": "Louis MONTAGNON"
+      },
+      {
+        "id": "I623",
+        "kind": "person",
+        "label": "Jeanne Françoise DUMARTHERAY"
+      },
+      {
+        "id": "I624",
+        "kind": "person",
+        "label": "Jean François Louis MONTAGNON"
+      },
+      {
+        "id": "I625",
+        "kind": "person",
+        "label": "Jaqueline Suzanne CHENEVARD"
+      },
+      {
+        "id": "I626",
+        "kind": "person",
+        "label": "Jean Gabriel Nicolas DUMARTHERAY"
+      },
+      {
+        "id": "I627",
+        "kind": "person",
+        "label": "Jeanne Elisabeth BOREL"
+      },
+      {
+        "id": "I628",
+        "kind": "person",
+        "label": "Johann Conrad HAAG"
+      },
+      {
+        "id": "I629",
+        "kind": "person",
+        "label": "Anna Barbara ERBIG"
+      },
+      {
+        "id": "I632",
+        "kind": "person",
+        "label": "Maria KELLER"
+      },
+      {
+        "id": "I633",
+        "kind": "person",
+        "label": "Hans Jacob FREYENMUTH"
+      },
+      {
+        "id": "I634",
+        "kind": "person",
+        "label": "Anna Margaretha KELLER"
+      },
+      {
+        "id": "I635",
+        "kind": "person",
+        "label": "Jaques DUMARTHERAY"
+      },
+      {
+        "id": "I636",
+        "kind": "person",
+        "label": "Gabriel BOREL"
+      },
+      {
+        "id": "I637",
+        "kind": "person",
+        "label": "Jean Pierre MONTAGNON"
+      },
+      {
+        "id": "I638",
+        "kind": "person",
+        "label": "Jeane Elizabeth CUSIN"
+      },
+      {
+        "id": "I639",
+        "kind": "person",
+        "label": "Benjamin CHENEVARD"
+      },
+      {
+        "id": "I640",
+        "kind": "person",
+        "label": "Christine NERFIN"
+      },
+      {
+        "id": "I641",
+        "kind": "person",
+        "label": "Antoine CHENEVARD"
+      },
+      {
+        "id": "I642",
+        "kind": "person",
+        "label": "Humbert NERFIN"
+      },
+      {
+        "id": "I643",
+        "kind": "person",
+        "label": "Françoise MESTRAL"
+      },
+      {
+        "id": "I644",
+        "kind": "person",
+        "label": "Bernard CHENEVARD"
+      },
+      {
+        "id": "I645",
+        "kind": "person",
+        "label": "Estienne MESTRAL"
+      },
+      {
+        "id": "I646",
+        "kind": "person",
+        "label": "Jean François MONTAGNON"
+      },
+      {
+        "id": "I647",
+        "kind": "person",
+        "label": "Jeane MARECHAL"
+      },
+      {
+        "id": "I648",
+        "kind": "person",
+        "label": "Jean MONTAGNON"
+      },
+      {
+        "id": "I649",
+        "kind": "person",
+        "label": "Juana de Dios CERPA GONZALEZ"
+      },
+      {
+        "id": "I650",
+        "kind": "person",
+        "label": "Samuel MARTIN"
+      },
+      {
+        "id": "I651",
+        "kind": "person",
+        "label": "Marianne MARTIN"
+      },
+      {
+        "id": "I652",
+        "kind": "person",
+        "label": "Richard WEBB"
+      },
+      {
+        "id": "I653",
+        "kind": "person",
+        "label": "Charlotte WILLOUGHBY"
+      },
+      {
+        "id": "I654",
+        "kind": "person",
+        "label": "David GRIFFITHS"
+      },
+      {
+        "id": "I655",
+        "kind": "person",
+        "label": "Margaret DAVIES"
+      },
+      {
+        "id": "I657",
+        "kind": "person",
+        "label": "William MORGAN"
+      },
+      {
+        "id": "I658",
+        "kind": "person",
+        "label": "Sarah WATKINS"
+      },
+      {
+        "id": "I659",
+        "kind": "person",
+        "label": "Morgan MORGANS"
+      },
+      {
+        "id": "I660",
+        "kind": "person",
+        "label": "Lettuce"
+      },
+      {
+        "id": "I661",
+        "kind": "person",
+        "label": "Morgan"
+      },
+      {
+        "id": "I662",
+        "kind": "person",
+        "label": "Rachel"
+      },
+      {
+        "id": "I656",
+        "kind": "person",
+        "label": "Margaret GRIFFITHS"
+      },
+      {
+        "id": "I680",
+        "kind": "person",
+        "label": "George BUSSE"
+      },
+      {
+        "id": "I681",
+        "kind": "person",
+        "label": "Anna Margaretha BOHM"
+      },
+      {
+        "id": "I682",
+        "kind": "person",
+        "label": "Hanssen STUMP"
+      },
+      {
+        "id": "I683",
+        "kind": "person",
+        "label": "Annae RUED"
+      },
+      {
+        "id": "I684",
+        "kind": "person",
+        "label": "Jacob STUMP"
+      },
+      {
+        "id": "I685",
+        "kind": "person",
+        "label": "Barbel CUNTZ"
+      },
+      {
+        "id": "I686",
+        "kind": "person",
+        "label": "Caspar STUMP (b. 1662)"
+      },
+      {
+        "id": "I687",
+        "kind": "person",
+        "label": "Dorothea BRUESCHWILER"
+      },
+      {
+        "id": "I688",
+        "kind": "person",
+        "label": "Elssbeth STRAUB"
+      },
+      {
+        "id": "I689",
+        "kind": "person",
+        "label": "Fabián Cerpa"
+      },
+      {
+        "id": "I690",
+        "kind": "person",
+        "label": "Engracia Fernandez"
+      },
+      {
+        "id": "I693",
+        "kind": "person",
+        "label": "Juan González Cardenas"
+      },
+      {
+        "id": "I694",
+        "kind": "person",
+        "label": "Pabla Cardenas"
+      },
+      {
+        "id": "I700",
+        "kind": "person",
+        "label": "Valentin Perez"
+      },
+      {
+        "id": "I701",
+        "kind": "person",
+        "label": "Isabel Mora"
+      },
+      {
+        "id": "I708",
+        "kind": "person",
+        "label": "Felipe Escobar"
+      },
+      {
+        "id": "I709",
+        "kind": "person",
+        "label": "Rosario Urrutia"
+      },
+      {
+        "id": "I691",
+        "kind": "person",
+        "label": "Justo Cerpa"
+      },
+      {
+        "id": "I692",
+        "kind": "person",
+        "label": "Rosario Mendez"
+      },
+      {
+        "id": "I695",
+        "kind": "person",
+        "label": "Pablo González"
+      },
+      {
+        "id": "I696",
+        "kind": "person",
+        "label": "Prudencia Arancibia"
+      },
+      {
+        "id": "I702",
+        "kind": "person",
+        "label": "Ignacio Perez"
+      },
+      {
+        "id": "I703",
+        "kind": "person",
+        "label": "Pascuala Villanueva"
+      },
+      {
+        "id": "I710",
+        "kind": "person",
+        "label": "Teodoro Escobar"
+      },
+      {
+        "id": "I711",
+        "kind": "person",
+        "label": "Rosa Segura"
+      },
+      {
+        "id": "I697",
+        "kind": "person",
+        "label": "Pedro González"
+      },
+      {
+        "id": "I698",
+        "kind": "person",
+        "label": "Prudencia [unknown surname]"
+      },
+      {
+        "id": "I699",
+        "kind": "person",
+        "label": "José González"
+      },
+      {
+        "id": "I720",
+        "kind": "person",
+        "label": "Juan Mendez"
+      },
+      {
+        "id": "I704",
+        "kind": "person",
+        "label": "Simon Perez"
+      },
+      {
+        "id": "I705",
+        "kind": "person",
+        "label": "María Antonia Herrera"
+      },
+      {
+        "id": "I706",
+        "kind": "person",
+        "label": "Juan Perez"
+      },
+      {
+        "id": "I707",
+        "kind": "person",
+        "label": "Catalina Vásquez"
+      },
+      {
+        "id": "I712",
+        "kind": "person",
+        "label": "Pablo Escobar"
+      },
+      {
+        "id": "I713",
+        "kind": "person",
+        "label": "Antonia Oruna"
+      },
+      {
+        "id": "I725",
+        "kind": "person",
+        "label": "Maria Ynes Parra"
+      },
+      {
+        "id": "I721",
+        "kind": "person",
+        "label": "Nieves Castillo"
+      },
+      {
+        "id": "I722",
+        "kind": "person",
+        "label": "Pedro Lorca"
+      },
+      {
+        "id": "I723",
+        "kind": "person",
+        "label": "María Josefa Oteiza"
+      },
+      {
+        "id": "I730",
+        "kind": "person",
+        "label": "Isidro Mora"
+      },
+      {
+        "id": "I731",
+        "kind": "person",
+        "label": "Maria Estrada"
+      },
+      {
+        "id": "I732",
+        "kind": "person",
+        "label": "Rosario Gonzalez"
+      },
+      {
+        "id": "I726",
+        "kind": "person",
+        "label": "Mabricio Marianjel"
+      },
+      {
+        "id": "I733",
+        "kind": "person",
+        "label": "Isabel Mora (Ránquil)"
+      },
+      {
+        "id": "I734",
+        "kind": "person",
+        "label": "Santiago CERPA"
+      },
+      {
+        "id": "I735",
+        "kind": "person",
+        "label": "Emperatriz GARRIDO"
+      },
+      {
+        "id": "I736",
+        "kind": "person",
+        "label": "Juan de Dios CERPA"
+      },
+      {
+        "id": "I737",
+        "kind": "person",
+        "label": "Rosa Mercedes CANCINO"
+      },
+      {
+        "id": "I738",
+        "kind": "person",
+        "label": "Rudecindo GARRIDO"
+      },
+      {
+        "id": "I739",
+        "kind": "person",
+        "label": "María Casimira VEGA"
+      },
+      {
+        "id": "I740",
+        "kind": "person",
+        "label": "Jean-Baptiste BOTTIN"
+      },
+      {
+        "id": "I741",
+        "kind": "person",
+        "label": "Françoise GILLI"
+      },
+      {
+        "id": "I742",
+        "kind": "person",
+        "label": "Joanne Battista BOTTIN"
+      },
+      {
+        "id": "I743",
+        "kind": "person",
+        "label": "Brigitte STOUDO"
+      },
+      {
+        "id": "I744",
+        "kind": "person",
+        "label": "Hanss Ulrich JUNG"
+      },
+      {
+        "id": "I745",
+        "kind": "person",
+        "label": "Margreth MOCKH"
+      },
+      {
+        "id": "I746",
+        "kind": "person",
+        "label": "Pablo Thimoteo Escobar"
+      },
+      {
+        "id": "I747",
+        "kind": "person",
+        "label": "Rosa Rivera"
       },
       {
         "id": "F1",
@@ -14505,7 +15235,7 @@
         "id": "F145",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "9 FEB 1744"
       },
       {
         "id": "F146",
@@ -14535,7 +15265,7 @@
         "id": "F15",
         "kind": "union",
         "label": "28 APR 1766",
-        "marriageDate": "28 APR 1766"
+        "marriageDate": "4 APR 1766"
       },
       {
         "id": "F150",
@@ -14601,7 +15331,7 @@
         "id": "F16",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "22 NOV 1730"
       },
       {
         "id": "F160",
@@ -14916,28 +15646,31 @@
         "marriageDate": "11 AUG 1902"
       },
       {
-        "id": "I573",
-        "kind": "person",
-        "label": "Laura TORI"
-      },
-      {
         "id": "F208",
         "kind": "union",
         "label": "12 MAR 1749",
         "marriageDate": "12 MAR 1749"
       },
       {
-        "id": "I574",
-        "kind": "person",
-        "label": "Michael SHEA"
-      },
-      {
-        "id": "I575",
-        "kind": "person",
-        "label": "Norry BUCKLEY"
-      },
-      {
         "id": "F209",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F210",
+        "kind": "union",
+        "label": "Q3 1856",
+        "marriageDate": "Q3 1856"
+      },
+      {
+        "id": "F211",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F212",
         "kind": "union",
         "label": "",
         "marriageDate": null
@@ -14976,7 +15709,7 @@
         "id": "F26",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "25 AUG 1821"
       },
       {
         "id": "F27",
@@ -15192,7 +15925,7 @@
         "id": "F59",
         "kind": "union",
         "label": "1892",
-        "marriageDate": "1892"
+        "marriageDate": "2 JUN 1892"
       },
       {
         "id": "F6",
@@ -15228,7 +15961,7 @@
         "id": "F64",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "19 OCT 1732"
       },
       {
         "id": "F65",
@@ -15420,7 +16153,7 @@
         "id": "F93",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "Q1 1844"
       },
       {
         "id": "F94",
@@ -15459,108 +16192,10 @@
         "marriageDate": "4 MAY 1617"
       },
       {
-        "id": "I576",
-        "kind": "person",
-        "label": "Alfred Charles EVANS"
-      },
-      {
-        "id": "I577",
-        "kind": "person",
-        "label": "Annie EVANS"
-      },
-      {
-        "id": "I578",
-        "kind": "person",
-        "label": "Dorothea KNECHT"
-      },
-      {
-        "id": "I579",
-        "kind": "person",
-        "label": "George KNECHT"
-      },
-      {
-        "id": "I580",
-        "kind": "person",
-        "label": "Eliza Sarah GLASSCOCK"
-      },
-      {
-        "id": "F210",
-        "kind": "union",
-        "label": "Q3 1856",
-        "marriageDate": "Q3 1856"
-      },
-      {
-        "id": "I591",
-        "kind": "person",
-        "label": "William POPE"
-      },
-      {
-        "id": "I592",
-        "kind": "person",
-        "label": "Sarah POPE"
-      },
-      {
-        "id": "F211",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "I593",
-        "kind": "person",
-        "label": "Archibald COOLBEAR Jr"
-      },
-      {
-        "id": "I594",
-        "kind": "person",
-        "label": "Henry Charles COOLBEAR"
-      },
-      {
-        "id": "I595",
-        "kind": "person",
-        "label": "Irene COOLBEAR"
-      },
-      {
-        "id": "I596",
-        "kind": "person",
-        "label": "Peter MARTIN"
-      },
-      {
-        "id": "I597",
-        "kind": "person",
-        "label": "Clara WEBB"
-      },
-      {
-        "id": "F212",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "I598",
-        "kind": "person",
-        "label": "James GLASSCOCK"
-      },
-      {
-        "id": "I599",
-        "kind": "person",
-        "label": "Sarah Ann HOLLES"
-      },
-      {
         "id": "F213",
         "kind": "union",
         "label": "24 JUL 1826",
         "marriageDate": "24 JUL 1826"
-      },
-      {
-        "id": "I600",
-        "kind": "person",
-        "label": "John GLASSCOCK"
-      },
-      {
-        "id": "I601",
-        "kind": "person",
-        "label": "Sarah GLASSCOCK"
       },
       {
         "id": "F214",
@@ -15569,30 +16204,10 @@
         "marriageDate": null
       },
       {
-        "id": "I602",
-        "kind": "person",
-        "label": "Abraham GLASSCOCK"
-      },
-      {
-        "id": "I603",
-        "kind": "person",
-        "label": "Mary THOMPSON"
-      },
-      {
         "id": "F215",
         "kind": "union",
         "label": "17 JAN 1768",
         "marriageDate": "17 JAN 1768"
-      },
-      {
-        "id": "I604",
-        "kind": "person",
-        "label": "Abraham GLASCOCK"
-      },
-      {
-        "id": "I605",
-        "kind": "person",
-        "label": "Wife of Abraham GLASCOCK"
       },
       {
         "id": "F216",
@@ -15601,35 +16216,10 @@
         "marriageDate": "1733"
       },
       {
-        "id": "I606",
-        "kind": "person",
-        "label": "Thomas MORGAN"
-      },
-      {
-        "id": "I607",
-        "kind": "person",
-        "label": "Charlotte DAVIES"
-      },
-      {
         "id": "F217",
         "kind": "union",
         "label": "",
         "marriageDate": "1823-07-05"
-      },
-      {
-        "id": "I608",
-        "kind": "person",
-        "label": "Catherine BURTON"
-      },
-      {
-        "id": "I609",
-        "kind": "person",
-        "label": "David LEWIS"
-      },
-      {
-        "id": "I610",
-        "kind": "person",
-        "label": "Ann DAVIES"
       },
       {
         "id": "F218",
@@ -15638,30 +16228,10 @@
         "marriageDate": "1812-05-23"
       },
       {
-        "id": "I611",
-        "kind": "person",
-        "label": "William LEWIS"
-      },
-      {
-        "id": "I612",
-        "kind": "person",
-        "label": "Catherine REES"
-      },
-      {
         "id": "F219",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I613",
-        "kind": "person",
-        "label": "William STEPHEN"
-      },
-      {
-        "id": "I614",
-        "kind": "person",
-        "label": "Mary STEPHEN"
       },
       {
         "id": "F220",
@@ -15670,40 +16240,10 @@
         "marriageDate": null
       },
       {
-        "id": "I615",
-        "kind": "person",
-        "label": "Thomas STEPHEN"
-      },
-      {
-        "id": "I616",
-        "kind": "person",
-        "label": "Jane STEPHEN"
-      },
-      {
         "id": "F221",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I617",
-        "kind": "person",
-        "label": "George Brathwaite"
-      },
-      {
-        "id": "I618",
-        "kind": "person",
-        "label": "Agnes Benson"
-      },
-      {
-        "id": "I619",
-        "kind": "person",
-        "label": "William Brathwaite"
-      },
-      {
-        "id": "I620",
-        "kind": "person",
-        "label": "Sibell Mackreth"
       },
       {
         "id": "F222",
@@ -15712,244 +16252,94 @@
         "marriageDate": "6 NOV 1634"
       },
       {
-        "id": "I621",
-        "kind": "person",
-        "label": "James ROCHE"
-      },
-      {
-        "id": "I622",
-        "kind": "person",
-        "label": "Louis MONTAGNON"
-      },
-      {
-        "id": "I623",
-        "kind": "person",
-        "label": "Jeanne Françoise DUMARTHERAY"
-      },
-      {
-        "id": "I624",
-        "kind": "person",
-        "label": "Jean François Louis MONTAGNON"
-      },
-      {
-        "id": "I625",
-        "kind": "person",
-        "label": "Jaqueline Suzanne CHENEVARD"
-      },
-      {
-        "id": "I626",
-        "kind": "person",
-        "label": "Jean Gabriel Nicolas DUMARTHERAY"
-      },
-      {
-        "id": "I627",
-        "kind": "person",
-        "label": "Jeanne Elisabeth BOREL"
-      },
-      {
         "id": "F223",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F224",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F225",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I628",
-        "kind": "person",
-        "label": "Johann Conrad HAAG"
-      },
-      {
-        "id": "I629",
-        "kind": "person",
-        "label": "Anna Barbara ERBIG"
       },
       {
         "id": "F226",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I632",
-        "kind": "person",
-        "label": "Maria KELLER"
-      },
-      {
-        "id": "I633",
-        "kind": "person",
-        "label": "Hans Jacob FREYENMUTH"
-      },
-      {
-        "id": "I634",
-        "kind": "person",
-        "label": "Anna Margaretha KELLER"
-      },
-      {
-        "id": "I635",
-        "kind": "person",
-        "label": "Jaques DUMARTHERAY"
-      },
-      {
-        "id": "I636",
-        "kind": "person",
-        "label": "Gabriel BOREL"
       },
       {
         "id": "F228",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F229",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F230",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I637",
-        "kind": "person",
-        "label": "Jean Pierre MONTAGNON"
-      },
-      {
-        "id": "I638",
-        "kind": "person",
-        "label": "Jeane Elizabeth CUSIN"
-      },
-      {
-        "id": "I639",
-        "kind": "person",
-        "label": "Benjamin CHENEVARD"
-      },
-      {
-        "id": "I640",
-        "kind": "person",
-        "label": "Christine NERFIN"
-      },
-      {
-        "id": "I641",
-        "kind": "person",
-        "label": "Antoine CHENEVARD"
-      },
-      {
-        "id": "I642",
-        "kind": "person",
-        "label": "Humbert NERFIN"
       },
       {
         "id": "F231",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F232",
         "kind": "union",
-        "label": null,
-        "marriageDate": "1720-03-09"
+        "label": "",
+        "marriageDate": null
       },
       {
         "id": "F233",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F234",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I643",
-        "kind": "person",
-        "label": "Françoise MESTRAL"
-      },
-      {
-        "id": "I644",
-        "kind": "person",
-        "label": "Bernard CHENEVARD"
-      },
-      {
-        "id": "I645",
-        "kind": "person",
-        "label": "Estienne MESTRAL"
       },
       {
         "id": "F235",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F236",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I646",
-        "kind": "person",
-        "label": "Jean François MONTAGNON"
-      },
-      {
-        "id": "I647",
-        "kind": "person",
-        "label": "Jeane MARECHAL"
-      },
-      {
-        "id": "I648",
-        "kind": "person",
-        "label": "Jean MONTAGNON"
       },
       {
         "id": "F237",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
       },
       {
         "id": "F238",
         "kind": "union",
-        "label": null,
+        "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I650",
-        "kind": "person",
-        "label": "Samuel MARTIN"
-      },
-      {
-        "id": "I651",
-        "kind": "person",
-        "label": "Marianne MARTIN"
-      },
-      {
-        "id": "I652",
-        "kind": "person",
-        "label": "Richard WEBB"
-      },
-      {
-        "id": "I653",
-        "kind": "person",
-        "label": "Charlotte WILLOUGHBY"
       },
       {
         "id": "F239",
@@ -15964,35 +16354,10 @@
         "marriageDate": "1851-06-07"
       },
       {
-        "id": "I654",
-        "kind": "person",
-        "label": "David GRIFFITHS"
-      },
-      {
-        "id": "I655",
-        "kind": "person",
-        "label": "Margaret DAVIES"
-      },
-      {
-        "id": "I656",
-        "kind": "person",
-        "label": "Margaret GRIFFITHS"
-      },
-      {
         "id": "F241",
         "kind": "union",
         "label": "",
         "marriageDate": "1815-12-22"
-      },
-      {
-        "id": "I657",
-        "kind": "person",
-        "label": "William MORGAN"
-      },
-      {
-        "id": "I658",
-        "kind": "person",
-        "label": "Sarah WATKINS"
       },
       {
         "id": "F242",
@@ -16001,30 +16366,10 @@
         "marriageDate": null
       },
       {
-        "id": "I659",
-        "kind": "person",
-        "label": "Morgan MORGANS"
-      },
-      {
-        "id": "I660",
-        "kind": "person",
-        "label": "Lettuce"
-      },
-      {
         "id": "F243",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I661",
-        "kind": "person",
-        "label": "Morgan"
-      },
-      {
-        "id": "I662",
-        "kind": "person",
-        "label": "Rachel"
       },
       {
         "id": "F244",
@@ -16033,80 +16378,34 @@
         "marriageDate": null
       },
       {
-        "id": "I680",
-        "kind": "person",
-        "label": "George BUSSE"
-      },
-      {
-        "id": "I681",
-        "kind": "person",
-        "label": "Anna Margaretha BOHM"
-      },
-      {
         "id": "F245",
         "kind": "union",
-        "label": ""
-      },
-      {
-        "id": "I682",
-        "kind": "person",
-        "label": "Hanssen STUMP"
-      },
-      {
-        "id": "I683",
-        "kind": "person",
-        "label": "Annae RUED"
-      },
-      {
-        "id": "I684",
-        "kind": "person",
-        "label": "Jacob STUMP"
-      },
-      {
-        "id": "I685",
-        "kind": "person",
-        "label": "Barbel CUNTZ"
-      },
-      {
-        "id": "I686",
-        "kind": "person",
-        "label": "Caspar STUMP (b. 1662)"
-      },
-      {
-        "id": "I687",
-        "kind": "person",
-        "label": "Dorothea BRUESCHWILER"
-      },
-      {
-        "id": "I688",
-        "kind": "person",
-        "label": "Elssbeth STRAUB"
+        "label": "",
+        "marriageDate": null
       },
       {
         "id": "F246",
-        "kind": "union"
+        "kind": "union",
+        "label": "ABT 1604",
+        "marriageDate": "ABT 1604"
       },
       {
         "id": "F247",
-        "kind": "union"
+        "kind": "union",
+        "label": "ABT 1627",
+        "marriageDate": "ABT 1627"
       },
       {
         "id": "F248",
-        "kind": "union"
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       },
       {
         "id": "F249",
-        "kind": "union"
-      },
-      {
-        "id": "I689",
-        "kind": "person",
-        "label": "Fabián Cerpa"
-      },
-      {
-        "id": "I690",
-        "kind": "person",
-        "label": "Engracia Fernandez"
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       },
       {
         "id": "F250",
@@ -16115,30 +16414,10 @@
         "marriageDate": null
       },
       {
-        "id": "I693",
-        "kind": "person",
-        "label": "Juan González Cardenas"
-      },
-      {
-        "id": "I694",
-        "kind": "person",
-        "label": "Pabla Cardenas"
-      },
-      {
         "id": "F251",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I700",
-        "kind": "person",
-        "label": "Valentin Perez"
-      },
-      {
-        "id": "I701",
-        "kind": "person",
-        "label": "Isabel Mora"
       },
       {
         "id": "F252",
@@ -16147,30 +16426,10 @@
         "marriageDate": null
       },
       {
-        "id": "I708",
-        "kind": "person",
-        "label": "Felipe Escobar"
-      },
-      {
-        "id": "I709",
-        "kind": "person",
-        "label": "Rosario Urrutia"
-      },
-      {
         "id": "F253",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I691",
-        "kind": "person",
-        "label": "Justo Cerpa"
-      },
-      {
-        "id": "I692",
-        "kind": "person",
-        "label": "Rosario Mendez"
       },
       {
         "id": "F254",
@@ -16179,30 +16438,10 @@
         "marriageDate": null
       },
       {
-        "id": "I695",
-        "kind": "person",
-        "label": "Pablo González"
-      },
-      {
-        "id": "I696",
-        "kind": "person",
-        "label": "Prudencia Arancibia"
-      },
-      {
         "id": "F255",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I702",
-        "kind": "person",
-        "label": "Ignacio Perez"
-      },
-      {
-        "id": "I703",
-        "kind": "person",
-        "label": "Pascuala Villanueva"
       },
       {
         "id": "F256",
@@ -16211,30 +16450,10 @@
         "marriageDate": null
       },
       {
-        "id": "I710",
-        "kind": "person",
-        "label": "Teodoro Escobar"
-      },
-      {
-        "id": "I711",
-        "kind": "person",
-        "label": "Rosa Segura"
-      },
-      {
         "id": "F257",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I697",
-        "kind": "person",
-        "label": "Pedro González"
-      },
-      {
-        "id": "I698",
-        "kind": "person",
-        "label": "Prudencia [unknown surname]"
       },
       {
         "id": "F258",
@@ -16243,30 +16462,10 @@
         "marriageDate": null
       },
       {
-        "id": "I699",
-        "kind": "person",
-        "label": "José González"
-      },
-      {
-        "id": "I720",
-        "kind": "person",
-        "label": "[Unknown colonial woman]"
-      },
-      {
         "id": "F259",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I704",
-        "kind": "person",
-        "label": "Simon Perez"
-      },
-      {
-        "id": "I705",
-        "kind": "person",
-        "label": "María Antonia Herrera"
       },
       {
         "id": "F260",
@@ -16275,61 +16474,16 @@
         "marriageDate": null
       },
       {
-        "id": "I706",
-        "kind": "person",
-        "label": "Juan Perez"
-      },
-      {
-        "id": "I707",
-        "kind": "person",
-        "label": "Catalina Vásquez"
-      },
-      {
         "id": "F261",
         "kind": "union",
         "label": "",
         "marriageDate": null
       },
       {
-        "id": "I712",
-        "kind": "person",
-        "label": "Pablo Escobar"
-      },
-      {
-        "id": "I713",
-        "kind": "person",
-        "label": "Antonia Oruna"
-      },
-      {
         "id": "F262",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I725",
-        "kind": "person",
-        "label": "Maria Ynes Parra"
-      },
-      {
-        "id": "I720",
-        "kind": "person",
-        "label": "Juan Mendez"
-      },
-      {
-        "id": "I721",
-        "kind": "person",
-        "label": "Nieves Castillo"
-      },
-      {
-        "id": "I722",
-        "kind": "person",
-        "label": "Pedro Lorca"
-      },
-      {
-        "id": "I723",
-        "kind": "person",
-        "label": "María Josefa Oteiza"
       },
       {
         "id": "F263",
@@ -16344,65 +16498,10 @@
         "marriageDate": null
       },
       {
-        "id": "I726",
-        "kind": "person",
-        "label": "Mabricio Marianjel"
-      },
-      {
-        "id": "I730",
-        "kind": "person",
-        "label": "Isidro Mora"
-      },
-      {
-        "id": "I731",
-        "kind": "person",
-        "label": "Maria Estrada"
-      },
-      {
-        "id": "I732",
-        "kind": "person",
-        "label": "Rosario Gonzalez"
-      },
-      {
-        "id": "I733",
-        "kind": "person",
-        "label": "Isabel Mora (Ránquil)"
-      },
-      {
         "id": "F266",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I734",
-        "kind": "person",
-        "label": "Santiago CERPA"
-      },
-      {
-        "id": "I735",
-        "kind": "person",
-        "label": "Emperatriz GARRIDO"
-      },
-      {
-        "id": "I736",
-        "kind": "person",
-        "label": "Juan de Dios CERPA"
-      },
-      {
-        "id": "I737",
-        "kind": "person",
-        "label": "Rosa Mercedes CANCINO"
-      },
-      {
-        "id": "I738",
-        "kind": "person",
-        "label": "Rudecindo GARRIDO"
-      },
-      {
-        "id": "I739",
-        "kind": "person",
-        "label": "María Casimira VEGA"
       },
       {
         "id": "F267",
@@ -16423,30 +16522,10 @@
         "marriageDate": null
       },
       {
-        "id": "I740",
-        "kind": "person",
-        "label": "Jean-Baptiste BOTTIN"
-      },
-      {
-        "id": "I741",
-        "kind": "person",
-        "label": "Françoise GILLI"
-      },
-      {
         "id": "F270",
         "kind": "union",
         "label": "",
         "marriageDate": null
-      },
-      {
-        "id": "I742",
-        "kind": "person",
-        "label": "Joanne Battista BOTTIN"
-      },
-      {
-        "id": "I743",
-        "kind": "person",
-        "label": "Brigitte STOUDO"
       },
       {
         "id": "F271",
@@ -16455,17 +16534,19 @@
         "marriageDate": null
       },
       {
-        "id": "I744",
-        "kind": "person",
-        "label": "Hanss Ulrich JUNG"
-      },
-      {
-        "id": "I745",
-        "kind": "person",
-        "label": "Margreth MOCKH"
-      },
-      {
         "id": "F272",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F273",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F274",
         "kind": "union",
         "label": "",
         "marriageDate": null
@@ -16570,6 +16651,11 @@
       {
         "from": "F103",
         "to": "I205",
+        "kind": "descent"
+      },
+      {
+        "from": "F103",
+        "to": "I292",
         "kind": "descent"
       },
       {
@@ -17623,6 +17709,11 @@
         "kind": "descent"
       },
       {
+        "from": "F15",
+        "to": "I75",
+        "kind": "descent"
+      },
+      {
         "from": "I316",
         "to": "F150",
         "kind": "spouse"
@@ -17853,6 +17944,11 @@
         "kind": "descent"
       },
       {
+        "from": "F163",
+        "to": "I649",
+        "kind": "descent"
+      },
+      {
         "from": "I350",
         "to": "F164",
         "kind": "spouse"
@@ -17930,6 +18026,11 @@
       {
         "from": "F167",
         "to": "I341",
+        "kind": "descent"
+      },
+      {
+        "from": "F167",
+        "to": "I621",
         "kind": "descent"
       },
       {
@@ -18224,6 +18325,11 @@
       },
       {
         "from": "F188",
+        "to": "I656",
+        "kind": "descent"
+      },
+      {
+        "from": "F188",
         "to": "I424",
         "kind": "descent"
       },
@@ -18294,6 +18400,11 @@
       },
       {
         "from": "I434",
+        "to": "F190",
+        "kind": "spouse"
+      },
+      {
+        "from": "I608",
         "to": "F190",
         "kind": "spouse"
       },
@@ -18760,6 +18871,51 @@
       {
         "from": "F209",
         "to": "I118",
+        "kind": "descent"
+      },
+      {
+        "from": "I579",
+        "to": "F210",
+        "kind": "spouse"
+      },
+      {
+        "from": "I580",
+        "to": "F210",
+        "kind": "spouse"
+      },
+      {
+        "from": "F210",
+        "to": "I578",
+        "kind": "descent"
+      },
+      {
+        "from": "I591",
+        "to": "F211",
+        "kind": "spouse"
+      },
+      {
+        "from": "I592",
+        "to": "F211",
+        "kind": "spouse"
+      },
+      {
+        "from": "F211",
+        "to": "I296",
+        "kind": "descent"
+      },
+      {
+        "from": "I596",
+        "to": "F212",
+        "kind": "spouse"
+      },
+      {
+        "from": "I597",
+        "to": "F212",
+        "kind": "spouse"
+      },
+      {
+        "from": "F212",
+        "to": "I104",
         "kind": "descent"
       },
       {
@@ -19374,7 +19530,17 @@
       },
       {
         "from": "F50",
+        "to": "I576",
+        "kind": "descent"
+      },
+      {
+        "from": "F50",
         "to": "I99",
+        "kind": "descent"
+      },
+      {
+        "from": "F50",
+        "to": "I577",
         "kind": "descent"
       },
       {
@@ -19858,6 +20024,11 @@
         "kind": "spouse"
       },
       {
+        "from": "I632",
+        "to": "F75",
+        "kind": "spouse"
+      },
+      {
         "from": "I151",
         "to": "F76",
         "kind": "spouse"
@@ -19880,6 +20051,11 @@
       {
         "from": "F77",
         "to": "I151",
+        "kind": "descent"
+      },
+      {
+        "from": "F77",
+        "to": "I686",
         "kind": "descent"
       },
       {
@@ -20333,6 +20509,16 @@
         "kind": "descent"
       },
       {
+        "from": "I617",
+        "to": "F98",
+        "kind": "spouse"
+      },
+      {
+        "from": "I618",
+        "to": "F98",
+        "kind": "spouse"
+      },
+      {
         "from": "F98",
         "to": "I191",
         "kind": "descent"
@@ -20355,61 +20541,6 @@
       {
         "from": "F99",
         "to": "I557",
-        "kind": "descent"
-      },
-      {
-        "from": "F50",
-        "to": "I576",
-        "kind": "descent"
-      },
-      {
-        "from": "F50",
-        "to": "I577",
-        "kind": "descent"
-      },
-      {
-        "from": "I579",
-        "to": "F210",
-        "kind": "spouse"
-      },
-      {
-        "from": "I580",
-        "to": "F210",
-        "kind": "spouse"
-      },
-      {
-        "from": "F210",
-        "to": "I578",
-        "kind": "descent"
-      },
-      {
-        "from": "I591",
-        "to": "F211",
-        "kind": "spouse"
-      },
-      {
-        "from": "I592",
-        "to": "F211",
-        "kind": "spouse"
-      },
-      {
-        "from": "F211",
-        "to": "I296",
-        "kind": "descent"
-      },
-      {
-        "from": "I596",
-        "to": "F212",
-        "kind": "spouse"
-      },
-      {
-        "from": "I597",
-        "to": "F212",
-        "kind": "spouse"
-      },
-      {
-        "from": "F212",
-        "to": "I104",
         "kind": "descent"
       },
       {
@@ -20488,16 +20619,6 @@
         "kind": "descent"
       },
       {
-        "from": "I608",
-        "to": "F190",
-        "kind": "spouse"
-      },
-      {
-        "from": "F190",
-        "to": "I608",
-        "kind": "spouse"
-      },
-      {
         "from": "I609",
         "to": "F218",
         "kind": "spouse"
@@ -20558,16 +20679,6 @@
         "kind": "descent"
       },
       {
-        "from": "I617",
-        "to": "F98",
-        "kind": "spouse"
-      },
-      {
-        "from": "I618",
-        "to": "F98",
-        "kind": "spouse"
-      },
-      {
         "from": "I619",
         "to": "F222",
         "kind": "spouse"
@@ -20580,11 +20691,6 @@
       {
         "from": "F222",
         "to": "I617",
-        "kind": "descent"
-      },
-      {
-        "from": "F167",
-        "to": "I621",
         "kind": "descent"
       },
       {
@@ -20646,11 +20752,6 @@
         "from": "F226",
         "to": "I182",
         "kind": "descent"
-      },
-      {
-        "from": "I632",
-        "to": "F75",
-        "kind": "spouse"
       },
       {
         "from": "I633",
@@ -20723,6 +20824,11 @@
         "kind": "spouse"
       },
       {
+        "from": "I643",
+        "to": "F233",
+        "kind": "spouse"
+      },
+      {
         "from": "F233",
         "to": "I639",
         "kind": "descent"
@@ -20736,11 +20842,6 @@
         "from": "F234",
         "to": "I640",
         "kind": "descent"
-      },
-      {
-        "from": "I643",
-        "to": "F233",
-        "kind": "spouse"
       },
       {
         "from": "I644",
@@ -20833,11 +20934,6 @@
         "kind": "descent"
       },
       {
-        "from": "F188",
-        "to": "I656",
-        "kind": "descent"
-      },
-      {
         "from": "I657",
         "to": "F242",
         "kind": "spouse"
@@ -20904,55 +21000,63 @@
       },
       {
         "from": "I682",
-        "to": "F246"
+        "to": "F246",
+        "kind": "spouse"
       },
       {
         "from": "I683",
-        "to": "F246"
+        "to": "F246",
+        "kind": "spouse"
       },
       {
         "from": "F246",
-        "to": "I684"
+        "to": "I684",
+        "kind": "descent"
       },
       {
         "from": "I684",
-        "to": "F247"
+        "to": "F247",
+        "kind": "spouse"
       },
       {
         "from": "I685",
-        "to": "F247"
+        "to": "F247",
+        "kind": "spouse"
       },
       {
         "from": "F247",
-        "to": "I153"
+        "to": "I153",
+        "kind": "descent"
       },
       {
         "from": "I686",
-        "to": "F248"
+        "to": "F248",
+        "kind": "spouse"
       },
       {
         "from": "I687",
-        "to": "F248"
+        "to": "F248",
+        "kind": "spouse"
       },
       {
         "from": "F248",
-        "to": "I148"
-      },
-      {
-        "from": "F77",
-        "to": "I686"
+        "to": "I148",
+        "kind": "descent"
       },
       {
         "from": "I148",
-        "to": "F249"
+        "to": "F249",
+        "kind": "spouse"
       },
       {
         "from": "I688",
-        "to": "F249"
+        "to": "F249",
+        "kind": "spouse"
       },
       {
         "from": "F249",
-        "to": "I146"
+        "to": "I146",
+        "kind": "descent"
       },
       {
         "from": "I689",
@@ -20970,6 +21074,11 @@
         "kind": "spouse"
       },
       {
+        "from": "I725",
+        "to": "F251",
+        "kind": "spouse"
+      },
+      {
         "from": "F251",
         "to": "I349",
         "kind": "descent"
@@ -20980,17 +21089,17 @@
         "kind": "spouse"
       },
       {
+        "from": "I732",
+        "to": "F252",
+        "kind": "spouse"
+      },
+      {
         "from": "F252",
         "to": "I350",
         "kind": "descent"
       },
       {
         "from": "I708",
-        "to": "F253",
-        "kind": "spouse"
-      },
-      {
-        "from": "I709",
         "to": "F253",
         "kind": "spouse"
       },
@@ -21015,12 +21124,42 @@
         "kind": "descent"
       },
       {
+        "from": "I695",
+        "to": "F255",
+        "kind": "spouse"
+      },
+      {
+        "from": "I694",
+        "to": "F255",
+        "kind": "spouse"
+      },
+      {
+        "from": "F255",
+        "to": "I693",
+        "kind": "descent"
+      },
+      {
+        "from": "I697",
+        "to": "F256",
+        "kind": "spouse"
+      },
+      {
+        "from": "I696",
+        "to": "F256",
+        "kind": "spouse"
+      },
+      {
+        "from": "F256",
+        "to": "I695",
+        "kind": "descent"
+      },
+      {
         "from": "I710",
         "to": "F257",
         "kind": "spouse"
       },
       {
-        "from": "I711",
+        "from": "I709",
         "to": "F257",
         "kind": "spouse"
       },
@@ -21101,42 +21240,7 @@
       },
       {
         "from": "F262",
-        "to": "I710",
-        "kind": "descent"
-      },
-      {
-        "from": "I695",
-        "to": "F255",
-        "kind": "spouse"
-      },
-      {
-        "from": "I694",
-        "to": "F255",
-        "kind": "spouse"
-      },
-      {
-        "from": "F255",
-        "to": "I693",
-        "kind": "descent"
-      },
-      {
-        "from": "I725",
-        "to": "F251",
-        "kind": "spouse"
-      },
-      {
-        "from": "I697",
-        "to": "F256",
-        "kind": "spouse"
-      },
-      {
-        "from": "I696",
-        "to": "F256",
-        "kind": "spouse"
-      },
-      {
-        "from": "F256",
-        "to": "I695",
+        "to": "I746",
         "kind": "descent"
       },
       {
@@ -21178,11 +21282,6 @@
         "from": "F266",
         "to": "I700",
         "kind": "descent"
-      },
-      {
-        "from": "I732",
-        "to": "F252",
-        "kind": "spouse"
       },
       {
         "from": "I736",
@@ -21260,16 +21359,6 @@
         "kind": "descent"
       },
       {
-        "from": "F103",
-        "to": "I292",
-        "kind": "descent"
-      },
-      {
-        "from": "F15",
-        "to": "I75",
-        "kind": "descent"
-      },
-      {
         "from": "I744",
         "to": "F272",
         "kind": "spouse"
@@ -21283,6 +21372,31 @@
         "from": "F272",
         "to": "I147",
         "kind": "descent"
+      },
+      {
+        "from": "I746",
+        "to": "F273",
+        "kind": "spouse"
+      },
+      {
+        "from": "I711",
+        "to": "F273",
+        "kind": "spouse"
+      },
+      {
+        "from": "F273",
+        "to": "I710",
+        "kind": "descent"
+      },
+      {
+        "from": "I708",
+        "to": "F274",
+        "kind": "spouse"
+      },
+      {
+        "from": "I747",
+        "to": "F274",
+        "kind": "spouse"
       }
     ]
   }

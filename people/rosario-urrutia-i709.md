@@ -5,18 +5,21 @@ treeId: I709
 birth_place: Chile
 sex: female
 spouses:
-  - felipe-escobar-1810
+  - teodoro-escobar-1786
 children:
-  - zoraida-escobar-i351
+  - felipe-escobar-1810
 ---
 
 # Rosario Urrutia
 
-**Rosario Urrutia** is recorded in the structured tree as wife of **[Felipe Escobar](felipe-escobar-1810.md)** (1810–1895); their daughter **[Zoraida Escobar](zoraida-escobar-i351.md)** (1885–) married into the **Pérez** line that reaches **[Helia Cerpa Pérez](helia-cerpa-perez.md)**.
-
-Placeholders and Chilean civil research live under the [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md) hub.
+**Rosario Urrutia** is named as mother of **[Felipe Escobar](felipe-escobar-1810.md)** on his civil death registration of **18 February 1895** at Aconcagua. The same entry names his father as **[Teodoro Escobar](teodoro-escobar-1786.md)** and his wife as **[Rosa Rivera](rosa-rivera-i747.md)** ([death index](../sources/corpus/felipe-escobar-death-1895/reference.md)).
 
 ## Family
 
-- Husband: [Felipe Escobar](felipe-escobar-1810.md).
-- Daughter: [Zoraida Escobar](zoraida-escobar-i351.md).
+- Husband: [Teodoro Escobar](teodoro-escobar-1786.md).
+- Son: [Felipe Escobar](felipe-escobar-1810.md).
+
+## Evidence
+
+- Felipe Escobar death, Aconcagua, 1895 — [corpus](../sources/corpus/felipe-escobar-death-1895/reference.md).
+- Tree id **I709**.

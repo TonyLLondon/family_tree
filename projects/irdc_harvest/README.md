@@ -9,12 +9,13 @@ IRDC’s session lives in **HttpOnly** cookies (`ravi_token`). JavaScript on the
 **Use browser-fleet relay** — the harvest script sends each API call through a leased Chrome tab (`fetch(..., { credentials: "include" })`). You only store a **lease token** in `runner/.irdc_lease`, not the secret cookie.
 
 ```bash
-# Terminal 1 — once per reboot (or when fleet is down)
-uv run --directory …/browser-fleet browser-fleet serve --host 127.0.0.1 --port 9477
+# Fleet — see research/browser-fleet.md (embedded MCP via MCPBundles is usual; standalone serve only if 9477 HTTP is down)
+mcpbundles local call browser-fleet fleet_doctor
 
-# Terminal 2
 .venv/bin/python projects/irdc_harvest/runner/irdc_search.py token-mint --acquire --check
 ```
+
+If `token-mint` says serve on 9477 is missing: start MCPBundles Desktop (embedded fleet) or see [research/browser-fleet.md](../../research/browser-fleet.md).
 
 Log in once in the **`family-tree`** profile Chrome window if `check` fails.
 

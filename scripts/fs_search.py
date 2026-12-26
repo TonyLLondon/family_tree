@@ -33,11 +33,14 @@ Record detail & image (indexed records only):
 Token health check:
     python scripts/fs_search.py check
 
-Token refresh:
-    Open familysearch.org in Chrome → DevTools → Network → any XHR request →
-    copy the Authorization header value (after "Bearer ").
-    Paste into FS_BEARER_TOKEN below.
-    Or: browser-fleet lease → `python scripts/fs_search.py token-fleet --write --check`
+Token refresh (preferred):
+    Repo `.env` with FS_USERNAME / FS_PASSWORD (gitignored) →
+    `python scripts/fs_session_harvest.py` → `python scripts/fs_search.py check`
+    See policies/familysearch-session-harvest.md.
+
+Manual / already signed in:
+    browser-fleet profile `familysearch` → `python scripts/fs_search.py token-fleet --write --check`
+    Or DevTools Authorization Bearer on familysearch.org (paste into FS_BEARER_TOKEN).
 """
 from __future__ import annotations
 

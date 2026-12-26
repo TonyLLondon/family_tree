@@ -12,11 +12,14 @@ children:
 
 # Prudencia Arancibia
 
-**Prudencia Arancibia** is the working-tree wife of **[Pedro González](pedro-gonzalez-1782.md)** (1782–1842); their son **[Pablo González](pablo-gonzalez-1798.md)** (1798–1878) continues the colonial **Chanco / Maule** network toward **[Ana González](ana-gonzalez-i349.md)** and **[Francisco Cerpa](francisco-cerpa-i348.md)**.
-
-Context: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md).
+**Prudencia Arancibia** is named as mother of **Pablo Gonzalez** on his burial at **Illapel** on **26 November 1878**. The same index names the father as **[Pedro Gonzalez](pedro-gonzalez-1782.md)** ([burial index](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)).
 
 ## Family
 
 - Husband: [Pedro González](pedro-gonzalez-1782.md).
 - Son: [Pablo González](pablo-gonzalez-1798.md).
+
+## Evidence
+
+- Pablo Gonzalez burial, Illapel, 1878 — [corpus](../sources/corpus/pablo-gonzalez-burial-1878/reference.md).
+- Tree id **I696**.

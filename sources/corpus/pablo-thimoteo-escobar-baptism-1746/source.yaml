@@ -1,0 +1,22 @@
+remote:
+  familysearch_id: "FJCX-4ZD"
+  primary_url: "https://www.familysearch.org/ark:/61903/1:1:FJCX-4ZD"
+  collection: "Chile, Baptisms, 1585-1932"
+  batch: "C62103-1"
+  film: "797295"
+  dgs: "007685226_002_M9CM-7Q2"
+  image: "62"
+
+record_type: "baptism"
+index_captured: "2026-12-26"
+
+index:
+  name: "Pablo Thimoteo Escobar"
+  sex: "Male"
+  christening_date: "1746-01-25"
+  christening_place: "El Sagrario, Santiago Centro, Santiago, Chile"
+  father: "Pablo Escobar"
+  mother: "Antonia Oruna"
+
+files:
+  reference: reference.md
