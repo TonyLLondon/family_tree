@@ -40,7 +40,7 @@ FamilySearch collaborative tree **GJ1B-GS3** gives birth **16 July 1912** Parral
 
 Reel marker at DGS frame **431**: *MATRIMONIOS*, item **3** ([matrimonio marker](images/matrimonio-probe-00430.jpg)).
 
-**Sweep 26 Dec 2026:** [matrimonio-sweep-2026/](images/matrimonio-sweep-2026/) (frames **450–680** — mostly **nacimientos**). **[matrimonio-p-1910-2026/](images/matrimonio-p-1910-2026/)** — matrimonio index frames **356–395** (40 images, home `fetch` after `make fs-check`). **P** tab years run **1918 → 1927** on frames **385–388**; **1910–1911** sheet **not** on those spreads. **Francisco Pérez × Soraida Escobar** line still **open** — see map [parral-matrimonio-index-dgs-map-2026](../parral-matrimonio-index-dgs-map-2026/reference.md); consider **Linares** civil matrimonio index or alternate spellings.
+**Sweep 26 Dec 2026:** [matrimonio-sweep-2026/](images/matrimonio-sweep-2026/) (frames **450–680** — mostly **nacimientos**). **[matrimonio-p-1910-2026/](images/matrimonio-p-1910-2026/)** — matrimonio index frames **356–405** (50 images; `make fs-check` then `fetch`). **P** tab **385–388** covers **1927 → 1918**; frames **396+** are **R/S** — **no P / 1910–11** yet. Marriage line **open** — [map](../parral-matrimonio-index-dgs-map-2026/reference.md), [wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md).
 
 ## Related
 

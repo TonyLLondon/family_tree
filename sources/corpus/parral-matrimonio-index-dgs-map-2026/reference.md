@@ -14,7 +14,8 @@ Same reel mixes **inverted nacimientos** (single-name + año + libro + inscrip.)
 | **355** | **F** | 1918 | [00355](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00355.jpg) |
 | **400** | **S** | 1928 | [00400](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00400.jpg) |
 | **420** | **V** | 1922–1924 | [00420](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00420.jpg) |
-| **356–395** | **L–R** (mixed) | 1918–1932 | Full sweep [matrimonio-p-1910-2026/](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/) (40 frames, 26 Dec 2026) |
+| **356–395** | **L–R** (mixed) | 1918–1932 | [matrimonio-p-1910-2026/](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/) frames **356–395** |
+| **396–405** | **R–S** | 1918–1932 | Same folder — **no P / 1910–11** (extends through **S** tabs; e.g. **396** = R 1918–20, **398** = S 1930–31) |
 
 **Target:** **Francisco Pérez × Soraida/Soraida Escobar** (~**1910–1911**) — **P** tab on the *matrimonio* volume, not the nacimientos **P** slice at frame **~850**.
 
@@ -27,7 +28,7 @@ Same reel mixes **inverted nacimientos** (single-name + año + libro + inscrip.)
 | **387** | 1920–1923 |
 | **388** | 1918–1919 |
 
-**1910–1911** does **not** appear on those **P** spreads. No line matching **Pérez** groom + **Escobar** bride on **388** (closest: *Pérez Fuentes, Juan E.* × *Castro García* 1918). Either the **1910–1911** *P* sheet is another DGS frame (not yet located), the marriage was registered outside **Parral**, or the index line uses a spelling not yet matched (e.g. *Avejares*, *Muñoz*).
+**1910–1911** does **not** appear on **P** spreads **384–388** or extension frames **396–405**. No **Pérez** × **Escobar** couple on **388** (closest: *Pérez Fuentes, Juan E.* × *Castro García* 1918). Indexed civil marriage search (Maule **1910**, spouse **Escobar** / **Soraida**, place **Parral**) returns **no** marriage persona. Next: **Linares** civil matrimonio index ([wishlist](../../wishlist/francisco-perez-soraida-marriage-1910.md)); spellings **Avejares**, **Muñoz**, **Zoraida**.
 
 Session: `make fs-check` / `fs_session_env.sh` — see policy slug `familysearch-session-harvest` (Dec 2026).
 
