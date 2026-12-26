@@ -67,6 +67,8 @@ Indexed civil births name **Francisco Cerpa** as father (not child). Same mother
 
 **Waypoint (1888–1892 register bundle):** `ML28-GPD:125170701,125827302,125984601` · collection **1630787** · group label *Nacimientos, Matrimonios, Defunciones 1888-1892* (DGS **4702843** family). **1895–1899** nacimientos: `MLK2-GP6:125170701,125827302,125206601`.
 
+**Browse caveat (Dec 2026):** **`ML28-GPD`** mixes **non-Chanco** circunscripciones (e.g. El Ancoa defunciones **1887**, Alicio Ortega nacimientos **1890**, Calamocha on stray DGS deep-zoom frames). For **Chanco** actas use **`MLK2-GP6`** and confirm the header reads **Circunscripción de Chanco**. Scout: [mlk2-gp6-pos-360.jpg](images/mlk2-gp6-pos-360.jpg) (**1888** nacimientos), [mlk2-gp6-pos-370.jpg](images/mlk2-gp6-pos-370.jpg) (**1888**), [mlk2-gp6-pos-375.jpg](images/mlk2-gp6-pos-375.jpg) (**1898**), Isabel acta at **`--pos 381`**. No **Cerpa, Francisco** child on spreads **360**, **370**, **367**, **375** — continue **1890–1892** band on same waypoint.
+
 **I348:** No indexed **Chanco** civil birth for **Francisco Cerpa** as the child in **1885–1892** search passes (Nov 2026). Groom still depends on **1909 acta** or unindexed **libro 2** register browse.
 
 ## Register browse pass (Nov 2026, home FS)

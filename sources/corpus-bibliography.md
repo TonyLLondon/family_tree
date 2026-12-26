@@ -326,6 +326,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Jeffrey Eden - Slavery and Empire in Central Asia - Harvard dissertation 2016](corpus/jeffrey-eden-slavery-and-empire-in-central-asia-c3f6a370db/) — `jeffrey-eden-slavery-and-empire-in-central-asia-c3f6a370db`
 - [Lessona - I Babi - Conferenze Torinesi 1881 Ermanno Loescher Torino](corpus/lessona-i-babi-conferenze-torinesi-1881-ermanno-e3ca7a7ea7/) — `lessona-i-babi-conferenze-torinesi-1881-ermanno-e3ca7a7ea7`
 - [Missionary Herald (Dec 1845) — Journal of Mr. Perkins; David Khan shepherd quote](corpus/missionary-herald-1845-12-perkins-journal-david-khan/) — `missionary-herald-1845-12-perkins-journal-david-khan`
+- [Missionary Herald 1849-01 vol 45 iss 1 — Nestorian patriarch hostility](corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/) — `missionary-herald-1849-vol45-nestorian-patriarch-hostility`
 - [Narrative of a mission to Bokhara](corpus/narrative-mission-bokhara/) — `narrative-mission-bokhara`
 - [Rufus Anderson, History of the missions of the American Board of Commissioners for Foreign Missions to the oriental churches — Volume I (1872)](corpus/rufus-anderson-1872-history-missions-oriental-churches/) — `rufus-anderson-1872-history-missions-oriental-churches`
 - [SOLAS Bahai Studies English-speaking Europe Irish ed vol 4 Autumn Winter 2004](corpus/solas-bahai-studies-english-speaking-europe-iris-390913e50c/) — `solas-bahai-studies-english-speaking-europe-iris-390913e50c`
@@ -661,6 +662,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Wikipedia: Sayf ol-Dowleh](corpus/wikipedia-sayf-ol-dowleh/) — `wikipedia-sayf-ol-dowleh`
 - [Wikipedia: Set Khan Astvatsatourian](corpus/wikipedia-set-khan-astvatsatourian/) — `wikipedia-set-khan-astvatsatourian`
 - [wikipedia-viscount-fermoy](corpus/wikipedia-viscount-fermoy/) — `wikipedia-viscount-fermoy`
+- [Yerbas Buenas civil catalog 36669 — FS coverage (Dec 2026)](corpus/yerbas-buenas-fs-coverage-2026/) — `yerbas-buenas-fs-coverage-2026`
 - [Calypso — cigarette packet collector database (zigsam.at)](corpus/zigsam-at-calypso-cigarette-packs/) — `zigsam-at-calypso-cigarette-packs`
 - [Nikoloz Baratashvili anniversary volume (Zugdidi, 2018/2023)](corpus/zssu-2018-nikoloz-baratashvili/) — `zssu-2018-nikoloz-baratashvili`
 

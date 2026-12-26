@@ -46,7 +46,8 @@ No index inscription number yet. Request **archivo histórico** or office search
 
 ## Still to pursue
 
-1. **Home FS** — pre-**1902** Parral/Linares **civil** browse when index gives año + inscrip.; Yerbas Buenas catalog **36669** if couple registered outside Parral city.
+1. **Yerbas Buenas** inverted index DGS **4702605** — matrimonio years through **1910+** on **Z** tab [frame 385](../corpus/yerbas-buenas-fs-coverage-2026/images/frame-00385.jpg); sweep **P** tab ([yerbas-buenas-fs-coverage-2026](../corpus/yerbas-buenas-fs-coverage-2026/reference.md)).
+2. **Home FS** — pre-**1902** Parral/Linares **civil** browse when index gives año + inscrip.
 2. **SRCEI** — matrimonio **~1910–1912** (plantilla above) if a Chile contact appears.
 3. Variant index if FS adds pre-**1918** Parral matrimonio sheets: **Pérez Avejares**, **Escobar Muñoz**, **Zoraida**.
 4. **Francisco 1879 vs 1882** — indexed parish **6DZ1-RX9Z** only until acta image is obtainable: [parral-parish-fs-coverage-2026](../corpus/parral-parish-fs-coverage-2026/reference.md).
