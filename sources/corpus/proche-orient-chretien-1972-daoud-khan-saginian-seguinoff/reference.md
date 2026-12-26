@@ -11,7 +11,7 @@ Excerpt from *Proche Orient chrétien*, vol. 22 (1972), footnote **(125)** and a
 | Internet Archive identifier | `proche-orient-chretien_1972_22` |
 | Item page | https://archive.org/details/proche-orient-chretien_1972_22 |
 | Full PDF | https://archive.org/download/proche-orient-chretien_1972_22/proche-orient-chretien_1972_22.pdf |
-| Local PDF | **Not held** — `access-restricted-item` / `printdisabled`; anonymous `curl` / `/download/` → **401** (verified 2026-12-26; file ~26 MiB on IA). **Borrow** while signed in at archive.org (bookreader works unsigned; PDF download does not). Save to `media/docs/internet-archive/saginian/proche-orient-chretien-1972-vol22.pdf` then ingest. |
+| Local PDF | **Not held** — `access-restricted-item` / `printdisabled`; anonymous `curl` / `/download/` → **401** (2026-12-26; ~26 MiB on IA). **Borrow** via **browser-fleet** `family-tree` profile ([browser-fleet-vault](../../policies/browser-fleet-vault.md)): sign in at archive.org in headed Chrome, borrow, download to `manual/`, move to `media/docs/internet-archive/saginian/proche-orient-chretien-1972-vol22.pdf`, ingest. |
 | Page (viewer) | https://archive.org/details/proche-orient-chretien_1972_22/page/404/mode/1up |
 | Footnote PNG | [proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png](../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png) |
 | Sarparast prose PNG | [proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png](../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png) |

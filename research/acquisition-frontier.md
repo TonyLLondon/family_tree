@@ -6,6 +6,8 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 
 **Remote** = practical agent path without Kew visit, FSC film, or retail: **IA** (Internet Archive borrow/download), **TNA** (Discovery viewer / catalogue download when API up), **FS** (`fs_search` / home browse), **portal** (DAZD, Arolsen, archivommdh, etc.).
 
+**Browser:** vault acquisition uses **browser-fleet** (`mcpbundles local call browser-fleet …`), not harness `preview_*` — [policies/browser-fleet-vault.md](../policies/browser-fleet-vault.md). IA restricted PDFs: log in once on the **`family-tree`** profile, **Borrow**, save to `manual/` then ingest.
+
 | `id` | Title | Playbook | Remote |
 |------|--------|----------|--------|
 | `tna-fo-749-34-cormick-tamar-marriage-1850` | TNA FO 749/34 — Tabriz marriage register f.1 | [saginian.md](../sources/wishlist/saginian.md) | **TNA** Discovery (usually not digitised) |
@@ -31,7 +33,7 @@ Hand-picked from [`sources/acquisition/queue.yaml`](../sources/acquisition/queue
 
 | Status | `id` | Remote | Note |
 |--------|------|--------|------|
-| `partial` | `proche-orient-chretien-1972-vol22-full` | **IA borrow** | `proche-orient-chretien_1972_22` — curl **401** without loan (Dec 2026); ~26 MiB PDF |
+| `partial` | `proche-orient-chretien-1972-vol22-full` | **IA borrow** (browser-fleet) | `proche-orient-chretien_1972_22` — curl **401**; fleet **2026-12-26** shows **Log in**, no Borrow until IA session on `family-tree` profile |
 | `partial` | `armen-saginian-2022-full-pdf` | **IA** grep | Chapter facsimiles held |
 | `partial` | `wright-1977-burials-british-persia-complete` | **IA** / Hathi | Excerpt held |
 | `partial` | `mustawfi-sharh-zendegani-persian-full` | **IA** / DLI | DLI slice held |
