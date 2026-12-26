@@ -26,6 +26,44 @@ People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Sagi
 
 ---
 
+## Register close-out (26 December 2026)
+
+The recovered 46-item register has now been ingested wherever a file or page could actually be obtained. Agent transcriptions (`transcriber: agent`, `verified: false`) stand in for the human transcriptions this vault does not commission.
+
+### Acquired and processed
+
+| Item | Corpus |
+|------|--------|
+| Ter Hovhaneants, *Patmutiwn Nor Jughayu*, vol. 1 (1880) | [reference](../corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/reference.md) — Mayor Khan, 1834, carrot cannons, Gevorg 1851 |
+| Ter Hovhaneants vol. 2 (1881) | [reference](../corpus/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2/reference.md) — no Sakinian hit on text-layer search |
+| IOR/L/PS/5/451, June 1847 | [reference](../corpus/qdl-ior-l-ps-5-451-daood-khan-1847/reference.md) — Daood/Daod Khan, Nestorian superintendent; surname unwritten |
+| Minasyan, Peyman 2001 + Russian 2003 | [Peyman](../corpus/payman-minasyan-role-armenians-iranian-army/reference.md) · [Russian](../corpus/minasyan-2003-role-armenians-persian-army/reference.md) |
+| Eghbal, Alam & Avagyan 2025 | [reference](../corpus/eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran/reference.md) |
+| Lessona, *I Babi* (1881) | [reference](../corpus/lessona-i-babi-conferenze-torinesi-1881-ermanno-e3ca7a7ea7/reference.md) — Daud kan, Tabriz, June 1862 |
+| Sayf ol-Dowleh Wikipedia | [reference](../corpus/wikipedia-sayf-ol-dowleh/reference.md) |
+| Tsertsvadze 2017 dissertation | [reference](../corpus/tsertsvadze-2017-baratashvili-epistolary/reference.md) |
+| ZSSU 2018 Baratashvili volume | [reference](../corpus/zssu-2018-nikoloz-baratashvili/reference.md) |
+| nobility.pro Saginashvili | [reference](../corpus/nobility-pro-saginashvili/reference.md) — article captured after the bot check |
+| Remaining collaborative pages | [web-capture card](../saginian-register-web-captures.md) |
+
+### Still unobtainable or unread
+
+| Item | Status |
+|------|--------|
+| Persian 2000 translation of Ter Hovhaneants / Darhohanian, *Tarikh-e Jolfa* | Copyrighted modern translation. The Armenian original is now in the vault. Do not pirate the 2000 Persian printing. |
+| Full Armen Saginian 2022 PDF | Three chapter spreads are held. Full ebook still useful for searchable text. |
+| NYPL Burgess MSS 431, unread folders | Finding aid held. Reading-room or paid reproduction still needed for unread folders. |
+| Tabriz Surb Astvatsatsin cemetery / mausoleum register | No open scan located. Death-year conflict (late 1864/early 1865 vs 1867) still open. |
+| Georgian National Archives, Fond 16 and parish books | Remote-query path recorded in [saginashvili-georgian-archives.md](saginashvili-georgian-archives.md). Reading-room or paid query still required. |
+| Matenadaran fond Al. Yeritsyan f. 153 doc. 127 | Cited by Minasyan footnote 19. Manuscript not held. |
+| Deep-research attachment `file-E8T58VJPVgd383ejSKy1bb` (5 May 2026) | Not in the vault inbox. |
+| Khuroshvili aznauri URLs | Truncated register links unrecovered; a search of the surviving blog found Khuroshvili documents and no Saginashvili mention. |
+| Russia–Armenia node 21663 | Live page is now unrelated to Saginov. [corpus note](../corpus/russia-armenia-saginov-21663/reference.md) |
+| Iranica Set Khan Astvatsatourian | No such article. |
+| Gogitidze 2001 / Bobrovsky 1895 full texts | Cited on Russian Wikipedia biographies; full books not acquired. |
+
+---
+
 ## Wishlist — to acquire
 
 ### TNA FO 749/34 — Cormick × Tamar marriage (1850) — **P1**
@@ -79,3 +117,15 @@ See **[saginashvili-georgian-archives.md](saginashvili-georgian-archives.md)** �
 | `nypl-burgess-appendix-anna-interview` | Anna 1880 testimony; `reference.md` + `transcription.md` |
 | `dumin-1998-georgian-princes-saginov` | Dumin & Chikovani 1998 — Saginov princes excerpt (IA); table 112 David / Zaal |
 | `wright-burials-british-in-persia` | Anna Burgess d. 8 Jan 1892, Tehran |
+| `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1` | Mayor Khan / Isfahan army; 1834; carrot cannons; Gevorg 1851 |
+| `ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2` | Negative Sakinian search |
+| `qdl-ior-l-ps-5-451-daood-khan-1847` | 1847 Nestorian superintendent Daood Khan |
+| `minasyan-2003-role-armenians-persian-army` | David and Zaal Saginov, Tormasov 1809–1811 |
+| `payman-minasyan-role-armenians-iranian-army` | Persian digest of the same article |
+| `eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran` | 2025 repeat of the Mayor Khan sentence |
+| `lessona-i-babi-conferenze-torinesi-1881-ermanno-e3ca7a7ea7` | Daud kan, Tabriz 1862 |
+| `wikipedia-sayf-ol-dowleh` | 1834 division under David Saginian |
+| `tsertsvadze-2017-baratashvili-epistolary` | Aznauri house of Dimitri; no David/Zaal of 1811 |
+| `zssu-2018-nikoloz-baratashvili` | Tsertsvadze 2018 paper on Alexandre and Barbare |
+| `nobility-pro-saginashvili` | Princely and untitled Saginashvili houses |
+| Remaining collaborative pages | See [web-capture card](../saginian-register-web-captures.md) |

@@ -27,19 +27,19 @@
     {
       "era": "The rumour",
       "media": {
-        "src": "media/context/caucasus-1811/haxthausen-georgian-nobleman-house-tiflis-1854.jpg",
-        "alt": "Lithograph of a Georgian nobleman’s house with carved wooden balconies in Tbilisi",
-        "caption": "Georgian nobleman’s house, Tbilisi — Haxthausen, 1854. Church, kin, and empire in the same street.",
-        "focal": [0.5, 0.55]
+        "src": "media/context/caucasus-1811/yermakov-metekhi-bazaar-1900.jpg",
+        "alt": "Metekhi Church on its cliff above a crowded Tbilisi bazaar, with horses, carts, and shop awnings in the square",
+        "caption": "Metekhi church above the Tbilisi bazaar — Dmitri Yermakov, published 1900. The Georgian church over the city where the conversion rumour ran.",
+        "focal": [0.58, 0.22]
       }
     },
     {
       "era": "The wrestling leave",
       "media": {
-        "src": "media/context/caucasus-1811/porter-circassian-dress-1810.jpg",
-        "alt": "Watercolour of a Circassian man in papakha, chokha with gazyrs, and riding boots",
-        "caption": "Circassian in common dress — Robert Ker Porter, 1810. Caucasus costume of the men officers took for carnival fighters.",
-        "focal": [0.5, 0.45]
+        "src": "media/context/caucasus-1811/ermakov-georgian-wrestlers.jpg",
+        "alt": "Sepia studio photograph of two barefoot men in belted tunics and soft caps, gripping each other’s arms",
+        "caption": "Georgian wrestlers — Dmitri Yermakov, no. 14664. The fight a Tbilisi officer assumed two young soldiers wanted to see.",
+        "focal": [0.5, 0.4]
       }
     },
     {
@@ -47,7 +47,7 @@
       "media": {
         "src": "media/context/caucasus-1811/porter-ananuri-1821.jpg",
         "alt": "Watercolour of a fortress on a crag above a river, with two travelers and a dog on the bank",
-        "caption": "View of Ananuri — Robert Ker Porter, from his travels of 1817–1820 (published 1821). Mountain tracks toward Gyumri.",
+        "caption": "View of Ananuri — Robert Ker Porter, travels of 1817–1820 (published 1821). A winter road in the Georgian highlands, close to the years they left.",
         "focal": [0.5, 0.5]
       }
     },

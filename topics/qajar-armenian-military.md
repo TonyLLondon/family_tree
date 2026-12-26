@@ -22,7 +22,7 @@ His origins are **Georgian**. He fled to Persia in **1811** with his younger bro
 
 Joseph Wolff still called him in **1845** a "Colonel in Russian service" and, later in the same chapter, "Daoud Khan the Armenian." [Wolff (1845)](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md) — Ch. XXVI.
 
-The key military episode is the **1834 Isfahan conflict**. When **Sayf ol-Dowleh** (a Qajar prince governing Isfahan) divided his army, one division was placed under **David (Daoud) Saginian**. Armenian military literature records him as "head of the Isfahan army." A portrait caption in the family archive states he died aged **seventy-eight**.
+The key military episode is the **1834 Isfahan conflict**. When **Sayf ol-Dowleh** (a Qajar prince governing Isfahan) divided his army, one division was placed under **David (Daoud) Saginian**. Ter Hovhaneants, *Patmutiwn Nor Jughayu* (1880), vol. 1, printed p. 401, names **Դաւիթ խան Սակինեան**, commonly **Մայեօրխան**, as head of the Isfahan army, and later pages follow him through the August–October fighting and the carrot-piece cannon order ([source card](../sources/ter-hovhaneants-1880-patmutiwn-nor-jughayu.md)). A portrait caption in the family archive states he died aged **seventy-eight**. Minasyan places **David and Zaal Saginov** among the Caucasian officers who fled under Tormasov ([card](../sources/minasyan-2003-role-armenians-persian-army.md)).
 
 Professional biography: [David Yaghoubian (2014)](../sources/corpus/david-yaghoubian-ethnicity-identity-and-national-00eefee0c9/extracted.pdf.md) (extract; person page cites notes) — Tbilisi birth **c. 1790**, death **1867 Tabriz**, **Surb Astvatsatsin** burial.
 
@@ -54,7 +54,10 @@ The Armenian military role in Qajar Persia parallels other Christian minorities 
 | 1811 flight, koshti leave, sultan/captain in the artillery, Armenian church | [Shermazanean 1890 — English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [Maeda 2019](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) |
 | Wolff on Daoud Khan (Georgian / "the Armenian") | [Wolff 1845 — extract](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md) |
 | Vitals / Tabriz burial (descendant oral history) | [Yaghoubian 2014 — PDF extract](../sources/corpus/david-yaghoubian-ethnicity-identity-and-national-00eefee0c9/extracted.pdf.md) |
-| Mayor Khan / head of the Isfahan army (Der-Hovhannisian p. 307, via 2024 article) | [Alam & Eghbal Mehran 2024 — reference](../sources/corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/reference.md) |
+| Mayor Khan / head of the Isfahan army (Armenian original, printed p. 401) | [Ter Hovhaneants 1880 — reference](../sources/corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/reference.md) |
+| Same sentence in Persian-translation pagination | [Alam & Eghbal Mehran 2024 — reference](../sources/corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/reference.md) · [2025 paper](../sources/corpus/eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran/reference.md) |
+| 1811 Saginov flight, Tormasov window | [Minasyan 2003 — reference](../sources/corpus/minasyan-2003-role-armenians-persian-army/reference.md) |
+| 1847 Nestorian superintendence still in Daood Khan’s hands | [IOR/L/PS/5/451 — reference](../sources/corpus/qdl-ior-l-ps-5-451-daood-khan-1847/reference.md) |
 | Shiraz and Isfahan command, death at 78 (Saginyan entry) | [Petrosyants & Ghazaryan 2015 — reference](../sources/corpus/petrosyants-2015-1100-armenian-generals/reference.md) |
 | Anna's 1880 interview (father in Shah's service) | [NYPL appendix — extract](../sources/corpus/nypl-burgess-appendix-anna-interview/extracted.pdf.md) |
 
@@ -62,6 +65,10 @@ The Armenian military role in Qajar Persia parallels other Christian minorities 
 |--------|----------|
 | Shermazanean 1890 — *Nivter* pp. 377–380 | [source card](../sources/shermazanean-1890-nivter.md) · [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) |
 | Maeda 2019 — Enikolopians / Saginean flight (scholarly reading) | [reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [source card](../sources/maeda-2019-enikolopians.md) |
+| Ter Hovhaneants 1880 — Mayor Khan, Isfahan army | [source card](../sources/ter-hovhaneants-1880-patmutiwn-nor-jughayu.md) · [reference](../sources/corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/reference.md) |
+| Minasyan — David and Zaal Saginov, 1809–1811 | [source card](../sources/minasyan-2003-role-armenians-persian-army.md) |
+| QDL IOR/L/PS/5/451 — Daood Khan, 1847 | [source card](../sources/qdl-ior-l-ps-5-451-daood-khan-1847.md) |
+| Set Khan Astvatsatourian (court context; no Saginian hit) | [Wikipedia corpus](../sources/corpus/wikipedia-set-khan-astvatsatourian/reference.md) |
 | Identity synthesis (Anna, Tamar, Daoud) | [Was Anna a Saginian?](was-anna-saginian.md) |
 | Working note — Armenian officers essay | [research/iran-qajar/armenian-officers-qajar-military.md](../research/iran-qajar/armenian-officers-qajar-military.md) |
 | Connections BMC — Saginian/Cormick interview | [source card](../sources/connectionsbmc-saginian-interview.md) · [full record](../sources/corpus/connectionsbmc-saginian-interview/) |

@@ -1,6 +1,6 @@
 # The wrestling leave
 
-David Saginean was a Georgian soldier in the Tsar's army, and in the winter of 1811 he decided to leave it. He could not simply desert. So he and his friend Solomon went to their officer and asked for leave to see relatives in Tbilisi, and the officer, who knew these two young men loved a fight, gave it on one condition: no wrestling. They promised. Within a day David was on a village horse, riding south toward Persia with three companions and a regiment's worth of reasons.
+David Saginean was a Georgian soldier in the Tsar's army, and in the winter of 1811 he decided to leave it. He could not simply desert. So he and his friend Solomon went to their officer and asked for leave to see relatives in Tbilisi, and the officer, who knew these two young men loved a fight, gave it on one condition: no wrestling. They promised. The next night David was on a village horse, riding south toward Persia with three companions and a regiment's worth of reasons.
 
 The only account of that ride was written down by Solomon's own people, in Galust Shermazanean's *Nivter azgayin patmutean hamar* (Rostov, 1890). David is the friend in someone else's story. Here the story is his.
 
@@ -18,7 +18,7 @@ Tbilisi was the city they knew: churches, barracks, carnival days, and the burne
 
 ## The rumour
 
-An order came that the new infantry would be marched into Russia, and a rumour travelled with it: once there, the Georgian soldiers would be made to convert. Many Armenians and Georgians took their discharge. The fear was not abstract. Russia had annexed Georgia in **1801**; the Georgian church was under pressure, and families like Solomon's were already reading the empire's demands as a threat to confession and burial rite. Hirotake Maeda's reading of the same pages warns that the conversion story is hard to prove from Russian archives alone, but it is how Solomon's circle explained the flight ([wishlist](../sources/wishlist/enikolopian-1811-conversion-rumour-russian-records.md)).
+An order came that the new infantry would be marched into Russia, and a rumour travelled with it: once there, the Georgian soldiers would be made to convert. Many Armenians and Georgians took their discharge. Hirotake Maeda, reading these same pages, notes what else happened in **1811**: **Anton II**, the last catholicos of eastern Georgia, was exiled to Russia, and the Georgian church was practically abolished. He sets the rumour in that wreck of the church. He also says the rumour itself is hard to prove from Russian archives alone. It is how Solomon's circle explained the flight.
 
 Solomon had his own reasons to go. He owed money from his mother's funeral, and his brothers would not help him from the family estates. His brother **Gurgen**, already serving in Tabriz, turned up with a plan: **Abbas Mirza**, the Persian crown prince, was hiring men trained in European drill. Solomon knew cavalry and infantry. He should come to their father in Tabriz.
 
@@ -26,13 +26,15 @@ Running alone was dangerous, and neither brother knew the back roads. Solomon we
 
 ## The wrestling leave
 
-They still had to leave the regiment without raising an alarm. The calendar gave them their excuse. Early **1811** brought **Barekendan**, the Armenian pre-Lent carnival — the same festive season Georgians called **ბარექენდანი** — when Tbilisi ate, drank, played games, and watched fights in the open air. Shermazanean names the sport **koshti**; scholars usually gloss it as wrestling. In the streets that meant the kinds of bouts Armenians called **kokh** and Georgians **chidaoba**: drums and zurnas, a ring of spectators, young men trying their strength while the city pretended the ordinary rules did not quite apply.
+They still needed a reason the regiment would believe.
 
-David was Georgian, known to like a fight. He and Solomon asked their superior for leave to visit relatives in Tbilisi during Barekendan. The officer heard what he was meant to hear — two young soldiers eager for the carnival matches. He would grant the leave if they stayed out of the ring themselves. "It is a shame to be beaten by the wrestlers." They gave their word and went.
+Early **1811** was **Barekendan**, the carnival before the long fast, the week Georgians called **ბარექენდანი**. Tbilisi laid ordinary work aside. People ate and drank while the calendar still allowed it, put on masks, raced horses, and filled any open ground that would hold a crowd. Wrestling belonged to that week. Armenians knew the style as **kokh**, Georgians as **chidaoba**: a ring of men, a zurna and a drum, two wrestlers trying to throw each other while the city shouted. Shermazanean, writing in Armenian, calls the sport **koshti**.
+
+David was the soldier the excuse fitted. He was Georgian, he wore the Tsar's coat, and the officer already took him for a young man who liked a fight. Barekendan was when the city went to watch. He and Solomon asked leave to see relatives in Tbilisi. The officer heard carnival, and a bout. He would let them go if they stayed out of the ring. They promised. It is a shame, he told them, to be beaten by the wrestlers.
 
 ## Four rode out
 
-That night, not after a day at the bouts, all four left together: Solomon, Gurgen, David and Zaal, on village horses, in the middle of winter. Zaal knew the secret roads. They went by **Akhalkalaki** and then to **Gyumri**, still a village in those days, where they rested four days before pushing on to **Yerevan**.
+The leave was an afternoon among relatives, in the week the city gave to feasting and fights. The next night all four were gone: Solomon, Gurgen, David and Zaal, on village horses, in the middle of winter. Zaal knew the secret roads. They went by **Akhalkalaki** and then to **Gyumri**, still a village in those days, where they rested four days before pushing on to **Yerevan**.
 
 Behind them were a regiment that would soon count its missing men, an empire with a rumour in its pocket, and, for David, the last of the country his parents had lost to Agha Mohammad Khan and his own generation had lost to the Tsar. Ahead lay the frontier between Russia and Persia, which was at war.
 
@@ -74,7 +76,7 @@ The Russo-Persian frontier was active war. The book gives no map, only these nam
 
 ## Evidence
 
-Solomon's narrative, printed as chapter **19** of Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890), pages **377–380**. British Library Endangered Archives EAP180/1/3/225; openings `p191`–`p193` in this vault. David's birth year (about 1790) and his later career come from the [person page](../people/daoud-khan-saginian.md); the book names him only as Solomon's Georgian companion. The book has no illustrations in these pages. Scrolly images are **contemporary or near-contemporary** views (1810–1854, plus Flandin at Tabriz in 1839–1841 and historic Tabriz church photography), not late nineteenth-century battlefield photos. The Barekendan beat uses Robert Ker Porter's **1810** Caucasus costume plate; Shermazanean's word remains **koshti**.
+Solomon's narrative, printed as chapter **19** of Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890), pages **377–380**. British Library Endangered Archives EAP180/1/3/225; openings `p191`–`p193` in this vault. David's birth year (about 1790) and his later career come from the [person page](../people/daoud-khan-saginian.md); the book names him only as Solomon's Georgian companion. The book has no illustrations in these pages. Most scrolly views are from **1810–1854** (Saba, Porter, Haxthausen, Flandin); the wrestlers and Metekhi are later Yermakov photographs. Shermazanean’s word is **koshti**. Modern readers, Maeda among them, say wrestling. The photograph illustrates the Caucasus carnival styles still called **kokh** and **chidaoba**. It is a studio picture from the end of the century, and it does not record which rules a bout in Tbilisi followed in 1811.
 
 - [Source card](../sources/shermazanean-1890-nivter.md) · [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [Armenian](../sources/corpus/shermazanean-1890-nivter/transcription-pp377-380-suleyman-saginean.hy.md)
 - Facsimiles: [David named](../sources/corpus/shermazanean-1890-nivter/pages-detail/p379-david-zaal.jpg) · [koshti leave and the road](../sources/corpus/shermazanean-1890-nivter/pages-detail/p379-flight.jpg) · [sultan / captain](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-arrival.jpg) · [Armenian church](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-grigorian.jpg)
