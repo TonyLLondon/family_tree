@@ -5,7 +5,7 @@ Sources needed to push deeper on the David Griffiths × Margaret Davies line (Ll
 
 ## FamilySearch Center visits
 
-These register images are restricted to FamilySearch Centers or affiliate libraries:
+Procedure: [familysearch-centre.md](familysearch-centre.md). These register images are restricted to FamilySearch Centers or affiliate libraries:
 
 ### 1. David Griffiths × Margaret Davies marriage register, Llywell, 22 Dec 1815
 

@@ -1,5 +1,7 @@
 # British Library — search / reading list (legacy note)
 
+**Playbook:** [wishlist/british-library.md](wishlist/british-library.md) (reader pass, catalogues, vault workflow).
+
 Single-line research reminders migrated from the legacy import.
 
 **File:** [archive/text-notes/ntes from british library.txt](../archive/text-notes/ntes%20from%20british%20library.txt)

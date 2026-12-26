@@ -68,13 +68,15 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 ## Wishlist — to acquire
 
-### Persian 2000 *Tarikh-e Jolfa* (Der Hovhāniān / Darhohanian) — **P2**
+### Persian 2000 *Tarikh-e Jolfa* (Der Hovhāniān / Darhohanian) — **blocked (no retail)**
 
-**Work:** Hārutun Der Hovhāniān, *Tāriḵ-e Jolfā-ye Eṣfahān*, tr. L. Mināsiān and M. Faridani, Tehran, 2000 (solar 1379). Same text as Ter Hovhaneants; Iranian scholarship cites **Persian p. 307** (Mayor Khan). Armenian original vol. 1 is [in the vault](../ter-hovhaneants-1880-patmutiwn-nor-jughayu.md); this printing aligns footnote pagination with Alam/Eghbal and similar articles.
+**Work:** Hārutun Der Hovhāniān, *Tāriḵ-e Jolfā-ye Eṣfahān*, tr. L. Mināsiān and M. Faridani, Tehran, 2000 (solar 1379). Same text as Ter Hovhaneants; Iranian scholarship cites **Persian p. 307** (Mayor Khan). Armenian original vol. 1–2 are [in the vault](../corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/reference.md).
 
-**Target corpus:** `sources/corpus/tarikh-e-jolfa-esfahan-2000-persian/` (PDF + ingest + `reference.md`).
+**Retail / paid PDF:** not pursuing (Ketabnak, Iranian shops).
 
-**Acquisition:** [source-acquisition policy](../../policies/source-acquisition.md) — locate full PDF or ebook (IA, library scan, retail, user purchase) and ingest.
+**On-site path:** [British Library playbook](british-library.md) — Explore for *Tarikh-i Julfa-yi Isfahan* (Open Library [OL13107383M](https://openlibrary.org/books/OL13107383M/Tarikh-i_Julfa-yi_Isfahan)); camera-copy **p. 307**+ if shelf-held.
+
+**Queue:** `tarikh-e-jolfa-2000-persian` → `blocked` with BL as optional upgrade.
 
 ---
 

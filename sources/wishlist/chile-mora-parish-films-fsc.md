@@ -5,7 +5,7 @@
 
 Some **Chile, Catholic Church Records** films are **not** downloadable from a normal home FamilySearch session: the API returns **centre-only** / **403** on DeepZoom even with a valid bearer token.
 
-**Action:** At a [FamilySearch Center](https://www.familysearch.org/en/help/helpcenter/family-history-centers) or affiliate library, open each ARK in the browser, capture a **high-resolution screenshot** or PDF export, and file under `sources/corpus/<slug>/images/` with an updated `reference.md` transcription.
+**Action:** Follow [familysearch-centre.md](familysearch-centre.md) — open each ARK at a center, capture facsimiles, file under `sources/corpus/<slug>/images/` with an updated `reference.md` transcription.
 
 | Priority | Record / persona | Event (indexed) | Image ARK | Corpus slug |
 |----------|------------------|-----------------|-----------|-------------|

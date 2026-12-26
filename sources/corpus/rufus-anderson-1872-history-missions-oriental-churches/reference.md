@@ -18,7 +18,8 @@ The same compilation is often reprinted under the shorter shelf title ***America
 
 ## Canonical evidence in this repo
 
-- **PDF scan:** [`media/publications/persia-iran/History of the Mission by Rufus Anderson.pdf`](../../../media/publications/persia-iran/History%20of%20the%20Mission%20by%20Rufus%20Anderson.pdf)
+- **PDF scan (abridged, 158 pp.):** [`media/publications/persia-iran/History of the Mission by Rufus Anderson.pdf`](../../../media/publications/persia-iran/History%20of%20the%20Mission%20by%20Rufus%20Anderson.pdf)
+- **Printed vol. I p. 325 facsimile** (Proche-Orient 1972 footnote **125** cites Anderson vol. 1, p. 325): [PNG](../../../media/docs/internet-archive/saginian/anderson-1872-vol1-p325-governor-nestorians.png) · [one-page PDF](../../../media/docs/internet-archive/saginian/anderson-1872-vol1-p325-governor-nestorians.pdf) — from IA `historyofmission0001rufu` (full vol. I scan).
 - **Machine extract:** [`extracted.pdf.md`](extracted.pdf.md) (pymupdf4llm; pagination in extract does not always match printed book)
 
 ## Free text edition (external)
@@ -34,7 +35,7 @@ Project Gutenberg hosts the same work as plain text and HTML; useful for full-te
 
 **Context in Anderson:** Nestorian mission, chapter treating **1841–1848**; immediately before Anderson’s account of the **1846** revivals on the plain of Oroomiah.
 
-**Source:** verbatim from the vault PDF extract (`extracted.pdf.md`, block following `<!-- page 118 -->` in the ingest) and cross-checked against [Gutenberg `pg18930.html`](https://www.gutenberg.org/cache/epub/18930/pg18930.html) (search `In May, 1845`).
+**Source:** printed **vol. I p. 325** facsimile in repo (IA full scan); cross-checked against [Gutenberg `pg18930.html`](https://www.gutenberg.org/cache/epub/18930/pg18930.html) and the abridged vault PDF extract (`extracted.pdf.md`).
 
 ```
 In May, 1845, the Shah, at the instance of the English and Russian

@@ -18,7 +18,7 @@ Narrative playbooks stay in [`../wishlist/`](../wishlist/). Add a row when you c
 | `legacy_ref` | Repo-relative wishlist or research path. |
 | `signals.requires_pdf` | Item stays `partial` until bundle has a canonical PDF. |
 | `signals.media_globs` | Repo-relative globs (e.g. Tehran gazette PDFs in `media/`). |
-| `blocked_reason` / `closed_reason` | Why not pursuing. |
+| `blocked_reason` / `closed_reason` | Why not pursuing. Name **agent** paths (IA, catalog, `fs_search` index) vs **playbook** paths (`sources/wishlist/british-library.md`, `familysearch-centre.md`); do not phrase as user errands — [agent-next-steps](../../policies/agent-next-steps.md). |
 
 Optional after a check: `computed_status`, `last_checked`, `check_notes` (informational only).
 

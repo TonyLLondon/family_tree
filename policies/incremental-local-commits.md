@@ -28,7 +28,7 @@ Deploy and remote update stay **user-initiated**. Agents finish the vault or cod
 
 ## Closing messages
 
-**Proposed next steps** in `AGENTS.md` still apply: name useful follow-on genealogy, research, or vault tasks.
+**Proposed next steps** in `AGENTS.md` still apply: name useful **agent** follow-on tasks per [agent-next-steps.md](agent-next-steps.md).
 
 Do **not** use proposed next steps—or ad-hoc sign-offs—to solicit push or deploy. If the task is complete, say so and offer substantive next work, not a release checklist, unless the user asked about shipping.
 

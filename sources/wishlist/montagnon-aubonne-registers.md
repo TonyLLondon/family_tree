@@ -28,7 +28,7 @@ The baptism images (`C39V-...` series) are from a different register volume than
 
 ## Access
 
-Images restricted to **FamilySearch Centers and affiliated libraries**. Nearest locations: search [familysearch.org/en/centers](https://www.familysearch.org/en/centers).
+[familysearch-centre.md](familysearch-centre.md) — images restricted to **FamilySearch Centers and affiliated libraries**.
 
 ## Existing records (confirmed)
 

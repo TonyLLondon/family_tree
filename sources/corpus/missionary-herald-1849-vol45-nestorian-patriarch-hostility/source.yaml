@@ -1,0 +1,13 @@
+id: missionary-herald-1849-vol45-nestorian-patriarch-hostility
+title: Missionary Herald 1849-01 vol 45 iss 1 — Nestorian patriarch hostility
+remote:
+  webpage_url: https://archive.org/details/sim_missionary-herald_1849-01_45_1
+  primary_pdf_url: https://archive.org/download/sim_missionary-herald_1849-01_45_1/sim_missionary-herald_1849-01_45_1.pdf
+fetches:
+- kind: pdf
+  at: '2026-12-26T16:15:00Z'
+  media_reference: media/docs/internet-archive/missionary-herald/sim_missionary-herald_1849-01_vol45-iss1.pdf
+files:
+  media_reference: media/docs/internet-archive/missionary-herald/sim_missionary-herald_1849-01_vol45-iss1.pdf
+  reference: reference.md
+  transcription: transcription-nestorian-patriarch-pp26-31.en.md

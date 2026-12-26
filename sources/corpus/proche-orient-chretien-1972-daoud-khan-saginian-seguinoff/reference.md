@@ -27,6 +27,13 @@ Excerpt from *Proche Orient chrétien*, vol. 22 (1972), footnote **(125)** and a
 - [Anna Saginian](../../../people/anna-saginian.md)
 - [Edward Burgess](../../../people/edward-burgess.md)
 
+## Primary pages cited in footnote (125)
+
+| Source | Vault |
+|--------|-------|
+| Anderson (1872) vol. 1 p. 325 | [rufus-anderson-1872-history-missions-oriental-churches](../rufus-anderson-1872-history-missions-oriental-churches/reference.md) — [p. 325 facsimile PNG](../../../media/docs/internet-archive/saginian/anderson-1872-vol1-p325-governor-nestorians.png) |
+| *Missionary Herald* 45 (1849) p. 26 | [missionary-herald-1849-vol45-nestorian-patriarch-hostility](../missionary-herald-1849-vol45-nestorian-patriarch-hostility/reference.md) — full Jan issue; article pp. 26–31 |
+
 ## Note on Tamar / Navasargian
 
 Alice Navasargian’s *Immortals* (and the 2012 part-2 PDF already in vault) names **Tovmas Tovmasean** as Tamar Saginian’s husband in **running prose**, but **caption blocks on the same plates** identify **Dr. McCormic / Cormick** — see [Tamar Saginian](../../../people/tamar-saginian.md). Treat **Tovmasean** as Navasargian prose error or conflation, not a second husband.

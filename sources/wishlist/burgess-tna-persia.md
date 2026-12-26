@@ -96,6 +96,8 @@ Richard Stevens (consul at Tabriz) reporting to Palmerston. Edward Burgess was a
 
 ## At the British Library (catalogued via TNA Discovery)
 
+On-site procedure: [british-library.md](british-library.md).
+
 ### Dr John Cormick correspondence (IOR Political & Secret)
 
 Multiple letters from/about Cormick as physician to Abbas Mirza, 1811–1829. Rich contextual material for the Tabriz British community.

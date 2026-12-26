@@ -9,16 +9,17 @@ items:
     legacy_ref: sources/wishlist/saginian.md
 
   - id: saginashvili-georgian-archives-remote-query
-    title: Georgian National Archives — Saginashvili thematic remote query
+    title: Georgian National Archives — Saginashvili (open-web finding aids + published references)
     status: open
     priority: P1
     legacy_ref: sources/wishlist/saginashvili-georgian-archives.md
 
   - id: tarikh-e-jolfa-2000-persian
     title: Persian 2000 Tarikh-e Jolfa (Der Hovhanian) — full PDF
-    status: partial
-    priority: P2
-    legacy_ref: sources/wishlist/saginian.md
+    status: blocked
+    priority: P3
+    blocked_reason: No free remote PDF; paid retail declined. Substitute Ter Hovhaneants held. Shelf/read capture — playbook sources/wishlist/british-library.md (Explore OL13107383M).
+    legacy_ref: sources/wishlist/british-library.md
 
   - id: proche-orient-chretien-1972-vol22-full
     title: Proche-Orient chrétien 1972 vol. 22 — full PDF
@@ -31,9 +32,11 @@ items:
 
   - id: missionary-herald-1849-vol45-pp26-29
     title: Missionary Herald vol. 45 (1849) pp. 26–29
-    status: open
+    status: closed
+    closed_reason: IA issue 1849-01 ingested; David Khan letter on printed pp. 26–31 — corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/
     priority: P2
     legacy_ref: sources/wishlist/saginian.md
+    corpus_slug: missionary-herald-1849-vol45-nestorian-patriarch-hostility
 
   - id: maeda-2019-enikolopians-full-chapter
     title: Maeda 2019 — full Brill chapter PDF
@@ -82,8 +85,10 @@ items:
 
   - id: prob-11-1865-205-john-cormick-will
     title: PROB 11/1865/205 — Will of Dr John Cormick (1836)
-    status: open
+    status: closed
+    closed_reason: Held — corpus/cormick-john-will-1836/ + media/docs/cormick-john-will-1836-prob-11-1865-205.pdf
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    corpus_slug: cormick-john-will-1836
 
   - id: fo-881-confidential-print-persia
     title: TNA FO 881 — Confidential Print, Persia
@@ -264,8 +269,9 @@ items:
 
   - id: probate-familysearch-centers-only
     title: Probate images — FamilySearch center access
-    status: open
-    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    status: blocked
+    blocked_reason: Register images centre-only at home. Agent path exhausted for remote images; playbook sources/wishlist/familysearch-centre.md. Line context — sources/wishlist/glasscock-knecht-line.md.
+    legacy_ref: sources/wishlist/familysearch-centre.md
 
   # —— Lewis Welsh ——
   - id: william-mary-stephen-rachel-parents
@@ -449,14 +455,14 @@ items:
   # —— Chile ——
   - id: chile-mora-isabel-burial-1877-fsc-image
     title: FS 6Y8R-3QPV — Isabel Mora burial 1877 (FSC image)
-    status: closed
-    closed_reason: FamilySearch centre visits not pursued.
+    status: blocked
+    blocked_reason: Film images centre-only at home. Agent path — FS index/catalog text only until images ingested; playbook sources/wishlist/familysearch-centre.md.
     legacy_ref: sources/wishlist/chile-mora-parish-films-fsc.md
 
   - id: chile-mora-ignacio-isabel-marriage-1818-fsc-image
     title: FS 6RQ6-ZSQW — Ignacio × Isabel marriage 1818 (FSC image)
-    status: closed
-    closed_reason: FamilySearch centre visits not pursued.
+    status: blocked
+    blocked_reason: Film images centre-only at home. Agent path — FS index/catalog text only until images ingested; playbook sources/wishlist/familysearch-centre.md.
     legacy_ref: sources/wishlist/chile-mora-parish-films-fsc.md
 
   - id: chanco-francisco-cerpa-marriage-acta-1909
@@ -515,7 +521,7 @@ items:
   - id: chanco-srcei-certificate-orders
     title: Chile SRCEI — certificate orders from UK
     status: closed
-    closed_reason: Not pursued from UK; use FS browse and parish paths instead.
+    closed_reason: SRCEI certificate orders out of vault scope; agent acquisition via FS index/browse and open row chanco-francisco-cerpa-marriage-acta-1909.
     legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md
 
   - id: helia-camarines-de-mujeres-2019

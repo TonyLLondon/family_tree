@@ -32,6 +32,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
 | `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
 | `acquisition-queue` | [policies/acquisition-queue.md](policies/acquisition-queue.md) | Track sources in `sources/acquisition/queue.yaml`; reconcile with `acquisition_queue_check.py`. |
+| `agent-next-steps` | [policies/agent-next-steps.md](policies/agent-next-steps.md) | Closing **Proposed next steps** = agent tasks only; no visits, purchases, or outreach. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
@@ -286,7 +287,7 @@ mcpbundles call browser-navigate-d4c --as mcpbundles_prod --server browser -- ur
 
 This is core agent guidance in `AGENTS.md`, not a policy file.
 
-Every AI reply in this repository ends with **Proposed next steps**: a short list of concrete follow-on actions the user can approve, skip, or redirect. If the current task is finished, say so and still name the next useful vault or research step. Do not use proposed next steps (or sign-offs) to ask to **push** or **deploy** unless the user brought up shipping; see [policies/incremental-local-commits.md](policies/incremental-local-commits.md).
+Every AI reply in this repository ends with **Proposed next steps**: a short list of **agent** follow-on tasks the user can approve, skip, or redirect. Steps must be work the agent can do in-repo or via vault tooling—not physical visits, purchases, or contacting third parties. Human-only paths stay in wishlist playbooks and queue notes. See [policies/agent-next-steps.md](policies/agent-next-steps.md). If the current task is finished, say so and still name agent follow-ons. Do not use proposed next steps (or sign-offs) to ask to **push** or **deploy** unless the user brought up shipping; see [policies/incremental-local-commits.md](policies/incremental-local-commits.md).
 
 ## Conventions
 

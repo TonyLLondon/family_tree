@@ -2,6 +2,13 @@
 
 **Queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — hand-maintained targets ([policy](../../policies/acquisition-queue.md)). This folder holds **playbooks** (URLs, archive notes); add matching rows in the queue when you track a source.
 
+**Visit playbooks (no paywall retail):** Human reading-room / centre steps only — documented here for your notes, not agent closing steps ([policy](../../policies/agent-next-steps.md)).
+
+| Playbook | Use when |
+|----------|----------|
+| [british-library.md](british-library.md) | St Pancras reading room — IOR, Persian imprints, legal deposit, *Tarikh-e Jolfa* on shelf |
+| [familysearch-centre.md](familysearch-centre.md) | FS films / ARKs blocked at home (**403** centre-only) |
+
 Sources **not yet** in corpus (or only partly used): URLs to open, books to buy, archives to contact. **Held inventory:** [../master-source-list.md](../master-source-list.md).
 
 | Topic | File |

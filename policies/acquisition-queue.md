@@ -33,6 +33,7 @@ Named sources to **obtain**, **finish**, or **close** are tracked in **`sources/
 2. Optionally run **`scripts/acquisition_queue_check.py`** — it only verifies `corpus_slug` / PDF / `media_globs`, not keyword guesses.
 3. On ingest: file corpus, set `corpus_slug`, set `held` or `partial`.
 4. Keep wishlist prose; use `legacy_ref` to link. Do not delete wishlist files until the row is `held`, `blocked`, or `closed` and notes are folded into corpus or master-source-list.
+5. In `blocked_reason` / `closed_reason`, separate **agent** attempts from human visit playbooks; see [agent-next-steps.md](agent-next-steps.md).
 
 ## Relation to source acquisition
 

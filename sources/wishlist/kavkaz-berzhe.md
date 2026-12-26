@@ -3,7 +3,7 @@
 
 Lines: [Persia](../../topics/persia.md).
 
-Spotted at British Library; noted in [british-library-notes.md](../british-library-notes.md).
+Spotted at British Library; noted in [british-library-notes.md](../british-library-notes.md). Visit playbook: [british-library.md](british-library.md).
 
 ---
 
