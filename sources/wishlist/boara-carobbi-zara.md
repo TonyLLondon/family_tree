@@ -25,7 +25,8 @@ The Boara–Carobbi union (**F11**, 8 Aug 1849, Sv. Šime, Zara) is well documen
 
 **Access:**
 
-- Digital portal: https://www.dazd.hr/en/books — search by town "zadar" or parish "Sv. Šimun"
+- **Fond guide (scout 2026-12-26):** [HR–DAZD–378 Matične knjige](https://vodic.dazd.hr/dazd-0378/) lists **Zadar–Sveti Šime** — [research/dazd-sv-sime-scout-2026.md](../../research/dazd-sv-sime-scout-2026.md).
+- Digital portal: https://www.dazd.hr/en/books/register-books — locality **ZADAR105** (`?mjesto=zadar`); parish names are not directly searchable in `#searchInput` — use fond 0378 inventory + place codes.
 - Reading room: open 8:30–14:00 weekdays (8:30–18:00 Wednesdays)
 - Copy requests: https://www.dazd.hr/hr/posjetite-nas/rjesavanje-zahtjeva-prijamni-ured/11
 - Contact: **prijamni@dazd.hr**, **dazd@dazd.hr**
