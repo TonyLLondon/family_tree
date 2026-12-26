@@ -61,11 +61,13 @@ Profiles live under `~/.browser-fleet/profiles/named/`. Log in once per site in 
 
 | Task | Entry |
 |------|--------|
-| **FamilySearch CLI token** | [policies/familysearch-session-harvest.md](../policies/familysearch-session-harvest.md) → `scripts/fs_session_harvest.py` |
-| **FamilySearch already signed in** | Lease + `scripts/fs_search.py token-fleet --write --check` |
+| **FamilySearch CLI token** | [policies/familysearch-session-harvest.md](../policies/familysearch-session-harvest.md) → `scripts/fs_session_env.sh --check` (preferred). Shared logic: `scripts/fs_session_fleet.py` (Bearer verify — cookie-only platform `fetch` is unreliable). |
+| **Profile logged out / stale** | `scripts/fs_session_env.sh --login --check` or `scripts/fs_session_harvest.py` |
+| **HTTP :9477 up only** | `scripts/fs_search.py token-fleet --write --check` |
 | **IRDC press archive** | [projects/irdc_harvest/](../projects/irdc_harvest/) → `irdc_search.py token-mint --acquire --check` |
 | **RA.EE SAAGA** | [projects/ra_harvest/](../projects/ra_harvest/) → `saaga_harvest.py` with `runner/.ra_lease` |
 | **Picofile / shop pages** | MCPBundles **Hub** browser (`mcpbundles call browser-* --server browser`) — see [AGENTS.md](../AGENTS.md) Browser table |
+| **Gated Persian PDF hosts** (Ketabnak, Dehlinks, …) | Profile **`family-tree`**, policy [browser-fleet-vault.md](../policies/browser-fleet-vault.md) — not T3 `preview_*` |
 
 Fleet relay pattern: lease a tab, `fetch(url, { credentials: 'include' })` inside `fleet_evaluate`, or navigate and scrape. Store **lease files** under project `runner/` (gitignored), not cookies in git.
 
@@ -78,7 +80,8 @@ Fleet relay pattern: lease a tab, `fetch(url, { credentials: 'include' })` insid
 | `browser-fleet acquire failed — serve on 9477?` (IRDC script) | No API at 9477 | Start Desktop (embedded) **or** run standalone `browser-fleet serve` per upstream README |
 | `fm-browser-fleet.sh serve` exits 0 immediately | Serve not used in embedded setup | Use MCP path instead |
 | Login form not filled (FamilySearch) | Wrong URL or React form | Use `https://www.familysearch.org/auth/familysearch/login?lang=en` + `requestSubmit()` evaluate — see familysearch policy |
-| `fs_search.py image` 403 with valid session | FSC-only film | Fleet relay or center visit; not an MCP failure |
+| `fs_search.py image` / `fetch` 403 with valid `check` | FSC-only film or CDN rate limit | See policy **FS blocking matrix**; stop bulk fetch; fleet relay |
+| `token-fleet` connection refused | Embedded fleet | `eval "$(scripts/fs_session_env.sh)"` instead |
 
 ## Security
 

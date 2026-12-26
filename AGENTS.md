@@ -229,7 +229,7 @@ The project works **generation by generation, parent by parent**, pushing each d
 
 **Priorities:** Shallow dead ends first — lines that stop earliest offer the most generational gain per research effort. The tracker's "Dead ends" section ranks these. Currently the shallowest lines are the Chilean (Cerpa/Pérez/González/Escobar, Gen 4–5) and French (Bottin/Baudouin, Gen 6).
 
-**Tools:** `scripts/fs_search.py` queries FamilySearch (catalog, records, detail, image). Session refresh: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `.env` credentials + `scripts/fs_session_harvest.py` or signed-in fleet profile + `token-fleet`. Passwords stay gitignored; bearer token is local in `fs_search.py`. Center-only films need a browser relay; indexed text still lands in `sources/corpus/<slug>/reference.md` when images are blocked.
+**Tools:** `scripts/fs_search.py` queries FamilySearch (catalog, records, detail, image). Session: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `make fs-check` or `eval "$(scripts/fs_session_env.sh)"` (preferred); `fs_session_env.sh --login --check` when logged out. Do not commit live tokens. See policy **FS blocking matrix** before bulk `fetch`. Center-only films need a browser relay; indexed text still lands in `sources/corpus/<slug>/reference.md` when images are blocked.
 
 ## Editorial voice
 

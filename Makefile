@@ -6,7 +6,7 @@ WEB := web
 REPO := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 PYTHON := $(REPO).venv/bin/python
 
-.PHONY: help preflight preflight-full check-links check-copy check-tree build lint
+.PHONY: help preflight preflight-full check-links check-copy check-tree build lint fs-check
 
 help:
 	@echo "Vercel build order (web/package.json):"
@@ -21,6 +21,7 @@ help:
 	@echo "  make check-copy      — mirror media/corpus into web/public/files"
 	@echo "  make check-tree      — validate_family_tree_json.py + validate_vault_identity.py"
 	@echo "  make lint            — eslint (web/)"
+	@echo "  make fs-check        — FamilySearch CLI session (fs_session_env.sh --check)"
 
 # Matches Vercel through static copy; catches link + missing copy-source failures before push.
 preflight: check-links check-copy
@@ -49,3 +50,8 @@ build:
 
 lint:
 	cd $(WEB) && npm run lint
+
+# Requires browser-fleet MCP + signed-in profile `familysearch` (see policies/familysearch-session-harvest.md).
+fs-check:
+	@test -x $(PYTHON) || { echo "fs-check: need $(PYTHON)"; exit 1; }
+	@eval "$$($(PYTHON) scripts/fs_session_env.py --quiet)" && $(PYTHON) scripts/fs_search.py check

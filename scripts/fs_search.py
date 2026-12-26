@@ -41,7 +41,7 @@ Token refresh (preferred):
 Manual / already signed in:
     browser-fleet profile `familysearch` → `python scripts/fs_search.py token-fleet --write --check`
     Or DevTools Authorization Bearer on familysearch.org (paste into FS_BEARER_TOKEN).
-    For a live fleet cookie without editing this file: export FS_SESSION_BEARER=…
+    Preferred: eval "$(scripts/fs_session_env.sh)" — sets FS_SESSION_BEARER without editing this file.
 """
 from __future__ import annotations
 
@@ -112,7 +112,7 @@ def _handle_http_error(exc: HTTPError) -> None:
     if exc.code == 401:
         print(
             "ERROR: 401 Unauthorized — token has expired.\n"
-            "  Copy a fresh Bearer token from FamilySearch DevTools.",
+            "  Refresh: scripts/fs_session_env.sh --check  (or --login --check)",
             file=sys.stderr,
         )
         sys.exit(1)
