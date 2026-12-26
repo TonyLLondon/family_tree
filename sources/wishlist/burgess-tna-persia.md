@@ -5,15 +5,12 @@ Sources at The National Archives (Kew) and the British Library relating to Edwar
 
 ## DIGITISED — viewable online
 
-### PROB 11/1865/205 — Will of Dr John Cormick (1836)
+### PROB 11/1865/205 — Will of Dr John Cormick (1836) — **held**
 
-**Prerogative Court of Canterbury**
-Will of John Cormick, "late Surgeon on the Madras Establishment at Mearneh of Khorosan, Persia", proved 6 August 1836.
-Cormick was physician to Crown Prince Abbas Mirza at Tabriz — Edward Burgess's predecessor and colleague in the British community. The will may name executors or beneficiaries from the Tabriz circle.
+**Prerogative Court of Canterbury.** Corpus [`cormick-john-will-1836`](../corpus/cormick-john-will-1836/) · PDF [`media/docs/cormick-john-will-1836-prob-11-1865-205.pdf`](../../media/docs/cormick-john-will-1836-prob-11-1865-205.pdf). Removed from acquisition queue Dec 2026.
 
 - TNA ref: PROB 11/1865/205 (ID: D282237)
 - View: <https://discovery.nationalarchives.gov.uk/details/r/D282237#imageViewerLink>
-- Download: <https://www.nationalarchives.gov.uk/catalogue/download?ref=PROB+11/1865/205>
 
 ---
 

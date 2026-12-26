@@ -28,8 +28,8 @@
 |-------|---------------|----------|
 | Kianfar 1388 | [kianfar-1388-matbuat-dowlaty-qajar.md](../kianfar-1388-matbuat-dowlaty-qajar.md) | **Yes** — [reference](../corpus/kianfar-1388-matbuat-dowlaty-qajar/reference.md) |
 | Ensani 2014 discourse | [ensani-2014-discourse-amir-kabir-vaqaye.md](../ensani-2014-discourse-amir-kabir-vaqaye.md) | Context only |
-| Adamiyat *Amīr Kabīr va Īrān* | [adamiyat-amir-kabir-va-iran.md](../adamiyat-amir-kabir-va-iran.md) | Scan — Marker pending |
-| Ṣadr Hāshimī vols 1–4 | [sadre-hashemi-jarayed-iran.md](../sadre-hashemi-jarayed-iran.md) | Scan — Marker pending (vol 2+ for *Vaqāye*) |
+| Adamiyat *Amīr Kabīr va Īrān* | [adamiyat-amir-kabir-va-iran.md](../adamiyat-amir-kabir-va-iran.md) | **Held** — corpus + `extracted.pdf.md` (off queue Dec 2026) |
+| Ṣadr Hāshimī vols 1–4 | [sadre-hashemi-jarayed-iran.md](../sadre-hashemi-jarayed-iran.md) | **Held** — four corpus bundles + IA PDFs (off queue Dec 2026) |
 | Parsian Dezh 1391 intro article | [parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye.md](../parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye.md) | No name (4 pp) |
 
 PDFs: `media/docs/persia-press-farsi/` and `media/docs/internet-archive/sadre-hashemi-jarayed/`.

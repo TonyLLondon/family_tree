@@ -3,6 +3,8 @@
 
 **Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/saginian.md`.
 
+**Removed from queue (Dec 2026, inventory in corpus):** Missionary Herald vol. 45 Jan 1849 ([`missionary-herald-1849-vol45-nestorian-patriarch-hostility`](../corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/)); Maeda 2019 chapter PDF ([`maeda-2019-enikolopians-saginian-flight`](../corpus/maeda-2019-enikolopians-saginian-flight/)). **Dropped without FO bundle:** TNA FO — Daoud Khan Nestorian appointment (1845) — narrative closure from Anderson / mission cluster.
+
 People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Saginian](../../people/anna-saginian.md) · [Tamar Saginian](../../people/tamar-saginian.md).
 
 **Portrait attribution sweep:** [persia-tamar-saginian-portrait-persian-research](../persia-tamar-saginian-portrait-persian-research.md) · [extract](../corpus/persia-tamar-saginian-portrait-persian-research/extracted.pdf.md) · [memo](../../research/iran-qajar/tamar-saginian-portrait-persian-research.md).
@@ -127,7 +129,8 @@ See **[saginashvili-georgian-archives.md](saginashvili-georgian-archives.md)** �
 | `connectionsbmc-saginian-interview` | Cormick / Saginian interview — Anna, Tamar, Daoud Khan |
 | `yaghoubian-2014-ethnicity-identity-nationalism-iran` | Yaghoubian (2014) — Ch. 4 Sevak Saginian: David Khan b. 1790 d. 1867, Goorgen Khan, Solayman Khan, Zohrab, burial at Surb Astvatsatsin. Source card: [yaghoubian-2014-ethnicity-identity-nationalism-iran.md](../yaghoubian-2014-ethnicity-identity-nationalism-iran.md) |
 | `shermazanean-1890-nivter` | Rostov 1890, EAP180/1/3/225; pp. 377–380 read: վրացի Դաւիթ Սագինեանց and younger brother Զաալ; no patronymic |
-| `maeda-2019-enikolopians-saginian-flight` | 1811 flight; `reference.md` + snippet transcriptions |
+| `maeda-2019-enikolopians-saginian-flight` | 1811 flight; chapter PDF + `reference.md` + snippet transcriptions |
+| `missionary-herald-1849-vol45-nestorian-patriarch-hostility` | David Khan letter; printed pp. 26–31 (Jan 1849 issue) |
 | `nypl-burgess-appendix-anna-interview` | Anna 1880 testimony; `reference.md` + `transcription.md` |
 | `dumin-1998-georgian-princes-saginov` | Dumin & Chikovani 1998 — Saginov princes excerpt (IA); table 112 David / Zaal |
 | `wright-burials-british-in-persia` | Anna Burgess d. 8 Jan 1892, Tehran |

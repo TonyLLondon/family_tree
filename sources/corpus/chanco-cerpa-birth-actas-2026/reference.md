@@ -67,7 +67,20 @@ Indexed civil births name **Francisco Cerpa** as father (not child). Same mother
 
 **Waypoint (1888–1892 register bundle):** `ML28-GPD:125170701,125827302,125984601` · collection **1630787** · group label *Nacimientos, Matrimonios, Defunciones 1888-1892* (DGS **4702843** family). **1895–1899** nacimientos: `MLK2-GP6:125170701,125827302,125206601`.
 
-**Browse caveat (Dec 2026):** **`ML28-GPD`** mixes **non-Chanco** circunscripciones (e.g. El Ancoa defunciones **1887**, Alicio Ortega nacimientos **1890**, Calamocha on stray DGS deep-zoom frames). For **Chanco** actas use **`MLK2-GP6`** and confirm the header reads **Circunscripción de Chanco**. Scout: [mlk2-gp6-pos-360.jpg](images/mlk2-gp6-pos-360.jpg) (**1888** nacimientos), [mlk2-gp6-pos-370.jpg](images/mlk2-gp6-pos-370.jpg) (**1888**), [mlk2-gp6-pos-375.jpg](images/mlk2-gp6-pos-375.jpg) (**1898**), Isabel acta at **`--pos 381`**. No **Cerpa, Francisco** child on spreads **360**, **370**, **367**, **375** — continue **1890–1892** band on same waypoint.
+**Browse caveat (Dec 2026):** **`ML28-GPD`** mixes **non-Chanco** circunscripciones (e.g. El Ancoa defunciones **1887**, Alicio Ortega nacimientos **1890**, Calamocha on stray DGS deep-zoom frames). For **Chanco** actas use **`MLK2-GP6`** and confirm the header reads **Circunscripción de Chanco**.
+
+**MLK2-GP6 scouts (Dec 2026, Chanco nac. ~1888):**
+
+| `--pos` | Image |
+|--------:|-------|
+| 360 | [mlk2-gp6-pos-360.jpg](images/mlk2-gp6-pos-360.jpg) |
+| 362–366 | [362](images/mlk2-gp6-pos-362.jpg) · [363](images/mlk2-gp6-pos-363.jpg) · [364](images/mlk2-gp6-pos-364.jpg) · [365](images/mlk2-gp6-pos-365.jpg) · [366](images/mlk2-gp6-pos-366.jpg) |
+| 368–371 | [368](images/mlk2-gp6-pos-368.jpg) · [369](images/mlk2-gp6-pos-369.jpg) · [371](images/mlk2-gp6-pos-371.jpg) |
+| 373, 377, 380, 383 | [373](images/mlk2-gp6-pos-373.jpg) · [377](images/mlk2-gp6-pos-377.jpg) · [380](images/mlk2-gp6-pos-380.jpg) · [383](images/mlk2-gp6-pos-383.jpg) |
+
+Also [345](images/mlk2-gp6-pos-345.jpg) · [330](images/mlk2-gp6-pos-330.jpg) · [360](images/mlk2-gp6-pos-360.jpg)–[375](images/mlk2-gp6-pos-375.jpg) earlier band. Isabel acta fetch **`--pos 381`**. No **Cerpa, Francisco** child on these spreads.
+
+**I349 / libro 3:** Combined index p. **192** ends **G** **1891** with **“Al libro N° 3”** ([scan](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0192.jpg)) — early **González Torres, Ana Delia** (and other omitted **G** lines) likely on **register libro 3**, not the inverted-index film. Next browse: **4702843** / **4699344** nacimientos volumes for **libro 3** header and **1890–1892** inscrip. band.
 
 **I348:** No indexed **Chanco** civil birth for **Francisco Cerpa** as the child in **1885–1892** search passes (Nov 2026). Groom still depends on **1909 acta** or unindexed **libro 2** register browse.
 

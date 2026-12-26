@@ -4,7 +4,7 @@ Hand-maintained list of **outstanding** sources (`open`, `partial`, `blocked` on
 
 Narrative playbooks stay in [`../wishlist/`](../wishlist/). Add a row when you commit to tracking a named source; link with `legacy_ref`.
 
-**Policy:** [policies/acquisition-queue.md](../../policies/acquisition-queue.md)
+**Policy:** [policies/acquisition-queue.md](../../policies/acquisition-queue.md) · **P1 snapshot:** [research/acquisition-frontier.md](../../research/acquisition-frontier.md) (hand-updated)
 
 ## Row fields
 

@@ -15,6 +15,7 @@
 | Linares catalog **96018** (`films 96018`) | Digitized **matrimonios** end **1903** — [coverage](../corpus/linares-fs-register-coverage-2026/reference.md) |
 | Linares parish **17546** / Parral parish **34263** | Parish **matrimonios** browse ends **1903** / **1904** — [Linares](../corpus/linares-parish-fs-coverage-2026/reference.md) · [Parral](../corpus/parral-parish-fs-coverage-2026/reference.md) |
 | Soraida indexed baptism | **6ZH2-ZBRV** (Linares parish) — [corpus](../corpus/soraida-escobar-baptism-1886-linares/reference.md) |
+| Yerbas Buenas DGS **4702605** matrimonio **P** frames **358–359** | **1910–1912** indexed; **no** Francisco × Escobar — [359 spread](../corpus/yerbas-buenas-fs-coverage-2026/images/matrimonio-p-1910/frame-00359.jpg) · [corpus](../corpus/yerbas-buenas-fs-coverage-2026/reference.md) |
 
 ## SRCEI / Registro Civil — if ordering (P1)
 
@@ -46,11 +47,11 @@ No index inscription number yet. Request **archivo histórico** or office search
 
 ## Still to pursue
 
-1. **Yerbas Buenas** inverted index DGS **4702605** — matrimonio years through **1910+** on **Z** tab [frame 385](../corpus/yerbas-buenas-fs-coverage-2026/images/frame-00385.jpg); sweep **P** tab ([yerbas-buenas-fs-coverage-2026](../corpus/yerbas-buenas-fs-coverage-2026/reference.md)).
-2. **Home FS** — pre-**1902** Parral/Linares **civil** browse when index gives año + inscrip.
-2. **SRCEI** — matrimonio **~1910–1912** (plantilla above) if a Chile contact appears.
-3. Variant index if FS adds pre-**1918** Parral matrimonio sheets: **Pérez Avejares**, **Escobar Muñoz**, **Zoraida**.
-4. **Francisco 1879 vs 1882** — indexed parish **6DZ1-RX9Z** only until acta image is obtainable: [parral-parish-fs-coverage-2026](../corpus/parral-parish-fs-coverage-2026/reference.md).
+1. **Escobar** tab on Yerbas **4702605** (if bride indexed under **Escobar** rather than groom **Pérez**) and any **Parral** index reel that gains pre-**1918** matrimonio **P** sheets.
+2. **Home FS** — pre-**1902** Parral/Linares **civil** browse when index gives año + inscrip.; other Maule communes with **1910+** index coverage.
+3. **SRCEI** — matrimonio **~1910–1912** (plantilla above) if a Chile contact appears — primary path while FS lacks Parral **1910+** matrimonio actas.
+4. Variant spellings on future index passes: **Pérez Avejares**, **Escobar Muñoz**, **Zoraida**.
+5. **Francisco 1879 vs 1882** — indexed parish **6DZ1-RX9Z** only until acta image is obtainable: [parral-parish-fs-coverage-2026](../corpus/parral-parish-fs-coverage-2026/reference.md).
 
 ## Related
 

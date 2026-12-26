@@ -1,5 +1,5 @@
 # Wishlist — Chanco civil actas (SRCEI / Registro Civil)
-**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md`.
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — open target **`chanco-francisco-cerpa-marriage-acta-1909`** (SRCEI orders row removed Dec 2026).
 
 **Status: not pursued.** Household cannot practically order **copias de inscripción** from Chile (Registro Civil / Archivo Histórico RC) from the UK. Keep this file as **what would settle open tree questions** if a relative in Chile, a paid agent, or a future trip made it possible.
 

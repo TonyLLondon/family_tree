@@ -1,5 +1,5 @@
 # Wishlist — Helia Cerpa Pérez & Chilean exile sources
-**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md`.
+**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md`. **Removed from queue (Dec 2026):** *Camarines de Mujeres* (2019) — IA full-text grep, no Cerpa hit ([§6](#6-camarines-de-mujeres--vidaurrazaga--pequeño-2019) below).
 
 Outstanding sources for [Helia Cerpa-Pérez](../../people/helia-cerpa-perez.md) (`I19`). Current evidence establishes three documentary milestones: detention at the Estadio Nacional (1973), formal ban from re-entering Chile (1985), and decades of Camden housing advocacy (2010–2023). The gaps are in between.
 
