@@ -86,7 +86,7 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 **Held:** footnote **(125)** + Sarparast passage — [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/reference.md) · IA item https://archive.org/details/proche-orient-chretien_1972_22 (**Borrow not available**).
 
-**Full volume:** no open PDF — [research/proche-orient-remote-access-2026.md](../../research/proche-orient-remote-access-2026.md). BL **6850.605500** lacks 1972 on shelf ([BL memo](../../research/bl-proche-orient-catalog-2026.md)). Best catalogue hit for **1972:** NYPL microfilm **\*ZAN-1540** (t. 1–35, 1951–1985).
+**Full volume:** no open PDF — [research/proche-orient-remote-access-2026.md](../../research/proche-orient-remote-access-2026.md). BL **6850.605500** lacks 1972 on shelf ([BL memo](../../research/bl-proche-orient-catalog-2026.md)). **NYPL** microfilm **\*ZAN-1540:** [nypl-proche-orient-microfilm.md](nypl-proche-orient-microfilm.md). **Dialnet** metadata when live fails → **Wayback** (see remote-access memo), not a substitute for the PDF.
 
 **Queue:** `proche-orient-chretien-1972-vol22-full` → `partial`; `legacy_ref` → `british-library.md`.
 

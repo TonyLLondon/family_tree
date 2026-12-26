@@ -7,6 +7,7 @@
 | Playbook | Use when |
 |----------|----------|
 | [british-library.md](british-library.md) | St Pancras reading room — IOR, Persian imprints, legal deposit, *Tarikh-e Jolfa* on shelf |
+| [nypl-proche-orient-microfilm.md](nypl-proche-orient-microfilm.md) | NYPL \*ZAN-1540 — *Proche-Orient* t. 22 (1972) microfilm |
 | [familysearch-centre.md](familysearch-centre.md) | FS films / ARKs blocked at home (**403** centre-only) |
 
 Sources **not yet** in corpus (or only partly used): URLs to open, books to buy, archives to contact. **Held inventory:** [../master-source-list.md](../master-source-list.md).
