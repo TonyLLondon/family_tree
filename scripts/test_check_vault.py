@@ -23,6 +23,7 @@ class CheckVault(unittest.TestCase):
             "people": {"I7": person("Child", "1902", "people/child.md", "F1"),
                        "P": person("Parent", "1900", "people/parent.md", spouse=["F1"])},
             "unions": {"F1": {"partnerIds": ["P"], "childIds": ["I7"]}}}))
+        self.write("web/lib/birthPlaceChartColors.ts", "test: (n) => /\\bchile\\b/.test(n),")
         self.write("people/child.md", "---\ntreeId: I7\n---\n[r](../sources/corpus/a/reference.md) [x](gone.md)\n")
         self.write("sources/corpus/a/extracted.pdf.md", "![](_page_1_Picture_2.jpeg)\n")
         self.write("people/parent.md", "---\ntreeId: P\n---\nNo evidence.\n")
@@ -41,7 +42,16 @@ class CheckVault(unittest.TestCase):
     def test_finds_each_planted_problem(self):
         found = {code for code, _, _ in check(self.root)[0]}
         self.assertEqual(found, {"tree-date", "page-unsourced", "broken-link", "file-missing",
-                                 "pdf-not-kept", "no-translation", "one-way", "lost-picture"})
+                                 "pdf-not-kept", "no-translation", "one-way", "lost-picture",
+                                 "birthplace-missing"})
+
+    def test_birthplace_the_chart_cannot_colour(self):
+        tree = json.loads((self.root / "family-tree.json").read_text())
+        tree["people"]["I7"]["birthPlace"] = "Parral, Chile"
+        tree["people"]["P"]["birthPlace"] = "Atlantis"
+        self.write("family-tree.json", json.dumps(tree))
+        found = [(code, detail) for code, _, detail in check(self.root)[0] if code.startswith("birthplace")]
+        self.assertEqual(found, [("birthplace-unmapped", "Parent: Atlantis")])
 
 
 if __name__ == "__main__":

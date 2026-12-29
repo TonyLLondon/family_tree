@@ -1568,7 +1568,9 @@
       "spouseUnionIds": [
         "F104"
       ],
-      "sex": "M"
+      "sex": "M",
+      "birthPlace": "Marylebone, London, England",
+      "birthDate": "ABT 1791"
     },
     "I205": {
       "id": "I205",
@@ -1637,7 +1639,8 @@
       "spouseUnionIds": [
         "F105"
       ],
-      "sex": "M"
+      "sex": "M",
+      "birthPlace": "St Albans, Hertfordshire, England"
     },
     "I211": {
       "id": "I211",
@@ -1769,7 +1772,8 @@
       "deathDate": "1823",
       "deathPlace": "Luton, Bedfordshire, England, United Kingdom",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "birthPlace": "Luton, Bedfordshire, England"
     },
     "I222": {
       "id": "I222",

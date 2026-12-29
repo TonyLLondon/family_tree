@@ -29,7 +29,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
-| 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
+| 7 | 5×great | 128 | 61 | 48% | 45 | 57 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
 | 9 | 7×great | 512 | 49 | 10% | 24 | 47 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
@@ -249,9 +249,9 @@ From here only known ancestors are listed. Empty slots omitted.
 | 187 | Margaret | **MURPHY** | ?–? | ? | I761 | [page](people/margaret-murphy-i761.md) |
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |
 | 199 | Sarah Ann | **HOLLES** | ~1809– | Bethnal Green, London, England | I599 | [page](people/sarah-ann-holles-i599.md) |
-| 200 | William | **FENSOM** | ?–? | ? | I210 | — |
+| 200 | William | **FENSOM** | ?–? | St Albans, Hertfordshire, England | I210 | — |
 | 201 | Ann 🔗⚠ | **BROWN** | ~1802– | Luton, Bedfordshire, England, United Kingdom | I211 | — |
-| 202 | William | **GRINDLEY** | ?–? | ? | I204 | — |
+| 202 | William | **GRINDLEY** | ~1791– | Marylebone, London, England | I204 | — |
 | 203 | Elizabeth | **TALBOT** | ~1805– | Marylebone, Middlesex, England, United Kingdom | I208 | — |
 | 204 | William | **POPE** | ~1801– | Kent, England | I591 | [page](people/william-pope-i591.md) |
 | 205 | Sarah | **POPE** | ~1806– | Kent, England | I592 | [page](people/sarah-pope-i592.md) |
@@ -313,7 +313,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 362 | John | **ANKETTLE** | ?–? | County Limerick, Ireland | I361 | [page](people/john-ankettle.md) |
 | 396 | John | **GLASSCOCK** | 1773– | Whitechapel, London, England | I600 | [page](people/john-glasscock-i600.md) |
 | 397 | Sarah | **GLASSCOCK** | ?–? | ? | I601 | [page](people/sarah-glasscock-i601.md) |
-| 402 | Lenard 🔗⚠ | **BROWN** | ?–1823 | Luton, Bedfordshire, England, United Kingdom | I221 | — |
+| 402 | Lenard 🔗⚠ | **BROWN** | ?–1823 | Luton, Bedfordshire, England | I221 | — |
 | 403 | Elizabeth | **—** | ?–? | ? | I222 | — |
 | 416 | James | **COOLBEAR** | 1770– | Purleigh, Essex, England, United Kingdom | I188 | [page](people/james-coolbear-i188.md) |
 | 417 | Hannah | **HARRINGTON** | 1774–1836 | Purleigh, Essex, England, United Kingdom | I189 | [page](people/hannah-harrington-i189.md) |
@@ -397,8 +397,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1338 | Hinrich | **BISCHANZ** | ?–? | ? | I310 | [page](people/hinrich-bischanz.md) |
 | 1380 | Joseph 🔗⚠ | **AYREY** | 1675– | ? | I190 | [page](people/joseph-ayrey.md) |
 | 1381 | Ann | **BRAITHWAITE** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
-| 1382 | Joseph | **GRAVE** | 1671–1722 | ? | I90 | [page](people/joseph-grave.md) |
-| 1383 | Sarah | **BECKE** | 1679–1709 | ? | I91 | [page](people/sarah-becke.md) |
+| 1382 | Joseph | **GRAVE** | 1671–1722 | Westmorland, England | I90 | [page](people/joseph-grave.md) |
+| 1383 | Sarah | **BECKE** | 1679–1709 | Grayrigg, Westmorland, England | I91 | [page](people/sarah-becke.md) |
 | 1440 | Stephen | **ROCHE** | ~1660–1688 | Castletown-Roche, County Cork, Ireland | I367 | [page](people/stephen-omoore-roche.md) |
 | 1441 | Anastasia | **BURKE** | 1665– | Limerick, County Limerick, Ireland | I368 | [page](people/anastasia-lysagt-burke.md) |
 | 1442 | Philip 🔗⚠ | **STACKPOLE** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |

@@ -26,6 +26,8 @@ CHECKS = {
     "tree-link": ("error", "Tree: person and union references disagree"),
     "tree-date": ("error", "Tree: impossible ages or dates"),
     "page-missing": ("gap", "Direct ancestor with no person page"),
+    "birthplace-missing": ("gap", "Direct ancestor with no birthplace in the tree"),
+    "birthplace-unmapped": ("gap", "Birthplace the fan chart cannot colour"),
     "page-header": ("error", "Person page: header missing, unreadable or unknown tree ID"),
     "page-unsourced": ("gap", "Direct ancestor page with no corpus, source or media link"),
     "broken-link": ("error", "Markdown link to a file that does not exist"),
@@ -60,6 +62,14 @@ def direct_line(people, unions) -> set[str]:
     return seen
 
 
+def chart_patterns(root: Path) -> list[re.Pattern]:
+    """The place-name patterns the fan chart colours by, read from its source."""
+    source = root / "web" / "lib" / "birthPlaceChartColors.ts"
+    if not source.is_file():
+        return []
+    return [re.compile(m) for m in re.findall(r"/((?:\\.|[^/\\\n])+)/i?\.test\(n", source.read_text())]
+
+
 def load_yaml(path: Path):
     try:
         data = yaml.safe_load(path.read_text())
@@ -87,6 +97,7 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
     people, unions = tree["people"], tree["unions"]
     direct = direct_line(people, unions)
     direct_pages = {people[i]["personPage"] for i in direct if people[i].get("personPage")}
+    patterns = chart_patterns(root)
 
     # Living people need no record: born 1930 or later with no death date.
     living = {p.get("personPage") for p in people.values()
@@ -120,6 +131,11 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
                 add("tree-date", subject, f"{name} born {born}, after {parent['displayName']} died {pdied}")
         if pid in direct and not (person.get("personPage") and (root / person["personPage"]).is_file()):
             add("page-missing", pid, name)
+        place = (person.get("birthPlace") or "").strip()
+        if pid in direct and not place:
+            add("birthplace-missing", subject, name)
+        elif pid in direct and patterns and not any(r.search(place.lower()) for r in patterns):
+            add("birthplace-unmapped", subject, f"{name}: {place}")
 
     cited: dict[str, set[str]] = collections.defaultdict(set)
     for page in sorted((root / "people").glob("*.md")):
@@ -218,7 +234,7 @@ def main() -> int:
 
     issues, direct_pages = check(args.root)
     if args.direct:
-        issues = [i for i in issues if i[1] in direct_pages or i[0] == "page-missing"]
+        issues = [i for i in issues if i[1] in direct_pages or i[0] in ("page-missing", "birthplace-missing", "birthplace-unmapped")]
     if args.list:
         for code, subject, detail in issues:
             if code == args.list:
