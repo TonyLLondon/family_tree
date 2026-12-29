@@ -13,7 +13,7 @@ Agents may delegate tasks to Haiku threads without being asked each time. This i
 
 ## No worktrees
 
-This project does not use git worktrees. Every thread works in the main checkout. Do not set a worktree `workspaceStrategy` or `isolation: "worktree"`. Since threads share the checkout, give each writing thread its own files.
+This project does not use git worktrees. Every thread works in the main checkout. Do not set a worktree `workspaceStrategy` or `isolation: "worktree"`.
 
 ## Model
 
@@ -50,9 +50,14 @@ Set `notifyOnCompletion: true` on `t3_thread_launch`, then end the turn. The app
 
 The option exists only at launch, so use `t3_thread_launch` rather than `create_threads` when the results are needed. For a later run started with `t3_thread_send`, use `t3_thread_wait`. Subagents started with `delegate_task` report back on their own.
 
-## Safety
+## Writing in the shared checkout
 
-A new thread shares this checkout and inherits your permissions. Say "read-only" unless the thread is meant to write. Never have two threads editing the same files. Commit and push rules still apply.
+A new thread shares this checkout and inherits your permissions. Threads may write, including several at once: the vault is mostly prose and data, not code, so there is no need to make a thread read-only.
+
+- Make targeted edits to the file as it is now. In shared files such as `family-tree.json` and `sources/acquisition/queue.yaml`, never write back a copy read earlier.
+- Commit only the files you changed, by name. `git add -A` picks up other threads' work in progress.
+- Keep downloads and scratch files out of the repository.
+- Commit and push rules still apply.
 
 ## Control
 
