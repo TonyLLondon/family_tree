@@ -26,6 +26,7 @@ children:
 
 ## Evidence
 
+- [Marriage index, 26 January 1585](../sources/corpus/1585-marriage-mackereth-shaw-kendal/reference.md)
 - **Tree id:** **I96** — unions **F47**, **F48**; FamilySearch **9KC7-V3X**; Westmorland marriage source **@S41@** on **F47**.
 
 ## Open questions

@@ -10,11 +10,23 @@ Research is automated, using routes the source permits.
 ## Every source
 
 - Stop at the first refusal (HTTP 429, a block page, or a terms notice). Read the whole message before any further request.
+- An item that can only be viewed on site is not a refusal: see [Items held on site](#items-held-on-site).
 - Do not get round a refusal by changing tool, browser, session, account or request pacing.
 - Space requests across separate runs as well as within one. A pause inside one script run does not cover a loop that restarts the script.
 - No wildcard sweeps and no "all pages" on large result sets. Narrow the query first.
 - Prefer official APIs and bulk downloads.
 - Then follow [no-manual-handoff.md](no-manual-handoff.md).
+
+## Items held on site
+
+Some items can only be viewed in a particular place, such as a FamilySearch Centre or affiliate library, or an archive reading room. When a source says this about one item:
+
+- Do not request it again, and do not try another route to the same image.
+- Add it to [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) with the record ID, image reference and where it can be viewed.
+- Note it under **Open gaps** in the source bundle.
+- Carry on with the rest of the work.
+
+This covers a restriction on a named item only. A 403 that comes with no such restriction, or that also hits searches and other records, is a refusal.
 
 ## FamilySearch
 
@@ -28,7 +40,8 @@ Later that day the user confirmed that the vault may use FamilySearch, provided 
 - At most **20 searches or record reads** in a session and **60** in a day. Images count towards both.
 - Look up named people with a place or date. No wildcards, no name loops, no paging through large result sets, no whole films.
 - Try an open source that holds the same record first (for Vaud parish registers, DAVEL).
-- On any 429, block page or terms notice, stop all FamilySearch access, tell the user, and wait for their answer.
+- On any 429, block page, terms notice or unexplained 403, stop all FamilySearch access, tell the user, and wait for their answer.
+- A Centre-only or affiliate-only image goes to the acquisition list and work carries on ([Items held on site](#items-held-on-site)).
 
 The harvest steps in [familysearch-session-harvest.md](familysearch-session-harvest.md) apply within these limits.
 

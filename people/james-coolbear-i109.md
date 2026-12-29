@@ -22,3 +22,8 @@ A second JSON row (**I188**) duplicates an earlier-generation James with overlap
 - Wife: [Elizabeth Rand](elizabeth-rand-i110.md).
 - Son: [George Coolbear](george-coolbear-i107.md).
 - Parents (working tree): [James Coolbear](james-coolbear-i188.md) and [Hannah Harrington](hannah-harrington-i189.md).
+
+## Evidence
+
+- [Baptism index, 28 September 1798](../sources/corpus/1798-baptism-james-coolbear-essex/reference.md)
+- [Marriage index, 16 May 1822](../sources/corpus/1822-marriage-coolbear-rand-essex/reference.md)

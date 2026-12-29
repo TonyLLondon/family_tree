@@ -59,10 +59,9 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 # ── Rate limiting ────────────────────────────────────────────────────────────
-MIN_REQUEST_INTERVAL = 1.5
-MIN_IMAGE_REQUEST_INTERVAL = 2.0
-_last_request_time: float = 0.0
-_last_image_request_time: float = 0.0
+# policies/automated-source-access.md: 15 s between requests, across separate runs.
+MIN_REQUEST_INTERVAL = 15.0
+LAST_REQUEST_FILE = os.path.expanduser("~/.cache/family_tree/fs_last_request")
 
 # ── Endpoints ────────────────────────────────────────────────────────────────
 CATALOG_SEARCH_URL = "https://www.familysearch.org/service/search/catalog/v3/search"
@@ -96,13 +95,19 @@ _FS_HEADERS_BASE = {
 # ── API transport ────────────────────────────────────────────────────────────
 
 def _rate_limit() -> None:
-    global _last_request_time
-    elapsed = time.monotonic() - _last_request_time
-    if _last_request_time and elapsed < MIN_REQUEST_INTERVAL:
-        wait = MIN_REQUEST_INTERVAL - elapsed
+    """Wait until MIN_REQUEST_INTERVAL has passed since any run's last request."""
+    try:
+        with open(LAST_REQUEST_FILE) as f:
+            last = float(f.read())
+    except (OSError, ValueError):
+        last = 0.0
+    wait = min(MIN_REQUEST_INTERVAL - (time.time() - last), MIN_REQUEST_INTERVAL)
+    if wait > 0:
         print(f"  (rate-limit: waiting {wait:.1f}s)", file=sys.stderr)
         time.sleep(wait)
-    _last_request_time = time.monotonic()
+    os.makedirs(os.path.dirname(LAST_REQUEST_FILE), exist_ok=True)
+    with open(LAST_REQUEST_FILE, "w") as f:
+        f.write(str(time.time()))
 
 
 def _token() -> str:
@@ -861,8 +866,8 @@ def _check_image_access(image_ark: str) -> bool:
             rights = (data.get("sourceDescriptions") or [{}])[0].get("rights", [])
             if rights and "restricted=true" in rights[0] and "authorized=false" in rights[0]:
                 print(
-                    "WARNING: Image restricted to FamilySearch Centers / affiliate libraries.\n"
-                    "  Download may fail or return a placeholder.",
+                    "Image restricted to FamilySearch Centers / affiliate libraries.\n"
+                    "  Not downloaded. Add it to sources/acquisition/queue.yaml and carry on.",
                     file=sys.stderr,
                 )
                 return False
@@ -871,20 +876,11 @@ def _check_image_access(image_ark: str) -> bool:
         return True
 
 
-def _image_rate_limit() -> None:
-    global _last_image_request_time
-    elapsed = time.monotonic() - _last_image_request_time
-    if _last_image_request_time and elapsed < MIN_IMAGE_REQUEST_INTERVAL:
-        wait = MIN_IMAGE_REQUEST_INTERVAL - elapsed
-        print(f"  (image rate-limit: waiting {wait:.1f}s)", file=sys.stderr)
-        time.sleep(wait)
-    _last_image_request_time = time.monotonic()
-
-
 def _download_fs_image(image_ark: str, output_path: str, width: int = 2000) -> str:
-    _check_image_access(image_ark)
+    if not _check_image_access(image_ark):
+        sys.exit(3)
 
-    _image_rate_limit()
+    _rate_limit()
     url = f"{DEEPZOOM_URL}/{image_ark}/scale?width={width}"
     req = Request(
         url,

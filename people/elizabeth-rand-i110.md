@@ -16,3 +16,7 @@ children:
 **Elizabeth Rand** is recorded in the working tree as wife of **[James Coolbear](james-coolbear-i109.md)** and mother of **[George Coolbear](george-coolbear-i107.md)**.
 
 Vitals and places are thin in the structured tree; expand from parish registers when linked to a specific baptism or marriage.
+
+## Evidence
+
+- [Marriage index, 16 May 1822](../sources/corpus/1822-marriage-coolbear-rand-essex/reference.md)

@@ -20,6 +20,7 @@ children:
 
 ## Evidence
 
+- [Marriage index, 26 January 1585](../sources/corpus/1585-marriage-mackereth-shaw-kendal/reference.md)
 - **Tree id:** **I97** — union **F47**.
 
 ## Open questions

@@ -57,6 +57,7 @@ Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork C
 
 ## Evidence
 
+- [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): parents Michael Shea and Norry Buckley.
 - [Cornelius O'Shea.jpg](../media/docs/Cornelius%20O%27Shea.jpg) — portrait photograph (later life).
 - [Monkstown National School, c. 1900](../media/docs/Monkstown%20National%20School%20c1900%20including%20May%20O%27Shea.jpg) — school group outside the parish church; handwritten caption identifies daughter May as "third from left at back." This is the school Cornelius taught at as National Teacher.
 - [Mary's birth certificate](../media/docs/Ireland%20birth%20certificate%20Mary%20O%27Shea%201893-02-19%20Monkstown%20parents%20Cornelius%20O%27Shea%20Catherine%20Enright%20copy%201967.jpg) — civil registration naming **Cornelius O'Shea, National Teacher, Castle Terrace, Monkstown** and **Catherine O'Shea, formerly Enright**; informant Catherine Enright (grandmother); copy certified 12 April 1967.

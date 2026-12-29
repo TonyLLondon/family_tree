@@ -21,3 +21,7 @@ children:
 
 - Wife: [Norry Buckley](norry-buckley-i575.md).
 - Son: [Cornelius O'Shea](cornelius-oshea.md).
+
+## Evidence
+
+- [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.

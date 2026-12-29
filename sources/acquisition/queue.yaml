@@ -731,3 +731,34 @@ items:
     access:
       repository: familysearch
       site: FamilySearch Centre
+
+  # —— England ——
+  - id: coolbear-james-baptism-1798-fsc
+    title: James Coolbear — baptism register image, Essex, 28 September 1798
+    status: open
+    priority: P2
+    corpus_slug: 1798-baptism-james-coolbear-essex
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record W43G-NTPZ, image 3:1:S3HY-DKYJ-FW; FamilySearch Centre or affiliate library only
+
+  - id: coolbear-rand-marriage-1822-fsc
+    title: Coolbear × Rand — marriage register image, Essex, 16 May 1822
+    status: open
+    priority: P2
+    corpus_slug: 1822-marriage-coolbear-rand-essex
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record XK8H-T9Z, image 3:1:S3HY-DTPQ-5WW; FamilySearch Centre or affiliate library only
+
+  - id: mackereth-shaw-marriage-1585-fsc
+    title: Mackereth × Shaw — marriage register image, Kendal, 26 January 1585
+    status: open
+    priority: P2
+    corpus_slug: 1585-marriage-mackereth-shaw-kendal
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record 4VCL-P2W2, image 3:1:3QS7-9964-6F42; FamilySearch Centre or affiliate library only

@@ -5,6 +5,8 @@ status: approved
 
 # FamilySearch session harvest
 
+Limits and refusals are set by [automated-source-access](automated-source-access.md). Where this page differs, that policy applies.
+
 > **Paced use only.** Follow the FamilySearch limits in [automated-source-access.md](automated-source-access.md) before any step below.
 
 Refresh the CLI bearer token used by `scripts/fs_search.py` without pasting secrets into chat or committing passwords.
@@ -136,8 +138,8 @@ scripts/fs_session_env.sh --login --check      # logout + .env login + export + 
 |---------|--------|---------|-----------|
 | **`check` → 401** | API auth | No valid Bearer (placeholder token or expired `FS_SESSION_BEARER`) | `fs_session_env.sh --check` or harvest login |
 | **`records` / `detail` OK, `fetch`/`image` → 403** | Image CDN | Session may be fine; DeepZoom download path blocked, rate-limited, or **FSC-only** | **Stop** bulk `fetch` loops. ≤10 images, refresh env, then **fleet relay** or corpus index only |
-| **403 + “FamilySearch Center” warning** | Policy / film | **Expected** at home for some parish films | Transcribe indexed `detail`; ARK in `reference.md`; image via centre or `fleet_evaluate` + `credentials: 'include'` |
-| **`/search/film/…` shows frame count, no scan; `ark:/61903/3:1:…` → “Image Restricted”** | Custodian / FSC | Film **shell** at home ≠ readable pixels; DeepZoom may not load in automated tab | Do **not** count as “home sweep done”. Capture at **FSC/affiliate** ([`sources/wishlist/familysearch-centre.md`](../sources/wishlist/familysearch-centre.md)); log sample ARK from film HTML |
+| **403 + “FamilySearch Center” warning** | Policy / film | **Expected** at home for some parish films | No retry and no relay. Add it to [`queue.yaml`](../sources/acquisition/queue.yaml), cite the indexed `detail`, and carry on ([Items held on site](automated-source-access.md#items-held-on-site)) |
+| **`/search/film/…` shows frame count, no scan; `ark:/61903/3:1:…` → “Image Restricted”** | Custodian / FSC | Film **shell** at home ≠ readable pixels | Do **not** count as “home sweep done”. Add it to [`queue.yaml`](../sources/acquisition/queue.yaml), cite the indexed `detail`, and carry on ([Items held on site](automated-source-access.md#items-held-on-site)) |
 | **`token-fleet` → connection refused :9477** | Tooling | Embedded fleet; not an auth failure | Use **`fs_session_env`**, not HTTP harvest |
 | **`harvest.py` → not authenticated after login** | Login automation | React form, 2FA, or `.env` credentials | Headed **`familysearch`** profile: `…/en/auth/logout`, sign in on `auth/familysearch/login`, then **`fs_session_env --check`** |
 | **Portal shows name, cookie exists, tab `fetch` with credentials only → 401** | Verification bug / stale token | Cookie-only platform fetch is **not** a valid check | Use **`Authorization: Bearer <fssessionid>`** (see `projects/platform_sessions/runner/familysearch_session_fleet.py`) or `fs_session_env.sh --check` |
@@ -149,7 +151,7 @@ scripts/fs_session_env.sh --login --check      # logout + .env login + export + 
 | **`fs_search.py records` → 0 hits** (when CLI works) | Coverage | Same as UI **(0)** with same params | Local film index, civil wishlist — don’t retry `fetch` |
 | **Many `fetch` 403 after earlier OK** | Abuse / expiry | CDN cut mid-batch | New `fs_session_env`; smaller batches with pauses; use November **probe JPEGs** offline |
 | **`unknown_lease` / `released_by_owner` on stderr** | Fleet lease | A **stale `/tmp/fs-lease.txt`** or a second script **`fleet_release`**’d while something else still sent `X-Lease-Token` | Ignore for **`records`/`browse`** if `check` and results succeed; one `eval "$(scripts/fs_session_env.sh)"` per shell; use **`--keep-lease`** only for chained `token-fleet` / relay work |
-| **`records` → HTTP 429** | Rate / license | Too many search API calls in a short window | Stop search loops; wait ≥1–2 min; prefer **browse** + manual read; batch ≤10 `fetch` per [Chile discipline](#chile--dgs-harvest-discipline) |
+| **`records` → HTTP 429** | Rate / terms | Refusal | Stop all FamilySearch access, tell the user and wait ([automated-source-access](automated-source-access.md#familysearch)) |
 
 ### Chile / DGS harvest discipline
 
@@ -170,7 +172,7 @@ scripts/fs_session_env.sh --login --check      # logout + .env login + export + 
 | Class | CLI behaviour |
 |-------|----------------|
 | **Open indexed civil** (e.g. many Chile deaths) | `image` / `fetch` with Bearer token at high width (e.g. 3000px); file into `sources/corpus/<slug>/images/` and link from `reference.md`. |
-| **FamilySearch Center / affiliate only** | `fs_search.py` warns and HTTP `image` may **403** even with a valid session. Use browser-fleet relay (`fetch(…, { credentials: 'include' })` in `fleet_evaluate`) or download at an FSC; file binaries like any other evidence. |
+| **FamilySearch Center / affiliate only** | `fs_search.py` warns and `image` returns **403** even with a valid session. Do not fetch it another way. Add it to [`queue.yaml`](../sources/acquisition/queue.yaml), cite the indexed `detail`, and carry on ([Items held on site](automated-source-access.md#items-held-on-site)). |
 
 Indexed text alone is not enough when handwriting matters; prefer a legible image in the corpus. If only the index is available, capture it in `reference.md` and leave the register image as a wishlist item.
 

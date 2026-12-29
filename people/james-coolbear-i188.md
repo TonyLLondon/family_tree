@@ -21,3 +21,7 @@ children:
 
 - Wife: [Hannah Harrington](hannah-harrington-i189.md).
 - Son: [James Coolbear](james-coolbear-i109.md).
+
+## Evidence
+
+- [Baptism index of their son James, 28 September 1798](../sources/corpus/1798-baptism-james-coolbear-essex/reference.md)

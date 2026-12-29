@@ -152,7 +152,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [ARHiNET — Općina Nin (fond HR-DAZD-12), Državni arhiv u Zadru](corpus/arhinet-hr-dazd-12-opcina-nin/) — `arhinet-hr-dazd-12-opcina-nin`
 - [DAZD — Boara × Carobbi marriage (Sv. Šime, 8 Aug 1849)](corpus/boara-carobbi-sv-sime-marriage-1849/) — `boara-carobbi-sv-sime-marriage-1849`
 - [Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave u Dalmaciji (Radovi HAZU Zadar, 2014)](corpus/celic-zadarsko-plemstvo-francuska-uprava/) — `celic-zadarsko-plemstvo-francuska-uprava`
-- [certi-ricordi-zerauschek-addobbati](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
+- [Certi Ricordi — Zerauschek-Addobbati family history scrapbook](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
 - [Dalbello — Gli albori consolari italiani (mentions I.R. postal assistant, Venetian civic families in Dalmatia)](corpus/dalbello-consular-italiani-spalato/) — `dalbello-consular-italiani-spalato`
 - [DAZD HR-DAZD-342 — Obitelj Addobbati family fonds inventory (1732–1930)](corpus/dazd-addobbati-family-fonds/) — `dazd-addobbati-family-fonds`
 - [DAZD HR-DAZD-355 — Obitelj Filippi (analytical inventory)](corpus/dazd-hr-dazd-355-filippi-family/) — `dazd-hr-dazd-355-filippi-family`
@@ -301,7 +301,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [blasius-stump-christening-1631](corpus/blasius-stump-christening-1631/) — `blasius-stump-christening-1631`
 - [caspar-stump-baptism-1662](corpus/caspar-stump-baptism-1662/) — `caspar-stump-baptism-1662`
 - [caspar-stump-marriage-anna-schuemperli](corpus/caspar-stump-marriage-anna-schuemperli/) — `caspar-stump-marriage-anna-schuemperli`
-- [chicago-city-directory-1902-etienne-stump](corpus/chicago-city-directory-1902-etienne-stump/) — `chicago-city-directory-1902-etienne-stump`
+- [Lakeside City Directory of Chicago, 1902 — Stump, Etienne, dentist](corpus/chicago-city-directory-1902-etienne-stump/) — `chicago-city-directory-1902-etienne-stump`
 - [conradt-stumpp-burial-1560](corpus/conradt-stumpp-burial-1560/) — `conradt-stumpp-burial-1560`
 - [cunrat-stump-family-1534](corpus/cunrat-stump-family-1534/) — `cunrat-stump-family-1534`
 - [Cabinet minute, 3 Mehr 1297: 1,300 tomans to Dr Eshtomp (Stump) for a dental school](corpus/davoudabadi-1297-eshtomp-dental-school/) — `davoudabadi-1297-eshtomp-dental-school`
@@ -379,6 +379,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 
 ## Other
 
+- [Marriage index: Robert Mackereth and Margrett Shaw, 26 January 1585](corpus/1585-marriage-mackereth-shaw-kendal/) — `1585-marriage-mackereth-shaw-kendal`
 - [Quaker Birth Register: Ann Brathwaite, Swarthmoor, 1663](corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/) — `1663-quaker-birth-ann-brathwaite-swarthmoor`
 - [Quaker Marriage Register: George Brathwaite & Agnes Benson, Swarthmoor, 1666](corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/) — `1666-quaker-marriage-brathwaite-benson-swarthmoor`
 - [1667-baptism-francois-montagnon](corpus/1667-baptism-francois-montagnon/) — `1667-baptism-francois-montagnon`
@@ -419,6 +420,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Baptism of David Lewis, 7 January 1794, Briton Ferry](corpus/1794-baptism-david-lewis-briton-ferry/) — `1794-baptism-david-lewis-briton-ferry`
 - [Baptism — Thomas Morgan, Llywel, 15 February 1794](corpus/1794-baptism-thomas-morgan-llywel/) — `1794-baptism-thomas-morgan-llywel`
 - [Baptism — William Morgan, Llywel, 15 September 1795](corpus/1795-baptism-william-morgan-llywel/) — `1795-baptism-william-morgan-llywel`
+- [Baptism index: James Coolbear, Essex, 28 September 1798](corpus/1798-baptism-james-coolbear-essex/) — `1798-baptism-james-coolbear-essex`
 - [1803-burial-hans-conrad-haag-hüttwilen](corpus/1803-burial-hans-conrad-haag-hüttwilen/) — `1803-burial-hans-conrad-haag-hüttwilen`
 - [Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805](corpus/1805-baptism-jeanne-benigne-montagnon/) — `1805-baptism-jeanne-benigne-montagnon`
 - [Aubonne marriage, 17 May 1805 — Louis Montagnon and Jeanne Françoise Dumartheray](corpus/1805-marriage-montagnon-dumartheray-aubonne/) — `1805-marriage-montagnon-dumartheray-aubonne`
@@ -432,6 +434,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Christening — John Griffiths, Llywel, 4 February 1816](corpus/1816-christening-john-griffiths-llywel/) — `1816-christening-john-griffiths-llywel`
 - [1817-burial-jean-louis-montagnon](corpus/1817-burial-jean-louis-montagnon/) — `1817-burial-jean-louis-montagnon`
 - [Gimel death register: Jeanne Elisabeth Borel, 15 January 1817](corpus/1817-death-jeanne-elisabeth-borel/) — `1817-death-jeanne-elisabeth-borel`
+- [Marriage index: James Coolbear and Elizabeth Rand, 16 May 1822](corpus/1822-marriage-coolbear-rand-essex/) — `1822-marriage-coolbear-rand-essex`
 - [Marriage of Thomas Morgan and Charlotte Davies, 5 July 1823, Aberystruth](corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/) — `1823-marriage-thomas-morgan-charlotte-davies-aberystruth`
 - [Parish Baptism — Keziah Morgan, 4 Jul 1824, Aberystruth](corpus/1824-baptism-keziah-morgan-aberystruth/) — `1824-baptism-keziah-morgan-aberystruth`
 - [Baptism of Rachel Stephen, Llanarthne, 9 October 1825](corpus/1825-baptism-rachel-stephen-llanarthne/) — `1825-baptism-rachel-stephen-llanarthne`
@@ -464,6 +467,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1851 Census — Thomas Morgan household, Ivy Cottages, Aberystruth](corpus/1851-census-thomas-morgan-household-aberystruth-ho107-2447/) — `1851-census-thomas-morgan-household-aberystruth-ho107-2447`
 - [Richard Webb × Charlotte Willoughby marriage, St Paul's Cray, 7 Jun 1851](corpus/1851-st-pauls-cray-marriage-webb-willoughby/) — `1851-st-pauls-cray-marriage-webb-willoughby`
 - [GRO Death Index — Ellen Cushan, Q4 1855, Merthyr Tydfil](corpus/1855-death-ellen-cushan-merthyr/) — `1855-death-ellen-cushan-merthyr`
+- [Baptism index: Cornelius Shea, Iveleary, County Cork, 19 September 1856](corpus/1856-baptism-cornelius-shea-iveleary/) — `1856-baptism-cornelius-shea-iveleary`
 - [Birth register — Anna Petronilla Erenda Or Marzo, 14 February 1859, Pag](corpus/1859-birth-anna-herenda-pag/) — `1859-birth-anna-herenda-pag`
 - [1861 Census — Alfred Evans household, 1 Clarks Place, Anglers Gardens, Islington](corpus/1861-census-alfred-evans-household-islington/) — `1861-census-alfred-evans-household-islington`
 - [1861 Census of England & Wales — Clive Place, Aberdare (Thomas Griffiths household, schedule 114)](corpus/1861-census-griffiths-household-aberdare/) — `1861-census-griffiths-household-aberdare`
@@ -574,6 +578,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Chanco — Cerpa branch + González Torres Ana Delia birth actas (1889–1898)](corpus/chanco-cerpa-birth-actas-2026/) — `chanco-cerpa-birth-actas-2026`
 - [Chanco catalog 14290 — digitized register coverage (Nov 2026)](corpus/chanco-fs-register-coverage-2026/) — `chanco-fs-register-coverage-2026`
 - [Chanco civil registry index — Cerpa × González / Garrido marriages (1900, 1909)](corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/) — `chanco-index-cerpa-gonzalez-marriages-1900-1909`
+- [Chanco index pass — Francisco Cerpa & Ana Delia González (Nov 2026)](corpus/chanco-index-pass-francisco-ana-2026/) — `chanco-index-pass-francisco-ana-2026`
 - [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/) — `chile-cerpa-line-extension-2026`
 - [Chilean ESCOBAR Family Line Extension: Zoraida Escobar to Pablo Escobar (1746-present)](corpus/chile-escobar-lineage-extension-2026/) — `chile-escobar-lineage-extension-2026`
 - [Francisco Cerpa × Ana Delia González Torres — Chanco marriage index 1909 (entry 59)](corpus/chile-francisco-cerpa-marriage-1909/) — `chile-francisco-cerpa-marriage-1909`
@@ -655,6 +660,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Abdollah Mustowfi — Mahmoudieh, Mohammadieh, and Dr. Stemp (Sharh-e Zendegani-ye Man, vol. 1, p. 51)](corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — `mustowfi-mahmoudieh-dr-stemp-dli-508037`
 - [Nice S. Bartolomeo — Baudoin / Barbé surname cluster (browse pass Nov 2026)](corpus/nice-baudoin-giuseppa-search-2026/) — `nice-baudoin-giuseppa-search-2026`
 - [Nice S. Bartolomeo — Gilli / Baudoin follow-up browse (Nov 2026)](corpus/nice-gilli-baudouin-followup-2026/) — `nice-gilli-baudouin-followup-2026`
+- [Saint-Jacques (Nice) — Baudoin cluster (FamilySearch pass, Nov 2026)](corpus/nice-saint-jacques-baudoin-2026/) — `nice-saint-jacques-baudoin-2026`
 - [Nirivilo civil catalog 14481 — FS coverage (Dec 2026)](corpus/nirivilo-fs-coverage-2026/) — `nirivilo-fs-coverage-2026`
 - [Nobility.pro: Saginashvili princely house](corpus/nobility-pro-saginashvili/) — `nobility-pro-saginashvili`
 - [NPLG biographical dictionary: Alexander Saginov / Saginashvili](corpus/nplg-alexander-saginashvili/) — `nplg-alexander-saginashvili`
@@ -664,6 +670,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [ÖStA — k.k./k.u.k. Generale 1816–1918 (PDF)](corpus/oesta-kuk-generale-1816-1918/) — `oesta-kuk-generale-1816-1918`
 - [pablo-gonzalez-burial-1878](corpus/pablo-gonzalez-burial-1878/) — `pablo-gonzalez-burial-1878`
 - [pablo-thimoteo-escobar-baptism-1746](corpus/pablo-thimoteo-escobar-baptism-1746/) — `pablo-thimoteo-escobar-baptism-1746`
+- [Parral — FamilySearch register coverage (catalog 96022)](corpus/parral-fs-register-coverage-2026/) — `parral-fs-register-coverage-2026`
 - [Parral — índice invertido de nacimientos 1910–1925 (FamilySearch)](corpus/parral-index-nacimientos-1910-1925/) — `parral-index-nacimientos-1910-1925`
 - [Parral DGS 4702604 — matrimonio vs nacimientos index map (2026)](corpus/parral-matrimonio-index-dgs-map-2026/) — `parral-matrimonio-index-dgs-map-2026`
 - [Parral San José parish catalog 34263 — FS coverage (Dec 2026)](corpus/parral-parish-fs-coverage-2026/) — `parral-parish-fs-coverage-2026`

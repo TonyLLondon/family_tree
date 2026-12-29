@@ -16,3 +16,7 @@ Treat every statement here as **provisional** until primary baptism or marriage 
 ## Family
 
 - Wife: [Rachel](rachel-i662.md).
+
+## Evidence
+
+- [Baptism of his son Morgan Morgans, Llywel, 1776](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md): names the parents as Morgan and Rachel

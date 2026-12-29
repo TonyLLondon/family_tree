@@ -40,7 +40,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `foreign-primary-excerpts` | [policies/foreign-primary-excerpts.md](policies/foreign-primary-excerpts.md) | Whole foreign-language works: PNG + source-language transcription + English translation per cited passage; wire `reference.md` and people/topics. |
 | `agent-next-steps` | [policies/agent-next-steps.md](policies/agent-next-steps.md) | **Proposed next steps** = agent tasks only; no user actions (visits, purchases, **`manual/` drops**, uploads, or **user lookups**). Agents run catalogs / searches and write results to the vault. **`research/` memo headings** (not chat closings): see that policy § Research memos. |
 | `no-manual-handoff` | [policies/no-manual-handoff.md](policies/no-manual-handoff.md) | Never tell the user to do a task manually. |
-| `automated-source-access` | [policies/automated-source-access.md](policies/automated-source-access.md) | Automate only by permitted routes; stop at the first refusal; FamilySearch use is paced and capped. |
+| `automated-source-access` | [policies/automated-source-access.md](policies/automated-source-access.md) | Automate only by permitted routes; stop at the first refusal; on-site-only items go to the acquisition queue and work continues; FamilySearch use is paced and capped. |
 | `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. PDFs stay out of git. |
 | `direct-ancestor-focus` | [policies/direct-ancestor-focus.md](policies/direct-ancestor-focus.md) | Research direct ancestors, their timelines and key events; no work on cousins, siblings or other descendants. |
 
