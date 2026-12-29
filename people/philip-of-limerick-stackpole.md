@@ -2,7 +2,7 @@
 name: Philip of Limerick Stackpole
 treeId: I365
 gedcom: "@I365@"
-born: 1644
+born: "~1646"
 birth_place: Ireland
 died: 1715-12-04
 death_place: Pery, Limerick, Ireland
@@ -21,8 +21,10 @@ Philip “of Limerick” Stackpole was the husband of [Christian Jane Creagh](ch
 
 ## Life
 
-- **1644** — Born **Ireland** (working tree only).
-- **4 Dec 1715** — Died **Pery, Limerick, Ireland**.
+- **About 1646** — Born, from the age on his tomb.
+- **4 Dec 1715** — Died, aged 69. He is buried in the Pery Chapel of St Mary's Cathedral, Limerick, with Jane. He had been an alderman and sheriff of the city.
+
+His descent from James Stackpole and Christian MacMahon is **unconfirmed**: Burke gives it, and a registered pedigree at Dublin disagrees.
 
 ## Family
 
@@ -32,6 +34,7 @@ Philip “of Limerick” Stackpole was the husband of [Christian Jane Creagh](ch
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): the tomb inscription, his will, and the disagreement over his parents.
 - **Tree id:** **I365** — unions **F171**, **F175**; FamilySearch **LH1F-53H**.
 
 ## Open questions

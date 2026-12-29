@@ -34,6 +34,7 @@ children:
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): her father's will names Anne, wife of John Roche.
 - **Tree id:** **I364** — unions **F170**, **F171**; FamilySearch **LCVY-RZP**; **Geni** in **SOUR**.
 
 ## Open questions

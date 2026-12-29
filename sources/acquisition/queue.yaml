@@ -794,3 +794,13 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: Record C28R-6L6Z, image 3:1:3QSQ-G9F6-HR7Z; FamilySearch Centre or affiliate library only
+
+  - id: romley-eliza-baptism-1746-fsc
+    title: Eliza Romley — Whitgift baptism register image, 11 June 1746
+    status: open
+    priority: P3
+    corpus_slug: 1746-baptism-eliza-romley-whitgift
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record 66BP-PV2T, image 3:1:3QS7-L9P6-GQMM; FamilySearch Centre or affiliate library only

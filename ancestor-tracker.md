@@ -31,7 +31,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
 | 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
-| 9 | 7×great | 512 | 46 | 9% | 24 | 44 |
+| 9 | 7×great | 512 | 47 | 9% | 24 | 45 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
 | 11 | 9×great | 2048 | 19 | 1% | 10 | 19 |
 | 12 | 10×great | 4096 | 14 | 0% | 7 | 14 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 346 ancestor slots across 17 generations.** (342 unique individuals.)
+**Total: 347 ancestor slots across 17 generations.** (343 unique individuals.)
 
 ---
 
@@ -305,7 +305,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 344 | Joseph | **BURGESS** | 1735–1807 | Leicester, Leicestershire, England | I86 | [page](people/joseph-burgess.md) |
 | 345 | Sarah | **AIREY** | 1741–1828 | Kendal, Westmorland, England | I87 | [page](people/sarah-airey.md) |
 | 346 | Edward | **RIDSDALE** | 1735– | Yorkshire, England | I287 | [page](people/edward-ridsdale.md) |
-| 347 | Elizabeth | **ROMLEY** | ?–? | England | I288 | [page](people/elizabeth-romley.md) |
+| 347 | Elizabeth 🔗⚠ | **ROMLEY** | ?–? | England | I288 | [page](people/elizabeth-romley.md) |
 | 352 | Lawrence | **WHITE** | ~1732– | Scarnagh Cross Roads, County Wexford, Ireland | I344 | [page](people/lawrence-white.md) |
 | 353 | Jane | **LEE** | ~1735– | Ireland | I345 | [page](people/jane-lee.md) |
 | 360 | Stephen | **Roche** | 1724–1804 | County Limerick, Ireland | I358 | [page](people/stephen-john-roche.md) |
@@ -321,7 +321,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 480 | Juan | **Perez** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **Vásquez** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
 
-### Generation 9 (46 of 512 known)
+### Generation 9 (47 of 512 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -364,6 +364,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 671 | Anna | **Christina** | 1730– | Tallinn, Estonia | I311 | [page](people/anna-christina.md) |
 | 690 | Joseph | **AIREY** | 1701–1777 | England | I88 | [page](people/joseph-airey.md) |
 | 691 | Sarah | **GRAVE** | 1704–1774 | England | I89 | [page](people/sarah-grave.md) |
+| 694 | William | **ROMLEY** | ?–? | ? | I762 | [page](people/william-romley-i762.md) |
 | 720 | John | **Roche** | 1688–1760 | Limerick City, County Limerick, barony of Connello Lower, Munster | I363 | [page](people/john-lysaght-roche.md) |
 | 721 | Anna | **Stackpole** | 1689–1760 | Mount Cashel, Clare, Ireland | I364 | [page](people/anna-stackpole.md) |
 | 722 | John | **O'Bryen** | ?–? | Moyvanine and Clounties, County Limerick, Ireland | I362 | [page](people/john-obryen.md) |
@@ -398,7 +399,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1383 | Sarah | **BECKE** | 1679–1709 | ? | I91 | [page](people/sarah-becke.md) |
 | 1440 | Stephen | **Roche** | ~1660–1688 | Castletown-Roche, County Cork, Ireland | I367 | [page](people/stephen-omoore-roche.md) |
 | 1441 | Anastasia | **Burke** | 1665– | Limerick, County Limerick, Ireland | I368 | [page](people/anastasia-lysagt-burke.md) |
-| 1442 | Philip | **Stackpole** | 1644–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
+| 1442 | Philip 🔗⚠ | **Stackpole** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
 | 1443 | Christian | **Creagh** | 1658–1717 | Clare, Ireland | I366 | [page](people/christian-jane-creagh.md) |
 | 1584 | Abraham | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Wife of Abraham | **GLASCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
@@ -614,7 +615,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **ROCHE** | Gen 7 | 3 | 45 |
 | **Roche** | Gen 12 | 5 | 360 |
 | **ROCKENBASS** | Gen 12 | 1 | 5123 |
-| **ROMLEY** | Gen 8 | 1 | 347 |
+| **ROMLEY** | Gen 9 | 2 | 347 |
 | **ROVARO BRIZZI** | Gen 7 | 1 | 154 |
 | **ROVERO BRIZZI** | Gen 6 | 1 | 77 |
 | **RUED** | Gen 13 | 1 | 10241 |

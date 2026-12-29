@@ -20,6 +20,7 @@ children:
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): named as wife in Nicholas Stackpole's will of 1622.
 - **Tree id:** **I375** — union **F176**.
 
 ## Open questions

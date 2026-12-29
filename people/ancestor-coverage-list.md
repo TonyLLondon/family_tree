@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 343
+**Total distinct people on this walk:** 344
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -243,7 +243,7 @@
 | `I612` | Catherine REES | `people/catherine-rees-briton-ferry.md` | yes |
 | `I287` | Edward RIDSDALE | `people/edward-ridsdale.md` | yes |
 | `I222` | Elizabeth | — | **no** |
-| `I288` | Elizabeth ROMLEY | `people/elizabeth-romley.md` | yes |
+| `I288` | Elizabeth ROMLEY 🔗⚠ | `people/elizabeth-romley.md` | yes |
 | `I306` | Ernst BUSSE | `people/ernst-gottlieb-busse.md` | yes |
 | `I65` | Giovanni CAROBBI | `people/giovanni-battista-carobbi.md` | yes |
 | `I189` | Hannah Harrington | `people/hannah-harrington-i189.md` | yes |
@@ -332,6 +332,7 @@
 | `I662` | Rachel | `people/rachel-i662.md` | yes |
 | `I89` | Sarah GRAVE | `people/sarah-grave.md` | yes |
 | `I227` | William Brown | — | **no** |
+| `I762` | William ROMLEY | `people/william-romley-i762.md` | yes |
 
 ## Generation 10
 
@@ -359,7 +360,7 @@
 | `I90` | Joseph GRAVE | `people/joseph-grave.md` | yes |
 | `I758` | Nicolas DUMONT | `people/nicolas-dumont.md` | yes |
 | `I340` | Pasquale ARCOLIN | `people/pasquale-arcolin.md` | yes |
-| `I365` | Philip Stackpole | `people/philip-of-limerick-stackpole.md` | yes |
+| `I365` | Philip Stackpole 🔗⚠ | `people/philip-of-limerick-stackpole.md` | yes |
 | `I91` | Sarah BECKE | `people/sarah-becke.md` | yes |
 | `I367` | Stephen Roche | `people/stephen-omoore-roche.md` | yes |
 | `I605` | Wife of Abraham GLASCOCK | `people/wife-of-abraham-glascock-i605.md` | yes |
@@ -444,7 +445,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **335** / **343**
+- Person files that exist today: **336** / **344**
 - Missing articles: **8**
 
 ---

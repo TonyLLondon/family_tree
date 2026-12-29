@@ -403,6 +403,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1743-baptism-margaretha-freyenmuth-wigoltingen](corpus/1743-baptism-margaretha-freyenmuth-wigoltingen/) — `1743-baptism-margaretha-freyenmuth-wigoltingen`
 - [Gimel baptism register: Jean Nicolas Dumartheray, January 1745](corpus/1745-baptism-jean-nicolas-dumartheray/) — `1745-baptism-jean-nicolas-dumartheray`
 - [1745-burial-francois-louis-montagnon-aubonne](corpus/1745-burial-francois-louis-montagnon-aubonne/) — `1745-burial-francois-louis-montagnon-aubonne`
+- [Baptism index: Eliza Romley, Whitgift, 11 June 1746](corpus/1746-baptism-eliza-romley-whitgift/) — `1746-baptism-eliza-romley-whitgift`
 - [1747-burial-benjamin-chenevard-celigny](corpus/1747-burial-benjamin-chenevard-celigny/) — `1747-burial-benjamin-chenevard-celigny`
 - [Aubonne burial register: Jeane Elizabeth Cusin, 4 December 1753](corpus/1753-burial-jeane-elizabeth-cusin-aubonne/) — `1753-burial-jeane-elizabeth-cusin-aubonne`
 - [1761-family-register-montagnon-chenevard](corpus/1761-family-register-montagnon-chenevard/) — `1761-family-register-montagnon-chenevard`
@@ -655,6 +656,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)](corpus/korf-vospominanie-o-persii-1834-1835-rgo/) — `korf-vospominanie-o-persii-1834-1835-rgo`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`
 - [L'Adige — Lewis lace collection sold to Provincia di Trento (Dec 2006, two articles)](corpus/ladige-2006-lewis-lace-collection-trento/) — `ladige-2006-lewis-lace-collection-trento`
+- [Landed Estates database: Knight of Brickfield (archived copy)](corpus/landed-estates-knight-brickfield/) — `landed-estates-knight-brickfield`
 - [Linares (city) catalog 96018 — digitized civil register coverage (Dec 2026)](corpus/linares-fs-register-coverage-2026/) — `linares-fs-register-coverage-2026`
 - [Linares San Ambrosio parish catalog 17546 — FS coverage (Dec 2026)](corpus/linares-parish-fs-coverage-2026/) — `linares-parish-fs-coverage-2026`
 - [loc-authority-keep-britain-tidy-group](corpus/loc-authority-keep-britain-tidy-group/) — `loc-authority-keep-britain-tidy-group`
@@ -698,6 +700,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Sofanor Escobar — Uldarico baptism index 1901 Parral](corpus/sofanor-escobar-uldrico-parral-1901/) — `sofanor-escobar-uldrico-parral-1901`
 - [Soraida del Carmen Escobar — Linares baptism 1886](corpus/soraida-escobar-baptism-1886-linares/) — `soraida-escobar-baptism-1886-linares`
 - [Register of Marriages — St David's Church, Islington, 1912 (pages 6–7, entry 13)](corpus/st-davids-islington-marriage-1912/) — `st-davids-islington-marriage-1912`
+- [Everett S. Stackpole, History and Genealogy of the Stackpole Family](corpus/stackpole-history-genealogy-everett-stackpole/) — `stackpole-history-genealogy-everett-stackpole`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)](corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/) — `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 2 (New Julfa, 1881)](corpus/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2/) — `ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2`
 - [theodoro-escobar-baptism-1786](corpus/theodoro-escobar-baptism-1786/) — `theodoro-escobar-baptism-1786`

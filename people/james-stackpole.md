@@ -29,6 +29,7 @@ James Stackpole was the husband of [Christian MacMahon](christian-macmahon.md) a
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): named as a son in Nicholas Stackpole's will of 1622.
 - **Tree id:** **I372** — unions **F175**, **F176**.
 
 ## Open questions

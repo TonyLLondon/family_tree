@@ -20,7 +20,7 @@ children:
 ## Life
 
 - **1658** — Born **Clare**, **Ireland**.
-- **3 May 1717** — Died **County Limerick**.
+- **3 May 1717** — Died, aged 59. The tomb she shares with her husband in St Mary's Cathedral, Limerick, names her **Jane Creagh**.
 
 ## Family
 
@@ -29,6 +29,7 @@ children:
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): the tomb inscription.
 - **Tree id:** **I366** — union **F171**; FamilySearch **LH1F-5W5**.
 
 ## Open questions

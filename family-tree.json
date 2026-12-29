@@ -2508,13 +2508,14 @@
     "I288": {
       "id": "I288",
       "displayName": "Elizabeth ROMLEY",
-      "birthUnionId": null,
+      "birthUnionId": "F278",
       "spouseUnionIds": [
         "F135"
       ],
       "birthPlace": "England",
       "personPage": "people/elizabeth-romley.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I289": {
       "id": "I289",
@@ -3763,10 +3764,11 @@
       "id": "I365",
       "displayName": "Philip Stackpole",
       "birthUnionId": "F175",
+      "birthLinkStatus": "unconfirmed",
       "spouseUnionIds": [
         "F171"
       ],
-      "birthDate": "1644",
+      "birthDate": "~1646",
       "deathDate": "1715-12-04",
       "birthPlace": "Ireland",
       "deathPlace": "Pery, Limerick, Ireland",
@@ -8476,6 +8478,20 @@
       "deathPlace": null,
       "personPage": "people/margaret-murphy-i761.md",
       "sex": "F"
+    },
+    "I762": {
+      "id": "I762",
+      "displayName": "William ROMLEY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F278"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "deathPlace": null,
+      "personPage": "people/william-romley-i762.md",
+      "sex": "M"
     }
   },
   "unions": {
@@ -11584,6 +11600,16 @@
       ],
       "childIds": [
         "I575"
+      ],
+      "marriageDate": null
+    },
+    "F278": {
+      "id": "F278",
+      "partnerIds": [
+        "I762"
+      ],
+      "childIds": [
+        "I288"
       ],
       "marriageDate": null
     }

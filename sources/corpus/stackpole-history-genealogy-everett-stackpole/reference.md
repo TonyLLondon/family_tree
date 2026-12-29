@@ -1,0 +1,34 @@
+# Everett S. Stackpole, *History and Genealogy of the Stackpole Family*
+
+[Full OCR text](extracted.ocr.md). The author visited Limerick and Edenvale in 1897. The passages below are from pages 49-50, with OCR spacing tidied.
+
+## Philip Stacpole and Jane Creagh
+
+The author copied this inscription in the Pery Chapel, St Mary's Cathedral, Limerick, in July 1897:
+
+> I.H.S. Here lyeth the body of Ald. Philip Stacpole deceased Dec. the 4th 1715 aged 69 years. Also his wife Jane Creagh, who deceased May ye 3th 1717, aged 59 years.
+
+His will, as summarised, names daughters including **Anne, wife of John Roche**.
+
+## Nicholas and Phillis
+
+> Nicholas Stacpole of Limerick, merchant, made his will, 3 Jan. 1622, and expressed the desire to be buried in St. George's Chapel in St. Mary's Cathedral. He names in his will sons, Nicholas, John and James, wife Phillis, and brothers James and John.
+
+## Disputed: Philip's parents
+
+> Burke's History of the Commoners says that this Philip was son of James Stacpole and Christian, daughter of Denis McMahon of Clonagh, but this does not agree with the registered pedigree at Dublin.
+
+The author also reports that Philip is thought to have been a grandson of Bartholomew Stacpole, merchant of Limerick in 1591.
+
+## Open gaps
+
+- The registered pedigree at Dublin, to see whom it gives as Philip's father.
+
+## Related
+
+- [Philip Stackpole](../../../people/philip-of-limerick-stackpole.md)
+- [Jane Creagh](../../../people/christian-jane-creagh.md)
+- [Anna Stackpole](../../../people/anna-stackpole.md)
+- [Nicholas Stackpole](../../../people/nicholas-stackpole.md)
+- [Phillis Fox](../../../people/phillis-fox.md)
+- [James Stackpole](../../../people/james-stackpole.md)

@@ -12,7 +12,7 @@ children:
 
 # Nicholas Stackpole
 
-Nicholas Stackpole was the husband of [Phillis Fox](phillis-fox.md) and father of [James Stackpole](james-stackpole.md). The working tree gives his death as 1622—the same year as his son’s birth—so the date is likely index conflation and should stay open until primary evidence is in hand.
+Nicholas Stackpole was the husband of [Phillis Fox](phillis-fox.md) and father of [James Stackpole](james-stackpole.md). A merchant of **Limerick**, he made his will on **3 January 1622**, asking to be buried in St George's Chapel of St Mary's Cathedral. It names his wife Phillis and his sons Nicholas, John and James. The working tree gives 1622 as his death year; the will shows only that he was alive that January.
 
 ## Family
 
@@ -21,8 +21,9 @@ Nicholas Stackpole was the husband of [Phillis Fox](phillis-fox.md) and father o
 
 ## Evidence
 
+- [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): summary of his will.
 - **Tree id:** **I374** — union **F176**.
 
 ## Open questions
 
-- **1622** death vs **James b. 1622** — reconcile with primary burial or will.
+- Date of death, from the probate or a burial record.
