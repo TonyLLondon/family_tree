@@ -19,16 +19,24 @@ This project does not use git worktrees. Every thread works in the main checkout
 
 Default to Claude Ultra Haiku (provider instance `claudeAgent_ultra`, model `claude-haiku-5-5`) unless the user names another.
 
-## Group
+## Groups
 
-All threads for this repository belong to the **Family Tree** group (id `44a53e38-1cda-4a84-8aad-5cd26c37d07e`, name `Family Tree`).
+| Group | Holds | Id |
+|-------|-------|----|
+| **Family Tree** | Chat threads the user works in | `44a53e38-1cda-4a84-8aad-5cd26c37d07e` |
+| **Family Tree Workers** (icon: lucide `bot`, gray) | Background threads and subagents that agents start | `726191fa-c515-46ae-be27-9aa3e52aaaed` |
 
-A new thread joins its creator's group. A creator outside Family Tree puts its new threads in another group.
+Pass the name, id and icon exactly as shown.
 
-1. Before creating any thread, check that your own thread is in Family Tree. If it is not, move it there.
-2. After creating, list the threads and confirm their group.
-3. To move a thread from another group, `ungroup` it, then `group` it (`t3_thread_group`).
-4. Subagents are not grouped automatically. Group each one explicitly.
+A new thread joins its creator's group, so every worker has to be moved:
+
+1. After creating a worker, `ungroup` it, then `group` it into Family Tree Workers (`t3_thread_group`).
+2. Do the same for subagents, which are not grouped automatically.
+3. List the threads and confirm their group.
+
+Never move the user's chat threads into the workers group.
+
+The user wants the workers group collapsed by default. No agent tool can set that, so do not restyle the app to imitate it.
 
 ## Create
 
