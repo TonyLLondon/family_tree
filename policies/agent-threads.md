@@ -32,9 +32,15 @@ A new thread joins its creator's group. A creator outside Family Tree puts its n
 
 ## Create
 
-Use `t3_thread_launch` with a clear title and a `clientRequestId`. Use `create_threads` for batches.
+Use `t3_thread_launch` with a clear title and a `clientRequestId`. Use `create_threads` only for batches whose results you do not need back.
 
 The prompt must stand alone: the task, the files to read, what may be edited, and what to return.
+
+## Waiting
+
+Set `notifyOnCompletion: true` on `t3_thread_launch`, then end the turn. The app wakes the creating thread once, when the child's first run ends. Never `sleep` or poll for a thread.
+
+The option exists only at launch, so use `t3_thread_launch` rather than `create_threads` when the results are needed. For a later run started with `t3_thread_send`, use `t3_thread_wait`. Subagents started with `delegate_task` report back on their own.
 
 ## Safety
 
@@ -44,7 +50,7 @@ A new thread shares this checkout and inherits your permissions. Say "read-only"
 
 | Need | Tool |
 |------|------|
-| Wait for a run | `t3_thread_wait` with the `runId`; one call lasts at most 45 seconds |
+| Wait for a later run | `t3_thread_wait` with the `runId`; one call lasts at most 45 seconds (see Waiting) |
 | Read results | `t3_thread_read` |
 | Get structured data back | `outputSchema` on `t3_thread_send` |
 | Add a later turn | `t3_thread_send`, mode `queue`; list, edit or cancel it with `t3_queue` |
@@ -65,4 +71,4 @@ Settle finished threads. Do not archive or delete them unless asked.
 
 ## Untested
 
-Answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
+The `notifyOnCompletion` wake-up, answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
