@@ -29,11 +29,12 @@ children:
 ## Family
 
 - Husband: [John Lysaght Roche](john-lysaght-roche.md).
-- Parents: [Philip of Limerick Stackpole](philip-of-limerick-stackpole.md); [Christian Jane Creagh](christian-jane-creagh.md) (parents’ marriage **1688** **Limerick** in the import).
+- Parents: [Philip of Limerick Stackpole](philip-of-limerick-stackpole.md); [Jane Creagh](christian-jane-creagh.md) (parents’ marriage **1688** **Limerick** in the import).
 - Children: [Stephen John Roche](stephen-john-roche.md).
 
 ## Evidence
 
+- [Betham's abstract of Philip Stackpole's will, 1715](../sources/corpus/betham-abstract-stackpole-philip-1715/reference.md): names his wife Jane Creagh and a daughter Anne, with no married name.
 - [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): her father's will names Anne, wife of John Roche.
 - **Tree id:** **I364** — unions **F170**, **F171**; FamilySearch **LCVY-RZP**; **Geni** in **SOUR**.
 

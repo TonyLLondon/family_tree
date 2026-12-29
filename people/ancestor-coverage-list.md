@@ -348,7 +348,6 @@
 | `I641` | Antoine CHENEVARD | `people/antoine-chenevard.md` | yes |
 | `I686` | Caspar STUMP (b. 1662) 🔗⚠ | `people/caspar-stump-1662.md` | yes |
 | `I321` | Catharina NABGTEN | `people/catharina-elisabeth-nabgten.md` | yes |
-| `I366` | Christian CREAGH | `people/christian-jane-creagh.md` | yes |
 | `I759` | Christine MICHOD | `people/christine-michod.md` | yes |
 | `I687` | Dorothea BRUESCHWILER | `people/dorothea-brueschwiler.md` | yes |
 | `I643` | Françoise MESTRAL | `people/francoise-mestral.md` | yes |
@@ -359,6 +358,7 @@
 | `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
 | `I32` | Ioanes ADDOBBATI | `people/d-ioanes-addobbati.md` | yes |
 | `I605` | Jane BAWCOCK | `people/wife-of-abraham-glascock-i605.md` | yes |
+| `I366` | Jane CREAGH | `people/christian-jane-creagh.md` | yes |
 | `I646` | Jean François MONTAGNON 🔗⚠ | `people/jean-francois-montagnon-1666.md` | yes |
 | `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
 | `I190` | Joseph AYREY 🔗⚠ | `people/joseph-ayrey.md` | yes |

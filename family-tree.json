@@ -3792,7 +3792,7 @@
     },
     "I366": {
       "id": "I366",
-      "displayName": "Christian CREAGH",
+      "displayName": "Jane CREAGH",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F171"
@@ -13315,7 +13315,7 @@
       {
         "id": "I366",
         "kind": "person",
-        "label": "Christian Jane Creagh"
+        "label": "Jane Creagh"
       },
       {
         "id": "I367",

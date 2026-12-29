@@ -77,3 +77,7 @@ Vicars, *Index to the Prerogative Wills of Ireland, 1536–1810* (1897), p. 436,
 - Philip Stacpoole's will (Prerogative Court of Ireland, 2 December 1715): whether it names the wife.
 - Registry of Deeds memorials for Mountcashel or Kilneen, for a marriage settlement.
 - Limerick marriage licence bonds for 1688.
+
+## Later the same day
+
+[Betham's abstract of the will](../betham-abstract-stackpole-philip-1715/reference.md) was read. It names the wife as Jane Creagh.

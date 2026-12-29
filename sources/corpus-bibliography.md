@@ -152,6 +152,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Simeon(e) Addobbati — Kriegsarchiv / ÖStA typescript excerpts, Zara 1926 letter, grave (PNG)](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `addobbati-simeone-oesta-kriegsarchiv-excerpts`
 - [Antonio Zerauschek obituary — ZARA (A.N.D.A.Z.), Apr–May 1973](corpus/andaz-zara-1973-antonio-zerauschek-obituary/) — `andaz-zara-1973-antonio-zerauschek-obituary`
 - [ARHiNET — Općina Nin (fond HR-DAZD-12), Državni arhiv u Zadru](corpus/arhinet-hr-dazd-12-opcina-nin/) — `arhinet-hr-dazd-12-opcina-nin`
+- [Baedeker, Austria-Hungary (1911): Zara town plan](corpus/baedeker-1911-austria-hungary/) — `baedeker-1911-austria-hungary`
 - [DAZD — Boara × Carobbi marriage (Sv. Šime, 8 Aug 1849)](corpus/boara-carobbi-sv-sime-marriage-1849/) — `boara-carobbi-sv-sime-marriage-1849`
 - [Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave u Dalmaciji (Radovi HAZU Zadar, 2014)](corpus/celic-zadarsko-plemstvo-francuska-uprava/) — `celic-zadarsko-plemstvo-francuska-uprava`
 - [Certi Ricordi — Zerauschek-Addobbati family history scrapbook](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
@@ -596,6 +597,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [anna-margaretha-jung-baptism-1731](corpus/anna-margaretha-jung-baptism-1731/) — `anna-margaretha-jung-baptism-1731`
 - [antoine-chenevard-burial-1733](corpus/antoine-chenevard-burial-1733/) — `antoine-chenevard-burial-1733`
 - [Sarah Atkinson, Mary Aikenhead: her life, her work, and her friends (1879)](corpus/atkinson-mary-aikenhead-1879/) — `atkinson-mary-aikenhead-1879`
+- [Betham's abstract of the will of Philip Stackpole of Killicornan, Co. Clare, 1715](corpus/betham-abstract-stackpole-philip-1715/) — `betham-abstract-stackpole-philip-1715`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`
 - [Somers Town neighbourhood planning meeting minutes — Helia Evans (Ossulston TRA), 5 Mar 2012](corpus/camdencen-somerstown-neighbourhood-planning-2012-03-05/) — `camdencen-somerstown-neighbourhood-planning-2012-03-05`

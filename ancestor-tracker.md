@@ -404,7 +404,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1440 | Stephen | **ROCHE** | ~1660–1688 | Castletown-Roche, County Cork, Ireland | I367 | [page](people/stephen-omoore-roche.md) |
 | 1441 | Anastasia | **BURKE** | 1665– | Limerick, County Limerick, Ireland | I368 | [page](people/anastasia-lysagt-burke.md) |
 | 1442 | Philip 🔗⚠ | **STACKPOLE** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
-| 1443 | Christian | **CREAGH** | 1658–1717 | Clare, Ireland | I366 | [page](people/christian-jane-creagh.md) |
+| 1443 | Jane | **CREAGH** | 1658–1717 | Clare, Ireland | I366 | [page](people/christian-jane-creagh.md) |
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
