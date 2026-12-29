@@ -269,6 +269,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Stump Family Tree](corpus/stump-family-tree-chart/) — `stump-family-tree-chart`
 - [Vera Obolensky death notice NYTimes](corpus/vera-obolensky-death-notice-nytimes-2644e85dac/) — `vera-obolensky-death-notice-nytimes-2644e85dac`
 - [Vera Obolensky with Yuri (Georges) aged 8, 1928](corpus/vera-obolensky-yuri-1928-photo/) — `vera-obolensky-yuri-1928-photo`
+- [Vicars, Index to the Prerogative Wills of Ireland (1897), p.403: Roche](corpus/vicars-prerogative-wills-roche/) — `vicars-prerogative-wills-roche`
 - [wikipedia-david-roche-7th-viscount-fermoy](corpus/wikipedia-david-roche-7th-viscount-fermoy/) — `wikipedia-david-roche-7th-viscount-fermoy`
 
 ## Stump / Erbe / Baltic–Swiss
@@ -597,6 +598,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [anna-margaretha-jung-baptism-1731](corpus/anna-margaretha-jung-baptism-1731/) — `anna-margaretha-jung-baptism-1731`
 - [antoine-chenevard-burial-1733](corpus/antoine-chenevard-burial-1733/) — `antoine-chenevard-burial-1733`
 - [Sarah Atkinson, Mary Aikenhead: her life, her work, and her friends (1879)](corpus/atkinson-mary-aikenhead-1879/) — `atkinson-mary-aikenhead-1879`
+- [Betham abstract: will of Christopher Henry Knight of Brickfield, 1792, proved 1799](corpus/betham-abstract-knight-christopher-henry-1799/) — `betham-abstract-knight-christopher-henry-1799`
 - [Betham's abstract of the will of Philip Stackpole of Killicornan, Co. Clare, 1715](corpus/betham-abstract-stackpole-philip-1715/) — `betham-abstract-stackpole-philip-1715`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`

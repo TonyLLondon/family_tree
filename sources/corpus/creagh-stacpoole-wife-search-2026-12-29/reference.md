@@ -81,3 +81,5 @@ Vicars, *Index to the Prerogative Wills of Ireland, 1536–1810* (1897), p. 436,
 ## Later the same day
 
 [Betham's abstract of the will](../betham-abstract-stackpole-philip-1715/reference.md) was read. It names the wife as Jane Creagh.
+
+[Betham's abstracts](../betham-abstract-stackpole-philip-1715/reference.md), Series 1, volume "C" 1700-1737 (film DGS 007634320): the entries proved between 1709 and 1713 (nos. 98-140) were read for a Creagh will. There is none, including the "1710 Michael, Limerick merchant" of Vicars' index. Jane's parentage still rests on the printed pedigrees.
