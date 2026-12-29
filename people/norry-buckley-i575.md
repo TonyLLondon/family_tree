@@ -17,6 +17,8 @@ children:
 
 **Norry Buckley** of **County Cork** is the working-tree mother of **[Cornelius O’Shea](cornelius-oshea.md)**.
 
+They married on **23 February 1841**.
+
 ## Family
 
 - Husband: [Michael Shea](michael-shea-i574.md).
@@ -24,4 +26,5 @@ children:
 
 ## Evidence
 
+- [Marriage index, 23 February 1841](../sources/corpus/1841-marriage-shea-buckley-cork/reference.md).
 - [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.

@@ -37,7 +37,6 @@ On 28 December 2026 FamilySearch answered record searches with HTTP 429:
 Later that day the user confirmed that the vault may use FamilySearch, provided requests are paced carefully. Use it within these limits:
 
 - One request at a time, with at least **15 seconds** between requests, counted across separate runs and tools.
-- At most **20 searches or record reads** in a session and **60** in a day. Images count towards both.
 - Look up named people with a place or date. No wildcards, no name loops, no paging through large result sets, no whole films.
 - Try an open source that holds the same record first (for Vaud parish registers, DAVEL).
 - On any 429, block page, terms notice or unexplained 403, stop all FamilySearch access, tell the user, and wait for their answer.

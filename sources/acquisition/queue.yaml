@@ -774,3 +774,13 @@ items:
       repository: nli
       site: Dublin
       practical: National Library of Ireland Catholic parish registers, viewed in person or by a person online
+
+  - id: shea-buckley-marriage-1841-fsc
+    title: Shea × Buckley — marriage register image, County Cork, 23 February 1841
+    status: open
+    priority: P2
+    corpus_slug: 1841-marriage-shea-buckley-cork
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record X3MX-C1Z4, image 3:1:3Q9M-CSR6-9HYD-T; FamilySearch Centre or affiliate library only

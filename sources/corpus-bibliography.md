@@ -453,6 +453,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1841 Census — Morgan household, Coedevan, Llanfairarybryn](corpus/1841-census-morgan-household-llanfairarybryn/) — `1841-census-morgan-household-llanfairarybryn`
 - [1841 Census — Pope household, Cranbrook, Kent](corpus/1841-census-pope-cranbrook/) — `1841-census-pope-cranbrook`
 - [1841 Census — Thomas Morgan household, Nantyglo, Aberystruth](corpus/1841-census-thomas-morgan-household-nantyglo-ho107-742/) — `1841-census-thomas-morgan-household-nantyglo-ho107-742`
+- [Marriage index: Michl Shea and Norry Buckley, 23 February 1841](corpus/1841-marriage-shea-buckley-cork/) — `1841-marriage-shea-buckley-cork`
 - [Burial of Mary Lewis, Aberavon, 10 July 1849](corpus/1849-burial-mary-lewis-aberavon/) — `1849-burial-mary-lewis-aberavon`
 - [1851 Census — Alfred Evans household, Windsor Street, Islington](corpus/1851-census-alfred-evans-household-islington/) — `1851-census-alfred-evans-household-islington`
 - [1851 Census — Coolbear household, Butt Lane, St Peter, Maldon, Essex](corpus/1851-census-coolbear-maldon/) — `1851-census-coolbear-maldon`
