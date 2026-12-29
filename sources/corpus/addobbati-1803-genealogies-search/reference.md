@@ -22,3 +22,31 @@
 - **ARHiNET** (`arhinet.arhiv.hr`, the catalogue of record for HR-DAZD-342 and -31) does **not resolve** from the research machine (DNS failure on each try, 29 Dec 2026). It is queued for a retry: see [queue.yaml](../../acquisition/queue.yaml) `arhinet-catalogue-retry-dazd-31-342`.
 - **FamilySearch** was not used; no thread needed it.
 - Nothing was requested from DAVEL, the Vaud archive, or any other source.
+
+## Retry, same day: ARHiNET replacement and item checks
+
+**Outcome: no item record for HR-DAZD-342 or HR-DAZD-31 could be read. Nothing was refused.** The national catalogue that would hold these records could not be reached, and no digitised flag or image could be confirmed.
+
+### Where ARHiNET now points
+
+| Host | What happened |
+|------|---------------|
+| `arhinet.arhiv.hr` | Still does not resolve (DNS: no address). |
+| dazd.hr (home, eKultura, state-archives list pages, browser, 29 Dec 2026) | Still links NAIS as `http://arhinet.arhiv.hr/`. The archive's own site has not moved the link. |
+| arhiv.hr (Hrvatski državni arhiv) NAIS page, `https://www.arhiv.hr/hr-hr/Informacije-za-stvaratelje/NAIS` | Describes NAIS as new and functional since June 2024, but gives no portal address. |
+| arhiv.hr "Istražite gradivo" page | Names **HAIS** (Hrvatski arhivski informacijski sustav) as the place to search all archival fonds and collections, at `https://hais.arhiv.hr/HDA/`. |
+| `hais.arhiv.hr` | Resolves (161.53.80.20), but was **not reached**. The browser showed a Chrome connection-error page. Three plain requests timed out after 25 s each and returned no HTTP status. Not a 403, 429, CAPTCHA or terms notice, so it is an error, not a refusal. Retry later. |
+
+### Item checks
+
+| Item | Outcome | Where searched |
+|------|---------|----------------|
+| **(1)** HR-DAZD-342 Obitelj Addobbati, signatures 71, 76, 77, 78 and 80 | **Not checked on the catalogue.** No item record, so no digitised flag for any signature. Signature 80 keeps the 2008 inventory note already recorded above ("Preslike ne postoje"). Signatures 71, 76, 77 and 78 are not in the bundle and remain unverified. | HAIS (unreachable); ARHiNET (no DNS); eKultura search for "Addobbati" returned 0 results (above) |
+| **(2)** HR-DAZD-31, series 129 (Grisogono de Franceschi), boxes 332 and 334 | **Not checked on the catalogue.** Item records unreachable. Digitisation: the inventory note in the bundle does not list series 129 among the microfilmed or digitised notaries. eKultura search "Grisogono" (53 results) shows DAZD digitised deeds from other periods, such as a 1660 will (eKultura id 2885339), a 1616 division (id 2884955) and a 1858 agreement (id 2884565). None is from the 1803–1824 instruments in box 332. Box 334 (copies of other notaries, 1631–1818) is not visible online. | eKultura items search; HAIS and ARHiNET unreachable |
+| **(3)** Plavinò / Plarinò and Canova families of Zadar | **Nothing found online.** eKultura search "Plavin": 0 results. Search "Canova": 15 results, none from the Zadar archive (hits are a Franciscan monastery library text on Antonio Canova and Muzej za umjetnost i obrt prints). "Plarinò" was not searched. Catalogue search for the families was not possible (HAIS unreachable). | eKultura items search; HAIS and ARHiNET unreachable |
+
+### Follow-on
+
+- Retry `hais.arhiv.hr/HDA/` (or the NAIS portal once it has a stable address) with one request at a time, on a later run. Record the fonds and item IDs for HR-DAZD-342 and HR-DAZD-31 series 129, and any digitised flag.
+- Search eKultura for "Plarinò" (one query), and for the Zadar notary Franceschi by his full name, to check whether the 1803 instruments were digitised.
+- Queue row: [`arhinet-catalogue-retry-dazd-31-342`](../../acquisition/queue.yaml).

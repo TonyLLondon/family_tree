@@ -944,8 +944,8 @@ items:
     status: open
     priority: P2
     legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
-    notes: "arhinet.arhiv.hr did not resolve from the research machine on 29 Dec 2026 (DNS failure on each try). Retry and record the item IDs, signatures and any 'digitalizirano' flag; the existing bundle arhinet-hr-dazd-12-opcina-nin uses details.aspx?ItemId=1_15119."
+    notes: "arhinet.arhiv.hr did not resolve from the research machine on 29 Dec 2026 (DNS failure on each try). Retry 29 Dec 2026 (same day): dazd.hr still links NAIS as arhinet.arhiv.hr; arhiv.hr names HAIS at hais.arhiv.hr/HDA/ (resolves, but timed out and browser showed a connection error; no refusal). No item IDs, signatures or 'digitalizirano' flags read. eKultura searches: Grisogono, Franceschi, Canova, Plavin (no Zadar notarial hits for Franceschi, Plavin or Canova). Next: retry HAIS on a later run; search 'Plarinò'. See legacy_ref section 'Retry, same day'. The existing bundle arhinet-hr-dazd-12-opcina-nin uses details.aspx?ItemId=1_15119."
     access:
       repository: dazd
       site: Zadar
-      practical: "Online catalogue (NAIS / ARHiNET). Not reachable at time of search."
+      practical: "Online catalogue: ARHiNET is gone; state archives now point to NAIS (no portal address) and HAIS at hais.arhiv.hr/HDA/ (timed out 29 Dec 2026). Not yet read."
