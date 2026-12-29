@@ -15,5 +15,5 @@ No Addobbati, Plavinò, Canova, Pasini, Marchio, Carboncich or Ventura content w
 
 ## Source file
 
-- Downloaded PDF (not stored in the repository, per [originals-retention](../../../policies/originals-retention.md)): Hrčak file 454199, 159,684 bytes, SHA-256 `e020d2840cbdbc8f1ba5a3e3de5459f632edd8ed170981c4a9a1296d23f73521`, fetched 29 Dec 2026.
+- Downloaded PDF (not stored in the repository, per originals-retention): Hrčak file 454199, 159,684 bytes, SHA-256 `e020d2840cbdbc8f1ba5a3e3de5459f632edd8ed170981c4a9a1296d23f73521`, fetched 29 Dec 2026.
 - Related: [dazd-31-grisogono-de-franceschi](../dazd-31-grisogono-de-franceschi/) (series list for the fonds).
