@@ -318,11 +318,12 @@
       "spouseUnionIds": [
         "F59"
       ],
-      "birthDate": "1865",
+      "birthDate": "~1871",
       "deathDate": "1956",
       "birthPlace": "County Cork, Ireland",
       "personPage": "people/catherine-enright.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I12": {
       "id": "I12",
@@ -3525,8 +3526,6 @@
       "spouseUnionIds": [
         "F163"
       ],
-      "birthDate": "1889-10-08",
-      "birthPlace": "Peldehue, Chanco, Cauquenes, Maule, Chile",
       "alsoKnownAs": [
         "Ana González",
         "González Torres"
@@ -7745,6 +7744,7 @@
       "birthPlace": "Chile",
       "personPage": "people/juan-gonzalez-cardenas-1838.md",
       "sex": "M",
+      "birthLinkStatus": "unconfirmed",
       "deathPlace": "Rinconada, Ñuble, Chile"
     },
     "I694": {
@@ -8217,6 +8217,7 @@
         "Joannes Baptista Bottan"
       ],
       "personPage": "people/jean-baptiste-bottin-nice.md",
+      "birthLinkStatus": "unconfirmed",
       "role": "Parent of Charles (1829 act); second union Masia 1833 — confirm marriage",
       "sex": "M"
     },

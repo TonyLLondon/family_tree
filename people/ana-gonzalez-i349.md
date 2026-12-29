@@ -7,8 +7,6 @@ also_known_as:
   - Ana González
   - González Torres
 sex: female
-born: "1889-10-08"
-birth_place: "Peldehue, Chanco, Cauquenes, Maule, Chile"
 married: 1909
 marriage_place: Chanco, Cauquenes, Maule, Chile
 spouses:
@@ -25,6 +23,8 @@ children:
 **Ana Delia González** married [Francisco Cerpa](francisco-cerpa-i348.md) in **1909** at Chanco (civil registry marriage entry 59). The index lists her as **González, Ana Delia** on the groom's line and **González Torres, Ana Delia** on the bride's line — entry **59**, libro **1** ([facsimiles](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md)). She was mother of [Miguel Cerpa González](miguel-cerpa-gonzalez-i346.md), [Juana de Dios Cerpa González](juana-de-dios-cerpa-gonzalez.md), [René Cerpa González](rene-cerpa-gonzalez-i353.md), and [Narciso Cerpa Gonzales](narciso-cerpa-gonzales-i354.md). The family tree previously recorded her name simply as "Ana"; the Chanco marriage index confirms her full name as **Ana Delia González**.
 
 Her children's birth registrations in 1912 are indexed under "Cerpa González," confirming the González maternal surname. No death entry for Ana Delia appears in the Chanco deaths index (covering approximately 1918–1932).
+
+Her birth date and place are not proved. **Hypothesis only:** 8 October 1889 at Peldehue, Chanco, from a combined birth index entry (libro 3, inscripción 267) that the 2026 image audit has not confirmed.
 
 The marriage index’s compound **González Torres** points to a mother surnamed **Torres**. A Chanco **libro 3** birth in **1889** at inscripción **267** is expected off the combined birth index (redirect **Al libro N° 3**). On FamilySearch **`ML28-GPD`**, the image **after** `--pos` **59** is **`3:1:939K-PJ96-CH`** — **1887** págs. 90–91 only; the **1889** folio for inscrip. **267** is **not** in that deepzoom chain ([audit](../research/chanco-acta-image-audit-2026.md)). Treat **Alejandro González** × **Toribia Torres** as hypothesis until **SRCEI**, another volume, or **matrimonio 59** ([working note](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-ana-delia-gonzalez-torres-birth-1889.en.md)). Linking **Alejandro** to [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) and **F251** still needs a proved filiation acta.
 

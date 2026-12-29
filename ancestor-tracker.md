@@ -26,7 +26,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 1 | Parents | 2 | 2 | 100% | 2 | 2 |
 | 2 | Grandparents | 4 | 4 | 100% | 4 | 4 |
 | 3 | Great-grandparents | 8 | 8 | 100% | 8 | 8 |
-| 4 | 2×great | 16 | 16 | 100% | 15 | 16 |
+| 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
 | 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
@@ -96,7 +96,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 26 | Archibald | **COOLBEAR** | 1892–1928 | Maldon, Essex, England, United Kingdom | — | I103 | [page](people/archibald-percy-coolbear.md) |
 | 27 | Rosina | **A MARTIN** | 1891– | Orpington, Kent, England | — | I104 | [page](people/rosina-a-martin-i104.md) |
 | 28 | Francisco 🔗⚠ | **CERPA** | ?–? | ? | — | I348 | [page](people/francisco-cerpa-i348.md) |
-| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | 1889– | Peldehue, Chanco, Cauquenes, Maule, Chile | — | I349 | [page](people/ana-gonzalez-i349.md) |
+| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | ?–? | ? | — | I349 | [page](people/ana-gonzalez-i349.md) |
 | 30 | Francisco 🔗⚠ | **PEREZ** | 1882– | Chile | — | I350 | [page](people/francisco-antonio-perez-i350.md) |
 | 31 | Zoraida | **ESCOBAR** | 1885– | Linares, Maule, Chile | — | I351 | [page](people/zoraida-escobar-i351.md) |
 
@@ -119,7 +119,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 44 | William | **WHITE** | 1844–1931 | Carlow Town, County Carlow, Ireland | — | I135 | [page](people/william-obyrne-white.md) |
 | 45 | Katie | **ROCHE** | 1841–1937 | Dublin, Ireland | — | I136 | [page](people/catherine-mary-roche.md) |
 | 46 | Cornelius | **O'SHEA** | 1856–1929 | Inchigeelagh, County Cork, Ireland | — | I118 | [page](people/cornelius-oshea.md) |
-| 47 | Catherine | **ENRIGHT** | 1865–1956 | County Cork, Ireland | — | I119 | [page](people/catherine-enright.md) |
+| 47 | Catherine 🔗⚠ | **ENRIGHT** | ~1871–1956 | County Cork, Ireland | — | I119 | [page](people/catherine-enright.md) |
 | 48 | William | **EVANS** | 1857– | Islington, London, England | — | I289 | [page](people/william-evans-i289.md) |
 | 49 | Dorothea | **KNECHT** | 1861– | Islington, London, England | — | I578 | [page](people/dorothea-knecht.md) |
 | 50 | David | **FENSOM** | 1864–1929 | Islington, London, England, United Kingdom | — | I292 | [page](people/david-william-fensom-i292.md) |
@@ -130,7 +130,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 55 | Clara | **WEBB** | ~1851– | St Paul's Cray, Kent, England | — | I597 | [page](people/clara-webb-i597.md) |
 | 56 | Juan de Dios | **CERPA** | ?–? | Chile | — | I736 | [page](people/juan-de-dios-cerpa-chanco.md) |
 | 57 | Rosa Mercedes | **CANCINO** | ?–? | Chile | — | I737 | [page](people/rosa-mercedes-cancino-chanco.md) |
-| 58 | Juan González | **Cardenas** | 1838–1898 | Chile | — | I693 | [page](people/juan-gonzalez-cardenas-1838.md) |
+| 58 | Juan González 🔗⚠ | **Cardenas** | 1838–1898 | Chile | — | I693 | [page](people/juan-gonzalez-cardenas-1838.md) |
 | 59 | Maria Ynes | **Parra** | ?–? | ? | — | I725 | [page](people/maria-ynes-parra.md) |
 | 60 | Valentin | **Perez** | ~1817–1892 | Chile | — | I700 | [page](people/valentin-perez-1827.md) |
 | 61 | Rosario | **Gonzalez** | ~1830– | Chile | — | I732 | [page](people/rosario-gonzalez-valentin-wife.md) |
@@ -234,7 +234,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 165 | Caroline | **HEIMBERGER** | 1781–1850 | Gotha, Thüringen, Germany | I301 | [page](people/caroline-sophie-heimberger.md) |
 | 166 | Johan | **EYLANDT** | 1774–1831 | Leal | I302 | [page](people/johan-jacob-eylandt.md) |
 | 167 | Maria | **BUSSE** | 1779–1823 | Viljandi | I303 | [page](people/maria-elisabeth-busse.md) |
-| 168 | Jean-Baptiste | **BOTTIN** | ?–? | Nice, Saint-Barthélemy, France | I740 | [page](people/jean-baptiste-bottin-nice.md) |
+| 168 | Jean-Baptiste 🔗⚠ | **BOTTIN** | ?–? | Nice, Saint-Barthélemy, France | I740 | [page](people/jean-baptiste-bottin-nice.md) |
 | 169 | Françoise | **GILLI** | ?–? | Nice, Saint-Barthélemy, France | I741 | [page](people/francesca-gilli-bottin-nice.md) |
 | 172 | Henry | **BURGESS** | 1780–1863 | Hinckley, Leicestershire, England | I81 | [page](people/henry-burgess.md) |
 | 173 | Frances | **RIDSDALE** | 1784–1847 | Wakefield, All Saints, Yorkshire, England | I82 | [page](people/frances-ridsdale.md) |
@@ -669,8 +669,9 @@ From here only known ancestors are listed. Empty slots omitted.
 | Slot | Person | Issue | Resolution |
 |------|--------|-------|------------|
 | 28–30 | Francisco Cerpa, Ana González, Francisco Pérez | Parent links on the JSON walk are unconfirmed | Chanco 1909 acta; Parral civil; González birth libro 3 |
+| 47, 94 | Catherine Enright (I119); her father Enright (I120) | Father unsupported: no record names him. Mother Catherine (I121) is supported by the 1901 and 1911 census | Cork birth or baptism record for Catherine (c. 1871) naming her father |
 | 58 | Juan González Cardenas (I693) | Death names father Pablo; Illapel 1878 burial may be a different Pablo | Record joining Rinconada and Illapel |
-| 124 | Teodoro Escobar (I710) | 1786 Petorca baptism vs Teodoro named on Felipe’s 1895 death; 1786 father named only Pablo Escobar | Parish image / later record |
+| 168, 336–337 | Jean-Baptiste Bottin (I740); parents Joanne Battista (I742) and Brigitte Stoudo (I743) | Parent link inferred from the 1816 baptism of a namesake, which names this couple as parents of that infant | Jean-Baptiste's own baptism naming his parents (not on S. Bartolomeo film 9101848 from 1814) |
 | 268 | Morgan Morgans (I659) | Linked to William via 1795 baptism at Llywel; 1776 baptism is plausible match but patronymic names are common | Corroboration from Llywel burial register or land records |
 | 648 | Jean Pierre MONTAGNON | Link to parents (1296–1297) is circumstantial | [FamilySearch Center visit](sources/wishlist/montagnon-aubonne-registers.md) |
 | 1280 | Caspar Stump (I686) | Published as son of Augustin I153; 1628 Augustin identity remains held | Sulgen baptisms and household reconstruction |

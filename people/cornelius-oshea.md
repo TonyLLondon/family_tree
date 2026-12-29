@@ -54,7 +54,7 @@ Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork C
 ## Family
 
 - Parents: Michael Shea (1811–1881); Norry Buckley (1821–1893).
-- Wife: [Catherine Enright](catherine-enright.md) (1865–1956).
+- Wife: [Catherine Enright](catherine-enright.md) (c. 1871–1956).
 - Daughter: [Mary O'Shea](mary-oshea.md) (1893–1968).
 - Daughter: Teresa Rose O'Shea (1894–1974).
 - Daughter: Madeline "Maddy" O'Shea (1897–1977).

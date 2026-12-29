@@ -20,7 +20,7 @@ The informant at his death was **Ramona Perez**, age 43, a laundress (labandera)
 
 ## Children
 
-- **Francisco Pérez** (I350)
+- **Francisco Pérez** (I350): link **unconfirmed**. A 1879 Parral baptism of a Francisco Antonio names a different father, Manuel Jesús, and it is not yet shown whether that is the same man. See [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md).
 
 ## Evidence
 

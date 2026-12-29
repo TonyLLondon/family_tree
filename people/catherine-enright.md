@@ -2,7 +2,7 @@
 name: Catherine Enright
 treeId: I119
 gedcom: "@I119@"
-born: 1865
+born: "~1871"
 died: 1956
 sex: female
 father: enright
@@ -21,11 +21,11 @@ She enters the vault again through **1901** and **1911** census captures that gr
 
 ## Life
 
-- **1865** — Birth year per Ancestry profile (previously recorded as 1871 in the tree file).
+- **~1871** — birth year estimated from the 1901 census (age 30) and the 1911 census (age 40). An Ancestry profile gives **1865**, which fits neither census age, so it is noted here and not used.
 
 ## Family
 
-- Parents: [Enright](enright.md); [Catherine](catherine.md).
+- Parents: [Enright](enright.md); [Catherine](catherine.md). The parent link is **unconfirmed**: the 1901 census supports her mother, Catherine, as a widow heading the household with this Catherine as her daughter, but no record yet names her father.
 - Husband: [Cornelius O'Shea](cornelius-oshea.md) (1856–1929).
 - Daughter: [Mary O'Shea](mary-oshea.md) (1893–1968).
 - Daughter: Teresa Rose O'Shea (1894–1974).

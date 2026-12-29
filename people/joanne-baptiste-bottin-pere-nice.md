@@ -16,13 +16,13 @@ research_status: primary_parent_act
 
 # Joanne Battista Bottin
 
-**Joanne Battista Bottin** (*Joanne Baptista Bottin* in the Latin register) is named as father on the **15–16 Jul 1816** baptism of **Joannes Baptista Bottin** (born **15 Jul 1816**), parish **S. Bartolomeo**, Nice, with wife **Birgitta Baptista Stoudo**. The same act fits [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) as the **father** on the register (not the infant): he already appears as parent of **Angela Maria** (**1824**) and of the **1829** twins including [Charles Bottin](charles-bottin.md).
+**Joanne Battista Bottin** (*Joanne Baptista Bottin* in the Latin register) is named as father on the **15–16 Jul 1816** baptism of **Joannes Baptista Bottin** (born **15 Jul 1816**), parish **S. Bartolomeo**, Nice, with wife **Birgitta Baptista Stoudo**. The tree also makes him father of [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) (**I740**), and so grandfather of [Charles Bottin](charles-bottin.md). That link is **unconfirmed**: the act names this couple only as parents of the infant **Joannes Baptista**, and Jean-Baptiste's own baptism has not been found.
 
 ## Family
 
 - Wife: [Brigitte Stoudo](brigitte-stoudo-nice.md).
-- On tree: [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) (**I740**), father of Charles.
-- Same **1816** act: younger son **Joannes Baptista** (namesake; not on tree).
+- On tree: [Jean-Baptiste Bottin](jean-baptiste-bottin-nice.md) (**I740**), father of Charles; the link from him to this couple is unconfirmed.
+- Same **1816** act: the infant **Joannes Baptista** (namesake; not on tree).
 
 ## Evidence
 

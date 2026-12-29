@@ -22,7 +22,7 @@ The published tree places **[Ana Delia González](ana-gonzalez-i349.md)** as the
 
 ## Family
 
-- Father: [Pablo González](pablo-gonzalez-1798.md).
+- Father: [Pablo González](pablo-gonzalez-1798.md). The parent link is **unconfirmed**: the 1898 death registration names this Pablo, but it is not yet shown to be the Pablo González who died at Illapel in 1878.
 - Mother: [Pabla Cardenas](pabla-cardenas.md).
 - Wife: [Maria Ynes Parra](maria-ynes-parra.md).
 
