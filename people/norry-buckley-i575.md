@@ -30,6 +30,7 @@ She is held, unconfirmed, to be the Norry baptised at Iveleary on **9 April 1819
 
 ## Evidence
 
+- [Death registration index, Macroom, 1893](../sources/corpus/1893-death-registration-norah-shea-macroom/reference.md): born about 1821.
 - [Baptism index, Iveleary, 9 April 1819](../sources/corpus/1819-baptism-norry-buckley-iveleary/reference.md): parents of a Norry Buckly; identification unconfirmed.
 - [Marriage index, 23 February 1841](../sources/corpus/1841-marriage-shea-buckley-cork/reference.md).
 - [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.

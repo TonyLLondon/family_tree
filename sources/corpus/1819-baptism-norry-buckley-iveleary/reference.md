@@ -16,6 +16,10 @@ This is the **typed index entry**. The register page has not been seen.
 
 Norry Buckley married Michael Shea in 1841 and their children were baptised at Iveleary from 1846. This is the only Iveleary baptism of a Norry Buckley seen in searches on 29 December 2026. No record yet states that the two are the same woman. A Norry Buckley was baptised at Caheragh on the same day to other parents.
 
+A second index (Ireland, Births and Baptisms, 1620-1881) has the same entry as **Narry Buckley**, parents James Buckley and Mgt. Murphy, at Inchigeelagh. It also shows James Buckley with a Murphy wife there through 1833, so the family stayed in the parish.
+
+Her death registration of 1893 gives a birth year of about 1821, two years later than this baptism ([reference](../1893-death-registration-norah-shea-macroom/reference.md)).
+
 ## Related
 
 - [Norry Buckley](../../../people/norry-buckley-i575.md)

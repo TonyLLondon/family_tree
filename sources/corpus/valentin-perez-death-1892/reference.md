@@ -67,7 +67,7 @@ Source: [images/user-crop-entry-165-2026.png](images/user-crop-entry-165-2026.pn
 | Parents | Ignacio Perez + Isabel Mora | **Ygnacio Perez** i **Ysabel Mora** ✓ |
 | Spouse | Rosario Gonzalez | **Rosario Gonzalez** ✓ |
 
-**Key finding:** Parents and spouse **confirmed** on the film — **F266** and **F252** hold. Birth year shifts to **~1817** (age **75** on film, not index **65**).
+**Key finding:** Parents and spouse **confirmed** on the film, so **F266** holds. The entry names no children, so it does not support Francisco as his son (**F252**). Birth year shifts to **~1817** (age **75** on film, not index **65**).
 
 ---
 

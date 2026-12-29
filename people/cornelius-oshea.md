@@ -47,6 +47,10 @@ By the **1911 census** Cornelius was living as a **lodger** at **4 James Street,
 
 Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork City — a home for the aged poor run by the order. His death record describes him as "Married, Teacher, aged 66 years — late of Inchigeela, Co. Cork." He was buried at **St. Joseph's Cemetery, Cork City**.
 
+![The Little Sisters of the Poor home, Cork](../media/context/cork-little-sisters/little-sisters-of-the-poor-cork-postcard.png)
+
+*The Little Sisters of the Poor, Cork, from an undated postcard by Wilkie and Son, King Street. Copy watermarked © The Irish Historical Picture Company.*
+
 ## Family
 
 - Parents: Michael Shea (1811–1881); Norry Buckley (1821–1893).

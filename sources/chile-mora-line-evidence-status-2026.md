@@ -16,9 +16,9 @@ This file is the checklist so "no fake lines" stays operational, not just intent
 |--------|-----------|--------|
 | Valentín Pérez (**~1817**–1892) is son of **Ignacio Pérez** and **Isabel Mora** | Civil death **Q2SG-MPW3** entry 165: *"Ygnacio Perez i Ysabel Mora"* — film transcribed. Age on film: **75** → born ~**1817** (index had 1827). | **Proven** |
 | Valentín's spouse **Rosario González** | Same record **Q2SG-MPW3**: *"Casado con Rosario Gonzalez"* | **Proven** |
-| Valentín + Rosario → Francisco Pérez (tree **I350**) | Tree union **F252** + broader Chilean extension | **Proven in tree** |
+| Valentín + Rosario → Francisco Pérez (tree **I350**) | Tree union **F252** only. The 1892 death entry names no children, and an [1879 Parral baptism](corpus/1879-baptism-francisco-antonio-perez-parral/reference.md) of a Francisco Antonio names another father. | **Unconfirmed** |
 
-These justify **F266** (Ignacio + **I701** → Valentin) and **F252** in JSON. Valentín's birth year corrected to **~1817** in tree and person page.
+These justify **F266** (Ignacio + **I701** → Valentin) in JSON. **F252** stays marked unconfirmed. Valentín's birth year corrected to **~1817** in tree and person page.
 
 ## 3. Indexed parents for Valentin's Isabel (I701) — **not** in the tree yet
 

@@ -527,6 +527,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1891 Census — Fensom household, 11 Eden Grove, Islington](corpus/1891-census-fensom-eden-grove/) — `1891-census-fensom-eden-grove`
 - [1891 Census — Martin household, Orpington, Kent](corpus/1891-census-martin-orpington/) — `1891-census-martin-orpington`
 - [Maldon County Court — Coolbear greens dispute](corpus/1891-chelmsford-chronicle-coolbear-maldon-county-court/) — `1891-chelmsford-chronicle-coolbear-maldon-county-court`
+- [Death registration index: Norah Shea, Macroom, July to September 1893](corpus/1893-death-registration-norah-shea-macroom/) — `1893-death-registration-norah-shea-macroom`
 - [1895-death-laureano-cerpa-orellana-chanco](corpus/1895-death-laureano-cerpa-orellana-chanco/) — `1895-death-laureano-cerpa-orellana-chanco`
 - [Journal d'Yverdon, 29 May 1895 — death of Jeanne Jaccard](corpus/1895-journal-yverdon-jeanne-jaccard-death/) — `1895-journal-yverdon-jeanne-jaccard-death`
 - [Looking Ahead — Paddington Times, 22 October 1897](corpus/1897-paddington-times-knecht-subsidence-chichester/) — `1897-paddington-times-knecht-subsidence-chichester`
