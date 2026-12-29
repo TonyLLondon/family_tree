@@ -6,7 +6,7 @@ Moved from the person page in the editorial rewrite. Record numbers, search logs
 
 ## Record and census detail
 
-- Census 1891 — 1 Alfrons Cottages, Orpington (RG 12/634, p. 61, schedule 171): Rosina Martin, daughter, infant, born Orpington. Father Peter Martin (48, chimney sweep), mother Clara Martin (40). [Source card](../../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1891-census-martin-orpington/transcription.md).
+- Census 1891 — 1 Alpine Cottages, Orpington (RG 12/634, p. 61, schedule 171): Rosina Martin, daughter, infant, born Orpington. Father Peter Martin (48, chimney sweep), mother Clara Martin (40). [Source card](../../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1891-census-martin-orpington/transcription.md).
 - Census 1881 — Alpine Cottage, Frog Lane, Orpington (RG 11/859, p. 36, schedule 161): The household before Rosina's birth. Peter Martin (41, master chimney sweep, born Sevenoaks), Clara Webb (27, unmarried, housekeeper, born Chelsfield). Four Martin children from Peter's first wife; three Webb children (Arthur, William, Albert) from Clara. [Source card](../../sources/corpus/1881-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1881-census-martin-orpington/transcription.md).
 - Census 1901 — not found. The Martin family is missing from all 1901 results for Rosina Martin born ~1891 in Kent.
 - Census 1921 — Southend: Rosina Coolbear, wife, 30, born Orpington, Kent. Brother Edward Martin (31, stoker) in the household. [Source card](../../sources/corpus/1921-census-coolbear-southend/reference.md).
@@ -17,7 +17,7 @@ Moved from the person page in the editorial rewrite. Record numbers, search logs
 - Peter's birthplace: Sevenoaks (1881) vs Woolwich (1891). A baptism or birth record would resolve.
 - Remarriage search suggestion: A GRO marriage index search for Rosina Coolbear, ~1928–1939, Islington/Holloway district would identify the new surname and locate her in the 1939 Register.
 - 1901 search suggestion: A death index search for Peter Martin ~1891–1901 in the Bromley/Dartford district would clarify.
-- Children with birth details: Archibald Jr (b. 8 Feb 1912, Rochford), [May](../../people/may-coolbear-i100.md) (b. 25 Jan 1916, Southend), Henry Charles (b. 16 Oct 1918, Southend), Irene Barbara (b. 23 Jan 1921, Southend). Marriage **F51**.
+- Children with birth details: Archibald Jr (b. 8 Feb 1912, Rochford), [May](../../people/may-coolbear-i100.md) (b. 25 Jan 1916, Southend), Henry Charles (b. 1917, Southend; the 1921 census age of 3 years 7 months rules out the 16 Oct 1918 date held before), Irene Barbara (b. 23 Jan 1921, Southend). Marriage **F51**.
 - Half-siblings from Peter's first marriage to Catherine Hosten (m. Q1 1857): James (~1859, Bletchingley, Surrey), Samuel (~1862), Catherine (~1866, Orpington), Emma (~1868, Orpington), Peter Jr (~1870, Orpington).
 - Full siblings (Peter & Clara): Arthur (~1877), William (~1879), Albert (~1881), Harry (~1884), Edward (~1888).
 - Contradiction to report, not resolved: the page says Rosina was in a household with seven brothers in 1891. The family listing gives eight brothers (James, Samuel, Peter Jr, Arthur, William, Albert, Harry, Edward), so the 1891 household count and the family listing do not agree.
@@ -30,7 +30,7 @@ Tree id **I104** — marriage **F51**. Union **F113** (Thomas Martin / Elizabeth
 
 ## Original Evidence section, verbatim (links adjusted)
 
-- **1891 Census** — 1 Alfrons Cottages, Orpington (RG 12/634, p. 61, schedule 171): Rosina Martin, daughter, infant, born Orpington. Father Peter Martin (48, chimney sweep), mother Clara Martin (40). [Source card](../../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1891-census-martin-orpington/transcription.md).
+- **1891 Census** — 1 Alpine Cottages, Orpington (RG 12/634, p. 61, schedule 171): Rosina Martin, daughter, infant, born Orpington. Father Peter Martin (48, chimney sweep), mother Clara Martin (40). [Source card](../../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1891-census-martin-orpington/transcription.md).
 - **1881 Census** — Alpine Cottage, Frog Lane, Orpington (RG 11/859, p. 36, schedule 161): The household before Rosina's birth. Peter Martin (41, master chimney sweep, born Sevenoaks), Clara Webb (27, unmarried, housekeeper, born Chelsfield). Four Martin children from Peter's first wife; three Webb children (Arthur, William, Albert) from Clara. [Source card](../../sources/corpus/1881-census-martin-orpington/reference.md) · [transcription](../../sources/corpus/1881-census-martin-orpington/transcription.md).
 - **1921 Census** — Southend: Rosina Coolbear, wife, 30, born Orpington, Kent. Brother Edward Martin (31, stoker) in the household. [Source card](../../sources/corpus/1921-census-coolbear-southend/reference.md).
 - [Archibald Percy Coolbear](../../people/archibald-percy-coolbear.md) — RAF file, pensions card, medals.

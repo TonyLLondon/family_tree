@@ -62,7 +62,7 @@ A child ("Tommie") was born at Jubbulpore around September 1873 (birth announced
 
 In 1901 he was head of household at Denny Street, Tralee Urban, with four persons (William, Catherine, daughter Kathleen, and a servant). He was 57 and described himself as "Physician & Surgeon, LRCPI LRCSI" ([1901 census transcription](../sources/corpus/ireland-census-1901-34e603dc32/transcription.md)).
 
-In 1911 the same Denny Street household had five persons (William, Katie, Kathleen, a boarder, and a servant). He was 67, had been married 42 years, and had 8 children born alive, 6 still living ([1911 census transcription](../sources/corpus/census-for-whites-in-1911-in-ireland-20007ea92c/transcription.md)).
+In 1911 the same Denny Street household had five persons (William, Katie, Kathleen, and two servants). He was 67, had been married 42 years, and had 8 children born alive, 6 still living ([1911 census transcription](../sources/corpus/census-for-whites-in-1911-in-ireland-20007ea92c/transcription.md)).
 
 He died in Tralee, Kerry, aged 85 (*Irish Independent*, 4 April 1931). His estate was probated at £6,042 as "Col. Wm. O'Byrne White, late R.A.M.C., Denny St., Tralee" (*Irish Independent*, 6 August 1932).
 

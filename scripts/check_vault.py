@@ -85,6 +85,12 @@ def chart_patterns(root: Path) -> list[re.Pattern]:
     return [re.compile(m) for m in re.findall(r"/((?:\\.|[^/\\\n])+)/i?\.test\(n", source.read_text())]
 
 
+def country_codes(root: Path) -> set[str]:
+    """Countries the chart colours from the place lookup when no name rule matches."""
+    source = (root / "web" / "lib" / "birthPlaceChartColors.ts").read_text()
+    return {"gb", *re.findall(r'^  ([a-z]{2}): "\w+",', source, re.M)}
+
+
 def load_yaml(path: Path):
     try:
         data = yaml.safe_load(path.read_text())
@@ -171,7 +177,8 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
         place = (person.get("birthPlace") or "").strip()
         if pid in direct and not place:
             add("birthplace-missing", subject, name)
-        elif pid in direct and patterns and not any(r.search(place.lower()) for r in patterns):
+        elif (pid in direct and patterns and not any(r.search(place.lower()) for r in patterns)
+              and (geo or {}).get(place, {}).get("cc") not in country_codes(root)):
             add("birthplace-unmapped", subject, f"{name}: {place}")
         if pid in direct and geo is not None:
             for key in ("birthPlace", "deathPlace", "burialPlace"):

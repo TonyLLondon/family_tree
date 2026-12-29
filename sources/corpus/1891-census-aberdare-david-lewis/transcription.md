@@ -61,7 +61,7 @@ Age 28 (b. ~1863) vs tree estimate of 1862. Consistent ±1 year across censuses.
 
 ### Address
 
-The enumerator's book header shows **Glan Road**, Aberdare. Later censuses (1911, 1921) give the house number as **41 Glan Road** (or "Glen Road" in the 1911 spelling). The 1891 schedule does not include a house number, only the street name.
+The enumerator's book header shows **Glan Road**, Aberdare. Later censuses (1911, 1921) give the house number as **41 Glan Road** (or "Glan Road" in the 1911 spelling). The 1891 schedule does not include a house number, only the street name.
 
 ## Cross-references
 

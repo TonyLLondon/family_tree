@@ -7,6 +7,8 @@
 
 ## Household
 
+The held scan ends after Ellen; Fanny is from the index transcript of the following page, which is not held.
+
 | Name | Relation | Condition | Sex | Age | Occupation | Birthplace |
 |------|----------|-----------|-----|-----|-----------|------------|
 | David Fensom | Head | Married | M | 46 | House Decorator | Luton, Hertfordshire |

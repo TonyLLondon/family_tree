@@ -1,8 +1,8 @@
-# 1911 Census — Mary Cushen, 25 Pond Street, Dowlais
+# 1911 Census — Mary Cushen, 15 Pond Street, Dowlais
 
-**Reference:** RG 14/32453. Signed by Mary Cushen. Address: 25 Pond St, Dowlais.
+**Reference:** RG 14/32453. Signed by Mary Cushen. Address: 15 Pond St, Dowlais.
 
-Mary Cushen stated she had been married for 15 years, 9 children born alive, 6 still living.
+Mary Cushen stated she had been married for 33 years, 15 children born alive, 9 still living and 6 died.
 
 | Name | Relation | Condition | Sex | Age | Occupation | Birth place | Nationality |
 |------|----------|-----------|-----|-----|------------|-------------|-------------|

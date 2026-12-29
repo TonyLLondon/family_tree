@@ -27,7 +27,7 @@ transcribed_by: human reading of census scan from census.nationalarchives.ie (To
 
 No infirmities recorded for any member.
 
-**Enumerator:** George [Hayes?], Cork — same enumerator as parents' household (Form B 22).
+**Enumerator:** George [Hayes?], Cork — same enumerator as parents' household (Form B 20).
 **Signature of Head of Family:** C.[?] White.
 
 ---
@@ -38,7 +38,7 @@ No infirmities recorded for any member.
 
 **Celsus White** (I412), age 30, born 1881 in **Tipperary** — confirmed by both census and GEDCOM. His qualification **LDSI** (Licentiate in Dental Surgery of Ireland) is recorded in the occupation column. He is the second son of [William O'Byrne White](../../../people/william-obyrne-white.md) and [Catherine Mary Roche](../../../people/catherine-mary-roche.md) to pursue a professional career: his elder brother **William Xavier** (I410) became a solicitor in Maryborough, and **Gerald** (I12) became a solicitor-registrar in Madras. The father was a surgeon (LRCPI LRCSI) — three professional sons from one retired Army medical officer.
 
-Celsus has set up practice at **27 Denny Street** — the same street as his parents' household (Form B 22, likely a neighbouring house). He had his own surgery and his own household with two servants, indicating a successful early practice.
+Celsus has set up practice at **27 Denny Street** — the same street as his parents' household (Form B 20, likely a neighbouring house). He had his own surgery and his own household with two servants, indicating a successful early practice.
 
 ### Catherine White (wife) — recently married, local
 
@@ -59,7 +59,7 @@ The household employs **two** female servants:
 
 ### Relationship to parents' household
 
-Celsus's parents [William O'Byrne White](../../../people/william-obyrne-white.md) (67) and [Katie White](../../../people/catherine-mary-roche.md) (69) are recorded at **Denny Street** on the same census night under Form B 22 — five houses along the street. Sister [Kathleen](../../../people/william-obyrne-white.md) (29) remains with the parents. The two Denny Street households represent a family compound: the retired surgeon-father and the practising dentist-son side by side.
+Celsus's parents [William O'Byrne White](../../../people/william-obyrne-white.md) (67) and [Katie White](../../../people/catherine-mary-roche.md) (69) are recorded at **Denny Street** on the same census night under Form B 20 — five houses along the street. Sister [Kathleen](../../../people/william-obyrne-white.md) (29) remains with the parents. The two Denny Street households represent a family compound: the retired surgeon-father and the practising dentist-son side by side.
 
 ## Cross-references
 

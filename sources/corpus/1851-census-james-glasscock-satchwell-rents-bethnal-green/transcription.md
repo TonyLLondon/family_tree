@@ -17,3 +17,5 @@ Eliza is listed under her married name **Thorbourn** — she was already widowed
 Son James is the **James George Glasscock** baptised on the same day as Eliza (15 Jan 1832) at Bethnal Green. He was a cabinet maker — the same trade George Knecht would later practise.
 
 James the father was a **painter**, born at Bethnal Green ~1792. He was baptised at Stepney on 4 Jan 1795, son of **John (Jno.) Glasscock** and **Sarah**.
+
+**Checked against the scan:** this page ends at Eliza (surname written like "Shoubourn"). Elizabeth, aged 3, comes from the index and is presumably on the next page, which we do not hold.

@@ -17,9 +17,9 @@ children:
 
 Thomas Cushen was born about 1821 in Cork, Ireland. He emigrated to south Wales with his older brother Patrick Cushen (born about 1811, Cork), arriving at Trevethin near Pontypool by about 1839. The [1841 census](../media/docs/1841-census-cushen-household-trevethin-pontypool-ho107-744.jpg) found them together in a cluster of Irish families: Patrick with his wife Helen and two young children, and Thomas listed as 15 (the 1841 census rounded ages). Patrick's eldest son Michael had been born in Cork about 1838; the family's first Welsh-born child arrived about 1840, dating their crossing.
 
-By 1847 Thomas had married [Anne Mainwaring](ann-mainwaring.md), a Welsh woman from Llansamlet near Swansea. Their first child, Mary, was born at Abersychan (near Trevethin), showing that Thomas was still in the Pontypool area. But by 1851 he had moved thirty miles west to Dowlais, the great ironworks town on the northern rim of Merthyr Tydfil. The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) records him as a filler, the man who charged blast furnaces with ore and coke, with three Cork lodgers sharing his house. Dowlais was then the largest ironworks in the world, drawing labour from across Ireland and rural Wales.
+By 1847 Thomas had married [Anne Mainwaring](ann-mainwaring.md), a Welsh woman from Llansamlet near Swansea. Their first child, Mary, was born at Abersychan (near Trevethin), showing that Thomas was still in the Pontypool area. But by 1851 he had moved thirty miles west to Dowlais, the great ironworks town on the northern rim of Merthyr Tydfil. The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) records him as a filler, the man who charged blast furnaces with ore and coke, with Irish lodgers from Cork and Tipperary sharing his house. Dowlais was then the largest ironworks in the world, drawing labour from across Ireland and rural Wales.
 
-Thomas spent the rest of his life at Dowlais. The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) shows him as a fireman (tending the furnace fire) with five sons, including [David](david-cushen.md), aged 5. By [1871](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) he was 50, still a blast furnace filler, with six sons, three of the eldest already working as labourers. Anne died between 1871 and 1881. Thomas appears on the [1881 census](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg) as a widower at 60, living with his eldest son Thomas Jr and described as born "Cork, Cork, Ireland".
+Thomas spent the rest of his life at Dowlais. The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) shows him as a fireman (tending the furnace fire) with four sons, including [David](david-cushen.md), aged 5. By [1871](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) he was 50, still a blast furnace filler, with six sons, three of the eldest already working as labourers. Anne died between 1871 and 1881. Thomas appears on the [1881 census](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg) as a widower at 60, living with his eldest son Thomas Jr and described as born "Cork, Cork, Ireland".
 
 He died in the third quarter of 1889 at Merthyr Tydfil, aged about 70, and was buried at Dowlais, nearly fifty years after he left Cork.
 
@@ -31,9 +31,9 @@ In 1841, at about 20, he was recorded at Trevethin in Patrick's household cluste
 
 About 1847, at about 26, he married Anne Mainwaring at Llansamlet, Glamorgan. Their daughter Mary was born at Abersychan.
 
-The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) recorded him at Caeharris, Merthyr Tydfil, as a filler, at about 30, with his wife Anne, two children and three Cork lodgers.
+The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) recorded him at Caeharris, Merthyr Tydfil, as a filler, aged 26, with his wife Anne, two children and lodgers from Cork and Tipperary.
 
-The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) recorded him at Dowlais as a fireman, at about 40, with five sons, including David, aged 5.
+The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) recorded him at Dowlais as a fireman, aged 35, with four sons, including David, aged 5.
 
 The [1871 census](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) recorded him at Dowlais Ward, at about 50, as a blast furnace filler, with six sons, three of them working.
 

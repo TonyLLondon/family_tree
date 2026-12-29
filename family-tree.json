@@ -7641,7 +7641,16 @@
         "F238"
       ],
       "personPage": "people/jean-montagnon.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Vufflens-la-Ville, Vaud, Switzerland",
+          "period": "1664–1676"
+        }
+      ],
+      "alsoKnownAs": [
+        "Jean Montignod"
+      ]
     },
     "I649": {
       "id": "I649",
@@ -8929,7 +8938,13 @@
         "Denise Régamey"
       ],
       "personPage": "people/denise-regamay.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Vufflens-la-Ville, Vaud, Switzerland",
+          "period": "1664"
+        }
+      ]
     }
   },
   "unions": {

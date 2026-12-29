@@ -17,3 +17,5 @@ Administrative County: Glamorganshire. Civil Parish: Merthyr Tydfil. Municipal B
 | Ellen | Cushen | Daughter | — | F | 2 | — | Dowlais, Glamorganshire |
 
 Elizabeth (age 4) is [Elizabeth Lilian "Lily" Cushen](../../people/elizabeth-lilian-cushen.md). Harriet and Ellen are twins. David T (11) was already working as a bricklayer's labourer alongside his father. By 1911, David T was a widower at 31.
+
+**Checked against the scan:** this page shows schedule 57 (15 Pond Street) as far as David T; the other children come from the index and are presumably on the next page, which we do not hold. The index's "Hezekiah, 18" does not fit the 1881 household and may be the baby Ezekiel of 1881. At 16 Pond Street (schedule 56), Mary J. Cushion, 13, is listed as niece in the household of Hezekiah Morgan, 19, with Jane and Samuel Morgan.

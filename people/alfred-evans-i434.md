@@ -20,9 +20,9 @@ Alfred was 60 in the 1881 census, when he was still head of the household and st
 
 ## Family
 
-Catherine Burton was born about 1824 at Clapton, Middlesex or Essex. Their children were Jessie (born about 1849 at St Luke's, Middlesex, and a mantle maker by 1871), Alfred Jr (about 1853), Arthur (about 1855, a cabinet maker by 1881), [William](william-evans-i289.md) (born in the first quarter of 1857), Reuben (about 1861), Walter (about 1864, listed in 1871 but not in 1881), Thomas (about 1864, a printer aged 17 in 1881, absent in 1871) and Catherine May (about 1869, a scholar aged 12 in 1881, absent in 1871).
+Catherine Burton was born about 1824 at Clapton, Middlesex or Essex. Their children were Jessie (born about 1849 at St Luke's, Middlesex, and a mantle maker by 1871), Alfred Jr (about 1853), Arthur (about 1855, a cabinet maker by 1881), [William](william-evans-i289.md) (born in the first quarter of 1857), Reuben (about 1864), Walter (about 1864, listed in 1871 but not in 1881) and Catherine May (about 1869, a scholar aged 12 in 1881, absent in 1871).
 
-Thomas may be the Walter of the 1871 census under a different given name. Catherine May should have been about two in 1871, but she does not appear in that census, so she may have been staying with relatives on census night.
+Catherine May should have been about two in 1871, but she does not appear in that census, so she may have been staying with relatives on census night.
 
 Tree id I434. The marriage to Catherine Burton is union F190.
 
@@ -37,5 +37,5 @@ Tree id I434. The marriage to Catherine Burton is union F190.
 - [1851 census, Windsor Street, Islington](../sources/corpus/1851-census-alfred-evans-household-islington/transcription.md): HO107/1501, folio 731, p. 38. Alfred (30, painter and glazier, born Shoreditch, Middlesex), Catherine and Jessie (2).
 - [1861 census, 1 Clarks Place, Anglers Gardens, Islington](../sources/corpus/1861-census-alfred-evans-household-islington/transcription.md): RG9/146, folio 37, p. 70. Alfred (40, house painter), Catherine (37, needlework), Jessie (12), Alfred Jr (8), Arthur (6) and William (4). The census was indexed as "Horton", but the image reads Hoxton, the northern part of Shoreditch parish, which fits the Shoreditch birthplace given in the other censuses.
 - [1871 census, Paradise Place, Islington](../sources/corpus/1871-census-alfred-evans-household-islington/transcription.md): RG10/285, folios 91 to 92, pp. 30 to 31. Alfred (50, house painter, born Shoreditch), Catherine (47), and all six children.
-- [1881 census, 6 Paradise Place, Islington](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md): RG11/265, folio 9, p. 12. Alfred (60, painter), Catherine (58), Arthur (26, cabinet maker), William (24), Reuben, Catherine May (12, scholar) and Thomas (17, printer): seven people in the household.
+- [1881 census, 6 Paradise Place, Islington](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md): RG11/265, folio 9, p. 12. Alfred (60, painter), Catherine (58), Arthur (26, cabinet maker), William (24, packing case maker), Reuben (17, card cutter) and Catherine May (12, scholar): six people in the household.
 - Findmypast transcripts for each of the four censuses are cited in the corpus references above.

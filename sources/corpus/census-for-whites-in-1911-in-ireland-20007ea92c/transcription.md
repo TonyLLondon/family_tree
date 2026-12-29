@@ -9,20 +9,20 @@ transcribed_by: human reading of census scan (Tony Lewis, March 2026)
 
 **Address:** Denny Street, Tralee Urban, County Kerry, Ireland.
 
-**Form A, No. on Form B:** 22.
+**Form A, No. on Form B:** 20.
 
 **Source image:** [media/docs/1911-census-white-household-denny-street-tralee.jpg](../../../media/docs/1911-census-white-household-denny-street-tralee.jpg) (converted from [media/docs/census for whites in 1911 in ireland.pdf](../../../media/docs/census%20for%20whites%20in%201911%20in%20ireland.pdf)).
 
 ---
 
-## Household (3 family + 1 boarder + 1 servant)
+## Household (3 family + 2 servants)
 
 | No. | Name | Relation to Head | Religious Profession | Education | Age (M) | Age (F) | Rank, Profession, or Occupation | Marital Status | Years Married | Children Born Alive | Children Still Living | Where Born | Irish Language |
 |-----|------|-----------------|---------------------|-----------|---------|---------|-------------------------------|---------------|---------------|--------------------|-----------------------|------------|---------------|
-| 1 | William White | Head | Roman Catholic | Read & Write | 67 | — | Physician & Surgeon, LRCPI LRCSI | Married | 42 | 8 | 6 | Carlow | — |
+| 1 | William White | Head | Roman Catholic | Read & Write | 67 | — | Physician & Surgeon, LRCP Ed. LRCSI | Married | 42 | 8 | 6 | Carlow | — |
 | 2 | Katie White | Wife | Roman Catholic | Read & Write | — | 69 | — | Married | 42 | 8 | 6 | Dublin City | — |
 | 3 | Kathleen White | Daughter | Roman Catholic | Read & Write | — | 29 | — | Single | — | — | — | Tipperary Town | — |
-| 4 | [?] Hanlon | Boarder | Roman Catholic | Read & Write | — | 21 | [Nurse? / sick attendant?] | Single | — | — | — | [Donegal?] | — |
+| 4 | Teresa Hanlon | Domestic servant | Roman Catholic | Read & Write | — | 21 | House and parlour maid | Single | — | — | — | King's County | — |
 | 5 | Margaret Sullivan | Servant | Roman Catholic | Read & Write | — | 18 | Cook / Domestic Servant | Single | — | — | — | Co. Cork | Irish & English |
 
 No infirmities recorded for any member.
@@ -36,7 +36,7 @@ No infirmities recorded for any member.
 
 ### William O'Byrne White — age and career
 
-William (I135) is recorded at age **67**, consistent with a birth of ~May 1844 (he would turn 67 two months after census night). He had been retired from the Army Medical Department since **25 April 1885** — twenty-six years by this census — but still described himself by his medical qualifications rather than as "retired." The qualifications in the occupation column appear to read **LRCPI LRCSI**, consistent with the 1901 return.
+William (I135) is recorded at age **67**, consistent with a birth of ~May 1844 (he would turn 67 two months after census night). He had been retired from the Army Medical Department since **25 April 1885** — twenty-six years by this census — but still described himself by his medical qualifications rather than as "retired." The qualifications in the occupation column appear to read **LRCP Ed. LRCSI**, consistent with the 1901 return.
 
 ### Katie (Catherine Mary Roche) — fertility return
 
@@ -48,9 +48,9 @@ The fertility columns — **8 children born alive, 6 still living** — are reco
 
 Kathleen is now **29**, consistent with age 19 in the 1901 census (born ~1882). Still single and living at home. Her birthplace is specified more precisely as **Tipperary Town** rather than just "Tipperary" (1901). She was born during William's India service — either during home leave or while Catherine was back in Ireland.
 
-### [?] Hanlon — boarder
+### Teresa Hanlon — parlour maid
 
-A 21-year-old female boarder whose first name is difficult to read from the handwriting. Her occupation appears to relate to nursing or medical attendance — which would make practical sense in the household of an elderly retired surgeon (William was 67, Catherine 69). Birthplace appears to read **Donegal** but the handwriting is uncertain. Not related to the White family.
+A 21-year-old house and parlour maid born in King's County (Offaly).
 
 ### Margaret Sullivan — servant
 
@@ -63,10 +63,9 @@ A domestic servant/cook from **County Cork**, age 18. The Irish Language column 
 | Head | William White, 57 | William White, 67 |
 | Wife | Catherine White, 59 | Katie White, 69 |
 | Daughter | Kathleen White, 19 | Kathleen White, 29 |
-| Servant | Ellen Sullivan (Kerry), 18 | Margaret Sullivan (Cork), 18 |
-| Boarder | — | [?] Hanlon (Donegal?), 21 |
+| Servants | Ellen Sullivan (Kerry), 18 | Teresa Hanlon (King's County), 21; Margaret Sullivan (Cork), 18 |
 
-The household core remained stable across a decade: William, Catherine, and Kathleen at Denny Street. The only changes are a new servant and the addition of a boarder — possibly a nurse or attendant as the couple aged into their late sixties.
+The household core remained stable across a decade: William, Catherine, and Kathleen at Denny Street. By 1911 they kept two servants.
 
 ## Cross-references
 
@@ -75,5 +74,5 @@ The household core remained stable across a decade: William, Catherine, and Kath
 | William White (head) | I135 | [william-obyrne-white.md](../../people/william-obyrne-white.md) |
 | Katie White (wife) | I136 | [catherine-mary-roche.md](../../people/catherine-mary-roche.md) |
 | Kathleen White (daughter) | — | Not in tree |
-| [?] Hanlon (boarder) | — | Not in tree |
+| Teresa Hanlon (servant) | — | Not in tree |
 | Margaret Sullivan (servant) | — | Not in tree |

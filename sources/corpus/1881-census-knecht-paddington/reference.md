@@ -1,6 +1,6 @@
 ## Summary
 
-Census schedule for the household of **[George Knecht](../../../people/george-knecht.md)** at an address in **Paddington** (Mary Magdalene parish), enumerated **3 April 1881**. Three persons: George (head, 45, cabinet maker, born Germany — Hesse Nassau), wife **[Eliza](../../../people/eliza-knecht.md)**, and son **George V.** Daughter [Dorothea](../../../people/dorothea-knecht.md) had married [William Evans](../../../people/william-evans-i289.md) in 1878 and is absent from the household.
+Census schedule for the household of **[George Knecht](../../../people/george-knecht.md)** at **19 Chichester Road, Paddington** (Mary Magdalene parish), enumerated **3 April 1881**. Three persons: George (head, 55, cabinet maker, born Germany, naturalised), wife **[Eliza](../../../people/eliza-knecht.md)**, and a son, **George**, a clerk Daughter [Dorothea](../../../people/dorothea-knecht.md) had married [William Evans](../../../people/william-evans-i289.md) in 1878 and is absent from the household.
 
 **Files:** 1881-census-knecht-household-paddington · [transcription](transcription.md)
 
@@ -12,4 +12,4 @@ Census schedule for the household of **[George Knecht](../../../people/george-kn
 
 - [George Knecht](../../../people/george-knecht.md) (head)
 - [Eliza Knecht](../../../people/eliza-knecht.md) (wife)
-- George V. Knecht (son, not in tree)
+- George Y. Knecht (son, not in tree)

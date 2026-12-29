@@ -33,7 +33,7 @@ Record references, form fields, search logs and to-do lists moved from the page,
 
 - Archibald Coolbear Jr (I593, b. 8 Feb 1912, Rochford, Essex) — married Rosina Angus (b. 25 Mar 1909); by 1939 at 28 Crown Mansions, Lower Holloway.
 - [May Coolbear](../../people/may-coolbear-i100.md) (I100, b. 25 Jan 1916, Southend) — married [Joseph Evans](../../people/joseph-evans-i99.md).
-- Henry Charles Coolbear (I594, b. 16 Oct 1918, Southend).
+- Henry Charles Coolbear (I594, b. 1917, Southend).
 - Irene Barbara Coolbear (I595, b. 23 Jan 1921, Southend).
 
 ## Census references

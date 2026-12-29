@@ -21,7 +21,7 @@ The couple settled in Lower Holloway, Islington, raising eleven children over th
 
 ## Residences
 
-In 1871 the family was at Mill Street, Cranbrook, Kent (RG 10/949, folio 70, p. 10, schedule 54; [1871 Census](../sources/corpus/1871-census-pope-cranbrook/reference.md)). By 1891 Minnie was at 11 Eden Grove, Islington (RG 12/163; [1891 Census](../sources/corpus/1891-census-fensom-eden-grove/reference.md)), in 1901 at 65 Georges Road, Islington (RG 13/173; [1901 Census](../sources/corpus/1901-census-fensom-georges-road/reference.md)), and in 1911 at 9 Hope Street, Lower Holloway (RG 14/860; [1911 Census](../sources/corpus/1911-census-fensom-hope-street/reference.md)).
+In 1871 the family was at High Street, Cranbrook, Kent (RG 10/949, folio 70, p. 10, schedule 54; [1871 Census](../sources/corpus/1871-census-pope-cranbrook/reference.md)). By 1891 Minnie was at 11 Eden Grove, Islington (RG 12/163; [1891 Census](../sources/corpus/1891-census-fensom-eden-grove/reference.md)), in 1901 at 65 Georges Road, Islington (RG 13/173; [1901 Census](../sources/corpus/1901-census-fensom-georges-road/reference.md)), and in 1911 at 9 Hope Street, Lower Holloway (RG 14/860; [1911 Census](../sources/corpus/1911-census-fensom-hope-street/reference.md)).
 
 ## Children (with David William Fensom)
 
@@ -38,7 +38,7 @@ Her siblings in the Cranbrook censuses were Ellen M Pope (about 1848; in 1851 an
 - GRO Birth Index — Minnie Flora Pope, fourth quarter 1865, Cranbrook, Kent, Vol 2A, p. 571. The index page has no mother's maiden name column, as it predates 1911. An online index displayed "Woolgar" as her mother's maiden name, but the name does not appear on the original page, so the entry is an enrichment error. The GRO marriage index gives George Pope's marriage to Sarah Anne Quaife in the fourth quarter of 1847 at Cranbrook (Vol 5, p. 163).
 - [1851 Census — Cranbrook, Kent, Hamlet of Court Lodge](../sources/corpus/1851-census-pope-cranbrook/reference.md), HO 107/1619, folio 134, p. 2, schedule 6: George Pope (26, shoemaker), Sarah A (24, dressmaker), Ellen M (3), Sarah A (2). [Transcription](../sources/corpus/1851-census-pope-cranbrook/transcription.md).
 - [1861 Census — Cranbrook, Kent](../sources/corpus/1861-census-pope-cranbrook/reference.md), RG 9/507, p. 7, schedule 43: George Pope (36, master shoemaker), Sarah Ann (32, dressmaker), with Ellen M (13), George H (7), Frank W (2). Minnie not yet born. [Transcription](../sources/corpus/1861-census-pope-cranbrook/transcription.md).
-- [1871 Census — Mill Street, Cranbrook, Kent](../sources/corpus/1871-census-pope-cranbrook/reference.md), RG 10/949, folio 70, p. 10, schedule 54: Minnie Pope, daughter, 5, scholar, born Cranbrook. [Transcription](../sources/corpus/1871-census-pope-cranbrook/transcription.md).
+- [1871 Census — High Street, Cranbrook, Kent](../sources/corpus/1871-census-pope-cranbrook/reference.md), RG 10/949, folio 70, p. 10, schedule 54: Minnie Pope, daughter, 5, scholar, born Cranbrook. [Transcription](../sources/corpus/1871-census-pope-cranbrook/transcription.md).
 - GRO Marriage Index — Minnie Florence Pope, third quarter 1886, Islington, Vol 1B, p. 355. Same page as David William Fensom, confirming the marriage.
 - [1891 Census — 11 Eden Grove, Islington](../sources/corpus/1891-census-fensom-eden-grove/reference.md), RG 12/163: Minnie Fensom, wife, 25, born London.
 - [1901 Census — 65 Georges Road, Islington](../sources/corpus/1901-census-fensom-georges-road/reference.md), RG 13/173: Minnie Fenson, wife, 36, born Kent.

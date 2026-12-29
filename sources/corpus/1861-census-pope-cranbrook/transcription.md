@@ -32,3 +32,5 @@
 ## Image
 
 [Census image](../../../media/docs/1861-census-pope-household-cranbrook-rg9-507.jpg)
+
+**Checked against the scan:** this page ends after George and Sarah Ann (schedule 43, High Street). The three children in the table come from the index and are presumably on the next page, which we do not hold.

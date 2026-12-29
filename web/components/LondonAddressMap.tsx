@@ -11,6 +11,7 @@ import {
 } from "react-leaflet";
 import Link from "next/link";
 import "leaflet/dist/leaflet.css";
+import { MAP_TILES } from "@/lib/mapTiles";
 
 export type AddressPerson = {
   name: string;
@@ -204,10 +205,7 @@ export function LondonAddressMap({ data }: { data: LondonAddressData }) {
             scrollWheelZoom
             zoomControl
           >
-            <TileLayer
-              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            />
+            <TileLayer {...MAP_TILES} />
             <FitBounds addresses={filtered} />
 
             {lines.map((line) => (

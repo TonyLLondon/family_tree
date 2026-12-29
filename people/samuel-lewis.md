@@ -20,7 +20,7 @@ portrait: "media/images/portraits/samuel-lewis-studio-portrait-c1910s.jpg"
 
 # Samuel Lewis
 
-Samuel spent almost forty years at 32 Penydarren Street, Aberdare—long enough for the address to feel like a fourth child beside [David John Lewis](david-john-lewis.md) and Brynmor Keith Lewis. Born in June 1887 to [David John Lewis (1857)](david-john-lewis-1857.md) and [Catherine Griffiths](catherine-griffiths.md), he was underground at thirteen and still a face worker at twenty-three on census night 1911 at 41 Glen Road. The **1921** census, taken on 19 June during the great coal lockout, still lists him as a **coal miner** at **Bwllfa Co No 1** — but **out of work**, along with his father and brother Thomas John. His father David John, now 62 and a widower, had moved to surface labouring. Samuel’s own son, little David John, was two years and eight months old under the same roof at 41 Glan Road.
+Samuel spent almost forty years at 32 Penydarren Street, Aberdare—long enough for the address to feel like a fourth child beside [David John Lewis](david-john-lewis.md) and Brynmor Keith Lewis. Born in June 1887 to [David John Lewis (1857)](david-john-lewis-1857.md) and [Catherine Griffiths](catherine-griffiths.md), he was underground at thirteen and still a face worker at twenty-three on census night 1911 at 41 Glan Road. The **1921** census, taken on 19 June during the great coal lockout, still lists him as a **coal miner** at **Bwllfa Co No 1** — but **out of work**, along with his father and brother Thomas John. His father David John, now 62 and a widower, had moved to surface labouring. Samuel’s own son, little David John, was two years and eight months old under the same roof at 41 Glan Road.
 
 The pits did not keep him. By the year-before-war register he had traded the colliery for insurance ledgers, working as an assurance agent—a path that led to district manager with the Scottish Legal Life Assurance Society until retirement in 1954.
 
@@ -49,9 +49,9 @@ Wife: Elizabeth Lilian Cushen (“Elizabeth Lily” in death notice; “Elizabet
 
 - Obituary cluster Aug 1967: [death notice scan](../media/docs/samuel-lewis-death-notice-1967.png) · [Welsh chapel scan](../media/docs/samuel-lewis-welsh-obituary-carmel-trecynon-1967.png) · [*Aberdare Leader*](../media/docs/samuel-lewis-obituary-aberdare-leader-1967-08-18.jpg) — [transcription & translation](../sources/corpus/samuel-lewis-obituary-1967/transcription-translation.en.md) · [source card](../sources/corpus/samuel-lewis-obituary-1967/reference.md).
 - [1891 census — Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) — age 3, in father’s household with infant brother Thomas and two Hereford boarders ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md)).
-- [1901 census — Glen Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) — **coal miner at 13**, in father’s household with 2 boarders; primary source for the earliest documented working age ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)).
+- [1901 census — Glan Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) — **coal miner at 13**, in his father’s household; primary source for the earliest documented working age ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)).
 - [1921 census — 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) — coal miner, Bwllfa Co No 1, out of work during the 1921 lockout; signed the schedule on behalf of his widowed father ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)).
-- [1911 census — 41 Glen Road, David J. Lewis household](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) — Samuel age 23, father’s household.
+- [1911 census — 41 Glan Road, David J. Lewis household](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) — Samuel age 23, father’s household.
 - **GRO birth index** — Q3 1887, Merthyr Tydfil, Vol 11A, Page 574. Mother’s maiden name: **Griffiths** — independently confirms [Catherine Griffiths](catherine-griffiths.md) as his mother. FMP `BMD/B/1887/3/AZ/000349/260` ([image](../media/docs/gro-birth-index-q3-1887-samuel-lewis-merthyr-tydfil.jpg)).
 
 ### British Newspaper Archive (FindMyPast, March 2026)
@@ -63,7 +63,7 @@ Wife: Elizabeth Lilian Cushen (“Elizabeth Lily” in death notice; “Elizabet
 
 **Tree id:**
 - **treeId** **I17** — YAML **`ignore_gedcom_death: true`** (death month/day transposed in the import vs press).
-- Census and 1939 register citations in the import: RG12/4444, RG13/5035, RG14/32495 schedule 77, RG101/7310F/013/9; 1901 age 13 coal miner (RG13/5035 — no scan in repo).
+- Census and 1939 register citations in the import: RG12/4444, RG13/5035, RG14/32495 schedule 77, RG101/7310F/013/9; 1901 age 13 coal miner.
 - Marriage to Elizabeth — union **F7**.
 - Further siblings on father’s **F87** — recorded in working tree only until each has a page.
 

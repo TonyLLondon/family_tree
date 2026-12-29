@@ -26,7 +26,7 @@
 - **No marriage record found** between Peter Martin and Clara Webb. They may have married informally, or the children were simply re-surnamed when the relationship became accepted. By 1891 the household presents as a unified Martin family.
 - **Peter's birthplace discrepancy:** **Sevenoaks** (1881) vs **Woolwich** (1891). Both are in Kent but ~25 miles apart. Sevenoaks is inland; Woolwich is on the Thames in south-east London. One or both may be inaccurate, or Peter may have been born in one and raised in the other.
 - **Samuel Martin** (20, journeyman sweep) — Peter's eldest, already qualified in the trade. Not present in 1891 (would be ~30). Same for Catherine (rag cutter at a paper mill — there were mills along the River Cray near Orpington) and Emma.
-- **Alpine Cottage, Frog Lane** — the same address as 1891 ("1 Alfrons Cottages" appears to be the same property with a different name or transcription).
+- **Alpine Cottage, Frog Lane** — the same address as 1891 ("1 Alpine Cottages").
 - **Rosina Martin** (I104) was not yet born (b. 1891). Her mother Clara Webb was from **Chelsfield**, a village ~2 miles south of Orpington.
 
 ## Linked people

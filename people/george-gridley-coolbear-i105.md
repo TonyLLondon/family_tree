@@ -24,7 +24,7 @@ George was born at Hazeleigh, Essex, in 1844. His father George was a journeyman
 
 In 1851, aged 6, he was living with his parents and siblings at Butt Lane, St Peter, Maldon. His brother Samuel Olonzo (4) and infant sister Elizabeth Ann were also in the household.
 
-By 1881 he was living at Bambridge Road, All Saints, Maldon, working as a bill poster and hawker, an itinerant tradesman pasting advertisements and selling goods. Alma assisted in the trade.
+By 1881 he was living at Fambridge Road, All Saints, Maldon, working as a bill poster and hawker, an itinerant tradesman pasting advertisements and selling goods. Alma assisted in the trade.
 
 In September 1877 he rescued two children (Charles and his 14-year-old sister Rowe) from drowning near Beeleigh locks, despite his poor eyesight. The *Essex Newsman* reported the rescue and suggested he deserved "something more substantial than the honour of merely saving life." Two weeks later George wrote a letter to the editor defending his role after the elder child contested his account. He offered to produce "seven or eight witnesses."
 
@@ -44,7 +44,7 @@ His siblings were Samuel Olonzo Coolbear, born about 1847 at Purleigh, and Eliza
 
 The known children were Ellen Alice Coolbear (about 1868, Maldon), possibly from a prior relationship; Charles Coolbear (about 1871, Witham, Essex), possibly from a prior relationship; George Coolbear Jr (about 1876, Maldon); Kate Alma Coolbear (about 1877, Maldon); Florence Ann Coolbear (about 1880, Maldon); Harold A Coolbear (about 1882, Maldon); Alice E Coolbear (about 1884, Maldon); Lily R Coolbear (about 1886, Maldon); Jubilee Victoria Coolbear (about 1888, Maldon), named for Queen Victoria's Golden Jubilee; Ernest W Coolbear (about 1890, Maldon); and [Archibald Percy Coolbear](archibald-percy-coolbear.md) (March 1892, Maldon), born the year George died.
 
-Note on marriage and children: the marriage is dated 1879. In the 1871 census George is unmarried and childless, ruling out a prior marriage. Yet Ellen Alice (born about 1868) and Charles (born about 1871) appear as his children in 1881. Either (a) Alma's age in 1881 is understated and she is older than 27, making her old enough to have had children from a prior relationship; (b) the children's ages are overstated in 1881; or (c) there is an unknown first wife or partner not reflected in the census.
+Note on marriage and children: the marriage is dated 1879. The 1871 census records George as a widower, so Ellen Alice (born about 1868) and Charles (born about 1871), who appear as his children in 1881, are most likely from an earlier marriage. That marriage has not been found yet.
 
 ## British Newspaper Archive
 
@@ -58,8 +58,8 @@ On 19 June 1891 the *Chelmsford Chronicle* reported "Maldon County Court": Georg
 
 ## Evidence
 
-- 1871 census, Wantz Road, St Peter, Maldon: George G Coolbear, lodger, 26, unmarried, bill poster, born Hazeleigh. Alone, with no wife or children. [Source card](../sources/corpus/1871-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1871-census-coolbear-maldon/transcription.md).
-- 1881 census, Bambridge Road, All Saints, Maldon: George Gridley Coolbear (head, 36, bill poster & hawker, born Hazeleigh), Alma (wife, 27, born Essex), and five children. [Source card](../sources/corpus/1881-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1881-census-coolbear-maldon/transcription.md).
+- 1871 census, the Star inn, St Peter, Maldon: George G Coolbear, lodger, 26, widower, bill poster, born Hazeleigh. No wife or children with him. [Source card](../sources/corpus/1871-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1871-census-coolbear-maldon/transcription.md).
+- 1881 census, Fambridge Road, All Saints, Maldon: George Gridley Coolbear (head, 36, bill poster & hawker, born Hazeleigh), Alma (wife, 27, born Tolleshunt Knights), and five children. [Source card](../sources/corpus/1881-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1881-census-coolbear-maldon/transcription.md).
 - 1891 census, St Peter, Maldon: George G Coolbear (head, 46, general dealer, born Hazeleigh), Alma (wife, 37, born Tolleshunt Knights, Essex), and seven children. Five new children since 1881; three eldest have left home. George's last census before death in 1892. [Source card](../sources/corpus/1891-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1891-census-coolbear-maldon/transcription.md).
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 - 1841 census, Hamlet of Bicknacre, Danbury: George Coolbear, 15, apprentice carpenter, living with William and Hannah Stebbing. Ann Gridley (his future wife) is on the next page as a farm servant with the Chapmans. [Source card](../sources/corpus/1841-census-coolbear-bicknacre/reference.md) · [transcription](../sources/corpus/1841-census-coolbear-bicknacre/transcription.md). Also: [Ann Gridley transcription](../sources/corpus/1841-census-gridley-bicknacre/transcription.md).
@@ -68,7 +68,7 @@ On 19 June 1891 the *Chelmsford Chronicle* reported "Maldon County Court": Georg
 ## Open questions
 
 - Death registration and burial for 1892.
-- Ellen Alice and Charles: the 1871 census rules out a prior marriage for George. These older children remain unexplained. Most likely they are Alma's from a prior relationship, or their ages are overstated in 1881.
+- Ellen Alice and Charles: the 1871 census records George as a widower. His first marriage and first wife are still to be found.
 - 1861 census: George Gridley would be about 17. Not yet found. He may have been working away from the family, just as his father was at the same age (apprenticed in Bicknacre in 1841).
 - Siblings' fates: Samuel Olonzo Coolbear (about 1847) and Elizabeth Ann Coolbear (about 1851). No records traced yet.
 - Alma's parents: [James Newcomb](james-newcomb-i184.md) (born about 1823, labourer) and [Susannah South](susannah-south-i185.md) (born about 1824). Both vanished from the record between 1857 and 1861. See [Alma's page](alma-newcomb-i106.md) for the full Newcomb–South–Cousins reconstruction.

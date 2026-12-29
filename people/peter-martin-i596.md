@@ -16,7 +16,7 @@ children:
 
 **Peter Martin** was a **chimney sweep** born about **1840** in **Bexley, Kent**, baptised 23 February 1840 at Bexley parish church. He was the son of **[Samuel Martin](samuel-martin-i650.md)**, also a chimney sweep, and **[Marianne](marianne-martin-i651.md)**; the family lived at Bexley Heath. In 1861 he was a 23-year-old **travelling sweeper** living in sheds near Orpington with his first wife **Catherine** (also from Bexley) and infant son James. By 1871 he had settled at Frog Lane, Orpington with six children and an employee. By 1881 he was a **master chimney sweep**. Catherine died between 1871 and ~1877; Peter then lived with **Clara Webb** of Chelsfield, who bore him six more children. His youngest daughter **[Rosina](rosina-a-martin-i104.md)** married [Archibald Percy Coolbear](archibald-percy-coolbear.md), also a chimney sweep — almost certainly a trade connection through the Martin family.
 
-Peter ran a sweep business at **Frog Lane, Orpington** (later called Alpine Cottage / 1 Alfrons Cottages) from at least 1871, when he already employed a journeyman sweep (William Deanson). By 1881 he had risen to **master chimney sweep** employing his sons.
+Peter ran a sweep business at **Frog Lane, Orpington** (later called Alpine Cottage) from at least 1871, when he already employed a journeyman sweep (William Deanson). By 1881 he had risen to **master chimney sweep** employing his sons.
 
 ## Family
 
@@ -31,7 +31,7 @@ Peter ran a sweep business at **Frog Lane, Orpington** (later called Alpine Cott
 - **1861 Census** — Sheds near Orpington (RG 9/486, p. 38): Peter Martin, head, 23, **travelling chimney sweeper**, born **Bexley**. Wife Catherine (23, born Bexley). Son James (2, born Bletchingley, Surrey). [Source card](../sources/1861-census-martin-orpington.md).
 - **1871 Census** — Frog Lane, Orpington (RG 10/878, p. 2, schedule 6): Peter Martin, head, 33, chimney sweep, born Woolwich [= Bexley]. Wife Catherine (31, born Bexleyheath). Six children; employee William Deanson (journeyman sweep). [Source card](../sources/corpus/1871-census-martin-orpington/reference.md).
 - **1881 Census** — Alpine Cottage, Frog Lane, Orpington (RG 11/859, p. 36, schedule 161): Peter Martin, head, married, 41, master chimney sweep, born Sevenoaks [error — Woolwich in 1871 and 1891]. Clara Webb listed as unmarried housekeeper. [Source card](../sources/corpus/1881-census-martin-orpington/reference.md).
-- **1891 Census** — 1 Alfrons Cottages, Orpington (RG 12/634, p. 61, schedule 171): Peter Martin, head, married, 48, chimney sweep, born Woolwich. Clara Martin, wife, 40. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md).
+- **1891 Census** — 1 Alpine Cottages, Orpington (RG 12/634, p. 61, schedule 171): Peter Martin, head, married, 48, chimney sweep, born Woolwich. Clara Martin, wife, 40. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md).
 
 ## Open questions
 

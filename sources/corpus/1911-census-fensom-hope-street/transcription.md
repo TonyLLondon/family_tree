@@ -8,6 +8,8 @@
 
 ## Household
 
+On the scan the names given here as Telly, Ellisie and Allen read more like Lilly, Elsie and Allie.
+
 | Name | Relation | Condition | Sex | Age | Occupation | Birthplace |
 |------|----------|-----------|-----|-----|-----------|------------|
 | David William Fensom | Head | Married | M | 46 | Plumber | Islington, London |

@@ -19,6 +19,8 @@ transcribed_by: Findmypast index via GraphQL, corrected against original image R
 
 ## Household members (8 persons)
 
+The held scan ends after Jessie; the children below her are from the index transcript of the following page, which is not held.
+
 | # | Name | Relationship | Condition | Age | Sex | Occupation | Where born: County | Where born: Place |
 |---|------|-------------|-----------|-----|-----|------------|-------------------|------------------|
 | 1 | Alfred Evans | Head | Married | 50 | M | House Painter | Middlesex | Shoreditch |

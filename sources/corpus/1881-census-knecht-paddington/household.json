@@ -1,13 +1,13 @@
 {
-  "address": "19 Charlotte Place",
+  "address": "19 Chichester Road",
   "area": "Paddington",
-  "lat": 51.5165,
-  "lng": -0.177,
+  "lat": 51.5213,
+  "lng": -0.1864,
   "family": "knecht",
   "year": 1881,
   "source": "Census (RG11)",
   "links": {
     "George Knecht, Head": "george-knecht",
-    "Eliza [Knecht], Wife": "eliza-knecht"
+    "Eliza V. Knecht, Wife": "eliza-knecht"
   }
 }

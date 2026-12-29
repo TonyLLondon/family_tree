@@ -9,7 +9,7 @@ transcribed_by: human reading of census scan (Tony Lewis, March 2026)
 
 **Address:** Denny Street, Tralee Urban, County Kerry, Ireland.
 
-**Form A, No. on Form B:** 75.
+**Form A, No. on Form B:** 25.
 
 **Source image:** [media/docs/1901-census-white-household-denny-street-tralee.jpg](../../../media/docs/1901-census-white-household-denny-street-tralee.jpg) (converted from [media/docs/Ireland Census 1901.pdf](../../../media/docs/Ireland%20Census%201901.pdf)).
 
@@ -19,7 +19,7 @@ transcribed_by: human reading of census scan (Tony Lewis, March 2026)
 
 | No. | Name | Relation to Head | Religious Profession | Education | Age | Sex | Rank, Profession, or Occupation | Marriage | Where Born | Irish Language |
 |-----|------|-----------------|---------------------|-----------|-----|-----|-------------------------------|----------|------------|---------------|
-| 1 | William White | Head | R. Catholic | Read & Write | 57 | M | Physician & Surgeon, LRCPI LRCSI | Married | Co. Carlow | Nil |
+| 1 | William White | Head | R. Catholic | Read & Write | 57 | M | Physician & Surgeon, LRCP Ed. LRCSI | Married | Co. Carlow | Nil |
 | 2 | Catherine White | Wife | R. Catholic | Read & Write | 59 | F | — | Married | Dublin | Nil |
 | 3 | Kathleen White | Daughter | R. Catholic | Read & Write | 19 | F | — | Not married | Tipperary | Nil |
 | 4 | Ellen Sullivan | Servant | R. Catholic | Read & Write | 18 | F | Domestic Servant | Not married | Kerry | Nil |
@@ -35,7 +35,7 @@ No infirmities recorded for any member.
 
 ### William O'Byrne White — identification
 
-This is **William O'Byrne White** (I135), the retired Army Medical Department surgeon who settled in Tralee after his 1885 retirement. Born ~May 1844 in Carlow Town — the census age of 57 is consistent (he would turn 57 in May 1901, two months after census night). His medical qualifications — **LRCPI** (Licentiate of the Royal College of Physicians of Ireland) and **LRCSI** (Licentiate of the Royal College of Surgeons in Ireland) — are written in the occupation column. The Army half-pay register records his qualifications as **LRCP Ed.** (Edinburgh) + **LRCSI**; the enumerator may have written LRCPI for the Irish college rather than the Edinburgh one, or William may have held both.
+This is **William O'Byrne White** (I135), the retired Army Medical Department surgeon who settled in Tralee after his 1885 retirement. Born ~May 1844 in Carlow Town — the census age of 57 is consistent (he would turn 57 in May 1901, two months after census night). His qualifications are written as **LRCP Ed.** (Edinburgh) and **LRCSI**, matching the Army half-pay register.
 
 ### Catherine White — née Roche
 

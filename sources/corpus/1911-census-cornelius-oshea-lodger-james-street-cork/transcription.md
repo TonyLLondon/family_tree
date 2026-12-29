@@ -37,7 +37,7 @@ transcribed_by: human reading of census scan from census.nationalarchives.ie (To
 
 ## The lodging house
 
-The household at 4 James Street is headed by **Robert John Rice** (44, Kilkenny), described as a **Clothes Dealer** (or Merchant), with wife Catherine (42, Cork) and two children. Below the family are **20 male lodgers** — all Roman Catholic, ranging in age from 25 to 75, working as general labourers, or with no occupation given. This is a **common lodging house**, not a private lodging arrangement. Cornelius is one man among twenty in a commercial establishment.
+The household at 4 James Street is headed by **Robert John Rice** (44, Kilkenny), a **harness merchant**, with wife Catherine (42, Cork, clothes dealer) and two children. This page lists 11 male lodgers (entries 5–15) below the family — all Roman Catholic, ranging in age from 25 to 75, working as general labourers, or with no occupation given. This is a **common lodging house**, not a private lodging arrangement. Cornelius is one man among twenty in a commercial establishment.
 
 ---
 
@@ -69,3 +69,5 @@ On census night 2 April 1911, Cornelius was in a common lodging house in Cork Ci
 |-------------|---------|-------------|
 | Cornelius O'Shea (lodger) | I118 | [cornelius-oshea.md](../../../people/cornelius-oshea.md) |
 | Robert John Rice (head) | — | Not in tree |
+
+**Checked against the scan:** the continuation sheet with entries 16–24 is not held, so the lodger total rests on that sheet.

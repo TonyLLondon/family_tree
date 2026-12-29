@@ -1,1270 +1,1793 @@
 {
   "Aberdare, Merthyr Tydfil, Glamorganshire, Wales": {
     "lat": 51.713353,
-    "lng": -3.445555
+    "lng": -3.445555,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Abersychan, Monmouthshire, Wales": {
     "lat": 51.7284015,
-    "lng": -3.0595405
+    "lng": -3.0595405,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Ambleside, Westmorland, England, United Kingdom": {
     "lat": 54.431954,
-    "lng": -2.9630528
+    "lng": -2.9630528,
+    "cc": "gb",
+    "nation": "England"
   },
   "Ballina, County Kildare, Ireland": {
     "lat": 53.4117177,
-    "lng": -6.9130544
+    "lng": -6.9130544,
+    "cc": "ie"
   },
   "Ballynastra, Ireland": {
     "lat": 52.18,
-    "lng": -7.5
+    "lng": -7.5,
+    "cc": "ie"
   },
   "Bath, Somerset, England": {
     "lat": 51.3813864,
-    "lng": -2.3596963
+    "lng": -2.3596963,
+    "cc": "gb",
+    "nation": "England"
   },
   "Bedfordshire": {
     "lat": 52.0640034,
-    "lng": -0.4111138
+    "lng": -0.4111138,
+    "cc": "gb",
+    "nation": "England"
   },
   "Berlin, Germany": {
     "lat": 52.5173885,
-    "lng": 13.3951309
+    "lng": 13.3951309,
+    "cc": "de"
   },
   "Bicester, Oxfordshire, England, Great Britain": {
     "lat": 51.9003,
-    "lng": -1.1517
+    "lng": -1.1517,
+    "cc": "gb",
+    "nation": "England"
   },
   "Borwick, Lancaster, Lancashire, England, United Kingdom": {
     "lat": 54.1514489,
-    "lng": -2.727865
+    "lng": -2.727865,
+    "cc": "gb",
+    "nation": "England"
   },
   "Brathay, Lancashire, England": {
     "lat": 54.0069503,
-    "lng": -2.786969
+    "lng": -2.786969,
+    "cc": "gb",
+    "nation": "England"
   },
   "Brescia, Lombardy, Italy": {
     "lat": 45.7795805,
-    "lng": 10.425873
+    "lng": 10.425873,
+    "cc": "it"
   },
   "Brickfield, Limerick, Ireland": {
     "lat": 52.3522056,
-    "lng": -8.5844618
+    "lng": -8.5844618,
+    "cc": "ie"
   },
   "Brighton and Hove, Sussex, England, United Kingdom": {
     "lat": 50.8236947,
-    "lng": -0.1729701
+    "lng": -0.1729701,
+    "cc": "gb",
+    "nation": "England"
   },
   "Brighton, Brighton and Hove, England, United Kingdom": {
     "lat": 50.8214626,
-    "lng": -0.1400561
+    "lng": -0.1400561,
+    "cc": "gb",
+    "nation": "England"
   },
   "Brighton, England": {
     "lat": 50.8214626,
-    "lng": -0.1400561
+    "lng": -0.1400561,
+    "cc": "gb",
+    "nation": "England"
   },
   "Brighton, Sussex": {
     "lat": 50.8229,
-    "lng": -0.1363
+    "lng": -0.1363,
+    "cc": "gb",
+    "nation": "England"
   },
   "Buchackern, Thurgau, Switzerland": {
     "lat": 47.5390279,
-    "lng": 9.232467
+    "lng": 9.232467,
+    "cc": "ch"
   },
   "Burneshead, Westmorland, England": {
     "lat": 54.34,
-    "lng": -2.76
+    "lng": -2.76,
+    "cc": "gb",
+    "nation": "England"
   },
   "Burneside, Westmorland, England": {
     "lat": 54.3555182,
-    "lng": -2.767351
+    "lng": -2.767351,
+    "cc": "gb",
+    "nation": "England"
   },
   "Burton-in-wirral, Cheshire, England": {
     "lat": 53.2625398,
-    "lng": -3.0226001
+    "lng": -3.0226001,
+    "cc": "gb",
+    "nation": "England"
   },
   "Camden, London, England": {
     "lat": 51.5427966,
-    "lng": -0.1624803
+    "lng": -0.1624803,
+    "cc": "gb",
+    "nation": "England"
   },
   "Carlow Town, County Carlow, Ireland": {
     "lat": 52.8408344,
-    "lng": -6.9261131
+    "lng": -6.9261131,
+    "cc": "ie"
   },
   "Carlow, Carlow, County Carlow, Ireland": {
     "lat": 52.8408344,
-    "lng": -6.9261131
+    "lng": -6.9261131,
+    "cc": "ie"
   },
   "Carnforth, Lancaster, Lancashire, England, United Kingdom": {
     "lat": 54.1282092,
-    "lng": -2.7701207
+    "lng": -2.7701207,
+    "cc": "gb",
+    "nation": "England"
   },
   "Cartmel, Lancashire, England": {
     "lat": 54.0033425,
-    "lng": -2.7885071
+    "lng": -2.7885071,
+    "cc": "gb",
+    "nation": "England"
   },
   "Castletown, County Cork, Ireland": {
     "lat": 51.7695133,
-    "lng": -8.9532641
+    "lng": -8.9532641,
+    "cc": "ie"
   },
   "Cattaro, Dalmatia": {
     "lat": 42.4247,
-    "lng": 18.7712
+    "lng": 18.7712,
+    "cc": "me"
   },
   "Cattaro, Dalmatia, Austria": {
     "lat": 42.4247,
-    "lng": 18.7712
+    "lng": 18.7712,
+    "cc": "me"
   },
   "Catterick, Yorkshire, England, United Kingdom": {
     "lat": 54.3774754,
-    "lng": -1.6314843
+    "lng": -1.6314843,
+    "cc": "gb",
+    "nation": "England"
   },
   "Chanco, Cauquenes, Maule, Chile": {
     "lat": -35.7341836,
-    "lng": -72.5331642
+    "lng": -72.5331642,
+    "cc": "cl"
   },
   "Charterhouse St Thomas, Middlesex, England, United Kingdom": {
     "lat": 51.523,
-    "lng": -0.099
+    "lng": -0.099,
+    "cc": "gb",
+    "nation": "England"
   },
   "Chicago, Illinois, USA": {
     "lat": 41.8755616,
-    "lng": -87.6244212
+    "lng": -87.6244212,
+    "cc": "us"
   },
   "Chile": {
     "lat": -31.7613365,
-    "lng": -71.3187697
+    "lng": -71.3187697,
+    "cc": "cl"
   },
   "Chinsali, Northern Rhodesia": {
     "lat": -10.5563,
-    "lng": 32.0817
+    "lng": 32.0817,
+    "cc": "zm"
   },
   "Chipata, Eastern, Zambia": {
     "lat": -13.6391314,
-    "lng": 32.6458437
+    "lng": 32.6458437,
+    "cc": "zm"
   },
   "Clare, Ireland": {
     "lat": 53.4349073,
-    "lng": -8.8627219
+    "lng": -8.8627219,
+    "cc": "ie"
   },
   "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex": {
     "lat": 51.5246,
-    "lng": -0.105
+    "lng": -0.105,
+    "cc": "gb",
+    "nation": "England"
   },
   "Cork, County Cork, Ireland": {
     "lat": 51.8985136,
-    "lng": -8.4726423
+    "lng": -8.4726423,
+    "cc": "ie"
   },
   "County Carlow, Ireland": {
     "lat": 52.6906096,
-    "lng": -6.8249424
+    "lng": -6.8249424,
+    "cc": "ie"
   },
   "County Cork, Ireland": {
     "lat": 51.9175359,
-    "lng": -8.5859773
+    "lng": -8.5859773,
+    "cc": "ie"
   },
   "County Limerick, Ireland": {
     "lat": 52.5188317,
-    "lng": -8.7958347
+    "lng": -8.7958347,
+    "cc": "ie"
   },
   "County Waterford, Ireland": {
     "lat": 52.1509131,
-    "lng": -7.6577982
+    "lng": -7.6577982,
+    "cc": "ie"
   },
   "County Wicklow, Ireland": {
     "lat": 52.9582099,
-    "lng": -6.3814208
+    "lng": -6.3814208,
+    "cc": "ie"
   },
   "Croatia": {
     "lat": 45.3658443,
-    "lng": 15.6575209
+    "lng": 15.6575209,
+    "cc": "hr"
   },
   "Curwarragher, County Cork, Ireland": {
     "lat": 51.85,
-    "lng": -8.55
+    "lng": -8.55,
+    "cc": "ie"
   },
   "Dorogobuzh, Russia": {
     "lat": 54.9148236,
-    "lng": 33.2989051
+    "lng": 33.2989051,
+    "cc": "ru"
   },
   "Dowlais, Glamorganshire, Wales, United Kingdom": {
     "lat": 51.7625134,
-    "lng": -3.3555584
+    "lng": -3.3555584,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Dublin, Ireland": {
     "lat": 53.3493795,
-    "lng": -6.2605593
+    "lng": -6.2605593,
+    "cc": "ie"
   },
   "Durham, Durham, England": {
     "lat": 54.7770139,
-    "lng": -1.5756205
+    "lng": -1.5756205,
+    "cc": "gb",
+    "nation": "England"
   },
   "East Riding, Yorkshire, England": {
     "lat": 54.1781203,
-    "lng": -0.5328006
+    "lng": -0.5328006,
+    "cc": "gb",
+    "nation": "England"
   },
   "East Sheen Cemetery, London SW14": {
     "lat": 51.46,
-    "lng": -0.27
+    "lng": -0.27,
+    "cc": "gb",
+    "nation": "England"
   },
   "Eaton Ford, Bedfordshire, England": {
     "lat": 52.2262531,
-    "lng": -0.2787842
+    "lng": -0.2787842,
+    "cc": "gb",
+    "nation": "England"
   },
   "Eaton Socon, Bedfordshire, England, United Kingdom": {
     "lat": 52.2185251,
-    "lng": -0.2902974
+    "lng": -0.2902974,
+    "cc": "gb",
+    "nation": "England"
   },
   "Edmonton, Middlesex, England, United Kingdom": {
     "lat": 51.6268085,
-    "lng": -0.0772524
+    "lng": -0.0772524,
+    "cc": "gb",
+    "nation": "England"
   },
   "England": {
     "lat": 52.5310214,
-    "lng": -1.2649062
+    "lng": -1.2649062,
+    "cc": "gb",
+    "nation": "England"
   },
   "England, United Kingdom": {
     "lat": 52.5310214,
-    "lng": -1.2649062
+    "lng": -1.2649062,
+    "cc": "gb",
+    "nation": "England"
   },
   "Erlen, Thurgau, Switzerland": {
     "lat": 47.5504462,
-    "lng": 9.2254631
+    "lng": 9.2254631,
+    "cc": "ch"
   },
   "Esthwaite, Lancashire, England": {
     "lat": 54.0528183,
-    "lng": -2.785823
+    "lng": -2.785823,
+    "cc": "gb",
+    "nation": "England"
   },
   "Estonia": {
     "lat": 58.7523778,
-    "lng": 25.3319078
+    "lng": 25.3319078,
+    "cc": "ee"
   },
   "Eynesbury, Huntingdonshire, England, United Kingdom": {
     "lat": 52.2177279,
-    "lng": -0.2644645
+    "lng": -0.2644645,
+    "cc": "gb",
+    "nation": "England"
   },
   "Fellin": {
     "lat": 58.36454,
-    "lng": 25.5878074
+    "lng": 25.5878074,
+    "cc": "ee"
   },
   "Fellin=Viljandi, Viljandi Parish, Viljandi County, Estonia": {
     "lat": 58.3545396,
-    "lng": 25.5766157
+    "lng": 25.5766157,
+    "cc": "ee"
   },
   "Florence, Italy": {
     "lat": 43.7697955,
-    "lng": 11.2556404
+    "lng": 11.2556404,
+    "cc": "it"
   },
   "Fort Jameson, Northern Rhodesia": {
     "lat": -13.6391,
-    "lng": 32.6458
+    "lng": 32.6458,
+    "cc": "zm"
   },
   "France": {
     "lat": 46.603354,
-    "lng": 1.8883335
+    "lng": 1.8883335,
+    "cc": "fr"
   },
   "Genoa, Metropolitan City of Genoa, Liguria, Italy": {
     "lat": 44.40726,
-    "lng": 8.9338624
+    "lng": 8.9338624,
+    "cc": "it"
   },
   "Georgia": {
     "lat": 41.7151,
-    "lng": 44.8271
+    "lng": 44.8271,
+    "cc": "ge"
   },
   "Germany": {
     "lat": 51.1638175,
-    "lng": 10.4478313
+    "lng": 10.4478313,
+    "cc": "de"
   },
   "Glamorganshire, Wales, United Kingdom": {
     "lat": 51.5272451,
-    "lng": -3.2476242
+    "lng": -3.2476242,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Gotha, Thüringen, Germany": {
     "lat": 50.9494849,
-    "lng": 10.7014435
+    "lng": 10.7014435,
+    "cc": "de"
   },
   "Great Honeyborough, Essex": {
     "lat": 51.7,
-    "lng": 0.7
+    "lng": 0.7,
+    "cc": "gb",
+    "nation": "England"
   },
   "Haapsalu Linn, Haapsalu linn, Estonia": {
     "lat": 58.9399019,
-    "lng": 23.5414798
+    "lng": 23.5414798,
+    "cc": "ee"
   },
   "Haggers": {
     "lat": 59.1598653,
-    "lng": 24.6555173
+    "lng": 24.6555173,
+    "cc": "ee"
   },
   "Haiba'scher Krug, Haggers, Livland, Estonia": {
     "lat": 59.2833,
-    "lng": 24.85
+    "lng": 24.85,
+    "cc": "ee"
   },
   "Hailston, Westmorland, England": {
     "lat": 54.36,
-    "lng": -2.75
+    "lng": -2.75,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hailweston, Hunts, England": {
     "lat": 52.24,
-    "lng": -0.29
+    "lng": -0.29,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hammersmith, Fulham, London & Middlesex, England, London, Middlesex": {
     "lat": 51.4927,
-    "lng": -0.2248
+    "lng": -0.2248,
+    "cc": "gb",
+    "nation": "England"
   },
   "Harpenden, Hertfordshire, England, United Kingdom": {
     "lat": 51.8145103,
-    "lng": -0.3549311
+    "lng": -0.3549311,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hawkshead, Lancashire, England": {
     "lat": 54.0374685,
-    "lng": -2.5606127
+    "lng": -2.5606127,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hazeleigh, Essex, England": {
     "lat": 51.7035788,
-    "lng": 0.6357905
+    "lng": 0.6357905,
+    "cc": "gb",
+    "nation": "England"
   },
   "Heldswil, Thurgau, Switzerland": {
     "lat": 47.5288554,
-    "lng": 9.2210437
+    "lng": 9.2210437,
+    "cc": "ch"
   },
   "Hendon, Middlesex, England": {
     "lat": 51.5897175,
-    "lng": -0.2216026
+    "lng": -0.2216026,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hertfordshire, England, United Kingdom": {
     "lat": 51.8400523,
-    "lng": -0.0978552
+    "lng": -0.0978552,
+    "cc": "gb",
+    "nation": "England"
   },
   "Holborn, London, England": {
     "lat": 51.5195982,
-    "lng": -0.1137266
+    "lng": -0.1137266,
+    "cc": "gb",
+    "nation": "England"
   },
   "Holloway, Middlesex, England": {
     "lat": 51.5572453,
-    "lng": -0.1183706
+    "lng": -0.1183706,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hove, The City of Brighton and Hove, England, United Kingdom": {
     "lat": 50.8286917,
-    "lng": -0.1745744
+    "lng": -0.1745744,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hugill, Westmorland": {
     "lat": 54.3777675,
-    "lng": -2.8193614
+    "lng": -2.8193614,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hüttwilen, Thurgau, Switzerland": {
     "lat": 47.6073934,
-    "lng": 8.8719223
+    "lng": 8.8719223,
+    "cc": "ch"
   },
   "Iran": {
     "lat": 32.6475314,
-    "lng": 54.5643516
+    "lng": 54.5643516,
+    "cc": "ir"
   },
   "Ireland": {
     "lat": 52.865196,
-    "lng": -7.9794599
+    "lng": -7.9794599,
+    "cc": "ie"
   },
   "Isfahan, Iran": {
     "lat": 32.6707877,
-    "lng": 51.6650002
+    "lng": 51.6650002,
+    "cc": "ir"
   },
   "Islington, London, England": {
     "lat": 51.5384287,
-    "lng": -0.0999051
+    "lng": -0.0999051,
+    "cc": "gb",
+    "nation": "England"
   },
   "Islington, London, England, United Kingdom": {
     "lat": 51.5384287,
-    "lng": -0.0999051
+    "lng": -0.0999051,
+    "cc": "gb",
+    "nation": "England"
   },
   "Ivanovo, Russia": {
     "lat": 56.9956855,
-    "lng": 40.9812104
+    "lng": 40.9812104,
+    "cc": "ru"
   },
   "Jabalpur, Bengal, India": {
     "lat": 23.1701522,
-    "lng": 79.9324505
+    "lng": 79.9324505,
+    "cc": "in"
   },
   "Jabalpur, India": {
     "lat": 23.1701522,
-    "lng": 79.9324505
+    "lng": 79.9324505,
+    "cc": "in"
   },
   "Kendal, Cumbria, England, United Kingdom": {
     "lat": 54.3284477,
-    "lng": -2.7464682
+    "lng": -2.7464682,
+    "cc": "gb",
+    "nation": "England"
   },
   "Kendal, Westmorland, England": {
     "lat": 54.3284477,
-    "lng": -2.7464682
+    "lng": -2.7464682,
+    "cc": "gb",
+    "nation": "England"
   },
   "Khabarovsk, Russia": {
     "lat": 51.6312684,
-    "lng": 136.121524
+    "lng": 136.121524,
+    "cc": "ru"
   },
   "Kilkenny, County Kilkenny, Ireland": {
     "lat": 52.6506255,
-    "lng": -7.2514438
+    "lng": -7.2514438,
+    "cc": "ie"
   },
   "Kingston Upon Thames, Surrey, England": {
     "lat": 51.3757399,
-    "lng": -0.3074257
+    "lng": -0.3074257,
+    "cc": "gb",
+    "nation": "England"
   },
   "Kirbla Parish, Lääne County, Estonia": {
     "lat": 58.7833,
-    "lng": 23.75
+    "lng": 23.75,
+    "cc": "ee"
   },
   "Kirbla kirikumõis (Pastorat Kirrefer), Kirbla Parish, Lääne County, Estonia": {
     "lat": 58.7833,
-    "lng": 23.75
+    "lng": 23.75,
+    "cc": "ee"
   },
   "Kirkenewton, Fowberry, Northumberland, England": {
     "lat": 55.57,
-    "lng": -2.09
+    "lng": -2.09,
+    "cc": "gb",
+    "nation": "England"
   },
   "Kirrefer": {
     "lat": 58.7833,
-    "lng": 23.75
+    "lng": 23.75,
+    "cc": "ee"
   },
   "Kirrefer, Livland, Estonia": {
     "lat": 58.4667,
-    "lng": 25.5833
+    "lng": 25.5833,
+    "cc": "ee"
   },
   "Lambeth, Surrey, England": {
     "lat": 51.4952111,
-    "lng": -0.1163354
+    "lng": -0.1163354,
+    "cc": "gb",
+    "nation": "England"
   },
   "Lausanne, Switzerland": {
     "lat": 46.5218269,
-    "lng": 6.6327025
+    "lng": 6.6327025,
+    "cc": "ch"
   },
   "Layer Breton, Essex": {
     "lat": 51.8211609,
-    "lng": 0.8234536
+    "lng": 0.8234536,
+    "cc": "gb",
+    "nation": "England"
   },
   "Layton, Durham, England": {
     "lat": 54.6297093,
-    "lng": -1.4075536
+    "lng": -1.4075536,
+    "cc": "gb",
+    "nation": "England"
   },
   "Leal": {
     "lat": 58.6846,
-    "lng": 23.8324
+    "lng": 23.8324,
+    "cc": "ee"
   },
   "Leicester, England": {
     "lat": 52.6362,
-    "lng": -1.1331969
+    "lng": -1.1331969,
+    "cc": "gb",
+    "nation": "England"
   },
   "Leicestershire, England, United Kingdom": {
     "lat": 52.666667,
-    "lng": -1.0
+    "lng": -1.0,
+    "cc": "gb",
+    "nation": "England"
   },
   "Lihula, Lihula Parish, Lääne County, Estonia": {
     "lat": 58.6850508,
-    "lng": 23.8287566
+    "lng": 23.8287566,
+    "cc": "ee"
   },
   "Lihula=Leal, Lääne County, Estonia": {
     "lat": 58.6846426,
-    "lng": 23.8324163
+    "lng": 23.8324163,
+    "cc": "ee"
   },
   "Limerick City, County Limerick, barony of Connello Lower, Munster": {
     "lat": 52.6485961,
-    "lng": -8.4523188
+    "lng": -8.4523188,
+    "cc": "ie"
   },
   "Limerick, County Limerick, Ireland": {
     "lat": 52.661252,
-    "lng": -8.6301239
+    "lng": -8.6301239,
+    "cc": "ie"
   },
   "Limerick, Munster, Ireland": {
     "lat": 52.661252,
-    "lng": -8.6301239
+    "lng": -8.6301239,
+    "cc": "ie"
   },
   "Little Paxton, Huntingdonshire, England, United Kingdom": {
     "lat": 52.2512629,
-    "lng": -0.2579882
+    "lng": -0.2579882,
+    "cc": "gb",
+    "nation": "England"
   },
   "Livingstone, Northern Rhodesia": {
     "lat": -17.8419,
-    "lng": 25.8544
+    "lng": 25.8544,
+    "cc": "zm"
   },
   "Llanfair, Carmarthenshire, Wales": {
     "lat": 52.0542539,
-    "lng": -3.7341364
+    "lng": -3.7341364,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Llansamlet, Glamorgan, Wales, United Kingdom": {
     "lat": 51.6630036,
-    "lng": -3.8993899
+    "lng": -3.8993899,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "London, England": {
     "lat": 51.5074456,
-    "lng": -0.1277653
+    "lng": -0.1277653,
+    "cc": "gb",
+    "nation": "England"
   },
   "London, Middlesex, England": {
     "lat": 51.5155075,
-    "lng": -0.0747648
+    "lng": -0.0747648,
+    "cc": "gb",
+    "nation": "England"
   },
   "Los Gatos, California, United States": {
     "lat": 37.226611,
-    "lng": -121.9746797
+    "lng": -121.9746797,
+    "cc": "us"
   },
   "Lusaka, Zambia": {
     "lat": -15.4163395,
-    "lng": 28.2818414
+    "lng": 28.2818414,
+    "cc": "zm"
   },
   "Luton, Bedfordshire, England, United Kingdom": {
     "lat": 51.9059247,
-    "lng": -0.3940818
+    "lng": -0.3940818,
+    "cc": "gb",
+    "nation": "England"
   },
   "Lääne County, Estonia": {
     "lat": 59.0980207,
-    "lng": 23.5715832
+    "lng": 23.5715832,
+    "cc": "ee"
   },
   "Macclesfield, United Kingdom": {
     "lat": 53.2603115,
-    "lng": -2.1255111
+    "lng": -2.1255111,
+    "cc": "gb",
+    "nation": "England"
   },
   "Madras, India": {
     "lat": 13.0836939,
-    "lng": 80.270186
+    "lng": 80.270186,
+    "cc": "in"
   },
   "Maesyffynnon, Aberaman, Glamorganshire, Wales": {
     "lat": 51.7139,
-    "lng": -3.43
+    "lng": -3.43,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Maldon, Essex, England, United Kingdom": {
     "lat": 51.731198,
-    "lng": 0.6791849
+    "lng": 0.6791849,
+    "cc": "gb",
+    "nation": "England"
   },
   "Marylebone, Middlesex, England, United Kingdom": {
     "lat": 51.5196374,
-    "lng": -0.1519627
+    "lng": -0.1519627,
+    "cc": "gb",
+    "nation": "England"
   },
   "Merthyr Tydfil, Glamorgan, Wales": {
     "lat": 51.7455659,
-    "lng": -3.3786082
+    "lng": -3.3786082,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Merthyr Tydfil, Glamorgan, Wales, United Kingdom": {
     "lat": 51.7455659,
-    "lng": -3.3786082
+    "lng": -3.3786082,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Merthyr Tydfil, Glamorganshire, Wales": {
     "lat": 51.7455659,
-    "lng": -3.3786082
+    "lng": -3.3786082,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Middlesex, England, United Kingdom": {
     "lat": 51.5460558,
-    "lng": -0.2537791
+    "lng": -0.2537791,
+    "cc": "gb",
+    "nation": "England"
   },
   "Millbeck, Cumberland, England": {
     "lat": 54.6247001,
-    "lng": -3.1527678
+    "lng": -3.1527678,
+    "cc": "gb",
+    "nation": "England"
   },
   "Monkstown, County Cork, Ireland": {
     "lat": 51.8483695,
-    "lng": -8.3333967
+    "lng": -8.3333967,
+    "cc": "ie"
   },
   "Morges, Switzerland": {
     "lat": 46.5093268,
-    "lng": 6.498317
+    "lng": 6.498317,
+    "cc": "ch"
   },
   "Moscow, Russia": {
     "lat": 55.625578,
-    "lng": 37.6063916
+    "lng": 37.6063916,
+    "cc": "ru"
   },
   "Mount Cashel, Clare, Ireland": {
     "lat": 52.4485987,
-    "lng": -8.2371595
+    "lng": -8.2371595,
+    "cc": "ie"
   },
   "Moyvanine and Clounties, Limerick, Ireland": {
     "lat": 52.5,
-    "lng": -8.75
+    "lng": -8.75,
+    "cc": "ie"
   },
   "Ndola, Northern Rhodesia": {
     "lat": -12.9587,
-    "lng": 28.6366
+    "lng": 28.6366,
+    "cc": "zm"
   },
   "Neath, Glamorgan, Wales": {
     "lat": 51.6628422,
-    "lng": -3.8039117
+    "lng": -3.8039117,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Neesham, Durham, England, United Kingdom": {
     "lat": 54.3114444,
-    "lng": -1.6815144
+    "lng": -1.6815144,
+    "cc": "gb",
+    "nation": "England"
   },
   "North Yorkshire, England, United Kingdom": {
     "lat": 54.1345328,
-    "lng": -1.4986285
+    "lng": -1.4986285,
+    "cc": "gb",
+    "nation": "England"
   },
   "Novgorod, Russia": {
     "lat": 58.5209862,
-    "lng": 31.2757862
+    "lng": 31.2757862,
+    "cc": "ru"
   },
   "Ohrdruf, Germany": {
     "lat": 50.8270085,
-    "lng": 10.7319499
+    "lng": 10.7319499,
+    "cc": "de"
   },
   "Ohrdruf, Gotha, Germany": {
     "lat": 50.8270085,
-    "lng": 10.7319499
+    "lng": 10.7319499,
+    "cc": "de"
   },
   "Orest Head, Westmorland, England": {
     "lat": 54.37,
-    "lng": -2.91
+    "lng": -2.91,
+    "cc": "gb",
+    "nation": "England"
   },
   "Oxfordshire, England, United Kingdom": {
     "lat": 51.833333,
-    "lng": -1.25
+    "lng": -1.25,
+    "cc": "gb",
+    "nation": "England"
   },
   "Pago, Zara, Dalmatia, Austria": {
     "lat": 44.4439,
-    "lng": 15.0561
+    "lng": 15.0561,
+    "cc": "hr"
   },
   "Palermo, Palermo, Sicily, Italy": {
     "lat": 38.1112268,
-    "lng": 13.3524434
+    "lng": 13.3524434,
+    "cc": "it"
   },
   "Palmanova, Udine, Friuli-Venezia Giulia, Italy": {
     "lat": 45.9054635,
-    "lng": 13.3099318
+    "lng": 13.3099318,
+    "cc": "it"
   },
   "Paris, France": {
     "lat": 48.8534951,
-    "lng": 2.3483915
+    "lng": 2.3483915,
+    "cc": "fr"
   },
   "Parral, Linares, Maule, Chile": {
     "lat": -36.1414293,
-    "lng": -71.8222221
+    "lng": -71.8222221,
+    "cc": "cl"
   },
   "Pernau, Kreis Pernau, Livland, Russiches": {
     "lat": 58.3859,
-    "lng": 24.4971
+    "lng": 24.4971,
+    "cc": "ee"
   },
   "Pery, Limerick, Ireland": {
     "lat": 52.6597025,
-    "lng": -8.6278932
+    "lng": -8.6278932,
+    "cc": "ie"
   },
   "Purleigh, Essex, England, United Kingdom": {
     "lat": 51.6724344,
-    "lng": 0.695894
+    "lng": 0.695894,
+    "cc": "gb",
+    "nation": "England"
   },
   "Pärnu, Pärnu linn, Estonia": {
     "lat": 58.3870833,
-    "lng": 24.502831
+    "lng": 24.502831,
+    "cc": "ee"
   },
   "Rakvere (Wesenberg), Lääne-Viru County, Estonia": {
     "lat": 59.3578138,
-    "lng": 26.3656267
+    "lng": 26.3656267,
+    "cc": "ee"
   },
   "Rakvere Linn, Estonia": {
     "lat": 59.3482229,
-    "lng": 26.3617173
+    "lng": 26.3617173,
+    "cc": "ee"
   },
   "Reval": {
     "lat": 59.437,
-    "lng": 24.7536
+    "lng": 24.7536,
+    "cc": "ee"
   },
   "Reval (Tallinn), Harju County, Estonia": {
     "lat": 59.433952,
-    "lng": 24.7519879
+    "lng": 24.7519879,
+    "cc": "ee"
   },
   "Reval (Tallinn), Harjumaa": {
     "lat": 59.437,
-    "lng": 24.7536
+    "lng": 24.7536,
+    "cc": "ee"
   },
   "Reval, Estonia": {
     "lat": 59.437242,
-    "lng": 24.7572693
+    "lng": 24.7572693,
+    "cc": "ee"
   },
   "Richmond, Surrey, England": {
     "lat": 51.4613,
-    "lng": -0.3037
+    "lng": -0.3037,
+    "cc": "gb",
+    "nation": "England"
   },
   "Riga": {
     "lat": 56.9493977,
-    "lng": 24.1051846
+    "lng": 24.1051846,
+    "cc": "lv"
   },
   "Rome, Italy": {
     "lat": 41.8933203,
-    "lng": 12.4829321
+    "lng": 12.4829321,
+    "cc": "it"
   },
   "Rīga, Rīga, Vidzeme, Latvia": {
     "lat": 56.9493977,
-    "lng": 24.1051846
+    "lng": 24.1051846,
+    "cc": "lv"
   },
   "Rīga, Vidzeme, Latvia": {
     "lat": 56.9493977,
-    "lng": 24.1051846
+    "lng": 24.1051846,
+    "cc": "lv"
   },
   "Sabratha, Libya": {
     "lat": 32.8052487,
-    "lng": 12.4852025
+    "lng": 12.4852025,
+    "cc": "ly"
   },
   "Saint Barthélemy, Nice, France": {
     "lat": 43.7186404,
-    "lng": 7.2532623
+    "lng": 7.2532623,
+    "cc": "fr"
   },
   "Saint Petersburg, Russia": {
     "lat": 59.9606739,
-    "lng": 30.1586551
+    "lng": 30.1586551,
+    "cc": "ru"
   },
   "Santa Margherita Ligure, Liguria, Italia": {
     "lat": 44.3339761,
-    "lng": 9.2111267
+    "lng": 9.2111267,
+    "cc": "it"
   },
   "Santa Margherita Ligure, Liguria, Italy": {
     "lat": 44.3339761,
-    "lng": 9.2111267
+    "lng": 9.2111267,
+    "cc": "it"
   },
   "Scarnagh Cross Roads, County Wexford, Ireland": {
     "lat": 52.7559733,
-    "lng": -6.2098032
+    "lng": -6.2098032,
+    "cc": "ie"
   },
   "Schweinau": {
     "lat": 49.4343552,
-    "lng": 11.0483933
+    "lng": 11.0483933,
+    "cc": "de"
   },
   "Senj, Lika-Senj, Croatia": {
     "lat": 45.0047939,
-    "lng": 14.9263298
+    "lng": 14.9263298,
+    "cc": "hr"
   },
   "Shap, Westmorland, England": {
     "lat": 54.530024,
-    "lng": -2.6770774
+    "lng": -2.6770774,
+    "cc": "gb",
+    "nation": "England"
   },
   "Shepton Mallet, Somerset, England": {
     "lat": 51.1909451,
-    "lng": -2.5461298
+    "lng": -2.5461298,
+    "cc": "gb",
+    "nation": "England"
   },
   "Shoreditch, Middlesex, England": {
     "lat": 51.5266694,
-    "lng": -0.0798926
+    "lng": -0.0798926,
+    "cc": "gb",
+    "nation": "England"
   },
   "Sirmione, Lake Garda, Italy": {
     "lat": 45.4688,
-    "lng": 10.6078
+    "lng": 10.6078,
+    "cc": "it"
   },
   "Sirmione, Province of Brescia, Lombardy, Italy": {
     "lat": 45.4688494,
-    "lng": 10.6078237
+    "lng": 10.6078237,
+    "cc": "it"
   },
   "Sockburn, Durham, England": {
     "lat": 54.458878,
-    "lng": -1.4620745
+    "lng": -1.4620745,
+    "cc": "gb",
+    "nation": "England"
   },
   "Sockburn, Northumberland, England": {
     "lat": 54.458878,
-    "lng": -1.4620745
+    "lng": -1.4620745,
+    "cc": "gb",
+    "nation": "England"
   },
   "Sockburn, Yorkshire, England": {
     "lat": 54.4586775,
-    "lng": -1.4552579
+    "lng": -1.4552579,
+    "cc": "gb",
+    "nation": "England"
   },
   "Southend-on-Sea, Essex, England": {
     "lat": 51.5388241,
-    "lng": 0.7128137
+    "lng": 0.7128137,
+    "cc": "gb",
+    "nation": "England"
   },
   "Split, Općina Split, Split-Dalmatia County, Croatia": {
     "lat": 43.5996932,
-    "lng": 16.5649953
+    "lng": 16.5649953,
+    "cc": "hr"
   },
   "St Andrew's, Middlesex, England, United Kingdom": {
     "lat": 51.5246,
-    "lng": -0.105
+    "lng": -0.105,
+    "cc": "gb",
+    "nation": "England"
   },
   "St Neots, Huntingdonshire, England, United Kingdom": {
     "lat": 52.22758,
-    "lng": -0.2703789
+    "lng": -0.2703789,
+    "cc": "gb",
+    "nation": "England"
   },
   "St. Petersburg, Russia": {
     "lat": 59.938732,
-    "lng": 30.316229
+    "lng": 30.316229,
+    "cc": "ru"
   },
   "Stevington, Bedfordshire, England": {
     "lat": 52.1689009,
-    "lng": -0.5554407
+    "lng": -0.5554407,
+    "cc": "gb",
+    "nation": "England"
   },
   "Stevington, Bedfordshire, England, Great Britain": {
     "lat": 52.1689,
-    "lng": -0.5554
+    "lng": -0.5554,
+    "cc": "gb",
+    "nation": "England"
   },
   "Stevington, Bedfordshire, England, United Kingdom": {
     "lat": 52.1689009,
-    "lng": -0.5554407
+    "lng": -0.5554407,
+    "cc": "gb",
+    "nation": "England"
   },
   "Sulgen, Thurgau, Switzerland": {
     "lat": 47.5452654,
-    "lng": 9.181648
+    "lng": 9.181648,
+    "cc": "ch"
   },
   "Surrey North Eastern, Surrey, England": {
     "lat": 51.35,
-    "lng": -0.15
+    "lng": -0.15,
+    "cc": "gb",
+    "nation": "England"
   },
   "T Knights, Essex": {
     "lat": 51.5758126,
-    "lng": 0.436399
+    "lng": 0.436399,
+    "cc": "gb",
+    "nation": "England"
   },
   "Tblisi, Georgia": {
     "lat": 41.6938026,
-    "lng": 44.8015162
+    "lng": 44.8015162,
+    "cc": "ge"
   },
   "Tbilisi, Georgia": {
     "lat": 41.6938026,
-    "lng": 44.8015162
+    "lng": 44.8015162,
+    "cc": "ge"
   },
   "Tabriz, Iran": {
     "lat": 38.0738612,
-    "lng": 46.2978789
+    "lng": 46.2978789,
+    "cc": "ir"
   },
   "Tabrīz, Iran": {
     "lat": 38.0738612,
-    "lng": 46.2978789
+    "lng": 46.2978789,
+    "cc": "ir"
   },
   "Talinn, Estonia": {
     "lat": 59.437,
-    "lng": 24.7536
+    "lng": 24.7536,
+    "cc": "ee"
   },
   "Tallinn": {
     "lat": 59.437242,
-    "lng": 24.7572693
+    "lng": 24.7572693,
+    "cc": "ee"
   },
   "Tallinn, Estonia": {
     "lat": 59.437242,
-    "lng": 24.7572693
+    "lng": 24.7572693,
+    "cc": "ee"
   },
   "Tehran Protestant Cemetery": {
     "lat": 35.706,
-    "lng": 51.423
+    "lng": 51.423,
+    "cc": "ir"
   },
   "Tehran, Iran": {
     "lat": 35.6892523,
-    "lng": 51.3896004
+    "lng": 51.3896004,
+    "cc": "ir"
   },
   "Tehran, Persia": {
     "lat": 35.6892523,
-    "lng": 51.3896004
+    "lng": 51.3896004,
+    "cc": "ir"
   },
   "Thurgau, Switzerland": {
     "lat": 47.5859649,
-    "lng": 9.1428769
+    "lng": 9.1428769,
+    "cc": "ch"
   },
   "Tipperary, Munster, Ireland": {
     "lat": 52.4734839,
-    "lng": -8.1614446
+    "lng": -8.1614446,
+    "cc": "ie"
   },
   "Tolleshunt Knight, Essex, England": {
     "lat": 51.7941,
-    "lng": 0.7911
+    "lng": 0.7911,
+    "cc": "gb",
+    "nation": "England"
   },
   "Tolleshunt Knights, Essex": {
     "lat": 51.7940874,
-    "lng": 0.7910631
+    "lng": 0.7910631,
+    "cc": "gb",
+    "nation": "England"
   },
   "Tralee, County Kerry, Ireland": {
     "lat": 52.2692116,
-    "lng": -9.7057047
+    "lng": -9.7057047,
+    "cc": "ie"
   },
   "Tralee, Kerry, Ireland": {
     "lat": 52.2692116,
-    "lng": -9.7057047
+    "lng": -9.7057047,
+    "cc": "ie"
   },
   "Trecastle, Brecknockshire, Wales": {
     "lat": 51.950654,
-    "lng": -3.6299858
+    "lng": -3.6299858,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Trieste, Friuli-Venezia Giulia, Italy": {
     "lat": 45.6496485,
-    "lng": 13.7772781
+    "lng": 13.7772781,
+    "cc": "it"
   },
   "Trieste, Provincia di Trieste, Friuli-Venezia Giulia, Italy": {
     "lat": 45.6496485,
-    "lng": 13.7772781
+    "lng": 13.7772781,
+    "cc": "it"
   },
   "Tripoli, Libya": {
     "lat": 32.896672,
-    "lng": 13.1777923
+    "lng": 13.1777923,
+    "cc": "ly"
   },
   "UK": {
     "lat": 54.0,
-    "lng": -2.0
+    "lng": -2.0,
+    "cc": "gb",
+    "nation": "England"
   },
   "Urmia, Iran": {
     "lat": 37.548341,
-    "lng": 45.0667111
+    "lng": 45.0667111,
+    "cc": "ir"
   },
   "Venice, Italy": {
     "lat": 45.4371908,
-    "lng": 12.3345898
+    "lng": 12.3345898,
+    "cc": "it"
   },
   "Viljandi": {
     "lat": 58.36454,
-    "lng": 25.5878074
+    "lng": 25.5878074,
+    "cc": "ee"
   },
   "Viljandi (Fellin), Viljandi County, Estonia": {
     "lat": 58.3545396,
-    "lng": 25.5766157
+    "lng": 25.5766157,
+    "cc": "ee"
   },
   "Viljandi County, Estonia": {
     "lat": 58.3229472,
-    "lng": 25.5824866
+    "lng": 25.5824866,
+    "cc": "ee"
   },
   "Villars sur Ollon": {
     "lat": 46.2977636,
-    "lng": 7.055331
+    "lng": 7.055331,
+    "cc": "ch"
   },
   "Vinodol, Croatia": {
     "lat": 45.3458985,
-    "lng": 16.3322287
+    "lng": 16.3322287,
+    "cc": "hr"
   },
   "Võnnu Parish, Tartu County, Estonia": {
     "lat": 58.22,
-    "lng": 26.97
+    "lng": 26.97,
+    "cc": "ee"
   },
   "Wakefield, All Saints, Yorkshire, England": {
     "lat": 53.6829541,
-    "lng": -1.4967286
+    "lng": -1.4967286,
+    "cc": "gb",
+    "nation": "England"
   },
   "Wales": {
     "lat": 52.2928116,
-    "lng": -3.73893
+    "lng": -3.73893,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Wandsworth, London": {
     "lat": 51.4570271,
-    "lng": -0.1932607
+    "lng": -0.1932607,
+    "cc": "gb",
+    "nation": "England"
   },
   "Westmorland, England": {
     "lat": 54.4406933,
-    "lng": -2.7167996
+    "lng": -2.7167996,
+    "cc": "gb",
+    "nation": "England"
   },
   "Wexford, County Wexford, Ireland": {
     "lat": 52.3272238,
-    "lng": -6.4758657
+    "lng": -6.4758657,
+    "cc": "ie"
   },
   "Wigoltingen, Thurgau, Switzerland": {
     "lat": 47.5967195,
-    "lng": 9.0320675
+    "lng": 9.0320675,
+    "cc": "ch"
   },
   "Windermere, Westmorland": {
     "lat": 54.3794828,
-    "lng": -2.9061994
+    "lng": -2.9061994,
+    "cc": "gb",
+    "nation": "England"
   },
   "Yorkshire, England": {
     "lat": 53.9825271,
-    "lng": -1.38525
+    "lng": -1.38525,
+    "cc": "gb",
+    "nation": "England"
   },
   "Yverdon-les-Bains, Switzerland": {
     "lat": 46.7785711,
-    "lng": 6.6409158
+    "lng": 6.6409158,
+    "cc": "ch"
   },
   "Zara, Dalmatia": {
     "lat": 44.1194,
-    "lng": 15.2314
+    "lng": 15.2314,
+    "cc": "hr"
   },
   "Pag, Croatia": {
     "lat": 44.4439,
-    "lng": 15.0561
+    "lng": 15.0561,
+    "cc": "hr"
   },
   "Aberavon, Glamorganshire, Wales": {
     "lat": 51.60014,
-    "lng": -3.7954912
+    "lng": -3.7954912,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Aberdare, Glamorganshire, Wales": {
     "lat": 51.713353,
-    "lng": -3.445555
+    "lng": -3.445555,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Aberystruth, Monmouthshire, Wales": {
     "lat": 51.7766474,
-    "lng": -3.1524093
+    "lng": -3.1524093,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Aubonne, Vaud, Switzerland": {
     "lat": 46.4952916,
-    "lng": 6.3915748
+    "lng": 6.3915748,
+    "cc": "ch"
   },
   "Bethnal Green, London, England": {
     "lat": 51.5303456,
-    "lng": -0.0561633
+    "lng": -0.0561633,
+    "cc": "gb",
+    "nation": "England"
   },
   "Bexley, Kent, England": {
     "lat": 51.4416793,
-    "lng": 0.150488
+    "lng": 0.150488,
+    "cc": "gb",
+    "nation": "England"
   },
   "Bishop's Stortford, Hertfordshire, England": {
     "lat": 51.8676279,
-    "lng": 0.1631961
+    "lng": 0.1631961,
+    "cc": "gb",
+    "nation": "England"
   },
   "Bolsena, Italy": {
     "lat": 42.6441069,
-    "lng": 11.9849554
+    "lng": 11.9849554,
+    "cc": "it"
   },
   "Briton Ferry, Glamorganshire, Wales": {
     "lat": 51.6360419,
-    "lng": -3.8216718
+    "lng": -3.8216718,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Carmarthenshire, Wales": {
     "lat": 51.8937469,
-    "lng": -4.2173336
+    "lng": -4.2173336,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Castletown-Roche, County Cork, Ireland": {
     "lat": 51.9175359,
-    "lng": -8.5859773
+    "lng": -8.5859773,
+    "cc": "ie"
   },
   "City of London": {
     "lat": 51.5156177,
-    "lng": -0.0919983
+    "lng": -0.0919983,
+    "cc": "gb",
+    "nation": "England"
   },
   "Clapton, Hackney, London, England": {
     "lat": 51.558602,
-    "lng": -0.0558777
+    "lng": -0.0558777,
+    "cc": "gb",
+    "nation": "England"
   },
   "Coquimbo, Chile": {
     "lat": -29.9531851,
-    "lng": -71.3379503
+    "lng": -71.3379503,
+    "cc": "cl"
   },
   "Cranbrook, Kent, England": {
     "lat": 51.0965459,
-    "lng": 0.5321089
+    "lng": 0.5321089,
+    "cc": "gb",
+    "nation": "England"
   },
   "Cully, Vaud, Switzerland": {
     "lat": 46.4883249,
-    "lng": 6.7296804
+    "lng": 6.7296804,
+    "cc": "ch"
   },
   "Céligny, Geneva, Switzerland": {
     "lat": 46.3505844,
-    "lng": 6.1949435
+    "lng": 6.1949435,
+    "cc": "ch"
   },
   "Dingle, Kerry, Ireland": {
     "lat": 52.1407781,
-    "lng": -10.2687161
+    "lng": -10.2687161,
+    "cc": "ie"
   },
   "Dowlais, Glamorgan, Wales": {
     "lat": 51.7625134,
-    "lng": -3.3555584
+    "lng": -3.3555584,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Dowlais, Merthyr Tydfil, Glamorganshire, Wales": {
     "lat": 51.7625134,
-    "lng": -3.3555584
+    "lng": -3.3555584,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Essertines-sur-Rolle, Vaud, Switzerland": {
     "lat": 46.4924891,
-    "lng": 6.3170166
+    "lng": 6.3170166,
+    "cc": "ch"
   },
   "Essex, England": {
     "lat": 51.7704679,
-    "lng": 0.4646698
+    "lng": 0.4646698,
+    "cc": "gb",
+    "nation": "England"
   },
   "Eynsford, Kent, England": {
     "lat": 51.3558441,
-    "lng": 0.1996878
+    "lng": 0.1996878,
+    "cc": "gb",
+    "nation": "England"
   },
   "George's Street, Limerick, Ireland": {
     "lat": 52.661252,
-    "lng": -8.6301239
+    "lng": -8.6301239,
+    "cc": "ie"
   },
   "Gotha, Thuringen, Germany": {
     "lat": 50.9494849,
-    "lng": 10.7014435
+    "lng": 10.7014435,
+    "cc": "de"
   },
   "Grancy, Vaud, Switzerland": {
     "lat": 46.5915221,
-    "lng": 6.4649462
+    "lng": 6.4649462,
+    "cc": "ch"
   },
   "Grayrigg, Westmorland, England": {
     "lat": 54.3682048,
-    "lng": -2.6498542
+    "lng": -2.6498542,
+    "cc": "gb",
+    "nation": "England"
   },
   "Hinckley, Leicestershire, England": {
     "lat": 52.5410591,
-    "lng": -1.3729379
+    "lng": -1.3729379,
+    "cc": "gb",
+    "nation": "England"
   },
   "Holy Cross Church graveyard, Killeshin, County Laois, Ireland": {
     "lat": 52.8490299,
-    "lng": -6.9938912
+    "lng": -6.9938912,
+    "cc": "ie"
   },
   "Illapel, Coquimbo, Chile": {
     "lat": -31.6326932,
-    "lng": -71.1683039
+    "lng": -71.1683039,
+    "cc": "cl"
   },
   "Inchigeelagh, County Cork, Ireland": {
     "lat": 51.8606629,
-    "lng": -9.082912
+    "lng": -9.082912,
+    "cc": "ie"
   },
   "Kent, England": {
     "lat": 51.2070749,
-    "lng": 0.7210362
+    "lng": 0.7210362,
+    "cc": "gb",
+    "nation": "England"
   },
   "Leicester, Leicestershire, England": {
     "lat": 52.6362,
-    "lng": -1.1331969
+    "lng": -1.1331969,
+    "cc": "gb",
+    "nation": "England"
   },
   "Limerick, Ireland": {
     "lat": 52.661252,
-    "lng": -8.6301239
+    "lng": -8.6301239,
+    "cc": "ie"
   },
   "Linares, Maule, Chile": {
     "lat": -35.8452905,
-    "lng": -71.5977173
+    "lng": -71.5977173,
+    "cc": "cl"
   },
   "Little Sisters of the Poor, Cork City, Ireland": {
     "lat": 51.8897795,
-    "lng": -8.4653846
+    "lng": -8.4653846,
+    "cc": "ie"
   },
   "Llanarthne, Carmarthenshire, Wales": {
     "lat": 51.8607427,
-    "lng": -4.1284448
+    "lng": -4.1284448,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Llandybie, Carmarthenshire, Wales": {
     "lat": 51.8201909,
-    "lng": -4.0065715
+    "lng": -4.0065715,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Llywel, Brecknockshire, Wales": {
     "lat": 51.9575999,
-    "lng": -3.6464031
+    "lng": -3.6464031,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Llywel, Breconshire, Wales": {
     "lat": 51.9575999,
-    "lng": -3.6464031
+    "lng": -3.6464031,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Longriggs, Lancashire, England": {
     "lat": 53.8611712,
-    "lng": -2.5650945
+    "lng": -2.5650945,
+    "cc": "gb",
+    "nation": "England"
   },
   "Luton, Bedfordshire, England": {
     "lat": 51.8876905,
-    "lng": -0.4508907
+    "lng": -0.4508907,
+    "cc": "gb",
+    "nation": "England"
   },
   "Luton, Hertfordshire, England": {
     "lat": 51.8876905,
-    "lng": -0.4508907
+    "lng": -0.4508907,
+    "cc": "gb",
+    "nation": "England"
   },
   "Marylebone, London, England": {
     "lat": 51.5196374,
-    "lng": -0.1519627
+    "lng": -0.1519627,
+    "cc": "gb",
+    "nation": "England"
   },
   "Moyvanine and Clounties, County Limerick, Ireland": {
     "lat": 52.5188316,
-    "lng": -8.7958347
+    "lng": -8.7958347,
+    "cc": "ie"
   },
   "Nantyglo, Aberystruth, Monmouthshire, Wales": {
     "lat": 51.7894523,
-    "lng": -3.172733
+    "lng": -3.172733,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Nice, Saint-Barthélemy, France": {
     "lat": 43.7009358,
-    "lng": 7.2683912
+    "lng": 7.2683912,
+    "cc": "fr"
   },
   "Orpington, Kent, England": {
     "lat": 51.3796373,
-    "lng": 0.1053732
+    "lng": 0.1053732,
+    "cc": "gb",
+    "nation": "England"
   },
   "Paddington, London, England": {
     "lat": 51.5161629,
-    "lng": -0.1744856
+    "lng": -0.1744856,
+    "cc": "gb",
+    "nation": "England"
   },
   "Pallas, County Limerick, Ireland": {
     "lat": 52.644416,
-    "lng": -8.8602098
+    "lng": -8.8602098,
+    "cc": "ie"
   },
   "Port Talbot, Aberavon, Glamorganshire, Wales": {
     "lat": 51.5952353,
-    "lng": -3.7824148
+    "lng": -3.7824148,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Quirihue, Ñuble, Chile": {
     "lat": -36.2827085,
-    "lng": -72.5408101
+    "lng": -72.5408101,
+    "cc": "cl"
   },
   "Riedt bei Erlen, Thurgau, Switzerland": {
     "lat": 47.5450764,
-    "lng": 9.2142923
+    "lng": 9.2142923,
+    "cc": "ch"
   },
   "Rinconada, Ñuble, Chile": {
     "lat": -36.6121475,
-    "lng": -72.319656
+    "lng": -72.319656,
+    "cc": "cl"
   },
   "Shoreditch, London, England": {
     "lat": 51.5266694,
-    "lng": -0.0798926
+    "lng": -0.0798926,
+    "cc": "gb",
+    "nation": "England"
   },
   "St Albans, Hertfordshire, England": {
     "lat": 51.753051,
-    "lng": -0.3379675
+    "lng": -0.3379675,
+    "cc": "gb",
+    "nation": "England"
   },
   "St Paul's Cray, Kent, England": {
     "lat": 51.4031797,
-    "lng": 0.1183273
+    "lng": 0.1183273,
+    "cc": "gb",
+    "nation": "England"
   },
   "Stepney, London, England": {
     "lat": 51.5174023,
-    "lng": -0.0462189
+    "lng": -0.0462189,
+    "cc": "gb",
+    "nation": "England"
   },
   "Swansea, Glamorganshire, Wales": {
     "lat": 51.6195955,
-    "lng": -3.9459248
+    "lng": -3.9459248,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Swarthmoor, Lancashire, England": {
     "lat": 54.1854403,
-    "lng": -3.1147646
+    "lng": -3.1147646,
+    "cc": "gb",
+    "nation": "England"
   },
   "Tillingham, Essex, England": {
     "lat": 51.6967602,
-    "lng": 0.8806385
+    "lng": 0.8806385,
+    "cc": "gb",
+    "nation": "England"
   },
   "Tolleshunt Knights, Essex, England": {
     "lat": 51.7940875,
-    "lng": 0.7910631
+    "lng": 0.7910631,
+    "cc": "gb",
+    "nation": "England"
   },
   "Vaud, Switzerland": {
     "lat": 46.6356963,
-    "lng": 6.5320717
+    "lng": 6.5320717,
+    "cc": "ch"
   },
   "Wasserlos, Alzenau, Unterfranken, Bavaria, Germany": {
     "lat": 50.0715369,
-    "lng": 9.07428
+    "lng": 9.07428,
+    "cc": "de"
   },
   "Whitechapel, London, England": {
     "lat": 51.5174861,
-    "lng": -0.0659685
+    "lng": -0.0659685,
+    "cc": "gb",
+    "nation": "England"
   },
   "Witham, Essex, England": {
     "lat": 51.8000552,
-    "lng": 0.6398
+    "lng": 0.6398,
+    "cc": "gb",
+    "nation": "England"
   },
   "Yverdon, Switzerland": {
     "lat": 46.7785711,
-    "lng": 6.6409158
+    "lng": 6.6409158,
+    "cc": "ch"
   },
   "Aberystruth": {
     "lat": 51.7766474,
-    "lng": -3.1524093
+    "lng": -3.1524093,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Leicester, Leicestershire": {
     "lat": 52.6362,
-    "lng": -1.1331969
+    "lng": -1.1331969,
+    "cc": "gb",
+    "nation": "England"
   },
   "Llywel": {
     "lat": 51.9575999,
-    "lng": -3.6464031
+    "lng": -3.6464031,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Nice, Saint-Barthélemy": {
     "lat": 43.7009358,
-    "lng": 7.2683912
+    "lng": 7.2683912,
+    "cc": "fr"
   },
   "Richmond, Surrey": {
     "lat": 51.4613,
-    "lng": -0.3037
+    "lng": -0.3037,
+    "cc": "gb",
+    "nation": "England"
   },
   "Armenian cemetery outside the walls of Tabriz": {
     "lat": 38.0738612,
-    "lng": 46.2978789
+    "lng": 46.2978789,
+    "cc": "ir"
   },
   "Builth, Brecknockshire / Llanddaysaint, Carmarthenshire, Wales": {
     "lat": 52.1493287,
-    "lng": -3.4058015
+    "lng": -3.4058015,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Cayo": {
     "lat": 52.0417208,
-    "lng": -3.9321304
+    "lng": -3.9321304,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "St Fagan's, Aberdare": {
     "lat": 51.7220442,
-    "lng": -3.4575317
+    "lng": -3.4575317,
+    "cc": "gb",
+    "nation": "Wales"
   },
   "Sindol, Carniola": {
     "lat": 46.0500268,
-    "lng": 14.5069289
+    "lng": 14.5069289,
+    "cc": "si"
+  },
+  "Vufflens-la-Ville, Vaud, Switzerland": {
+    "lat": 46.5783726,
+    "lng": 6.5386727,
+    "cc": "ch"
+  },
+  "Ambleside, Westmorland, England": {
+    "lat": 54.431954,
+    "lng": -2.9630528,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Barnsbury, Islington, London, England": {
+    "lat": 51.5389351,
+    "lng": -0.114735,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Canberra, Australia": {
+    "lat": -35.2975906,
+    "lng": 149.1012676,
+    "cc": "au"
+  },
+  "Haulston, Westmorland, England": {
+    "lat": 54.4406933,
+    "lng": -2.7167996,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Neesham, Durham, England": {
+    "lat": 54.7770139,
+    "lng": -1.5756205,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Petorca, Aconcagua, Chile": {
+    "lat": -32.251699,
+    "lng": -70.9309103,
+    "cc": "cl"
+  },
+  "Rochford, Essex, England": {
+    "lat": 51.5838691,
+    "lng": 0.7056174,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Santiago, Chile": {
+    "lat": -33.4376995,
+    "lng": -70.6510671,
+    "cc": "cl"
+  },
+  "Siena, Tuscany": {
+    "lat": 43.1672059,
+    "lng": 11.467561,
+    "cc": "it"
   }
 }

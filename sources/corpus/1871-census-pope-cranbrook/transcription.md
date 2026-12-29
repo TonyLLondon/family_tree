@@ -1,7 +1,7 @@
-# 1871 Census — Pope household, Mill Street, Cranbrook, Kent
+# 1871 Census — Pope household, High Street, Cranbrook, Kent
 
 **Date:** 2 April 1871
-**Address:** Mill Street, Cranbrook, Kent
+**Address:** High Street, Cranbrook, Kent
 **Reference:** RG 10/949, folio 70, page 10
 **Schedule:** 54
 
@@ -24,7 +24,7 @@
 - **Minnie Pope** (I293) — this is **Minnie Flora Pope**, later wife of David William Fensom. Age 5 gives birth year ~1866, consistent with the GRO registration in Q4 1865.
 - All seven family members were born in Cranbrook — the family is deeply rooted in this Kentish market town.
 - The children are listed slightly out of birth-year order: George (~1854), Arthur (~1864), Frank (~1859), Minnie (~1866), Gertrude (~1868). This ordering (eldest, then younger boys, then girls) may reflect the enumerator's choice rather than strict age order.
-- A **Frederick Pope** (lodger, unmarried, 17, civil servant, born Guildford, Surrey) appears immediately above this household at the same address — possibly a relative boarding with the family.
+- The entry above this household (schedule 54a) is **Frederick Hyde**, lodger, unmarried, about 20, civil engineer, born Guildford. He is not a Pope.
 - George Pope is described as a "master" shoemaker, meaning he ran his own workshop and likely employed journeymen or apprentices. Cranbrook was a small market town in the Weald of Kent, historically associated with the cloth trade but by the 1870s a mixed agricultural and artisan economy.
 
 ## Linked people

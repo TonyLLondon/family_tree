@@ -26,9 +26,9 @@ The [1891 census](../sources/corpus/1891-census-aberdare-david-lewis/reference.m
 
 ---
 
-## 2.5. The 1901 census — Glen Road, Aberdare
+## 2.5. The 1901 census — Glan Road, Aberdare
 
-The [1901 census](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) caught the household at **Glen Road, Gadlys** on 31 March 1901 — nine people in the house, seven family and two boarders:
+The [1901 census](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) caught the household at **Glan Road, Gadlys** on 31 March 1901 — seven of the family in the house:
 
 | Person | Age | Occupation |
 |--------|-----|-----------|
@@ -39,10 +39,8 @@ The [1901 census](../sources/corpus/1901-census-aberdare-david-john-lewis/refere
 | James Griffiths Lewis (son) | 7 | — |
 | Elizabeth Lewis (daughter) | 3 | — |
 | Rachel Lewis (daughter) | 0 | — |
-| John Lewis (boarder) | 35 | Coal Miner |
-| William Lewis (boarder) | 30 | Coal Miner |
 
-Samuel was underground at thirteen — three months short of his fourteenth birthday. The two boarders, both coal miners and both named Lewis (no confirmed relation), reflect the standard coalfield arrangement: a miner’s wife supplementing the household income by taking in lodgers.
+Samuel was underground at thirteen — three months short of his fourteenth birthday.
 
 Two children from the tree are absent. **Thomas Lewis** (I336, b. 1891) should be about ten; he is not here. He had already died. **Rachel** is present as a newborn — but she too will be gone before the 1911 census. Of Catherine’s eventual twelve births, only five would survive to adulthood.
 
@@ -72,11 +70,11 @@ The lockout ended on 1 July 1921 with the miners’ defeat. Wages were cut. With
 
 ## 3. Twelve births, seven deaths — the 1911 census return
 
-The 1911 household return for **41 Glen Road, Aberdare** is preserved as a scan in the vault ([schedule image](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg)). It is one document, but it contains a line that distils the reality of coalfield family life into a pair of numbers.
+The 1911 household return for **41 Glan Road, Aberdare** is preserved as a scan in the vault ([schedule image](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg)). It is one document, but it contains a line that distils the reality of coalfield family life into a pair of numbers.
 
 **Catherine Lewis**, age 48, married 27 years, filled in the fertility columns unique to that census: **12 children born alive**, of whom **5 were still living** and **7 had died**. That is not a statistic. It is a mother's signed return.
 
-The household at 41 Glen Road — seven people in four rooms:
+The household at 41 Glan Road — seven people in four rooms:
 
 | Person (as enumerated) | Age | Role / occupation |
 |------------------------|-----|-------------------|
@@ -90,7 +88,7 @@ The household at 41 Glen Road — seven people in four rooms:
 
 Three generations of miners underground. Samuel was 23 and already below ground. James, at 17, was following the same path. Everyone in the household was recorded as **English and Welsh**.
 
-Samuel's age across two census nights confirms continuity: on 31 March 1901, he is 13, listed as son of the head, already marked **Coal Miner** — RG13/5035, folio 70 page 41, schedule 242. On 2 April 1911, he is 23 and still below ground.
+Samuel's age across two census nights confirms continuity: on 31 March 1901, he is 13, listed as son of the head, already marked **Coal Miner** — RG13/5035, folio 70 page 40, schedule 242. On 2 April 1911, he is 23 and still below ground.
 
 The strict family tree under union **F87** lists seven named children (1886–1903). Only five appear on this schedule alongside the parents. Reconciling every birth with the twelve/twenty-seven-year fertility return — and with civil BMD for the seven deaths — is still open work.
 
@@ -115,8 +113,8 @@ His son [David John Lewis](../people/david-john-lewis.md) (1918–2000) broke th
 - [Baptism — Aberavon, 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) ([transcription](../sources/corpus/aberavon-baptism-david-lewis-1857/transcription.md)) — FamilySearch index, batch C02533-2; father Lewis Lewis, mother Rachael
 - [1871 census — Aberavon, Lewis Lewis household](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)) — RG 10/5424, schedule 460; Lewis Lewis (58, Porter, Briton Ferry), Rachel (41, Carmarthen), David (13) + 8 siblings
 - [1891 census — Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md) · [image](../media/docs/1891-census-glan-road-aberdare-david-lewis-household-rg12-4444.jpg)) — RG 12/4444, page 7, schedule 41
-- [1901 census — Glen Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)) — RG 13/5035, folio 70, p. 41, schedule 242
+- [1901 census — Glan Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)) — RG 13/5035, folio 70, p. 41, schedule 242
 - [1921 census — 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)) — RG 15/26875, schedule 43
-- [1911 census image — 41 Glen Road, Aberdare](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) (schedule 77 in RG14/32495)
+- [1911 census image — 41 Glan Road, Aberdare](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) (schedule 77 in RG14/32495)
 - Some **obsolete pedigree exports** embedded census text for persons **I17**, **I173**, **I174**, **I427**, **I428** (union **F87**). **Note:** those exports attached census districts for a different **Lewis Lewis** (RG09/4046, RG10/5388, RG11/5308) — not this Aberavon line.
 - [Structured family tree](../family-tree.json) — union F87, persons I17, I173, I174

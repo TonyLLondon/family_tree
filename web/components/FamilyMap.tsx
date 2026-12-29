@@ -11,6 +11,7 @@ import {
 import Link from "next/link";
 import type { MapData, MapLocation, LocationType, MapCategory } from "@/lib/geo";
 import "leaflet/dist/leaflet.css";
+import { MAP_TILES } from "@/lib/mapTiles";
 
 const INITIAL_CENTER: [number, number] = [46.0, 18.0];
 const INITIAL_ZOOM = 4;
@@ -163,10 +164,7 @@ export function FamilyMap({ data }: { data: MapData }) {
             scrollWheelZoom
             zoomControl
           >
-            <TileLayer
-              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            />
+            <TileLayer {...MAP_TILES} />
             <FitBoundsOnce locations={filtered} />
             {filtered.map((loc) => {
               const color = colorById(categories, loc.categoryId);

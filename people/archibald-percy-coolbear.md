@@ -95,7 +95,7 @@ His parents were [George Gridley Coolbear](george-gridley-coolbear-i105.md) and 
 
 His wife was [Rosina A Martin](rosina-a-martin-i104.md), born in 1891 at Orpington, Kent. She was the daughter of Peter Martin, a chimney sweep from Woolwich, a trade family connection. Rosina's brother Edward Martin lived with the Coolbears in 1921.
 
-Their children were Archibald Coolbear Jr (born 8 February 1912, Rochford, Essex), who married Rosina Angus (born 25 March 1909) and was at 28 Crown Mansions, Lower Holloway, by 1939; [May Coolbear](may-coolbear-i100.md) (born 25 January 1916, Southend), who married [Joseph Evans](joseph-evans-i99.md); Henry Charles Coolbear (born 16 October 1918, Southend); and Irene Barbara Coolbear (born 23 January 1921, Southend).
+Their children were Archibald Coolbear Jr (born 8 February 1912, Rochford, Essex), who married Rosina Angus (born 25 March 1909) and was at 28 Crown Mansions, Lower Holloway, by 1939; [May Coolbear](may-coolbear-i100.md) (born 25 January 1916, Southend), who married [Joseph Evans](joseph-evans-i99.md); Henry Charles Coolbear (born 1917, Southend); and Irene Barbara Coolbear (born 23 January 1921, Southend).
 
 ## Open questions
 
@@ -143,7 +143,7 @@ The full AIR 79 service file (TNA piece 1122) is in hand as image captures. It c
 
 ### 1891 Census: Martin family, Orpington
 
-Rosina's birth family: Peter Martin (48, chimney sweep, born Woolwich) and Clara Martin (40) at 1 Alfrons Cottages, Orpington, with seven sons and infant daughter Rosina. Three Martins are already sweeps: Peter Sr, Peter Jr (20) and Arthur (13). Edward Martin (3) is the brother-in-law later found in the 1921 Coolbear household. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg).
+Rosina's birth family: Peter Martin (48, chimney sweep, born Woolwich) and Clara Martin (40) at 1 Alpine Cottages, Orpington, with seven sons and infant daughter Rosina. Three Martins are already sweeps: Peter Sr, Peter Jr (20) and Arthur (13). Edward Martin (3) is the brother-in-law later found in the 1921 Coolbear household. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg).
 
 ### 1921 Census (RG 15/9065)
 

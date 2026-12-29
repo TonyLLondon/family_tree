@@ -523,7 +523,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1871 Census — Martin household, Frog Lane, Orpington, Kent](corpus/1871-census-martin-orpington/) — `1871-census-martin-orpington`
 - [1871 Census — Alma Newcomb, servant at Park Farm, Tolleshunt Knights, Essex](corpus/1871-census-newcomb-tolleshunt-knights/) — `1871-census-newcomb-tolleshunt-knights`
 - [1871 Census — Pat Cushion, boarder in Pat Welsh household, Dowlais](corpus/1871-census-pat-cushion-boarder-dowlais/) — `1871-census-pat-cushion-boarder-dowlais`
-- [1871 Census — Pope household, Mill Street, Cranbrook, Kent](corpus/1871-census-pope-cranbrook/) — `1871-census-pope-cranbrook`
+- [1871 Census — Pope household, High Street, Cranbrook, Kent](corpus/1871-census-pope-cranbrook/) — `1871-census-pope-cranbrook`
 - [1871 Census — Thomas Cushing household, Dowlais Ward, Merthyr Tydfil](corpus/1871-census-thomas-cushing-household-dowlais/) — `1871-census-thomas-cushing-household-dowlais`
 - [Burial of Lewis Lewis, Aberavon, 18 December 1872](corpus/1872-burial-lewis-lewis-aberavon/) — `1872-burial-lewis-lewis-aberavon`
 - [Paddington Ratepayers' Protection Association — Paddington Times, 26 June 1875](corpus/1875-paddington-times-knecht-ratepayers-association/) — `1875-paddington-times-knecht-ratepayers-association`
@@ -534,12 +534,12 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Free Baths / The Sweepers — Paddington Times, 11 May 1878](corpus/1878-paddington-times-knecht-sweepers-baths/) — `1878-paddington-times-knecht-sweepers-baths`
 - [1879-baptism-francisco-antonio-perez-parral](corpus/1879-baptism-francisco-antonio-perez-parral/) — `1879-baptism-francisco-antonio-perez-parral`
 - [1881 Census — Alfred Evans household, 6 Paradise Place, Islington](corpus/1881-census-alfred-evans-household-islington/) — `1881-census-alfred-evans-household-islington`
-- [1881 Census — Coolbear household, Bambridge Road, All Saints, Maldon, Essex](corpus/1881-census-coolbear-maldon/) — `1881-census-coolbear-maldon`
+- [1881 Census — Coolbear household, Fambridge Road, All Saints, Maldon, Essex](corpus/1881-census-coolbear-maldon/) — `1881-census-coolbear-maldon`
 - [1881 Census — David Cushin household, 31 Pond Street, Caeharris](corpus/1881-census-david-cushin-pond-street-caeharris/) — `1881-census-david-cushin-pond-street-caeharris`
 - [1881 Census — Evans household, 3 Swinton Street, St Pancras](corpus/1881-census-evans-swinton-street/) — `1881-census-evans-swinton-street`
 - [1881 Census — Fensom household, 8 Milton Place, Islington](corpus/1881-census-fensom-milton-place/) — `1881-census-fensom-milton-place`
 - [1881 Census of England & Wales — 11 Clive Street, Aberdare (Thomas Griffiths household, schedule 409)](corpus/1881-census-griffiths-household-aberdare/) — `1881-census-griffiths-household-aberdare`
-- [1881 Census — Knecht household, Paddington](corpus/1881-census-knecht-paddington/) — `1881-census-knecht-paddington`
+- [1881 Census — Knecht household, 19 Chichester Road, Paddington](corpus/1881-census-knecht-paddington/) — `1881-census-knecht-paddington`
 - [1881 Census — Martin household, Alpine Cottage, Frog Lane, Orpington, Kent](corpus/1881-census-martin-orpington/) — `1881-census-martin-orpington`
 - [1881 Census — Patrick Cushen, 24 George Street (Royal Oak Inn), Penydarren, Merthyr Tydfil](corpus/1881-census-patrick-cushen-royal-oak-penydarren/) — `1881-census-patrick-cushen-royal-oak-penydarren`
 - [1881 Census — Thomas Cushin (Sr) in son's household, Merthyr Tydfil](corpus/1881-census-thomas-cushin-household-merthyr/) — `1881-census-thomas-cushin-household-merthyr`
@@ -564,7 +564,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Looking Ahead — Paddington Times, 22 October 1897](corpus/1897-paddington-times-knecht-subsidence-chichester/) — `1897-paddington-times-knecht-subsidence-chichester`
 - [Paddington Times, 30 September 1898 — Death and obituary of George Knecht, Paddington vestryman](corpus/1898-paddington-times-george-knecht-death-obituary/) — `1898-paddington-times-george-knecht-death-obituary`
 - [1900-death-cerpa-villegas-chanco](corpus/1900-death-cerpa-villegas-chanco/) — `1900-death-cerpa-villegas-chanco`
-- [1901 Census of England & Wales — Glen Road, Aberdare (David John Lewis household, schedule 242)](corpus/1901-census-aberdare-david-john-lewis/) — `1901-census-aberdare-david-john-lewis`
+- [1901 Census of England & Wales — Glan Road, Aberdare (David John Lewis household, schedule 242)](corpus/1901-census-aberdare-david-john-lewis/) — `1901-census-aberdare-david-john-lewis`
 - [1901 Census — David Cushion [Cushen] household, 15 Pond Street, Dowlais](corpus/1901-census-david-cushion-household-pond-street-dowlais/) — `1901-census-david-cushion-household-pond-street-dowlais`
 - [1901 Census — Evans household, 77 Pembroke Street, Islington](corpus/1901-census-evans-household-islington/) — `1901-census-evans-household-islington`
 - [1901 Census — David and Georgina Fensom, 13 Eden Grove, Islington](corpus/1901-census-fensom-david-household-islington/) — `1901-census-fensom-david-household-islington`
@@ -581,7 +581,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1911 Census — Annie Fensom, boarder at 17 North Road, Holloway](corpus/1911-census-annie-fensom-holloway/) — `1911-census-annie-fensom-holloway`
 - [1911 Census — Evans household, 124 Barnsbury Road, Islington](corpus/1911-census-evans-household-islington/) — `1911-census-evans-household-islington`
 - [1911 Census — Fensom household, 9 Hope Street, Lower Holloway](corpus/1911-census-fensom-hope-street/) — `1911-census-fensom-hope-street`
-- [1911 Census — Mary Cushen (widow), 25 Pond Street, Dowlais](corpus/1911-census-mary-cushen-widow-pond-street-dowlais/) — `1911-census-mary-cushen-widow-pond-street-dowlais`
+- [1911 Census — Mary Cushen (widow), 15 Pond Street, Dowlais](corpus/1911-census-mary-cushen-widow-pond-street-dowlais/) — `1911-census-mary-cushen-widow-pond-street-dowlais`
 - [Chelmsford Chronicle, 10 May 1912 — Archibald Percy Coolbear, chimney sweep, charged at Southend](corpus/1912-chelmsford-chronicle-coolbear-sweep-at-meters/) — `1912-chelmsford-chronicle-coolbear-sweep-at-meters`
 - [Fatal accident at Dowlais Works — Cushen](corpus/1912-merthyr-express-cushen-dowlais-fatal-accident/) — `1912-merthyr-express-cushen-dowlais-fatal-accident`
 - [Lincolnshire Free Press, 5 January 1915 — Archibald Percy Coolbear (Long Sutton), Essex Regiment enlistment](corpus/1915-lincolnshire-free-press-coolbear-enlistment/) — `1915-lincolnshire-free-press-coolbear-enlistment`

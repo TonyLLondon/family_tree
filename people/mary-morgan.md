@@ -21,7 +21,7 @@ Mary grew up on Pond Street in Dowlais. The [1871 census](../media/docs/1871-cen
 
 Mary married [David Cushen](david-cushen.md) in the first quarter of 1876 at Merthyr Tydfil, when she was about 22. By the [1881 census](../media/docs/1881-census-david-cushin-household-pond-street-caeharris-rg11-5314.png) she was about 27, and the couple were living at 31 Pond Street, Caeharris, still on the same street as both families, with four young children. The family grew to nine children by 1891, including [Elizabeth "Lily"](elizabeth-lilian-cushen.md), born in 1886, and twins Harriet and Ellen. The [1891 census](../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg) for the household in Dowlais, where Mary was about 37, records eight children. By the [1901 census](../media/docs/1901-census-david-cushion-household-pond-street-dowlais-rg13-5028.jpg), when Mary was about 47, the household was at 15 Pond Street, with four daughters at home.
 
-David died in the third quarter of 1907, when Mary was about 53. By the [1911 census](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg), she was a widow at 25 Pond Street, heading the household at 58. She signed the schedule herself: "Mary Cushen, 25 Pond St Dowlais." She stated that she had been married 15 years [sic — likely meant "over 15"], with 9 children born alive and 6 still living.
+David died in the third quarter of 1907, when Mary was about 53. By the [1911 census](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg), she was a widow at 15 Pond Street, heading the household at 58. She signed the schedule herself: "Mary Cushen, 15 Pond St Dowlais." She stated that she had been married 33 years, with 15 children born alive, 9 still living and 6 who had died.
 
 ## Family
 
@@ -46,4 +46,4 @@ Thomas and Charlotte (Davies) Morgan were Keziah's parents. Thomas was a miner a
 - 1871 census, Dowlais Ward. Keziah Morgan (44, head, collier, Blaina) and Jane (43, wife, Dowlais); Mary (17), Margaret (16), Ann (12), Elizabeth (7), Jane (5), Samuel (2). RG 10/5397, p. 200. [image](../media/docs/1871-census-keziah-morgan-household-dowlais-rg10-5397.jpg).
 - GRO marriage, first quarter 1876: David Cushin and Mary Morgan, Merthyr Tydfil, Vol 11A p. 514. A marriage index confirms that the bride was Mary Morgan.
 - 1881 census, 31 Pond Street: Mary Cushin (27, wife), with David (25, mason) and 4 children. RG 11/5314. [image](../media/docs/1881-census-david-cushin-household-pond-street-caeharris-rg11-5314.png).
-- 1911 census, 25 Pond Street: Mary Cushen (58, widow, head), signed schedule. RG 14/32453. [image](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg).
+- 1911 census, 15 Pond Street: Mary Cushen (58, widow, head), signed schedule. RG 14/32453. [image](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg).

@@ -1121,7 +1121,7 @@ items:
     status: open
     priority: P2
     legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
-    notes: "arhinet.arhiv.hr did not resolve from the research machine on 29 Dec 2026 (DNS failure on each try). Retry 29 Dec 2026 (same day): dazd.hr still links NAIS as arhinet.arhiv.hr; arhiv.hr names HAIS at hais.arhiv.hr/HDA/ (resolves, but timed out and browser showed a connection error; no refusal). No item IDs, signatures or 'digitalizirano' flags read. eKultura searches: Grisogono, Franceschi, Canova, Plavin (no Zadar notarial hits for Franceschi, Plavin or Canova). Next: retry HAIS on a later run; search 'Plarinò'. See legacy_ref section 'Retry, same day'. The existing bundle arhinet-hr-dazd-12-opcina-nin uses details.aspx?ItemId=1_15119."
+    notes: "arhinet.arhiv.hr did not resolve from the research machine on 29 Dec 2026 (DNS failure on each try). Retry 29 Dec 2026 (same day): dazd.hr still links NAIS as arhinet.arhiv.hr; arhiv.hr names HAIS at hais.arhiv.hr/HDA/ (resolves, but timed out and browser showed a connection error; no refusal). No item IDs, signatures or 'digitalizirano' flags read. eKultura searches: Grisogono, Franceschi, Canova, Plavin (no Zadar notarial hits for Franceschi, Plavin or Canova). hais.arhiv.hr/HDA/ timed out again (curl, browser-fleet, web-fetch) while arhiv.hr loaded. Next: retry HAIS on a later run; search 'Plarinò'. See legacy_ref section 'Retry, same day'. The existing bundle arhinet-hr-dazd-12-opcina-nin uses details.aspx?ItemId=1_15119."
     access:
       repository: dazd
       site: Zadar
@@ -1137,6 +1137,28 @@ items:
       repository: familysearch-center
       site: any FamilySearch Center or affiliate library
       practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: sulgen-population-registers-1634-1722
+    title: "Sulgen population registers (household lists), 13 censuses 1634-1722 — Staatsarchiv Zürich E II 700.162"
+    status: open
+    priority: P2
+    legacy_ref: research/sulgen-population-registers.md
+    notes: "Lists of 1634, 1637, 1640, 1644, 1649, 1670, 1676, 1679, 1682, 1687, 1694, 1710, 1722. FamilySearch catalogue 529492 (originals E II 210-271 filmed): 1634 is film 1185140, DGS 7765842, E II 211a and 212; page 733 of item 2 per the parish wiki as quoted by a web search. A signed-in image request returned HTTP 403 on 29 December 2026; the catalogue lists the set as online at Centers and affiliates only."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library; photocopies at Staatsarchiv Zürich and Staatsarchiv Thurgau
+      practical: "Images restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: menolfi-1980-buerglen-study
+    title: "Ernest Menolfi, Sanktgallische Untertanen im Thurgau: Herrschaft Bürglen (TG) in the 17th and 18th centuries (1980)"
+    status: open
+    priority: P3
+    legacy_ref: research/sulgen-population-registers.md
+    notes: "St. Galler Kultur und Geschichte 9. A social history that may quote the Sulgen population registers; contents not seen. No online copy found 29 December 2026."
+    access:
+      repository: library
+      site: Swiss libraries; second-hand copies are offered by booksellers
+      practical: "Printed book, 416 pages."
 
   - id: sulgen-bartli-jung-burial-1631-image
     title: "Sulgen Reformed register film DGS 4104443 — marriages 1623-1635 (Barttli Jung × Barbel Schmidhusser), baptisms 1590-1609, burial of Bartli Jung 1631"

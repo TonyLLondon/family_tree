@@ -6,7 +6,7 @@ The Cynon Valley runs north from Aberdare into the Brecon Beacons, a corridor of
 
 Pendarren Street runs through the Trecynon ward of Aberdare, a grid of terraced houses built for the mining and ironworking families of the Cynon Valley. The Lewis household at number 32 was the family home David knew through school, university, and the war. When he signed his customs declaration at **Sirmione, 16 October 1947** — preparing to bring [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md)'s wedding trousseau to England — he gave his address as **"32 Pendarren St. Aberdare, S. Wales."** It was the natural declaration of a man who, despite six years of war across three continents, still thought of the valley as home.
 
-An earlier address for the wider Lewis family appears in the **1911 census**: **41 Glen Road, Aberdare** — the household of David's paternal grandfather, recorded when Samuel Lewis was a young man.
+An earlier address for the wider Lewis family appears in the **1911 census**: **41 Glan Road, Aberdare** — the household of David's paternal grandfather, recorded when Samuel Lewis was a young man.
 
 ## Aberdare Grammar School (1931–1937)
 
@@ -51,7 +51,7 @@ When David and Fulvia died in 2000, they were buried not in Wales but at **Sirmi
 ## Evidence
 
 - **English customs declaration (16–17 Oct 1947):** [Customs171047-01.jpg](../media/docs/sirmione-villa-ester/Customs171047-01.jpg), [-02](../media/docs/sirmione-villa-ester/Customs171047-02.jpg) — "I, David J. Lewis, a British subject, at present residing at 32 Pendarren St. Aberdare, S. Wales." Signed "David J. Lewis. Major." British Consulate General, Milan.
-- **1911 census — Glen Road, Aberdare:** [schedule 79](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) — grandfather's household.
+- **1911 census — Glan Road, Aberdare:** [schedule 79](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) — grandfather's household.
 - **Aberdare Grammar School prize day (1935):** [AberdareBoys-1935.doc](../media/docs/david-john-lewis-personal/education/AberdareBoys-1935.doc) — *Aberdare Leader* report.
 - **School reference (20 Oct 1936):** [DJ-Ref201036.doc](../media/docs/david-john-lewis-personal/education/DJ-Ref201036.doc), [scan](../media/docs/david-john-lewis-personal/education/DJ-Ref201036.jpg).
 - **Bristol University (27 Jun 1939):** [DJ-Uni270639.doc](../media/docs/david-john-lewis-personal/education/DJ-Uni270639.doc), [scan](../media/docs/david-john-lewis-personal/education/DJ-Uni270639.jpg).

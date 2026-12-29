@@ -1,6 +1,6 @@
 ## Summary
 
-**Reference:** HO 107/2467, p. 233
+**Reference:** HO 107/2462, p. 233
 **Parish:** Aberavon, Glamorganshire
 **Place:** Port Talbot
 

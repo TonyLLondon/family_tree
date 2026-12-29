@@ -31,7 +31,7 @@ The **1881 Census** places the couple at **3 Swinton Street, St Pancras** — ju
 
 **Parents:** [Alfred Evans](alfred-evans-i434.md) (b. ~1821, Shoreditch, house painter) and [Catherine Burton](catherine-burton-evans-i608.md) (b. ~1824, Clapton, Hackney).
 
-**Siblings:** Jessie (~1849, St Luke's), Alfred Jr (~1853), Arthur (~1855, cabinet maker by 1881), Reuben (~1861), Walter/Thomas (~1864), Catherine May (~1869) — all born Islington.
+**Siblings:** Jessie (~1849, St Luke's), Alfred Jr (~1853), Arthur (~1855, cabinet maker by 1881), Reuben (~1864), Walter (~1864), Catherine May (~1869) — all born Islington.
 
 **Wife:** [Dorothea Knecht](dorothea-knecht.md). **Son in tree:** [Alfred Evans](alfred-evans-i101.md). See [Dorothea's page](dorothea-knecht.md) for the full list of children from census returns.
 
@@ -59,7 +59,7 @@ The **1881 Census** places the couple at **3 Swinton Street, St Pancras** — ju
 
 ### Father's later census
 
-- [1881 Census — Alfred Evans household, 6 Paradise Place, Islington](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md) — RG11/265, folio 9, p. 12: Alfred (60, Painter), Catherine (58), Arthur (26, Cabinet Maker), William (24), Reuben, Catherine May (12), Thomas (17, Printer). Seven persons. Our William already at Swinton Street — the "William" here may be a dual enumeration or indexing confusion.
+- [1881 Census — Alfred Evans household, 6 Paradise Place, Islington](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md) — RG11/265, folio 9, p. 12: Alfred (60, Painter), Catherine (58), Arthur (26, Cabinet Maker), William (24), Reuben (17), Catherine May (12). Six persons. Our William already at Swinton Street — the "William" here may be a dual enumeration or indexing confusion.
 
 **Correction note:** An older working tree linked this William to a Louisa Spencer (marriage 26 Jul 1891, old `I290` / `F136`). Four census returns (1901, 1911, 1921) and the 1939 Register consistently record his wife as **Dorothea**, married since ~1878. The Louisa Spencer marriage belongs to a **different** William Evans. Louisa is **out of this tree** (see [extract — Ancestry christening index](../sources/corpus/louisa-spencer-england-select-births-and-christe-c5d42f5463/extracted.pdf.md) for the index entry only).
 

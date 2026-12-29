@@ -20,16 +20,17 @@ transcribed_by: Findmypast index via GraphQL, corrected against original image R
 | # | Name | Relationship | Condition | Age | Sex | Occupation | Where born: County | Where born: Place |
 |---|------|-------------|-----------|-----|-----|------------|-------------------|------------------|
 | 1 | Alfred Evans | Head | Married | 60 | M | Painter | Middlesex | Shoreditch |
-| 2 | Catherine Evans | Wife | — | 58 | F | — | — | — |
+| 2 | Catherine Evans | Wife | Married | 58 | F | — | Middlesex | Clapton |
 | 3 | Arthur Evans | Son | Unmarried | 26 | M | Cabinet Maker | Middlesex | Islington |
-| 4 | William Evans | — | — | 24 | M | Part[?] & Edo Matter | Middlesex | Islington |
-| 5 | Reuben Evans | — | — | — | M | [?]ool [?]utter | Middlesex | Islington |
-| 6 | Catherine May Evans | — | — | 12 | F | Scholar | Middlesex | Islington |
-| 7 | Thomas Evans | Son | Unmarried | 17 | M | Printer | Middlesex | Islington |
+| 4 | William Evans | Son | Unmarried | 24 | M | Packing case maker | Middlesex | Islington |
+| 5 | Reuben Evans | Son | Unmarried | 17 | M | Card cutter | Middlesex | Islington |
+| 6 | Catherine May Evans | Daughter | — | 12 | F | Scholar | Middlesex | Islington |
 
-**Note on "William" (row 4):** The age of 24 is consistent with our [William Evans](../../people/william-evans-i289.md) (b. Q1 1857), yet he was also enumerated at 3 Swinton Street, St Pancras with his wife [Dorothea](../../people/dorothea-knecht.md) in the same 1881 census. Dual enumeration is possible (the census being taken on a single night), or this may be a separate person — a lodger or step-relative with the same name. The occupation is hard to read and does not match William I289's recorded trade of "Brass Founder."
+The next schedule at the same page is Ann Burt, a widow of 44, and her son **Thomas Burt**, 17, a printer. An earlier index reading listed him as "Thomas Evans"; he is not part of this household.
 
-**Note on Catherine May (row 6) and Thomas (row 7):** These are previously unrecorded children, born after the 1871 census. Catherine May (b. ~1869) and Thomas (b. ~1864) were not in the 1871 enumeration, which is puzzling for Thomas — he may have been away or his age is misread.
+**Note on "William" (row 4):** [William Evans](../../people/william-evans-i289.md) is also enumerated at 3 Swinton Street, St Pancras with [Dorothea](../../people/dorothea-knecht.md) in this census. Whether he was counted twice or this is another man is not known.
+
+**Note on Catherine May (row 6):** she was born after the date of the held 1871 page.
 
 **Absent family members:** Jessie (b. ~1849) and Alfred Jr (b. ~1853) have left the household.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add map coordinates for direct-ancestor places missing from web/place-geo.json.
+"""Add map coordinates and countries for places missing from web/place-geo.json.
 
 The map only plots places listed in that file. This looks up each missing one on
 OpenStreetMap (Nominatim, one request at a time) and accepts only a town or area
@@ -55,6 +55,8 @@ def ancestor_places():
         person = tree["people"][pid]
         places.update(person.get(k) for k in ("birthPlace", "deathPlace", "burialPlace"))
         places.update(r["place"] for r in person.get("residences", []))
+    # The charts colour every birthplace, not only direct ancestors'.
+    places.update(p.get("birthPlace") for p in tree["people"].values())
     return sorted(p for p in places if p and not NON_PLACE.match(p))
 
 
@@ -105,6 +107,26 @@ def candidates(place):
             yield f"{parts[start]}, {parts[-1]}", False
 
 
+def add_countries(geo):
+    """Store each place's country (and, in Britain, nation) for the chart colours."""
+    todo = [k for k, v in geo.items() if "cc" not in v]
+    for place in todo:
+        url = "https://nominatim.openstreetmap.org/reverse?" + urllib.parse.urlencode(
+            {"lat": geo[place]["lat"], "lon": geo[place]["lng"], "format": "json", "zoom": 8, "accept-language": "en"}
+        )
+        request = urllib.request.Request(url, headers={"User-Agent": "place-geocoder/1.0"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            address = json.load(response).get("address", {})
+        time.sleep(1.5)
+        if "country_code" not in address:
+            print(f"NO COUNTRY  {place}", flush=True)
+            continue
+        geo[place] = {**geo[place], "cc": address["country_code"]}
+        if address["country_code"] == "gb":
+            geo[place]["nation"] = address.get("state", "")
+        GEO.write_text(json.dumps(geo, indent=2, ensure_ascii=False) + "\n")
+
+
 def main():
     geo = json.loads(GEO.read_text())
     missing = [p for p in ancestor_places() if not is_mapped(p, geo)]
@@ -140,6 +162,7 @@ def main():
         else:
             print(f"NOT FOUND   {place}")
     GEO.write_text(json.dumps(geo, indent=2, ensure_ascii=False) + "\n")
+    add_countries(geo)
     return 0
 
 

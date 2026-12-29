@@ -17,8 +17,8 @@
 | 6 | Irene Coolbear | Daughter | F | — | 1921 | Southend, Essex | — | — |
 | 7 | Edward Martin | Brother-in-law | M | 31 | 1889 | Kent | Stoker | Powling Ltd Fat Factory, Eastwood, Essex |
 | 8 | Samuel Mitchell | Visitor | M | 55 | 1866 | Lowestoft, Suffolk | Labourer | Lincoln Marine Stone Dealers |
-| 9 | Annie Maria Hedley | Visitor | F | 43 | 1878 | Germany | — | — |
-| 10 | Herbert John Hedley | Visitor | M | 18 | 1903 | Essex | Labourer | Melton Holl Bridfield Ltd |
+| 9 | Annie Maria Hedgely | Visitor | F | 43 | 1878 | Germany | — | — |
+| 10 | Herbert John Hedgely | Visitor | M | 18 | 1903 | Great Stambridge, Essex | Labourer | Melton Hall Brickfields Ltd |
 
 ## Notes
 
@@ -29,7 +29,7 @@
 - **Henry Charles Coolbear** — second son, born 1917, Southend. Born while Archibald was serving in France (he was hospitalised with dysentery Jul 1916, evacuated to England Nov 1916, so may have been home on medical leave when Henry Charles was conceived).
 - **Irene Coolbear** — baby daughter, born 1921, Southend. No age in years given (infant).
 - **Edward Martin** — Rosina's brother, 31, born 1889, Kent. Works as a stoker at Powling Ltd Fat Factory in Eastwood, Essex. His presence confirms the Martin family connection and his Kent origins align with Rosina's Orpington birthplace.
-- **Annie Maria Hedley** — visitor, 43, born **Germany** (1878). Nationality noted as British on the census form. Herbert John Hedley (18, born Essex) is likely her son. A German-born woman with British nationality in 1921 — she may have married an Englishman named Hedley before the war.
+- **Annie Maria Hedgely** — visitor, 43, born **Germany** (1878). Nationality noted as British on the census form. Herbert John Hedgely (18, born Essex) is likely her son. A German-born woman with British nationality in 1921 — she may have married an Englishman named Hedgely before the war.
 
 ## Family timeline from birthplaces
 

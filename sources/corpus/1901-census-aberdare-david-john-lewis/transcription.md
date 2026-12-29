@@ -3,19 +3,19 @@ source_file: media/docs/1901-census-glen-road-aberdare-david-john-lewis-househol
 transcribed_by: human reading of census scan via Findmypast, corroborated against original image (Tony Lewis, March 2026)
 ---
 
-# 1901 Census of England & Wales — Glen Road, Aberdare
+# 1901 Census of England & Wales — Glan Road, Aberdare
 
-**Image:** scan of the original enumerator's book, page 40. The Lewis household is the **last entry on the page** (schedule 242), with only the head and wife visible before the page cuts off; the children and boarders appear on the preceding Findmypast transcript.
+**Image:** scan of the original enumerator's book, page 40. The Lewis household is the **last entry on the page** (schedule 242), with only the head and wife visible before the page cuts off; the children come from the Findmypast transcript and are presumably on the next page, which we do not hold.
 
 **Census date:** 31 March 1901.
 
-**Address:** Glen Road, Gadlys, Aberdare, Glamorganshire, Wales.
+**Address:** Glan Road, Gadlys, Aberdare, Glamorganshire, Wales.
 
-**Archive reference:** TNA RG 13/5035, folio 70, page 41, schedule 242. Civil Parish: Aberdare. County Borough: Aberdare. Ward: Gadlys. Parliamentary Borough: Merthyr Tydfil.
+**Archive reference:** TNA RG 13/5035, folio 70, page 40, schedule 242. Civil Parish: Aberdare. County Borough: Aberdare. Ward: Gadlys. Parliamentary Borough: Merthyr Tydfil.
 
 ---
 
-## Household (9 persons — 7 family + 2 boarders)
+## Household (7 persons)
 
 | No. | Name | Relationship to Head | Condition | Sex | Age | Occupation | Employer/Employed/Own account | Where Born |
 |-----|------|---------------------|-----------|-----|-----|-----------|-------------------------------|------------|
@@ -26,8 +26,6 @@ transcribed_by: human reading of census scan via Findmypast, corroborated agains
 | 5 | James Griffiths Lewis | Son | — | M | 7 | — | — | Glamorganshire, Aberdare |
 | 6 | Elizabeth Lewis | Daughter | — | F | 3 | — | — | Glamorganshire, Aberdare |
 | 7 | Rachel Lewis | Daughter | — | F | 0 | — | — | Glamorganshire, Aberdare |
-| 8 | John Lewis | Boarder | W[idower] | M | 35 | Colliery Haulage? / Coal Miner | Worker | Glamorganshire, Merthyr |
-| 9 | William Lewis | Boarder | S[ingle] | M | 30 | Coal Miner | Worker | Glamorganshire, Aberdare |
 
 **Language column:** All household members recorded as speaking **both English and Welsh**.
 
@@ -51,9 +49,9 @@ The tree records a child **Thomas Lewis** (I336, b. 1891). He does not appear in
 
 **James Griffiths Lewis** (I334) has his full name recorded here. The middle name **Griffiths** is Catherine's maiden name, given as a family name to the third surviving son.
 
-### Two boarders
+### No boarders on this page
 
-The household includes two boarders — **John Lewis** (widower, 35, from Merthyr) and **William Lewis** (single, 30, from Aberdare), both coal miners. Taking in lodgers was a standard coalfield income supplement. The Findmypast transcript listed the second boarder's first name as "William" and the first as "Samuel" aged 66; the original image shows **John** (35, widower) and **William** (30, single). The Findmypast transcript names and ages for the boarders may differ from the image — the image is the primary source.
+The John Lewis (widower, 55) and William Lewis (single, 32) on this scan are boarders of **Evan Evans** at 38 Glan Road (schedule 239), not of David John Lewis at number 41.
 
 ### David John Lewis — age discrepancy
 
@@ -65,7 +63,7 @@ Catherine's birthplace is given as **Aberdare, Glamorganshire**, not Merthyr. Th
 
 ### Neighbouring households on the page
 
-The Lewis household at schedule 242 is the last entry on page 40. The preceding households on Glen Road include schedule 238 (Evan Evans household, colliery engine driver) and schedule 239 (further Lewis/Evans households). The page header confirms: Civil Parish **Aberdare**, County Borough **Aberdare**, Ward **Gadlys**, Parliamentary Borough **Merthyr Tydfil**.
+The Lewis household at schedule 242 is the last entry on page 40. The preceding households on Glan Road include schedule 238 (Evan Evans household, colliery engine driver) and schedule 239 (further Lewis/Evans households). The page header confirms: Civil Parish **Aberdare**, County Borough **Aberdare**, Ward **Gadlys**, Parliamentary Borough **Merthyr Tydfil**.
 
 ## Cross-references
 
@@ -78,5 +76,3 @@ The Lewis household at schedule 242 is the last entry on page 40. The preceding 
 | James Griffiths Lewis | I334 | — (JSON only) |
 | Elizabeth Lewis | I333 | — (JSON only) |
 | Rachel Lewis | I421 | — (JSON only) |
-| John Lewis (boarder) | — | Not in tree |
-| William Lewis (boarder) | — | Not in tree |

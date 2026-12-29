@@ -1,4 +1,5 @@
 import { rgb } from "d3-color";
+import placeGeo from "../place-geo.json";
 
 /** Sun-chart style: region of birth → fill. Order is first-match wins (most specific first). */
 const RULES: { id: string; label: string; test: (n: string) => boolean; base: string }[] = [
@@ -30,23 +31,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     label: "Italy (e.g. Venice, Florence)",
     test: (n) =>
       /\bitaly\b/.test(n) ||
-      /\bitalia\b/.test(n) ||
-      /\bvenice\b/.test(n) ||
-      /\bvenezia\b/.test(n) ||
-      /\bflorence\b/.test(n) ||
-      /\bfirenze\b/.test(n) ||
-      /\bliguria\b/.test(n) ||
-      /\blombardy\b/.test(n) ||
-      /\bsicily\b/.test(n) ||
-      /\bsicilia\b/.test(n) ||
-      /\bgenoa\b/.test(n) ||
-      /\bgenova\b/.test(n) ||
-      /\btrieste\b/.test(n) ||
-      /\bfriuli\b/.test(n) ||
-      /\bpalermo\b/.test(n) ||
-      /\bbrescia\b/.test(n) ||
-      /\budine\b/.test(n) ||
-      /\bmetropolitan city of genoa\b/.test(n),
+      /\bitalia\b/.test(n),
     base: "#6899CC",
   },
   {
@@ -54,28 +39,19 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     label: "Persia / Iran",
     test: (n) =>
       /\biran\b/.test(n) ||
-      /\bpersia\b/.test(n) ||
-      /\btehran\b/.test(n) ||
-      /\btabriz\b/.test(n) ||
-      /\btabrīz\b/.test(n),
+      /\bpersia\b/.test(n),
     base: "#0D9488",
   },
   {
     id: "india",
     label: "India",
-    test: (n) =>
-      /\bindia\b/.test(n) ||
-      /\bmadras\b/.test(n) ||
-      /\bbengal\b/.test(n) ||
-      /\bmumbai\b/.test(n) ||
-      /\bbombay\b/.test(n) ||
-      /\bjabalpur\b/.test(n),
+    test: (n) => /\bindia\b/.test(n),
     base: "#EA580C",
   },
   {
     id: "chile",
     label: "Chile",
-    test: (n) => /\bchile\b/.test(n) || /\bparral\b/.test(n) || /\bcauquenes\b/.test(n) || /\bmaule,\s*chile\b/.test(n),
+    test: (n) => /\bchile\b/.test(n),
     base: "#881337",
   },
   {
@@ -83,8 +59,6 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     label: "U.S.A.",
     test: (n) =>
       /\bunited states\b/.test(n) ||
-      /\bcalifornia\b/.test(n) ||
-      /\blos gatos\b/.test(n) ||
       /\b,\s*usa\b/.test(n) ||
       /\bu\.s\.a\.?\b/.test(n),
     base: "#1E3A8A",
@@ -92,17 +66,13 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
   {
     id: "australia",
     label: "Australia",
-    test: (n) => /\baustralia\b/.test(n) || /\bcanberra\b/.test(n),
+    test: (n) => /\baustralia\b/.test(n),
     base: "#D97706",
   },
   {
     id: "france",
     label: "France (incl. Nice)",
-    test: (n) =>
-      /\bfrance\b/.test(n) ||
-      /\bnice\b/.test(n) ||
-      /\bnizza\b/.test(n) ||
-      /\balpes-maritimes\b/.test(n),
+    test: (n) => /\bfrance\b/.test(n),
     base: "#2563EB",
   },
   {
@@ -110,12 +80,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     label: "Germany",
     test: (n) =>
       /\bgermany\b/.test(n) ||
-      /\bdeutschland\b/.test(n) ||
-      /\bgotha\b/.test(n) ||
-      /\bthüringen\b/.test(n) ||
-      /\bthuringen\b/.test(n) ||
-      /\bohrdruf\b/.test(n) ||
-      /\bschweinau\b/.test(n),
+      /\bdeutschland\b/.test(n),
     base: "#EAB308",
   },
   {
@@ -124,33 +89,13 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     test: (n) =>
       /\bswitzerland\b/.test(n) ||
       /\bsuisse\b/.test(n) ||
-      /\bschweiz\b/.test(n) ||
-      /\bthurgau\b/.test(n) ||
-      /\bmorges\b/.test(n) ||
-      /\bgeneva\b/.test(n) ||
-      /\bgenève\b/.test(n) ||
-      /\bgeneve\b/.test(n),
+      /\bschweiz\b/.test(n),
     base: "#DC2626",
   },
   {
     id: "wales",
     label: "Wales",
-    test: (n) =>
-      /\bwales\b/.test(n) ||
-      /\bglamorgan\b/.test(n) ||
-      /\bglamorganshire\b/.test(n) ||
-      /\bmerthyr\b/.test(n) ||
-      /\baberdare\b/.test(n) ||
-      /\bbrecknockshire\b/.test(n) ||
-      /\bcarmarthenshire\b/.test(n) ||
-      /\bmonmouthshire\b/.test(n) ||
-      /\bneath\b/.test(n) ||
-      /\bdowlais\b/.test(n) ||
-      /\babersychan\b/.test(n) ||
-      /\bllansamlet\b/.test(n) ||
-      /\btrecastle\b/.test(n) ||
-      /\bllywel\b/.test(n) ||
-      /\bcayo\b/.test(n),
+    test: (n) => /\bwales\b/.test(n),
     base: "#B91C1C",
   },
   {
@@ -158,22 +103,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     label: "Ireland",
     test: (n) =>
       /\bireland\b/.test(n) ||
-      /\béire\b/.test(n) ||
-      /\bcounty cork\b/.test(n) ||
-      /\bcounty limerick\b/.test(n) ||
-      /\bcounty wexford\b/.test(n) ||
-      /\bcounty wicklow\b/.test(n) ||
-      /\bcounty carlow\b/.test(n) ||
-      /\bcounty kildare\b/.test(n) ||
-      /\bdublin\b/.test(n) ||
-      /\bcork,\s*county\b/.test(n) ||
-      /\bmunster\b/.test(n) ||
-      /\bconnacht\b/.test(n) ||
-      /\bclare,\s*ireland\b/.test(n) ||
-      /\btipperary,\s*munster\b/.test(n) ||
-      /\blimerick,\s*county\b/.test(n) ||
-      /\blimerick city\b/.test(n) ||
-      /\bbrickfield,\s*limerick\b/.test(n),
+      /\béire\b/.test(n),
     base: "#22C55E",
   },
   {
@@ -182,20 +112,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     test: (n) =>
       /\brussia\b/.test(n) ||
       /\bestonia\b/.test(n) ||
-      /\blivland\b/.test(n) ||
-      /\btallinn\b/.test(n) ||
-      /\btalinn\b/.test(n) ||
-      /\breval\b/.test(n) ||
-      /\briga\b/.test(n) ||
-      /\brakvere\b/.test(n) ||
-      /\bpärnu\b/.test(n) ||
-      /\bparnu\b/.test(n) ||
-      /\bst\.?\s*petersburg\b/.test(n) ||
-      /\bsaint petersburg\b/.test(n) ||
-      /\bleal\b/.test(n) ||
-      /\bfellin\b/.test(n) ||
-      /\bhaggers\b/.test(n) ||
-      /\bviljandi\b/.test(n),
+      /\blivland\b/.test(n),
     base: "#6366F1",
   },
   {
@@ -232,46 +149,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
       /\bengland\b/.test(n) ||
       /\bscotland\b/.test(n) ||
       /\bunited kingdom\b/.test(n) ||
-      /\bgreat britain\b/.test(n) ||
-      /\bessex\b/.test(n) ||
-      /\bhertfordshire\b/.test(n) ||
-      /\bhuntingdonshire\b/.test(n) ||
-      /\bwestmorland\b/.test(n) ||
-      /\blancashire\b/.test(n) ||
-      /\bdurham\b/.test(n) ||
-      /\bcumberland\b/.test(n) ||
-      /\bbedfordshire\b/.test(n) ||
-      /\bbuckinghamshire\b/.test(n) ||
-      /\bsomerset\b/.test(n) ||
-      /\boxfordshire\b/.test(n) ||
-      /\bnorthumberland\b/.test(n) ||
-      /\byorkshire\b/.test(n) ||
-      /\bsurrey\b/.test(n) ||
-      /\bcheshire\b/.test(n) ||
-      /\bkent\b/.test(n) ||
-      /\bstaffordshire\b/.test(n) ||
-      /\bdevon\b/.test(n) ||
-      /\bcornwall\b/.test(n) ||
-      /\bshropshire\b/.test(n) ||
-      /\bhereford\b/.test(n) ||
-      /\bnorfolk\b/.test(n) ||
-      /\bsussex\b/.test(n) ||
-      /\bhampshire\b/.test(n) ||
-      /\bwiltshire\b/.test(n) ||
-      /\bderbyshire\b/.test(n) ||
-      /\bnottinghamshire\b/.test(n) ||
-      /\bwarwickshire\b/.test(n) ||
-      /\bcambridgeshire\b/.test(n) ||
-      /\bgloucestershire\b/.test(n) ||
-      /\bperthshire\b/.test(n) ||
-      /\bberkshire\b/.test(n) ||
-      /\bisle of wight\b/.test(n) ||
-      /\borkney\b/.test(n) ||
-      /\bshetland\b/.test(n) ||
-      /\bbedfordshire\b/.test(n) ||
-      /\bhunts\b/.test(n) ||
-      /\bsurrey north\b/.test(n) ||
-      /\bmaldon\b/.test(n),
+      /\bgreat britain\b/.test(n),
     base: "#F5EDE3",
   },
 ];
@@ -284,6 +162,34 @@ export const CHART_BIRTH_PLACE_LEGEND: { id: string; label: string; color: strin
   { id: "unknown", label: "Unknown / other", color: UNKNOWN_BASE },
 ];
 
+/** Country codes from the place lookup (`place-geo.json`), for wording no rule recognises. */
+const COUNTRY_REGION: Record<string, string> = {
+  au: "australia",
+  ch: "switzerland",
+  cl: "chile",
+  de: "germany",
+  ee: "russiaBaltic",
+  fr: "france",
+  hr: "dalmatia",
+  ie: "ireland",
+  in: "india",
+  ir: "iran",
+  it: "italy",
+  lv: "russiaBaltic",
+  ru: "russiaBaltic",
+  si: "slovenia",
+  us: "usa",
+};
+
+const PLACES = placeGeo as Record<string, { cc?: string; nation?: string }>;
+
+function regionFromCountry(place: string): string {
+  const known = PLACES[place] ?? PLACES[place.replace(/(\s+\([^)]*\))+$/, "")];
+  if (known?.cc === "gb") return known.nation === "Wales" ? "wales" : "england";
+  return (known?.cc && COUNTRY_REGION[known.cc]) || "unknown";
+}
+
+/** Named regions and country names first; otherwise the looked-up country. */
 export function classifyBirthPlaceRegion(birthPlace: string | undefined): string {
   const raw = (birthPlace ?? "").trim();
   if (!raw) return "unknown";
@@ -291,7 +197,7 @@ export function classifyBirthPlaceRegion(birthPlace: string | undefined): string
   for (const r of RULES) {
     if (r.test(n)) return r.id;
   }
-  return "unknown";
+  return regionFromCountry(raw);
 }
 
 /** Wedge fill: one solid color per region (matches legend swatches). */

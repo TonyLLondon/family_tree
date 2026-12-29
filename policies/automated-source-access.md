@@ -45,6 +45,10 @@ Later that day the user confirmed that the vault may use FamilySearch, provided 
 
 The harvest steps in [familysearch-session-harvest.md](familysearch-session-harvest.md) apply within these limits.
 
+## Thurgau (Staatsarchiv)
+
+`archivportal.tg.ch` puts a browser check in front of its pages. The user asked for it to be used with the vault browser; `scripts/thurgau.py` does so. Its `robots.txt` (29 December 2026) allows Claude agents search and record pages, and disallows export, PDF, preview and hierarchy pages. Open only `/search` and `/records/ID`, at least **5 seconds** apart.
+
 ## DAVEL (Archives cantonales vaudoises)
 
 `davel-vd.ch` puts a JavaScript browser check in front of its pages. The user approved passing it with the vault browser. `scripts/davel.py harvest` stores the cookie that the check sets, and `scripts/davel.py get` reuses it.

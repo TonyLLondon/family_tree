@@ -13,4 +13,4 @@
 | James Curboy | Lodger | Unmarried | M | 32 | Labourer | Tipperary, Ireland |
 | James Reardan | Lodger | Married | M | 30 | Lodgeman | Cork, Ireland |
 
-Thomas has moved from Trevethin to **Dowlais** and married **Anne** (née Mainwaring) from **Llansamlet** — she is Welsh, not Irish. He works as a **filler** (charging blast furnaces with ore and coke). Daughter Mary was born at **Abersychan** (~1847), confirming Thomas was still near Pontypool when she was conceived. Son Thomas Jr born at Dowlais ~1851. Three Cork lodgers share the house — the Irish network persists.
+Thomas has moved from Trevethin to **Dowlais** and married **Anne** (née Mainwaring) from **Llansamlet** — she is Welsh, not Irish. He works as a **filler** (charging blast furnaces with ore and coke). Daughter Mary was born at **Abersychan** (~1847), confirming Thomas was still near Pontypool when she was conceived. Son Thomas Jr born at Dowlais ~1851. Lodgers from Cork and Tipperary share the house — the Irish network persists.

@@ -19,6 +19,8 @@ transcribed_by: Findmypast index + human reading of census scan (Tony Lewis, Mar
 
 ## Household members (6 persons)
 
+The scan gives the address as 263 Rosoman Buildings, Clerkenwell (schedule 850).
+
 | # | Name | Relationship | Condition | Age | Sex | Occupation | Where born |
 |---|------|-------------|-----------|-----|-----|------------|------------|
 | 1 | W. Evans | Head | Married | 33 | M | Brass Dresser | London |
