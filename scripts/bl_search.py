@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+from pathlib import Path
 import re
 import sys
 import textwrap
@@ -77,29 +78,18 @@ _BROWSER_UA = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 
-BL_BEARER_TOKEN = (
-    "eyJraWQiOiJwcmltYVByaXZhdGVLZXktNDRCTF9NQUlOIiwiYWxnIjoiRVMyNTYifQ."
-    "eyJpc3MiOiJQcmltYSIsImp0aSI6IjA4NkVFOTQxMzYyRTkxNzJGMEU2NjJERDk3MzlGRjNCLmFw"
-    "ZDAyLmV1MDYucHJvZC5hbG1hLmRjMDYuaG9zdGVkLmV4bGlicmlzZ3JvdXAuY29tOjE4MDEiLCJl"
-    "eHAiOjE3NzgxNjQ1ODQsImlhdCI6MTc3ODA3ODE4NCwidXNlck5hbWUiOiI3NjYyMTAxIiwiZGlzcGx"
-    "heU5hbWUiOiJBbnRob255IExld2lzIiwidXNlciI6IjQwNjY0NjQ5NDYwMDA5MjUxIiwidXNlckdy"
-    "b3VwIjoiUmVhZGVyIiwiaW5zdGl0dXRpb24iOiI0NEJMX01BSU4iLCJ1c2VySXAiOiIyMTIuMzYu"
-    "MzUuMTEwIiwiYXV0aGVudGljYXRpb25Qcm9maWxlIjoiNDRCTF9TQU1MMl9CMkMiLCJhdXRoZW50"
-    "aWNhdGlvblN5c3RlbSI6IlNBTUwiLCJsYW5ndWFnZSI6ImVuIiwic2FtbFNlc3Npb25JbmRleCI6Il"
-    "9hZGY5MTdiYy1lZTBjLTQ1ZDQtOTc0Mi1hY2JjYzkwYjAzMDAiLCJzYW1sTmFtZUlkIjoiRU5BUk"
-    "JaeldxRUNhNmlPcUp5Z2NTOU1qVnE0dkJXS2dsbFVKeVdzdXZ2TT0iLCJvbmNhbXB1cyI6ImZhbHNl"
-    "Iiwic2lnbmVkSW4iOiJ0cnVlIiwidmlld0lkIjoiNDRCTF9NQUlOOkJMTDAxX05ERSIsInNlbGZSZ"
-    "Wdpc3RlcmVkIjoiZmFsc2UiLCJyZXN0cmljdGVkVXNlciI6ImZhbHNlIn0."
-    "YecyktyXjFZeQlkq8Aw-vJHq6aloqo8W6Zklxtp6OhmVbjf6rkuTRY4Adr7AAW8urUkhu6ezOkm"
-    "63dHfcPPjrQ"
-)
-
 
 def _bl_token() -> str:
-    env = (os.environ.get("BL_SESSION_BEARER") or "").strip()
-    if env:
-        return env.replace(" ", "")
-    return BL_BEARER_TOKEN.replace(" ", "").strip()
+    token = (os.environ.get("BL_SESSION_BEARER") or "").strip()
+    env_path = Path(__file__).resolve().parents[1] / ".env"
+    if not token and env_path.exists():
+        for line in env_path.read_text(encoding="utf-8").splitlines():
+            key, _, value = line.partition("=")
+            if key.strip() == "BL_SESSION_BEARER":
+                token = value.strip().strip("\"'")
+    if not token:
+        raise SystemExit("No BL_SESSION_BEARER. Run: scripts/bl_session_env.sh --login")
+    return token
 
 
 def _rate_limit() -> None:
@@ -793,7 +783,7 @@ def main() -> None:
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=textwrap.dedent(f"""\
             Query string is sent as Primo `any,contains,<text>` unless you pass --raw-q.
-            Bearer token: edit BL_BEARER_TOKEN in this file when sessions expire.
+            Bearer token: BL_SESSION_BEARER in .env; refresh with scripts/bl_session_env.sh --login.
 
             Web UI: https://catalogue.bl.uk/nde/search?vid={BL_VID}&lang=en
 

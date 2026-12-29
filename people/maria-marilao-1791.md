@@ -21,7 +21,7 @@ death_date: 1842-07-10
 **CRITICAL INDIGENOUS LINK:**
 **María Marilao** → **Bartola Mora** → **MORA family line** → **Isabel Mora** → **Zoraida ESCOBAR** → **Laurencia PEREZ ESCOBAR** → **Helia CERPA-PEREZ**
 
-This represents **confirmed indigenous ancestry** in Helia's **maternal genealogical pathway**.
+This line of descent is a **hypothesis**: no saved record yet supports it.
 
 ## Indigenous Heritage & Tribal Affiliation
 
@@ -85,6 +85,6 @@ The **MARILAO surname** continues in modern Chile:
 
 ## Sources
 
-- [Bartola Mora burial (1859)](../sources/maria-marilao-bartola-mora-burial-1859.md)
+- Bartola Mora burial (1859): record not yet saved to the vault, so the claims on this page are unconfirmed.
 - Chile Catholic Church Records, 1633-2015
 - Record ID: 6BX1-W656

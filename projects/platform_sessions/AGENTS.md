@@ -27,7 +27,7 @@ Update [`state.md`](state.md) when you confirm or break a provider.
 ## Standard agent flow
 
 1. `mcpbundles local call browser-fleet fleet_doctor` (or rely on harvest script’s doctor check).
-2. **Fast path:** `scripts/<provider>_session_env.sh --check` → `export` line on stdout.
+2. **Fast path:** `scripts/<provider>_session_env.sh --check`. FamilySearch prints an `export` line; the British Library one writes `BL_SESSION_BEARER` to `.env` and prints nothing secret.
 3. **Logged out:** `scripts/<provider>_session_env.sh --login --check` (reads `.env`; user completes 2FA in headed Chrome if needed).
 4. Run the search CLI with env set: `make fs-check` / `make bl-check`, or `eval "$(scripts/fs_session_env.sh)"` then ad-hoc queries.
 5. **`fleet_release`** is automatic unless `--keep-lease` (image relay in same tab).

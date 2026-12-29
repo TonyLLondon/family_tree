@@ -9,8 +9,7 @@
 | Key | Store |
 |-----|--------|
 | `BL_USERNAME`, `BL_PASSWORD` | Repo `.env` (reader email + password) |
-| `BL_SESSION_BEARER` | Shell (from `bl_session_env.sh`) — **preferred for agents** |
-| `BL_BEARER_TOKEN` | `bl_search.py` — optional local fallback |
+| `BL_SESSION_BEARER` | Repo `.env`; written by `bl_session_env.sh`, read by `bl_search.py` |
 
 ## Chrome profile
 

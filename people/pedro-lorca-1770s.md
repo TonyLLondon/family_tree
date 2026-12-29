@@ -30,4 +30,4 @@ Pedro represents the **extension of the LORCA maternal lineage**. While the exac
 
 ## Sources
 
-- [Chilean LORCA Maternal Line Investigation](../sources/chile-lorca-maternal-line-investigation-2026.md) - FamilySearch QPS6-J68L
+- FamilySearch QPS6-J68L: record not yet saved to the vault, so the details above are unconfirmed.

@@ -61,7 +61,7 @@ fs-check:
 # Requires browser-fleet + profile `bl-catalogue` (policies/bl-catalogue-session-harvest.md).
 bl-check:
 	@test -x $(PYTHON) || { echo "bl-check: need $(PYTHON)"; exit 1; }
-	@eval "$$($(PYTHON) scripts/bl_session_env.py --quiet)" && $(PYTHON) scripts/bl_search.py check
+	@$(PYTHON) scripts/bl_session_env.py --quiet && $(PYTHON) scripts/bl_search.py check
 
 # Requires browser-fleet profile `family-tree` and IRDC_* in `.env`.
 irdc-check:

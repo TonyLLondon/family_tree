@@ -26,6 +26,7 @@ William died before the **1861 census**: Elizabeth is listed as a **widow** on K
 
 ## Evidence
 
+- [1851 census newcomb tolleshunt knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
 - **1851 Census** — Tolleshunt Knights, Maldon: William Newcomb, head, married, 58, labourer, born Essex. With wife Elizabeth (57, born Layer Breton), sons James (28, married, labourer), Charles (21, unmarried, labourer), daughter-in-law Susannah (27), and grandchildren Charles (7), James (5), Sarah A (2).
 - **1861 Census** — Not found. Elizabeth is a widow in Chelmsford, confirming William's death.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).

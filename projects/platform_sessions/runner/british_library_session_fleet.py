@@ -21,6 +21,7 @@ from shared.browser_fleet import (  # noqa: E402
     fleet_navigate,
     fleet_release,
     load_dotenv,
+    save_env_var,
 )
 
 CATALOGUE_HOME = (

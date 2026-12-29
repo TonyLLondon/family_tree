@@ -24,6 +24,7 @@ children:
 
 ## Evidence
 
+- [Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Zadar](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md)
 - **Tree id:** **I112** — unions **F55**, **F57**; FamilySearch **L22T-RV8**.
 
 ## Open questions

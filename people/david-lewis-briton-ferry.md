@@ -24,6 +24,7 @@ On **23 May 1812** he married [Ann Davies](ann-davies-briton-ferry.md) at **Brit
 
 ## Evidence
 
+- [Marriage of David Lewis and Ann Davies — Briton Ferry, 23 May 1812](../sources/corpus/1812-marriage-david-lewis-ann-davies-briton-ferry/transcription.md)
 - **Marriage — 23 May 1812, Briton Ferry** — David Lewis × Ann Davies. F218.
 - **Baptism of Lewis Lewis, 14 Mar 1813, Briton Ferry** — son of David Lewis (labourer) and Ann. From [lewis-lewis.md](lewis-lewis.md).
 - **Tree id:** **I609** — birth union **F219**, spouse union **F218**.

@@ -29,6 +29,7 @@ His wife [Catherine Byrne](catherine-byrne.md) died in **1856** in **Carlow**; M
 
 ## Evidence
 
+- [Marriage of William O'Byrne White — Wexford Independent, 13 March 1869](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md)
 - **Tree id:** **I327** — unions **F157** (with Catherine), **F158** (parents); source pointers **@S40@** on vitals in the working tree.
 
 ## Open questions

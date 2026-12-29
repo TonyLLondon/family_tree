@@ -35,6 +35,7 @@ James's parents were [William Newcomb](william-newcomb-i186.md) (b. ~1793, labou
 
 ## Evidence
 
+- [1851 census newcomb tolleshunt knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
 - **GRO marriage index** — James Newcomb, Q1 1844, Maldon Vol. 12 p. 229.
 - **1841 Census** — Possibly James Newcomb (b. ~1825), St Osyth, Tendring, Essex, living with James and Martha — a childhood household before his move to Tolleshunt Knights (FMP: GBC/1841/0001362135). The two-year birth discrepancy is within normal range.
 - **1851 Census** — Tolleshunt Knights, Maldon (HO 107/1778): James Newcomb, son, married, 28, labourer, born Essex. In the household of his father William Newcomb (head, 58) with wife Susannah (daughter-in-law, 27) and children Charles (7), James (5), Sarah A (2).

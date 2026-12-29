@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import os
-import re
 import sys
 
 import _bootstrap  # noqa: F401
@@ -20,34 +19,10 @@ from british_library_session_fleet import (  # noqa: E402
     harvest_bl_token,
     jwt_is_reader,
     load_dotenv,
+    save_env_var,
     login_via_fleet,
     verify_bl_token_http,
 )
-
-BL_SEARCH = REPO_ROOT / "scripts" / "bl_search.py"
-
-
-def _write_bearer(token: str) -> None:
-    text = BL_SEARCH.read_text(encoding="utf-8")
-    if "BL_BEARER_TOKEN = (" in text:
-        new_text, n = re.subn(
-            r'BL_BEARER_TOKEN = \(\s*"[^"]*"(?:\s*\n\s*"[^"]*")*\s*\)',
-            f'BL_BEARER_TOKEN = "{token}"',
-            text,
-            count=1,
-        )
-    else:
-        new_text, n = re.subn(
-            r'BL_BEARER_TOKEN = "[^"]*"',
-            f'BL_BEARER_TOKEN = "{token}"',
-            text,
-            count=1,
-        )
-    if n != 1:
-        print("ERROR: could not patch BL_BEARER_TOKEN in bl_search.py", file=sys.stderr)
-        sys.exit(1)
-    BL_SEARCH.write_text(new_text, encoding="utf-8")
-
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Harvest BL Primo JWT via browser-fleet")
@@ -99,8 +74,8 @@ def main() -> None:
         if args.no_write:
             print(f"OK user={auth.get('name')} token_len={len(token)} (not written)")
         else:
-            _write_bearer(token)
-            print(f"OK user={auth.get('name')} updated BL_BEARER_TOKEN ({len(token)} chars)")
+            save_env_var("BL_SESSION_BEARER", token)
+            print(f"OK user={auth.get('name')} saved BL_SESSION_BEARER to .env ({len(token)} chars)")
             print(f"Wrote lease → {LEASE_FILE}")
     except RuntimeError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

@@ -27,6 +27,7 @@ Her death is registered in the **GRO index** for the April–June quarter of 186
 
 ## Evidence
 
+- [1851 census newcomb tolleshunt knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
 - **1851 Census** — Tolleshunt Knights: Elizabeth Newcomb, wife, married, 57, born Layer Breton, Essex.
 - **1861 Census** — King Street, Chelmsford (RG 9/1079, folio 58, p. 1, schedule 4): Elizabeth Newcomb, head, widow, 69, formerly a charwoman, born Witham, Essex. Living alone.
 - **GRO death index** — Elizabeth Newcomb, Q2 1867, Maldon Vol. 4a p. 133, age 74.

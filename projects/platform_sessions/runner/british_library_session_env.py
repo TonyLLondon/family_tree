@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export BL_SESSION_BEARER — projects/platform_sessions/british_library/AGENTS.md"""
+"""Refresh BL_SESSION_BEARER in .env — projects/platform_sessions/british_library/AGENTS.md"""
 from __future__ import annotations
 
 import argparse
@@ -20,6 +20,7 @@ from british_library_session_fleet import (  # noqa: E402
     harvest_bl_token,
     jwt_is_reader,
     load_dotenv,
+    save_env_var,
     login_via_fleet,
 )
 
@@ -27,7 +28,7 @@ BL_SEARCH = REPO_ROOT / "scripts" / "bl_search.py"
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export BL_SESSION_BEARER from fleet profile")
+    parser = argparse.ArgumentParser(description="Refresh BL_SESSION_BEARER in .env from the fleet profile")
     parser.add_argument("--owner", default="family-tree-bl-env")
     parser.add_argument("--keep-lease", action="store_true")
     parser.add_argument("--skip-doctor", action="store_true")
@@ -80,10 +81,9 @@ def main() -> None:
                 f"# user={auth.get('name')} token_len={len(token)} lease={LEASE_FILE}",
                 file=sys.stderr,
             )
-        print(f"export BL_SESSION_BEARER={token!r}")
+        save_env_var("BL_SESSION_BEARER", token)
 
         if args.check:
-            os.environ["BL_SESSION_BEARER"] = token
             proc = subprocess.run(
                 [sys.executable, str(BL_SEARCH), "check"],
                 cwd=REPO_ROOT,

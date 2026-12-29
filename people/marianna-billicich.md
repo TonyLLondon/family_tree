@@ -26,6 +26,8 @@ Marianna Billicich was the wife of [Casimiro Carobbi](casimiro-carobbi.md) and m
 
 ## Evidence
 
+- [Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Zadar](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md)
+- [Death register — Casimiro Carobbi, 5 April 1866, Zadar](../sources/corpus/1866-death-casimiro-carobbi-zara/reference.md)
 - **Tree id:** **I64** — unions **F31**, **F33**; FamilySearch **L22T-T73**.
 ## Open questions
 

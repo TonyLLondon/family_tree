@@ -22,3 +22,9 @@ The 1841 census placed teenage George and Ann in **Bicknacre, Danbury**; 1851 ha
 - Wife: [Ann Gridley](ann-gridley-i108.md).
 - Son: [George Gridley Coolbear](george-gridley-coolbear-i105.md).
 - Parents (working tree): [James Coolbear](james-coolbear-i109.md) and [Elizabeth Rand](elizabeth-rand-i110.md).
+
+## Evidence
+
+- [1841 census: Coolbear household, Bicknacre](../sources/corpus/1841-census-coolbear-bicknacre/reference.md)
+- [1851 census: Coolbear household, Maldon](../sources/corpus/1851-census-coolbear-maldon/reference.md)
+

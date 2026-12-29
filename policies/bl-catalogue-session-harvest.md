@@ -16,8 +16,7 @@ Refresh the Primo JWT used by `scripts/bl_search.py` without pasting secrets int
 | Store | Contents |
 |-------|----------|
 | Repo root **`.env`** (gitignored) | `BL_USERNAME` (reader email), `BL_PASSWORD` — copy from [`.env.example`](../.env.example) |
-| **`scripts/bl_search.py`** | `BL_BEARER_TOKEN` — placeholder or last local refresh |
-| **`BL_SESSION_BEARER`** (shell env) | **Preferred for agents:** live JWT from fleet; `bl_search.py` reads env before `BL_BEARER_TOKEN` |
+| Repo root **`.env`**, `BL_SESSION_BEARER` | Current JWT. The harvest scripts write it; `bl_search.py` reads it. Never stored in a tracked file and never printed. |
 | **`/tmp/bl-lease.txt`** | Latest fleet lease when using `bl_session_env.py` |
 
 Never commit `.env`, lease files, or chat logs that contain credentials or live JWTs.
@@ -48,7 +47,7 @@ Use `--login` only when `--check` fails.
 From repo root (browser-fleet doctor OK):
 
 ```bash
-scripts/bl_session_env.sh --check              # signed-in profile → env only (fast)
+scripts/bl_session_env.sh --check              # signed-in profile → refresh `.env` (fast)
 scripts/bl_session_env.sh --login --check      # .env login if logged out
 .venv/bin/python scripts/bl_session_harvest.py --login
 .venv/bin/python scripts/bl_search.py check
@@ -62,7 +61,7 @@ scripts/bl_session_env.sh --login --check      # .env login if logged out
 
 ## Git and deploy
 
-Refreshing `BL_BEARER_TOKEN` in `bl_search.py` is **local working state** only — do not commit token updates unless you explicitly want a refreshed JWT in the private repo. Never push passwords.
+The token lives only in the gitignored `.env`. Never commit it or a password.
 
 ## Related
 

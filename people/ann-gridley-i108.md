@@ -16,3 +16,9 @@ children:
 **Ann Gridley** of **Tillingham** on the Dengie Peninsula married **George Coolbear**, a Hazeleigh carpenter; their son **[George Gridley Coolbear](george-gridley-coolbear-i105.md)** (1844–1892) heads the Essex branch that reaches **[May Coolbear](may-coolbear-i100.md)**.
 
 Context and census citations: [George Coolbear](george-coolbear-i107.md) · [George Gridley Coolbear](george-gridley-coolbear-i105.md).
+
+## Evidence
+
+- [1841 census: Gridley household, Bicknacre](../sources/corpus/1841-census-gridley-bicknacre/reference.md)
+- [1851 census: Coolbear household, Maldon](../sources/corpus/1851-census-coolbear-maldon/reference.md)
+

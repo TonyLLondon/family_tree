@@ -22,7 +22,6 @@ Started 29 December 2026. Progress is measured with `make check-vault`; `--list 
 
 ## Open gaps: originals
 
-- Onnerfors, *Freemasonry and Fraternalism in the Middle East*: not on disk or in git; `source.yaml` also points at an unrelated bundle's PDF.
 - Maeda 2019 (Brill chapter): page images held, PDF not held.
 - *Proche-Orient chrétien* 22 (1972): lending-restricted at Internet Archive; cited pages held.
 - Dentists Register page for Stump (1902): no page image held.

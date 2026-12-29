@@ -19,3 +19,9 @@ children:
 
 - Husband: [George Pope](george-pope-i296.md).
 - Daughter: [Minnie Flora Pope](minnie-pope-i293.md).
+
+## Evidence
+
+- [1851 census: Pope household, Cranbrook](../sources/corpus/1851-census-pope-cranbrook/reference.md)
+- [1861 census: Pope household, Cranbrook](../sources/corpus/1861-census-pope-cranbrook/reference.md)
+

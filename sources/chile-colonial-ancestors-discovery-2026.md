@@ -89,6 +89,6 @@ This distribution reflects **established colonial family networks** rather than 
 ## Related Research
 
 - [Chilean CERPA Line Extension 2026](chile-cerpa-lineage-extension-2026.md)
-- [Chilean PÉREZ Line Extension 2026](chile-perez-lineage-extension-2026.md) 
+- Chilean PÉREZ Line Extension 2026 (note never written) 
 - [Chilean ESCOBAR Line Extension 2026](corpus/chile-escobar-lineage-extension-2026/reference.md)
 - [Chilean GONZÁLEZ Line Extension 2026](corpus/chile-gonzalez-lineage-extension-2026/reference.md)

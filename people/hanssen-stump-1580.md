@@ -85,7 +85,7 @@ With **Cathrin Bommeli:**
 
 **Primary Sources:**
 - **Son Jacob's baptism:** 23 Oct 1606, Sulgen, parents "Hanssen Stump" & "Annae Rued" · FamilySearch FV8P-D8C
-- **Daughter Elisabeth's marriage:** 2 Nov 1630, Sulgen, bride's father "Hans Stumpen" · FamilySearch [68VB-LZPG](../sources/corpus/uli-muntz-elisabeth-stump-marriage-1630/reference.md)
+- **Daughter Elisabeth's marriage:** 2 Nov 1630, Sulgen, bride's father "Hans Stumpen" · FamilySearch 68VB-LZPG (record not yet saved to the vault)
 - **Son Hannss's marriage:** 8 Jun 1643, Sulgen, groom's father "Hanss St[ump]" · FamilySearch 68VB-J8Y1
 - **Children with Barbel Frue:** Margret (FV8P-6V9, 1623), Catharina (FV8P-FX3, 1627), Elssbeth (FVKY-5JQ, 1628)
 - **Children with Cathrin Bommeli:** Hanss (FV8P-NM2, 1627), Hanns (FV8P-S9H, 1630), Jacob (FV8P-Q4N, 1633)

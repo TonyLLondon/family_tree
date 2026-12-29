@@ -21,6 +21,8 @@ Giovanni Erenda was the husband of [Giuseppina Magassich](giuseppina-magassich.m
 
 ## Evidence
 
+- [Birth register — Anna Petronilla Erenda Or Marzo, 14 February 1859, Pag](../sources/corpus/1859-birth-anna-herenda-pag/reference.md)
+- [Marriage register — Antonio Zerauschek (sr.) & Anna Herenda, 26 January 1878, Pago](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md)
 - **Tree id:** **I391** — union **F184**.
 ## Open questions
 

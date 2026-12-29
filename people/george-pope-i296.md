@@ -26,3 +26,9 @@ Vitality dates follow the structured tree (death **25 May 1887**). Detailed cens
 - Parents: [William Pope](william-pope-i591.md); [Sarah Pope](sarah-pope-i592.md).
 - Wife: [Sarah Ann Quaife](sarah-ann-quaife-i297.md).
 - Daughter: [Minnie Flora Pope](minnie-pope-i293.md).
+
+## Evidence
+
+- [1851 census: Pope household, Cranbrook](../sources/corpus/1851-census-pope-cranbrook/reference.md)
+- [1861 census: Pope household, Cranbrook](../sources/corpus/1861-census-pope-cranbrook/reference.md)
+

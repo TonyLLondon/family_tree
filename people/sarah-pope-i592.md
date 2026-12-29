@@ -19,3 +19,8 @@ children:
 
 - Husband: [William Pope](william-pope-i591.md).
 - Son: [George Pope](george-pope-i296.md).
+
+## Evidence
+
+- [1841 census: Pope household, Cranbrook](../sources/corpus/1841-census-pope-cranbrook/reference.md)
+

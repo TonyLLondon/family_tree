@@ -27,6 +27,7 @@ Decades later, Alma married **Reuben South** after George Coolbear's death — m
 
 ## Evidence
 
+- [1851 census newcomb tolleshunt knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
 - **1851 Census** — Tolleshunt Knights: Susannah Newcomb, daughter-in-law, married, 27, born Essex. In the household of William Newcomb with her husband James and children Charles, James Jr, Sarah A.
 - **1861 Census** — Not found. No Susannah Newcomb or Susannah South in Essex.
 - **GRO index** — No Susannah Newcomb death in Maldon 1851–1867. No Susannah South death in Maldon for this period either.

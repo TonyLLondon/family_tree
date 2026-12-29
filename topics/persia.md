@@ -60,7 +60,7 @@ Anglo-Armenian–Persian court family, **c. 1800–1950** — continuous elite i
   - **Fanny:** **1854–1938** (grave **6 Nov 1938**, age **84**, Tehran Protestant Cemetery); NYPL names **“Fanny Burgess Bottin”**; daughter of Anna + Edward.
   - **Julien:** French engineer, **Tehran**, late 19th–early 20th c.; **Alliance Française** (Tehran); Freemason lodge **“Orient de Tehran”** (1898); **Ministry of War** contract — *Ingénieur mécanicien de l’Arsenal et des manufactures militaires*; **2 years**, **2400 tomans**; arsenal machinery, **30 students** applied mechanics; attendance arsenal, powder factory, cartridge works; ties family to **Persian military-industrial** state, not peripheral expatriate role.
   - **Issue:** [Henriette Bottin Burgess](../people/henriette-bottin.md).
-  - **Sources:** [nypl-burgess-papers.md](../sources/nypl-burgess-papers.md), [levantine-freemasonry-middle-east.md](../sources/cemoti-intro19-footnote-url-middle-east.md), [bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md).
+  - **Sources:** [nypl-burgess-papers.md](../sources/nypl-burgess-papers.md), [levantine-freemasonry-middle-east.md](../sources/corpus/cemoti-intro19-footnote-url/reference.md), [bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md).
 
 ### Generation 4 — Qajar–Pahlavi transition: scientific profession
 
@@ -224,7 +224,7 @@ The three sources are first-hand illustrated travel books, all in the public dom
 | Missions / Bahá'í / Bábí books | [sources/missions-bahai-babi-corpus-cluster.md](../sources/missions-bahai-babi-corpus-cluster.md) |
 | Connections BMC (Anna, Tamar, Daoud Khan) | [sources/connectionsbmc-saginian-interview.md](../sources/connectionsbmc-saginian-interview.md) |
 | Wikipedia — William Cormick | [sources/wikipedia-william-cormick.md](../sources/corpus/wikipedia-william-cormick/reference.md) |
-| Levantine Heritage — Freemasonry / Bottin | [sources/levantine-freemasonry-middle-east.md](../sources/cemoti-intro19-footnote-url-middle-east.md) |
+| Levantine Heritage — Freemasonry / Bottin | [sources/levantine-freemasonry-middle-east.md](../sources/corpus/cemoti-intro19-footnote-url/reference.md) |
 | Encyclopaedia Iranica — dentistry (Stump) | [sources/iranica-dentistry.md](../sources/corpus/iranica-dentistry/reference.md) |
 | Bottin government contract (primary) | [sources/bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md) |
 | Estonian Biographical Center — Stump Tallinn research (2005) | [sources/estonian-biographical-center-stump-report-2005.md](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) |

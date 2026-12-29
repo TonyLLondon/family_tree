@@ -87,6 +87,17 @@ def fleet_evaluate(lease: str, function: str):
     return fleet_call("fleet_evaluate", {"lease_token": lease, "function": function}).get("value")
 
 
+def save_env_var(name: str, value: str) -> None:
+    """Set ``name=value`` in the repo ``.env``, keeping every other line."""
+    env_path = REPO_ROOT / ".env"
+    lines = env_path.read_text(encoding="utf-8").splitlines() if env_path.exists() else []
+    lines = [ln for ln in lines if ln.split("=", 1)[0].strip() != name]
+    env_path.touch(mode=0o600, exist_ok=True)
+    env_path.chmod(0o600)
+    env_path.write_text("\n".join([*lines, f"{name}={value}"]) + "\n", encoding="utf-8")
+    os.environ[name] = value
+
+
 def load_dotenv() -> None:
     env_path = REPO_ROOT / ".env"
     if not env_path.is_file():
