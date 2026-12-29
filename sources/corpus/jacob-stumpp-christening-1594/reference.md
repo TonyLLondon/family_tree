@@ -33,7 +33,7 @@ This christening record provides crucial insights into **Blaesi STUMP's family s
 
 ### **Extended STUMP Family Network:**
 **Blaesi STUMP's Children (documented):**
-- **Caspar STUMPP** (bapt. 1569) - father Helena Bruewschwyler, married Anna Schuemperli
+- **Caspar STUMPP** (bapt. 26 October 1596) - mother Helena Bruewschwyler, married Anna Schuemperli
 - **Jacob STUMPP** (chr. 20 Oct 1594) - mother **Madalena Bruewschwyler** (this record)
 - **Ursula STUMPP** (multiple records 1591, 1593, 1599) - various mothers
 - **Blaesi STUMPP** (bapt. 1601) - likely son, showing naming pattern continuity
@@ -41,14 +41,14 @@ This christening record provides crucial insights into **Blaesi STUMP's family s
 ### **Naming Patterns:**
 The Jacob christening demonstrates typical Swiss Reformed naming conventions:
 - **Patronymic tradition:** Jacob named after an ancestor/family member
-- **Generational spacing:** 25-year gap between Caspar (1569) and Jacob (1594)
+- **Generational spacing:** 2-year gap between Caspar (1596) and Jacob (1594)
 - **Multiple marriages:** Common in 16th century due to mortality rates
 
 ## Family Context
 
 **Father:** Blaesi STUMP (c. 1540-1629) - Our deepest confirmed STUMP ancestor  
-**Mother:** Madalena Bruewschwyler - Second wife of Blaesi, from established Thurgau family  
-**Half-brother:** Caspar STUMPP (bapt. 1569) - Helena Bruewschwyler's son, direct ancestor line  
+**Mother:** Madalena Bruewschwyler - First wife of Blaesi, from established Thurgau family  
+**Half-brother:** Caspar STUMPP (bapt. 26 October 1596) - Helena Bruewschwyler's son, direct ancestor line  
 **Geographic consistency:** Sulgen, Thurgau - family seat across multiple generations
 
 ## Research Significance
