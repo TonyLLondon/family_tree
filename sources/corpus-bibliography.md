@@ -388,6 +388,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1670-baptism-elisabet-montagnon](corpus/1670-baptism-elisabet-montagnon/) — `1670-baptism-elisabet-montagnon`
 - [Baptism index: Sarah Becke, Kendal, 31 August 1679](corpus/1679-baptism-sarah-becke-kendal/) — `1679-baptism-sarah-becke-kendal`
 - [Quaker Burial Register: George Brathwaite (1681), Edward (1684), William (1689), and Benson burials, Swarthmoor](corpus/1681-quaker-burials-brathwaite-swarthmoor/) — `1681-quaker-burials-brathwaite-swarthmoor`
+- [Burial index: Sarah Beck, Kendal, 19 February 1682](corpus/1682-burial-sarah-beck-kendal/) — `1682-burial-sarah-beck-kendal`
 - [Family register — Antoine Chenevard × Françoise Mestral, 4 March 1688, Céligny](corpus/1688-family-register-chenevard-mestral-celigny/) — `1688-family-register-chenevard-mestral-celigny`
 - [Quaker Burial Register: Agnes Brathwaite (wife of George), Swarthmoor, 1694](corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/) — `1694-quaker-burial-agnes-brathwaite-swarthmoor`
 - [1720-marriage-register-chenevard-nerfin-celigny](corpus/1720-marriage-register-chenevard-nerfin-celigny/) — `1720-marriage-register-chenevard-nerfin-celigny`

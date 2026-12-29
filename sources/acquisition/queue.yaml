@@ -804,3 +804,23 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: Record 66BP-PV2T, image 3:1:3QS7-L9P6-GQMM; FamilySearch Centre or affiliate library only
+
+  - id: sarah-beck-burial-1682-fsc
+    title: Sarah Beck — Kendal burial register image, 19 February 1682
+    status: open
+    priority: P3
+    corpus_slug: 1682-burial-sarah-beck-kendal
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record 4MTY-B33Z, image 3:1:3QS7-L964-6H2; FamilySearch Centre or affiliate library only
+
+  - id: kendal-friends-registers-rg6
+    title: Kendal Monthly Meeting Friends' registers — Beck and Grave births, marriages, burials, 1670-1710
+    status: open
+    priority: P2
+    corpus_slug: 1682-burial-sarah-beck-kendal
+    access:
+      repository: tna
+      site: The National Archives (RG 6); Cumbria Archives, Kendal
+      practical: Needed for Sarah Becke's parents; no free transcription found for these years

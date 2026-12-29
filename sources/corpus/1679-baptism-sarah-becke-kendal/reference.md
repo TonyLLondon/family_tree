@@ -4,9 +4,9 @@
 
 A **Sarah Becke**, daughter of **Edward Becke**, was christened at **Kendal** on **31 August 1679** (record IDs NX9L-DPR, 4MW4-KV3Z).
 
-## Identification (not accepted)
+## Identification (rejected)
 
-The tree gives [Sarah Becke](../../../people/sarah-becke.md) a birth date of 14 June 1679. A parish christening fits the year. It would be unusual if her family were Quakers, so the tree does not take Edward Becke as her father.
+A [Sarah Beck, daughter of Edward Beck, was buried at Kendal in 1682](../1682-burial-sarah-beck-kendal/reference.md). This christened child most likely died young, so the tree's [Sarah Becke](../../../people/sarah-becke.md) (died 1709) is a different person.
 
 ## Open gaps
 

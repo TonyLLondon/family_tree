@@ -26,4 +26,5 @@ children:
 
 ## Open questions
 
-- **Parents** — a [Kendal christening of 1679](../sources/corpus/1679-baptism-sarah-becke-kendal/reference.md) names a Sarah, daughter of Edward Becke; not accepted as hers.
+- **Parents** — unknown. The [Kendal christening of 1679](../sources/corpus/1679-baptism-sarah-becke-kendal/reference.md), daughter of Edward Becke, most likely belongs to a child [buried there in 1682](../sources/corpus/1682-burial-sarah-beck-kendal/reference.md).
+- **Quaker registers** — a Friends' birth or marriage entry for her has not yet been read.
