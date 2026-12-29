@@ -895,3 +895,13 @@ items:
     access:
       repository: familysearch
       site: FamilySearch Centre
+
+  - id: addobbati-dazd-genealogies-franceschi-1803
+    title: DAZD HR-DAZD-342 sig. 80 — Addobbati genealogies authenticated by notary Franceschi, 28 June 1803
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/addobbati-dazd-zkzd.md
+    notes: "Sabalich (1897) cites the 1803 trees authenticated by Giov. Grisogono de Franceschi for the Plarinò ancestry: Canova, Pasini, Marchio, Carboncich, Ventura, with a 1589 will."
+    access:
+      repository: dazd
+      site: Zadar
