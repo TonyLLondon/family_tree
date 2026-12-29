@@ -44,3 +44,7 @@ Abraham's migration to London — 30 miles south — placed him in the Whitechap
 - **Marriage — St Botolph Aldgate, 17 Jan 1768** — Abraham Glasscock married Mary Thompson by banns. (FMP: R_849941289.)
 - **Boyd's Marriage Index** — Abr Glascock / Mary Tomson, Enfield, 1768. (FMP: GBPRS/M/752824554/2.)
 - **Infant Abrahams ruled out:** Abraham (bapt. 1724, Bishop's Stortford; buried 1725). Abraham (bapt. 1733, Bishop's Stortford; buried 1733). Abraham (bapt. 1766, Navestock, Essex; buried Feb 1767). Abraham (b. ~1728; buried Whitechapel Sep 1766, age 38 — died before the 1768 marriage).
+
+## Open questions
+
+- **Parents (unconfirmed)** — the 1735 baptism has not been shown to name the man who married in 1768 or his father; several Abrahams were born in these years.

@@ -32,3 +32,7 @@ John married twice. His first wife, **Sarah**, was the mother of his son [James]
 
 - **Baptism — St Mary, Whitechapel, 14 Feb 1773** — John Glasscock. Father: Abram (Abraham). Mother: Mary. Address: Colchester Street. (FMP: GBPRS/B/902368722/1.)
 - **Marriage — Stepney, 28 Jun 1824** — John Glasscock married Rebecca Haley (second wife).
+
+## Open questions
+
+- **Baptism** — cited by index reference only; the entry has not been copied into the vault.

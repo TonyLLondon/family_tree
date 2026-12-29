@@ -40,7 +40,7 @@ transcribed_by: Findmypast index via GraphQL, corrected against original image R
 
 ### Identity
 
-This is the household of **Alfred Evans** (I606), father of [William Evans](../../people/william-evans-i289.md) (I289). William, now fourteen, is recorded as a **Printer** — his first known trade. Within seven years he married [Dorothea Knecht](../../people/dorothea-knecht.md) and had shifted to the brass trades (recorded as "Brass Founder" by 1881). Both printing and brasswork were concentrated in the Clerkenwell/Finsbury corridor.
+This is the household of **Alfred Evans** (I434), father of [William Evans](../../people/william-evans-i289.md) (I289). William, now fourteen, is recorded as a **Printer** — his first known trade. Within seven years he married [Dorothea Knecht](../../people/dorothea-knecht.md) and had shifted to the brass trades (recorded as "Brass Founder" by 1881). Both printing and brasswork were concentrated in the Clerkenwell/Finsbury corridor.
 
 ### Family growth
 

@@ -49,6 +49,7 @@ When Alma married **Reuben South** after George Coolbear's death, she married ba
 
 ## Open questions
 
+- **Parents (unconfirmed)** — James Newcomb and Susannah were raising children at Tolleshunt Knights when Alma was born there, but no record read so far names her as theirs.
 - **What happened to James and Susannah?** Both vanish after 1857 (last child born). No James Newcomb death in the Maldon GRO index 1851–1861. He may have died outside the district (at sea, in a distant institution), or FreeBMD coverage is incomplete. Susannah also disappears — no Susannah Newcomb or Susannah South death in Maldon. A wider death search across all districts, 1857–1861, is needed.
 - **Cousins connection:** Alma is a "granddaughter" of the Cousins. John Cousins (57, Norfolk) and Elizabeth Cousins (82, Suffolk) don't match as Susannah's parents by age or geography. The Cousins connection may run through Susannah's mother's maiden name, or through a more complex family arrangement.
 - **Reuben South identification:** Which Reuben South did Alma marry? The elder Reuben (b. ~1817, Tolleshunt Knights) or a younger one (b. ~1850, Great Totham)?

@@ -39,3 +39,7 @@ James died in the **second quarter of 1863** at Bethnal Green (GRO death index; 
 - **Marriage — Stepney, 24 Jul 1826** — James Glasscock married Sarah Ann Holles (second wife).
 - **[1851 Census — 11 Satchwell Rents, Bethnal Green](../media/docs/1851-census-james-glasscock-household-satchwell-rents-bethnal-green-ho107-1541.jpg)** — HO 107/1541. James (59, painter), Sarah (42), James George (19, cabinet maker), Eliza Thorbourn (22, widow, winder), Elizabeth Thorbourn (3).
 - **GRO Death — Q2 1863, Bethnal Green** — James Glasscock. (Image: BMD/D/1863/2/BK/000671/040.)
+
+## Open questions
+
+- **Baptism** — cited by index reference only; the entry has not been copied into the vault.

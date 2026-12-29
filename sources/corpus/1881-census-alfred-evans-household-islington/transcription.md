@@ -39,7 +39,7 @@ transcribed_by: Findmypast index via GraphQL, corrected against original image R
 
 ### Identity
 
-This is the household of **Alfred Evans** (I606), now sixty years old and still working as a painter. The family remained at Paradise Place, the same street recorded in the 1871 census.
+This is the household of **Alfred Evans** (I434), now sixty years old and still working as a painter. The family remained at Paradise Place, the same street recorded in the 1871 census.
 
 ---
 

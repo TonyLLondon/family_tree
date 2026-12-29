@@ -33,6 +33,7 @@ By **1891** his son David William was living two doors down at **11 Eden Grove**
 
 ## Open questions
 
+- **Parents (unconfirmed)** — no record read so far names William Fensom and Ann Brown as his parents.
 - **1871 Census** — Findmypast links David W to a "David W **Fenson**" in 1871; the variant spelling may explain why the family is hard to find in later indexes.
 - 1891 Census for David Sr directly (he'd be ~55, possibly already on Eden Grove).
 - Marriage certificate (18 June 1861) — would confirm Georgiana's maiden name and both fathers.

@@ -144,7 +144,8 @@
       "birthDate": "Q2 1855",
       "birthPlace": "Tolleshunt Knights, Essex, England",
       "personPage": "people/alma-newcomb-i106.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I107": {
       "id": "I107",
@@ -156,7 +157,8 @@
       "birthDate": "~1823",
       "birthPlace": "Hazeleigh, Essex, England",
       "personPage": "people/george-coolbear-i107.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I108": {
       "id": "I108",
@@ -1540,7 +1542,8 @@
       "birthDate": "ABT 1836",
       "birthPlace": "Luton, Hertfordshire, England",
       "personPage": "people/david-fensom-i202.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I203": {
       "id": "I203",
@@ -1554,7 +1557,8 @@
       "birthPlace": "Middlesex, England, United Kingdom",
       "deathPlace": "Edmonton, Middlesex, England, United Kingdom",
       "personPage": "people/georgiana-grindlay-i203.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I204": {
       "id": "I204",
@@ -1643,7 +1647,8 @@
       ],
       "birthDate": "ABT 1802",
       "birthPlace": "Luton, Bedfordshire, England, United Kingdom",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I212": {
       "id": "I212",
@@ -1762,7 +1767,8 @@
       ],
       "deathDate": "1823",
       "deathPlace": "Luton, Bedfordshire, England, United Kingdom",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I222": {
       "id": "I222",
@@ -2685,7 +2691,8 @@
       "birthPlace": "Cranbrook, Kent, England",
       "deathPlace": "Middlesex, England, United Kingdom",
       "personPage": "people/george-pope-i296.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I591": {
       "id": "I591",
@@ -6887,7 +6894,8 @@
       "birthDate": "ABT 1735",
       "birthPlace": "Bishop's Stortford, Hertfordshire, England",
       "personPage": "people/abraham-glasscock-i602.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I603": {
       "id": "I603",

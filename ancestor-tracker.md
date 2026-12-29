@@ -125,7 +125,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 50 | David | **FENSOM** | 1864–1929 | Islington, London, England, United Kingdom | — | I292 | [page](people/david-william-fensom-i292.md) |
 | 51 | Minnie Flora | **POPE** | 1865– | Cranbrook, Kent, England | — | I293 | [page](people/minnie-pope-i293.md) |
 | 52 | George | **COOLBEAR** | 1844–1892 | Hazeleigh, Essex, England | — | I105 | [page](people/george-gridley-coolbear-i105.md) |
-| 53 | Alma | **NEWCOMB** | 1855– | Tolleshunt Knights, Essex, England | — | I106 | [page](people/alma-newcomb-i106.md) |
+| 53 | Alma 🔗⚠ | **NEWCOMB** | 1855– | Tolleshunt Knights, Essex, England | — | I106 | [page](people/alma-newcomb-i106.md) |
 | 54 | Peter | **MARTIN** | ~1840– | Bexley, Kent, England | — | I596 | [page](people/peter-martin-i596.md) |
 | 55 | Clara | **WEBB** | ~1851– | St Paul's Cray, Kent, England | — | I597 | [page](people/clara-webb-i597.md) |
 | 56 | Juan de Dios | **CERPA** | ?–? | Chile | — | I736 | [page](people/juan-de-dios-cerpa-chanco.md) |
@@ -177,11 +177,11 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 97 | Catherine | **BURTON** | ~1824– | Clapton, Hackney, London, England | — | I608 | [page](people/catherine-burton-evans-i608.md) |
 | 98 | George | **KNECHT** | ~1815–1898 | Wasserlos, Alzenau, Unterfranken, Bavaria, Germany | — | I579 | [page](people/george-knecht.md) |
 | 99 | Eliza Sarah | **GLASSCOCK** | ~1828– | Bethnal Green, London, England | — | I580 | [page](people/eliza-knecht.md) |
-| 100 | David | **Fensom** | ~1836– | Luton, Hertfordshire, England | — | I202 | [page](people/david-fensom-i202.md) |
-| 101 | Georgiana | **Grindlay** | 1835–1921 | Middlesex, England, United Kingdom | — | I203 | [page](people/georgiana-grindlay-i203.md) |
-| 102 | George | **POPE** | ~1825–1887 | Cranbrook, Kent, England | — | I296 | [page](people/george-pope-i296.md) |
+| 100 | David 🔗⚠ | **Fensom** | ~1836– | Luton, Hertfordshire, England | — | I202 | [page](people/david-fensom-i202.md) |
+| 101 | Georgiana 🔗⚠ | **Grindlay** | 1835–1921 | Middlesex, England, United Kingdom | — | I203 | [page](people/georgiana-grindlay-i203.md) |
+| 102 | George 🔗⚠ | **POPE** | ~1825–1887 | Cranbrook, Kent, England | — | I296 | [page](people/george-pope-i296.md) |
 | 103 | Sarah Ann | **QUAIFE** | ~1828– | Cranbrook, Kent, England | — | I297 | [page](people/sarah-ann-quaife-i297.md) |
-| 104 | George | **COOLBEAR** | ~1823– | Hazeleigh, Essex, England | — | I107 | [page](people/george-coolbear-i107.md) |
+| 104 | George 🔗⚠ | **COOLBEAR** | ~1823– | Hazeleigh, Essex, England | — | I107 | [page](people/george-coolbear-i107.md) |
 | 105 | Ann | **GRIDLEY** | ~1825– | Tillingham, Essex, England | — | I108 | [page](people/ann-gridley-i108.md) |
 | 106 | James | **NEWCOMB** | ~1823– | Essex, England | — | I184 | [page](people/james-newcomb-i184.md) |
 | 107 | Susannah | **SOUTH** | ~1824– | Essex, England | — | I185 | [page](people/susannah-south-i185.md) |
@@ -250,7 +250,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |
 | 199 | Sarah Ann | **HOLLES** | ~1809– | Bethnal Green, London, England | I599 | [page](people/sarah-ann-holles-i599.md) |
 | 200 | William | **Fensom** | ?–? | ? | I210 | — |
-| 201 | Ann | **Brown** | ~1802– | Luton, Bedfordshire, England, United Kingdom | I211 | — |
+| 201 | Ann 🔗⚠ | **Brown** | ~1802– | Luton, Bedfordshire, England, United Kingdom | I211 | — |
 | 202 | William | **Grindley** | ?–? | ? | I204 | — |
 | 203 | Elizabeth | **TALBOT** | ~1805– | Marylebone, Middlesex, England, United Kingdom | I208 | — |
 | 204 | William | **POPE** | ~1801– | Kent, England | I591 | [page](people/william-pope-i591.md) |
@@ -313,7 +313,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 362 | John | **ANKETTLE** | ?–? | County Limerick, Ireland | I361 | [page](people/john-ankettle.md) |
 | 396 | John | **GLASSCOCK** | 1773– | Whitechapel, London, England | I600 | [page](people/john-glasscock-i600.md) |
 | 397 | Sarah | **GLASSCOCK** | ?–? | ? | I601 | [page](people/sarah-glasscock-i601.md) |
-| 402 | Lenard | **Brown** | ?–1823 | Luton, Bedfordshire, England, United Kingdom | I221 | — |
+| 402 | Lenard 🔗⚠ | **Brown** | ?–1823 | Luton, Bedfordshire, England, United Kingdom | I221 | — |
 | 403 | Elizabeth | **—** | ?–? | ? | I222 | — |
 | 416 | James | **COOLBEAR** | 1770– | Purleigh, Essex, England, United Kingdom | I188 | [page](people/james-coolbear-i188.md) |
 | 417 | Hannah | **Harrington** | 1774–1836 | Purleigh, Essex, England, United Kingdom | I189 | [page](people/hannah-harrington-i189.md) |
@@ -368,7 +368,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 720 | John | **Roche** | 1688–1760 | Limerick City, County Limerick, barony of Connello Lower, Munster | I363 | [page](people/john-lysaght-roche.md) |
 | 721 | Anna | **Stackpole** | 1689–1760 | Mount Cashel, Clare, Ireland | I364 | [page](people/anna-stackpole.md) |
 | 722 | John | **O'Bryen** | ?–? | Moyvanine and Clounties, County Limerick, Ireland | I362 | [page](people/john-obryen.md) |
-| 792 | Abraham | **GLASSCOCK** | ~1735– | Bishop's Stortford, Hertfordshire, England | I602 | [page](people/abraham-glasscock-i602.md) |
+| 792 | Abraham 🔗⚠ | **GLASSCOCK** | ~1735– | Bishop's Stortford, Hertfordshire, England | I602 | [page](people/abraham-glasscock-i602.md) |
 | 793 | Mary | **THOMPSON** | ?–? | ? | I603 | [page](people/mary-thompson-i603.md) |
 | 804 | William | **Brown** | ?–? | ? | I227 | — |
 | 805 | Ann | **—** | ?–? | ? | I228 | — |
@@ -678,3 +678,11 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1280 | Caspar Stump (I686) | Published as son of Augustin I153; 1628 Augustin identity remains held | Sulgen baptisms and household reconstruction |
 | 1296–1297 | Jean François × Jeane Marechal | Link to their son Jean Pierre unconfirmed | Same as above |
 | 2560 | Augustin Stump (I153) | Published as son of Jacob I684; 1606 Jacob identity remains held | Sulgen baptism and burial correlation |
+| 100 | David Fensom (I202) | No record names his parents | Baptism or marriage naming the parent |
+| 101 | Georgiana Grindlay (I203) | No record names her parents | Baptism or marriage naming the parent |
+| 201 | Ann Brown (I211) | No record names her parents | Baptism or marriage naming the parent |
+| 402 | Lenard Brown (I221) | No record names his parents | Baptism or marriage naming the parent |
+| 792 | Abraham Glasscock (I602) | Baptism not shown to be this man | Baptism or marriage naming the parent |
+| 104 | George Coolbear (I107) | No record names him as son of James and Elizabeth | Baptism or marriage naming the parent |
+| 53 | Alma Newcomb (I106) | No record names her parents | Baptism or marriage naming the parent |
+| 102 | George Pope (I296) | 1841 household states no relationships | Baptism or marriage naming the parent |

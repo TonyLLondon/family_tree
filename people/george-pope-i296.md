@@ -32,3 +32,6 @@ Vitality dates follow the structured tree (death **25 May 1887**). Detailed cens
 - [1851 census: Pope household, Cranbrook](../sources/corpus/1851-census-pope-cranbrook/reference.md)
 - [1861 census: Pope household, Cranbrook](../sources/corpus/1861-census-pope-cranbrook/reference.md)
 
+## Open questions
+
+- **Parents (unconfirmed)** — he is placed with William and Sarah Pope by the 1841 household, which states no relationships.

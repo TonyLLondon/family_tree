@@ -28,3 +28,6 @@ The 1841 census placed teenage George and Ann in **Bicknacre, Danbury**; 1851 ha
 - [1841 census: Coolbear household, Bicknacre](../sources/corpus/1841-census-coolbear-bicknacre/reference.md)
 - [1851 census: Coolbear household, Maldon](../sources/corpus/1851-census-coolbear-maldon/reference.md)
 
+## Open questions
+
+- **Parents (unconfirmed)** — James Coolbear and Elizabeth Rand married in 1822, about when George was born, but no record read so far names him as their son.
