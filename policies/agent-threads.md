@@ -9,7 +9,11 @@ How an AI thread creates and controls other threads for this repository.
 
 ## When
 
-Create a top-level thread only when the user asks for threads. "Subagent" or "delegate" means a child task.
+Agents may delegate tasks to Haiku threads without being asked each time. This is the main way to hand off work in this repository, because Haiku is cheaper. Keep judgment with the creating thread: give a Haiku thread bounded work such as searches, counts, transcription drafts and checks.
+
+## No worktrees
+
+This project does not use git worktrees. Every thread works in the main checkout. Do not set a worktree `workspaceStrategy` or `isolation: "worktree"`. Since threads share the checkout, give each writing thread its own files.
 
 ## Model
 
@@ -61,4 +65,4 @@ Settle finished threads. Do not archive or delete them unless asked.
 
 ## Untested
 
-Separate worktrees, answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
+Answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.

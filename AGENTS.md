@@ -43,7 +43,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `automated-source-access` | [policies/automated-source-access.md](policies/automated-source-access.md) | Automate only by permitted routes; stop at the first refusal; on-site-only items go to the acquisition queue and work continues; FamilySearch use is paced. |
 | `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. PDFs stay out of git. |
 | `direct-ancestor-focus` | [policies/direct-ancestor-focus.md](policies/direct-ancestor-focus.md) | Research direct ancestors, their timelines and key events; no work on cousins, siblings or other descendants. |
-| `agent-threads` | [policies/agent-threads.md](policies/agent-threads.md) | Creating and controlling threads: Claude Ultra Haiku by default, always in the Family Tree group, verify child results. |
+| `agent-threads` | [policies/agent-threads.md](policies/agent-threads.md) | Delegate tasks to Claude Ultra Haiku threads in the Family Tree group; no worktrees; verify child results. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
