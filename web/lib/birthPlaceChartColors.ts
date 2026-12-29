@@ -20,6 +20,12 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     base: "#0891B2",
   },
   {
+    id: "slovenia",
+    label: "Slovenia / Carniola",
+    test: (n) => /\bslovenia\b/.test(n) || /\bcarniola\b/.test(n) || /\bkranjska\b/.test(n),
+    base: "#65A30D",
+  },
+  {
     id: "italy",
     label: "Italy (e.g. Venice, Florence)",
     test: (n) =>
@@ -142,7 +148,9 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
       /\bdowlais\b/.test(n) ||
       /\babersychan\b/.test(n) ||
       /\bllansamlet\b/.test(n) ||
-      /\btrecastle\b/.test(n),
+      /\btrecastle\b/.test(n) ||
+      /\bllywel\b/.test(n) ||
+      /\bcayo\b/.test(n),
     base: "#B91C1C",
   },
   {
@@ -314,12 +322,16 @@ export function chartNameFillForSegmentFill(fill: string): string {
 }
 
 export function chartYearsFillForSegmentFill(fill: string): string {
-  return segmentLuminance(fill) < 0.52 ? "#CBD5E1" : "#71717a";
+  const lum = segmentLuminance(fill);
+  if (lum < 0.52) return "#E2E8F0";
+  /* Grey years disappear on mid-tone fills (gold, blue); only pale wedges can carry them. */
+  return lum < 0.78 ? "#1e293b" : "#52525b";
 }
 
 const SHORT_LABELS: Record<string, string> = {
   zara: "Zara",
   dalmatia: "Dalmatia",
+  slovenia: "Slovenia",
   italy: "Italy",
   iran: "Persia",
   india: "India",

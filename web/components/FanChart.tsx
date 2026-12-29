@@ -14,6 +14,7 @@ import {
 import { useRouter } from "next/navigation";
 import type { AncestorNode, Person } from "@/lib/genealogy";
 import type { PhotoInfo } from "@/lib/photos";
+import { FanChartHoverCard, type HoverPerson } from "@/components/FanChartHoverCard";
 import { faceCropStyle } from "@/lib/faceCrop";
 import { personSlugFromPage } from "@/lib/genealogy";
 import {
@@ -112,17 +113,13 @@ function layoutAncestors(root: AncestorNode, maxGen: number, out: FanSegment[]) 
 }
 
 function ringRadii(gen: number): { inner: number; outer: number } {
-  const bands = [0, 150, 140, 125, 110, 95, 85, 75].map((b, i) =>
+  const bands = [0, 150, 140, 125, 125, 150, 155, 150].map((b, i) =>
     i === 0 ? 0 : Math.round(b * BAND_SCALE),
   );
   let r = Math.round(100 * BAND_SCALE);
-  for (let g = 1; g < gen; g++) r += bands[g] ?? Math.round(75 * BAND_SCALE);
-  const band = bands[gen] ?? Math.round(75 * BAND_SCALE);
+  for (let g = 1; g < gen; g++) r += bands[g] ?? Math.round(150 * BAND_SCALE);
+  const band = bands[gen] ?? Math.round(150 * BAND_SCALE);
   return { inner: r, outer: r + band - 2 };
-}
-
-function maxOuterRadius(maxGen: number): number {
-  return ringRadii(maxGen).outer;
 }
 
 function computeGenerationEras(segments: FanSegment[]): { gen: number; decade: number }[] {
@@ -228,15 +225,19 @@ function stableDim(n: number): number {
   return Math.round(n * 100) / 100;
 }
 
+type PhotoSpot = { cx: number; cy: number; r: number };
+
 type WedgeLabelLayout =
   | {
       kind: "radial";
       rotDeg: number;
       fs: number;
       yearFs: number;
-      nameText: string;
-      yearSuffix: string;
-      radialTextLift: number;
+      lines: string[];
+      years: string;
+      textX: number;
+      textY: number;
+      photo: PhotoSpot | null;
     }
   | {
       kind: "stacked";
@@ -248,6 +249,7 @@ type WedgeLabelLayout =
       textYStart: number;
       regionY: number;
       regionFs: number;
+      photo: PhotoSpot | null;
     };
 
 function computeWedgeLabelLayout(input: {
@@ -257,12 +259,11 @@ function computeWedgeLabelLayout(input: {
   outer: number;
   startAngle: number;
   endAngle: number;
-  showPhoto: boolean;
-  photoR: number;
+  hasPhoto: boolean;
   name: string;
-  birthYear: string;
   years: string;
   regionShort: string;
+  cx: number;
   cy: number;
 }): WedgeLabelLayout {
   const inner = stableDim(input.inner);
@@ -273,53 +274,93 @@ function computeWedgeLabelLayout(input: {
 
   const tightRadial = arcLen < 92 || input.generation >= 5;
 
-  if (tightRadial) {
-    const veryTight = arcLen < 40 || (input.generation >= 6 && arcLen < 58);
-    const fsRaw = Math.min(
-      11,
-      Math.max(veryTight ? 5.5 : 6, Math.min(band * 0.34, arcLen * (veryTight ? 0.22 : 0.28))),
-    );
-    const fs = Math.round(fsRaw * 2) / 2;
-    const charW = fs * 0.52;
-    const radialBudget = band * 0.86;
-    const maxChars = Math.max(veryTight ? 3 : 4, Math.floor(radialBudget / charW));
-    const yearFs = Math.max(6, Math.min(fs, fs - 1));
-    const inlineYears = input.birthYear
-      ? input.birthYear
-      : input.years
-        ? truncateChars(input.years.replace(/^b\.\s*/, ""), Math.max(4, maxChars - 4))
-        : "";
-    const yearSuffix = inlineYears ? ` ${inlineYears}` : "";
-    const nameBudget = Math.max(4, maxChars - yearSuffix.length);
-    const radialTextLift = input.showPhoto ? input.photoR + 6 : 0;
-    const rotDeg = Math.round(labelRotationRadial(input.startAngle, input.endAngle) * 10) / 10;
+  const midAngle = (input.startAngle + input.endAngle) / 2;
+  const sin = Math.abs(Math.sin(midAngle));
+  const cos = Math.abs(Math.cos(midAngle));
+  const polar = (radius: number) => ({
+    x: stableDim(radius * Math.sin(midAngle)),
+    y: stableDim(-radius * Math.cos(midAngle)),
+  });
+
+  /* Narrow wedges: photo at the inner end, name running outwards beyond it. */
+  const radial = (): WedgeLabelLayout => {
+    /* A photo is always drawn; only its size follows the wedge width. */
+    const r = stableDim(Math.max(8, Math.min(30, band * 0.22, (input.span * inner * 0.48) / (1 - input.span * 0.48))));
+    const spot = input.hasPhoto ? polar(inner + r + 3) : null;
+    const textStart = spot ? inner + 2 * r + 6 : inner;
+    const textRadius = (textStart + outer) / 2;
+    const textAt = polar(textRadius);
+    const depth = (outer - textStart) * 0.94;
+    const width = input.span * textRadius * 0.92;
+
+    /* Given names over surname when the wedge has room for two lines. */
+    const words = input.name.replace(/\s+/g, " ").trim().split(" ");
+    const twoLines = words.length > 1 && Math.min(width, depth) >= 20;
+    let lines = twoLines ? [words.slice(0, -1).join(" "), words[words.length - 1]!] : [words.join(" ")];
+    const longest = Math.max(...lines.map((l) => l.length));
+
+    /* Run the name along whichever direction of the wedge lets it be set larger. */
+    const fit = (along: number, across: number) =>
+      Math.min(24, along / (longest * 0.6), across / (lines.length * 1.15));
+    const outwards = fit(depth, width);
+    const around = fit(width, depth);
+    const tangential = around > outwards;
+    const length = tangential ? width : depth;
+    const across = tangential ? depth : width;
+    /* Round down: rounding up would cut letters off a name that was just measured to fit. */
+    const fs = Math.max(8, Math.floor((tangential ? around : outwards) * 2) / 2);
+    const maxChars = Math.max(3, Math.floor(length / (fs * 0.6) + 0.01));
+    lines = lines.map((l) => (twoLines ? truncateChars(l, maxChars) : truncateNameSmart(l, maxChars)));
+
+    const yearFs = Math.max(7, Math.round(fs * 0.8));
+    const yearsFit = input.years.length * yearFs * 0.55 <= length && across >= (lines.length + 1) * fs * 1.1;
+    const years = yearsFit ? input.years : "";
+    const midDeg = (midAngle * 180) / Math.PI;
+    const upright = midDeg > 90 ? midDeg - 180 : midDeg < -90 ? midDeg + 180 : midDeg;
+    const rotDeg =
+      Math.round((tangential ? upright : labelRotationRadial(input.startAngle, input.endAngle)) * 10) / 10;
 
     return {
       kind: "radial",
       rotDeg,
       fs,
       yearFs,
-      nameText: truncateNameSmart(input.name, nameBudget),
-      yearSuffix,
-      radialTextLift,
+      lines,
+      years,
+      textX: textAt.x,
+      textY: textAt.y,
+      photo: spot ? { cx: spot.x, cy: spot.y, r } : null,
     };
-  }
+  };
+
+  if (tightRadial) return radial();
+
+  /* Upright block: photo above, name below, centred in the wedge. */
+  const room = (a: number, b: number) => Math.min(a / Math.max(b, 0.5), band * 2);
+  const vertical = Math.min(room(band, cos), room(arcLen, sin));
+  const horizontal = Math.min(room(band, sin), room(arcLen, cos));
 
   const fontSizeRaw = Math.min(
-    input.generation <= 2 ? 18 : input.generation <= 3 ? 16 : input.generation <= 5 ? 14 : 12,
-    Math.max(8, arcLen / 7.5),
+    input.generation <= 2 ? 20 : input.generation <= 3 ? 18 : input.generation <= 5 ? 15 : 13,
+    Math.max(9, horizontal / 7),
   );
   const fontSize = Math.round(fontSizeRaw * 2) / 2;
-  const maxChars = Math.max(6, Math.floor(arcLen / (fontSize * 0.52)));
+  const maxChars = Math.max(8, Math.floor((horizontal * 0.95) / (fontSize * 0.55)));
   const nameLines = splitName(input.name, maxChars);
-  const photoR = input.showPhoto ? input.photoR : 0;
-  const textYStart = input.showPhoto
-    ? input.cy + photoR + 8
-    : input.cy - (nameLines.length * (fontSize + 2)) / 2 + fontSize / 2;
-  const regionFs = Math.max(7, fontSize - 3);
-  const showRegionOnWedge = Boolean(input.regionShort) && band >= 80;
-  const regionY =
-    textYStart + nameLines.length * (fontSize + 2) + (input.years ? fontSize : 0) + 1;
+  const textH = nameLines.length * (fontSize + 2) + (input.years ? fontSize : 0);
+
+  const r = stableDim(Math.min(44, (vertical * 0.94 - textH - 4) / 2, horizontal * 0.42));
+  /* Too little height for a face above the name: lay the wedge out radially instead. */
+  if (input.hasPhoto && r < 14) return radial();
+  const showPhoto = input.hasPhoto;
+  const photoH = showPhoto ? 2 * r + 4 : 0;
+  const regionFs = Math.max(8, fontSize - 3);
+  const showRegionOnWedge =
+    Boolean(input.regionShort) && band >= 80 && photoH + textH + regionFs <= vertical * 0.94;
+  const blockH = photoH + textH + (showRegionOnWedge ? regionFs : 0);
+  const top = input.cy - blockH / 2;
+  const textYStart = stableDim(top + photoH + fontSize * 0.8);
+  const regionY = textYStart + nameLines.length * (fontSize + 2) + (input.years ? fontSize : 0) + 1;
 
   return {
     kind: "stacked",
@@ -331,10 +372,9 @@ function computeWedgeLabelLayout(input: {
     textYStart,
     regionY,
     regionFs,
+    photo: showPhoto ? { cx: input.cx, cy: stableDim(top + r), r } : null,
   };
 }
-
-/* ── URL state persistence ───────────────────────── */
 
 function readUrlTransform(): d3.ZoomTransform | null {
   if (typeof window === "undefined") return null;
@@ -452,7 +492,8 @@ function ChartLegend() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 640px)");
+    // Open by default only where there is room beside the fan; otherwise it covers wedges.
+    const mq = window.matchMedia("(min-width: 1600px)");
     if (mq.matches) setOpen(true);
   }, []);
 
@@ -560,23 +601,27 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
     return samePhotoUrl || sameBirthUnion;
   }, [centers, photoInfos]);
 
-  /**
-   * Stable viewBox: size to the deepest available rings, not the current `displayGenerations`.
-   * Otherwise viewBox grows/shrinks while CSS height is fixed → visible "zoom jump" on − / +.
-   */
-  const { chartH, chartCY } = useMemo(() => {
-    const sizingGenerations = Math.max(1, cap || 1);
-    const maxR = maxOuterRadius(sizingGenerations);
-    const cy = TOP_GUTTER + maxR;
-    const sinLow = Math.max(
-      Math.sin(FAN_END - Math.PI / 2),
-      Math.sin(FAN_START - Math.PI / 2),
-    );
-    const rimLow = maxR * Math.max(0, sinLow);
+  /** Frame the rings actually shown, so the fan is as large as the screen allows. */
+  const { viewX, viewW, chartH, chartCY } = useMemo(() => {
+    let maxR = ROOT_R + 32;
+    let halfW = ROOT_R * 2 + ROOT_GAP;
+    let rimLow = 0;
+    for (const s of segments) {
+      const { outer } = ringRadii(s.generation);
+      const mid = (s.startAngle + s.endAngle) / 2;
+      maxR = Math.max(maxR, outer);
+      for (const a of [s.startAngle, mid, s.endAngle]) {
+        halfW = Math.max(halfW, Math.abs(outer * Math.sin(a)));
+        rimLow = Math.max(rimLow, -outer * Math.cos(a));
+      }
+    }
+    const pad = 60;
+    const w = Math.ceil(2 * (halfW + pad));
+    const cy = TOP_GUTTER + Math.ceil(maxR);
     const rootStackBelow = mergeRootCenters ? ROOT_R + 32 : ROOT_FOCUS_DY + ROOT_STACK_BELOW;
     const h = Math.ceil(cy + Math.max(rootStackBelow, rimLow + 20) + 12);
-    return { chartH: h, chartCY: cy };
-  }, [cap, mergeRootCenters]);
+    return { viewX: CX - w / 2, viewW: w, chartH: h, chartCY: cy };
+  }, [segments, mergeRootCenters]);
 
   const arcGen = useMemo(() => d3.arc<ArcDatum>().padAngle(0.003).cornerRadius(2), []);
 
@@ -637,6 +682,8 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
 
   /* ── Render ────────────────────────────────────── */
 
+  const hoverPeople = new Map<string, HoverPerson>();
+
   return (
     <div className="relative w-full">
       <GenerationControls
@@ -651,7 +698,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
       >
         <svg
           ref={svgRef}
-          viewBox={`0 0 ${W} ${chartH}`}
+          viewBox={`${viewX} 0 ${viewW} ${chartH}`}
           className="w-full select-none"
           style={{ height: "min(88vh, 1680px)", cursor: "grab", touchAction: "none", backgroundColor: "#fafafa" }}
           id="fan-chart-svg"
@@ -661,6 +708,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
 
             {(() => {
             const photoLayer: PhotoLayerEntry[] = [];
+            const labelLayer: ReactNode[] = [];
             return (<>
             <g transform={`translate(${CX},${chartCY})`}>
               {segments.map((s, idx) => {
@@ -677,24 +725,28 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                 const photoZoom = pInfo?.zoom ?? 1;
                 const name = s.person?.displayName ?? "?";
                 const years = yearRange(s.person);
-                const birthYear = fmtDate(s.person?.birthDate);
                 const span = s.endAngle - s.startAngle;
                 const fill = chartFillFromBirthPlace(s.person?.birthPlace);
                 const nameFill = chartNameFillForSegmentFill(fill);
                 const yearsFill = chartYearsFillForSegmentFill(fill);
-                const band = stableDim(outer - inner);
-                const rm = stableDim((inner + outer) / 2);
-                const arcLen = stableDim(span * rm);
-                const arcLenOuter = stableDim(span * outer);
-                const photoR =
-                  photo == null
-                    ? 0
-                    : Math.max(
-                        3.5,
-                        Math.min(44, band * 0.44, arcLen * 0.34, arcLenOuter * 0.3),
-                      );
-                const showPhoto = Boolean(photo) && band >= 5 && photoR >= 3.5;
                 const regionShort = regionShortLabelFromBirthPlace(s.person?.birthPlace);
+                if (photo) {
+                  hoverPeople.set(s.id, {
+                    name,
+                    years,
+                    birthPlace: s.person?.birthPlace,
+                    unconfirmed: s.person?.birthLinkStatus === "unconfirmed",
+                    photoStyle: photoBgStyle(photo, photoFocal, photoZoom),
+                  });
+                } else {
+                  hoverPeople.set(s.id, {
+                    name,
+                    years,
+                    birthPlace: s.person?.birthPlace,
+                    unconfirmed: s.person?.birthLinkStatus === "unconfirmed",
+                    photoStyle: null,
+                  });
+                }
                 const tooltip = [
                   name,
                   years,
@@ -711,37 +763,36 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                   outer,
                   startAngle: s.startAngle,
                   endAngle: s.endAngle,
-                  showPhoto,
-                  photoR,
+                  hasPhoto: Boolean(photo),
                   name,
-                  birthYear,
                   years,
                   regionShort,
+                  cx,
                   cy,
                 });
+                const spot = labelLayout.photo;
 
                 let labelBody: ReactNode;
 
                 if (labelLayout.kind === "radial") {
                   labelBody = (
-                    <g transform={`translate(${cx},${cy}) rotate(${labelLayout.rotDeg})`} style={{ pointerEvents: "none" }}>
-                      <text
-                        textAnchor="middle"
-                        dominantBaseline="middle"
-                        y={-labelLayout.radialTextLift}
-                        fontSize={labelLayout.fs}
-                        fontWeight={600}
-                        fill={nameFill}
-                      >
-                        <tspan fontWeight={600} fill={nameFill}>
-                          {labelLayout.nameText}
-                        </tspan>
-                        {labelLayout.yearSuffix.trim() ? (
-                          <tspan fontWeight={500} fill={yearsFill} fontSize={labelLayout.yearFs}>
-                            {labelLayout.yearSuffix}
-                          </tspan>
-                        ) : null}
-                      </text>
+                    <g transform={`translate(${labelLayout.textX},${labelLayout.textY}) rotate(${labelLayout.rotDeg})`}>
+                      {[...labelLayout.lines, ...(labelLayout.years ? [labelLayout.years] : [])].map((line, li, all) => {
+                        const isYears = Boolean(labelLayout.years) && li === all.length - 1;
+                        return (
+                          <text
+                            key={li}
+                            textAnchor="middle"
+                            dominantBaseline="middle"
+                            y={(li - (all.length - 1) / 2) * labelLayout.fs * 1.1}
+                            fontSize={isYears ? labelLayout.yearFs : labelLayout.fs}
+                            fontWeight={isYears ? 500 : 600}
+                            fill={isYears ? yearsFill : nameFill}
+                          >
+                            {line}
+                          </text>
+                        );
+                      })}
                     </g>
                   );
                 } else {
@@ -767,7 +818,6 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           fontSize={fontSize}
                           fontWeight={600}
                           fill={nameFill}
-                          style={{ pointerEvents: "none" }}
                         >
                           {line}
                         </text>
@@ -780,7 +830,6 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           fontSize={fontSize - 2}
                           fontWeight={400}
                           fill={yearsFill}
-                          style={{ pointerEvents: "none" }}
                         >
                           {yearsText}
                         </text>
@@ -795,13 +844,38 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                           fontStyle="italic"
                           fill={yearsFill}
                           opacity={0.85}
-                          style={{ pointerEvents: "none" }}
                         >
                           {regionLabel}
                         </text>
                       ) : null}
                     </>
                   );
+                }
+
+                /* Names are drawn after the photos so nothing covers them. */
+                labelLayer.push(
+                  <g
+                    key={`${s.id}-${idx}`}
+                    stroke={fill}
+                    strokeWidth={2.5}
+                    strokeLinejoin="round"
+                    style={{ paintOrder: "stroke" }}
+                  >
+                    {labelBody}
+                  </g>,
+                );
+
+                if (spot) {
+                  photoLayer.push({
+                    key: `seg-${s.id}-${idx}`,
+                    x: CX + spot.cx - spot.r,
+                    y: chartCY + spot.cy - spot.r,
+                    w: spot.r * 2,
+                    h: spot.r * 2,
+                    src: photo!,
+                    focal: photoFocal,
+                    zoom: photoZoom,
+                  });
                 }
 
                 return (
@@ -811,27 +885,15 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                       fill={fill}
                       stroke="#d4d4d8"
                       strokeWidth={0.6}
+                      data-id={s.id}
                       data-href={slug ? `/people/${slug}` : undefined}
+                      aria-label={tooltip}
                       className={slug ? "transition-colors duration-100 hover:brightness-95 cursor-pointer" : undefined}
-                    >
-                      <title>{tooltip}</title>
-                    </path>
+                    />
 
-                    {showPhoto && (() => {
-                      photoLayer.push({
-                        key: `seg-${s.id}`,
-                        x: CX + cx - photoR,
-                        y: chartCY + cy - photoR - 4,
-                        w: photoR * 2,
-                        h: photoR * 2,
-                        src: photo!,
-                        focal: photoFocal,
-                        zoom: photoZoom,
-                      });
-                      return <circle cx={cx} cy={cy - 4} r={photoR + 1.5} fill="#fff" stroke="#d4d4d8" strokeWidth={0.5} />;
-                    })()}
-
-                    {labelBody}
+                    {spot ? (
+                      <circle cx={spot.cx} cy={spot.cy} r={spot.r + 1.5} fill="#fff" stroke="#d4d4d8" strokeWidth={0.5} />
+                    ) : null}
                   </g>
                 );
               })}
@@ -1083,11 +1145,15 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                 <div style={photoBgStyle(p.src, p.focal, p.zoom)} />
               </foreignObject>
             ))}
+            <g transform={`translate(${CX},${chartCY})`} style={{ pointerEvents: "none" }}>
+              {labelLayer}
+            </g>
             </>);
             })()}
           </g>
         </svg>
       </div>
+      <FanChartHoverCard svgRef={svgRef} people={hoverPeople} />
       <ChartLegend />
     </div>
   );
