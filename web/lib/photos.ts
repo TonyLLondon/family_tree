@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { repoPath, WEB_ROOT } from "./paths";
+import { cropKey } from "./portraits";
 
 /**
  * Each entry in photo-map.json is either:
@@ -49,7 +50,7 @@ export function loadPhotoMap(): PhotoMap {
   return out;
 }
 
-function parseEntry(v: RawPhotoEntry): { src: string; focal: [number, number]; zoom: number } | null {
+export function parseEntry(v: RawPhotoEntry): { src: string; focal: [number, number]; zoom: number } | null {
   if (v == null) return null;
   if (typeof v === "string") return { src: v, focal: [0.5, 0.5], zoom: 1 };
   return { src: v.src, focal: v.focal ?? [0.5, 0.5], zoom: v.zoom ?? 1 };
@@ -100,6 +101,10 @@ export function focalToObjectPosition(focal: [number, number]): string {
 }
 
 /** Build a map of person-id → { url, focal } for the chart, resolving both string and object entries. */
+/**
+ * Portraits for circles and square tiles. Each URL is a small face crop
+ * (see `app/portraits/`), so it is shown centred and unzoomed.
+ */
 export function buildPhotoInfoMap(
   personIds: string[],
   opts?: { /** Skip `?v=mtime` so SSR HTML matches hydration (chart fan). */ stableUrls?: boolean },
@@ -112,14 +117,17 @@ export function buildPhotoInfoMap(
       out[id] = null;
       continue;
     }
-    const url = opts?.stableUrls
-      ? photoPublicPath(parsed.src)
-      : photoRepoFilePublicUrl(parsed.src);
+    // Checks the file exists; the small copy keeps the same `?v=` stamp.
+    const original = photoRepoFilePublicUrl(parsed.src);
+    const url =
+      original &&
+      photoPublicPath(parsed.src).replace("/files/", `/portraits/${cropKey(parsed.focal, parsed.zoom)}/`) +
+        (opts?.stableUrls ? "" : original.slice(original.indexOf("?v=")));
     if (!url) {
       out[id] = null;
       continue;
     }
-    out[id] = { url, focal: parsed.focal, zoom: parsed.zoom };
+    out[id] = { url, focal: [0.5, 0.5], zoom: 1 };
   }
   return out;
 }

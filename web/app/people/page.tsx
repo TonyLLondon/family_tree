@@ -6,6 +6,7 @@ import { yearRange } from "@/lib/pedigreeLayout";
 import { PEOPLE_FILTER_LABEL } from "@/lib/peopleBrowseFilters";
 import { getPersonBySlug, loadFamilyTree } from "@/lib/tree";
 import { photoInfoForPerson } from "@/lib/photos";
+import { cardPortraitUrl } from "@/lib/portraits";
 
 export default function PeopleIndexPage() {
   const slugs = getPeopleSlugs().sort((a, b) => a.localeCompare(b));
@@ -22,7 +23,7 @@ export default function PeopleIndexPage() {
       title,
       subtitle,
       href: `/people/${encodeURIComponent(slug)}`,
-      heroImage: photo?.url ?? undefined,
+      heroImage: photo ? cardPortraitUrl(photo.url) : undefined,
       heroFocal: photo?.focal,
       filterKey: hasPortrait ? "portrait" : "no-portrait",
     };

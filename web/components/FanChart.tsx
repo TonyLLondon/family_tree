@@ -15,6 +15,7 @@ import {
 import { useRouter } from "next/navigation";
 import type { AncestorNode, Person } from "@/lib/genealogy";
 import type { PhotoInfo } from "@/lib/photos";
+import { initialsOf } from "@/lib/initials";
 import { FanChartHoverCard, type HoverPerson } from "@/components/FanChartHoverCard";
 import { faceCropStyle } from "@/lib/faceCrop";
 import { personSlugFromPage } from "@/lib/genealogy";
@@ -54,6 +55,7 @@ type PhotoLayerEntry = {
   src: string;
   focal: [number, number];
   zoom: number;
+  initials: string;
 };
 
 /* ── Photo CSS ───────────────────────────────────── */
@@ -885,6 +887,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                     src: photo!,
                     focal: photoFocal,
                     zoom: photoZoom,
+                    initials: initialsOf(name),
                   });
                 }
 
@@ -1019,6 +1022,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                                 src: photo,
                                 focal,
                                 zoom: rootZoom,
+                                initials: centers.map((c) => initialsOf(c.displayName)[0]).join(""),
                               });
                               return null;
                             })()
@@ -1116,6 +1120,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                             src: photo,
                             focal: rootFocal,
                             zoom: rootZoom,
+                            initials: initialsOf(name),
                           });
                           return null;
                         })() : null}
@@ -1144,16 +1149,24 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
 
             {/* Photo layer: foreignObject with CSS background-image (no CSS transform — avoids iOS WebKit foreignObject clipping bugs) */}
             {photoLayer.map((p) => (
-              <foreignObject
-                key={p.key}
-                x={p.x}
-                y={p.y}
-                width={p.w}
-                height={p.h}
-                style={{ pointerEvents: "none" }}
-              >
-                <div style={photoBgStyle(p.src, p.focal, p.zoom)} />
-              </foreignObject>
+              <g key={p.key} style={{ pointerEvents: "none" }}>
+                {/* Initials sit underneath; the portrait covers them once it has loaded. */}
+                <circle cx={p.x + p.w / 2} cy={p.y + p.h / 2} r={p.w / 2} fill="#fff" fillOpacity={0.75} />
+                <text
+                  x={p.x + p.w / 2}
+                  y={p.y + p.h / 2}
+                  textAnchor="middle"
+                  dominantBaseline="central"
+                  fontSize={p.w * 0.34}
+                  fontWeight={600}
+                  fill="#52525b"
+                >
+                  {p.initials}
+                </text>
+                <foreignObject x={p.x} y={p.y} width={p.w} height={p.h}>
+                  <div style={photoBgStyle(p.src, p.focal, p.zoom)} />
+                </foreignObject>
+              </g>
             ))}
             <g transform={`translate(${CX},${chartCY})`} style={{ pointerEvents: "none" }}>
               {labelLayer}

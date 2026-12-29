@@ -7,7 +7,7 @@ Next.js App Router app that statically renders the vault: Markdown (with repo-re
 ```bash
 cd web
 npm install
-npm run dev
+../scripts/web_dev.sh start   # see ../policies/local-dev-server.md
 ```
 
 Production build (`npm run build` runs `scripts/check-markdown-links.mjs` first — validates every `sources/corpus/<slug>/reference.md` internal link and rejects path-like `.md` link labels).

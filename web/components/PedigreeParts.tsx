@@ -5,6 +5,7 @@
 import { useId, useMemo, useState } from "react";
 import type { FamilyTree, Person } from "@/lib/genealogy";
 import type { PhotoInfo } from "@/lib/photos";
+import { initialsOf } from "@/lib/initials";
 import { faceCropStyle } from "@/lib/faceCrop";
 import {
   chartFillFromBirthPlace,
@@ -34,12 +35,6 @@ export function shortPlace(p: Person): string {
 
 /** Face, or initials when there is no portrait. Sizes with its `size` prop only. */
 export function Avatar({ person, photo, size }: { person: Person; photo: PhotoInfo | null | undefined; size: number }) {
-  const initials = (person.displayName ?? "?")
-    .split(/\s+/)
-    .filter((w) => /^\p{L}/u.test(w))
-    .map((w) => w[0]!.toUpperCase())
-    .filter((_, i, all) => i === 0 || i === all.length - 1)
-    .join("");
   return (
     <div
       aria-hidden
@@ -47,6 +42,7 @@ export function Avatar({ person, photo, size }: { person: Person; photo: PhotoIn
         width: size,
         height: size,
         flexShrink: 0,
+        position: "relative",
         borderRadius: "50%",
         overflow: "hidden",
         display: "flex",
@@ -58,11 +54,9 @@ export function Avatar({ person, photo, size }: { person: Person; photo: PhotoIn
         fontWeight: 600,
       }}
     >
-      {photo ? (
-        <div style={{ width: "100%", height: "100%", ...faceCropStyle(photo.url, photo.focal, photo.zoom) }} />
-      ) : (
-        initials
-      )}
+      {initialsOf(person.displayName)}
+      {/* The portrait covers the initials once it has loaded. */}
+      {photo ? <div style={{ position: "absolute", inset: 0, ...faceCropStyle(photo.url, photo.focal, photo.zoom) }} /> : null}
     </div>
   );
 }

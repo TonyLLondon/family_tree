@@ -10,12 +10,11 @@ const links = [
   { href: "/stories", label: "Stories" },
   { href: "/map", label: "Map" },
   { href: "/people", label: "People" },
-  { href: "/chart/lineages", label: "Bloodlines" },
   { href: "/topics", label: "Topics" },
   { href: "/sources", label: "Sources" },
 ] as const;
 
-/** `/chart` must not match `/chart/pedigree` or `/chart/lineages`. */
+/** `/chart` must not match `/chart/pedigree`. */
 function navLinkIsCurrent(pathname: string, href: string): boolean {
   if (href === "/chart") return pathname === "/chart";
   return pathname === href || pathname.startsWith(`${href}/`);
