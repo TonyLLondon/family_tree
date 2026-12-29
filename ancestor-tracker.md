@@ -33,14 +33,14 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 8 | 6×great | 256 | 52 | 20% | 33 | 52 |
 | 9 | 7×great | 512 | 49 | 10% | 24 | 47 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
-| 11 | 9×great | 2048 | 20 | 1% | 10 | 20 |
+| 11 | 9×great | 2048 | 21 | 1% | 10 | 21 |
 | 12 | 10×great | 4096 | 14 | 0% | 8 | 14 |
 | 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
 | 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 352 ancestor slots across 17 generations.** (348 unique individuals.)
+**Total: 353 ancestor slots across 17 generations.** (349 unique individuals.)
 
 ---
 
@@ -403,10 +403,10 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1441 | Anastasia | **BURKE** | 1665– | Limerick, County Limerick, Ireland | I368 | [page](people/anastasia-lysagt-burke.md) |
 | 1442 | Philip 🔗⚠ | **STACKPOLE** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
 | 1443 | Christian | **CREAGH** | 1658–1717 | Clare, Ireland | I366 | [page](people/christian-jane-creagh.md) |
-| 1584 | Abraham | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
-| 1585 | Wife of Abraham | **GLASCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
+| 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
+| 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (20 of 2048 known)
+### Generation 11 (21 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -421,7 +421,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2761 | Mary | **WHITEHEAD** | ~1637– | Shap, Westmorland, England | I193 | [page](people/mary-whitehead.md) |
 | 2762 | George | **BRATHWAITE** | 1637–1681 | Hawkshead, Lancashire, England | I617 | [page](people/george-brathwaite.md) |
 | 2763 | Agnes | **BENSON** | ?–1694 | Longriggs, Lancashire, England | I618 | [page](people/agnes-benson.md) |
-| 2764 | Thomas | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
+| 2764 | Thomas 🔗⚠ | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
 | 2765 | Jane | **—** | ?–? | ? | I133 | [page](people/jane.md) |
 | 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
 | 2880 | Robert | **ROCHE** | ~1631–~1690 | Castletown-Roche, County Cork, Ireland | I369 | [page](people/robert-roche.md) |
@@ -430,6 +430,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2883 | BURKE | **BURKE** | ?–? | ? | I377 | [page](people/burke.md) |
 | 2884 | James | **STACKPOLE** | 1622– | ? | I372 | [page](people/james-stackpole.md) |
 | 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
+| 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
 ### Generation 12 (14 of 4096 known)
 
@@ -501,6 +502,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **AYRAY** | Gen 11 | 1 | 2760 |
 | **AYREY** | Gen 10 | 1 | 1380 |
 | **BAUDOUIN** | Gen 6 | 1 | 85 |
+| **BAWCOCK** | Gen 10 | 1 | 1585 |
 | **BECK** | Gen 11 | 1 | 2766 |
 | **BECKE** | Gen 10 | 1 | 1383 |
 | **BENSON** | Gen 11 | 1 | 2763 |
@@ -554,7 +556,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **FOX** | Gen 12 | 1 | 5769 |
 | **FREYENMUTH** | Gen 9 | 2 | 323 |
 | **GILLI** | Gen 7 | 1 | 169 |
-| **GLASCOCK** | Gen 10 | 2 | 1584 |
+| **GLASCOCK** | Gen 11 | 2 | 1584 |
 | **GLASSCOCK** | Gen 9 | 5 | 99 |
 | **GONZALEZ** | Gen 5 | 1 | 61 |
 | **GONZÁLEZ** | Gen 8 | 4 | 29 |

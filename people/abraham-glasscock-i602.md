@@ -22,7 +22,7 @@ On **17 January 1768** he married **Mary Thompson** by banns at **St Botolph Ald
 ## Family
 
 - Father: **Abraham Glascock** (bapt. 1703, Bishop's Stortford; married 1733; died ~1738).
-- Mother: Unknown (wife of the 1703 Abraham; name not yet confirmed from the 1733 marriage register).
+- Mother: **[Jane Bawcock](wife-of-abraham-glascock-i605.md)**, named as wife of the 1703 Abraham in the 1733 marriage index and as mother in the index baptisms of their children (see Evidence).
 - Siblings at Bishop's Stortford: Jonathan (1733), Abraham (1733, died same year), Sarah (1734), Joanna (1735/36), Mary (1735/36), Richard (1737), Richard (1739).
 - Wife: **Mary Thompson** (m. 17 Jan 1768, St Botolph Aldgate).
 - Children:
@@ -41,10 +41,12 @@ Abraham's migration to London — 30 miles south — placed him in the Whitechap
 ## Evidence
 
 - **Baptism — Bishop's Stortford, St Michael, 1735** — Abraham Glascock. (FMP: GBPRS/B/71381316/1, Hertfordshire Baptisms, register page 246.)
-- **Marriage — St Botolph Aldgate, 17 Jan 1768** — Abraham Glasscock married Mary Thompson by banns. (FMP: R_849941289.)
+- **FamilySearch index, Bishop's Stortford, 1735–1736** — baptism 8 Oct 1735 of Abraham, son of Abraham and Jane; a christening entry for the same day and parents is dated 8 Oct 1736. The year differs between the two entries and is unresolved. The register image is held on site. Corpus: [Glascock family, Bishop's Stortford 1703–1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md).
+- **Marriage — St Botolph Aldgate, 17 Jan 1768** — Abraham Glasscock married Mary Thompson by banns. (FMP: R_849941289.) The FamilySearch index confirms the marriage on 17 January 1768 (corpus: [Whitechapel 1768–1773](../sources/corpus/fs-glascock-thompson-whitechapel-1768-1773/reference.md)). The church is not named in the index entry.
 - **Boyd's Marriage Index** — Abr Glascock / Mary Tomson, Enfield, 1768. (FMP: GBPRS/M/752824554/2.)
 - **Infant Abrahams ruled out:** Abraham (bapt. 1724, Bishop's Stortford; buried 1725). Abraham (bapt. 1733, Bishop's Stortford; buried 1733). Abraham (bapt. 1766, Navestock, Essex; buried Feb 1767). Abraham (b. ~1728; buried Whitechapel Sep 1766, age 38 — died before the 1768 marriage).
 
 ## Open questions
 
-- **Parents (unconfirmed)** — the 1735 baptism has not been shown to name the man who married in 1768 or his father; several Abrahams were born in these years.
+- **Parents (unconfirmed)** — the index names Abraham and Jane as parents of the 1735 baptism. The father is probably the 1703 Abraham, the only Abraham Glascock of the right age in the index at Bishop's Stortford who married in 1733. That identity is inferred, not stated in the record. The register image has not been read, so the link stays marked as unconfirmed.
+- **Mother's name in the 1735 entry** — the index reads Jane, which matches the 1733 marriage. Not yet checked against the register image.

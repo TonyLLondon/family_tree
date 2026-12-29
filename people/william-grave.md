@@ -28,6 +28,7 @@ children:
 ## Evidence
 
 - **Tree id:** **I93** — unions **F45**, **F46**.
+- **Searched, no record found:** his baptism at Kendal (1587), his marriage and his death at Hugill (1641) were not found in the free index of non-parochial registers or in printed sources on the Internet Archive. See the [search log](../sources/corpus/grave-mackereth-free-index-search-2026/reference.md).
 
 ## Open questions
 

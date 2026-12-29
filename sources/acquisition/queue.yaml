@@ -886,3 +886,12 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: "Record KCVB-BQ7, image 3:1:S3HY-DZHY-XC; restricted to FamilySearch Centre / affiliate libraries (refused 29 Dec 2026, not retried). Needed to name the parish and the parents against the Llywel transcription."
+
+  - id: fs-john-glasscock-baptism-1773-register-image
+    title: "St Mary Whitechapel baptism, 14 Feb 1773, John Glasscock: register image (mother Ann or Mary)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Image restricted to FamilySearch Centres (record 6DH3-1VPG, image 3:1:3Q9M-CSH9-LS79-9)."
+    access:
+      repository: familysearch
+      site: FamilySearch Centre

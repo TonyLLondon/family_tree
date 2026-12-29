@@ -6691,7 +6691,8 @@
       "birthPlace": "Westmorland, England",
       "deathPlace": "Orest Head, Westmorland, England",
       "personPage": "people/thomas-grave.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I93": {
       "id": "I93",
@@ -6923,7 +6924,7 @@
     "I604": {
       "id": "I604",
       "displayName": "Abraham GLASCOCK",
-      "birthUnionId": null,
+      "birthUnionId": "F282",
       "spouseUnionIds": [
         "F216"
       ],
@@ -6932,11 +6933,12 @@
       "birthPlace": "Bishop's Stortford, Hertfordshire, England",
       "deathPlace": "Bishop's Stortford, Hertfordshire, England",
       "personPage": "people/abraham-glascock-i604.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I605": {
       "id": "I605",
-      "displayName": "Wife of Abraham GLASCOCK",
+      "displayName": "Jane BAWCOCK",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F216"
@@ -8560,6 +8562,16 @@
       "deathDate": null,
       "personPage": "people/helena-bruewschwyler.md",
       "sex": "F"
+    },
+    "I767": {
+      "id": "I767",
+      "displayName": "Philip GLASCOCK",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F282"
+      ],
+      "personPage": "people/philip-glascock-i767.md",
+      "sex": "M"
     }
   },
   "unions": {
@@ -11710,6 +11722,15 @@
         "I163"
       ],
       "marriageDate": null
+    },
+    "F282": {
+      "id": "F282",
+      "partnerIds": [
+        "I767"
+      ],
+      "childIds": [
+        "I604"
+      ]
     }
   },
   "graph": {

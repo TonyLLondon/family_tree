@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 349
+**Total distinct people on this walk:** 350
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -169,7 +169,7 @@
 |------|------|----------------------|----------|
 | `I55` | (Domenica) COLTELLI | `people/domenica-vincenza-coltelli.md` | yes |
 | `I57` | Anastasia CASTELLANICH | `people/anastasia-castellanich.md` | yes |
-| `I211` | Ann BROWN 🔗⚠ | — | **no** |
+| `I211` | Ann BROWN 🔗⚠ | `people/ann-brown-i211.md` | yes |
 | `I610` | Ann DAVIES | `people/ann-davies-briton-ferry.md` | yes |
 | `I145` | Anna HAGG | `people/anna-margaretha-hagg.md` | yes |
 | `I389` | Antonio GUERINO | `people/antonio-guerino.md` | yes |
@@ -222,7 +222,7 @@
 | `I606` | Thomas MORGAN | `people/thomas-morgan-nantyglo.md` | yes |
 | `I341` | Thomas ROCHE | `people/thomas-roche.md` | yes |
 | `I29` | Vincenzo ADDOBBATI | `people/vincenzo-giovanni-domenico-valentino-addobbati.md` | yes |
-| `I210` | William FENSOM | — | **no** |
+| `I210` | William FENSOM | `people/william-fensom-i210.md` | yes |
 | `I204` | William GRINDLEY | — | **no** |
 | `I657` | William MORGAN | `people/william-morgan-llanfairarybryn.md` | yes |
 | `I186` | William NEWCOMB | `people/william-newcomb-i186.md` | yes |
@@ -242,7 +242,7 @@
 | `I707` | Catalina VÁSQUEZ | `people/catalina-vasquez.md` | yes |
 | `I612` | Catherine REES | `people/catherine-rees-briton-ferry.md` | yes |
 | `I287` | Edward RIDSDALE | `people/edward-ridsdale.md` | yes |
-| `I222` | Elizabeth | — | **no** |
+| `I222` | Elizabeth | `people/elizabeth-i222.md` | yes |
 | `I288` | Elizabeth ROMLEY 🔗⚠ | `people/elizabeth-romley.md` | yes |
 | `I306` | Ernst BUSSE | `people/ernst-gottlieb-busse.md` | yes |
 | `I65` | Giovanni CAROBBI | `people/giovanni-battista-carobbi.md` | yes |
@@ -265,7 +265,7 @@
 | `I699` | José GONZÁLEZ | `people/jose-gonzalez-1780s.md` | yes |
 | `I706` | Juan PEREZ | `people/juan-perez-1690s.md` | yes |
 | `I344` | Lawrence WHITE | `people/lawrence-white.md` | yes |
-| `I221` | Lenard BROWN 🔗⚠ | — | **no** |
+| `I221` | Lenard BROWN 🔗⚠ | `people/lenard-brown-i221.md` | yes |
 | `I660` | Lettuce | `people/lettuce-llywel.md` | yes |
 | `I30` | Luigi ADDOBBATI | `people/luigi-anzolo-alloisio-addobbati.md` | yes |
 | `I124` | Maddelena PLARINO | `people/maddelena-plarino.md` | yes |
@@ -340,7 +340,7 @@
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
-| `I604` | Abraham GLASCOCK | `people/abraham-glascock-i604.md` | yes |
+| `I604` | Abraham GLASCOCK 🔗⚠ | `people/abraham-glascock-i604.md` | yes |
 | `I368` | Anastasia BURKE | `people/anastasia-lysagt-burke.md` | yes |
 | `I191` | Ann BRAITHWAITE | `people/ann-braithwaite.md` | yes |
 | `I681` | Anna Margaretha BOHM | `people/anna-margaretha-bohm.md` | yes |
@@ -356,6 +356,7 @@
 | `I310` | Hinrich BISCHANZ | `people/hinrich-bischanz.md` | yes |
 | `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
 | `I32` | Ioanes ADDOBBATI | `people/d-ioanes-addobbati.md` | yes |
+| `I605` | Jane BAWCOCK | `people/wife-of-abraham-glascock-i605.md` | yes |
 | `I646` | Jean François MONTAGNON 🔗⚠ | `people/jean-francois-montagnon-1666.md` | yes |
 | `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
 | `I190` | Joseph AYREY 🔗⚠ | `people/joseph-ayrey.md` | yes |
@@ -365,7 +366,6 @@
 | `I365` | Philip STACKPOLE 🔗⚠ | `people/philip-of-limerick-stackpole.md` | yes |
 | `I91` | Sarah BECKE | `people/sarah-becke.md` | yes |
 | `I367` | Stephen ROCHE | `people/stephen-omoore-roche.md` | yes |
-| `I605` | Wife of Abraham GLASCOCK | `people/wife-of-abraham-glascock-i605.md` | yes |
 
 ## Generation 11
 
@@ -386,6 +386,7 @@
 | `I763` | John BECK | `people/john-beck-i763.md` | yes |
 | `I370` | Juliana O'MOORE | `people/juliana-omoore.md` | yes |
 | `I193` | Mary WHITEHEAD | `people/mary-whitehead.md` | yes |
+| `I767` | Philip GLASCOCK | `people/philip-glascock-i767.md` | yes |
 | `I192` | Richard AYRAY | `people/richard-ayray.md` | yes |
 | `I369` | Robert ROCHE | `people/robert-roche.md` | yes |
 | `I378` | Thomas BURKE | `people/thomas-lysagt-burke.md` | yes |
@@ -450,8 +451,8 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **341** / **349**
-- Missing articles: **8**
+- Person files that exist today: **346** / **350**
+- Missing articles: **4**
 
 ---
 

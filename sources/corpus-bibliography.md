@@ -625,6 +625,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [fs-6rq6-zsqw-ignacio-isabel-marriage-1818](corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/) — `fs-6rq6-zsqw-ignacio-isabel-marriage-1818`
 - [fs-6y8r-3qpv-isabel-mora-burial-1877](corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/) — `fs-6y8r-3qpv-isabel-mora-burial-1877`
 - [FamilySearch: Estonia Church Books — Eylandt / Busse family records](corpus/fs-estonia-church-books-eylandt-busse/) — `fs-estonia-church-books-eylandt-busse`
+- [Glascock family, Bishop's Stortford, 1703–1738 (FamilySearch index)](corpus/fs-glascock-bishops-stortford-1703-1738/) — `fs-glascock-bishops-stortford-1703-1738`
+- [Abraham Glasscock and Mary Thompson, 1768 marriage; Whitechapel christenings 1768 and baptism 1773 (FamilySearch index)](corpus/fs-glascock-thompson-whitechapel-1768-1773/) — `fs-glascock-thompson-whitechapel-1768-1773`
 - [Morgan Morgans index entries, Breconshire (FamilySearch index), 1776 baptism and 1839 burial](corpus/fs-kcvb-bq7-morgan-morgans-index-1776-1839/) — `fs-kcvb-bq7-morgan-morgans-index-1776-1839`
 - [fs-q241-8dl9-bruno-cerpa-death-1894](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/) — `fs-q241-8dl9-bruno-cerpa-death-1894`
 - [fs-q241-cyqs-ignacio-cerpa-death-1885](corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/) — `fs-q241-cyqs-ignacio-cerpa-death-1885`
@@ -639,6 +641,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Geogen: Saginashvili aznauri register](corpus/geogen-saginashvili-aznauri/) — `geogen-saginashvili-aznauri`
 - [Geogen: Saginashvili in Kakheti](corpus/geogen-saginashvili-kakheti/) — `geogen-saginashvili-kakheti`
 - [Ordine della Milizia Aurata o dello Speron d'Oro — Wikipedia compilation (2009)](corpus/golden-spur-order-wikipedia-2009/) — `golden-spur-order-wikipedia-2009`
+- [Search log: Grave and Mackereth, free Quaker index and printed sources, 29 December 2026](corpus/grave-mackereth-free-index-search-2026/) — `grave-mackereth-free-index-search-2026`
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
 - [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–148](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
