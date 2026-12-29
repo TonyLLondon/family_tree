@@ -2,7 +2,7 @@ id: 1763-marriage-boara-robustella-zara
 title: "Marriage register — Simeone Guiseppe Boara & Maria Teresa Robustella, 29 October 1763, Zadar (Zara)"
 date: "1763-10-29"
 place: "Zadar (Zara), Republic of Venice (Dalmazia veneta)"
-parish: "Zadar parish (likely Sv. Šime — pending field reading)"
+parish: "Zadar, Metropolitan church (ceremony at San Martino)"
 register: "Zadar — Marriages 1763"
 collection: "Zerauschek family scan collection"
 repository: "Private (Zerauschek family papers, scanned)"
@@ -12,7 +12,10 @@ notes: >
   is in the working tree (F56). Future parents of Giovanni Battista Boara
   (b. 15 Sep 1780 Zara, grocer; m. Giovanna Grabar 2 Oct 1819 Zara), grandfather
   of Simeone Vincenzo Boara (m. Vittoria Carobbi at Sv. Šime 8 Aug 1849).
-  Field-level register transcription pending.
+  Entry transcribed from the scan 29 December 2026.
 files:
   media_reference: "media/collections/zerauschek/Zerauschek (1)/Marriage Boara Robustella Zara 1763.jpg"
   reference: reference.md
+  transcription: transcription.md
+  translation: translation.en.md
+  image: images/entry.jpg

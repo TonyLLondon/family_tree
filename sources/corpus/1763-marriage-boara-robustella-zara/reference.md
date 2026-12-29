@@ -13,11 +13,14 @@ Marriage of [Simeone Guiseppe Boara](../../../people/simeone-guiseppe-boara.md) 
 | Field | Value |
 |-------|-------|
 | **Marriage date** | 29 October 1763 |
-| **Place** | Zadar (Zara) |
-| **Groom** | Simeone Guiseppe Boara |
+| **Place** | Church of San Martino, Zadar (Zara) |
+| **Groom** | Simeone Giuseppe Boara |
+| **Groom’s father** | Giuseppe Boara, of Venice |
+| **Bride’s father** | Marco Robustella, of Naples |
+| **Witnesses** | Michelangelo Papadopoli, Domenico Danelon |
 | **Bride** | Maria Teresa Robustella — born **4 Sep 1743 Zara**; daughter of Marco Robustella and Francesca Arcolin |
 
-Field-level transcription (parish, witnesses, ages, occupations, parents of the groom) pending direct reading of the scan.
+Read from the scan on 29 December 2026: [transcription](transcription.md) · [English translation](translation.en.md). The entry names neither mother.
 
 ## Cross-confirmation
 

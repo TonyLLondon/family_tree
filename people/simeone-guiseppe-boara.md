@@ -14,6 +14,8 @@ children:
 
 **Simeone Guiseppe Boara**—**Guiseppe** is the working tree spelling; registers likely read **Giuseppe**—married [Maria Teresa Robustella](maria-teresa-robustella.md) **29 October 1763** at **Zara** and was father of [Giovanni Battista Boara](giovanni-battista-boara.md). His father in the graph is [Giuseppe Boara](giuseppe-boara.md); the parental union in the same **FAM** row names **Giuseppe** as husband but no wife line.
 
+The couple married in the church of San Martino. The entry names his father as Giuseppe Boara of Venice and hers as Marco Robustella of Naples.
+
 ## Family
 
 - Wife: [Maria Teresa Robustella](maria-teresa-robustella.md).
