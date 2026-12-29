@@ -6,18 +6,15 @@ born: 1569
 sex: female
 spouses:
   - blaesi-stump
-children:
-  - caspar-stumpp
 ---
 
 # Madalena Bruewschwyler
 
-**Madalena Bruewschwyler** was born **1569**. She married [Blaesi Stump](blaesi-stump.md) and was mother of [Caspar Stumpp](caspar-stumpp.md). The working tree flags death **Y** without date.
+**Madalena Bruewschwyler** was born **1569**. She married [Blaesi Stump](blaesi-stump.md), his first wife. The working tree flags death **Y** without date.
 
 ## Family
 
 - Husband: [Blaesi Stump](blaesi-stump.md).
-- Children: [Caspar Stumpp](caspar-stumpp.md).
 
 ## Evidence
 

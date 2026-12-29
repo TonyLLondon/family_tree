@@ -8,12 +8,12 @@ sex: male
 spouses:
   - anna-schuemperli
 father: blaesi-stump
-mother: madalena-bruewschwyler
+mother: helena-bruewschwyler
 ---
 
 # Caspar Stumpp
 
-**Caspar Stumpp**—also recorded as **Casper STUMP**—was christened **26 October 1596** at **Sulgen**, **Thurgau**. He married [Anna Schuemperli](anna-schuemperli.md) around 1630-1631 and was father of [Augustin Stumpf](augustin-stumpf.md) and Blasius Stump. His parents were [Blaesi Stump](blaesi-stump.md) and Helena Bruewschwyler, representing the second wife of Blaesi.
+**Caspar Stumpp**—also recorded as **Casper STUMP**—was christened **26 October 1596** at **Sulgen**, **Thurgau**. He married [Anna Schuemperli](anna-schuemperli.md) around 1630-1631 and was father of [Augustin Stumpf](augustin-stumpf.md) and Blasius Stump. His parents were [Blaesi Stump](blaesi-stump.md) and [Helena Bruewschwyler](helena-bruewschwyler.md), representing the second wife of Blaesi.
 
 ## Family
 
@@ -32,6 +32,7 @@ mother: madalena-bruewschwyler
 
 ## Evidence
 
+- [Sulgen christening, 1596](../sources/corpus/sulgen-stump-1596-and-1629/reference.md).
 **Birth record:**
 - Christening 26 Oct 1596, Sulgen — FamilySearch FV8Z-H35. Parents listed as Blaesy Stumpp and Helena Bruewschwyler.
 

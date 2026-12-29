@@ -45,6 +45,13 @@ class CheckVault(unittest.TestCase):
                                  "pdf-not-kept", "no-translation", "one-way", "lost-picture",
                                  "birthplace-missing"})
 
+    def test_people_cut_off_from_the_direct_line(self):
+        tree = json.loads((self.root / "family-tree.json").read_text())
+        tree["people"]["X"] = person("Stranger", "1800")
+        self.write("family-tree.json", json.dumps(tree))
+        found = [subject for code, subject, _ in check(self.root)[0] if code == "tree-island"]
+        self.assertEqual(found, ["X"])
+
     def test_birthplace_the_chart_cannot_colour(self):
         tree = json.loads((self.root / "family-tree.json").read_text())
         tree["people"]["I7"]["birthPlace"] = "Parral, Chile"

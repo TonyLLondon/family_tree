@@ -418,10 +418,10 @@
 | `I172` | Adelheit CLAARER | `people/adelheit-claarer.md` | yes |
 | `I168` | Barbel WEBER | `people/barbel-weber.md` | yes |
 | `I165` | Blaesi STUMP | `people/blaesi-stump.md` | yes |
+| `I766` | Helena BRUEWSCHWYLER | `people/helena-bruewschwyler.md` | yes |
 | `I35` | Jacobus ADDOBBATI | `people/d-jacobus-addobbati.md` | yes |
 | `I134` | Jennett | `people/jennett.md` | yes |
 | `I94` | John GRAVE | `people/john-grave.md` | yes |
-| `I166` | Madalena BRUEWSCHWYLER | `people/madalena-bruewschwyler.md` | yes |
 | `I97` | Margaret SHAW | `people/margaret-shaw.md` | yes |
 | `I96` | Robert MACKERETH | `people/robert-mackereth.md` | yes |
 | `I171` | Wendel RUTISHAUSER | `people/wendel-rutishauser.md` | yes |

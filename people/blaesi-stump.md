@@ -44,6 +44,7 @@ Major genealogical breakthrough identified Blaesi's father as identical to **Cun
 
 ## Evidence
 
+- [Sulgen christening, 1596](../sources/corpus/sulgen-stump-1596-and-1629/reference.md): Caspar's mother was Helena.
 **Death record:**
 - [Burial record, 7 October 1629, Sulgen](../sources/corpus/blaesi-stump-burial-1629/reference.md) — FamilySearch 68VT-N5C1. Confirms precise death date and location.
 

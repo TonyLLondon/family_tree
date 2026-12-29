@@ -336,6 +336,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Estonian National Archives (Saaga) — Erbe / Eylandt archival references](corpus/saaga-eaa-erbe-eylandt-archival-refs/) — `saaga-eaa-erbe-eylandt-archival-refs`
 - [Shahr.ir, 1 Tir 1400: Mahmoudieh and Dr Eshtomp (Stump)](corpus/shahr-1400-mahmoudieh-eshtomp/) — `shahr-1400-mahmoudieh-eshtomp`
 - [Augustin Stump of Buchackern: Sulgen records, 1640 to 1713](corpus/sulgen-augustin-stump-1640-1713/) — `sulgen-augustin-stump-1640-1713`
+- [Sulgen: Caspar Stumpp's christening (1596) and Stump burials (1629)](corpus/sulgen-stump-1596-and-1629/) — `sulgen-stump-1596-and-1629`
 - [Thomas Erbe: DGB Erbe surname index (transcript)](corpus/thomas-erbe-deutsches-geschlechterbuch-erbe-index/) — `thomas-erbe-deutsches-geschlechterbuch-erbe-index`
 - [Törne genealogy card — Stump, Sturm, Sturtz, Stürzver (EAA.4918.1.1863)](corpus/toerne-stump-genealogy-card-eaa-4918-1-1863/) — `toerne-stump-genealogy-card-eaa-4918-1-1863`
 - [Wikidata entity Q12362430 (Eugen Edmund Eduard Erbe)](corpus/wikidata-eugen-erbe-q12362430/) — `wikidata-eugen-erbe-q12362430`

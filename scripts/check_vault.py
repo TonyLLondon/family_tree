@@ -28,6 +28,7 @@ CHECKS = {
     "page-missing": ("gap", "Direct ancestor with no person page"),
     "birthplace-missing": ("gap", "Direct ancestor with no birthplace in the tree"),
     "birthplace-unmapped": ("gap", "Birthplace the fan chart cannot colour"),
+    "tree-island": ("gap", "Group of people with no family link to the direct line"),
     "page-header": ("error", "Person page: header missing, unreadable or unknown tree ID"),
     "page-unsourced": ("gap", "Direct ancestor page with no corpus, source or media link"),
     "broken-link": ("error", "Markdown link to a file that does not exist"),
@@ -109,6 +110,26 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
                 value = people.get(pid, {}).get(back)
                 if pid not in people or not (value == uid or isinstance(value, list) and uid in value):
                     add("tree-link", pid, f"{uid}.{key} is not matched by {back}")
+
+    adjacent = collections.defaultdict(set)
+    for union in unions.values():
+        members = [p for p in union.get("partnerIds", []) + union.get("childIds", []) if p in people]
+        for pid in members:
+            adjacent[pid].update(members)
+    reached: set[str] = set()
+    for start in [*direct, *people]:  # the direct line first, so its group is not reported
+        if start in reached:
+            continue
+        group, queue = [], [start]
+        while queue:
+            pid = queue.pop()
+            if pid not in reached:
+                reached.add(pid)
+                group.append(pid)
+                queue += adjacent[pid]
+        if start not in direct:
+            first = min(group, key=lambda p: (len(p), p))
+            add("tree-island", first, f"{len(group)}: " + ", ".join(people[p].get("displayName", p) for p in sorted(group)[:4]))
 
     for pid, person in people.items():
         subject = person.get("personPage") or pid

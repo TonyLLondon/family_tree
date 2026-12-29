@@ -885,4 +885,4 @@ items:
     access:
       repository: google_books
       site: Google Books (id avOsyBX3V4wC, scanned from Oxford); Limerick Local Studies holds a printed copy
-      practical: "No Internet Archive copy. Google Books API returned 429 on 29 December 2026, so full view and PDF download are unchecked."
+      practical: "No Internet Archive copy. Google Books offers a free PDF, but on 29 December 2026 the download met a Google robot check, so it was not fetched."

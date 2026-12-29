@@ -973,7 +973,7 @@
     "I163": {
       "id": "I163",
       "displayName": "Casper STUMP",
-      "birthUnionId": "F83",
+      "birthUnionId": "F281",
       "spouseUnionIds": [
         "F82"
       ],
@@ -999,7 +999,8 @@
       "displayName": "Blaesi STUMP",
       "birthUnionId": null,
       "spouseUnionIds": [
-        "F83"
+        "F83",
+        "F281"
       ],
       "birthDate": "ABT 1565",
       "deathDate": "1629-10-07",
@@ -8543,6 +8544,18 @@
       "deathDate": null,
       "personPage": "people/hannah-burgess-i765.md",
       "sex": "F"
+    },
+    "I766": {
+      "id": "I766",
+      "displayName": "Helena BRUEWSCHWYLER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F281"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "personPage": "people/helena-bruewschwyler.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -10775,9 +10788,7 @@
         "I165",
         "I166"
       ],
-      "childIds": [
-        "I163"
-      ],
+      "childIds": [],
       "marriageDate": "ABT 1590"
     },
     "F84": {
@@ -11682,6 +11693,17 @@
       ],
       "childIds": [
         "I86"
+      ],
+      "marriageDate": null
+    },
+    "F281": {
+      "id": "F281",
+      "partnerIds": [
+        "I165",
+        "I766"
+      ],
+      "childIds": [
+        "I163"
       ],
       "marriageDate": null
     }

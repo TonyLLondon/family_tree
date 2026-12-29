@@ -35,7 +35,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
 | 11 | 9×great | 2048 | 20 | 1% | 10 | 20 |
 | 12 | 10×great | 4096 | 14 | 0% | 8 | 14 |
-| 13 | 11×great | 8192 | 11 | 0% | 5 | 11 |
+| 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
 | 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
@@ -456,7 +456,7 @@ From here only known ancestors are listed. Empty slots omitted.
 |---|------|---------|-------|----------|-----|------|
 | 9728 | Jacobus | **ADDOBBATI** | 1610– | ? | I35 | [page](people/d-jacobus-addobbati.md) |
 | 10240 | Blaesi | **STUMP** | ~1565–1629 | Sulgen, Thurgau, Switzerland | I165 | [page](people/blaesi-stump.md) |
-| 10241 | Madalena | **BRUEWSCHWYLER** | 1569– | ? | I166 | [page](people/madalena-bruewschwyler.md) |
+| 10241 | Helena | **BRUEWSCHWYLER** | ?–? | ? | I766 | [page](people/helena-bruewschwyler.md) |
 | 10242 | Zacharias | **SCHUEMPERLI** | ?–? | ? | I167 | [page](people/zacharias-schuemperli.md) |
 | 10243 | Barbel | **WEBER** | ?–? | ? | I168 | [page](people/barbel-weber.md) |
 | 10244 | Wendel | **RUTISHAUSER** | ?–? | ? | I171 | [page](people/wendel-rutishauser.md) |
