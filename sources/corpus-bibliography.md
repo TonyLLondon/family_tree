@@ -148,6 +148,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Marriage register — Antonio Zerauschek (sr.) & Anna Herenda, Entry N. 8, 26 January 1878, Pago (Pag)](corpus/1878-marriage-zerauschek-herenda-pag/) — `1878-marriage-zerauschek-herenda-pag`
 - [Birth / baptism register — Antonio Carlo Giovanni Battista Zerauschek, 24 June 1889 (bapt. 1 Jan 1890), Zadar (Zara)](corpus/1889-birth-antonio-zerauschek-jr-zara/) — `1889-birth-antonio-zerauschek-jr-zara`
 - [Marriage register — Pietro Pio Addobbati & Ottilia Anna Vincenza Boara, Entry N. 8, 12 February 1890, Basilica Metropolitana di Zara](corpus/1890-marriage-addobbati-boara-zara/) — `1890-marriage-addobbati-boara-zara`
+- [Addobbati 1803 genealogies — online search outcome (29 Dec 2026)](corpus/addobbati-1803-genealogies-search/) — `addobbati-1803-genealogies-search`
 - [Simeon(e) Addobbati — Kriegsarchiv / ÖStA typescript excerpts, Zara 1926 letter, grave (PNG)](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `addobbati-simeone-oesta-kriegsarchiv-excerpts`
 - [Antonio Zerauschek obituary — ZARA (A.N.D.A.Z.), Apr–May 1973](corpus/andaz-zara-1973-antonio-zerauschek-obituary/) — `andaz-zara-1973-antonio-zerauschek-obituary`
 - [ARHiNET — Općina Nin (fond HR-DAZD-12), Državni arhiv u Zadru](corpus/arhinet-hr-dazd-12-opcina-nin/) — `arhinet-hr-dazd-12-opcina-nin`
@@ -155,6 +156,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave u Dalmaciji (Radovi HAZU Zadar, 2014)](corpus/celic-zadarsko-plemstvo-francuska-uprava/) — `celic-zadarsko-plemstvo-francuska-uprava`
 - [Certi Ricordi — Zerauschek-Addobbati family history scrapbook](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
 - [Dalbello — Gli albori consolari italiani (mentions I.R. postal assistant, Venetian civic families in Dalmatia)](corpus/dalbello-consular-italiani-spalato/) — `dalbello-consular-italiani-spalato`
+- [DAZD HR-DAZD-31 Bilježnici Zadra — series 129, Giovanni Grisogono de Franceschi (1768–1824), from the 2022 inventory](corpus/dazd-31-grisogono-de-franceschi/) — `dazd-31-grisogono-de-franceschi`
 - [DAZD HR-DAZD-342 — Obitelj Addobbati family fonds inventory (1732–1930)](corpus/dazd-addobbati-family-fonds/) — `dazd-addobbati-family-fonds`
 - [DAZD HR-DAZD-355 — Obitelj Filippi (analytical inventory)](corpus/dazd-hr-dazd-355-filippi-family/) — `dazd-hr-dazd-355-filippi-family`
 - [DAZD HR-DAZD-497 — Obitelj Petricioli (analytical inventory)](corpus/dazd-hr-dazd-497-petricioli-family/) — `dazd-hr-dazd-497-petricioli-family`
@@ -181,6 +183,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [HAZU DIZBI — Nin nobles list 1817 (g9bamu9vjedr)](corpus/hazu-dizbi-nin-nobles-list-1817/) — `hazu-dizbi-nin-nobles-list-1817`
 - [Ivna Anzulović: Ninska plemićka obitelj Pritičević i njihova kuća u Novigradu (Starohrvatska prosvjeta III/36, 2009)](corpus/hazu-hrcak-anzulovic-priticevic-nin-noble-family/) — `hazu-hrcak-anzulovic-priticevic-nin-noble-family`
 - [History Walks Venice — Citizen of the Republic of Venice (cittadini overview)](corpus/historywalks-venetian-citizenship/) — `historywalks-venetian-citizenship`
+- [Kero & Bobanović (2023) — Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi](corpus/hrcak-kero-bobanovic-2023-franceschi/) — `hrcak-kero-bobanovic-2023-franceschi`
 - [ITS / IRO displaced persons file — Riccardo Zerauschek family, Trieste (1951)](corpus/its-iro-riccardo-zerauschek-1951/) — `its-iro-riccardo-zerauschek-1951`
 - [Il Piccolo (1914-01-01) — Luxardo & Antonio Zerauschek, Zara](corpus/piccolo-1914-01-01-zerauschek-luxardo-ad/) — `piccolo-1914-01-01-zerauschek-luxardo-ad`
 - [Il Piccolo 1923-09-12 — Francesco Addobbati, Zara (IA OCR)](corpus/piccolo-1923-09-12-francesco-addobbati-zara/) — `piccolo-1923-09-12-francesco-addobbati-zara`

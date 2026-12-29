@@ -1,0 +1,14 @@
+id: hrcak-kero-bobanovic-2023-franceschi
+title: Kero & Bobanović (2023) — Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi
+kind: pdf
+remote:
+  primary_pdf_url: https://hrcak.srce.hr/file/454199
+  webpage_url: https://hrcak.srce.hr/clanak/454200
+fetches:
+- kind: pdf
+  at: '2026-12-29T14:04:00Z'
+  sha256: e020d2840cbdbc8f1ba5a3e3de5459f632edd8ed170981c4a9a1296d23f73521
+  bytes: 159684
+  remote_url: https://hrcak.srce.hr/file/454199
+files:
+  reference: reference.md

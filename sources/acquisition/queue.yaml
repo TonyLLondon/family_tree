@@ -896,12 +896,56 @@ items:
       repository: familysearch
       site: FamilySearch Centre
 
-  - id: addobbati-dazd-genealogies-franceschi-1803
-    title: DAZD HR-DAZD-342 sig. 80 — Addobbati genealogies authenticated by notary Franceschi, 28 June 1803
+  - id: ravvivati-zara-orazione-poesie-grimani-1757
+    title: "Orazione e poesie degli Accademici Ravvivati di Zara … per Francesco Grimani Proveditor generale in Dalmazia e Albania (Venice, 1757; 100 pp. 4to) — Francesco Addobbati 'lo Smarrito' sonnet"
+    status: open
+    priority: P2
+    notes: "Sabalich (1897) cites a sonnet by Abate Francesco Addobbati ('lo smarrito') at 'L. XXVII', p. 487 (year given as 1756; Ljubić 1836 gives Venice 1757). Ljubić 1836 (Dizionario, Accademie in Dalmazia) confirms the title and contents: oration by Dott. Antonio Danielli-Tommasoni; Italian and Latin poems by Lorgna, Garagnin, Stratico, Pasquali Pima, Alba Danielli ('la Fiorita'). No free digitised copy found in Internet Archive, Open Library, Europeana API, SBN OPAC (results JS-loaded, none returned), or web search. Google Books API returned 429 (quota) and HathiTrust search returned 403: both stopped. WorldCat holdings are JS-only, not readable. Needs a holding library: check SBN OPAC for holders; a scan or reading-room view would settle the sonnet text."
+    access:
+      repository: sbn
+      site: Italy (OPAC SBN; holder not yet identified)
+
+  # —— Addobbati 1803 genealogies (search 29 Dec 2026) ——
+  - id: addobbati-dazd-sig80-on-site
+    title: "DAZD HR-DAZD-342 sig. 80 — Addobbati genealogies authenticated before notary Franceschi, 28 June 1803 (2 leaves, box 1)"
     status: open
     priority: P1
-    legacy_ref: sources/wishlist/addobbati-dazd-zkzd.md
-    notes: "Sabalich (1897) cites the 1803 trees authenticated by Giov. Grisogono de Franceschi for the Plarinò ancestry: Canova, Pasini, Marchio, Carboncich, Ventura, with a 1589 will."
+    legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
+    notes: "No digital copy or microfilm (inventory §5.2: 'Preslike ne postoje. Gradivo nije mikrofilmirano'); eKultura has no Addobbati items. Sibling items sig. 71 (Carbochic), 76 (Pasini), 77 (Marchi), 78 (Ventura) are also certified in 1803 and are on site too."
     access:
       repository: dazd
       site: Zadar
+      practical: "Original only, DAZD reading room. Record: HR-DAZD-342, kutija 1, signatura 80."
+
+  - id: dazd-31-series-129-box-332-carte-presentate-1803
+    title: "DAZD HR-DAZD-31 series 129.1 (Giovanni Grisogono de Franceschi), box 332 — instruments 1803–1824, 'Carte presentate' (sveščić XXIV, ff. 18–27)"
+    status: open
+    priority: P1
+    legacy_ref: sources/corpus/dazd-31-grisogono-de-franceschi/reference.md
+    notes: "Best candidate for the 28 June 1803 authentication of the Addobbati trees (Sabalich 1897 names this notary). Also check box 334 (129.1, Copie autentiche di diversi notari, [1631]–1818) for copies of the Canova, Pasini, Marchio, Carboncich and Ventura trees. Not digitised; series 129 is outside the microfilm/digitised list in the 2022 inventory."
+    access:
+      repository: dazd
+      site: Zadar
+      practical: "Original, DAZD reading room. Fonds HR-DAZD-31 Bilježnici Zadra; inventory by Ante Trošeljac (2022)."
+
+  - id: zkzd-ms-205-200-pasini-addobbati-papers
+    title: "Znanstvena knjižnica Zadar — Ms. 205 ('Carte spettanti alla famiglia Addobbati … Pasini, Marchi, Dede Mitrovich, Ventura …') and Ms. 200 ('Carte spettanti alla famiglia Pasini di Zara')"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
+    notes: "Cited by Granić (2014) n. 42 and by Sabalich as 'Bibl. com. Carte Addobbati' (library identity inferred). No online catalogue entry or digital copy found on 29 Dec 2026. Check the library's manuscript catalogue for copies of the 1803 trees."
+    access:
+      repository: zkzd
+      site: Zadar
+      practical: "Manuscripts; on site unless a digital copy turns up."
+
+  - id: arhinet-catalogue-retry-dazd-31-342
+    title: "ARHiNET catalogue records for HR-DAZD-31 (Bilježnici Zadra) and HR-DAZD-342 (Obitelj Addobbati) — retry"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
+    notes: "arhinet.arhiv.hr did not resolve from the research machine on 29 Dec 2026 (DNS failure on each try). Retry and record the item IDs, signatures and any 'digitalizirano' flag; the existing bundle arhinet-hr-dazd-12-opcina-nin uses details.aspx?ItemId=1_15119."
+    access:
+      repository: dazd
+      site: Zadar
+      practical: "Online catalogue (NAIS / ARHiNET). Not reachable at time of search."
