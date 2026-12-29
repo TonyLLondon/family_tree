@@ -54,6 +54,10 @@ The page gives "Anne, m. John Roche, who d. 18 Jan 1760, aged 71". This is the s
 - **Limerick marriage licence bonds, 1680s–1700s**: not located online in this session.
 - **Registry of Deeds Index Project (irishdeedsindex.net)**: not searched directly.
 
+## Prerogative will index
+
+Vicars, *Index to the Prerogative Wills of Ireland, 1536–1810* (1897), p. 436, read from the page image: under Stackpole there are "1716 Stackpole, Philip, British, co. Antrim, gent." and "1721 [Stackpole], Philip, Limerick, merchant"; under Stacpole, "1771 Stacpole, Philip, Cork, merchant". No Limerick Philip appears for 1716, the proving year the Archer page gives. The 1721 entry may be the will in question or a later Philip.
+
 ## What this shows
 
 - Burke's 1836 and 1912 texts, and the Archer compilation, agree that the wife was a Creagh, daughter of John Creagh of Ballyvolane, and the mother of Anne. They differ on her forename only in that Burke says Christian and Archer says Jane.
