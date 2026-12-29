@@ -23,7 +23,7 @@
 - Topic: [topics/mahmoudieh-house.md](../topics/mahmoudieh-house.md)
 - **Hamshahri Online (2022):** [hamshahri-mahmoudieh-stump.md](hamshahri-mahmoudieh-stump.md) · [full record](corpus/hamshahri-mahmoudieh-stump/) · [translation](corpus/hamshahri-mahmoudieh-stump/translation.en.md) — Persian article expanding the ownership chain (Mo'ayyer al-Mamalek → Mohammad Shah → Ala-ud-Dowleh → Alamir → Sahebdivan → Mohammad Hossein Amin al-Zarb → Stump).
 - **Source record (Stump / dentistry context):** [full record](corpus/beytoote-stump-dentist-atabak-ahmadshah/) · [full record](corpus/iranica-dentistry/) · [corpus-bibliography.md](corpus-bibliography.md)
-- **Manual synthesis PDF:** [manual/Mahmoudieh…pdf](../manual/Mahmoudieh_Muhammadieh%20Estate_%20Location%2C%20Ownership%2C%20and%20Transformation.pdf)
+- **Manual synthesis PDF:** Mahmoudieh/Muhammadieh Estate synthesis (file no longer held).
 
 ## People
 

@@ -9,7 +9,7 @@ Research is automated, using routes the source permits.
 
 ## Every source
 
-- Stop at the first refusal (HTTP 429, a block page, or a terms notice). Read the whole message before any further request.
+- Stop at the first refusal (HTTP 429, a block page, or a terms notice); FamilySearch 429s follow the [cool-down](#familysearch). Read the whole message before any further request.
 - An item that can only be viewed on site is not a refusal: see [Items held on site](#items-held-on-site).
 - Do not get round a refusal by changing tool, browser, session, account or request pacing.
 - Space requests across separate runs as well as within one. A pause inside one script run does not cover a loop that restarts the script.
@@ -39,7 +39,8 @@ Later that day the user confirmed that the vault may use FamilySearch, provided 
 - One request at a time, with at least **15 seconds** between requests, counted across separate runs and tools.
 - Look up named people with a place or date. No wildcards, no name loops, no paging through large result sets, no whole films.
 - Try an open source that holds the same record first (for Vaud parish registers, DAVEL).
-- On any 429, block page, terms notice or unexplained 403, stop all FamilySearch access, tell the user, and wait for their answer.
+- On HTTP 429, pause FamilySearch for at least **10 minutes**, then carry on at the pace above, one request at a time. Say so in the next report. If the first request after the pause is refused too, stop FamilySearch use and tell the user.
+- On a block page, terms notice or unexplained 403, stop all FamilySearch access, tell the user, and wait for their answer.
 - A Centre-only or affiliate-only image goes to the acquisition list and work carries on ([Items held on site](#items-held-on-site)).
 
 The harvest steps in [familysearch-session-harvest.md](familysearch-session-harvest.md) apply within these limits.

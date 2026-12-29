@@ -23,7 +23,7 @@ Civil register of deaths, Cork No. 1 district, entry No. 132, read from the page
 
 ## Identification
 
-- **Accepted:** this is [Cornelius O'Shea](../../../people/cornelius-oshea.md), teacher. The entry places him at Inchigeela, the parish of the [1856 baptism](../1856-baptism-cornelius-shea-iveleary/reference.md), and the [1892 marriage](../enright-catherine-1871-search-2026/reference.md) gives his father the same forename, Michael.
+- **Accepted as certain** (researcher's decision, 29 December 2026): this is [Cornelius O'Shea](../../../people/cornelius-oshea.md), teacher. The entry places him at Inchigeela, the parish of the [1856 baptism](../1856-baptism-cornelius-shea-iveleary/reference.md), and the [1892 marriage](../enright-catherine-1871-search-2026/reference.md) gives his father the same forename, Michael.
 - The age (66) points to a birth about 1863 and the 1911 census age (52) to about 1859. The informant was a fellow inmate.
 
 ## Open gaps

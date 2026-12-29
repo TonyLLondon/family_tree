@@ -151,7 +151,7 @@ scripts/fs_session_env.sh --login --check      # logout + .env login + export + 
 | **`fs_search.py records` → 0 hits** (when CLI works) | Coverage | Same as UI **(0)** with same params | Local film index, civil wishlist — don’t retry `fetch` |
 | **Many `fetch` 403 after earlier OK** | Abuse / expiry | CDN cut mid-batch | New `fs_session_env`; smaller batches with pauses; use November **probe JPEGs** offline |
 | **`unknown_lease` / `released_by_owner` on stderr** | Fleet lease | A **stale `/tmp/fs-lease.txt`** or a second script **`fleet_release`**’d while something else still sent `X-Lease-Token` | Ignore for **`records`/`browse`** if `check` and results succeed; one `eval "$(scripts/fs_session_env.sh)"` per shell; use **`--keep-lease`** only for chained `token-fleet` / relay work |
-| **`records` → HTTP 429** | Rate / terms | Refusal | Stop all FamilySearch access, tell the user and wait ([automated-source-access](automated-source-access.md#familysearch)) |
+| **`records` → HTTP 429** | Rate / terms | Refusal | Pause 10 minutes, then carry on paced ([automated-source-access](automated-source-access.md#familysearch)) |
 
 ### Chile / DGS harvest discipline
 

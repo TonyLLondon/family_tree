@@ -25,6 +25,10 @@ Jeane Elizabeth Cusin, also written *Cuzin*, was born about 1685. She married [J
 - Husband: [Jean Pierre Montagnon](jean-pierre-montagnon.md)
 - Son: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
 
+## Open questions
+
+- Her son's estimated birth (about 1736) would make her about 51 at his birth. Both years are worked back from ages given at burial; his baptism would settle it.
+
 ## Evidence
 
 | Record | Event | Source |

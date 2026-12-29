@@ -7,8 +7,7 @@ fetches:
   at: '2026-03-25T15:07:24Z'
   sha256: d83261b3ed67db5f91d1598b7eb3ca2976daf7cbd9e9067f295bf3e1361a4d60
   bytes: 979656
-  media_reference: manual/dentreg135625-0042.pdf
 files:
   pdf_markdown: extracted.pdf.md
   transcription: transcription.en.md
-  media_reference: manual/dentreg135625-0042.pdf
+notes: The PDF fetched on 25 March 2026 (sha256 above) is no longer held; the transcription and extracted text remain.

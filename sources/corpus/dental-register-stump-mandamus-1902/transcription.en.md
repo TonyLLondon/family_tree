@@ -4,7 +4,7 @@ original_publication: "Chicago Tribune, 10 August 1902"
 reprinted_in: "The Dental Register, Vol. 56, No. 11, 15 November 1902, pp. 582–583"
 pmc_id: PMC6975503
 pmid: 33701664
-transcribed_from: manual/dentreg135625-0042.pdf
+transcribed_from: dentreg135625-0042.pdf (no longer held)
 ---
 
 # Judge Scores Dental School. Refuses Mandamus for License to a German-American College Graduate.

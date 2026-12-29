@@ -149,9 +149,7 @@ The **Great Tehran Encyclopedia** (*Daneshnameh-ye Tehran-e Bozorg*) has an entr
 | "Princess Obolensky" — ProQuest article | [ProQuest article](../sources/corpus/princess-obolensky-abbcc58ed8/) | Contemporaneous press; image-only PDF |
 | Georges Obolensky, *Forever Russian* (AuthorHouse, 2013) | Memoir (not in repo; e-book $3.99) | Primary source for guesthouse, Vera's life |
 | Portrait — Vera & Georges, c. 1920s | [media/collections/stump-etienne/vera-obolensky-and-georges.png](../media/collections/stump-etienne/vera-obolensky-and-georges.png) | Photo |
-| Vera Obolensky synthesis PDF | [manual/Vera Obolensky…pdf](../manual/Vera%20Obolensky%20%E2%80%93%20Russian%20%C3%89migr%C3%A9%20in%20Tehran.pdf) | Research document |
 | Wishlist — acquirables | [sources/wishlist/mahmoudieh-mustawfi-house.md](../sources/wishlist/mahmoudieh-mustawfi-house.md) | Books and archives to pursue |
-| Manual synthesis PDF | [manual/Mahmoudieh…pdf](../manual/Mahmoudieh_Muhammadieh%20Estate_%20Location%2C%20Ownership%2C%20and%20Transformation.pdf) | Consolidated research document |
 
 ## Catalog
 

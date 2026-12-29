@@ -6023,8 +6023,9 @@
       "displayName": "Thomas Braithwait",
       "birthUnionId": "F100",
       "spouseUnionIds": [],
-      "birthDate": "1618",
-      "sex": "M"
+      "birthDate": null,
+      "sex": "M",
+      "deathDate": "1618"
     },
     "I56": {
       "id": "I56",

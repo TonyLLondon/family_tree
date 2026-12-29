@@ -73,7 +73,6 @@ After **Prince Yuri** died (**c. 1925**, malaria), **[Étienne Stump](etienne-st
 - [Vera Obolensky with Yuri (Georges) 1928](../media/albums/henderson/Vera%20Obolensky%20with%20Yuri%20(Georges)%201928.odt) — captioned photo from *Forever Russian* ([source card](../sources/vera-obolensky-yuri-1928-photo.md)).
 - [*Forever Russian* — Stump extract (Henderson)](../sources/forever-russian-stump-extract.md) — typed extract from Georges Obolensky's memoir, chapters 1 and 9 ([full record](../sources/corpus/forever-russian-stump-extract/)).
 - **Ancestry genealogical record** (Georges Obolensky): <https://www.ancestry.com/genealogy/records/georges-obolensky-24-1tby3yk> — lists parents as "Prince Yuri Obolensky and Vera Nemtchinova."
-- **Research synthesis PDF:** [manual/Vera Obolensky – Russian Émigré in Tehran.pdf](../manual/Vera%20Obolensky%20%E2%80%93%20Russian%20%C3%89migr%C3%A9%20in%20Tehran.pdf).
 
 ## Context: Russian émigrés in Iran
 

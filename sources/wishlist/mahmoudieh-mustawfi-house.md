@@ -83,7 +83,7 @@ Memoir by Vera Obolensky's son. Primary source for the **Mahmoudieh guesthouse**
 | NYT death notice — Vera Obolensky (14 Nov 1974) | [corpus/vera-obolensky-death-notice-nytimes-2644e85dac/](../corpus/vera-obolensky-death-notice-nytimes-2644e85dac/) |
 | "Princess Obolensky" — ProQuest article | [corpus/princess-obolensky-abbcc58ed8/](../corpus/princess-obolensky-abbcc58ed8/) |
 | Portrait — Vera & Georges | [media/collections/stump-etienne/vera-obolensky-and-georges.png](../../media/collections/stump-etienne/vera-obolensky-and-georges.png) |
-| Vera Obolensky synthesis PDF | [manual/Vera Obolensky…pdf](../../manual/Vera%20Obolensky%20%E2%80%93%20Russian%20%C3%89migr%C3%A9%20in%20Tehran.pdf) |
+| Vera Obolensky synthesis PDF | File no longer held |
 
 ---
 
