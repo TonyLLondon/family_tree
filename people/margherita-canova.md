@@ -21,4 +21,4 @@ Her dates of birth and death are not yet known.
 
 - [Marriage register, Zara, 19 October 1732](../sources/corpus/1732-marriage-plarino-canova-zara/reference.md)
 - [Baptism of Maddalena, Zara, 1736](../sources/corpus/1736-birth-maddalena-plarino-zara/reference.md), naming her as the mother
-- [Addobbati family papers in the Zadar archive](../sources/corpus/dazd-addobbati-family-fonds/reference.md), inventory of the contract and of Alberto's daughters
+- [Addobbati family papers in the Zadar archive](../sources/corpus/dazd-addobbati-family-fonds/transcription-translation.en.md), inventory of the contract and of Alberto's daughters
