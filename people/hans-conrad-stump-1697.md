@@ -21,61 +21,31 @@ children:
 
 # Hans Conrad Stump (b. 1697)
 
-**Hans Conrad Stump** (baptized 30 May 1697) was the son of [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md) in **Sulgen**, **Thurgau**, **Switzerland**. He had multiple wives and became the father of [Hans Konrad Stump](hs-konrad-stump.md) (baptized 1730), representing Generation 11 in the Swiss STUMP lineage.
+Hans Conrad Stump was christened on 30 May 1697 at Sulgen in Thurgau, Switzerland, the son of [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md). He married more than once, and he is thought to have died at Sulgen about 1735, an estimate based on the fact that his wives appear as widows in later records. His father, Caspar Stump, was baptised in 1662 and died in 1729. His mother, Dorothea Brueschwiler, came from the Sulgen area.
 
-## Life
+His first marriage, to Anna Barbel Kaegi, is dated to about 1725. On 12 May 1729 a son named Hans Conrad was baptised to Barbel Kreys, with whom he is also recorded as married. On 3 July 1729 another son of the same name was baptised to Anna Barbel Kaegi.
 
-**30 May 1697** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md).
-
-**c. 1725** — First marriage to Anna Barbel Kaegi.
-
-**3 Jul 1729** — Birth of son Hans Conrad Stump with Anna Barbel Kaegi.
-
-**12 May 1729** — Birth of son Hans Conrad Stump with Barbel Kreys (different mother, same year).
-
-**c. 1730** — Marriage to Elssbeth Straub.
-
-**30 Oct 1730** — Birth of son [Hans Konrad Stump](hs-konrad-stump.md) with Elssbeth Straub.
-
-**c. 1735** — Died **Sulgen** (estimated, as wives appear as widows in later records).
-
-## Family
-
-**Parents:**
-- Father: [Caspar Stump](caspar-stump-1662.md) (baptized 1662, d. 1729)
-- Mother: [Dorothea Brueschwiler](dorothea-brueschwiler.md) - from Sulgen area
-
-**Multiple Marriages:**
-- **Anna Barbel Kaegi** - mother of Hans Conrad (Jul 1729)
-- **Barbel Kreys** - mother of Hans Conrad (May 1729)  
-- **Elssbeth Straub** - mother of [Hans Konrad Stump](hs-konrad-stump.md) (1730)
-
-**Children:**
-- Hans Conrad Stump (baptized 3 Jul 1729, mother Anna Barbel Kaegi)
-- Hans Conrad Stump (baptized 12 May 1729, mother Barbel Kreys)
-- [Hans Konrad Stump](hs-konrad-stump.md) (baptized 30 Oct 1730, mother Elssbeth Straub) - continued STUMP line
+About 1730 he married Elssbeth Straub. On 30 October 1730 their son [Hans Konrad Stump](hs-konrad-stump.md) was baptised at Sulgen. Hans Konrad's line carried the Stump family forward.
 
 ## Evidence
 
-**Primary Sources:**
-- **Baptism record:** Hans Conrad Stump, 30 May 1697, Sulgen, parents Caspar Stump & Dorothea Brueschwiler · [reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md) · FamilySearch FV8L-2WY
-- **Children's baptisms:** Multiple Hans Conrad children (1729-1730) with different mothers, all in Sulgen
+- Baptism at Sulgen, 30 May 1697: [reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md)
+- Baptisms of his children at Sulgen, 1729 and 1730, with different mothers: Hans Conrad (baptised 3 July 1729, mother Anna Barbel Kaegi); Hans Conrad (baptised 12 May 1729, mother Barbel Kreys); Hans Konrad (baptised 30 October 1730, mother Elssbeth Straub)
+- Baptism record: [reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md), naming Caspar Stump and Dorothea Brueschwiler as parents.
 
-## Research Notes (2026-04-11)
+## Research notes
 
-**Multiple Wives Pattern:**
-Hans Conrad's marriages to three different women (Anna Barbel Kaegi, Barbel Kreys, Elssbeth Straub) reflect common 17th-18th century Swiss patterns due to high mortality rates. The timing suggests sequential marriages rather than simultaneous relationships.
+The three marriages, to Anna Barbel Kaegi, Barbel Kreys and Elssbeth Straub, reflect common 17th and 18th century Swiss patterns, when mortality was high. The timing suggests sequential marriages rather than simultaneous relationships.
 
-**Son Naming Convention:**
-The consistent naming of multiple sons "Hans Conrad" follows Swiss tradition of naming children after the father, particularly when earlier children died young. Only the 1730 son (with Elssbeth Straub) survived to continue the lineage.
+The repeated name "Hans Conrad" for several sons follows the Swiss custom of naming children after the father, particularly when earlier children had died young. Only the 1730 son, with Elssbeth Straub, is recorded as surviving to continue the lineage.
 
-**Generation 11 Significance:**
-Hans Conrad represents the late 17th century generation of the STUMP family, bridging between the mid-1600s (father Caspar) and early 1700s (son Hans Konrad) periods.
+As generation 11, Hans Conrad belongs to the late 17th century generation of the Stump family, bridging the mid-1600s (his father Caspar) and the early 1700s (his son Hans Konrad).
 
-## Open Questions
+## Open questions
 
-- Death record and exact date for Hans Conrad Stump (c. 1735)
-- Marriage records for unions with Anna Barbel Kaegi, Barbel Kreys, and Elssbeth Straub  
-- Survival status of other Hans Conrad sons (1729 births)
-- Additional children beyond those documented
-- Social and economic status of Hans Conrad in Sulgen community
+- When and where did Hans Conrad die? The date of about 1735 is an estimate.
+- Which of the two sons named Hans Conrad, baptised in 1729, survived to adulthood?
+- Survival status of the other Hans Conrad sons born in 1729.
+- Where are the marriage records for his unions with Anna Barbel Kaegi, Barbel Kreys and Elssbeth Straub?
+- Additional children beyond those documented.
+- Social and economic status of Hans Conrad in the Sulgen community.

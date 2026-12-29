@@ -21,58 +21,32 @@ status: hypothesis
 
 # Johannes Jung (1667-1726)
 
-**Johannes Jung** (baptized 11 August 1667) was the son of [Hanss Jung](hanss-jung.md) and [Anna Marstetter](anna-marstetter.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Barbara Muntz](barbara-muntz.md) and became the father of [Hans Ulrich Jung](hanss-ulrich-jung.md), establishing the Jung lineage that would later connect to the STUMP family through his granddaughter [Anna Margaretha Jung](anna-margaretha-jung.md).
+**Place in the family:** Johannes was a brother of [Hans Jacob Jung](hanss-jacob-jung-i770.md), christened in 1660, from whom the Stump line descends. His own descendants, including the Anna Margaretha Jung [christened in 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), are not ancestors.
 
-## Life
+Johannes Jung was christened in Sulgen, Thurgau, on 11 August 1667. The register calls him "Johanness Jung". He was the son of [Hanss Jung](hanss-jung.md), probably born in 1631 and from an established Sulgen family (generation 11 in the working tree), and of [Anna Marstetter](anna-marstetter.md), born before about 1642 and from a local Thurgau family. He is thought to have married [Barbara Muntz](barbara-muntz.md), born about 1675, around 1695, and their son [Hans Ulrich Jung](hanss-ulrich-jung.md) was born around 1700. Johannes died in Sulgen on 4 April 1726, aged 58, and was buried there.
 
-**11 Aug 1667** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of [Hanss Jung](hanss-jung.md) and [Anna Marstetter](anna-marstetter.md).
-
-**c. 1695** — Marriage to [Barbara Muntz](barbara-muntz.md).
-
-**c. 1700** — Birth of son [Hans Ulrich Jung](hanss-ulrich-jung.md).
-
-**4 Apr 1726** — Died **Sulgen**, **Thurgau**, age 58 years. Buried at Sulgen.
-
-## Family
-
-**Parents:**
-- Father: [Hanss Jung](hanss-jung.md) (b. c. 1640) - established Sulgen family, Generation 11
-- Mother: [Anna Marstetter](anna-marstetter.md) (b. c. 1645) - local Thurgau family
-
-**Marriage:**
-- Wife: [Barbara Muntz](barbara-muntz.md) (b. c. 1675) - married c. 1695
-
-**Children:**
-- [Hans Ulrich Jung](hanss-ulrich-jung.md) (b. c. 1700) - continued Jung lineage
-
-**Extended Family Through Son:**
-- Daughter-in-law: [Margreth Mockh](margreth-mockh.md) (1706-?)
-- Granddaughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (1731-1807) - married into STUMP family
-- Great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
+Through his son, Johannes is the grandfather of [Anna Margaretha Jung, born 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), who married Hans Ulrich Altwigg. Hans Ulrich Jung's wife was [Margreth Mockh](margreth-mockh.md), born in 1706, so Johannes was her father-in-law.
 
 ## Evidence
 
-**Primary Sources:**
-- **Baptism record:** Johanness Jung, 11 Aug 1667, Sulgen, parents Hanss Jung & Anna Marstetter · [reference](../sources/corpus/johannes-jung-baptism-1667/reference.md) · FamilySearch FV8G-LJF
-- **Death record:** Johannes Jung, 4 Apr 1726, Sulgen, age 58 · FamilySearch FVK8-5XF/68VT-17PC
-- **Marriage evidence:** Through children's baptisms showing Johannes Jung & Barbara Muntz as parents
+- Christening of Johanness Jung at Sulgen, 11 August 1667, naming Hanss Jung and Anna Marstetter as parents ([reference](../sources/corpus/johannes-jung-baptism-1667/reference.md)).
+- Death of Johannes Jung at Sulgen, 4 April 1726, aged 58.
+- Marriage: the christenings of children name Johannes Jung and Barbara Muntz as parents.
+- The death record of 4 April 1726 has no corpus reference yet.
 
-## Research Notes (2026-04-11)
+## Research notes
 
-**Jung Family Continuity:**
-Johannes Jung represents the third documented generation of the Jung family in Sulgen, spanning from his father Hanss (c. 1640s) through his granddaughter Anna Margaretha (1731). This 90-year documented presence demonstrates remarkable family stability in one Swiss parish.
+Johannes is the third documented generation of the Jung family in Sulgen. The family is documented there from his father Hanss, probably born in 1631, through his granddaughter Anna Margaretha, born 1731, a span of about ninety years. That long presence in one parish suggests stability.
 
-**Swiss Community Integration:**
-The Jung family's consistent residence in Sulgen, combined with marriages to local families (Marstetter, Muntz, Mockh), illustrates the tight-knit nature of Swiss rural communities where families intermarried within the parish across multiple generations.
+The Jung family lived in Sulgen and married into other local families: the Marstetter, Muntz and Mockh households. The pattern fits the close-knit intermarriage of Swiss rural parishes over several generations.
 
-**Genealogical Bridge:**
-Johannes Jung serves as a crucial genealogical bridge, connecting the mid-17th century Jung ancestry to the 18th-century STUMP lineage through his granddaughter's marriage to Hans Konrad Stump.
 
-## Open Questions
+
+## Open questions
 
 - Additional children beyond Hans Ulrich Jung
-- Marriage record to Barbara Muntz with date and witnesses
-- Occupation and social status in Sulgen community
-- Siblings from parents Hanss Jung × Anna Marstetter
-- Property or land records in Sulgen parish
-- Extended Jung family connections in Thurgau region
+- The marriage record to Barbara Muntz, with date and witnesses
+- His occupation and social standing in Sulgen
+- His siblings, the children of Hanss Jung and Anna Marstetter
+- Property or land records in the Sulgen parish
+- Wider Jung family connections in the Thurgau region

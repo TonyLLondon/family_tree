@@ -23,8 +23,8 @@ A Samuel Martin (b. ~1805, Woolwich, widower) appears in the **1851 Census** as 
 
 ## Evidence
 
-- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley, Kent. Father: Samuel Martin, Sweep. Mother: Marianne. Residence: Bexley Heath. [FMP: R_870887198](https://www.findmypast.co.uk/transcript?id=R_870887198). [Source bundle](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md).
-- **1851 Census (candidate)** — Dog Yard, Woolwich (HO 107/1589): Samuel Martin, lodger, 46, widower, born Woolwich. [FMP: GBC/1851/0005221991](https://www.findmypast.co.uk/transcript?id=GBC/1851/0005221991).
+- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley, Kent. Father: Samuel Martin, Sweep. Mother: Marianne. Residence: Bexley Heath. Record R_870887198. [Source bundle](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md).
+- **1851 Census (candidate)** — Dog Yard, Woolwich (HO 107/1589): Samuel Martin, lodger, 46, widower, born Woolwich. Findmypast reference GBC/1851/0005221991; no copy held yet.
 
 ## Open questions
 

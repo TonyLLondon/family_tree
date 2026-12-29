@@ -15,32 +15,26 @@ spouses:
 
 # Marguerite Emilie Stump
 
-Third child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md). Marguerite married into a Baltic noble family and relocated from Tallinn to **Latvia**, where she and her husband [Cuno von Frey](cuno-von-frey.md) were last documented in **1910**.
+Marguerite Emilie Stump was born in Tallinn on 29 November 1872, the third child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md). She was baptised at home on 31 December 1872 and registered in the Tallinn Dome congregation. She was confirmed there on 21 October 1890 and took Holy Communion on 11 April 1902.
 
-## Life
+On 11 August 1902 she married [Cuno Alfred von Frey](cuno-von-frey.md) in the Tallinn Dome congregation. Later that year she left the congregation and joined a Lutheran congregation in Valmiera, Latvia, where her husband lived. She married into a Baltic noble family, and the couple moved from Tallinn to Latvia.
 
-- **Born 29 November 1872** at 12:15 AM (recorded as "12:15 in the morning") in Tallinn ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)).
-- **Baptised 31 December 1872** at home, registered in **Tallinn Dome** congregation. Godparents: Miss **Amalie Weisse**, Mrs **Caroline Pfeiffer** née **Eylandt**, Mrs **Weisse** (wife of a doctor), Mr **Edmund Erbe**, senior teacher **Roselfeldt**, Miss **Valerie Rosenbaum**.
-- **Confirmed 21 October 1890** in Tallinn.
-- **Holy Communion 11 April 1902** in Tallinn Dome congregation.
-- **Married 11 August 1902** in Tallinn Dome congregation to **Cuno Alfred von Frey** ([EBC](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md); matches **F207** marriage date in the working tree).
-- **1902** — left the Tallinn Dome congregation and joined a **Lutheran congregation in Valmiera, Latvia** (husband's place of residence).
-- **18 April 1903** — the *Journal d'Yverdon* death notice for her father names **M. et Mme Trey-Stump, à Wolmar**. Wolmar is the German name of Valmiera; the printed surname is **Trey**, not Frey ([notice](../sources/corpus/1903-journal-yverdon-marc-stump-death-notice/translation-marc-stump-death-notice.en.md)).
-- **1910** — the Louise Stump obituary lists mourners including *"Kuno Frey and wife in Libaži"* (Limbazi, Latvia), confirming Marguerite was **alive** in 1910. The working tree's death date of "1910" is almost certainly a **last-known-alive date misrecorded as death**; no cause or place of death appears in any source.
+In April 1903 the *Journal d'Yverdon* notice of her father's death named "M. et Mme Trey-Stump, à Wolmar". Wolmar is the German name of Valmiera. The printed form of the surname is Trey.
+
+She was alive in 1910. The obituary of Louise Stump that year lists mourners including "Kuno Frey and wife in Libaži" (Limbazi, Latvia). The family tree gives 1910 as her death year, but that is almost certainly the last year she is known to have been alive. No cause or place of death appears in any source.
 
 ## Family
 
-- Parents: [Marc Francois Stump](marc-francois-stump.md); [Olga Caroline Erbe](olga-caroline-erbe.md) (**F70**).
-- Husband: [Cuno von Frey](cuno-von-frey.md) (**F207**).
-- Siblings: [Jean Jacque Stump](jean-jacque-stump.md), [Arthur Roger Stump](arthur-roger-stump.md), [Antoinette Stump](antoinette-stump.md), [Étienne Stump](etienne-stump.md).
-- Children: none recorded.
+Her parents were [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md). Her husband was [Cuno von Frey](cuno-von-frey.md). Her siblings were [Jean Jacque Stump](jean-jacque-stump.md), [Arthur Roger Stump](arthur-roger-stump.md), [Antoinette Stump](antoinette-stump.md) and [Étienne Stump](etienne-stump.md). No children are recorded.
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — birth, baptism, godparents, confirmation, communion, marriage, move to Valmiera, 1910 Louise Stump obituary.
-- **Tree id:** **I400** — unions **F70**, **F207**.
+- [Estonian Biographical Center report, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): birth, baptism, confirmation, communion, marriage, move to Valmiera, 1910 obituary.
+- [Journal d'Yverdon, April 1903](../sources/corpus/1903-journal-yverdon-marc-stump-death-notice/translation-marc-stump-death-notice.en.md): notice of her father's death.
+- Tree id I400.
+
 ## Open questions
 
-- **Actual date and place of death.** The working tree's "1910 Latvia" is not confirmed by EBC; she was alive in 1910.
-- **Children** — the EBC report does not mention any.
-- **Von Frey family background** — not yet researched.
+- **Actual date and place of death.** The 1910 Latvia date is not confirmed by the Estonian report, and she was alive in 1910.
+- **Children.** The Estonian report does not mention any.
+- **Von Frey family background.** Not yet researched.

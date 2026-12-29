@@ -13,23 +13,16 @@ children:
 
 # Pietro Paolo Coltelli
 
-Pietro Paolo Coltelli was the husband of [Perina Sandri](perina-sandri.md) and father of [(Domenica) Vincenza Coltelli](domenica-vincenza-coltelli.md); they married on 21 June 1777 at Zara. **@S12@** and FamilySearch **GWF6-G47** appear in the working tree. The 1811 marriage register of his daughter Vincenza identifies him as **"Paolo Coltelli, Pub.co Notajo"** (Public Notary); the working tree uses the fuller forename **Pietro Paolo**.
+Pietro Paolo Coltelli was a public notary in Zara, Dalmatia. He married [Perina Sandri](perina-sandri.md) at Zara on 21 June 1777, and among their children was [(Domenica) Vincenza Coltelli](domenica-vincenza-coltelli.md). The 1811 marriage register of Vincenza calls him "Paolo Coltelli, Pub.co Notajo". The fuller forename Pietro Paolo is used here.
 
-## Life
+His birth year is not yet known. The birth record gives Zara as his birthplace.
 
-- Birth year not in the working-tree excerpt; birth place **Zara** on the birth line.
-- Occupation: **Pubblico Notajo** (Public Notary) per the 1811 marriage register.
+His father was [Antonio Coltelli](antonio-coltelli.md). His mother's name is not recorded here.
 
-## Family
+## Open questions
 
-- Father: [Antonio Coltelli](antonio-coltelli.md) (the working tree’s birth-family record names father and son only—no mother in this tree excerpt).
-- Wife: [Perina Sandri](perina-sandri.md).
-- Children include [(Domenica) Vincenza Coltelli](domenica-vincenza-coltelli.md).
+Who was his mother, and when was he born? Both should be in his Zara baptism record, which is still to be read.
 
 ## Evidence
 
-- [Marriage register: Addobbati and Coltelli, Zadar, 1811](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md)
-- **Tree id:** **I122** — unions **F61**, **F65**.
-## Open questions
-
-- **Mother (birth)** — missing mother in the working tree’s birth-family record; add from Zara baptism of **Pietro Paolo Coltelli**.
+- Marriage register, Addobbati and Coltelli, Zadar, 1811 ([reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md)).

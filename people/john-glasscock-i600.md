@@ -15,25 +15,17 @@ children:
 
 # John Glasscock (1773–?)
 
-**John Glasscock** was baptised **14 February 1773** at **St Mary, Whitechapel**, London. His parents were **[Abraham Glasscock](abraham-glasscock-i602.md)** and **Mary** (née Thompson), who lived at **Colchester Street**, Whitechapel. He was the second known child of Abraham and Mary, after Ann Thompson Glascock (b. ~1768), and had a younger brother Abraham Jr. (bapt. 1777, Bethnal Green).
+John Glasscock was baptised on 14 February 1773 at St Mary, Whitechapel, in London. His parents were [Abraham Glasscock](abraham-glasscock-i602.md), baptised in 1735 at Bishop's Stortford, and Mary, born Mary Thompson, who lived at Colchester Street, Whitechapel. Abraham and Mary had married on 17 January 1768 at St Botolph Aldgate. An index of the same baptism gives the mother's name as Ann. John was the second known child of the couple. His elder sister was Ann Thompson Glascock, born about 1768. His younger brother, Abraham, was baptised at Bethnal Green in 1777, and there were sisters Hannah and Mary Perry, both born about 1779.
 
-John married twice. His first wife, **Sarah**, was the mother of his son [James](james-glasscock-i598.md) (bapt. 1795, Stepney). After Sarah's death he married **Rebecca Haley** on **28 June 1824** at Stepney.
-
-## Family
-
-- Father: **[Abraham Glasscock](abraham-glasscock-i602.md)** (bapt. 1735, Bishop's Stortford; m. Mary Thompson 1768).
-- Mother: **Mary Thompson** (m. 17 Jan 1768, St Botolph Aldgate).
-- First wife: **Sarah** (died before 1824).
-- Second wife: **Rebecca Haley** (m. 28 Jun 1824, Stepney).
-- Son (by Sarah): **[James Glasscock](james-glasscock-i598.md)** (bapt. 4 Jan 1795, Stepney; painter).
-- Siblings: Ann Thompson Glascock (b. ~1768), Abraham Jr. (bapt. 1777), Hannah (b. ~1779), Mary Perry (b. ~1779).
-
-## Evidence
-
-- **Baptism — St Mary, Whitechapel, 14 Feb 1773** — John Glasscock. Father: Abram (Abraham). Mother: Mary. Address: Colchester Street. (FMP: GBPRS/B/902368722/1.)
-- **Baptism index, 14 Feb 1773, Middlesex parish registers** — John Glasscock, father Abram, mother **Ann**. The index does not name the parish. The date matches the Whitechapel entry above. ([index bundle](../sources/corpus/fs-6dh3-1vpg-john-glasscock-baptism-1773/reference.md))
-- **Marriage — Stepney, 28 Jun 1824** — John Glasscock married Rebecca Haley (second wife).
+John married twice. His first wife, Sarah, was the mother of his son [James](james-glasscock-i598.md), who was baptised at Stepney on 4 January 1795 and became a painter. After Sarah's death John married Rebecca Haley at Stepney on 28 June 1824.
 
 ## Open questions
 
-- **Mother's name** — the Whitechapel transcription gives Mary, and the index gives Ann. Both are kept until the register image is read ([index bundle](../sources/corpus/fs-6dh3-1vpg-john-glasscock-baptism-1773/reference.md)).
+- Was John's mother called Mary or Ann? The register image has not yet been read.
+
+## Evidence
+
+- Baptism, St Mary, Whitechapel, 14 February 1773: John Glasscock, son of Abram (Abraham) and Mary, of Colchester Street.
+- [Index of the 1773 baptism](../sources/corpus/fs-6dh3-1vpg-john-glasscock-baptism-1773/reference.md), which names the mother as Ann and does not name the parish.
+- Marriage, Stepney, 28 June 1824: John Glasscock and Rebecca Haley, his second wife.
+- Parents' marriage, St Botolph Aldgate, 17 January 1768: Abraham Glascock and Mary Thompson.

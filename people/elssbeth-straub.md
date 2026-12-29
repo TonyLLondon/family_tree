@@ -16,53 +16,23 @@ children:
 
 # Elssbeth Straub (early 1700s)
 
-**Elssbeth Straub** was a Swiss woman from **Sulgen**, **Thurgau** who married [Hans Conrad Stump](hans-conrad-stump-1697.md). She is named as the mother of [Hans Konrad Stump](hs-konrad-stump.md) in his 1730 baptism.
+Elssbeth Straub, also spelled Elisabeth, was a woman of Sulgen in Thurgau, Switzerland. She was born about 1705. That year is an estimate, worked out from the dates of her marriage and her children.
 
-## Life
+She married [Hans Conrad Stump](hans-conrad-stump-1697.md), who was baptised in 1697. The date of the marriage is only roughly known, somewhere between about 1725 and about 1730. The Straub surname was established in the Thurgau region in the early eighteenth century, and the marriage joined two local families in Sulgen.
 
-**c. 1705** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from marriage and children's dates).
+On 30 October 1730 she is named as the mother when her son [Hans Konrad Stump](hs-konrad-stump.md) was baptised at Sulgen. Hans Konrad later married [Anna Margaretha Jung](anna-margaretha-jung.md). Through him, Elssbeth is the grandmother of [Hans Ulrich Stump](hans-ulrich-stump.md) (1767–1807) and the great-grandmother of [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800–?). Her descendants carry Straub ancestry on the maternal side, as well as the Stump surname.
 
-**c. 1725** — Marriage to [Hans Conrad Stump](hans-conrad-stump-1697.md).
-
-**30 Oct 1730** — Birth of son [Hans Konrad Stump](hs-konrad-stump.md) in Sulgen.
-
-## Family
-
-**Marriage:**
-- Husband: [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 1697)
-
-**Children:**
-- [Hans Konrad Stump](hs-konrad-stump.md) (baptized 30 Oct 1730, Sulgen) - continued the STUMP lineage
-
-**Extended Family:**
-- Son-in-law: [Anna Margaretha Jung](anna-margaretha-jung.md) (Hans Konrad's wife)
-- Grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
-- Great-grandson: [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800-?)
+Only one child, Hans Konrad, is documented with her as mother. Her husband had children with other women, so this may mean a later marriage in the sequence, an early death of Elssbeth, or incomplete survival of the records.
 
 ## Evidence
 
-**Primary Sources:**
-- **Son's baptism record:** Hans Konrad Stump, 30 Oct 1730, Sulgen, parents Hanss Conrad Stump & Elssbeth Straub · [reference](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md) · FamilySearch FV8F-YZK
+- Baptism of Hans Konrad Stump, Sulgen, 30 October 1730, with parents Hanss Conrad Stump and Elssbeth Straub: [reference](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md)
 
-## Research Notes (2026-04-11)
+## Open questions
 
-**Swiss Straub Family:**
-The Straub surname was established in Thurgau region during the early 18th century. Elssbeth's marriage to Hans Conrad Stump represents a union between two local Swiss families in Sulgen.
-
-**Maternal Contribution:**
-Through Elssbeth Straub, the STUMP descendants carry Swiss Straub ancestry from the early 1700s. Her son Hans Konrad continued the paternal STUMP surname while inheriting maternal Straub lineage.
-
-**Single Child Evidence:**
-Current records show only one child (Hans Konrad) documented with Elssbeth as mother, though her husband Hans Conrad Sr. had children with other women. This may indicate:
-- Later marriage in the sequence
-- Possible early death of Elssbeth
-- Incomplete record survival
-
-## Open Questions
-
-- Birth record and parents of Elssbeth Straub
-- Marriage record to Hans Conrad Stump Sr.  
-- Death date and burial location
-- Straub family background in Sulgen/Thurgau area
-- Siblings and extended Straub family connections
-- Additional children beyond Hans Konrad (if any)
+- Who were her parents, and where was she baptised?
+- When and where did she marry Hans Conrad Stump?
+- When and where did she die?
+- What was the Straub family background in the Sulgen and Thurgau area?
+- Who were her siblings, and what were the wider Straub family connections?
+- Were there any children beyond Hans Konrad?

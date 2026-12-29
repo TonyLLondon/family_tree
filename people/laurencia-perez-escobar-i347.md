@@ -23,32 +23,28 @@ siblings:
 
 # Laurencia del Carmen Pérez Escobar
 
-**Laurencia** was born **16 July 1912** at **Parral**, **Linares**, **Maule**. She married [Miguel Luis Cerpa González](miguel-cerpa-gonzalez-i346.md) and was mother of [Helia del Carmen Cerpa Pérez](helia-cerpa-perez.md) and [Miguel Antonio Cerpa Pérez](miguel-cerpa-perez-i352.md). She died **9 December 2002** at **Coquimbo**.
+Laurencia was born at Parral, in Linares, Maule, Chile, and died at Coquimbo on 9 December 2002. She was the mother of [Helia del Carmen Cerpa Pérez](helia-cerpa-perez.md) and [Miguel Antonio Cerpa Pérez](miguel-cerpa-perez-i352.md).
 
-The working tree once had **27 March 1910**; [FamilySearch collaborative tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md) (GJ1B-GS3) gives **16 July 1912**. The Parral inverted birth index (**1912**, **Libro 1**, inscripción **532**, index page **220**) confirms registration in that year; the index line does not show the day.
+The birth date of 16 July 1912 comes from FamilySearch's collaborative family tree. An earlier family record gave 27 March 1910. A Parral civil birth index confirms that her birth was registered in 1912, but the index line does not give the day.
 
 ![Parral civil birth index 1912 — Pérez Escobar, Laurencia del Carmen; Libro 1, inscripción 532](../sources/corpus/parral-index-nacimientos-1910-1925/images/perez-escobar-laurencia-1912-index-libro1-insc532-crop.png)
 
-Full microfilm spread: [parral-index-nacimientos-1910-1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md) ([DGS 4702604](https://www.familysearch.org/search/catalog/96022), frame 265).
+## Family
 
-Parents: [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md) and [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md). Siblings with pages: [María Estela](maria-perez-escobar-i382.md); **Jorge Antonio** and **María Lucinda** appear on FamilySearch without `people/` stubs yet.
+Her parents were [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md) and [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md). She married [Miguel Luis Cerpa González](miguel-cerpa-gonzalez-i346.md).
 
-| Name | Born | Died |
-|------|------|------|
-| Laurencia del Carmen (this page) | 1912 | 2002 |
-| [María Estela Pérez Escobar](maria-perez-escobar-i382.md) | 1915 | deceased |
-| Jorge Antonio Pérez Escobar | 1918 | deceased |
-| María Lucinda Pérez Escobar | 1919 | deceased |
-
-## Evidence
-
-- Parral civil birth index **1912** — **Pérez Escobar, Laurencia del Carmen**; **Libro 1**, inscripción **532** — [parral-index-nacimientos-1910-1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md); [index line (crop)](../sources/corpus/parral-index-nacimientos-1910-1925/images/perez-escobar-laurencia-1912-index-libro1-insc532-crop.png#index-line), [full spread (frame 265)](../sources/corpus/parral-index-nacimientos-1910-1925/images/perez-escobar-laurencia-1912-index-libro1-insc532.jpg#full-spread).
-- [FamilySearch collaborative tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md) (GJ1B-GS3).
-- Hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
-- **Tree id:** **I347** — unions **F162**, **F164**.
+Her sister [María Estela Pérez Escobar](maria-perez-escobar-i382.md) was born in 1915. Her younger siblings were Jorge Antonio Pérez Escobar, born in 1918, and María Lucinda Pérez Escobar, born in 1919. All three are recorded as deceased. Jorge Antonio and María Lucinda appear on FamilySearch but have no person pages yet.
 
 ## Open questions
 
-- Full **1912** birth acta (register not on FS browse; SRCEI if policy changes).
-- Coquimbo death image **2002**.
-- Person pages for Jorge Antonio and María Lucinda when ids are assigned.
+- The 1912 birth register itself has not been seen, so the day of Laurencia's birth rests on the FamilySearch record.
+- Her death record from Coquimbo in 2002 has not been seen.
+- The full 1912 birth act is not on the FamilySearch browse (SRCEI, if policy changes).
+- Person pages for Jorge Antonio and María Lucinda, once ids are assigned.
+
+## Evidence
+
+- [Parral civil birth index, 1912](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md): [index line (crop)](../sources/corpus/parral-index-nacimientos-1910-1925/images/perez-escobar-laurencia-1912-index-libro1-insc532-crop.png#index-line) and [full spread, frame 265](../sources/corpus/parral-index-nacimientos-1910-1925/images/perez-escobar-laurencia-1912-index-libro1-insc532.jpg#full-spread), on index page 220 (DGS 4702604)
+- [FamilySearch collaborative family tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md) (GJ1B-GS3).
+- Tree: I347; unions F162 and F164.
+- [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)

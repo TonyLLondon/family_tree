@@ -19,25 +19,15 @@ children:
 
 # Anna Stackpole
 
-**Anna Stackpole**—**Geni** uses **Anne Roche (born Stacpoole)**; the working tree uses **Stackpole**—was born **1689** at **Mount Cashel**, **Clare**. She married [John Lysaght Roche](john-lysaght-roche.md) and was mother of [Stephen John Roche](stephen-john-roche.md). She died **18 January 1760** in **County Limerick**; the working tree gives her husband the same death date, which may be one burial index line or a duplicated transcription.
+Anna Stackpole was born in 1689 at Mount Cashel, Clare, Ireland, the daughter of [Philip of Limerick Stackpole](philip-of-limerick-stackpole.md) and [Jane Creagh](christian-jane-creagh.md). Her parents are recorded as marrying at Limerick in 1688. Online profiles give her name as Anne Roche, born Stacpoole.
 
-## Life
-
-- **1689** — Born **Mount Cashel**, **Clare**, **Ireland**.
-- **18 Jan 1760** — Died **County Limerick**.
-
-## Family
-
-- Husband: [John Lysaght Roche](john-lysaght-roche.md).
-- Parents: [Philip of Limerick Stackpole](philip-of-limerick-stackpole.md); [Jane Creagh](christian-jane-creagh.md) (parents’ marriage **1688** **Limerick** in the import).
-- Children: [Stephen John Roche](stephen-john-roche.md).
+She married [John Lysaght Roche](john-lysaght-roche.md), and her son was [Stephen John Roche](stephen-john-roche.md). She died on 18 January 1760 in County Limerick. Her husband's entry gives the same death date, which may be a single burial index line or a duplicated transcription.
 
 ## Evidence
 
 - [Betham's abstract of Philip Stackpole's will, 1715](../sources/corpus/betham-abstract-stackpole-philip-1715/reference.md): names his wife Jane Creagh and a daughter Anne, with no married name.
 - [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): her father's will names Anne, wife of John Roche.
-- **Tree id:** **I364** — unions **F170**, **F171**; FamilySearch **LCVY-RZP**; **Geni** in **SOUR**.
 
 ## Open questions
 
-- **Mount Cashel** — Clare vs Limerick border parishes for **1689** baptism.
+- Was her baptism recorded in a Clare parish or a Limerick one? Mount Cashel lies on the border between the two.

@@ -13,48 +13,26 @@ spouses:
 
 # Anna Schuemperli
 
-**28 Feb 1608** — **Born** and **baptized** **Sulgen**, **Thurgau**, **Switzerland**.
+Anna Schuemperli was born and baptised at Sulgen in Thurgau, Switzerland, on 28 February 1608. Her parents were [Zacharias Schuemperli](zacharias-schuemperli.md) and [Barbel Weber](barbel-weber.md).
 
-Anna Schuemperli was the wife of [Caspar Stumpp](caspar-stumpp.md) and mother of [Augustin Stumpf](augustin-stumpf.md). Her FamilySearch baptism record (FVKY-PZS) places her christening on **28 February 1608** in **Sulgen, Thurgau**, with parents **Zacharias Schuemperly** and **Barbela Weber**. 
+She married [Caspar Stumpp](caspar-stumpp.md), and her son [Augustin Stumpf](augustin-stumpf.md) is named among her children. Her marriage connects the Schuemperli lineage to the Stump family, leading to [Marc François Stump](marc-francois-stump.md) and modern descendants. Her father died at Sulgen on 24 June 1625, when she was 17.
 
-Anna's marriage to Caspar Stump connects the **SCHUEMPERLI lineage** to the **STUMP family tree**, ultimately leading to Marc François Stump and modern descendants. Recent genealogical research has extended her ancestry back to the 1560s generation through a documented **SCHUEMPERLI family network** in Thurgau.
+Her paternal line, Schuemperli, and her maternal line, Weber, both enter the Stump family tree through her.
 
-## Family
+## Schuemperli family network
 
-- **Husband:** [Caspar Stumpp](caspar-stumpp.md) - marriage connects SCHUEMPERLI and STUMP lineages.
-- **Parents:** [Zacharias Schuemperli](zacharias-schuemperli.md) (died 24 Jun 1625, Sulgen) × [Barbel Weber](barbel-weber.md).
-- **Children:** [Augustin Stumpf](augustin-stumpf.md) and other STUMP descendants.
-- **Extended SCHUEMPERLI Family Network (1590s-1625):** Recent research has revealed extensive **SCHUEMPERLI family presence** in Sulgen, Thurgau, with multiple contemporary branches including **Symon Schuemperli** (bapt. 1591, son of Hans Schuemperli × Margretha Stadler), **Ulrich Schuemperli** (multiple children 1592-1600), **Thoma Schuemperli** (children 1595-1597), and **Heinrich Schuemperli** (children 1637-1642). This suggests **Hans Schuemperli** (1560s generation) as potential **grandfather** to Anna's father Zacharias.
-- **Dual Ancestral Heritage:** Anna's marriage brings both **SCHUEMPERLI** (paternal) and **WEBER** (maternal) ancestries into the STUMP family tree, with potential documented heritage extending back to the **1560s Swiss Reformation era**.
+Recent research shows an extensive Schuemperli family in Sulgen from the 1590s to 1625. Its branches include Symon Schuemperli (baptised 1591, son of Hans Schuemperli and Margretha Stadler), Ulrich Schuemperli (several children baptised from 1592 to 1600), Thoma Schuemperli (children from 1595 to 1597), and Heinrich Schuemperli (children from 1637 to 1642). Hans Schuemperli, of the 1560s generation, is a potential grandfather of Anna's father, Zacharias. Her ancestry may therefore reach back to the Swiss Reformation era of the 1560s.
+
+## Open questions
+
+- Hans Schuemperli's baptism and parents, in the 1540s to 1560s, would extend the paternal line.
+- The Weber family ancestry through Barbela Weber, Anna's mother, is not yet traced.
+- The marriage of Zacharias Schuemperli and Barbel Weber has not been validated.
+- Earlier records may survive in neighbouring Thurgau communities.
 
 ## Evidence
 
-**Swiss Reformed Protestant church records:**
-
-| Record | Event | Source record |
-|--------|-------|--------|
-| FVKY-PZS | Baptism — 28 Feb 1608, Sulgen, Thurgau, parents Zacharias Schuemperly × Barbela Weber | [reference](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md) |
-| 68VT-B3GW | Father's burial — Zacharias Schümparli, 24 Jun 1625, Sulgen | [reference](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md) |
-| FVN4-VJ7 | Marriage — Caspar Stump × Anna Schuemperli | [reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md) |
-
-**Research context:**  
-Extensive SCHUEMPERLI family network documented in Sulgen 1590s-1625 - [source card](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md)
-
-**Tree id:** **I164** — unions **F82**, **F84**; FamilySearch **LW8F-1GM**.
-
-## Research Notes
-
-**SCHUEMPERLI Ancestry Extension (11 Apr 2026):** Systematic FamilySearch research successfully extended Anna's ancestry and identified broader family context:
-
-- **Confirmed parents:** Zacharias Schuemperly × Barbela Weber (baptism record FVKY-PZS)
-- **Father's death:** 24 June 1625, Sulgen (when Anna was 17 years old)  
-- **Family network:** Multiple SCHUEMPERLI branches active in Sulgen 1590s-1625
-- **Potential grandfather:** Hans Schuemperli (1560s generation, father of Symon bapt. 1591)
-
-**Next research priorities:**
-- Hans Schuemperli's baptism/parents (1540s-1560s) to extend paternal line
-- WEBER family ancestry through mother Barbela Weber 
-- Marriage record validation: Zacharias Schuemperli × Barbela Weber
-- Geographic expansion: neighboring Thurgau communities for earlier records
-
-**Historical significance:** Anna's ancestry potentially extends **STUMP family heritage** back to the **Swiss Reformation era** (~1560s), representing ~450-460 years of documented Swiss Reformed Protestant lineage through the SCHUEMPERLI line.
+- Baptism at Sulgen, 28 February 1608 (FVKY-PZS), with parents Zacharias Schuemperly and Barbela Weber ([source card](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md))
+- Burial of Zacharias Schümparli at Sulgen, 24 June 1625 (68VT-B3GW) ([source card](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md))
+- Marriage to Caspar Stump (FVN4-VJ7) ([reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md)
+- Tree identifiers: I164, with unions F82 and F84.)

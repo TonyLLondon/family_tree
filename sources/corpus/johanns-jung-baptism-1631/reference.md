@@ -48,6 +48,10 @@ This baptism record extends the **Jung genealogy** back to Generation 12, identi
 ### **Early 17th Century Swiss Context:**
 The Jung family presence in Sulgen now extends back to 1631, during the Thirty Years' War period. This demonstrates remarkable family continuity through major European upheavals.
 
+## The line from this couple (29 December 2026)
+
+The Stump line descends from Hanss Jung through his son [Hans Jacob, christened 1660](../hanss-jacob-jung-baptism-1660/reference.md), not through Johannes and Anna Margaretha born 1731 as listed above. That the Johanns baptised in 1631 is the Hanss Jung who married Anna Marstetter is unconfirmed.
+
 ## Family Context
 
 **Parents:** Barttli Jung × Barbel Schmidhusser  

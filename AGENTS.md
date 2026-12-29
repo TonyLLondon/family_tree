@@ -34,6 +34,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `source-acquisition` | [policies/source-acquisition.md](policies/source-acquisition.md) | Private research vault: pursue and ingest sources; do not skip work on copyright/paywall labels alone. |
 | `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
 | `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
+| `no-commit-suggestions` | [policies/no-commit-suggestions.md](policies/no-commit-suggestions.md) | Never suggest, offer or ask about commits. |
 | `acquisition-queue` | [policies/acquisition-queue.md](policies/acquisition-queue.md) | Start at `sources/acquisition/index.md`; queue is `queue.yaml`; agents verify corpus paths manually. |
 | `page-capture-sufficient` | [policies/page-capture-sufficient.md](policies/page-capture-sufficient.md) | Target folio PNG(s) + corpus transcript satisfy acquisition; full PDF only when the row requires the whole work. |
 | `pdf-corpus-handling` | [policies/pdf-corpus-handling.md](policies/pdf-corpus-handling.md) | Keep canonical PDF; OCRmyPDF searchable siblings + marker re-extract for image-only scans; register derivatives in `source.yaml`. |
@@ -44,6 +45,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. PDFs stay out of git. |
 | `direct-ancestor-focus` | [policies/direct-ancestor-focus.md](policies/direct-ancestor-focus.md) | Research direct ancestors, their timelines and key events; no work on cousins, siblings or other descendants. |
 | `agent-threads` | [policies/agent-threads.md](policies/agent-threads.md) | Delegate tasks to Claude Ultra Haiku threads in the Family Tree Workers group; no worktrees; verify child results. |
+| `keep-recorded-facts` | [policies/keep-recorded-facts.md](policies/keep-recorded-facts.md) | Never remove or withhold recorded facts on privacy grounds; the user decides. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 

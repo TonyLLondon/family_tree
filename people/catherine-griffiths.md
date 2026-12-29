@@ -18,45 +18,37 @@ mother: anne-morgan
 
 # Catherine Griffiths
 
-**Catherine** is the woman the **1911** enumerator found at **41 Glen Road, Aberdare** beside **[David John Lewis (1857)](david-john-lewis-1857.md)**—the mother whose fertility return became the coalfield story: **twelve** children born, **seven** dead, **five** living, the industrial age written in a single row. Born about **1862** in **Aberdare**, Glamorganshire, she was the daughter of [Thomas Griffiths](thomas-griffiths.md), a Breconshire man who came to the coalfield as an ironworks labourer, and [Anne (Morgan)](anne-morgan.md), from Llanfair in Carmarthenshire. By nine she was in her father's household on the 1871 census; by eighteen she and her sisters Eliza and Margaret were all **tin workers** in an Aberdare tinplate works. Three years later she was a Merthyr bride, married to David John Lewis in Q1 1884.
+Catherine was born about 1862 in Aberdare, Glamorganshire, the daughter of [Thomas Griffiths](thomas-griffiths.md), a Breconshire man who came to the coalfield as an ironworks labourer, and [Anne Morgan](anne-morgan.md), from Llanfair in Carmarthenshire. By nine she was in her father's household on the 1871 census, with her mother Anne and the siblings Elizabeth (11), Margaret (5) and David (2), all born in Aberdare. By eighteen she and her sisters Eliza and Margaret were all tin workers in an Aberdare tinplate works. In early 1884 she was a Merthyr bride, married to [David John Lewis (1857)](david-john-lewis-1857.md).
 
-Her son **[Samuel Lewis](samuel-lewis.md)**—the boy who would go down the pit at **thirteen**—is the child this vault follows forward; other sons and daughters wait in the same import cluster until each earns a named page.
+The 1911 census return, which recorded how many children a wife had borne, found her at 41 Glen Road, Aberdare, beside David. It gives twelve children born, seven of them dead and five living. Her son [Samuel Lewis](samuel-lewis.md), who went down the pit at thirteen, is the child followed forward here; other sons and daughters have not yet been given pages of their own.
 
-## Life
+In 1881 Catherine, then eighteen and single, was still in her parents' household in Aberdare, where her father was now a colliery labourer. Her younger brother David, aged 12, was a scholar. Her widowed grandmother, Sarah Morgan, aged 75 and described as living on house property, was living with the family, which confirms that Anne's maiden name was Morgan. Also in the household were a nephew, David Morgan, aged 16 and a coal miner, and a niece, Margaret Griffiths, aged 16 and a brick worker.
 
-- **1862** — Born Aberdare, Glamorganshire.
-- **1871** — Age 9, daughter in [Thomas Griffiths](thomas-griffiths.md) household, Aberdare (**RG10/5405**). Father an ironworks labourer; mother Anne; siblings Elizabeth (11), Margaret (5), David (2). All born Aberdare ([image](../media/docs/1871-census-griffiths-household-aberdare-rg10-5405.jpg)).
-- **1881** — Age 18, **tin worker**, single, still in parents' household, Aberdare (**RG11/5320**). Father now a colliery labourer. Sisters Eliza (21) and Margaret A (15) also tin workers; brother David (12) a scholar. Grandmother **Sarah Morgan** (75, widow, "house property") living with the family; nephew David Morgan (16, coal miner) and niece Margaret Griffiths (16, brick worker) also present ([image](../media/docs/1881-census-griffiths-household-aberdare-rg11-5320.jpg)).
-- **Q1 1884** — Civil marriage at **Merthyr Tydfil** to [David John Lewis](david-john-lewis-1857.md). GRO index Vol 11A, Page 611. FMP MarriageFinder cross-references both entries.
-- **1891–1911** — Household sequence with husband at Glen/Glan Road, Aberdare (same census pieces as David's narrative).
-- **Q2 1920** — Death at **Merthyr Tydfil**, aged 58. GRO death index Vol 11A, Page 851.
+From 1891 onwards the census returns place Catherine with David at Glan Road and Glen Road, Aberdare. In 1891 she was 28, the first census taken after the marriage, with three children so far. In 1901, at the Glen Road house, she was 38 and born in Aberdare, with five children present. Thomas, born in 1891, had already died, and Rachel was an infant. Their son James Griffiths Lewis carries her maiden name. By the 1921 census, at 41 Glan Road, David was recorded as a widower.
+
+She died at Merthyr Tydfil in the second quarter of 1920, aged 58.
 
 ## Family
 
-- Husband: [David John Lewis (1857)](david-john-lewis-1857.md).
-- Children: [Mary Lewis](mary-ann-lewis.md) (1886), [Samuel Lewis](samuel-lewis.md) (1887), and others — not yet on individual pages.
-- Parents: [Thomas Griffiths](thomas-griffiths.md) (b. 1830, Trecastle, Breconshire); [Anne (Morgan)](anne-morgan.md) (b. 1829, Llanfair, Carmarthenshire).
-- Siblings: Elizabeth/Eliza (b. ~1860), Margaret A (b. ~1866), David (b. ~1869) — all born Aberdare.
+Her husband was [David John Lewis](david-john-lewis-1857.md). Her children include [Mary Lewis](mary-ann-lewis.md), born 1886, and [Samuel Lewis](samuel-lewis.md), born 1887; others do not yet have pages of their own. Her parents were [Thomas Griffiths](thomas-griffiths.md), born 1830 at Trecastle, Breconshire, and [Anne Morgan](anne-morgan.md), born 1829 at Llanfair, Carmarthenshire. Her siblings were Elizabeth, also called Eliza, born about 1860; Margaret A, born about 1866; and David, born about 1869, all born in Aberdare.
 
 ## Photographs
 
 No confirmed photograph.
 
-## Evidence
-
-- Coalfield narrative: [Lewis in Aberdare and Merthyr](../stories/lewis-aberdare-merthyr-coalfield.md) — **1911** schedule and mortality arithmetic.
-- [1871 census — Thomas Griffiths household, Aberdare](../media/docs/1871-census-griffiths-household-aberdare-rg10-5405.jpg) — RG10/5405, folio 12, page 17, schedule 76. FMP `GBC/1871/0000199804`. Catherine age 9; father Thomas (40, ironworks labourer, born Trecastle, Breconshire); mother Anne (41, born Llanfair/Llan Ferbyn, Carmarthenshire).
-- [1881 census — Thomas Griffiths household, Aberdare](../media/docs/1881-census-griffiths-household-aberdare-rg11-5320.jpg) — RG11/5320, folio 51, page 7, schedule 409. FMP `GBC/1881/0024882895`. Catherine age 18, **tin worker**, single. Grandmother **Sarah Morgan** (75, widow) in household — confirms Anne's maiden name as **Morgan**.
-- **GRO marriage index** — Q1 1884, Merthyr Tydfil, Vol 11A, Page 611. Bride: `BMD/M/1884/1/AZ/000096/330` (MarriageFinder: "married David Lewis or Benjamin Eynon"). Groom: `BMD/M/1884/1/AZ/000148/174` (MarriageFinder: "married Mary Davies or Catherine Griffiths"). Same volume and page — definitive cross-reference ([bride image](../media/docs/gro-marriage-index-q1-1884-griffiths-merthyr-tydfil.jpg) · [groom image](../media/docs/gro-marriage-index-q1-1884-lewis-merthyr-tydfil.jpg)).
-- [1891 census — Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) — wife, age 28; first census as married; three children so far ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md)).
-- [1901 census — Glen Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) — wife, age 38, birthplace Aberdare; five children present, Thomas (1891) already dead, Rachel an infant ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md)). Son **James Griffiths Lewis** carries her maiden name.
-- [1921 census — 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) — David John Lewis recorded as **Widower** ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md)).
-- **GRO death index** — Q2 1920, Merthyr Tydfil, Vol 11A, Page 851. Catherine Lewis, b. 1862, age 58. `BMD/D/1920/2/AZ/000567/021`.
-- **Tree id:** **I174**; marriage **F87** with David; parents' union **F188**. FamilySearch id **GWPL-SVD** in import text.
-
 ## Open questions
 
-- ~~**Death register**~~ — **Resolved**: Q2 1920, Merthyr Tydfil, Vol 11A p851.
-- ~~**Siblings**~~ — **Resolved** from 1871/1881 censuses: Elizabeth/Eliza (~1860), Margaret A (~1866), David (~1869).
-- ~~**Anne's maiden name**~~ — **Resolved**: **Morgan** (Sarah Morgan, mother-in-law, in 1881 household).
-- Thomas × Anne marriage — parish record in Carmarthenshire or Breconshire, pre-1860.
+- Where did Thomas Griffiths and Anne Morgan marry? A parish record from before 1860, in Carmarthenshire or Breconshire, would show it.
+- Resolved from the census returns: the siblings Elizabeth/Eliza, Margaret A and David, and Anne's maiden name, Morgan. Her death was registered in the second quarter of 1920 at Merthyr Tydfil, Vol 11A p 851.
+
+## Evidence
+
+- [Lewis in Aberdare and Merthyr](../stories/lewis-aberdare-merthyr-coalfield.md), for the 1911 return and the family's mortality
+- [1871 census, Thomas Griffiths household, Aberdare](../media/docs/1871-census-griffiths-household-aberdare-rg10-5405.jpg): RG10/5405, folio 12, page 17, schedule 76 (index reference GBC/1871/0000199804, cited in the [corpus](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md)). Catherine, age 9; father Thomas, 40, ironworks labourer, born Trecastle, Breconshire; mother Anne, 41, born Llanfair (Llan Ferbyn), Carmarthenshire.
+- [1881 census, Thomas Griffiths household, Aberdare](../media/docs/1881-census-griffiths-household-aberdare-rg11-5320.jpg): RG11/5320, folio 51, page 7, schedule 409 (index reference GBC/1881/0024882895, cited in the [corpus](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md)). Catherine, age 18, tin worker, single. Grandmother Sarah Morgan, 75, widow, in the household, which confirms Anne's maiden name as Morgan.
+- GRO marriage index, Q1 1884, Merthyr Tydfil, Vol 11A, Page 611. Bride: `BMD/M/1884/1/AZ/000096/330`. Groom: `BMD/M/1884/1/AZ/000148/174`. Both entries are on the same volume and page, which is a definitive cross-reference ([bride image](../media/docs/gro-marriage-index-q1-1884-griffiths-merthyr-tydfil.jpg) and [groom image](../media/docs/gro-marriage-index-q1-1884-lewis-merthyr-tydfil.jpg)).
+- [1891 census, Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md))
+- [1901 census, Glen Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md))
+- [1921 census, 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md)), which records David as a widower
+- GRO death index, Q2 1920, Merthyr Tydfil, Vol 11A, Page 851. Catherine Lewis, born 1862, age 58. `BMD/D/1920/2/AZ/000567/021`.
+- Tree identifiers: I174; marriage F87 with David; parents' union F188.

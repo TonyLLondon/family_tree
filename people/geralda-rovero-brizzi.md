@@ -17,23 +17,16 @@ children:
 
 # Geralda Rovero Brizzi
 
-Geralda Rovero Brizzi was the wife of [Pietro Paolo Addobbati](pietro-paolo-addobbati.md) and mother of [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md). Her baptismal name was **Gerarda Maria** (birth register Entry 107); the formal name line in the working tree uses **Geralda**, a later spelling variant.
+Geralda Rovero Brizzi was born on 12 July 1825 at Zara, in Dalmatia, and died there on 10 March 1908. Her baptismal name, as recorded in the birth register (Entry 107), was Gerarda Maria; the spelling Geralda used here is a later variant. She was the wife of [Pietro Paolo Addobbati](pietro-paolo-addobbati.md) and the mother of [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md).
 
-## Life
+She was the legitimate daughter of [Giuseppe Rovaro Brizzi](giuseppe-rovaro-brizzi.md), a retailer of salt and tobacco (*Venditore di Sali e Tabacchi al minuto*), and [Anastasia Castellanich](anastasia-castellanich.md), a seamstress (*Cucitrice*). Her parents had married on 25 August 1821 in the same parish, and the family lived at Calle S. Michele Nº 590 in Zara. She was born at one in the afternoon and baptised on 15 August 1825, the feast of the Assumption. Her godparents were Pietro Battara, a printer of Calle S. Crisogono, Giovanni Durmanti, also a printer, of Calle S. Rocco Nº 26, and Antonia Brizzi, a washerwoman who was probably a relative of her father.
 
-- **12 Jul 1825** — Born **Zara, Dalmatia**, at 1 PM. Baptized **15 Aug 1825** (feast of the Assumption). Baptismal name: **Gerarda Maria**. Legitimate.
-- **26 Oct 1845** — Marriage **Zara** to Pietro Paolo Addobbati, at the Collegiate Parish Church. She was **underage** (20, below Austrian majority of 24) and required **Praetor's consent** (granted 14 July 1845, two days after her 20th birthday). Listed as **nubile** (unmarried), Catholic, domiciled in this parish.
-- **10 Mar 1908** — Died (marginal annotation **"† 10/III. 1908"** on her birth register entry; the working tree had only "AFT 1890").
+On 26 October 1845 she married Pietro Paolo Addobbati at the Collegiate Parish Church in Zara. She was twenty, below the Austrian age of majority of twenty-four, so she needed the consent of the praetor. He granted it on 14 July 1845, two days after her twentieth birthday. The register lists her as *nubile* (unmarried), Catholic and domiciled in the parish.
 
-## Family
-
-- Husband: [Pietro Paolo Addobbati](pietro-paolo-addobbati.md).
-- Parents: [Giuseppe Rovaro Brizzi](giuseppe-rovaro-brizzi.md) (salt and tobacco retailer, *Venditore di Sali e Tabacchi al minuto*); [Anastasia Castellanich](anastasia-castellanich.md) (seamstress, *Cucitrice*; parents married **25 Aug 1821** in this parish). Address: Calle S. Michele Nº 590, Zara.
-- Children include [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md).
-- Godparents at baptism: **Pietro Battara** (printer, Calle S. Crisogono), **Giovanni Durmanti** (printer, Calle S. Rocco Nº 26), **Antonia Brizzi** (washerwoman — likely a relative of the father).
+She died on 10 March 1908. The date is written in the margin of her birth register entry as "† 10/III. 1908". The working tree had previously given only "AFT 1890".
 
 ## Evidence
 
-- **Tree id:** **I24** — unions **F12**, **F26**; **@S12@** "Gerarda Rovero Brizzi"; MyHeritage **Geni** URL in **SOUR**.
-- **Birth register, Entry 107, 12 Jul 1825:** primary-source transcription — parents' names, occupations, marriage date, godparents, and marginal death annotation — [reference](../sources/corpus/1825-birth-geralda-rovaro-brizzi-zara/reference.md).
-- **Parents' marriage register, Zara, 1821:** [reference](../sources/corpus/1821-marriage-rovaro-brizzi-castellanich-zara/reference.md) — marriage of Giuseppe Rovaro Brizzi × Anastasia Castellanich (F26 date: 25 Aug 1821).
+- [Birth register, Entry 107, 12 July 1825, Zara](../sources/corpus/1825-birth-geralda-rovaro-brizzi-zara/reference.md) — parents, occupations, marriage date, godparents and the marginal death note.
+- [Parents' marriage register, Zara, 1821](../sources/corpus/1821-marriage-rovaro-brizzi-castellanich-zara/reference.md): marriage of Giuseppe Rovaro Brizzi and Anastasia Castellanich, 25 August 1821 (F26).
+- Tree id I24; unions F12 and F26; the working tree names her as Gerarda Rovero Brizzi (@S12@).

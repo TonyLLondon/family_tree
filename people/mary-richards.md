@@ -13,24 +13,16 @@ children:
 
 # Mary Richards
 
-**Mary Richards** was born **1802** and died **1852** (years only in the working tree—no parish or civil strings in the tree excerpt used here). She married Richard Mainwaring **25 October 1825** at **Merthyr Tydfil** and was mother of [Ann Mainwaring](ann-mainwaring.md).
-
-## Life
-
-- **1802** — Born (year in graph).
-- **25 Oct 1825** — Marriage **Merthyr Tydfil**.
-- **1852** — Died (year in graph).
+Mary Richards was born in 1802 and died in 1852. The family tree gives only those years, with no parish or civil details. On 25 October 1825 at Merthyr Tydfil she married Richard Mainwaring. They were the parents of [Ann Mainwaring](ann-mainwaring.md).
 
 ## Family
 
-- Husband: Richard Mainwaring.
-- Children: [Ann Mainwaring](ann-mainwaring.md).
+Her husband was Richard Mainwaring. Their daughter Ann lived until 1875.
 
 ## Evidence
 
-- **Tree id:** **I180** — union **F90**.
+- Family tree record only. No parish or civil register image has been attached yet.
 
 ## Open questions
 
-- **Richards**—Glamorgan parish for **1802** and **1852** events.
-- **Ann** lived to **1875**; **Mary**’s **1852** death needs a register image to seat cleanly in the prior generation.
+The Glamorgan parish where Mary's birth and death took place is not yet identified. Her death in 1852 needs a register image before it can be placed firmly in the previous generation.

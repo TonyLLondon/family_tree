@@ -8,15 +8,13 @@ sex: "M"
 
 # Mabricio Marianjel
 
-**Tree:** **I726** — **no unions** in `family-tree.json` (April 2026).
+Mabricio Marianjel was born in Chile, around 1820. Very little is known about him. No marriage or children are known for him, and no document so far names him as a parent or a spouse.
 
-The civil death **Q2SG-D46H** does **not** name **Mabricio Marianjel** as spouse of **I733** on the saved film; filiation there is **Mabricio Mora** × **Bartola Flores**. **I726** stays in the tree as a **separate** line for the **Marianjel** surname cluster in Nuble/Itata until a baptism, marriage, or death names this person explicitly.
+His surname is found in the Nuble and Itata area of central Chile.
 
-## Indigenous heritage (context)
+A civil death record from the Mora family was checked. It gives the dead person's parents as Mabricio Mora and Bartola Flores, so it does not show him in that family. Regional essays associate the Marianjel surname with the Mapuche, but a surname alone proves no family link.
 
-**MARIANJEL** is discussed as a Mapuche-associated surname in regional essays; that does **not** add parent–child or spouse edges without a primary record.
+## Evidence
 
-## Sources
-
-- [fs-q2sg-d46h reference](../sources/corpus/mabricio-marianjel-isabel-mora-death-1888/reference.md) (film is for **I733**, not a Marianjel spouse link)
-- [chile-mora-line-evidence-status-2026](../sources/chile-mora-line-evidence-status-2026.md)
+- Civil death record from the Mora line, checked for spouse details ([reference](../sources/corpus/mabricio-marianjel-isabel-mora-death-1888/reference.md))
+- Chile Mora line, evidence status 2026 ([source card](../sources/chile-mora-line-evidence-status-2026.md))

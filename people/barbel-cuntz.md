@@ -21,6 +21,6 @@ spouses:
 - [Baptism of Augustin Stump, 1628](../sources/corpus/augustin-stump-baptism-1628/reference.md).
 - **Son's baptism record:** Augustin Stump, 22 Dec 1628, Sulgen, parents "Jacob Stump" & "Barbel Cuntz" · FamilySearch FV8P-MBN
 
-## Research Notes
+## Research notes
 
-The Cuntz surname appears in the Sulgen parish records. Jacob also had a daughter Madlen (baptized 20 Nov 1627) with wife "Anna Bischoff" — this may indicate Jacob married twice, with Anna Bischoff as an earlier wife or Barbel Cuntz as a second name/second wife. The chronology (Madlen Nov 1627, Augustin Dec 1628) is tight but plausible for the same mother under a variant name.
+The Cuntz surname appears in the Sulgen parish records. Jacob also had a daughter, Madlen, baptised on 20 November 1627, with a wife named "Anna Bischoff". This may mean that Jacob married twice, with Anna Bischoff as an earlier wife, or that Barbel Cuntz was a second name or second wife. The chronology, with Madlen in November 1627 and Augustin in December 1628, is tight but plausible for the same mother under a variant name.

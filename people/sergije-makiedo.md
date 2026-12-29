@@ -15,27 +15,19 @@ mother: graziella-nakic-d-osljak
 
 # Sergije Makiedo (Makiedo / Machiedo)
 
-Older brother of **[Tatiana Machiedo](tatiana-machiedo.md)**. **Hrvatski biografski leksikon** summarizes his public career: law studies **Belgrade** and **Zagreb**, doctorate **1936**; trainee **Šibenik** district court; **Vis** municipal court judge from **1940**; joined **partisans** late **1941**; political commissar roles (**Šibenik–Vis**, then **Navy of NOVJ**); mission to **Bari** on patrol boat **Bakar** with engineer **Armando**; post-war **diplomacy** (including **Washington** 1945–49, **Geneva** UN permanent representative 1958–62, **UNDP** to retirement **1976**). Nephew of physician-politician **[Dr. Jerko Machiedo](jerko-machiedo.md)** per HBL.
+Sergije Makiedo was born in Zadar, Dalmatia, on 18 April 1910. He was the older brother of [Tatiana Machiedo](tatiana-machiedo.md). His parents were [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md) and [Graziella Nakic d'Osljak](graziella-nakic-d-osljak.md). He died on 5 February 1991. The two main sources disagree about where: the Croatian biographical lexicon gives Ruma, in Serbia, and Kovačić's family history gives Belgrade.
 
-**Fulvia Zerauschek’s memoir** describes Tatiana’s brother as a **lawyer / young judge** with **communist** persuasion who influenced the family’s wartime choices — that figure aligns with **Sergije**, not a distant namesake.
+He studied law in Belgrade and Zagreb and took his doctorate in 1936. He trained at the district court in Šibenik and from 1940 was a municipal court judge on Vis. In late 1941 he joined the partisans and became a political commissar, first in the Šibenik and Vis area and then in the navy of the partisan army, NOVJ. On a mission to Bari he sailed on the patrol boat *Bakar* with an engineer named Armando.
 
-## Spouse and daughters (Kovačić / HBL)
+After the war he took up diplomacy. He served in Washington from 1945–49 and was the UN permanent representative in Geneva from 1958–62. He then worked with the UN Development Programme (UNDP) until he retired in 1976. According to the lexicon, he was the nephew of the physician and politician [Dr. Jerko Machiedo](jerko-machiedo.md).
 
-- **Ljubica** “Laca” **Mandić** (Mostar 1923 – Split 2005) — translator (HBL; Kovačić gives more publication detail).
-- Daughters **Olga** and **Vera** — Kovačić notes both born in **Washington**; spouses and grandchildren as in **Kovačić 2014** p. 238.
+The memoir of Fulvia Zerauschek describes Tatiana's brother as a lawyer and young judge with communist sympathies, who influenced the family's wartime choices. That description fits Sergije.
 
-Kovačić and HBL **disagree on place of death** (Belgrade vs **Ruma**); HBL is preferred here for the bio header until a primary civil record is folded in.
+He married Ljubica "Laca" Mandić, a translator, who was born in Mostar in 1923 and died in Split in 2005. Kovačić gives more detail about her publications than the lexicon does. Kovačić also records that their daughters, Olga and Vera, were both born in Washington. The book's page 238 gives their spouses and grandchildren. His siblings were Maksim, who died in 1917, Tatiana, and Isabella "Cinci" Capanna.
 
-## Family
-
-- Parents: [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md); [Graziella Nakic d’Osljak](graziella-nakic-d-osljak.md).
-- Siblings: **Maksim** (d. 1917); [Tatiana Machiedo](tatiana-machiedo.md); **Isabella “Cinci”** Capanna.
+His own account of the partisan mission survives as a memoir, *Prva partizanska misija* ("The First Partisan Mission", Beograd, 1963).
 
 ## Evidence
 
-- **HBL:** [MAKIEDO, Sergije](https://hbl.lzmk.hr/clanak/makiedo-sergije) — mrežno izdanje (pristup 2026); cites Kovačić p. 238.
-- [kovacic-2014-rod-machiedo-hvar](../sources/kovacic-2014-rod-machiedo-hvar.md) — narrative print **~238**; [reference](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).
-
-## Optional reading
-
-- Memoir *Prva partizanska misija* (Beograd 1963).
+- [Croatian biographical lexicon entry on Sergije Makiedo](https://hbl.lzmk.hr/clanak/makiedo-sergije), online edition; it summarises his career and cites Kovačić.
+- [Kovačić 2014 on the Machiedo family of Hvar](../sources/kovacic-2014-rod-machiedo-hvar.md), the printed narrative, around page 238; [transcribed reference](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).

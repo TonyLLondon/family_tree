@@ -17,26 +17,16 @@ children:
 
 # Frances Lawson
 
-Frances Lawson was the daughter of [James Lawson of Nesham Abbey](james-lawson-of-nesham-abbey.md) and [Jane Conyers](jane-conyers.md). She married the poet [Richard Braithwaite](richard-braithwaite-2.md) on **4 May 1617** at **Hurworth**, near Darlington, and bore him **nine children, five of them sons**. She died **7 March 1633**, and Richard memorialised her in his poem *Anniversaries upon his Panarete* (1634), in which he spoke of her merit and his loss in terms that prove he was deeply attached to her.
-
-## Life
-
-- **~1597** — Born at **Neesham** (Neasham), Durham.
-- **8 Jan 1593** — Parents [James Lawson](james-lawson-of-nesham-abbey.md) and [Jane Conyers](jane-conyers.md) married at Neesham.
-- **4 May 1617** — Married [Richard Braithwaite](richard-braithwaite-2.md) at **Hurworth-on-Tees**, Darlington.
-- **7 Mar 1633** — Died (DNB). Richard's *Panarete* elegy published 1634.
+Frances Lawson was born at Neesham, in Durham, around 1597. She was the daughter of [James Lawson of Nesham Abbey](james-lawson-of-nesham-abbey.md) and [Jane Conyers](jane-conyers.md). On 4 May 1617 at Hurworth-on-Tees, near Darlington, she married the poet [Richard Braithwaite](richard-braithwaite-2.md). They had nine children, five of them sons. Frances died on 7 March 1633. Richard memorialised her in his poem *Anniversaries upon his Panarete*, published in 1634. Its praise of her merit and his grief show how deeply attached he was to her.
 
 ## Family
 
-- Husband: [Richard Braithwaite (the poet)](richard-braithwaite-2.md).
-- Parents: [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md); [Jane Conyers](jane-conyers.md).
-- Children include [Richard Braithwaite](richard-braithwaite.md); eight further children (five sons in total, four daughters).
+Her parents had married at Neesham on 8 January 1593. Her husband was Richard Braithwaite, the poet. Of their nine children, five were sons and four were daughters. One of them, [Richard Braithwaite](richard-braithwaite.md), has a page of his own.
 
 ## Evidence
 
-- **DNB (1885–1900):** "Brathwaite, Richard" — identifies her as "Frances, daughter of James Lawson of Nesham," married 4 May 1617 at Hurworth, bore nine children (five sons), died 7 Mar 1633.
-- **Tree id:** **I196** — unions **F99**, **F166**; FamilySearch **K1TH-C53**.
+- *Dictionary of National Biography* (1885–1900), entry "Brathwaite, Richard": gives her as "Frances, daughter of James Lawson of Nesham", with the marriage, the nine children and her death.
 
 ## Open questions
 
-- The "Lady" prefix in the working tree — the DNB does not use it. The Lawsons were gentry holding Nesham Abbey but no peerage title is recorded for James Lawson. The "Lady" may be a Geni convention or a courtesy title from a later heraldic grant.
+The DNB does not use the "Lady" prefix, and no peerage title is recorded for James Lawson, who was a gentleman holding Nesham Abbey. The title may be a Geni convention, or a courtesy title from a later heraldic grant.

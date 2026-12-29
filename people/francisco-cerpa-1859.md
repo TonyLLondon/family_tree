@@ -5,28 +5,15 @@ display_name: "Francisco Cerpa Fernandez"
 
 # Francisco Cerpa Fernandez
 
-**Birth:** 1859  
-**Death:** 3 June 1895, Talca, Talca, Maule, Chile  
-**Parents:** Fabián Cerpa + Engracia Fernandez  
-**Spouse:** Rosa Becerra  
+Francisco Cerpa Fernandez was born in 1859 and died on 3 June 1895 in Talca, Talca, Maule, Chile. He is recorded as the son of Fabián Cerpa (1808–1888) and Engracia Fernandez, and he married Rosa Becerra. This parentage is a hypothesis.
 
-## Family
+His sister Maria Dolores was born about 1862 and his brother Froilán about 1869 ([death registrations](../sources/corpus/cerpa-fernandez-siblings-deaths-talca/reference.md)).
 
-- **Father:** Fabián Cerpa (1808-1888)
-- **Mother:** Engracia Fernandez
-- **Children:** Abraham del Carmen Cerpa (1890), multiple others documented 1859-1869
+A Francisco Cerpa is named as father of Abraham del Carmen Cerpa, born at Chanco in 1890, to Bersabé Villegas. Nothing shows that he is this Francisco, whose wife was Rosa Becerra.
 
-## Significance
-
-Francisco represents the crucial generational link in our **CERPA lineage extension**, connecting:
-- **Modern generations** (1912-present) 
-- **Intermediate generations** (1850s-1890s) ← Francisco's era
-- **Colonial ancestors** through his father Fabián → Justo Cerpa (~1770s-1780s)
+Francisco is the crucial generational link in our CERPA lineage extension. He connects the modern generations (1912 onward) with the intermediate generations of the 1850s to 1890s, which is where he belongs. Through his father Fabián he connects with the colonial ancestors, back to Justo Cerpa (about 1770s–1780s).
 
 ## Evidence
 
-Civil death registration Q241-8HV9 (1895): shows parents "Fabian Cerpa + Engracia Fernandez"
-
-## Sources
-
-- [Chilean CERPA Line Extension 2026](../sources/chile-cerpa-lineage-extension-2026.md)
+- Civil death registration, 1895 (record Q241-8HV9): gives the parents as Fabian Cerpa and Engracia Fernandez
+- [Chilean CERPA Line Extension](../sources/chile-cerpa-lineage-extension-2026.md)

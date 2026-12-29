@@ -9,72 +9,20 @@ death_place: "Pencahue, Talca, Maule, Chile"
 
 # Manuela Cerpa Muñoz
 
-**Birth:** 1764, Chile  
-**Death:** November 1844, Pencahue, Talca, Maule, Chile  
-**Parents:** Gregorio Cerpa + Tadea Muñoz  
-**Spouse:** Rufino Arabena  
-**Burial:** Inmaculada Concepción, Corinto, Pencahue, Talca, Maule
+Manuela Cerpa Muñoz was born in 1764 in Chile, the daughter of Gregorio Cerpa and Tadea Muñoz. She married Rufino Arabena. She died in November 1844 at Pencahue, Talca, in the Maule region, and was buried at the Inmaculada Concepción church in Corinto, Pencahue. Her father, Gregorio Cerpa, is thought to have been born in the 1730s or 1740s. He is of the same generation as Justo's father, and Gregorio and Justo's unknown father could have been brothers.
 
-## Family
+She may be a cousin or sister of Justo Cerpa, our direct ancestor, who was born around 1775. The age gap of eleven years would suit siblings or close cousins, but that is an inference only. From about 1775 into the 1800s Justo was in Maule, and he married Rosario Mendez. Justo's son [Fabián Cerpa](fabian-cerpa-1808.md) (1808-1888) lived in Talca, and Fabián's son [Francisco Cerpa](francisco-cerpa-1859.md) (1859-1895) lived there too. Manuela's burial church, Inmaculada Concepción in Corinto, Pencahue, lies in the same parish region as our direct ancestors. The records do not yet show how she was related to them.
 
-- **Father:** Gregorio Cerpa (~1730s-1740s)
-- **Mother:** Tadea Muñoz
-- **Spouse:** Rufino Arabena  
-- **Potential cousin/sister:** To Justo Cerpa (~1775, our direct ancestor)
-
-## Critical Significance
-
-Manuela represents the **most important geographic evidence** for our CERPA family research:
-
-### **EXACT REGIONAL MATCH**
-Buried in **Pencahue, Talca, Maule** - **identical location** to our direct ancestors:
-- **Same parish region:** Inmaculada Concepción, Pencahue, Talca
-- **Same time period:** Colonial → Republican transition
-- **Geographic continuity:** Multi-generational CERPA presence
-
-### **Perfect Generational Fit**
-**Age alignment** with Justo Cerpa suggests **sibling/cousin relationship**:
-- **Manuela:** 1764-1844 (lived 80 years)
-- **Justo Cerpa:** ~1775-? (estimated)
-- **11-year gap:** Typical for siblings or close cousins
-
-### **Regional Family Network**
-Confirms **established CERPA clan** in **Picunche heartland** (Maule region):
-- **1764-1844:** Manuela in Pencahue, Talca
-- **1775-1800s:** Justo Cerpa in Maule (married Rosario Mendez)
-- **1808-1888:** Fabián Cerpa in Talca (Justo's son)  
-- **1859-1895:** Francisco Cerpa in Talca (Fabián's son)
-
-## Indigenous Heritage Context
-
-Living her entire life (80+ years) in the **core Picunche territory** during the **colonial → republican transition**:
-- **1764-1818:** Colonial period in Picunche homeland
-- **1818-1844:** Early republican period as established Chilean citizen
-- **Witnessed Chilean independence** as adult colonial resident
-
-## Research Significance
-
-Manuela's **father Gregorio Cerpa** is the **key connection** to extend our ancestry:
-- **Same generation as Justo's father** (~1730s-1740s)
-- **Same geographic region** (Maule/Talca)  
-- **Potential brothers:** Gregorio Cerpa + [Justo's unknown father]
+Manuela lived 80 years in the Picunche heartland of the Maule region, through the change from colonial to republican rule. From 1764 to 1818 she lived under colonial rule, and from 1818 to 1844 she lived in the early republic as an established Chilean citizen. She was an adult colonial resident when Chilean independence came.
 
 ## Evidence
 
-**Primary source:** FamilySearch 6BV5-21LG
-- Detailed burial record with parents listed
-- Precise geographic location in our ancestral region
-- 80-year lifespan showing deep territorial roots
+- Burial record of Manuela Cerpa Muñoz at Corinto, Pencahue, naming her parents, primary source for the 80-year lifespan and the parish location ([reference](../sources/corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/reference.md)).
+- [Manuela Cerpa Muñoz 1764 Maule burial](../sources/corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/reference.md).
+- [Chilean Cerpa line extension, 2026](../sources/chile-cerpa-lineage-extension-2026.md).
 
-## Research Priority
+## Open questions
 
-**HIGHEST PRIORITY:** Gregorio Cerpa investigation to:
-1. **Establish sibling connection** to Justo Cerpa's father
-2. **Map complete CERPA family network** in Maule region
-3. **Search for racial classifications** in Gregorio's records
-4. **Trace indigenous heritage markers** in colonial family network
-
-## Sources
-
-- [Manuela Cerpa Muñoz 1764 Maule Burial](../sources/corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/reference.md)
-- [Chilean CERPA Line Extension 2026](../sources/chile-cerpa-lineage-extension-2026.md)
+- Gregorio Cerpa is the key connection to extend the ancestry. Establish whether he was a sibling of Justo's unknown father.
+- Map the full Cerpa family network in the Maule region.
+- Search Gregorio's records for racial classifications, and trace indigenous heritage markers in the colonial family network.

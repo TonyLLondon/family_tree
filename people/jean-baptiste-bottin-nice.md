@@ -16,35 +16,34 @@ research_status: unconfirmed_parent
 
 # Jean-Baptiste Bottin
 
-**Jean-Baptiste** (*Joannes Baptista Bottan* in the Latin register) is named as father of **Carolus** and **Isabella** on **7 May 1829**, parish **S. Bartolomeo**, Nice, with wife **Francisca Gilli** ([Françoise Gilli](francesca-gilli-bottin-nice.md)). **Carolus** is [Charles Bottin](charles-bottin.md), father of [Julien Bottin](julien-bottin.md), on the same parish sequence (**1829** birth act; **1853** names Carlo as Julien’s father).
+Jean-Baptiste Bottin lived in Nice in the early nineteenth century, and the parish registers of S. Bartolomeo give his name in Latin as Joannes Baptista Bottan. On 7 May 1829 the parish named him as the father of twins, Carolus and Isabella, who had been born on 6 May. Their mother was [Françoise Gilli](francesca-gilli-bottin-nice.md), recorded in the Latin register as Francisca. Carolus grew up to be [Charles Bottin](charles-bottin.md), and in 1853 a baptism names Carlo as the father of [Julien Bottin](julien-bottin.md).
 
-Parents **Joanne Baptista Bottin** and **Birgitta Baptista Stoudo** appear on **16 Jul 1816** when the parish baptizes a **namesake son** **Joannes Baptista Bottin** (born **15 Jul 1816**) — [register spread](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-jb1816-00028.jpg) (**pp. 245–246**, film **9101848**). The act names that couple only as parents of the infant Joannes Baptista. The tree links him to them by inference from the shared names (about **85%** on parish linkage; see [Joanne Battista Bottin](joanne-baptiste-bottin-pere-nice.md) and [Brigitte Stoudo](brigitte-stoudo-nice.md)), so the parent link is **unconfirmed**: his own baptism has not been found.
+His own baptism has not been found. His parents are given as [Joanne Baptista Bottin](joanne-baptiste-bottin-pere-nice.md) and [Birgitta Baptista Stoudo](brigitte-stoudo-nice.md), the same names as the parents of a namesake son, also called Joannes Baptista Bottin, who was baptised on 16 July 1816 after being born on 15 July. That baptism, in the register spread on pages 245–246 of film 9101848, names the couple only as the parents of the infant, and the link between this man and them is an inference from the shared names. The inference is put at about 85 per cent on the parish evidence, so the parent link stays unconfirmed until his own baptism turns up. The 1816 infant is not this man.
 
-On **27 May 1837** the register names **Joannes Baptista Bottin** and **Joannina Gilli ejus uxor** as godparents ([follow-up corpus](../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md)), tying **Joannina** to the same man as **Francisca Gilli** on the **1829** twin act (and raising questions alongside the **1833** **Elisabeth Masia** act).
-
-On **7 Dec 1834** the same parish records **Joanne Bottin** and **Theresia Vivando ejusdem uxor** as godparents for **Theresia Bellon** ([spread](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg)) — clerical **wife** wording for **Vivand**, not only the **1824** collateral godparent act.
-
-A later baptism on the same film names the same **Joanne Battista Bottin** with wife **Elisabetha Masia** and daughter **Ludovica** (born **16 Jun 1833**). That points to a **second marriage** or a naming collision still to be resolved on the registers.
+Later entries add to the picture without settling it. On 27 May 1837 the parish register names Joannes Baptista Bottin and "Joannina Gilli, his wife" as godparents, which ties Joannina to the same man as Françoise Gilli. On 7 December 1834 Joanne Bottin and Theresia Vivando, whom the register also calls his wife, stand as godparents to Theresia Bellon. The wife wording is the clerk's, and it is not only the 1824 godparent act in which Vivand appears as a collateral. A baptism on the same film, in 1833, names him with a wife called Elisabetha Masia and a daughter Ludovica, born on 16 June 1833. That suggests a second marriage, or two men with the same name, and the registers have not yet resolved which.
 
 ## Family
 
-- Parents: [Joanne Battista Bottin](joanne-baptiste-bottin-pere-nice.md) · [Brigitte Stoudo](brigitte-stoudo-nice.md).
-- With [Françoise Gilli](francesca-gilli-bottin-nice.md): **Angela Maria** (b. **8 Dec 1824**, [baptism act](../sources/corpus/nice-gilli-baudouin-followup-2026/images/angela-maria-bottin-baptism-1824-reg315-316.jpg)); [Charles Bottin](charles-bottin.md) and twin **Isabella** (1829 act).
-- Namesake, off tree: **Joannes Baptista** (b. **15 Jul 1816**), named with the same parents as above.
-- With **Elisabeth Masia** (second union — marriage/burial not yet on act): **Ludovica** (1833).
-
-## Evidence
-
-- [Carlo/Charles baptism 1829](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md)
-- [Julien (Giuliano) baptism 1853](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md) — son **Carlo** = Charles.
-- [Ludovica Bottin baptism 1833](../sources/corpus/nice-bottin-ludovica-baptism-1833/reference.md) — same father × **Elisabeth Masia**; godparents **Pierre Bottin** and **Ludovica**
-- [Gilli / Bottin follow-up 2026](../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md) — **1837** godparents with **Joannina Gilli**
-- **1816** namesake son act: [sb1814-jb1816-00028.jpg](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-jb1816-00028.jpg)
-- **Tree:** **I740** · birth **F271**; union **F270** → **I138** (Charles).
+His parents were [Joanne Battista Bottin](joanne-baptiste-bottin-pere-nice.md) and [Brigitte Stoudo](brigitte-stoudo-nice.md), a link that rests on the shared names. With Françoise Gilli he had Angela Maria, born on 8 December 1824, and the twins Charles and Isabella. With Elisabeth Masia he had Ludovica, born on 16 June 1833. Another child of the same name, Joannes Baptista, was baptised in 1816 and is not this man.
 
 ## Open questions
 
-- Own baptism — not found. **9101848** **1re période** begins **2 Jan 1814**; he has children from **1824**, so a birth before that is likely but not shown (earlier S. Bartolomeo volume or AD06). Index **Bottin Joannes Baptista → 246** is the **1816** namesake son, not this man.
-- Marriage to **Françoise Gilli** — **not** in S. Bartolomeo **1re** or **2e** matrimoni indexes **1814–1837**; **1re** register **closes 18 Oct 1824** ([mat1-00246.jpg](../sources/corpus/nice-gilli-baudouin-followup-2026/images/mat1-00246.jpg)). Union proved by **1824** **conjuges** act; **1834** **Vivando uxor** and **1837** **Gilli uxor** on godparent lines still need reconciling with **1833** **Masia**.
-- Marriage to **Elisabeth Masia** (or burial of Gilli between 1829 and 1833).
-- Other children besides Charles, Isabella, and Ludovica (same Bottin cluster on film **9101673** / **9101848**).
+When was he born? His own baptism is not in the register volume checked so far (film 9101848, first period, which begins on 2 January 1814). Since his children start in 1824, an earlier birth is likely but not shown, and the earlier St Bartolomeo volume or the departmental archive (AD06) has not been checked. The 1816 namesake son is not this man.
+
+Was he married to Françoise Gilli, and when? No marriage act between them appears in the parish marriage indexes for 1814 to 1837, and the first marriage register closes on 18 October 1824. Their union rests on the 1824 baptism, which names them as spouses. The 1834 and 1837 godparent entries, and the 1833 entry with Elisabeth Masia, still need reconciling.
+
+Did Françoise die before 1833, or did he marry Elisabeth Masia while Françoise was still living? The register does not say.
+
+Which other children belong to him? The same cluster of Bottin entries on films 9101673 and 9101848 may hold more.
+
+## Evidence
+
+- [Carlo/Charles baptism, 1829](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md).
+- **Tree:** **I740**; birth **F271**; union **F270** → **I138** (Charles).
+- [Julien (Giuliano) baptism, 1853](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md), which names Carlo as father.
+- [Ludovica Bottin baptism, 1833](../sources/corpus/nice-bottin-ludovica-baptism-1833/reference.md), with Elisabeth Masia; godparents Pierre Bottin and Ludovica.
+- [Gilli and Bottin follow-up, 2026](../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md), including the 1837 godparents.
+- Register spread for the 1816 namesake baptism, pages 245–246, film 9101848 ([image](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-jb1816-00028.jpg)).
+- Register entry for the 1834 godparents ([image](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg)).
+- Baptism of Angela Maria, 1824 ([image](../sources/corpus/nice-gilli-baudouin-followup-2026/images/angela-maria-bottin-baptism-1824-reg315-316.jpg)).
+- Marriage register page, 1824 ([image](../sources/corpus/nice-gilli-baudouin-followup-2026/images/mat1-00246.jpg)).

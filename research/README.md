@@ -12,6 +12,7 @@ These are **not** primary or secondary sources. Stable claims belong in **`peopl
 |--------|----------|
 | `iran-qajar/` | Qajar-era context: medicine, military, Armenian officers; Cormick source sweeps; Tamar portrait research |
 | `genealogy-roche/` | Roche parentage memos (e.g. Catherine Mary Roche) |
+| `person-notes/` | Working notes moved off individual person pages, one file per person |
 | `addobbati/` | Addobbati family (Zara/Dalmatia) research |
 | `stump/` | Stump family Swiss-origin research |
 | `eylandt/` | Eylandt surname research (Tallinn/Riga) |

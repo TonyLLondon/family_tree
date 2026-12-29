@@ -13,21 +13,14 @@ mother: henriette-bottin
 
 # Jacques Arnaud Stump
 
-**Jacques**—**Jacque** on the Henderson chart—was **Morges-born** in **February 1920**, youngest **Stump** son of **[Étienne](etienne-stump.md)** and **[Henriette](henriette-bottin.md)** in the decade when the family was already threading **Switzerland** and **Persia**. He died **November 2013** at **Villars-sur-Ollon**, a Vaud resort town—alpine air, old age, the Swiss bookend to a Tehran childhood he shared with **[Robert](robert-marc-murard-stump.md)** and his brothers.
+Jacques Arnaud Stump was born in Morges, Switzerland, on 10 February 1920, the youngest son of [Étienne Stump](etienne-stump.md) and [Henriette Bottin](henriette-bottin.md). His parents were staying in Morges at the time. A column of the civil register in a 1920 Morges journal records him as Jacques-Armand Stump, born there to Étienne and Henriette, who were staying in the town ([notice](../sources/corpus/1920-journal-morges-jacques-stump-birth/reference.md)).
 
-Spouse and further descendants: see **Tree id** below (working-tree union **F185**).
+He grew up in Tehran in the years when the family was moving between Switzerland and Persia. He shared that childhood with his brother [Robert Marc Murard Stump](robert-marc-murard-stump.md) and his other brothers, [Theodore Stump](theodore-stump.md) and [Jean Stump](jean-stump.md). His sibling [Irene Stump](irene-stump.md) is also listed among the children of the family.
 
-## Family
-
-- Parents: [Étienne Stump](etienne-stump.md); [Henriette Bottin](henriette-bottin.md).
-- Siblings: [Robert Marc Murard Stump](robert-marc-murard-stump.md), [Theodore Stump](theodore-stump.md), [Jean Stump](jean-stump.md), [Irene Stump](irene-stump.md).
+He died on 20 November 2013 at Villars-sur-Ollon, a resort town in the canton of Vaud. 
 
 ## Evidence
 
-- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
-- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier titled for Jacques ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
-- **Tree id:** **I395**. Child of **F6**; marriage **F185**.
-
-## Birth notice
-
-The Morges civil-register column records **Jacques-Armand Stump**, born there on **10 February 1920** to Étienne and Henriette, who were staying in the town ([notice](../sources/corpus/1920-journal-morges-jacques-stump-birth/reference.md)).
+- [Stump family tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md), which gives him as Jacque.
+- Swiss Federal Archives, Tehran immatriculation series: no dossier under his name ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
+- Morges birth notice, 1920 ([notice](../sources/corpus/1920-journal-morges-jacques-stump-birth/reference.md)).

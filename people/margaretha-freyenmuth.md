@@ -17,31 +17,18 @@ children:
 
 # Margaretha Freyenmuth
 
-Anna Margaretha Freyenmuth was christened **15 September 1743** at **Wigoltingen** (Wagerswil, Engwang), Thurgau (FVVF-NX7), daughter of **Hans Jacob Freyenmuth** and **Anna Margaretha Keller**. She married [Hans Conrad Haag](hans-conrad-haag.md) on 12 December 1765 and was mother of [Anna Margaretha Hagg](anna-margaretha-hagg.md).
+Anna Margaretha Freyenmuth was christened on 15 September 1743 at Wigoltingen (Wagerswil, Engwang) in Thurgau, the daughter of Hans Jacob Freyenmuth and Anna Margaretha Keller. On 12 December 1765 she married [Hans Conrad Haag](hans-conrad-haag.md), and she was the mother of [Anna Margaretha Hagg](anna-margaretha-hagg.md).
 
-The working tree gives the christening date as 15 October 1743, one month off from the indexed record's September. Two independent FamilySearch collections agree on September.
+The christening date has one disagreement. A working copy gives 15 October 1743, a month after the indexed record's September. Two independent indexes agree on September.
 
-## Life
-
-- **15 Sep 1743** — Christened at Wigoltingen (Wagerswil, Engwang), Thurgau.
-- **12 Dec 1765** — Marriage to Hans Conrad Haag.
-- **Death** — flagged without date in the working tree extract.
-
-## Family
-
-- Parents: Hans Jacob Freyenmuth; Anna Margaretha Keller.
-- Husband: [Hans Conrad Haag](hans-conrad-haag.md).
-- Children include [Anna Margaretha Hagg](anna-margaretha-hagg.md); see union F92 for the full sibling list.
+Her death is noted without a date.
 
 ## Evidence
 
-| Record | Event | Reference |
-|--------|-------|-----------|
-| FVVF-NX7 | Baptism — 15 Sep 1743, Wigoltingen | [reference](../sources/corpus/1743-baptism-margaretha-freyenmuth-wigoltingen/reference.md) |
-| FVJZ-3ZV | Marriage — Haag × Freyenmuth, 1765 | [reference](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md) |
-
-**Tree id:** **I183** — union **F92**; FamilySearch **K81F-HS2**.
+- Baptism at Wigoltingen, 1743 ([reference](../sources/corpus/1743-baptism-margaretha-freyenmuth-wigoltingen/reference.md))
+- Marriage to Hans Conrad Haag, 1765 ([reference](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md))
 
 ## Open questions
 
-- Hans Jacob Freyenmuth's parents and other vital records.
+- Who were Hans Jacob Freyenmuth's parents, and what other vital records survive for him?
+- When and where did Margaretha die?

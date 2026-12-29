@@ -8,13 +8,12 @@ sex: "F"
 
 # Maria Estrada
 
-**Tree:** **I731** — research stub **only**. There is **no union in `family-tree.json`** linking her to **Isidro Mora** or to **I701** until a primary record is transcribed and reconciled with Valentin’s mother’s chronology.
+Maria Estrada is known only from church indexes. An 1818 marriage record names a María Estrada as the mother of a bride, Mª Ysabel Mora, and an 1877 burial record for Isabel Mora names the mother as Maria Mora. Whether these entries refer to the same woman has not been settled.
 
-## Indexed mentions
+The family tree does not yet link her to Isidro Mora, or to Valentín's mother, until a primary record is checked.
 
-The **1818 marriage** cluster indexes **María Estrada** as mother of the bride “Mª Ysabel Mora”; the **1877 burial** for Isabel Mora indexes the mother as **Maria Mora**. Discussion: [fs-6rq6-zsqw-ignacio-isabel-marriage-1818](../sources/corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md), [fs-6y8r-3qpv-isabel-mora-burial-1877](../sources/corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/reference.md).
+## Evidence
 
-## Sources
-
-- [chile-mora-line-evidence-status-2026](../sources/chile-mora-line-evidence-status-2026.md)
-- References linked above
+- [1818 marriage record cluster](../sources/corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md)
+- [1877 burial record for Isabel Mora](../sources/corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/reference.md)
+- [Mora line evidence status](../sources/chile-mora-line-evidence-status-2026.md)

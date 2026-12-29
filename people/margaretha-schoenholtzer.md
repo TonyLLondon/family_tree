@@ -13,56 +13,20 @@ status: hypothesis
 
 # Margaretha Schoenholtzer (c. 1675)
 
-**Margaretha Schoenholtzer** was a Swiss woman from **Sulgen**, **Thurgau** in the late 17th century. She married [Johannes Mockh](johannes-mockh-1662.md) and became the mother of [Margreth Mockh](margreth-mockh.md) (baptized 1706), establishing the maternal lineage in Generation 11 that would eventually connect to the STUMP family through her daughter's marriage to the Jung family.
+**A correction on the line of descent:** the Anna Margaretha Jung of this family, christened in 1731, was [buried in 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md). The Stump line descends from [a different woman of the name](anna-margaretha-jung.md), christened in 1735, so this family is no longer shown to be ancestral.
 
-## Life
+Margaretha Schoenholtzer was a Swiss woman from Sulgen in Thurgau in the late seventeenth century. Her birth date of about 1675 is an estimate, drawn from her marriage and her children's dates. She married [Johannes Mockh](johannes-mockh-1662.md) (1662-1736), probably around 1700. Their daughter [Margreth Mockh](margreth-mockh.md) was baptised at Sulgen on 10 January 1706, and this establishes the maternal lineage in Generation 11.
 
-**c. 1675** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from marriage and children's dates).
+Margreth married [Hans Ulrich Jung](hanss-ulrich-jung.md) (born about 1700), and their daughter was [Anna Margaretha Jung, born 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md).
 
-**c. 1700** — Marriage to [Johannes Mockh](johannes-mockh-1662.md) (1662-1736).
+The Schoenholtzer surname appears in several Swiss records of the late seventeenth and early eighteenth centuries, particularly in Thurgau canton. Her marriage to Johannes Mockh joined two established local families in Sulgen, a typical pattern of Swiss marriage in this period. The family is documented in the Sulgen area from the 1670s generation onward.
 
-**10 Jan 1706** — Birth of daughter [Margreth Mockh](margreth-mockh.md) in Sulgen.
-
-## Family
-
-**Marriage:**
-- Husband: [Johannes Mockh](johannes-mockh-1662.md) (1662-1736) - established Sulgen family
-
-**Children:**
-- [Margreth Mockh](margreth-mockh.md) (baptized 10 Jan 1706, Sulgen) - married Hans Ulrich Jung
-
-**Extended Family Through Daughter:**
-- Son-in-law: [Hans Ulrich Jung](hanss-ulrich-jung.md) (b. c. 1700)
-- Granddaughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (1731-1807) - married into STUMP family
-- Great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
-- Great-great-grandson: [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800-?)
+This entry is a hypothesis. Her birth record, her parents, her marriage record and her death are not yet found.
 
 ## Evidence
 
-**Primary Sources:**
-- **Daughter's baptism record:** Margaretha Mockh, 10 Jan 1706, parents Johannes Mockh & Margaretha Schoenholtzer · [reference](../sources/corpus/margreth-mockh-baptism-1706/reference.md) · FamilySearch FVKY-22N
+- Baptism record of Margreth Mockh, 10 January 1706, Sulgen, with parents Johannes Mockh and Margaretha Schoenholtzer: [reference](../sources/corpus/margreth-mockh-baptism-1706/reference.md).
 
-## Research Notes (2026-04-11)
+## Open questions
 
-**Schoenholtzer Family Background:**
-The Schoenholtzer surname appears in multiple Swiss records of the late 17th and early 18th centuries, particularly in Thurgau canton. Margaretha's marriage to Johannes Mockh united two established local families in the Sulgen community.
-
-**Maternal Heritage Contribution:**
-Through Margaretha Schoenholtzer, subsequent generations of the Mockh-Jung-STUMP lineages carry Swiss Schoenholtzer ancestry from the 1670s generation. Her heritage contributed to over 130 years of documented descendants in the Sulgen area.
-
-**Swiss Family Alliances:**
-Margaretha's marriage to Johannes Mockh (who lived 1662-1736) demonstrates the typical Swiss pattern of marriages between established local families, creating lasting community bonds across multiple generations.
-
-**Generation 11 Significance:**
-As a Generation 11 ancestor, Margaretha Schoenholtzer represents one of the earliest documented maternal ancestors in this lineage, contributing both genetic heritage and cultural traditions to the expanding family tree.
-
-## Open Questions
-
-- Birth record and parents of Margaretha Schoenholtzer
-- Marriage record to Johannes Mockh with date and details
-- Death date and burial location in Sulgen
-- Schoenholtzer family origins and background in Thurgau
-- Additional children beyond Margreth Mockh
-- Siblings and extended Schoenholtzer family connections
-- Social and economic status of the Schoenholtzer family
-- Religious practices and community involvement in Sulgen parish
+Her birth record and parents are not identified, and neither is her marriage record or its date. Her death and burial in Sulgen are unknown. Her other children, her siblings, and the Schoenholtzer family's origins and standing in Thurgau are all unrecorded. Her social and economic status, and her religious life and community involvement in the Sulgen parish, are also unrecorded.

@@ -19,33 +19,18 @@ children:
 
 # Hans Conrad Haag
 
-Hans Conrad Haag was baptised **24 June 1742** at **Hüttwilen**, Thurgau (6F83-6YDJ), son of **Johann Conrad Haag** and **Anna Barbara Erbig**. He married [Margaretha Freyenmuth](margaretha-freyenmuth.md) in **1765** (FVJZ-3ZV), and they had at least eight children including [Anna Margaretha Hagg](anna-margaretha-hagg.md), who married [Hans Ulrich Stump](hans-ulrich-stump.md). Hans Conrad was buried **15 September 1803** at Hüttwilen (6F87-6D7N), aged sixty-one.
+Hans Conrad Haag was baptised on 24 June 1742 in Hüttwilen, Thurgau, the son of Johann Conrad Haag and Anna Barbara Erbig (also written Erbin).
 
-## Life
+He married [Margaretha Freyenmuth](margaretha-freyenmuth.md) in 1765; a working copy gives the wedding day as 12 December. The couple had at least eight children, including [Anna Margaretha Hagg](anna-margaretha-hagg.md), who married [Hans Ulrich Stump](hans-ulrich-stump.md).
 
-- **24 Jun 1742** — Baptised Hüttwilen, Thurgau.
-- **1765** — Marriage to Margaretha Freyenmuth (working tree gives 12 December 1765).
-- **15 Sep 1803** — Buried Hüttwilen.
-
-## Family
-
-- Parents: Johann Conrad Haag; Anna Barbara Erbig (Erbin).
-- Wife: [Margaretha Freyenmuth](margaretha-freyenmuth.md).
-- Children include [Anna Margaretha Hagg](anna-margaretha-hagg.md); see union F92 for the full sibling list.
+He was buried in Hüttwilen on 15 September 1803, aged sixty-one.
 
 ## Evidence
 
-**Swiss parish records:**
-
-| Record | Event | Source record |
-|--------|-------|--------|
-| 6F83-6YDJ | Baptism — 24 Jun 1742, Hüttwilen | [reference](../sources/corpus/1742-baptism-hans-conrad-haag-hüttwilen/reference.md) |
-| FVJZ-3ZV | Marriage — 1765, Haag × Freyenmuth | [reference](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md) |
-| 6F87-6D7N | Burial — 15 Sep 1803, Hüttwilen | [reference](../sources/corpus/1803-burial-hans-conrad-haag-hüttwilen/reference.md) |
-
-**Tree id:** **I182** — union **F92**; FamilySearch **KC92-TYB**.
+- Baptism at Hüttwilen, 1742 ([reference](../sources/corpus/1742-baptism-hans-conrad-haag-hüttwilen/reference.md))
+- Marriage to Margaretha Freyenmuth, 1765 ([reference](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md))
+- Burial at Hüttwilen, 1803 ([reference](../sources/corpus/1803-burial-hans-conrad-haag-hüttwilen/reference.md))
 
 ## Open questions
 
-- **Johann Conrad Haag** (father): no baptism found; he had a daughter Anna Barbara b. 1713, so he was born by c. 1690. His marriage to Anna Barbara Erbig/Erbin is indexed (FVJC-RPD).
-- Margaretha Freyenmuth's parents and baptism not yet found.
+- When was Johann Conrad Haag born? His baptism has not been found, but a daughter, Anna Barbara, was born in 1713, which puts his birth at about 1690 or earlier.

@@ -1,3 +1,8 @@
+---
+card_image: media/docs/miguel-cerpa-gonzalez.jpg
+card_focal: [0.5, 0.3]
+---
+
 # Finding Helia's Indigenous Ancestry
 
 **A genealogical detective story: Tracing Picunche/Mapuche heritage through four Chilean colonial lineages**

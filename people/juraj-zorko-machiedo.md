@@ -21,19 +21,12 @@ children:
 
 # Juraj-Zorko Machiedo
 
-Mining engineer; younger brother of **[Dr. Jerko Machiedo](jerko-machiedo.md)**. Father of **[Tatiana Machiedo](tatiana-machiedo.md)** (*Tatjana-Tanja*) and **[Sergije Makiedo](sergije-makiedo.md)**.
-
-## Life (from published genealogy)
-
-Per **Kovačić 2014**, born **1879**, died **Zagreb 1963**. Studied **mining engineering in Graz** (then “Štajerski Gradac”); worked first for the **Dalmatian government**, later **in private practice**.
+Juraj-Zorko Machiedo was born in 1879 on Hvar, in Dalmatia, then part of Austria-Hungary. He died in Zagreb in 1963. He was a mining engineer and the younger brother of [Dr Jerko Machiedo](jerko-machiedo.md). He studied mining engineering at Graz, which was then called Štajerski Gradac. He worked first for the Dalmatian government and later in private practice. His dates and career come from a family history published by Kovačić in 2014.
 
 ## Family
 
-- Parents: **Lauro Machiedo** (1851–1918) and **Magdalena “Mandina” Novak** “Bonaparte” (1855–1920, Zadar/Arbanasi) — *no separate `people/` stubs*.
-- Siblings: **Jerko**, **Ružica**, **Kreuza** (Kovačić).
-- Wife: **[Graziella Nakic d’Osljak](graziella-nakic-d-osljak.md)**.
-- Children: **Maksim** (1907–1917, Florence), **Sergije**, **Tatjana-Tanja** (later [Zerauschek](riccardo-zerauschek.md)), **Isabella “Cinci”** (later Capanna).
+His parents were Lauro Machiedo (1851–1918) and Magdalena "Mandina" Novak, known as Bonaparte (1855–1920), who lived in Zadar and Arbanasi. His brothers and sisters were Jerko, Ružica and Kreuza. He married [Graziella Nakic d'Osljak](graziella-nakic-d-osljak.md). Their children were Maksim (1907–1917, Florence), [Sergije Makiedo](sergije-makiedo.md), [Tatjana-Tanja](tatiana-machiedo.md), who later became a Zerauschek and married into the family of [Riccardo Zerauschek](riccardo-zerauschek.md), and Isabella "Cinci", who later became Capanna.
 
 ## Evidence
 
-- [kovacic-2014-rod-machiedo-hvar](../sources/kovacic-2014-rod-machiedo-hvar.md) · [full record](../sources/corpus/kovacic-2014-rod-machiedo-hvar/) — print **~237–238**; [reference](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).
+- Kovačić, *Rod Machiedo* (2014), the family history of the Machiedo family of Hvar: [source card](../sources/kovacic-2014-rod-machiedo-hvar.md), [full record](../sources/corpus/kovacic-2014-rod-machiedo-hvar/) and [reference](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).

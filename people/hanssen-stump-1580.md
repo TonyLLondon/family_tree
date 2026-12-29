@@ -17,103 +17,40 @@ children:
 
 # Hanssen Stump (c. 1580)
 
-**Hanssen Stump** (born c. 1580, died 27 May 1647) was the **earliest confirmed direct ancestor** in the STUMP lineage. He lived his entire documented life in **Sulgen**, **Thurgau**, **Switzerland**, married at least three wives, and fathered at least eight documented children across four decades. Through his son [Jacob Stump](jacob-stump-1606.md) (1606), he is the progenitor of our continuous direct line.
+Hanssen Stump, born about 1580 and died on 27 May 1647, lived his whole documented life in Sulgen, in the canton of Thurgau. He married three times and had at least eight known children over some four decades. Through his son Jacob Stump, baptised on 23 October 1606, he is the earliest confirmed direct ancestor in the Stump line followed here.
 
-## Life
+He was born in or near Sulgen. Sulgen's Evangelisch-Reformierte Kirchenbuch begins in 1590, about ten years after his birth, so no baptism record survives for him, and no record names his father.
 
-**c. 1580** — Born in or near **Sulgen**, **Thurgau**, **Switzerland**. His birth predates the start of Sulgen's parish registers (which begin in 1590), so no baptism record exists.
+Several other Stump families were already in Sulgen in the 1590s: Blaesi Stumpp (children 1591–1601), Augustin Stumpp (children 1595–1602), Andreas Stumpp (a child in 1591) and Anstett Stumpp (children 1596–1604). Hanssen was probably a son or younger brother of one of these men, but this is unproven. A speculative link to [Cunrat Stump](cunrat-stump-1500s.md) of Zürich, around 1500, is also unproven.
 
-**c. 1604** — Marriage to [Annae Rued](annae-rued.md) (first wife).
+Around 1604 he married Annae Rued, of an established local Rued family, and their son Jacob was baptised in Sulgen in October 1606. The baptism record names the parents as "Hanssen Stump" and "Annae Rued". A daughter, Elisabeth, was born around 1610; that estimate comes from her marriage in 1630.
 
-**23 Oct 1606** — Birth of son [Jacob Stump](jacob-stump-1606.md) in Sulgen.
+Around 1620, after Annae Rued's death or separation from him, he married Barbel Frue. Their daughters Margret (born 11 December 1623), Catharina (1 April 1627) and Elssbeth (15 March 1628) were born to them.
 
-**c. 1610** — Birth of daughter **Elisabeth Stump** (estimated from her 1630 marriage).
+Around 1625 he married Cathrin Bommeli, his third wife, also given as Drin Bommeli. Their children were Hanss, born 2 December 1627; Hanns, born 29 April 1630, whose record gives the mother as Drin Bommeli, the same wife under a variant name; and Jacob, born 3 March 1633. Sequential deaths of wives were common in this period.
 
-**c. 1620** — Marriage to **Barbel Frue** (second wife), after death or separation from Annae Rued.
+On 2 November 1630 his daughter Elisabeth married Uli Muntz, son of Ulrich Muntz, at Sulgen. The marriage record names the bride's father as "Hans Stumpen". On 8 June 1643 a younger son, Hannss, married Anna Häberlin, daughter of Jörg Häberli. That record names the groom's father as "Hanss St[ump]".
 
-**11 Dec 1623** — Birth of daughter **Margret Stump** with Barbel Frue.
+During the 1629 plague five Stump family members died, but Hanssen lived until 1647, which suggests some isolation or immunity during the crisis. A separate Hannss Stumpe died in Sulgen on 2 October 1629, during the plague. He was probably Hanssen's brother, cousin or nephew, and not the Hanssen who lived until 1647. The [Sulgen corpus note on the 1629 burials](../sources/corpus/sulgen-stump-1596-and-1629/reference.md) covers this entry.
 
-**1 Apr 1627** — Birth of daughter **Catharina Stump** with Barbel Frue.
+He died in Sulgen on 27 May 1647 and was buried the same day, as "Hannss Stump".
 
-**15 Mar 1628** — Birth of daughter **Elssbeth Stump** with Barbel Frue.
-
-**c. 1625** — Marriage to **Cathrin Bommeli** (third wife).
-
-**2 Dec 1627** — Birth of son **Hanss Stump** with Cathrin Bommeli.
-
-**29 Apr 1630** — Birth of son **Hanns Stump** with Drin Bommeli (same wife, variant name).
-
-**2 Nov 1630** — Daughter **Elisabeth Stump** married **Uli Muntz**, son of Ulrich Muntz, in Sulgen. The marriage record names the bride's father as "Hans Stumpen."
-
-**3 Mar 1633** — Birth of son **Jacob Stump** with Cathrin Bommeli.
-
-**8 Jun 1643** — A younger son **Hannss Stump** married **Anna Häberlin** (daughter of Jörg Häberli). The marriage record names the groom's father as "Hanss St[ump]."
-
-**27 May 1647** — Died in **Sulgen**. Buried same day.
+Through his son Jacob, the line runs to [Augustin Stump](augustin-stump-1628.md) (baptised 1628, grandson), [Caspar Stump](caspar-stump-1662.md) (1662, great-grandson), [Hans Conrad Stump](hans-conrad-stump-1697.md) (1697, fourth generation), [Hans Konrad Stump](hs-konrad-stump.md) (1730, fifth generation) and [Hans Jacob Stump](hans-jacob-stump-1800.md) (born 1800, eighth generation; date of death not known).
 
 ## Family
 
-**Marriages:**
-1. **Annae Rued** (first wife, married c. 1604) — established local Rued family
-2. **Barbel Frue** (second wife, married c. 1620)
-3. **Cathrin Bommeli** / Drin Bommeli (third wife, married c. 1625)
-
-**Children (documented):**
-
-With **Annae Rued:**
-- [Jacob Stump](jacob-stump-1606.md) (baptized 23 Oct 1606) — **our direct ancestor**
-- **Elisabeth Stump** (c. 1610, married Uli Muntz 2 Nov 1630)
-
-With **Barbel Frue:**
-- **Margret Stump** (baptized 11 Dec 1623)
-- **Catharina Stump** (baptized 1 Apr 1627)
-- **Elssbeth Stump** (baptized 15 Mar 1628)
-
-With **Cathrin Bommeli:**
-- **Hanss Stump** (baptized 2 Dec 1627)
-- **Hanns Stump** (baptized 29 Apr 1630)
-- **Jacob Stump** (baptized 3 Mar 1633)
-
-**Extended Lineage Through Son Jacob:**
-- Grandson: [Augustin Stump](augustin-stump-1628.md) (baptized 1628)
-- Great-grandson: [Caspar Stump](caspar-stump-1662.md) (baptized 1662)
-- 4th generation: [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 1697)
-- 5th generation: [Hans Konrad Stump](hs-konrad-stump.md) (baptized 1730)
-- 8th generation: [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800–?)
+Hanssen had three wives: [Annae Rued](annae-rued.md), by whom he had [Jacob Stump](jacob-stump-1606.md) and Elisabeth; Barbel Frue, by whom he had Margret, Catharina and Elssbeth; and Cathrin Bommeli, by whom he had Hanss, Hanns and Jacob.
 
 ## Evidence
 
 - [Baptism of Jacob Stump, 1606](../sources/corpus/jacob-stump-baptism-1606/reference.md): a second Jacob was baptised the same autumn to other parents.
-**Primary Sources:**
-- **Son Jacob's baptism:** 23 Oct 1606, Sulgen, parents "Hanssen Stump" & "Annae Rued" · FamilySearch FV8P-D8C
-- **Daughter Elisabeth's marriage:** 2 Nov 1630, Sulgen, bride's father "Hans Stumpen" · FamilySearch 68VB-LZPG (record not yet saved to the vault)
-- **Son Hannss's marriage:** 8 Jun 1643, Sulgen, groom's father "Hanss St[ump]" · FamilySearch 68VB-J8Y1
-- **Children with Barbel Frue:** Margret (FV8P-6V9, 1623), Catharina (FV8P-FX3, 1627), Elssbeth (FVKY-5JQ, 1628)
-- **Children with Cathrin Bommeli:** Hanss (FV8P-NM2, 1627), Hanns (FV8P-S9H, 1630), Jacob (FV8P-Q4N, 1633)
-- **Burial record:** "Hannss Stump", 27 May 1647, Sulgen · FamilySearch 68VY-9MLJ
-
-## Research Notes (2026-04-11)
-
-**Why No Baptism Record Exists:**
-The Sulgen Evangelisch-Reformierte Kirchenbuch begins in **1590**. Hanssen was born c. 1580, approximately ten years before systematic parish record-keeping started. His baptism is simply not in the surviving registers.
-
-**Connection to Earlier STUMP Families — Unresolved:**
-Multiple STUMP families were established in Sulgen by the 1590s: **Blaesi Stumpp** (children 1591–1601), **Augustin Stumpp** (children 1595–1602), **Andreas Stumpp** (child 1591), **Anstett Stumpp** (children 1596–1604). Hanssen (c. 1580) was likely a son or younger brother of one of these patriarchs, but no record directly names his father. A speculative connection to [Cunrat Stump](cunrat-stump-1500s.md) (c. 1500, Zürich) remains unproven.
-
-**Three Marriages:**
-The baptism records reveal three distinct wives across Hanssen's long life (c. 1580–1647): Annae Rued for the earliest children (c. 1604–1610), Barbel Frue for children in the 1620s, and Cathrin/Drin Bommeli for later children (1627–1633). Sequential mortality of wives was common in this period.
-
-**1629 Plague Survivor:**
-While five STUMP family members died in the 1629 plague epidemic, Hanssen survived until 1647, suggesting he had some measure of isolation or immunity during the crisis.
-
-**Another Hannss Stumpe (d. 1629):**
-A separate "Hannss Stumpe" died 2 Oct 1629 in Sulgen during the plague (FamilySearch 68VT-5XDL). This was likely Hanssen's brother, cousin, or nephew — not our Hanssen who lived until 1647.
+- Sulgen parish records, 1606–1647: the baptism of Jacob (23 October 1606, parents "Hanssen Stump" and "Annae Rued"); the marriage of Elisabeth to Uli Muntz (2 November 1630, bride's father "Hans Stumpen"); the marriage of Hannss to Anna Häberlin (8 June 1643, groom's father "Hanss St[ump]"); the burial of "Hannss Stump" (27 May 1647). Baptisms of the children with Barbel Frue (Margret, Catharina, Elssbeth) and with Cathrin Bommeli (Hanss, Hanns, Jacob) are in the same registers. The record numbers for each entry are in the [research notes](../research/person-notes/hanssen-stump-1580.md).
 
 ## Open Questions
 
-- Parents of Hanssen Stump — born before parish records began
-- Relationship to the 1560s STUMP patriarchs (Blaesi, Tomas, Augustin, Andreas, Anstett)
-- Connection to [Cunrat Stump](cunrat-stump-1500s.md) (c. 1500, Zürich) and the Zällerin surname overlap
-- Identity of "Hannss Stumpe" who died in 1629 plague
-- Whether Hanssen arrived in Sulgen or was born there
-- Possible connection to St. Gallen STUMP families (Hanns Stump, children 1539–1549)
+- Parents of Hanssen Stump, who was born before parish records began.
+- Relationship to the 1560s Stump patriarchs (Blaesi, Tomas, Augustin, Andreas, Anstett).
+- Connection to [Cunrat Stump](cunrat-stump-1500s.md) (c. 1500, Zürich) and the overlap with the Zällerin surname.
+- Identity of "Hannss Stumpe", who died in the 1629 plague.
+- Whether Hanssen arrived in Sulgen or was born there.
+- Possible connection to St. Gallen Stump families (Hanns Stump, children 1539–1549).

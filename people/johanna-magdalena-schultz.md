@@ -16,23 +16,16 @@ children:
 
 # Johanna Magdalena Schultz
 
-Wife of [Sigmund Johann Bartholomaus Erbe](sigmund-johann-bartholomaus-erbe.md) and grandmother of [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md). **Ohrdruf** (Thuringia) anchors her birth; she died **28 August 1803** per the import.
+Johanna Magdalena Schultz was born on 23 October 1749 in Ohrdruf, in Thuringia, and died on 28 August 1803. Her parents were [Johann Andreas Schultz](johann-andreas-schultz.md) and [Anna Magdalena](anna-magdalena.md). Ohrdruf's history is tied to Saxe-Gotha-Altenburg and, later, to Saxe-Coburg and Gotha.
 
-## Life
+She married [Sigmund Johann Bartholomaus Erbe](sigmund-johann-bartholomaus-erbe.md). Their son [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md) is the child named so far; the family records list further children, not named here.
 
-- **23 October 1749** — Born **Ohrdruf** (historically tied to **Saxe-Gotha-Altenburg** and later **Saxe-Coburg and Gotha** politics; church registers usually Lutheran).
-- **28 August 1803** — Died (place not filled in the lines transcribed here—complete from full tree pull or parish death entry).
-
-## Family
-
-- Parents: [Johann Andreas Schultz](johann-andreas-schultz.md); [Anna Magdalena](anna-magdalena.md).
-- Husband: [Sigmund Johann Bartholomaus Erbe](sigmund-johann-bartholomaus-erbe.md).
-- Children: [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md); further child rows in the working tree.
+The place of her death is not yet recorded.
 
 ## Evidence
 
-- **Tree id:** **I315** — unions **F149**, **F151** (birth family).
+- Family details from working records only; no parish entry is cited yet
 
 ## Open questions
 
-- **Siblings** under **F151** — other **CHIL** lines if any in a fuller tree record.
+- Did Johanna have brothers or sisters in her birth family? A fuller family record would show any.

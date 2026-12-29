@@ -13,62 +13,16 @@ status: hypothesis
 
 # Anna Sprenger (c. 1635)
 
-**Anna Sprenger** was a Swiss woman from **Sulgen**, **Thurgau** in the mid-17th century. She married [Thoma Mock](thoma-mock.md) and became the mother of [Johannes Mockh](johannes-mockh-1662.md) (baptized 1661), establishing the maternal lineage in **Generation 12** that would eventually connect to the Jung and STUMP families through subsequent marriages.
+**A correction on the line of descent:** the Anna Margaretha Jung of this family, christened in 1731, was [buried in 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md). The Stump line descends from [a different woman of the name](anna-margaretha-jung.md), christened in 1735, so this family is no longer shown to be ancestral.
 
-## Life
+Anna Sprenger was a Swiss woman from Sulgen in Thurgau, born around 1635. As with Anna Marstetter, that date is worked out from her marriage and her children's dates. She married [Thoma Mock](thoma-mock.md), who was born around 1630, around 1655.
 
-**c. 1635** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from marriage and children's dates).
+Their son [Johannes Mockh](johannes-mockh-1662.md) was born and baptised in Sulgen on 27 September 1661. The register spells his name "Johanness Mock". Through him the line runs to his wife, [Margaretha Schoenholtzer](margaretha-schoenholtzer.md), and to their granddaughter [Margreth Mockh](margreth-mockh.md), born 1706. Their great-granddaughter was [Anna Margaretha Jung, born 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), who married into the Altwigg family.
 
-**c. 1655** — Marriage to [Thoma Mock](thoma-mock.md).
+## Open questions
 
-**27 Sep 1661** — Birth of son [Johannes Mockh](johannes-mockh-1662.md) (recorded as "Johanness Mock") in Sulgen.
-
-## Family
-
-**Marriage:**
-- Husband: [Thoma Mock](thoma-mock.md) (b. c. 1630) - established Sulgen family
-
-**Children:**
-- [Johannes Mockh](johannes-mockh-1662.md) (baptized 27 Sep 1661, Sulgen) - continued Mockh lineage
-
-**Extended Family Through Son:**
-- Daughter-in-law: [Margaretha Schoenholtzer](margaretha-schoenholtzer.md)
-- Granddaughter: [Margreth Mockh](margreth-mockh.md) (1706-?)
-- Great-granddaughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (1731-1807)
-- Great-great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
-- Great-great-great-grandson: [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800-?)
+Her parents, her marriage record and her death are not yet found, and neither are any children besides Johannes.
 
 ## Evidence
 
-**Primary Sources:**
-- **Son's baptism record:** Johanness Mock, 27 Sep 1661, parents Thoma Mock & Anna Sprenger · [reference](../sources/corpus/johannes-mockh-baptism-1661/reference.md) · FamilySearch FV8G-VDQ
-
-## Research Notes (2026-04-11)
-
-**Sprenger Family Background:**
-The Sprenger surname appears in multiple Swiss records of the mid-17th century, particularly in Thurgau canton. Anna's marriage to Thoma Mock represents a union between two established local families in the Sulgen community during the post-Reformation period.
-
-**Maternal Heritage Contribution:**
-Through Anna Sprenger, subsequent generations of the Mockh-Jung-STUMP lineages carry Swiss Sprenger ancestry from Generation 12. Her heritage contributed to over 150 years of documented descendants in the Sulgen and broader Thurgau area.
-
-**Mid-17th Century Swiss Women:**
-Anna Sprenger's life exemplifies mid-17th-century Swiss rural women's experiences: marriage within established community networks, childbearing during the recovery period following the Thirty Years' War, and family continuity through significant social and economic changes.
-
-**Generation 12 Significance:**
-As a Generation 12 ancestor, Anna Sprenger represents one of the earliest documented maternal ancestors in the Mockh lineage, contributing both genetic heritage and cultural traditions to a family tree that would eventually span multiple Swiss and international locations.
-
-**Community Integration:**
-The Sprenger-Mock marriage alliance demonstrates the interconnected nature of Swiss parish communities during the 17th century, where families formed lasting bonds within established geographical and social boundaries spanning multiple generations.
-
-## Open Questions
-
-- Birth record and parents of Anna Sprenger
-- Marriage record to Thoma Mock with date and circumstances
-- Death date and burial location in Sulgen
-- Sprenger family origins and background in Thurgau
-- Additional children beyond Johannes Mockh
-- Siblings and extended Sprenger family connections
-- Social and economic status of the Sprenger family
-- Religious practices and community involvement in post-Reformation Sulgen
-- Occupation or trade connections within the Sprenger family
-- Property ownership or land records associated with the Sprenger name
+- Baptism of "Johanness Mock", 27 September 1661, parents Thoma Mock and Anna Sprenger ([reference](../sources/corpus/johannes-mockh-baptism-1661/reference.md))

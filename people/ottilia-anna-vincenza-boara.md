@@ -14,31 +14,19 @@ spouses:
 
 # Ottilia Anna Vincenza Boara
 
-Mother of [Ester Addobbati](ester-addobbati.md); wife of [Pietro Pio Addobbati](pietro-pio-addobbati.md). Full baptismal name **Ottilia Anna Vincenza** confirmed by the 1890 marriage register. Listed as **"Civile"** (civilian — i.e. no specific trade, gentry).
+Ottilia Anna Vincenza Boara was born on 14 April 1865 at Zara, Dalmatia, the daughter of [Simeone Vincenzo Boara](simeone-vincenzo-boara.md), a property owner, and [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md). She married [Pietro Pio Addobbati](pietro-pio-addobbati.md) at the Basilica Metropolitana in Zara on 12 February 1890, and the marriage register lists her as "Civile", with no trade given. She was the mother of [Ester Addobbati](ester-addobbati.md), and she is recorded as dying in 1937, a date that appears in only one family source so far.
 
-## Life
+Family photographs show her in later life. The portrait on the family chart is cropped from a snapshot, "Nonna Ottilia e Liana", of about 1922 to 1924, in which she wears a dark hat and coat and holds the toddler [Giuliana](giuliana-zerauschek-rivolta.md) by the sea ([photograph](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-and-liana.jpg)). A close-up portrait from the 1920s or 1930s shows her in dark clothing, with her hair pulled back and a strong, composed expression ([portrait](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-portrait.jpg)). A group photograph of about 1916 to 1920 shows the Addobbati family, with her husband seated and their children standing behind ([family group](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddoFam.jpg)).
 
-- **14 Apr 1865** — Born **Zara, Dalmatia** (same date on **1890** marriage register; working tree matches).
-- **12 Feb 1890** — Marriage **Basilica Metropolitana, Zara** to Pietro Pio Addobbati.
-- **1937** — Died (year in working tree only here).
+A 1996 family memoir by Fulvia calls her "my Nonna Ottilia Boara". It describes her borrowing from Casimiro and Carmela Boara, and sending a daughter each month.
 
 ## Family
 
-- Husband: [Pietro Pio Addobbati](pietro-pio-addobbati.md).
-- Parents: [Simeone Vincenzo Boara](simeone-vincenzo-boara.md) (**"Possidente, Civile, Vivente"** — property owner, living in 1890); [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md) (**"Civile, Vivente"** — living in 1890). Both confirmed by the **1890** marriage register.
-- Children: [Ester Addobbati](ester-addobbati.md); further siblings in the working tree.
+Her husband was [Pietro Pio Addobbati](pietro-pio-addobbati.md). Her parents were both living when she married in 1890, and the register records her father as a property owner. Her daughter [Ester Addobbati](ester-addobbati.md) is the child of this marriage, and further children appear in the family records. The Zara background is told in [Zerauschek · Zara](../stories/zerauschek-zadar.md).
 
 ## Evidence
 
-### Photographs
-
-- **"Nonna Ottilia e Liana" (c. 1922–1924):** [ottilia-boara-and-liana.jpg](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-and-liana.jpg) — annotated in Fulvia's hand; Ottilia in a dark hat and coat holding toddler [Giuliana](giuliana-zerauschek-rivolta.md) by the sea. **Used as the chart portrait (I21)**, cropped to her face.
-- **Close-up portrait (c. 1920s–1930s):** [ottilia-boara-portrait.jpg](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-portrait.jpg) — studio-quality head-and-shoulders photograph in dark clothing, hair pulled back; strong, composed expression.
-- **Addobbati family group (c. 1916–1920):** [PAddoFam.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddoFam.jpg) — seated with husband [Pietro Pio](pietro-pio-addobbati.md) and their children standing behind.
-
-### Documents
-
-- **Tree id:** **I21** — unions **F10** (with Pietro Pio), parental **F11**; MyHeritage record URL in the working tree's `SOUR` metadata.
-- **Marriage register, Entry N. 8, 12 Feb 1890 (Basilica Metropolitana, Zara):** "Boara Ottilia Anna Vincenza, Civile, nata li 14 Aprile 1865"; parents Simeone Boara (Possidente, Vivente) and Vittoria Carobbi (Vivente) — [reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
-- **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) → [famhist-nonna-memoir-1996/](../sources/corpus/famhist-nonna-memoir-1996/) — "my Nonna Ottilia Boara"; borrowing from Casimiro and Carmela Boara; sending a daughter each month.
-- Boara / Zara narrative hooks: [stories/zerauschek-zadar.md](../stories/zerauschek-zadar.md).
+- [Marriage register, Zara, 12 February 1890](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md)
+- Fulvia's memoir, 1996: [source card](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/)
+- Photographs: [Nonna Ottilia e Liana](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-and-liana.jpg), [close-up portrait](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-portrait.jpg) and [Addobbati family group](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddoFam.jpg)
+- [Zerauschek · Zara](../stories/zerauschek-zadar.md), the story hook

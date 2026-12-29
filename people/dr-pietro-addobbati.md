@@ -13,45 +13,26 @@ also_known_as:
 
 # Dr. Pietro Addobbati
 
-Dr. Pietro Addobbati was Zara’s great juridical personality at the hinge of republic, empire, and kingdom—advocate, judge, protector of prisoners, man of the Extraordinary Civic Congress, and eventually *primo assessore* of the commune. Born in 1769, he studied at Padua; in 1786 Bishop Stratico invested him with the Papal Golden Spur and the title of Lateran Count, honours his niece’s memoir still links to a miniature passed down the generations.
+Dr. Pietro Addobbati, also known as Dr. Petar Addobbati, was one of the leading lawyers and public men of Zara on the Dalmatian coast. He was born there in 1769 and died there on 4 November 1832. His working life crossed the Venetian, Austrian, Napoleonic Italian and restored Habsburg administrations.
 
-The career Sabalich unfolds across Venetian, Austrian, Napoleonic Italian, and restored Habsburg administrations reads less like a curriculum vitae than a city history told through one desk: criminal advocate for the poor in the 1790s, civic head during the fall of Venice, associate judge under Count Thurn, Nin noble in 1804 beside his brother Ivan Vicko (Vincenzo), councillor and charitable administrator as the decades turned. Enemies praised him in print; Napoleon made him substitute judge; the Metropolitana’s fabric committee knew his signature.
+He studied at Padua. In 1786 Bishop Stratico invested him there with the Papal Golden Spur and the title of Lateran Count. His niece's family memoir links these honours to a miniature passed down through the generations, and to a tradition that the Order of the Holy Spear had a hundred holders at any one time.
 
-He died in Zara on 4 November 1832. The registers quiet; the briefs and decrees do not—his afterlife is mostly paper, and the memoir’s small gold disk.
+He qualified in 1790 and worked as an advocate on Venetian decrees, including for villagers on Ugljan. In 1793 he joined the Accademia Economo-Agraria of Venetian Dalmatia, and in 1794 he became a criminal advocate and advocate for poor prisoners. In 1797, during the fall of Venice, he became head and procurator of the civic order and sat in the Extraordinary Civic Congress. In 1798, under the Habsburgs, he was associate judge of the Tribunal of First Instance at Zara, under Count Thurn.
 
-## Life
+On 24 June 1804 he was ennobled at Nin, together with his brother Vincenzo (Ivan Vicko). Even his enemies praised him in print. In 1806 he was a municipal councillor and additional administrator under Dandolo. In 1807, under the Kingdom of Italy, he became legal protector of prisoners and first-class patron for the Zara district. In 1810 a Venetian case involving Curnis brought him an encomium. In 1812 he became a substitute judge under Napoleon. In 1815 he sat on the health board, and from 1816 on the Commissione di Ripartizione. From 1824 to 1826 he was *primo assessore*, the first assessor of the commune, and he was active in charity and in the affairs of the cathedral fabric.
 
-- **1769** — Born Zara (Sabalich p. 506).
-- **1786** — Golden Spur and Lateran Count title at Padua (Stratico); family memoir on miniature and hundred-knight tradition.
-- **1790** — Doctorate; *Avvocato* on Venetian decrees (Ugljan villagers).
-- **1793** — Accademia Economo-Agraria, Venetian Dalmatia.
-- **1794** — *Avvocato criminale*; *avvocato dei poveri prigionieri*.
-- **1797** — *Capo e Procuratore dell'ordine civico*, Extraordinary Civic Congress.
-- **1798** — Habsburg *Giudice assessore del Tribunale di I. istanza*, Zara.
-- **24 Jun 1804** — Nin nobility with brother Vincenzo; diploma *D.r Petri et Joanes Vincentis fratres Addobbati q m Aloysium*.
-- **1806** — Municipal councillor and *Amministratore aggiunto* (Dandolo).
-- **1807** — Kingdom of Italy: *Protetor legale dei carcerati*; first-class patron for Zara district.
-- **1810** — Curnis encomium in Venice case.
-- **1812** — *Giudice supplente* (Napoleonic).
-- **1815** — *Deputazione sanitaria*.
-- **1824–1826** — *Primo Assessore* communale; beneficence; cathedral fabric; *Commissione di Ripartizione* (from 1816).
-- **4 Nov 1832** — Died Zara.
+He died in Zara on 4 November 1832. The registers say little about him. His afterlife is mostly paper: the court briefs and decrees he worked on survive in quantity, the cathedral fabric committee knew his signature, and the family memoir describes a small gold disk.
 
-## Family
+His parents were [Luigi Anzolo Alloisio Addobbati](luigi-anzolo-alloisio-addobbati.md) and [Maddelena Plarino](maddelena-plarino.md). His brother [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md) shared his ennoblement. Other brothers were Simon Salustio, who was *Capo e Procurator* and secretary-chancellor at Šibenik in 1798; Antonio, *sardaro* at Bilibrigh; and Don Giovanni, a canon of the Metropolitan Cathedral in 1797.
 
-- Parents: [Luigi Anzolo Alloisio Addobbati](luigi-anzolo-alloisio-addobbati.md); [Maddelena Plarino](maddelena-plarino.md).
-- Brother: [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md).
-- Brothers (not in same tree slice): **Simon Salustio** (Capo e Procurator, Secretary/Chancellor Šibenik 1798); **Antonio** (*Sardaro* at Bilibrigh); **Don Giovanni** (Canon of the Metropolitan Cathedral, 1797).
+The Zara album holds a photograph of his portrait, annotated by Fulvia: "Zio Pietro Addobbati / Holder of the Order of the Holy Spear / 100 holders at any one time." The Golden Spur cross is visible on his lapel, which matches the miniature tradition and Stratico's investiture.
 
 ## Evidence
 
-- Working tree / site graph: birth **1769**, death **4 Nov 1832** (matches YAML **treeId** for this page).
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–508:** principal civic career — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Granić 1817 Nin list:** Dr. Petar among 1804 admissions — [sources/granic-nin-noble-list-1817.md](../sources/granic-nin-noble-list-1817.md) · [full record](../sources/corpus/granic-nin-noble-list-1817/).
-- **DAZD family fonds (HR-DAZD-342):** sig. 19 — Nin confirmation; 1786 Golden Spur diploma — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md).
-- **Fulvia memoir (1996):** Padua investiture, hundred-knight limit, miniature to Peter Martin Lewis — [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md).
-- Portrait: `media/images/portraits/pietro-addobbati-golden-spur-1769.jpg` (photo-map I75).
-- **Annotated portrait photograph (Zara album):** [PAddobbati01.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati01.jpg) — photograph of the painting with Fulvia's annotation: *"Zio Pietro Addobbati / Holder of the Order of the Holy Spear / 100 holders at any one time."* The Golden Spur cross is visible on his lapel; matches the miniature tradition and Stratico's 1786 investiture.
-- Narrative: [addobbati-dalmatian-habsburg.md](../stories/addobbati-dalmatian-habsburg.md).
-- **Tree id:** **I75** ([Structured family tree](../family-tree.json)).
-- [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Sabalich, *Guida archeologica di Zara* (1897), pp. 504–508, the main civic career ([reference](../sources/corpus/sabalich-guida-zara/reference.md); [full record](../sources/corpus/sabalich-guida-zara/))
+- Granić's 1817 list of Nin nobles, with Dr. Petar among the 1804 admissions ([source card](../sources/granic-nin-noble-list-1817.md); [full record](../sources/corpus/granic-nin-noble-list-1817/))
+- Addobbati family fonds (DAZD), with the Nin confirmation and the 1786 Golden Spur diploma ([source card](../sources/dazd-addobbati-family-fonds.md))
+- Fulvia's family memoir (1996), on the Padua investiture, the hundred-knight limit and the miniature ([source card](../sources/famhist-nonna-memoir-1996.md))
+- Annotated photograph of the portrait ([PAddobbati01.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati01.jpg)); the portrait file is `media/images/portraits/pietro-addobbati-golden-spur-1769.jpg`
+- [Addobbati in Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md), the narrative
+- [Structured family tree](../family-tree.json), and the [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md), a collaborative tree used as a secondary source

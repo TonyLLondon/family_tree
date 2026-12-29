@@ -28,7 +28,7 @@ The compiled tree records his death in Luton in 1823. This is also unsourced, an
 
 ## Family
 
-The compiled tree lists Lenard with Elizabeth as his wife, with four children: Ann (the mother of David Fensom's line), William, Britannia and Meria. It also names his father as William Brown (I227), with a mother who has no name in the tree. None of these people has a page yet, and none of these links has been checked against a record.
+The compiled tree lists Lenard with Elizabeth as his wife, with four children: Ann (the mother of David Fensom's line), William, Britannia and Meria. It also names his parents as [William Brown](william-brown-i227.md) and [Ann](ann-i228.md). None of these links has been checked against a record.
 
 ## Evidence
 

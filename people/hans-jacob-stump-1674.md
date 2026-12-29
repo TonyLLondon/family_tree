@@ -16,24 +16,20 @@ spouses:
 
 # Hans Jacob Stump (b. 1674)
 
-**Hans Jacob Stump** (baptized 13 September 1674) of **Buchackern** and **Sulgen** married [Anna Heinrich](anna-heinrich.md) in 1701. The 1697 Sulgen baptism of [Hans Conrad Stump](hans-conrad-stump-1697.md) names [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md) as that child’s parents. The working tree reuses the same full name for the later [Hans Jacob Stump (b. 1800)](hans-jacob-stump-1800.md) on **Marc**’s branch.
+Hans Jacob Stump was born at Buchackern, in Thurgau, and baptised at Sulgen on 13 September 1674. He married [Anna Heinrich](anna-heinrich.md) at Sulgen on 4 December 1701, and he died at Sulgen on 21 January 1706.
 
-## Life
-
-- **13 Sep 1674** — Born **Buchackern**, **Thurgau**; christened **Sulgen**, **Thurgau**.
-- **4 Dec 1701** — Marriage **Sulgen** to [Anna Heinrich](anna-heinrich.md).
-- **21 Jan 1706** — Died **Sulgen**.
+He was the son of [Augustin Stumpf](augustin-stumpf.md) and [Barbara Rutershauer](barbara-rutershauer.md). The 1697 Sulgen baptism of [Hans Conrad Stump](hans-conrad-stump-1697.md) names [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md) as that child's parents. The working tree reuses the same full name for the later [Hans Jacob Stump (born 1800)](hans-jacob-stump-1800.md) on Marc's branch, but he is a different man.
 
 ## Family
 
-- Wife: [Anna Heinrich](anna-heinrich.md).
-- Parents: [Augustin Stumpf](augustin-stumpf.md); [Barbara Rutershauer](barbara-rutershauer.md).
+His wife was Anna Heinrich. His parents were Augustin Stumpf and Barbara Rutershauer.
 
 ## Evidence
 
-- **Tree id:** **I151** — unions **F76**, **F77**; FamilySearch **2Z3K-94V**.
+- Working tree record I151, with two marriages (F76 and F77). The FamilySearch record is in the [research notes](../research/person-notes/hans-jacob-stump-1674.md).
+- Hans Conrad Stump's 1697 baptism at Sulgen, naming the parents above: [Hans Conrad Stump (1697)](hans-conrad-stump-1697.md).
 
 ## Open questions
 
-- **Buchackern** spelling vs modern **Thurgau** gazetteer.
-- Sibling set under **Augustin**/**F77** when additional vault pages are added.
+- **Buchackern** spelling versus the modern Thurgau gazetteer.
+- Sibling set under **Augustin** (F77), once more vault pages are added.

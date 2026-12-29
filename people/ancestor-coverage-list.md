@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 352
+**Total distinct people on this walk:** 360
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -183,7 +183,7 @@
 | `I326` | David SAGINIAN | `people/daoud-khan-saginian.md` | yes |
 | `I187` | Elizabeth NEWCOMB | `people/elizabeth-newcomb-i187.md` | yes |
 | `I110` | Elizabeth RAND | `people/elizabeth-rand-i110.md` | yes |
-| `I208` | Elizabeth TALBOT | — | **no** |
+| `I208` | Elizabeth TALBOT | `people/elizabeth-talbot-i208.md` | yes |
 | `I179` | Evan MAINWARING | `people/evan-mainwaring.md` | yes |
 | `I82` | Frances RIDSDALE | `people/frances-ridsdale.md` | yes |
 | `I741` | Françoise GILLI | `people/francesca-gilli-bottin-nice.md` | yes |
@@ -223,7 +223,7 @@
 | `I341` | Thomas ROCHE | `people/thomas-roche.md` | yes |
 | `I29` | Vincenzo ADDOBBATI | `people/vincenzo-giovanni-domenico-valentino-addobbati.md` | yes |
 | `I210` | William FENSOM | `people/william-fensom-i210.md` | yes |
-| `I204` | William GRINDLEY | — | **no** |
+| `I204` | William GRINDLEY | `people/william-grindley-i204.md` | yes |
 | `I657` | William MORGAN | `people/william-morgan-llanfairarybryn.md` | yes |
 | `I186` | William NEWCOMB | `people/william-newcomb-i186.md` | yes |
 | `I591` | William POPE | `people/william-pope-i591.md` | yes |
@@ -289,7 +289,7 @@
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
 | `I602` | Abraham GLASSCOCK 🔗⚠ | `people/abraham-glasscock-i602.md` | yes |
-| `I228` | Ann | — | **no** |
+| `I228` | Ann | `people/ann-i228.md` | yes |
 | `I629` | Anna Barbara ERBIG | `people/anna-barbara-erbig.md` | yes |
 | `I311` | Anna Christina | `people/anna-christina.md` | yes |
 | `I319` | Anna MAGDALENA | `people/anna-magdalena.md` | yes |
@@ -311,8 +311,8 @@
 | `I127` | Giuseppe BOARA | `people/giuseppe-boara.md` | yes |
 | `I765` | Hannah | `people/hannah-burgess-i765.md` | yes |
 | `I148` | Hans Conrad STUMP (b. 1697) | `people/hans-conrad-stump-1697.md` | yes |
+| `I150` | Hans JUNG | `people/hans-jacob-jung.md` | yes |
 | `I633` | Hans Jacob FREYENMUTH | `people/hans-jacob-freyenmuth.md` | yes |
-| `I744` | Hanss Ulrich JUNG | `people/hanss-ulrich-jung.md` | yes |
 | `I313` | Hedwig BUSCH | `people/hedwig-helene-busch.md` | yes |
 | `I635` | Jaques DUMARTHERAY | `people/jaques-dumartheray.md` | yes |
 | `I637` | Jean Pierre MONTAGNON 🔗⚠ | `people/jean-pierre-montagnon.md` | yes |
@@ -328,13 +328,13 @@
 | `I309` | Margaretha BISCHANZ | `people/margaretha-elisabeth-bischanz.md` | yes |
 | `I768` | Margherita CANOVA | `people/margherita-canova.md` | yes |
 | `I125` | Margherita LANFRANCHI | `people/margherita-lanfranchi.md` | yes |
-| `I745` | Margreth MOCKH | `people/margreth-mockh.md` | yes |
+| `I632` | Maria KELLER | `people/maria-keller.md` | yes |
 | `I603` | Mary THOMPSON | `people/mary-thompson-i603.md` | yes |
 | `I661` | Morgan | `people/morgan-i661.md` | yes |
 | `I129` | Pietro PLARINO | `people/pietro-plarino.md` | yes |
 | `I662` | Rachel | `people/rachel-i662.md` | yes |
 | `I89` | Sarah GRAVE | `people/sarah-grave.md` | yes |
-| `I227` | William BROWN | — | **no** |
+| `I227` | William BROWN | `people/william-brown-i227.md` | yes |
 | `I762` | William ROMLEY | `people/william-romley-i762.md` | yes |
 
 ## Generation 10
@@ -350,10 +350,13 @@
 | `I321` | Catharina NABGTEN | `people/catharina-elisabeth-nabgten.md` | yes |
 | `I759` | Christine MICHOD | `people/christine-michod.md` | yes |
 | `I687` | Dorothea BRUESCHWILER | `people/dorothea-brueschwiler.md` | yes |
+| `I773` | Elsbeth RÜEGGER | `people/elsbeth-ruegger.md` | yes |
 | `I643` | Françoise MESTRAL | `people/francoise-mestral.md` | yes |
 | `I680` | George BUSSE | `people/george-busse-elder.md` | yes |
 | `I769` | Giovanni Maria CANOVA | `people/giovanni-maria-canova.md` | yes |
 | `I320` | Hanns ERBE | `people/hanns-erbe.md` | yes |
+| `I772` | Hanss Caspar KELLER | `people/hanss-caspar-keller.md` | yes |
+| `I770` | Hanss Jacob JUNG 🔗⚠ | `people/hanss-jacob-jung-i770.md` | yes |
 | `I310` | Hinrich BISCHANZ | `people/hinrich-bischanz.md` | yes |
 | `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
 | `I32` | Ioanes ADDOBBATI | `people/d-ioanes-addobbati.md` | yes |
@@ -363,6 +366,7 @@
 | `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
 | `I190` | Joseph AYREY 🔗⚠ | `people/joseph-ayrey.md` | yes |
 | `I90` | Joseph GRAVE | `people/joseph-grave.md` | yes |
+| `I771` | Margaretha NÄTER | `people/margaretha-nater.md` | yes |
 | `I758` | Nicolas DUMONT | `people/nicolas-dumont.md` | yes |
 | `I340` | Pasquale ARCOLIN | `people/pasquale-arcolin.md` | yes |
 | `I365` | Philip STACKPOLE 🔗⚠ | `people/philip-of-limerick-stackpole.md` | yes |
@@ -374,6 +378,7 @@
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
 | `I618` | Agnes BENSON | `people/agnes-benson.md` | yes |
+| `I775` | Anna MARSTETTER | `people/anna-marstetter.md` | yes |
 | `I153` | Augustin STUMPF 🔗⚠ | `people/augustin-stumpf.md` | yes |
 | `I377` | BURKE | `people/burke.md` | yes |
 | `I154` | Barbara RUTERSHAUER | `people/barbara-rutershauer.md` | yes |
@@ -382,6 +387,7 @@
 | `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
 | `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
 | `I617` | George BRATHWAITE | `people/george-brathwaite.md` | yes |
+| `I774` | Hanss JUNG 🔗⚠ | `people/hanss-jung.md` | yes |
 | `I372` | James STACKPOLE | `people/james-stackpole.md` | yes |
 | `I133` | Jane | `people/jane.md` | yes |
 | `I648` | Jean MONTAGNON | `people/jean-montagnon.md` | yes |
@@ -401,6 +407,8 @@
 |------|------|----------------------|----------|
 | `I379` | Alexander O'MOORE | `people/alexander-omoore.md` | yes |
 | `I164` | Anna SCHUEMPERLI | `people/anna-schuemperli.md` | yes |
+| `I777` | Barbel SCHMIDHUSSER | `people/barbel-schmidhusser.md` | yes |
+| `I776` | Barttli JUNG | `people/barttli-jung.md` | yes |
 | `I163` | Casper STUMP | `people/caspar-stumpp.md` | yes |
 | `I376` | Denis MACMAHON | `people/denis-macmahon.md` | yes |
 | `I95` | Elizabeth MACKERETH | `people/elizabeth-mackereth.md` | yes |
@@ -453,8 +461,8 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **348** / **352**
-- Missing articles: **4**
+- Person files that exist today: **360** / **360**
+- Missing articles: **0**
 
 ---
 

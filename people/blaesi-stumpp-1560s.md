@@ -21,93 +21,33 @@ status: hypothesis
 
 # Blaesi Stumpp (c. 1560s)
 
-**Blaesi Stumpp** (born c. 1560) was one of the founding patriarchs of the STUMP family in **Sulgen**, **Thurgau**, **Switzerland**. He married two women from the Bruewschwyler family and had at least six children between 1591-1601, making him a central figure in establishing the STUMP presence in Sulgen during the late 16th century. He died during the devastating **1629 plague epidemic** that nearly wiped out the STUMP families.
+Blaesi Stumpp was one of the early Stump men in Sulgen, in Thurgau, Switzerland. He was born there around 1560, an estimate drawn from the birth dates of his children. He married two women of the Bruewschwyler family and had six children between 1591 and 1601. He died in Sulgen on 7 October 1629, during the plague epidemic that devastated the Stump families.
 
-## Life
+Around 1585 he married [Madalena Bruewschwyler](madalena-bruewschwyler.md). Their daughter Ursula was baptised on 18 August 1591, a second daughter, also called Ursula, on 7 February 1593, and their son Jacob on 20 October 1594. Around 1595 he married Helena Bruewschwyler, possibly after Madalena's death. With Helena he had Caspar, baptised 26 October 1596; Ursula, baptised 6 February 1599; and Blaesi, baptised 4 January 1601.
 
-**c. 1560** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from children's birth dates).
+Blaesi lived alongside other Stump men who were setting up families in Sulgen at the same time: Augustin Stumpp, whose children were born 1595-1602; Andreas Stumpp, with a child in 1591; and Anstett Stumpp, with children 1596–1599. Together these men show a Stump presence in Sulgen in the 1590s. The working notes suggest a coordinated arrival from another location, an extended family migration of brothers or cousins, or surname adoption by local families. Blaesi's family helped establish the name in Sulgen, where it continued for over 270 years into the 1800s.
 
-**c. 1585** — First marriage to [Madalena Bruewschwyler](madalena-bruewschwyler.md).
-
-**18 Aug 1591** — Birth of daughter Ursula Stumpp with Madalena Bruewschwyler.
-
-**7 Feb 1593** — Birth of daughter Ursula Stumpp with Madalena Bruewschwyler.
-
-**20 Oct 1594** — Birth of son Jacob Stumpp with Madalena Bruewschwyler.
-
-**c. 1595** — Second marriage to Helena Bruewschwyler (possibly after Madalena's death).
-
-**26 Oct 1596** — Birth of son Caspar Stumpp with Helena Bruewschwyler.
-
-**6 Feb 1599** — Birth of daughter Ursula Stumpp with Helena Bruewschwyler.
-
-**4 Jan 1601** — Birth of son Blaesi Stumpp with Helena Bruewschwyler.
-
-**7 Oct 1629** — Died **Sulgen** during the **European plague epidemic** that devastated Switzerland.
+Blaesi is placed in Generation 17 of the working tree. His active years, from the 1560s to 1629, span the post-Reformation religious settlement in the Swiss lands, economic growth in the Thurgau farming communities, and population growth before the Thirty Years' War.
 
 ## Family
 
-**Multiple Marriages:**
-- **First wife:** [Madalena Bruewschwyler](madalena-bruewschwyler.md) - mother of children 1591-1594
-- **Second wife:** Helena Bruewschwyler - mother of children 1596-1601
+His first wife was Madalena Bruewschwyler, mother of the children born 1591–1594. His second wife was Helena Bruewschwyler, mother of the children born 1596–1601. Both came from the Bruewschwyler family, an established local family that intermarried with the incoming Stump men. The sequence of marriages, Madalena and then Helena, suggests that the first wife died in childbirth or from disease. His parents are not known.
 
-**Children (documented):**
-- Ursula Stumpp (baptized 18 Aug 1591, mother Madalena)
-- Ursula Stumpp (baptized 7 Feb 1593, mother Madalena)  
-- Jacob Stumpp (baptized 20 Oct 1594, mother Madalena)
-- Caspar Stumpp (baptized 26 Oct 1596, mother Helena)
-- Ursula Stumpp (baptized 6 Feb 1599, mother Helena)
-- Blaesi Stumpp (baptized 4 Jan 1601, mother Helena)
+Blaesi's death in 1629 was one of five deaths among the Stump family members in Sulgen during the four-month mortality crisis of the plague.
 
-**Extended STUMP Connections:**
-Blaesi was part of a **multiple STUMP family establishment** in Sulgen including:
-- **Augustin Stumpp** (contemporary, children 1595-1602)
-- **Andreas Stumpp** (contemporary, children 1591)
-- **Anstett Stumpp** (contemporary, children 1596-1599)
+The name Blaesi recurs in later generations. Blaesi Stump, who died in 1629, is in the documented lineage, suggesting either a family naming tradition or a connection between the Stump lines.
 
 ## Evidence
 
-**Primary Sources:**
-- **Children's baptism records:** Six children baptized 1591-1601 in Sulgen with father "Blaesi Stumpp" and mothers Madalena/Helena Bruewschwyler
-- **Death record:** Blassi Stump, 7 Oct 1629, Sulgen · FamilySearch 68VT-N5C1
-- **Marriage evidence:** Caspar Stump marriage record showing "ParentChild: Blaessi Stump" · FamilySearch FVN4-VJ7
-
-## Research Notes (2026-04-11)
-
-**STUMP Origins Patriarch:**
-Blaesi represents one of the **earliest documented STUMP patriarchs** in Sulgen (Generation 17), born around 1560 during the late Renaissance period. His establishment in Sulgen helped create the foundation for multiple STUMP lineages.
-
-**Naming Pattern Legacy:**
-The name "Blaesi" appeared in later generations (Blaesi STUMP d. 1629 in our documented lineage), suggesting either family naming traditions or potential genealogical connections between STUMP lines.
-
-**Multiple Bruewschwyler Marriages:**
-Both wives came from the **Bruewschwyler family**, indicating this was an established local family that intermarried with the STUMP arrivals. The sequential marriages (Madalena → Helena) suggest the first wife died in childbirth or from disease.
-
-**1629 Plague Victim:**
-Blaesi's death on 7 October 1629 during the **European plague epidemic** makes him one of five STUMP family members who died during the four-month mortality crisis in Sulgen.
-
-**Contemporary STUMP Families:**
-The simultaneous presence of multiple STUMP patriarchs (Blaesi, Augustin, Andreas, Anstett) in 1590s Sulgen suggests:
-- **Coordinated arrival** from another location
-- **Extended family migration** of brothers/cousins  
-- **Surname adoption** by local families
-
-## Historical Significance
-
-**Late 16th Century Context:**
-Blaesi's active period (1560s-1629) spanned crucial historical developments:
-- **Post-Reformation religious settlement** in Swiss territories
-- **Economic expansion** in Thurgau agricultural communities
-- **Population growth** before Thirty Years' War disruptions
-
-**STUMP Family Foundation:**
-Through his six documented children and extended family connections, Blaesi helped establish the STUMP surname as a permanent presence in Sulgen that continued for over 270 years through the 1800s.
+- Baptism records of six children, Sulgen, 1591–1601, with the father "Blaesi Stumpp" and mothers Madalena and Helena Bruewschwyler.
+- Death record: Blassi Stump, 7 October 1629, Sulgen (FamilySearch record 68VT-N5C1), [reference](../sources/corpus/blaesi-stump-burial-1629/reference.md); see also the [Sulgen Stump records of 1596 and 1629](../sources/corpus/sulgen-stump-1596-and-1629/reference.md) and the [research notes](../research/person-notes/blaesi-stumpp-1560s.md).
+- Marriage record of Caspar Stump, showing "ParentChild: Blaessi Stump" (FamilySearch record FVN4-VJ7), [reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md).
 
 ## Open Questions
 
-- Birth record and parents of Blaesi Stumpp
-- Connection to **contemporary STUMP families** (Augustin, Andreas, Anstett)
-- Relationship to our **direct lineage** through Hanssen Stump → Jacob Stump
-- **STUMP surname origins** and arrival in Sulgen
-- Potential connection to **Blaesi STUMP** (died 1629) in our documented family line
-- Marriage records to Madalena and Helena Bruewschwyler
+- Birth record and parents of Blaesi Stumpp.
+- Connection to the contemporary Stump families (Augustin, Andreas, Anstett).
+- Relationship to our direct line through Hanssen Stump and Jacob Stump.
+- Stump surname origins and arrival in Sulgen.
+- Whether he is the same man as Blaesi Stump, who died in 1629.
+- Marriage records for Madalena and Helena Bruewschwyler.

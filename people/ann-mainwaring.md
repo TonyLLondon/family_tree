@@ -15,7 +15,7 @@ spouses:
 
 Ann Mainwaring was born **10 June 1826** and [baptised](../media/docs/1826-baptism-ann-mainwaring-st-mary-swansea.jpg) **16 July 1826** at **St Mary's, Swansea**. Her father was **Evan Mainwaring** (b. ~1781), a **mason**, and her mother was **Margaret** (b. ~1785). The census consistently records her birthplace as **Llansamlet** — the parish immediately east of Swansea.
 
-Evan and Margaret both married and were buried at St Mary's, Swansea. Margaret died in **Q4 1841**, shortly after the [1841 census](https://www.findmypast.co.uk/image-viewer?id=GBC/1841/1426/0085) which found Evan (aged ~56) at Swansea with children Rachel, John, Martha, and William. Ann was 15 and likely already in service. Evan survived as a widower until about **1848**, when he too was buried at St Mary's. By then Ann had already left Swansea and married Thomas Cushen in the Pontypool area.
+Evan and Margaret both married and were buried at St Mary's, Swansea. Margaret died in **Q4 1841**, shortly after the 1841 census which found Evan (aged ~56) at Swansea with children Rachel, John, Martha, and William. Ann was 15 and likely already in service. Evan survived as a widower until about **1848**, when he too was buried at St Mary's. By then Ann had already left Swansea and married Thomas Cushen in the Pontypool area.
 
 She married [Thomas Cushen](thomas-cushen.md) (b. ~1821, Cork, Ireland) about 1847. Their first child Mary was born at Abersychan (~1847), near where Thomas's brother Patrick had settled. By 1851 the couple had moved to Dowlais, where Thomas worked as a blast furnace filler and Ann raised a growing family of boys.
 

@@ -1,3 +1,8 @@
+---
+card_image: media/images/portraits/samuel-lewis-lily-cushen-c1917.png
+card_focal: [0.5, 0.25]
+---
+
 # The centiMorgan Morgans
 
 [Thomas Morgan](../people/thomas-morgan-nantyglo.md) and [William Morgan](../people/william-morgan-llanfairarybryn.md) were **brothers**, both baptised at Llywel parish church in Breconshire — Thomas on 15 February 1794, William on 15 September 1795. Their father was [Morgan Morgans](../people/morgan-morgans-llywel.md), their mother was [Lettice](../people/lettuce-llywel.md). The brothers took entirely different paths in life: Thomas walked thirty miles south-east to the ironworks at Nantyglo and became a miner; William crossed one parish boundary to Llanfairarybryn and became a farmer on 263 acres.

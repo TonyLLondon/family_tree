@@ -15,68 +15,28 @@ children:
 
 # Blaesi Stump
 
-**Blaesi Stump**—Latin registers often read **Blasius**—was born about **1565** at **Sulgen**, **Thurgau**, and died **7 October 1629**. He married twice, first to [Madalena Bruewschwyler](madalena-bruewschwyler.md) and later to Helena Bruewschwyler, likely sisters. He was father of at least six children and represents our deepest confirmed ancestor in the STUMP line, extending the genealogy back to Generation 13 (approximately 475+ years).
+Blaesi Stump, whom Latin registers often call Blasius, was born at Sulgen in Thurgau about 1565 and died there on 7 October 1629. He married twice, first to [Madalena Bruewschwyler](madalena-bruewschwyler.md) and then to Helena Bruewschwyler, who was likely her sister. He had at least six children.
 
-## Family
+His father is thought to have been [Conradt Stumpp](conradt-stumpp.md), also called Cunrat Stump, who lived about 1500 to 1560. That link has not yet been verified through marriage or baptismal records. His mother was Margreth Zällerin, who died on 18 May 1550. If Conradt was his father, then Elsbeth Stump, baptised at Zürich on 27 May 1534, was his half-sister through their father.
 
-**Parents:**
-- Father: **[Conradt Stumpp](conradt-stumpp.md)** (c. 1500-1560, also **Cunrat Stump**)
-- Mother: **Margreth Zällerin** (died 18 May 1550)
+This identification pushes the documented STUMP ancestry back to about 1500 to 1510, and reaches back to Generation 13, roughly 475 years or more.
 
-**Extended STUMP Lineage Discovery (2026-04-11):**
-Major genealogical breakthrough identified Blaesi's father as identical to **Cunrat Stump**, who had daughter **Elsbeth STUMP** baptized 27 May 1534 in Zürich. This pushes documented STUMP ancestry back to approximately **1500-1510**, establishing **425+ years** of Swiss Protestant lineage from the early Reformation period.
+By Madalena, Blaesi had Ursula (christened 18 August 1591), Ursula (7 February 1593) and Jacob (20 October 1594). By Helena, he had [Caspar Stumpp](caspar-stumpp.md) (christened 26 October 1596), Ursula (6 February 1599) and a younger Blaesi (4 January 1601). His grandson Blasius was christened on 16 August 1631. The Swiss practice of naming a child after the paternal grandfather fits this, since the grandson was given the name Blasius.
 
-**Sister:** Elsbeth STUMP (bapt. 27 May 1534, Zürich) - half-sister through father Cunrat/Conradt
+The chronology of the children suggests that Madalena was the first wife, with children from 1591 to 1594, and that Helena followed, with children from 1596 to 1601. Marriages of this kind, to two sisters in turn, were common in Swiss families of the period.
 
-**Wives:**
-- First wife: [Madalena Bruewschwyler](madalena-bruewschwyler.md)
-- Second wife: Helena Bruewschwyler (likely sister of Madalena)
+## Open questions
 
-**Children with Madalena:**
-- Jacob Stumpp (christened 20 Oct 1594)
-- Ursula Stumpp (christened 18 Aug 1591)  
-- Ursula Stumpp (christened 7 Feb 1593)
-
-**Children with Helena:**
-- [Caspar Stumpp](caspar-stumpp.md) (christened 26 Oct 1596)
-- Ursula Stumpp (christened 6 Feb 1599)
-- Blaesi Stumpp (christened 4 Jan 1601)
+- Is Conradt Stumpp really Blaesi's father? The link needs checking against marriage or baptismal records.
+- Were Helena and Madalena really sisters?
+- Who were Conradt Stumpp's parents? Finding them could extend the line to the 1520s or 1530s.
+- Were the other Stumps buried at Sulgen in 1629 and 1630 Blaesi's siblings?
 
 ## Evidence
 
-- [Sulgen christening, 1596](../sources/corpus/sulgen-stump-1596-and-1629/reference.md): Caspar's mother was Helena.
-**Death record:**
-- [Burial record, 7 October 1629, Sulgen](../sources/corpus/blaesi-stump-burial-1629/reference.md) — FamilySearch 68VT-N5C1. Confirms precise death date and location.
-
-**Family relationships:**
-- [Marriage record of son Caspar to Anna Schuemperli](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md) — FamilySearch FVN4-VJ7. Documents father-son relationship.
-- [Christening of grandson Blasius, 16 Aug 1631](../sources/corpus/blasius-stump-christening-1631/reference.md) — FamilySearch FV8P-3M8. Shows three-generation lineage.
-
-**Children's baptismal records:**
-- Jacob Stumpp (20 Oct 1594) — FamilySearch FV8Z-WY9, parents Blaesi + Madalena
-- Ursula Stumpp (18 Aug 1591) — FamilySearch FVKY-B6L, parents Blaesi + Madalena  
-- Ursula Stumpp (7 Feb 1593) — FamilySearch FVKY-B65, parents Blaesi + Madalena
-- Caspar Stumpp (26 Oct 1596) — FamilySearch FV8Z-H35, parents Blaesi + Helena
-- Ursula Stumpp (6 Feb 1599) — FamilySearch FVKB-KTB, parents Blaesi + Helena
-- Blaesi Stumpp Jr. (4 Jan 1601) — FamilySearch FV8Z-83V, parents Blaesi + Helena
-
-**Identifiers:**
-- **Tree id:** **I165** — union **F83**; FamilySearch **26L8-74Q**.
-
-## Research Notes
-
-**Generational Extension:**
-This research has extended the STUMP line by 2-3 generations beyond Blaesi, reaching back to approximately 1550 with his potential parents Conradt Stumpp (d. 1560) and Margreth Zällerin (d. 1550).
-
-**Multiple Marriages:**
-Evidence shows Blaesi married twice to sisters Helena and Madalena Bruewschwyler, common in Swiss families of this period. The chronology of children suggests Madalena was the first wife (children 1591-1594), followed by Helena (children 1596-1601).
-
-**Naming Patterns:**
-His grandson was named Blasius (1631) following the Swiss tradition of honoring the paternal grandfather.
-
-## Open Questions
-
-- **Confirmation of parentage:** Relationship to Conradt Stumpp needs verification through marriage or baptismal records  
-- **Bruewschwyler sisters:** Confirmation that Helena and Madalena were indeed sisters
-- **Earlier generations:** Potential for finding Conradt Stumpp's parents, extending the line to the 1520s-1530s
-- **Sibling relationships:** Other STUMP individuals buried 1629-1630 in Sulgen may be siblings
+- Sulgen christening, 1596 ([reference](../sources/corpus/sulgen-stump-1596-and-1629/reference.md)): names Helena as Caspar's mother.
+- Burial at Sulgen, 7 October 1629 ([reference](../sources/corpus/blaesi-stump-burial-1629/reference.md)): confirms the date and place of death.
+- Marriage of Caspar Stump to Anna Schuemperli ([reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md)): names Blaesi as father.
+- Christening of Blasius, 1631 ([reference](../sources/corpus/blasius-stump-christening-1631/reference.md)): shows three generations of the line.
+- Tree id I165, with union F83.
+- Children's baptisms: Jacob Stumpp (20 October 1594), Ursula Stumpp (18 August 1591), Ursula Stumpp (7 February 1593), with parents Blaesi and Madalena; Caspar Stumpp (26 October 1596), Ursula Stumpp (6 February 1599) and Blaesi Stumpp Jr (4 January 1601), with parents Blaesi and Helena.

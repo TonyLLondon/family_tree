@@ -5,20 +5,10 @@ display_name: "Pascuala Villanueva"
 
 # Pascuala Villanueva
 
-**Spouse:** Simon Perez (1763-1845)  
-**Children:** Ignacio Perez (1806-1856)  
+Pascuala Villanueva was married to [Simon Perez](simon-perez-1763.md), who was born in Chile in 1763 and died there in 1845. Indexed Chilean Catholic records name her as the mother of their son Ignacio Perez, born in 1806 and died in 1856, with Simon Perez as the father. Those records spell her name in variants, such as Pasquala Villanueva.
 
-## Status
+She is not the mother of Valentin Perez. His death registration names Ignacio Perez and Isabel Mora as his parents, and names Rosario González as his spouse. The line runs from Ignacio to Valentin, then on to Francisco Pérez and the family of today.
 
-**Not Valentin Perez’s mother:** Valentin’s death registration (reference for **Q2SG-MPW3**) names **Ignacio Perez + Isabel Mora** as parents and **Rosario Gonzalez** as spouse.
+## Evidence
 
-**Ignacio’s mother:** Indexed Chilean Catholic records in the Pérez line extension references name **Pasquala Villanueva** (spelling variants) as Ignacio’s mother, with **Simon Perez** as father (**62LV-X4Z5**; **6RQ6-ZSQW**).
-
-## Family
-
-- **Spouse:** Simon Perez  
-- **Children:** Ignacio Perez → Valentin Perez → Francisco PEREZ → modern family
-
-## Sources
-
-- [Chilean PÉREZ line extension — reference](../sources/corpus/chile-perez-line-extension-2026/reference.md)
+- Chilean Pérez line extension, corpus reference ([reference](../sources/corpus/chile-perez-line-extension-2026/reference.md)).

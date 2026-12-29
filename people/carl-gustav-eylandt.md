@@ -41,7 +41,7 @@ Carl Gustav outlived his wife Margarete by seven years. He died on **31 March 18
 - **Baptism, marriage, and burial:** [Estonia Church Books -- Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md) -- indexed baptism (29 Sep 1743, Hageri, parents Caspar Eiland and Hedwig Helena Busch); marriage (8 Jan 1768); burial (3 Apr 1826, Viljandi). The baptism was found under the "Eiland" spelling variant. **Parentage is now directly proven** via the indexed parish register.
 - **Siblings:** Two other children of Caspar and Hedwig Helena are indexed in the same corpus: Casper Marten Eiland (bap. 23 Sep 1740) and Anna Catharina Eiland (bap. 13 Feb 1748), both at Hageri with the same parents named.
 - **Archival records (Saaga):** [Estonian National Archives -- archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md) -- baptism (EAA.3154.2.2:177, same underlying register as the FamilySearch index); six Kirbla parish family lists (1782-1834).
-- **Geni profile** ([Maris Lindau](https://www.geni.com/people/Carl-Gustav-Eyland)): secondary source for dates, parentage, and archival citations. See [Saaga archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).
+- **Geni profile** (Maris Lindau): secondary source for dates, parentage, and archival citations. See [Saaga archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).
 
 ## Open questions
 

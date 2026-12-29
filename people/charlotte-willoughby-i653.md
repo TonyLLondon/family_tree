@@ -26,8 +26,8 @@ By the **1861 Census** Charlotte (29) was living with Richard and Clara at Crock
 
 ## Evidence
 
-- **Marriage record** — Charlotte Willoughby married Richard Webb, 7 Jun 1851, St Paul's Cray, Kent. Bride's father: Richard Willoughby. [FMP: R_849370149](https://www.findmypast.co.uk/transcript?id=R_849370149). [Source bundle](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md).
-- **1861 Census** — Crocker Hill Road, Crockenhill, Eynsford (RG 9/469, folio 73, p. 3, schedule 13): Charlotte Webb, wife, 29, born St Pancras Cray. [FMP: GBC/1861/0003114988](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114988). [Source bundle](../sources/corpus/1861-census-webb-household-crockenhill/reference.md).
+- **Marriage record** — Charlotte Willoughby married Richard Webb, 7 Jun 1851, St Paul's Cray, Kent. Bride's father: Richard Willoughby. [FMP: R_849370149](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md). [Source bundle](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md).
+- **1861 Census** — Crocker Hill Road, Crockenhill, Eynsford (RG 9/469, folio 73, p. 3, schedule 13): Charlotte Webb, wife, 29, born St Pancras Cray. [FMP: GBC/1861/0003114988](../sources/corpus/1861-census-webb-household-crockenhill/reference.md). [Source bundle](../sources/corpus/1861-census-webb-household-crockenhill/reference.md).
 
 ## Open questions
 

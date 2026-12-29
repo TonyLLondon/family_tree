@@ -17,30 +17,22 @@ children:
 
 # Ernst Gottlieb Busse
 
-Ernst Gottlieb Busse was born on **8 May 1748** in **Tallinn (Reval)**, the son of [Georg Busse](georg-busse.md) and [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md). He married twice: first to [Anna Christina Schittmar](anna-christina-schittmar.md), and after her death around 1790, to **Christina Hedwig Plügge** née **Heyer** (union **F201**).
+Ernst Gottlieb Busse was born on 8 May 1748 in Tallinn (Reval), in what is now Estonia. He is most likely the son of [Georg Busse](georg-busse.md) and [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md). Georg married Margaretha in Tallinn in 1744, and a list of their children's baptisms includes Ernst Gottlieb, but his own baptism has not been located, so the parentage rests on circumstantial evidence.
 
-The baptism record of his daughter [Maria Elisabeth Busse](maria-elisabeth-busse.md) — registered at Viljandi on 28 March 1779 — names "Ernst Gottlieb Busse" as father and "Anna Christiane Schittmar" as mother, confirming that Maria Elisabeth was born of the **first** marriage. Ernst Gottlieb died in **March 1803** in **Viljandi (Fellin)**, where the family had evidently settled by the late 1770s.
+He first married [Anna Christina Schittmar](anna-christina-schittmar.md). By the late 1770s the family had evidently settled in Viljandi (Fellin). Their daughter [Maria Elisabeth Busse](maria-elisabeth-busse.md) was baptised there on 28 March 1779. That baptism names him as father and "Anna Christiane Schittmar" as mother, which confirms that Maria Elisabeth was born to the first marriage.
 
-## Life
+After Anna Christina's death around 1790 he married Christina Hedwig Plügge, née Heyer. He died in Viljandi in March 1803.
 
-- **8 May 1748** — Born **Tallinn (Reval)**.
-- **March 1803** — Died **Viljandi (Fellin)**.
-
-## Family
-
-- Parents: [Georg Busse](georg-busse.md); [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md).
-- Wives: [Anna Christina Schittmar](anna-christina-schittmar.md) (first); **Christina Hedwig Plügge** née **Heyer** (second, union **F201**).
-- Children (first marriage): [Maria Elisabeth Busse](maria-elisabeth-busse.md) — confirmed by her baptism record; Geni also names **Christina Amalia** and others needing register citations.
-- Children (second marriage / unattributed): **Hedwig Elisabeth Greim**, **Anna Florentine Forsmann**, and others per Geni — each needs a register citation before a separate vault page.
+A family list on Geni also names Christina Amalia among the children of the first marriage, and Hedwig Elisabeth Greim and Anna Florentine Forsmann among those of the second. Registers for these children have not yet been cited.
 
 ## Evidence
 
-- **Tree id:** **I306** — unions **F144**, **F145**, **F201**.
-- **Daughter's baptism names him as father:** [Estonia Church Books — Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md).
-- MyHeritage source **@S43@**.
+- Daughter's baptism at Viljandi, 1779, naming both parents ([reference](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md))
+- Viljandi residents' register, 1786, and an archive marriage reference ([reference](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md)), cited by Maris Lindau
+- A MyHeritage family record
 
 ## Open questions
 
-- **Archival records (Saaga):** [Estonian National Archives — archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md) — 1786 Viljandi Einwohnerbuch (EAA.1002.1.67:11) lists Ernst Gottlieb with wife Anna Christina Schittmar and family; marriage shelf mark EAA.3149.2.1:576. Cited by Geni researcher Maris Lindau. His birth date (8 May 1748, Tallinn) comes from the working tree. Parentage is circumstantial: Georg married Bischanz in Tallinn in 1744, and their children’s baptism table includes Ernst Gottlieb, but his own baptism record has not been located.
-- Burgher or guild traces in **Tallinn** before the family's move to **Viljandi**.
-- Whether the second marriage to Christina Hedwig Plügge produced children who overlap with the Geni sibling list.
+- Are there burgher or guild records for him in Tallinn before the family moved to Viljandi?
+- Where is his own baptism record?
+- Did the second marriage produce children, and do any of them appear in the Geni list?

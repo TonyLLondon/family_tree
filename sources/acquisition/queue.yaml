@@ -905,6 +905,127 @@ items:
       repository: sbn
       site: Italy (OPAC SBN; holder not yet identified)
 
+  # —— Records cited on person pages with no local copy (no Findmypast account) ——
+  - id: fmp-1782-marriage-rees-harry-mary-gething-cadoxton
+    title: "Marriage of Rees Harry and Mary Gething, Cadoxton-juxta-Neath, 14 April 1782"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/lewis-lewis.md. https://www.findmypast.co.uk/transcript?id=GBPRS/M/859055566/1"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1787-baptism-gwenllian-harry-cadoxton
+    title: "Baptism of Gwenllian Harry, Cadoxton-juxta-Neath, 2 December 1787"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/lewis-lewis.md. https://www.findmypast.co.uk/transcript?id=GBPRS/B/855404477/1"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1783-baptism-william-lewis-briton-ferry
+    title: "Baptism of William Lewis Jr, Briton Ferry, 25 May 1783"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/lewis-lewis.md. https://www.findmypast.co.uk/transcript?id=GBPRS/B/855394384/1"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1814-marriage-william-stephen-margaret-hopkins
+    title: "Marriage of William Stephen and Margaret Hopkins, Llanarthne, 18 November 1814"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/rachel-james.md. https://www.findmypast.co.uk/transcript?id=GBPRS/M/872009696/1"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1826-marriage-william-stephen-rachel-morley
+    title: "Marriage of William Stephen and Rachel Morley, Llanarthne, 27 January 1826"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/rachel-james.md. https://www.findmypast.co.uk/transcript?id=GBPRS/M/872009835/1"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1841-census-mainwaring-swansea
+    title: "1841 census, Evan Mainwaring household, Swansea (HO 107/1426)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/ann-mainwaring.md. https://www.findmypast.co.uk/image-viewer?id=GBC/1841/1426/0085"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1851-birth-index-clara-webb
+    title: "Birth index, Clara Webb, Bromley, second quarter 1851"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/clara-webb-i597.md. https://www.findmypast.co.uk/transcript?id=BMD/B/1851/2/SZ/000733/028"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1851-census-richard-webb-eynsford
+    title: "1851 census, Richard Webb, Crockenhill, Eynsford (HO 107/1607)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/richard-webb-i652.md. https://www.findmypast.co.uk/transcript?id=GBC/1851/0005521488"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1851-census-samuel-martin-woolwich
+    title: "1851 census, Samuel Martin (candidate), Dog Yard, Woolwich (HO 107/1589)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/samuel-martin-i650.md. https://www.findmypast.co.uk/transcript?id=GBC/1851/0005221991"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1799-saunders-stephen-roche-junior-marriage
+    title: "Saunders's News-Letter, 16 January 1799: marriage of Stephen Roche junior"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/stephen-john-roche.md. https://www.findmypast.co.uk/search-newspapers/article/BL/0001057/17990116/004"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: fmp-1789-saunders-philip-roche-death
+    title: "Saunders's News-Letter, 28 May 1789: death of Philip Roche"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Findmypast access; no account is held."
+    notes: "Cited on people/stephen-john-roche.md. https://www.findmypast.co.uk/search-newspapers/article/BL/0001057/17890528/008"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: ancestry-georges-obolensky-record
+    title: "Ancestry record for Georges Obolensky (names parents)"
+    status: blocked
+    priority: P3
+    blocked_reason: "Needs Ancestry access; no copy is held."
+    notes: "Cited on people/vera-obolensky.md. https://www.ancestry.com/genealogy/records/georges-obolensky-24-1tby3yk"
+    access:
+      repository: ancestry
+      site: Ancestry
+
   # —— Addobbati 1803 genealogies (search 29 Dec 2026) ——
   - id: addobbati-dazd-sig80-on-site
     title: "DAZD HR-DAZD-342 sig. 80 — Addobbati genealogies authenticated before notary Franceschi, 28 June 1803 (2 leaves, box 1)"
@@ -949,3 +1070,27 @@ items:
       repository: dazd
       site: Zadar
       practical: "Online catalogue: ARHiNET is gone; state archives now point to NAIS (no portal address) and HAIS at hais.arhiv.hr/HDA/ (timed out 29 Dec 2026). Not yet read."
+
+  - id: sulgen-jung-nater-marriage-1696-image
+    title: "Sulgen register — marriage of Hanss Jacob Jung and Margaretha Näter, 16 February 1696 (register image)"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/hans-jacob-jung-margaretha-nater-marriage-1696/reference.md
+    notes: "Would confirm whether the groom was the widower / son of Hans Jung (tree I770 parent link is unconfirmed). Image ARK 3:1:3QS7-89LV-NGLF."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: sulgen-bartli-jung-burial-1631-image
+    title: "Sulgen register — burial of Bartli Jung, 10 November 1631, and marriage of Barttli Jung and Barbel Schmidhusser (c. 1624)"
+    status: open
+    priority: P3
+    legacy_ref: sources/corpus/barttli-jung-barbel-schmidhusser-parents-search/reference.md
+    notes: "Burial image ARK 3:1:3QS7-89LV-NGL6 may give age or relationship; a marriage entry about 1624 (none indexed) may name both fathers."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  # —— Zara town plan (Calle del Paradiso / Calle dell'Ospitale) ——

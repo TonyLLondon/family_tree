@@ -25,61 +25,48 @@ father: daoud-khan-saginian
 
 # Tamar Saginian
 
-**Tamar Daoudian** / **Tamar DAOUDIAN** on Cormick genealogical charts — patronymic from **Daoud Khan**, same woman called **Tamara Khanum** in [Armen Saginian’s 2022 memoir](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/transcription.md) (**McCormick** spelling) and **Tamar Saginian** in portrait and interview material. **Marriage to Dr. William Cormick** (same as **William McCormick** in that memoir) and **m. 1850 Tabriz** are **firm**; **father Daoud Khan** for both her and [Anna](anna-saginian.md) follows **Anna’s 1880 testimony** and is **reinforced** by the **Daoudian** patronymic on the stored Cormick chart ([reference](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md)).
+Tamar Saginian was the youngest of the Saginian sisters and the sister of [Anna Saginian](anna-saginian.md). In 1850 she married the physician [Dr. William Cormick](william-cormick.md) at Tabriz, and the marriage placed her in the household of a royal physician. The marriage and the 1850 date are firm. She is not on the strict [ancestor coverage list](ancestor-coverage-list.md), but she is Tier B priority collateral: the same Saginian network that produced Anna's Burgess marriage also produced a direct tie to Qajar court medicine through Tamar's marriage to [Dr. William Cormick](william-cormick.md).
 
-Sister of [Anna Saginian](anna-saginian.md). She is **not** on the strict [ancestor coverage list](ancestor-coverage-list.md) but is **Tier B priority collateral**: the same **Saginian** network that produced Anna’s Burgess marriage also produced a direct tie to **Qajar court medicine** through Tamar’s marriage to [Dr. William Cormick](william-cormick.md).
+Her name is spelled several ways. Cormick family charts call her Tamar Daoudian, a name taken from her father, Daoud Khan. Armen Saginian's 2022 memoir calls her Tamara Khanum and spells her husband's name McCormick. Portrait and interview material calls her Tamar Saginian. The Connections BMC material uses Tamar Daoudian in the same sense as Anna's Seguinoff in the NYPL appendix; it is not a separate Persian laqab.
 
-## Life
+Anna's 1880 interview names Tamar as her youngest sister, and says that both of them were daughters of [Daoud Khan Saginian](daoud-khan-saginian.md). The Daoudian name on the [Cormick family chart](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md) agrees with that. Armen Saginian's memoir instead places Tamara Khanum among the children of Gorgin Khan and Elizabeth Khanum. This page does not follow that parentage, though it accepts the memoir's account of her marriage to William McCormick. The working conclusion is that Tamar was Daoud Khan's daughter, and that Armen's chapter probably misassigned her generation or confused a Tamara in Gorgin's line with Anna's sister. The spelling McCormick, used in the memoir and in one painting caption, refers to the same husband as Cormick elsewhere.
 
-- Daughter of [Daoud Khan Saginian](daoud-khan-saginian.md) per Anna’s 1880 interview and **Tamar DAOUDIAN** patronymic on the [Cormick family tree chart](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/transcription.md). Connections BMC material names **Tamar Daoudian** in the same sense — parallel to Anna’s **Seguinoff** in the NYPL appendix; not a separate Persian *laqab*.
-- **m. 1850 Tabriz** to **Dr. William Cormick** per chart transcript; marriage aligns with Uffindell / mission references elsewhere in the vault.
-- Marriage to **William Cormick** places her inside the household of a **royal physician** (Mohammad Shah; then crown prince **Naser al-Din Shah**) — parallel to Anna’s diplomatic-merchant circle rather than competing with it.
+Her marriage to William Cormick placed her in the household of a royal physician, first to Mohammad Shah and then to the crown prince, Naser al-Din Shah. That circle ran alongside Anna's diplomatic and merchant world; it did not compete with it. The 1850 marriage at Tabriz agrees with Vicky Uffindell's history of the Cormick family and with mission references elsewhere in the sources. Tamar's branch is useful for explaining why two independent source types, the NYPL Burgess papers and the Cormick and Báb historiography, both orbit the Saginian surname.
 
-Use Tamar’s branch when explaining **why two independent source types** (NYPL Burgess papers vs Cormick / Báb historiography) both orbit the **Saginian** surname.
+A colourised carte-de-visite, hand-coloured by the photographer H. Dixon of Albany Street, London, shows Tamar in Armenian dress. The Connections BMC family blog captions it "Another, colorised, portrait of Tamar".
 
-## Family
+![Colourised carte-de-visite of Tamar Saginian](../media/docs/cormick-saginian/tamar-saginian-portrait-colourised-cdv-h-dixon.jpg)
 
-- Father: [Daoud Khan Saginian](daoud-khan-saginian.md).
-- Sister: [Anna Saginian](anna-saginian.md).
-- Husband: [Dr. William Cormick](william-cormick.md).
+A family group from about 1867 shows Tamar with her husband, Dr William Cormick, who wears a fez, and their children.
 
-## Portraits
+![William and Tamar Cormick and family, c. 1867](../media/docs/cormick-saginian/cormick-saginian-family-group-c1867.jpg)
 
-- **Photograph — carte-de-visite in Armenian dress** (hand-coloured; photographer H. Dixon, Albany Street, London), captioned "Another, colorised, portrait of Tamar" on the Connections BMC family blog. A photographic likeness distinct from the Hovnatanian painting below.
- ![Colourised carte-de-visite of Tamar Saginian](../media/docs/cormick-saginian/tamar-saginian-portrait-colourised-cdv-h-dixon.jpg)
-- **Cormick–Saginian family group, c. 1867** — Tamar with her husband [Dr William Cormick](william-cormick.md) (in fez) and children.
- ![William and Tamar Cormick and family, c. 1867](../media/docs/cormick-saginian/cormick-saginian-family-group-c1867.jpg)
-- **Cormick–Saginian two couples** — William with Tamar (seated right); same gallery as William's page.
- ![William Cormick and Tamar Saginian with two other figures in court dress](../media/docs/cormick-saginian/william-cormick-tamar-saginian-two-couples-group.jpg)
-- **Hakop Hovnatanian, *Portrait of Tamar Saginian*** (private collection) — oil painting by the renowned Armenian court painter, reproduced in Navasargian (2012). Caption: *"the wife of Dr. McCormic the private physician of the King."* The same Navasargian volume’s **generalizing prose** (p. 173 area) wrongly names Tamar’s husband **Tovmas Tovmasean**; the **portrait captions on the facing plates** correctly name **Dr. McCormic / Cormick** — treat **Tovmasean** as authorial conflation in running text, not a second spouse. [part 2 ingest text](../sources/corpus/navasargian-2012-armenians-iran-djulfa-part2/extracted.pdf.md) (lines ~2380 vs ~2420–2424).
- ![Hovnatanian portrait of Tamar Saginian](../media/images/portraits/tamar-saginian-hovnatanian-portrait.png)
+Another photograph shows William with Tamar, seated on the right, beside two other figures in court dress.
 
-Photographs above: Connections BMC family blog (high-resolution scans) — see [media/docs/cormick-saginian/CREDITS.md](../media/docs/cormick-saginian/CREDITS.md).
+![William Cormick and Tamar Saginian with two other figures in court dress](../media/docs/cormick-saginian/william-cormick-tamar-saginian-two-couples-group.jpg)
+
+Hakop Hovnatanian, the Armenian court painter, made an oil portrait of Tamar that is now in a private collection. Navasargian's 2012 book reproduces it, with the caption "the wife of Dr. McCormic the private physician of the King." A passage in the book's running text (p. 173 area) names a different husband, Tovmas Tovmasean. The page treats that as an error in the text, because the captions on the facing plates name Dr. McCormic and Cormick. The ingest text is in [part 2](../sources/corpus/navasargian-2012-armenians-iran-djulfa-part2/extracted.pdf.md) (lines ~2380 vs ~2420–2424).
+
+![Hovnatanian portrait of Tamar Saginian](../media/images/portraits/tamar-saginian-hovnatanian-portrait.png)
+
+The photographs come from the Connections BMC family blog. Their sources and licences are listed in the [photo credits](../media/docs/cormick-saginian/CREDITS.md).
 
 ## Evidence
 
-- **Cormick family tree chart** — **William** (bold, **b. 1819 Tabriz**, **d. 1877 London**) **m. 1850 Tabriz** **Tamar DAOUDIAN** (bold, **c. 1830 Persia**, **d. 1899 London**); eleven children charted: [source card](../sources/cormick-family-tree-chart-william-tamar-daoudian.md) · [reference](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md) · [transcription](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/transcription.md) · [PNG facsimile](../media/docs/cormick-family-tree-chart-william-tamar-daoudian.png). **DAOUDIAN** patronymic supports **Daoud** as father — **independent** of Armen Saginian’s mistaken placement of **Tamara Khanum** under **Gorgin Khan**; **McCormick** in the memoir = **Cormick** on chart and in rest of vault.
-- **Armen Saginian (2022)** — *Thank You, America & Americans* (family memoir, Xlibris): **[Gorgin descendants / Tamara Khanum spread](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/reference.md)** · [full transcription](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/transcription.md) · [facsimile PNG](../media/docs/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-spread.png). Names **Tamara Khanum** as daughter of **Gorgin Khan** and **Elizabeth Khanum**, married to **Dr. William McCormick** — **correct on the marriage**, **wrong on parentage** vs Anna 1880 and vs **Daoudian** on chart; kept as oral-history source. **Antecedent** narrative: [**Who Was My Father** spread](../sources/corpus/armen-saginian-2022-thank-you-america-who-was-my-father-chapter/reference.md). Memoir hub: [armen-saginian-2022-thank-you-america-dawood-khan-chapter.md](../sources/armen-saginian-2022-thank-you-america-dawood-khan-chapter.md).
-- [Persian-language portrait / attribution research](../sources/persia-tamar-saginian-portrait-persian-research.md) — PDF + **extract:** [ingest text](../sources/corpus/persia-tamar-saginian-portrait-persian-research/extracted.pdf.md) · [memo](../research/iran-qajar/tamar-saginian-portrait-persian-research.md) — does not confirm museum attribution.
-- [Cormick / Saginian interview](../sources/connectionsbmc-saginian-interview.md) — source record under `sources/corpus/connectionsbmc-saginian-interview/`.
-- [Wikipedia — William Cormick](../sources/corpus/wikipedia-william-cormick/reference.md) (orientation only; prefer PDF source record).
-- [NYPL Burgess appendix — Anna interview (1880)](../sources/nypl-burgess-appendix-anna-interview.md) · [full record](../sources/corpus/nypl-burgess-appendix-anna-interview/) — Anna names Tamar directly as youngest sister and Dr. Cormick’s widow.
-- [Persian Wikipedia — William Cormick](../sources/wikipedia-fa-william-cormick.md) · [corpus](../sources/corpus/wikipedia-fa-william-cormick/reference.md) — secondary article naming **تامار** as Cormick’s wife and as younger sister of Edward Burgess’s Armenian wife. Its birth year 1822 and Tabriz death in 1877 conflict with the vault chart; prefer the chart.
-- [Navasargian site books page](../sources/corpus/navasargian-site-books/reference.md) — download index for the volumes that print the Hovnatanyan portrait.
-- **Visual:** [Cormick–Saginian photograph gallery](../media/docs/cormick-saginian/) · [CREDITS](../media/docs/cormick-saginian/CREDITS.md); Henderson album [unknown couple](../media/albums/henderson/Tamar%20and%20William%20Cormick%20plus%20unknown%20couple.jpg).
-
-## Related narrative
-
-- [stories/saginian-burgess-bottin-stump.md](../stories/saginian-burgess-bottin-stump.md) — Tamar / Cormick subset
-
-## Discrepancy: daughter or granddaughter of Daoud Khan?
-
-Anna’s 1880 interview unambiguously names Tamar as her youngest **sister** — both daughters of Daoud Khan. The **Cormick family tree chart** in the vault names her **Tamar DAOUDIAN**, i.e. **patronymic Daoud** — consistent with that testimony ([chart reference](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md)). **Armen Saginian’s 2022 memoir** places **Tamara Khanum** on **Gorgin Khan** and **Elizabeth Khanum**’s child list — verbatim in [gorgin-descendants **transcription**](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/transcription.md). That **genealogical scaffold** is **rejected** for the tree; the **marriage** line (**William McCormick** / **William Cormick**) **matches** the chart and the rest of the vault. Yaghoubian (2014) does not mention Tamar. **Working conclusion:** Tamar was **Daoud Khan’s daughter**; Armen’s chapter likely **misassigned** her generation or **confused** a **Tamara** in Gorgin’s line with Anna’s sister.
-
-**McCormick** (memoir, Hovnatanian “McCormic”) vs **Cormick** (chart, most English sources) = **same husband**.
+- [Cormick family tree chart](../sources/cormick-family-tree-chart-william-tamar-daoudian.md) gives William (born 1819 in Tabriz, died 1877 in London) and Tamar (c. 1830 in Persia, died 1899 in London) as married at Tabriz in 1850, with eleven children charted. The Daoudian patronymic supports Daoud as her father, independently of Armen Saginian's placement of Tamara Khanum under Gorgin Khan. The [reference](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md), [transcription](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/transcription.md) and [facsimile](../media/docs/cormick-family-tree-chart-william-tamar-daoudian.png) are held.
+- [Armen Saginian, *Thank You, America & Americans* (2022)](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/reference.md), a family memoir that names Tamara Khanum. It names her as a daughter of Gorgin Khan and Elizabeth Khanum, married to Dr. William McCormick. The marriage agrees with the chart, but the parentage conflicts with Anna's 1880 testimony and with the Daoudian name on the chart, so the memoir is kept as oral history. See also the [transcription](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/transcription.md), the [facsimile](../media/docs/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-spread.png), the [Who Was My Father spread](../sources/corpus/armen-saginian-2022-thank-you-america-who-was-my-father-chapter/reference.md) and the [memoir hub](../sources/armen-saginian-2022-thank-you-america-dawood-khan-chapter.md).
+- [Persian-language portrait research](../sources/persia-tamar-saginian-portrait-persian-research.md), which does not confirm the museum attribution. See the [memo](../research/iran-qajar/tamar-saginian-portrait-persian-research.md) and the [extracted text](../sources/corpus/persia-tamar-saginian-portrait-persian-research/extracted.pdf.md).
+- [Cormick / Saginian interview](../sources/connectionsbmc-saginian-interview.md).
+- Yaghoubian (2014) does not mention Tamar.
+- [Wikipedia — William Cormick](../sources/corpus/wikipedia-william-cormick/reference.md), used for orientation only.
+- [NYPL Burgess appendix, Anna's 1880 interview](../sources/nypl-burgess-appendix-anna-interview.md) · [full record](../sources/corpus/nypl-burgess-appendix-anna-interview/). Anna names Tamar as her youngest sister and as Dr. Cormick's widow.
+- [Persian Wikipedia — William Cormick](../sources/wikipedia-fa-william-cormick.md) · [corpus](../sources/corpus/wikipedia-fa-william-cormick/reference.md). It names تامار as Cormick's wife and as younger sister of Edward Burgess's Armenian wife. Its birth year, 1822, and Tabriz death in 1877 conflict with the vault chart, which the page follows.
+- [Navasargian site books page](../sources/corpus/navasargian-site-books/reference.md), the download index for the volumes that print the Hovnatanian portrait.
+- Photographs: the [Cormick–Saginian gallery](../media/docs/cormick-saginian/) and the [unknown couple in the Henderson album](../media/albums/henderson/Tamar%20and%20William%20Cormick%20plus%20unknown%20couple.jpg).
+- The Tamar and Cormick part of the Saginian story is told in [the Saginian, Burgess, Bottin and Stump story](../stories/saginian-burgess-bottin-stump.md).
 
 ## Open questions
 
-- Independent documentary mention of **Tamar** outside interview-derived genealogy (Persian or Armenian archive).
-- Whether Tamar had children with Dr. Cormick (not mentioned in Anna’s interview).
+- Independent documentary mention of Tamar outside interview-derived genealogy (Persian or Armenian archive).
+- Whether Tamar had children with Dr. Cormick (not mentioned in Anna's interview).
 - Exact death date of Dr. Cormick (he had died before March 1880).

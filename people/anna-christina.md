@@ -10,18 +10,14 @@ children:
 
 # Anna Christina (Schittmar ascendance)
 
-**treeId** **I311** appears as **WIFE** in **F147** with **CHIL** linking [Anna Christina Schittmar](anna-christina-schittmar.md) (**treeId** **I307**)—**no HUSB** line in **F147** in the working tree, so **I307**’s father is unknown in this file. **ABT 1730** birth; **death flagged** without detail.
+Anna Christina was born about 1730. She is named as the mother of [Anna Christina Schittmar](anna-christina-schittmar.md). Her birthplace is given as Tallinn, but no source has yet been found for it, and her death is recorded without any detail.
 
-## Family
-
-- Children include [Anna Christina Schittmar](anna-christina-schittmar.md) per **F147**.
+Archival notes name the daughter's father as Christian Friedrich Schittmar, who died at Viljandi in 1786. Those notes rely on family-history profiles. They have not been checked against a register image, and they give no birthplace for Anna Christina.
 
 ## Evidence
 
-- **treeId** **I311** — **F147** only.
-- **Named as mother of Anna Christina Schittmar** in the Saaga/EAA archival-reference notes, which rely on Geni profiles: "Mother: Anna Christina (b. ~1730)", with father Christian Friedrich Schittmar (d. 1786, Viljandi). Secondary and unverified: no register image was read, and the notes give no birthplace — [Saaga / EAA Erbe–Eylandt references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).
+- Archival references, Estonian National Archives, Erbe and Eylandt families: [reference](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md)
 
-**Not proven here:** birthplace (the tree's "Tallinn, Estonia" has no source in the repo) and the death entry.
 ## Open questions
 
-- **Recursive Geni glitch** — online tree text sometimes lists **Anna Christina Schittmar** as her own mother; **F147** should be verified against Tallinn / Livonian Lutheran books.
+- Can her parentage be checked against the Tallinn or Livonian Lutheran church books?

@@ -19,68 +19,19 @@ mother: barbara-rutershauer
 
 # Caspar Stump (b. 1662)
 
-**Caspar Stump** (baptized 27 November 1662) was the son of **Augustin Stump** and **Barbel Rutershausser** in **Sulgen**, **Thurgau**, **Switzerland**. The published tree places that father as [Augustin Stumpf](augustin-stumpf.md) (**I153**). A separate Sulgen baptism in 1628 belongs to [Augustin Stump (b. 1628)](augustin-stump-1628.md); joining that child to Caspar’s father is still held. He married [Dorothea Brueschwiler](dorothea-brueschwiler.md) and became the father of [Hans Conrad Stump](hans-conrad-stump-1697.md).
+Caspar Stump was christened at Sulgen in Thurgau, Switzerland, on 27 November 1662, the son of [Augustin Stumpf](augustin-stumpf.md) and Barbel Rutershausser; the baptism spells his father's name Stump. The published tree gives that father the identifier I153. He married [Dorothea Brueschwiler](dorothea-brueschwiler.md) around 1685, and their son [Hans Conrad Stump](hans-conrad-stump-1697.md) was born at Sulgen on 30 May 1697, when Caspar was 34. He died at Sulgen on 9 December 1729, aged 67, and was buried in the Sulgen parish.
 
-## Life
-
-**27 Nov 1662** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of Augustin Stump and Barbel Rutershausser.
-
-**c. 1685** — Marriage to [Dorothea Brueschwiler](dorothea-brueschwiler.md).
-
-**30 May 1697** — Birth of son [Hans Conrad Stump](hans-conrad-stump-1697.md) in Sulgen (Caspar age 34).
-
-**9 Dec 1729** — Died **Sulgen** at age 67. Buried in Sulgen parish.
-
-## Family
-
-**Parents:**
-- Father: published as [Augustin Stumpf](augustin-stumpf.md); the 1662 baptism names Augustin Stump
-- Mother: Barbel Rutershausser
-
-**Marriage:**
-- Wife: [Dorothea Brueschwiler](dorothea-brueschwiler.md) - from established Sulgen Brueschwiler family
-
-**Children:**
-- [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 30 May 1697) - continued STUMP lineage
-- Likely additional children not yet documented
-
-**Extended Family Through Son:**
-- Grandson: [Hans Konrad Stump](hs-konrad-stump.md) (baptized 1730)
-- Great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
+His father, who lived at Buchackern, was christened in 1640 and died in 1713. The [Augustin Stump christened in 1628](augustin-stump-1628.md) is a separate baptism, and whether that child can be joined to Caspar's father is still held open. Dorothea came from an established Sulgen family, the Brueschwilers. Other children are possible, but none is yet documented. Burial records place Caspar in the Buohaker area of Sulgen, which suggests established property ownership and social standing in the parish. His life spanned the reconstruction after the Thirty Years' War (1662 to the 1680s), the consolidation of the Swiss cantons (1680s to 1710s) and the early Enlightenment in Switzerland (1710s to 1729), and his 67 years were notable for the seventeenth century. He bridges his father Augustin's generation of the early 1600s and his son Hans Conrad's generation of the late 1600s. The Stump family stayed in Sulgen from Caspar's 1662 baptism into the 1800s, nearly two centuries. The line continued through Hans Conrad to his son [Hans Konrad Stump](hs-konrad-stump.md) (baptised 1730), and then to Hans Konrad's son [Hans Ulrich Stump](hans-ulrich-stump.md) (1767–1807).
 
 ## Evidence
 
-**Primary Sources:**
-- **Baptism record:** Caspar Stump, 27 Nov 1662, Sulgen, parents Augustin Stump and Barbel Rutershausser · [reference](../sources/corpus/caspar-stump-baptism-1662/reference.md)
-- **Son's baptism:** Hans Conrad Stump (30 May 1697) with parents Caspar Stump and Dorothea Brueschwiler · [reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md)
+- Baptism of Caspar Stump, Sulgen, 1662 ([reference](../sources/corpus/caspar-stump-baptism-1662/reference.md))
+- Baptism of Hans Conrad Stump, Sulgen, 1697 ([reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md))
 
-## Research Notes (2026-04-11)
+## Open questions
 
-**67-Year Lifespan:**
-Caspar's life (1662-1729) encompassed significant historical periods including the late Habsburg era and early modern Swiss development. His longevity was notable for the 17th century.
-
-**Residence Pattern:**
-Burial records indicate residence in the **Buohaker** area of Sulgen, suggesting established property ownership and social standing within the parish community.
-
-**Generation 12 Bridge:**
-Caspar represents the mid-17th century generation, bridging between his father Augustin's early 1600s generation and his son Hans Conrad's late 1600s generation.
-
-**Family Continuity:**
-The STUMP family's consistent presence in Sulgen from Caspar's 1662 baptism through his great-grandson's 1800s generation demonstrates remarkable geographic stability over nearly two centuries.
-
-## Historical Context
-
-**Life During Major Events:**
-- **1662-1680s:** Post-Thirty Years' War reconstruction period
-- **1680s-1710s:** Swiss cantonal consolidation 
-- **1710s-1729:** Early Enlightenment influence in Switzerland
-
-Caspar lived through Switzerland's transition from war-torn regions to more stable cantonal governance.
-
-## Open Questions
-
-- Marriage record to Dorothea Brueschwiler  
-- Additional children beyond Hans Conrad
-- Siblings of Caspar from Augustin & Barbel Rutershausser marriage
-- Property holdings and occupation in Sulgen
-- Extended Brueschwiler family connections through wife Dorothea
+- Where is the marriage record for Caspar and Dorothea Brueschwiler? It has not yet been found.
+- Did Caspar and Dorothea have children besides Hans Conrad?
+- Who were Caspar's siblings, the children of Augustin Stump and Barbel Rutershausser?
+- What property did Caspar hold, and what was his occupation in Sulgen?
+- What extended Brueschwiler family connections came through his wife Dorothea?

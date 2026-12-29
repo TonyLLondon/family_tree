@@ -8,22 +8,18 @@ mother: anna-herenda
 
 # Giuseppina Zerauschek
 
-Giuseppina was the **eldest** of the Zerauschek children who reached adulthood around [Antonio](antonio-zerauschek.md)—the sister who married **De Franceschi**, a **tenor at La Scala** in Milan. He went on a **tournée to South America** and died there at **thirty-two** of diabetes, leaving Giuseppina with **four children**: **Jorena**, **Vincenzo**, **Emma**, and **Antonio**. She returned to Zara and her children grew up under Antonio's roof and support. Two of her sons later worked in Antonio's Zara firms; the eldest, **Vize** (Vincenzo), would later collide with Fulvia over **Zio Besto**'s will—a sour postscript to dependence and gratitude (Fulvia memoir, 1996).
+Giuseppina, a sister of [Antonio](antonio-zerauschek.md), married De Franceschi, a tenor at La Scala in Milan. He went on a tour of South America and died there of diabetes at the age of thirty-two, leaving Giuseppina with four children: Jorena, Vincenzo, Emma and Antonio. She went back to Zara, and her children grew up under Antonio's roof and with his support. Two of her sons later worked in Antonio's firms in Zara. The eldest, Vincenzo, known as Vize, later clashed with Fulvia over the will of Zio Besto. That was a sour end to a story of dependence and gratitude, as Fulvia's memoir of 1996 tells it.
 
 ## Family
 
-- Parents: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md); [Anna Herenda](anna-herenda.md).
-- Husband: **De Franceschi** (La Scala tenor; died ~32 in South America of diabetes).
-- Children: **Jorena**, **Vincenzo** (Vize), **Emma**, **Antonio** (handwritten family tree, Fulvia's hand).
-- Siblings: [Antonio Zerauschek](antonio-zerauschek.md), [Marie](marie-zerauschek.md), [Emma](emma-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md), [Riccardo](riccardo-zerauschek.md).
+Giuseppina's parents were [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) and [Anna Herenda](anna-herenda.md). Her husband was De Franceschi. Their children were Jorena, Vincenzo (Vize), Emma and Antonio, as the handwritten family tree in Fulvia's hand records them. Her siblings were [Antonio Zerauschek](antonio-zerauschek.md), [Marie](marie-zerauschek.md), [Emma](emma-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md) and [Riccardo](riccardo-zerauschek.md).
 
 ## Evidence
 
-- **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/).
-- **Handwritten family tree (NTree02):** [media/docs/fulvia-family-tree-file/NTree02.jpg](../media/docs/fulvia-family-tree-file/NTree02.jpg) — Fulvia's hand; shows "Giuseppina m. De Franceschi" with children Jorena, Vincenzo, Emma, Antonio.
-- **Handwritten family tree (FT-ExtraA-001):** [media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg](../media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg) — detail of the De Franceschi branch.
+- Fulvia's family memoir, 1996: [source card](../sources/famhist-nonna-memoir-1996.md) and [full record](../sources/corpus/famhist-nonna-memoir-1996/).
+- Handwritten family tree, NTree02, showing "Giuseppina m. De Franceschi": [image](../media/docs/fulvia-family-tree-file/NTree02.jpg).
+- Handwritten family tree, FT-ExtraA-001, the De Franceschi branch: [image](../media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg).
 
 ## Open questions
 
-- De Franceschi's first name — the memoir says he was a tenor at La Scala; La Scala archives or playbills from the period may identify him.
-- Giuseppina's own vital dates and burial.
+De Franceschi's first name is not known. La Scala archives or playbills from the period might identify him. Giuseppina's own dates, and where she was buried, are also unknown.

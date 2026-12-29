@@ -13,55 +13,21 @@ mother: helena-bruewschwyler
 
 # Caspar Stumpp
 
-**Caspar Stumpp**—also recorded as **Casper STUMP**—was christened **26 October 1596** at **Sulgen**, **Thurgau**. He married [Anna Schuemperli](anna-schuemperli.md) around 1630-1631 and was father of [Augustin Stumpf](augustin-stumpf.md) and Blasius Stump. His parents were [Blaesi Stump](blaesi-stump.md) and [Helena Bruewschwyler](helena-bruewschwyler.md), representing the second wife of Blaesi.
+Caspar Stumpp, also recorded as Casper Stump, was christened at Sulgen in Thurgau on 26 October 1596. He was the son of [Blaesi Stump](blaesi-stump.md) and of Blaesi's second wife, [Helena Bruewschwyler](helena-bruewschwyler.md).
 
-## Family
+He married [Anna Schuemperli](anna-schuemperli.md) around 1630–1631. Their children included Blasius Stump, christened on 16 August 1631, and [Augustin Stumpf](augustin-stumpf.md), who carried on the direct line.
 
-**Parents:**
-- Father: [Blaesi Stump](blaesi-stump.md) (~1565-1629)
-- Mother: Helena Bruewschwyler (second wife of Blaesi)
+His father, Blaesi Stump, lived from about 1565 to 1629. His mother Helena was Blaesi's second wife. Anna was the daughter of Zacharias Schuemperli and Barbela Weber.
 
-**Wife:**
-- [Anna Schuemperli](anna-schuemperli.md) (married ~1630-1631)
-  - Father: Zacharias Schuemperli
-  - Mother: Barbela Weber
+## Open questions
 
-**Children:**
-- Blasius Stump (christened 16 Aug 1631)
-- [Augustin Stumpf](augustin-stumpf.md) (continuing the direct line)
+- When and where did Caspar die? A burial record has not yet been found.
+- Did Caspar and Anna have children besides Blasius and Augustin?
+- When did Anna Schuemperli die?
 
 ## Evidence
 
-- [Sulgen christening, 1596](../sources/corpus/sulgen-stump-1596-and-1629/reference.md).
-**Birth record:**
-- Christening 26 Oct 1596, Sulgen — FamilySearch FV8Z-H35. Parents listed as Blaesy Stumpp and Helena Bruewschwyler.
-
-**Marriage record:**
-- [Marriage to Anna Schuemperli](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md) — FamilySearch FVN4-VJ7. Shows Blaessi Stump as father and Zacharias Schuemperli as father-in-law.
-
-**Children's records:**
-- [Son Blasius christened 16 Aug 1631](../sources/corpus/blasius-stump-christening-1631/reference.md) — FamilySearch FV8P-3M8. Confirms parentage with Anna Schuemperli.
-
-**Family context:**
-- [Father's burial record](../sources/corpus/blaesi-stump-burial-1629/reference.md) — Blaesi Stump died 7 Oct 1629, two years before grandson's birth.
-
-**Identifiers:**
-- **Tree id:** **I163** — unions **F82**, **F83**; FamilySearch **LW8F-1VX**.
-
-## Research Notes
-
-**Corrected Parentage:**
-Previous records incorrectly listed Madalena Bruewschwyler as mother. The 1596 christening record clearly shows Helena Bruewschwyler as mother, indicating Caspar was son of Blaesi's second wife.
-
-**Marriage Timing:**
-The marriage to Anna Schuemperli occurred around 1630-1631, shortly after his father's death in 1629. Their first child Blasius was born in 1631.
-
-**Generational Bridge:**
-Caspar represents the crucial link between confirmed ancestor Blaesi STUMP and the continuing genealogical line through his son Augustin.
-
-## Open Questions
-
-- **Death date and location:** Burial record needed from Sulgen parish registers
-- **Additional children:** May have had more children beyond Blasius and Augustin  
-- **Wife's death:** Date and circumstances of Anna Schuemperli's death
-- **Property records:** Potential land/property inheritance from father Blaesi
+- Sulgen christening, 1596 ([reference](../sources/corpus/sulgen-stump-1596-and-1629/reference.md))
+- Marriage to Anna Schuemperli ([reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md)): names Blaesi Stump as father and Zacharias Schuemperli as father-in-law.
+- Christening of Blasius, 1631 ([reference](../sources/corpus/blasius-stump-christening-1631/reference.md))
+- Burial of Blaesi Stump, 1629 ([reference](../sources/corpus/blaesi-stump-burial-1629/reference.md))

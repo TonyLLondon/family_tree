@@ -14,28 +14,20 @@ children:
 
 # Dorothy Bindlose
 
-**Dorothy Bindlose** was the daughter of **Robert Bindloss of Haulston**, Westmorland. She married [Thomas Braithwait, of Warcop](thomas-braithwait-of-worcop.md), barrister and recorder of Kendal, and was mother of the poet [Richard Braithwaite](richard-braithwaite-2.md) and of Sir Thomas Brathwaite (d. 1618).
+Dorothy Bindlose was the daughter of [Robert Bindloss of Haulston](robert-bindlosse.md) in Westmorland. She married [Thomas Braithwait, of Warcop](thomas-braithwait-of-worcop.md), a barrister and recorder of Kendal. Their children included the poet [Richard Braithwaite](richard-braithwaite-2.md) and Sir Thomas Brathwaite, who died in 1618.
 
-The DNB identifies her as "Dorothy, daughter of Robert Bindloss of Haulston, Westmoreland" — the working tree birthplace "Hailston" is the same place under a variant spelling.
+She was born around 1544 at Haulston, which the family tree spells "Hailston". The same place is given as Haulston in the Dictionary of National Biography, which describes her as "daughter of Robert Bindloss of Haulston, Westmoreland".
 
-## Life
+The family tree also gives her christening at Worton, Kendal, on 1 September 1564, and a death around 1624 in Westmorland. No source held in the vault yet confirms either.
 
-- **~1544** — Born at **Haulston** (Hailston), Westmorland.
-- **1 Sep 1564** — Christened at **Worton**, Kendal (working tree only).
-- **~1624** — Death/burial notes point to Westmorland (working tree only).
-
-## Family
-
-- Husband: [Thomas Braithwait, of Warcop](thomas-braithwait-of-worcop.md).
-- Father: [Robert Bindloss, of Haulston](robert-bindlosse.md).
-- Children: **Sir Thomas Brathwaite** (d. 1618); [Richard Braithwaite, the poet](richard-braithwaite-2.md) (second surviving son).
-
-## Evidence
-
-- **DNB (1885–1900):** "Brathwaite, Richard" — "Thomas… married Dorothy, daughter of Robert Bindloss of Haulston, Westmoreland." Richard's 1611 *Golden Fleece* is dedicated in part to "his uncle, Robert Bindlosse" — Dorothy's brother or nephew.
-- **Tree id:** **I198** — unions **F100**, **F102**; FamilySearch **MKFF-J4J**.
+Richard's book *The Golden Fleece* (1611) is dedicated in part to "his uncle, Robert Bindlosse". That would make this Robert Dorothy's brother or nephew.
 
 ## Open questions
 
-- The working tree calls her father "Sir Robert Bindlosse" of Borwick, Lancashire (b.1511, d.1589). The DNB says "Robert Bindloss of Haulston, Westmoreland" without "Sir." Borwick Hall and Haulston are ~15 miles apart; the Bindloss family held lands in both locations. The "Sir" and Borwick attribution may be a Geni conflation with a later Sir Robert Bindloss (created baronet 1641) or with another branch.
-- Mother on F102 not named in any current source.
+The family tree calls her father "Sir Robert Bindlosse" of Borwick, Lancashire (1511–1589). The DNB has no "Sir" and places him at Haulston. Haulston and Borwick are about fifteen miles apart, and the Bindloss family held land in both, so the Borwick attribution may be a mix-up with a later Sir Robert Bindloss, made a baronet in 1641, or with another branch. Her mother is not named in any source yet.
+
+## Evidence
+
+- Dictionary of National Biography (1885–1900), "Brathwaite, Richard"
+- Richard Braithwaite's *The Golden Fleece* (1611), dedication to "his uncle, Robert Bindlosse"
+- Family tree record for Dorothy, with two unions (tree and FamilySearch numbers are in the research notes)

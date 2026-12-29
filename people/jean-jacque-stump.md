@@ -16,21 +16,15 @@ mother: olga-caroline-erbe
 
 # Jean Jacque Herman Eugen Stump
 
-First child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md); died in childhood at age four.
+Jean Jacque Herman Eugen Stump was the first child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md). He was born in Tallinn on 24 June 1869 and baptised at home on 3 August of that year, registered in the Tallinn Dome congregation.
 
-## Life
-
-- **Born 24 June 1869** at 1 PM in Tallinn ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)).
-- **Baptised 3 August 1869** at home, registered in **Tallinn Dome** congregation. Godparents: Mr Man Court's secretary **Hermann Erbe**, Mr governor's school principal and state councilor **Dr. Gahlnbäck**, Mrs **von Berg** née **von Sievers** (wife of a doctor), Miss **Pauline Köhler**.
-- **Died 7 May 1874** PM in Tallinn; cause of death: **heart disorder**.
-- **Buried 10 May 1874** PM, Tallinn Dome congregation.
+He died in Tallinn on 7 May 1874, at the age of four, of a heart disorder. He was buried in the Tallinn Dome congregation on 10 May 1874.
 
 ## Family
 
-- Parents: [Marc Francois Stump](marc-francois-stump.md); [Olga Caroline Erbe](olga-caroline-erbe.md) (**F70**).
-- Siblings: [Arthur Roger Stump](arthur-roger-stump.md), [Marguerite Emilie Stump](marguerite-emilie-stump.md), [Antoinette Stump](antoinette-stump.md), [Étienne Stump](etienne-stump.md).
+His parents were [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline Erbe](olga-caroline-erbe.md). His siblings were [Arthur Roger Stump](arthur-roger-stump.md), [Marguerite Emilie Stump](marguerite-emilie-stump.md), [Antoinette Stump](antoinette-stump.md) and [Étienne Stump](etienne-stump.md).
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — birth, baptism, godparents, death, burial.
-- **Tree id:** **I398** — union **F70**.
+- [Estonian Biographical Center report, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): birth, baptism, godparents, death, burial.
+- Tree id I398.

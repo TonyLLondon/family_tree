@@ -13,26 +13,17 @@ spouses:
 
 # Lydia Siebert
 
-Wife of [Arthur Roger Stump](arthur-roger-stump.md). Lydia died during the Russian Civil War period at **Grebblo** in **Novgorod province**, far from her native Tallinn.
+Lydia Siebert was born in Tallinn on 6 July 1873. She married [Arthur Roger Stump](arthur-roger-stump.md). She died on 11 March 1920 at Grebblo, in Novgorod province, Russia, far from her native Tallinn, during the period of the Russian Civil War.
 
-## Life
+The marriage took place in Moscow, though the date is not known. It is noted in a Tallinn Dome register of parishioners covering 1902 to 1926. Her obituary appeared in the *Revaler Bote* in 1920. It names her siblings among those who mourned her, but not her husband. That may suggest Arthur could not be reached at the time, when the family was scattered across former Russian Empire territories in the upheaval that followed the Russian Revolution.
 
-- **Born 6 July 1873** in Tallinn ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)).
-- **Married** Arthur Roger Stump in **Moscow** (date unknown; noted in the 1902–1926 Tallinn Dome register of parishioners).
-- **Died 11 March 1920** in **Grebblo**, Novgorod province, Russia.
-- Obituary published in *Revaler Bote* no. 89-1920. She was mourned by **her siblings** — not by her husband, which is unusual and may indicate Arthur was unreachable at the time (the family was scattered across former Russian Empire territories during the post-1917 upheaval).
-
-## Family
-
-- Husband: [Arthur Roger Stump](arthur-roger-stump.md) (**F206**).
-- Children: at least two sons (per Arthur's 1935 obituary).
+The couple had at least two sons, according to Arthur's obituary of 1935.
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — birth, death, obituary reference.
-- *Revaler Bote* no. 89-1920 — obituary (not yet sourced).
-- **treeId** **I561**, family **F206**— same as YAML / family-tree.json
+- [Estonian Biographical Center, Stump family research, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): birth, death and obituary reference.
+- *Revaler Bote*, 1920, no. 89: her obituary, not yet sourced.
+
 ## Open questions
 
-- **Siebert family background** — parents, siblings (mentioned as mourners in her obituary) not yet identified.
-- **Grebblo location** — precise identification within Novgorod province not confirmed.
+Her Siebert family background is not known. Her parents and the siblings named in her obituary have not been identified. The precise location of Grebblo within Novgorod province is not confirmed.

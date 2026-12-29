@@ -16,74 +16,21 @@ status: hypothesis
 
 # Cunrat Stump (c. 1500-1510)
 
-> **⚠️ NOT A PROVEN DIRECT ANCESTOR.** Cunrat Stump is documented in Swiss records but there is **no proven link** connecting him to [Hanssen Stump](hanssen-stump-1580.md) (c. 1580, Sulgen), our earliest confirmed direct ancestor. The connection is hypothetical, based on the shared STUMP surname and the suggestive **Zällerin** surname overlap. See [Research Notes](#research-notes-2026-04-11) below.
+Cunrat Stump was probably born around 1500-1510 in the Zürich area of Switzerland. He is the earliest Stump we can document in Swiss records. He married Margreth Zällerin around 1530, and their daughter Elsbeth Stump was baptised in Zürich on 27 May 1534. Other children are likely but not yet documented. Margreth died on 18 May 1550, and her burial record names her as the wife of Conradt Stumpp. Cunrat died in Switzerland on 11 August 1560, in a record that names him "Conradt Stumpp".
 
-**Cunrat Stump** (born c. 1500-1510) is the **earliest documented STUMP surname-bearer** with confirmed family records. He lived in the **Zürich region** of Switzerland, married **Margreth Zällerin**, and was the father of **Elsbeth Stump** (baptized 1534). He died in 1560. While he is *not* a proven direct ancestor, the **Zällerin surname** shared with later Thurgau STUMP families makes him a strong candidate for the extended lineage.
+Cunrat is not a proven direct ancestor, though he is a strong candidate for the extended lineage. Our proven line ends with [Hanssen Stump](hanssen-stump-1580.md), who lived in Sulgen around 1580 and is named as the father of Jacob Stump in a baptism of 1606. Linking Cunrat to that line would need three things we do not yet have: Hanssen's baptism record, naming his father; a son of Cunrat who fits as Hanssen's father or grandfather; and evidence of a move from Zürich to Thurgau, which is only circumstantial. Between Cunrat and Hanssen lie about 80 years and two cantons, with no records that connect them.
 
-## Life
+The case rests on circumstance. Cunrat's wife's surname, Zällerin, is also the name of the mother of Blaesi Stump (I165) in Thurgau. That could mean a family connection, or it could be coincidence. Zürich and Thurgau are neighbouring cantons, and people moved between them often in the 1500s. Two or three generations between Cunrat and Hanssen would be a reasonable span, but nothing yet shows that they were connected.
 
-**c. 1500-1510** — Born in **Zürich area**, **Switzerland** during the early Renaissance period.
+## Open questions
 
-**c. 1530** — Marriage to Margreth Zällerin.
+What would prove or disprove the connection: Hanssen Stump's baptism record naming his father; marriage or baptism records for Cunrat's sons in Thurgau; Zällerin family records linking the Zürich and Thurgau branches; and DNA evidence connecting modern descendants of both lines.
 
-**27 May 1534** — Birth of daughter Elsbeth Stump, baptized in Zürich.
-
-**18 May 1550** — Wife Margreth Zällerin died (buried Switzerland).
-
-**11 Aug 1560** — Died **Switzerland** (burial record shows "Conradt Stumpp").
-
-## Family
-
-**Marriage:**
-- Wife: Margreth Zällerin (d. 1550)
-
-**Children (documented):**
-- Elsbeth Stump (baptized 27 May 1534, Zürich)
-- Likely additional children not yet documented
+Cunrat was one of several documented Stump families across Switzerland in the early 1500s. In Zürich, Cunrat Stump (from 1534) and Hans Stump in Stallikon (from 1548) are recorded. In Basel, Gladi Stump appears from 1543 to 1545. In St Gallen, Hanns Stump is recorded from 1539 to 1549, and Ulrich Stump from 1563 to 1575. These families suggest the surname was well established across the Swiss cantons before its concentration in Thurgau in the 1560s to 1580s.
 
 ## Evidence
 
-**Primary Sources:**
-- **Daughter's baptism record:** Elsbeth Stump, 27 May 1534, Zürich, father "Cunrat Stump" · FamilySearch 66JT-TBFH
-- **Death record:** Conradt Stumpp, 11 Aug 1560, Switzerland · FamilySearch 6F8J-XV39
-- **Wife's burial record:** Margreth Zällerin, 18 May 1550, married to "Conradt Stumpp" · FamilySearch 6F8J-PTS9
-
-## The Gap: Why This Link Is Unproven
-
-**Our proven direct lineage** ends with **Hanssen Stump** (c. 1580, Sulgen, Thurgau) — named as Jacob Stump's father in Jacob's 1606 baptism record. To connect Cunrat to the direct line we would need:
-
-1. **Hanssen's baptism record** naming his father — not yet found
-2. **A son of Cunrat** who matches a father/grandfather of Hanssen — not yet found  
-3. **Migration evidence** linking Zürich STUMP families to Thurgau — circumstantial only
-
-**The gap:** ~80 years and two different cantons (Zürich → Thurgau) with no connecting records.
-
-### Circumstantial Evidence (Suggestive but Not Proof)
-
-**Zällerin surname overlap:**
-- Cunrat's wife: **Margreth Zällerin** (Zürich, d. 1550)
-- Blaesi STUMP's mother (I165, Thurgau): **Margreth Zaellerin**
-- Same surname in both STUMP family contexts — could indicate family connection, or could be coincidence
-
-**Geographic proximity:**
-- Zürich and Thurgau are neighbouring cantons
-- Migration between them was common in the 1500s
-
-**Chronological plausibility:**
-- Cunrat (c. 1500) → [unknown intermediate] → Hanssen (c. 1580) = 2-3 generations, reasonable
-
-## Research Notes (2026-04-11)
-
-**What would prove or disprove the connection:**
-- A baptism record for Hanssen Stump (c. 1580) naming his father
-- Marriage or baptism records for Cunrat's sons in Thurgau
-- Zällerin family records linking Zürich and Thurgau branches
-- DNA evidence connecting modern descendants of both lines
-
-**Multi-Regional STUMP Presence (Early 1500s):**
-Cunrat was one of several documented STUMP families across Switzerland:
-- **Zürich:** Cunrat Stump (1534+), Hans Stump in Stallikon (1548+)
-- **Basel:** Gladi Stump (1543-1545)
-- **St. Gallen:** Hanns Stump (1539-1549), Ulrich Stump (1563-1575)
-
-These families suggest the STUMP surname was well-established across Swiss cantons before the Thurgau concentration in the 1560s-1580s.
+- Christening of Elsbeth Stump at Zürich, 27 May 1534, with Cunrat Stump as father ([reference](../sources/corpus/elsbeth-stump-baptism-1534/reference.md); FamilySearch 66JT-TBFH).
+- Death of Conradt Stumpp in Switzerland, 11 August 1560 ([reference](../sources/corpus/conradt-stumpp-burial-1560/reference.md); FamilySearch 6F8J-XV39).
+- Burial of Margreth Zällerin, 18 May 1550, recorded as wife of Conradt Stumpp.
+- Cunrat family cluster: [reference](../sources/corpus/cunrat-stump-family-1534/reference.md).

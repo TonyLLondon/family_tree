@@ -1,0 +1,15 @@
+# Research notes: Adam de Rupe
+
+Working notes moved off [the person page](../../people/adam-de-rupe.md) during the rewrite. They have not been re-checked since they were written.
+
+## Working detail from the page (verbatim)
+
+- He is **not** entered in `family-tree.json`: too remote and too dependent on **secondary genealogies** for a structured ID.
+- The [Monastic Wales](https://www.monasticwales.org/person/88) database describes **Adam de la Rupe (Roche)** as married to **Blandina**, founder of **Pill Priory**, and the figure **first associated with Roch Castle** in **Pembrokeshire**. The entry summarises a **Flemish** background via **Godebert** (Pipe Roll **1130**) and a **barony of Roche** crystallising about **1100×1130** around **Pill** and **Roche**. Above Adam, Victorian charter scholarship (notably **Hunter & Traherne**, *Archaeologia Cambrensis*, **1852**) is the usual place editors reconstruct **FitzGodebert** generations — see the [topic article](../../topics/adam-de-rupe.md) for the full **ancestry table** and **Wexford** sibling tradition.
+- **Burke (1866)** — *Dormant … Peerages*, p. **454**, quoted in [Wikipedia — David Roche, 7th Viscount Fermoy](../../sources/corpus/wikipedia-david-roche-7th-viscount-fermoy/extracted.web.md) footnotes: Adam **1196**, FitzStephen, **Roch Castle**. Burke **1866** also gives **1196** for the Irish establishment, a later date than the classic **1169–1171** invasion window.
+- **Hunter & Traherne (1852)** — “Copies of the original charters of the family of de la Roche,” *Archaeologia Cambrensis* (**1852**; pagination **258–271** or **267–268** by catalogue) — charter basis for the **Pembrokeshire** dynasty (context on the [topic](../../topics/adam-de-rupe.md)).
+- [JCHAS PDF — Donnelly (1936 instalment)](https://corkhist.ie/wp-content/uploads/jfiles/1936/b1936-005.pdf): **record-based** Munster lords (Carew, Book of Fermoy). Eithne Donnelly’s JCHAS articles (**1935–1937**) move onto **safer ground** with **fourteenth-century** lords from **Carew**, the **Book of Fermoy**, and the **Irish rolls**.
+- [Burke’s *History of Commoners* (1833) via Roche of Limerick extract](../../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [PDF extract](../../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): John of Castletown **“descended from the Viscounts Fermoy.”**
+- [Lewis, Castletown-Roche (1837)](../../sources/corpus/lewis-topographical-castletown-roche-1837/extracted.web.md): siege and confiscation at the **Irish** seat.
+- Descendants in this repo (extract, not full medieval chain): [John Roche](../../people/john-roche.md) → [Robert Roche](../../people/robert-roche.md) → [Stephen O’Moore Roche](../../people/stephen-omoore-roche.md) → [John Lysaght Roche](../../people/john-lysaght-roche.md) → … → [Catherine Mary Roche](../../people/catherine-mary-roche.md).
+- Image credits: [media/context/ireland-adam-de-rupe/CREDITS.md](../../media/context/ireland-adam-de-rupe/CREDITS.md).

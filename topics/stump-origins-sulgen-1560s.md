@@ -1,3 +1,9 @@
+---
+card_image: media/context/thurgau-switzerland/thurgau-landscape.jpg
+card_focal: [0.3, 0.7]
+card_credit: "Photo: Monika Nagel, CC BY-SA 3.0"
+---
+
 # The Stump family of Sulgen
 
 The Stumps of the Thurgau parish of **Sulgen** appear in its Reformed church books from the 1590s. The family's direct line can be followed from **Blaesi Stump**, born about 1565, to [Marc Francois Stump](../people/marc-francois-stump.md), born in 1834.

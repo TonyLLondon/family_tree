@@ -26,7 +26,7 @@ Peter ran a sweep business at **Frog Lane, Orpington** (later called Alpine Cott
 
 ## Evidence
 
-- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley, Kent. Father: Samuel Martin (sweep). Mother: Marianne. Residence: Bexley Heath. [FMP: R_870887198](https://www.findmypast.co.uk/transcript?id=R_870887198). [Reference](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md).
+- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley, Kent. Father: Samuel Martin (sweep). Mother: Marianne. Residence: Bexley Heath. [Reference](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md), which gives the record ID.
 - **GRO Marriage Index** — Q1 1857, Lewisham: Peter Martin married **Catherine Hosten**, Vol 1D, p. 703. [Index image](../media/docs/gro-marriage-index-q1-1857-martin-peter-lewisham-vol1d-page703.jpg).
 - **1861 Census** — Sheds near Orpington (RG 9/486, p. 38): Peter Martin, head, 23, **travelling chimney sweeper**, born **Bexley**. Wife Catherine (23, born Bexley). Son James (2, born Bletchingley, Surrey). [Source card](../sources/1861-census-martin-orpington.md).
 - **1871 Census** — Frog Lane, Orpington (RG 10/878, p. 2, schedule 6): Peter Martin, head, 33, chimney sweep, born Woolwich [= Bexley]. Wife Catherine (31, born Bexleyheath). Six children; employee William Deanson (journeyman sweep). [Source card](../sources/corpus/1871-census-martin-orpington/reference.md).

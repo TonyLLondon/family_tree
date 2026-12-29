@@ -24,7 +24,7 @@
 - **Death:** 3 June 1895, Talca, Talca, Maule, Chile  
 - **Spouse:** Rosa Becerra (also documented)  
 - **Record:** Q241-8HV9 (death registration with parents listed)  
-- **Multiple children:** Francisco, Maria Dolores, Froilan (all documented 1859-1869)
+- **Siblings, children of Fabián born 1859-1869:** Francisco himself, [Maria Dolores and Froilan](../cerpa-fernandez-siblings-deaths-talca/reference.md)
 
 ### **Generation 3 (1800s-1810s)**  
 **Fabián Cerpa** (1808-1888)  

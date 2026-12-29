@@ -23,64 +23,29 @@ children:
 
 # Hs. Konrad Stump (b. 1730)
 
-**Hans Konrad Stump** (baptized 30 October 1730) was the son of [Hans Conrad Stump](hans-conrad-stump-1697.md) and [Elssbeth Straub](elssbeth-straub.md) in **Sulgen**, **Thurgau**, **Switzerland**. He married [Anna Margaretha Jung](anna-margaretha-jung.md) in 1766 and became the father of [Hans Ulrich Stump](hans-ulrich-stump.md), continuing the Swiss STUMP lineage through the late 18th century.
+Hans Konrad Stump was christened on 30 October 1730 in Sulgen, Thurgau, the son of [Hans Conrad Stump](hans-conrad-stump-1697.md) and [Elssbeth Straub](elssbeth-straub.md). The parish registers write his name as "Hs.", an old abbreviation for Herr or Hans. He is the father of [Hans Ulrich Stump](hans-ulrich-stump.md), through whom the Swiss Stump line continued into the late eighteenth century.
 
-## Life
+In 1766 he married [Anna Margaretha Jung](anna-margaretha-jung.md) (born 1735, died 1807). Their three sons were all baptised in Sulgen: Hans Ulrich on 25 October 1767, Hans Conrad on 23 April 1769 and Hans Jacob on 12 December 1770.
 
-**30 Oct 1730** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of [Hans Conrad Stump](hans-conrad-stump-1697.md) and [Elssbeth Straub](elssbeth-straub.md).
+He died in Sulgen around 1774. That date is approximate, taken from genealogical records, and his death record has not yet been found.
 
-**1766** — Marriage to [Anna Margaretha Jung](anna-margaretha-jung.md) (b. 1735).
-
-**25 Oct 1767** — Birth of son [Hans Ulrich Stump](hans-ulrich-stump.md) in Sulgen.  
-
-**23 Apr 1769** — Birth of son Hans Conrad Stump in Sulgen.
-
-**12 Dec 1770** — Birth of son Hans Jacob Stump in Sulgen.
-
-**c. 1774** — Died **Sulgen** (approximate date per genealogical records).
-
-## Family
-
-**Parents:**
-- Father: [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 1697, d. c. 1735) - had children with multiple wives
-- Mother: [Elssbeth Straub](elssbeth-straub.md) - from Sulgen area
-
-**Marriage:** 
-- Wife: [Anna Margaretha Jung](anna-margaretha-jung.md) (b. 1735, d. 1807) - married 1766
-
-**Children:**
-- [Hans Ulrich Stump](hans-ulrich-stump.md) (baptized 25 Oct 1767, Sulgen) - continued STUMP line  
-- Hans Conrad Stump (baptized 23 Apr 1769, Sulgen)
-- Hans Jacob Stump (baptized 12 Dec 1770, Sulgen)
+His father, Hans Conrad Stump, was baptised in 1697 and is thought to have died around 1735; he had children by more than one wife. His mother, Elssbeth Straub, came from the Sulgen area.
 
 ## Evidence
 
-**Primary Sources:**
-- **Baptism record:** Hans Konrad Stump, 30 Oct 1730, Sulgen, parents Hans Conrad Stump & Elssbeth Straub · [reference](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md) · FamilySearch FV8F-YZK
-- **Marriage record:** Hans Conrad Stump × Margaretha Jung, 1766 · [reference](../sources/corpus/hans-konrad-stump-marriage-anna-jung-1766/reference.md) · FamilySearch FVJX-VVS
-- **Children's baptisms:** Hans Ulrich (1767), Hans Conrad (1769), Hans Jacob (1770) all in Sulgen with parents Hans Conrad Stump & Anna Margaretha Jung
+- Baptism at Sulgen, 1730, naming both parents ([reference](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md))
+- Marriage to Margaretha Jung, 1766 ([reference](../sources/corpus/hans-konrad-stump-marriage-anna-jung-1766/reference.md))
+- Baptisms of the three sons at Sulgen, 1767 to 1770, naming Hans Conrad Stump and Anna Margaretha Jung as parents
+- Tree identifiers: treeId I146; unions F73 and F74
 
-**Genealogical IDs:**
-- **Tree id:** **I146** — unions **F73**, **F74**; FamilySearch **KF58-2K8**
+## Research notes
 
-## Research Notes (2026-04-11)
+Research notes from April 2026 list as confirmed through FamilySearch records: the baptism with parents Hans Conrad Stump (baptised 1697) and Elssbeth Straub (corrected from previous GEDCOM data); the 1766 marriage to Anna Margaretha Jung; three sons documented by baptismal records from 1767 to 1770; and consistent Sulgen residence throughout family events.
 
-**Confirmed through FamilySearch records:**
-- Baptism with parents Hans Conrad Stump (baptized 1697) × Elssbeth Straub (corrected from previous GEDCOM data)
-- Marriage to Anna Margaretha Jung in 1766
-- Three sons documented through baptismal records spanning 1767-1770
-- Consistent Sulgen residence throughout family events
+The baptism record identifies Hans Konrad's parents and so extends the documented Stump line back through several generations: Hans Conrad Stump (baptised 1697, generation 11), Caspar Stump (baptised 1662, generation 12), Augustin Stump (baptised 1628, generation 13) and Jacob Stump (c. 1606, generation 14).
 
-**Extended Lineage Research:**
-The baptism record identifies Hans Konrad's parents, extending the documented STUMP lineage back through multiple generations:
-- **Generation 11:** Hans Conrad Stump (baptized 1697)
-- **Generation 12:** Caspar Stump (baptized 1662)  
-- **Generation 13:** Augustin Stump (baptized 1628)
-- **Generation 14:** Jacob Stump (c. 1606)
+## Open questions
 
-## Open Questions
-
-- Death record for Hans Konrad Stump (c. 1774) in Sulgen parish registers  
-- Siblings of Hans Konrad from Hans Conrad Sr. × Elssbeth Straub marriage
-- Additional details on parents' backgrounds and extended family connections
-- **Honorific "Hs."** — period abbreviation (**Herr** / **Hans**) in register, not modern initials
+- Where is the Sulgen parish death record for Hans Konrad, around 1774?
+- Who were his brothers and sisters from his father's marriage to Elssbeth Straub?
+- Additional details on his parents' backgrounds and extended family connections are still needed.

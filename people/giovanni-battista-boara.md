@@ -15,26 +15,12 @@ children:
 
 # Giovanni Battista Boara
 
-Giovanni Battista Boara was the husband of [Giovanna Grabar](giovanna-grabar.md) and father of [Simeone Vincenzo Boara](simeone-vincenzo-boara.md). He married in Zara on 2 October 1819. The structured tree lists him as *bottegaio di commestibili* (grocer) there in 1819, under the page title “Giovanni Battista Maria Boara”.
-
-## Life
-
-- **15 Sep 1780** — Born **Zara, Dalmatia**.
-- **1819** — Occupation **bottegaio di commestibili**, **Zara**.
-- **2 Oct 1819** — Marriage **Zara**.
-- **Death** — flagged without date in the tree excerpt used here.
-
-## Family
-
-- Wife: [Giovanna Grabar](giovanna-grabar.md).
-- Parents: [Simeone Guiseppe Boara](simeone-guiseppe-boara.md); [Maria Teresa Robustella](maria-teresa-robustella.md) (married **29 Oct 1763**, **Zara**).
-- Children include [Simeone Vincenzo Boara](simeone-vincenzo-boara.md).
-
-## Evidence
-
-- **Tree id:** **I111** — unions **F55**, **F56**; **@S12@**; FamilySearch **L22T-R6M**.
-- **Parents' marriage register, Zara, 29 Oct 1763:** [reference](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md) — marriage of Simeone Guiseppe Boara × Maria Teresa Robustella (F56).
+Giovanni Battista Boara was born in Zara, Dalmatia, on 15 September 1780, and on 2 October 1819 he married [Giovanna Grabar](giovanna-grabar.md) there. A family record lists him in Zara in 1819 as a grocer (*bottegaio di commestibili*), under the fuller name Giovanni Battista Maria Boara. His parents were [Simeone Guiseppe Boara](simeone-guiseppe-boara.md) and [Maria Teresa Robustella](maria-teresa-robustella.md), and among his children is [Simeone Vincenzo Boara](simeone-vincenzo-boara.md).
 
 ## Open questions
 
-- **“Maria” second name** — **@S12@** page title **Giovanni Battista Maria Boara** vs working tree **NAME** line.
+- What is his full name? A family record gives Giovanni Battista Maria Boara, while the main entry uses Giovanni Battista Boara.
+
+## Evidence
+
+- [Parents' marriage register, Zara, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md), the marriage of Simeone Guiseppe Boara and Maria Teresa Robustella

@@ -595,9 +595,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Baptism of David Lewis, Aberavon, 11 August 1857](corpus/aberavon-baptism-david-lewis-1857/) — `aberavon-baptism-david-lewis-1857`
 - [abraham-cerpa-birth-1890](corpus/abraham-cerpa-birth-1890/) — `abraham-cerpa-birth-1890`
 - [ana-maria-gonzalez-death-1888](corpus/ana-maria-gonzalez-death-1888/) — `ana-maria-gonzalez-death-1888`
+- [Burial of Anna Margaretha Jung, wife of Hans Ulrich Altwigg, Sulgen, 8 December 1762](corpus/anna-margaretha-jung-altwigg-burial-1762/) — `anna-margaretha-jung-altwigg-burial-1762`
 - [anna-margaretha-jung-baptism-1731](corpus/anna-margaretha-jung-baptism-1731/) — `anna-margaretha-jung-baptism-1731`
 - [antoine-chenevard-burial-1733](corpus/antoine-chenevard-burial-1733/) — `antoine-chenevard-burial-1733`
 - [Sarah Atkinson, Mary Aikenhead: her life, her work, and her friends (1879)](corpus/atkinson-mary-aikenhead-1879/) — `atkinson-mary-aikenhead-1879`
+- [Parents of Barttli Jung and Barbel Schmidhusser: Sulgen index search](corpus/barttli-jung-barbel-schmidhusser-parents-search/) — `barttli-jung-barbel-schmidhusser-parents-search`
 - [Betham abstract: will of Christopher Henry Knight of Brickfield, 1792, proved 1799](corpus/betham-abstract-knight-christopher-henry-1799/) — `betham-abstract-knight-christopher-henry-1799`
 - [Betham's abstract of the will of Philip Stackpole of Killicornan, Co. Clare, 1715](corpus/betham-abstract-stackpole-philip-1715/) — `betham-abstract-stackpole-philip-1715`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
@@ -606,6 +608,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Cartilla del Retornado Nº 3 — Nómina de Personas con Prohibición de Ingreso](corpus/cartilla-retornado-prohibicion-ingreso-1985/) — `cartilla-retornado-prohibicion-ingreso-1985`
 - [Estad(i)o Nacional de Chile: más de 400 mujeres detenidas](corpus/cctt-mujeres-estadio-nacional-2018/) — `cctt-mujeres-estadio-nacional-2018`
 - [Freemasonry and fraternalism in the Middle East](corpus/cemoti-intro19-footnote-url/) — `cemoti-intro19-footnote-url`
+- [Deaths of Maria Dolores and Froilan Cerpa Fernandez, Talca, 1891 and 1895](corpus/cerpa-fernandez-siblings-deaths-talca/) — `cerpa-fernandez-siblings-deaths-talca`
 - [Chanco — Cerpa branch + González Torres Ana Delia birth actas (1889–1898)](corpus/chanco-cerpa-birth-actas-2026/) — `chanco-cerpa-birth-actas-2026`
 - [Chanco catalog 14290 — digitized register coverage (Nov 2026)](corpus/chanco-fs-register-coverage-2026/) — `chanco-fs-register-coverage-2026`
 - [Chanco civil registry index — Cerpa × González / Garrido marriages (1900, 1909)](corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/) — `chanco-index-cerpa-gonzalez-marriages-1900-1909`
@@ -656,6 +659,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Geogen: Saginashvili in Kakheti](corpus/geogen-saginashvili-kakheti/) — `geogen-saginashvili-kakheti`
 - [Ordine della Milizia Aurata o dello Speron d'Oro — Wikipedia compilation (2009)](corpus/golden-spur-order-wikipedia-2009/) — `golden-spur-order-wikipedia-2009`
 - [Search log: Grave and Mackereth, free Quaker index and printed sources, 29 December 2026](corpus/grave-mackereth-free-index-search-2026/) — `grave-mackereth-free-index-search-2026`
+- [Baptism of Hans Jacob Jung, Sulgen, 6 February 1703](corpus/hans-jacob-jung-baptism-1703/) — `hans-jacob-jung-baptism-1703`
+- [Hans Jacob Jung and Engel Ruterschuser: marriage 1683, children, burial 1695](corpus/hans-jacob-jung-engel-ruterschuser-1683/) — `hans-jacob-jung-engel-ruterschuser-1683`
+- [Marriage of Hanss Jacob Jung and Margaretha Näter, 16 February 1696](corpus/hans-jacob-jung-margaretha-nater-marriage-1696/) — `hans-jacob-jung-margaretha-nater-marriage-1696`
+- [Marriage of Hanss Jacob Jung and Maria Keller, 27 April 1724](corpus/hans-jacob-jung-maria-keller-marriage-1724/) — `hans-jacob-jung-maria-keller-marriage-1724`
+- [Baptism of Hans Jacob Jung, Sulgen, 24 January 1660](corpus/hanss-jacob-jung-baptism-1660/) — `hanss-jacob-jung-baptism-1660`
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
 - [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–148](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
@@ -699,6 +707,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [La prohibición de vivir en la patria: El exilio chileno 1973–1990](corpus/malaespina-exilio-chileno-1973-1990/) — `malaespina-exilio-chileno-1973-1990`
 - [manuel-perez-death-1890](corpus/manuel-perez-death-1890/) — `manuel-perez-death-1890`
 - [margreth-mockh-baptism-1706](corpus/margreth-mockh-baptism-1706/) — `margreth-mockh-baptism-1706`
+- [Baptism of Maria Keller, Sulgen, 1 December 1696](corpus/maria-keller-baptism-1696/) — `maria-keller-baptism-1696`
 - [Miaban: Armenian officers of 1812](corpus/miaban-armenian-officers-1812/) — `miaban-armenian-officers-1812`
 - [Abdollah Mustowfi — Mahmoudieh, Mohammadieh, and Dr. Stemp (Sharh-e Zendegani-ye Man, vol. 1, p. 51)](corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — `mustowfi-mahmoudieh-dr-stemp-dli-508037`
 - [Nice S. Bartolomeo — Baudoin / Barbé surname cluster (browse pass Nov 2026)](corpus/nice-baudoin-giuseppa-search-2026/) — `nice-baudoin-giuseppa-search-2026`

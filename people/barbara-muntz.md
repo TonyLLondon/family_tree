@@ -14,59 +14,33 @@ status: hypothesis
 
 # Barbara Muntz (c. 1675)
 
-**Barbara Muntz** was a Swiss woman from **Sulgen**, **Thurgau** in the late 17th century. She married [Johannes Jung](johannes-jung-1667.md) and became the mother of [Hans Ulrich Jung](hanss-ulrich-jung.md), establishing a crucial generational link in the Jung lineage that would eventually connect to the STUMP family genealogy.
+**A correction on the line of descent:** the Anna Margaretha Jung of this family, christened in 1731, was [buried in 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md). The Stump line descends from [a different woman of the name](anna-margaretha-jung.md), christened in 1735, so this family is no longer shown to be ancestral.
 
-## Life
+Barbara Muntz was a Swiss woman from Sulgen in Thurgau, born around 1675. That date is worked out from her marriage and her children's dates. The marriage record names her father as Jacob Muntz, of an established Sulgen family.
 
-**c. 1675** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from marriage and children's dates).
+Around 1695 she married [Johannes Jung](johannes-jung-1667.md) (1667-1726), son of Hanss Jung and Anna Marstetter. Around 1700 their son [Hans Ulrich Jung](hanss-ulrich-jung.md) was born in Sulgen. Several baptism entries for Hans Ulrich, from 1699-1709, name Johannes Jung and Barbara Muntz as his parents.
 
-**c. 1695** — Marriage to [Johannes Jung](johannes-jung-1667.md) (1667-1726).
+Her daughter-in-law, [Margreth Mockh](margreth-mockh.md) (1706–?), married into the family. Her granddaughter, [Anna Margaretha Jung, born 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), married into the Altwigg family.
 
-**c. 1700** — Birth of son [Hans Ulrich Jung](hanss-ulrich-jung.md) in Sulgen.
+## Research notes
 
-## Family
+The Muntz surname, also spelled Munzen, appears in several Swiss records of the late 1600s in Thurgau canton. Barbara's father Jacob Muntz was established in the Sulgen community, as the marriage record shows.
 
-**Parents:**
-- Father: Jacob Muntz - established Sulgen family (per marriage record evidence)
+Barbara is a generational bridge. Through her husband she connects the mid-17th-century Jung ancestry with the Jung descendants of the early 18th century. Her marriage to Johannes Jung fits the usual Swiss rural pattern of unions between established local families of the same parish.
 
-**Marriage:**
-- Husband: [Johannes Jung](johannes-jung-1667.md) (1667-1726) - son of Hanss Jung & Anna Marstetter
+Through Barbara, the later Jungs carry Swiss Muntz ancestry from the late 1600s.
 
-**Children:**
-- [Hans Ulrich Jung](hanss-ulrich-jung.md) (b. c. 1700) - continued Jung lineage
+## Open questions
 
-**Extended Family Through Son:**
-- Daughter-in-law: [Margreth Mockh](margreth-mockh.md) (1706-?)
-- Granddaughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (1731-1807) - married into STUMP family
-- Great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
+- Birth record and mother of Barbara Muntz.
+- Marriage record to Johannes Jung, with date and witnesses.
+- Death date and burial place.
+- Any children besides Hans Ulrich Jung.
+- Siblings and wider Muntz family connections.
+- Jacob Muntz's family background and occupation, and the social and economic standing of the Muntz family in Sulgen.
+- Religious practice and community involvement.
 
 ## Evidence
 
-**Primary Sources:**
-- **Marriage evidence:** Johannes Jung marriage to Barbara Muntz with Jacob Muntz as father · FamilySearch FVNZ-62Y
-- **Son's baptism records:** Hans Ulrich Jung baptisms (multiple entries 1699-1709) with parents Johannes Jung & Barbara Muntz
-
-## Research Notes (2026-04-11)
-
-**Muntz Family Background:**
-The Muntz (also spelled Munzen) surname appears in multiple Swiss records of the late 17th century in Thurgau canton. Barbara's father Jacob Muntz was established in the Sulgen community, as evidenced by marriage record documentation.
-
-**Generational Bridge:**
-Barbara Muntz serves as a crucial generational bridge, connecting the mid-17th century Jung ancestry (through her husband) with the early 18th century Jung descendants who would eventually marry into the STUMP lineage.
-
-**Swiss Marriage Patterns:**
-Her marriage to Johannes Jung demonstrates typical Swiss rural marriage patterns: unions between established local families within the same parish, creating multi-generational community stability.
-
-**Maternal Heritage:**
-Through Barbara Muntz, the Jung and eventual STUMP descendants carry Swiss Muntz ancestry from the late 1600s, adding another layer of established Thurgau heritage to the family genealogy.
-
-## Open Questions
-
-- Birth record and mother of Barbara Muntz
-- Marriage record to Johannes Jung with date and witnesses
-- Death date and burial location
-- Additional children beyond Hans Ulrich Jung  
-- Siblings and extended Muntz family connections
-- Jacob Muntz family background and occupation
-- Social and economic status of the Muntz family in Sulgen
-- Religious practices and community involvement
+- Marriage of Johannes Jung and Barbara Muntz, with Jacob Muntz named as her father
+- Baptisms of Hans Ulrich Jung, 1699-1709, parents Johannes Jung and Barbara Muntz

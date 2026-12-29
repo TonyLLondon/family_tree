@@ -5,6 +5,8 @@
 **Record ID:** FVKB-MRS  
 **URL:** https://www.familysearch.org/ark:/61903/1:1:FVKB-MRS  
 
+**Correction, 29 December 2026:** this child married Hans Ulrich Altwigg and was [buried in 1762](../anna-margaretha-jung-altwigg-burial-1762/reference.md). She is not the wife of Hans Konrad Stump, and the sections below that say so are superseded. That wife is the [daughter christened in 1735](../1735-baptism-margaretha-jung-sulgen/reference.md).
+
 ## Record Details
 
 **Child:** Anna Margreth Jung  

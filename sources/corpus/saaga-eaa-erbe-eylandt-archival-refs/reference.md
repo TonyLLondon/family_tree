@@ -331,3 +331,11 @@ These records extend the Schittmar line one generation further. Christian Friedr
 | Anna Christina Schittmar ← Christian Friedrich × Anna Christina | — | **EAA.1865.3.280/1:24,30** (1795 revision list) | **Cited** |
 
 **No link in the direct Olga → Gen 11 line is now without at least one archival citation.** The two previously "unproven" links — Carl Gustav's parentage and Ernst Gottlieb's parentage — now have Saaga archival references (baptism record and Einwohnerbuch respectively), cited by Geni researcher Maris Lindau. All citations remain "not yet verified" against the scanned images.
+
+## Geni profile addresses
+
+- <https://www.geni.com/people/Carl-Gustav-Eyland>
+- <https://www.geni.com/people/Caspar-Martin-Eylandt>
+- <https://www.geni.com/people/Emilie-Ida-Erbe/6000000007283455509>
+- <https://www.geni.com/people/Hermann-Eberhard-Erbe/6000000007283461280>
+- <https://www.geni.com/people/Olga-Caroline-Erbe/6000000007283461275>

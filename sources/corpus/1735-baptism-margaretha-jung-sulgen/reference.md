@@ -21,10 +21,10 @@ This record identifies the wife of Hans Jacob Jung (I150) as **Maria Keller** �
 
 A duplicate record exists: [68VP-D2B1](https://www.familysearch.org/ark:/61903/1:1:68VP-D2B1) (collection 4138674, "Hss Jacob Jung" + "Maria Keller").
 
-This 1735 Margreth is a different Sulgen Jung daughter from Anna Margaretha Jung (baptized 1731), who married Hans Konrad Stump in 1766.
+This 1735 Margreth is the Anna Margaretha Jung who married Hans Konrad Stump in 1766. The daughter baptised in 1731 married Hans Ulrich Altwigg and was [buried in 1762](../anna-margaretha-jung-altwigg-burial-1762/reference.md).
 
 ## People
 
 - [Hans Jacob Jung](../../../people/hans-jacob-jung.md) — father
 - [Maria Keller](../../../people/maria-keller.md) — mother
-- [Anna Margaretha Jung](../../../people/anna-margaretha-jung.md) — 1731 baptism names different parents
+- [Anna Margaretha Jung](../../../people/anna-margaretha-jung.md) — the wife of Hans Konrad Stump

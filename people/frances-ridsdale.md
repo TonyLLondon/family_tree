@@ -17,29 +17,22 @@ children:
 
 # Frances Ridsdale
 
-Mother of [Edward Burgess](edward-burgess.md). Baptized **10 June 1784** at **Wakefield**, **All Saints**; died **1847** at **Brighton**, **Sussex** (working tree only). She married [Henry Burgess](henry-burgess.md) on **6 December 1804** at **St John's, Wakefield** by licence, with her father **Edward Ridsdale** and **Elisa Ridsdale** as witnesses.
+Frances Ridsdale was baptised on 10 June 1784 at All Saints in Wakefield, Yorkshire, and was the mother of [Edward Burgess](edward-burgess.md). Her parents were [Edward Ridsdale](edward-ridsdale.md) and [Elizabeth Romley](elizabeth-romley.md).
 
-## Life
+On 6 December 1804 she married [Henry Burgess](henry-burgess.md) at St John's, Wakefield, by licence. Frances was 20 and lived in that parish. Henry was 21 and lived in Leicester. Her father, Edward Ridsdale, and Elisa Ridsdale signed as witnesses. The Archbishop of York issued the licence on 3 December 1804, and the licence is held at the Borthwick Institute for Archives.
 
-- **10 Jun 1784** — Baptized **Wakefield**, **All Saints**.
-- **6 Dec 1804** — Married [Henry Burgess](henry-burgess.md) by **licence** at **St John's, Wakefield**, Yorkshire. Frances aged 20, resident in this parish; Henry aged 21, resident in Leicester. Witnesses: her father **Edward Ridsdale** and **Elisa Ridsdale**. Archbishop of York licence dated 3 Dec 1804 (Borthwick Institute for Archives).
-- **1847** — Died **Brighton**, **Sussex**.
-
-## Family
-
-- Parents: [Edward Ridsdale](edward-ridsdale.md); [Elizabeth Romley](elizabeth-romley.md).
-- Husband: [Henry Burgess](henry-burgess.md).
-- Children: [Edward Burgess](edward-burgess.md); siblings on marriage union in the working tree.
-
-## Evidence
-
-- [Burgess Persian Letters (introduction names her as mother of Charles)](../sources/corpus/burgess-persian-letters-full-volume/transcription.md)
-- **Marriage licence (1804):** Archbishop of York licence index — Frances Ridsdale of Wakefield (age 20) to Henry Burgess of Leicester (age 21), 3 Dec 1804, intended at St John, Wakefield. FMP `GBPRS/OR/YORK/M/00098493/1`.
-- **Marriage (1804):** Bishop's transcripts, Yorkshire Marriages — 6 Dec 1804, Wakefield. FMP `GBPRS/YORKSHIRE/MAR/183534/1`. Wakefield FHS: witnesses Edward Ridsdale, Elisa Ridsdale; archive ref WDP 45/1/10. FMP `GBPRS/M/343018975/1`.
-- **Tree id:** **I82** — unions **F40** (with Henry), **F135** (parents).
-- Ridsdale collateral PDFs: search `media/docs/` and `media/publications/genealogy-regional/` when filenames are standardized.
+She died in 1847 at Brighton in Sussex. That death has not yet been checked against a register image.
 
 ## Open questions
 
-- **Brighton** death register image; siblings of **Frances** under **F135**.
-- The working tree gives the marriage location as "York" — the actual records all point to **St John's, Wakefield**. The Archbishop of York issued the licence, which may have caused the confusion.
+Some notes give York as the place of the marriage. The marriage records themselves all say Wakefield, and the York name may come from the Archbishop's licence.
+
+Who were Frances's brothers and sisters? The family record names them, but no baptism has been checked.
+
+Is there a Brighton death register image for 1847 that would confirm her death there?
+
+## Evidence
+
+- [Burgess, *Persian Letters*, transcription](../sources/corpus/burgess-persian-letters-full-volume/transcription.md), whose introduction names her as the mother of Charles.
+- Archbishop of York marriage licence index, 3 December 1804, for Frances Ridsdale of Wakefield and Henry Burgess of Leicester.
+- Bishop's transcripts for Yorkshire marriages, 6 December 1804, Wakefield, with the witnesses Edward Ridsdale and Elisa Ridsdale.

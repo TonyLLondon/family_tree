@@ -1,3 +1,8 @@
+---
+card_image: media/context/swiss-landscapes/merian-swiss-town-1654.jpg
+card_focal: [0.5, 0.4]
+---
+
 # Early Swiss STUMP Origins: Multi-Regional Families 1500s-1560s
 
 > **⚠️ Important note:** The individuals documented here are **not proven direct ancestors** of our STUMP lineage. The earliest *confirmed* direct ancestor is [Hanssen Stump](../people/hanssen-stump-1580.md) (c. 1580, Sulgen). These early Swiss STUMP families provide valuable **surname context and migration evidence**, but no primary record directly links them to the later Thurgau line.

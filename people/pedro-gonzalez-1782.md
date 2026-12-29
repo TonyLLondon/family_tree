@@ -7,29 +7,17 @@ death_date: "1842"
 
 # Pedro González
 
-**Birth:** 1782, Chile  
-**Death:** 1842, Chile  
-**Parents:** José González (1780s) + [mother unknown]  
-**Spouse:** [Prudencia Arancibia](prudencia-arancibia-i696.md)  
-**Children:** [Pablo González](pablo-gonzalez-1798.md)  
+Pedro González was born in Chile in 1782 and died there in 1842. He married [Prudencia Arancibia](prudencia-arancibia-i696.md), and their son was [Pablo González](pablo-gonzalez-1798.md). His father is recorded as José González (1780s, colonial era), and his mother is not known. Pedro stands at the transition from the colonial to the republican era in the González lineage: his father is a colonial-era ancestor, and the republican-era descendants run through his son Pablo (1798).
 
-## Family
+The burial of Pablo González at Illapel in 1878 names Pedro González as his father and Prudencia Arancibia as his mother, which is how the family link is held for now.
 
-- **Father:** José González (1780s, colonial era)
-- **Mother:** [Unknown colonial woman]  
-- **Spouse:** [Prudencia Arancibia](prudencia-arancibia-i696.md)
-- **Children:** [Pablo González](pablo-gonzalez-1798.md)
+## Open questions
 
-## Significance
+Who was Pedro's mother, and does anything survive to name her?
 
-Pedro represents the **colonial-to-republican transition generation** in our **GONZÁLEZ lineage extension**, connecting:
-- **Republican era descendants** through son Pablo González (1798)
-- **Colonial era ancestors** through father José González (1780s)
+Pedro's own burial index for 1842 has not yet been read, so the death date rests on the family compilation.
 
 ## Evidence
 
-The Illapel burial of Pablo Gonzalez in 1878 names **Pedro Gonzalez** as father and **Prudencia Arancibia** as mother ([burial index](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)). Pedro’s own 1842 burial index has not been re-read in this pass.
-
-## Sources
-
-- [Chilean GONZÁLEZ Line Extension 2026](../sources/corpus/chile-gonzalez-lineage-extension-2026/) - genealogical reconstruction from Pablo González records
+- Illapel burial of Pablo González, 1878, which names Pedro as father ([reference](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)).
+- Chilean González line extension, 2026, a reconstruction built from Pablo González's records ([corpus](../sources/corpus/chile-gonzalez-lineage-extension-2026/)).

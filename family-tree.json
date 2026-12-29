@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 725,
-    "unionCount": 271,
-    "edgeCount": 982,
+    "personCount": 733,
+    "unionCount": 275,
+    "edgeCount": 994,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
@@ -738,16 +738,16 @@
     "I147": {
       "id": "I147",
       "displayName": "Anna Margaretha JUNG",
-      "birthUnionId": "F272",
+      "birthUnionId": "F75",
       "spouseUnionIds": [
         "F73"
       ],
-      "birthDate": "1731-04-05",
+      "birthDate": "1735-07-24",
       "deathDate": "1807-12-18",
       "birthPlace": "Sulgen, Thurgau, Switzerland",
       "deathPlace": "Sulgen, Thurgau, Switzerland",
       "alsoKnownAs": [
-        "Anna Margreth Jung",
+        "Margreth Jung",
         "Margaretha Jung"
       ],
       "personPage": "people/anna-margaretha-jung.md",
@@ -796,13 +796,14 @@
     "I150": {
       "id": "I150",
       "displayName": "Hans JUNG",
-      "birthUnionId": null,
+      "birthUnionId": "F284",
       "spouseUnionIds": [
         "F75"
       ],
-      "birthPlace": "Thurgau, Switzerland",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/hans-jacob-jung.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "1703-02-06"
     },
     "I151": {
       "id": "I151",
@@ -1571,7 +1572,8 @@
       ],
       "sex": "M",
       "birthPlace": "Marylebone, London, England",
-      "birthDate": "ABT 1791"
+      "birthDate": "ABT 1791",
+      "personPage": "people/william-grindley-i204.md"
     },
     "I205": {
       "id": "I205",
@@ -1607,7 +1609,8 @@
       ],
       "birthDate": "ABT 1805",
       "birthPlace": "Marylebone, Middlesex, England, United Kingdom",
-      "sex": "F"
+      "sex": "F",
+      "personPage": "people/elizabeth-talbot-i208.md"
     },
     "I209": {
       "id": "I209",
@@ -1828,7 +1831,8 @@
       "spouseUnionIds": [
         "F112"
       ],
-      "sex": "M"
+      "sex": "M",
+      "personPage": "people/william-brown-i227.md"
     },
     "I228": {
       "id": "I228",
@@ -1837,7 +1841,8 @@
       "spouseUnionIds": [
         "F112"
       ],
-      "sex": "F"
+      "sex": "F",
+      "personPage": "people/ann-i228.md"
     },
     "I229": {
       "id": "I229",
@@ -7235,13 +7240,14 @@
     "I632": {
       "id": "I632",
       "displayName": "Maria KELLER",
-      "birthUnionId": null,
+      "birthUnionId": "F285",
       "spouseUnionIds": [
         "F75"
       ],
-      "birthPlace": "Thurgau, Switzerland",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/maria-keller.md",
-      "sex": "F"
+      "sex": "F",
+      "birthDate": "1696-12-01"
     },
     "I633": {
       "id": "I633",
@@ -8594,6 +8600,92 @@
       "deathDate": "BEF 1732",
       "personPage": "people/giovanni-maria-canova.md",
       "sex": "M"
+    },
+    "I770": {
+      "id": "I770",
+      "displayName": "Hanss Jacob JUNG",
+      "birthUnionId": "F286",
+      "spouseUnionIds": [
+        "F284"
+      ],
+      "personPage": "people/hanss-jacob-jung-i770.md",
+      "sex": "M",
+      "birthDate": "1660-01-24",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "birthLinkStatus": "unconfirmed"
+    },
+    "I771": {
+      "id": "I771",
+      "displayName": "Margaretha NÄTER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F284"
+      ],
+      "personPage": "people/margaretha-nater.md",
+      "sex": "F"
+    },
+    "I772": {
+      "id": "I772",
+      "displayName": "Hanss Caspar KELLER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F285"
+      ],
+      "personPage": "people/hanss-caspar-keller.md",
+      "sex": "M"
+    },
+    "I773": {
+      "id": "I773",
+      "displayName": "Elsbeth RÜEGGER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F285"
+      ],
+      "personPage": "people/elsbeth-ruegger.md",
+      "sex": "F"
+    },
+    "I774": {
+      "id": "I774",
+      "displayName": "Hanss JUNG",
+      "birthUnionId": "F287",
+      "spouseUnionIds": [
+        "F286"
+      ],
+      "personPage": "people/hanss-jung.md",
+      "sex": "M",
+      "birthDate": "1631-05-19",
+      "birthPlace": "Sulgen, Thurgau, Switzerland",
+      "birthLinkStatus": "unconfirmed"
+    },
+    "I775": {
+      "id": "I775",
+      "displayName": "Anna MARSTETTER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F286"
+      ],
+      "personPage": "people/anna-marstetter.md",
+      "sex": "F"
+    },
+    "I776": {
+      "id": "I776",
+      "displayName": "Barttli JUNG",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F287"
+      ],
+      "personPage": "people/barttli-jung.md",
+      "sex": "M"
+    },
+    "I777": {
+      "id": "I777",
+      "displayName": "Barbel SCHMIDHUSSER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F287"
+      ],
+      "personPage": "people/barbel-schmidhusser.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -10731,8 +10823,10 @@
         "I150",
         "I632"
       ],
-      "childIds": [],
-      "marriageDate": null
+      "childIds": [
+        "I147"
+      ],
+      "marriageDate": "27 APR 1724"
     },
     "F76": {
       "id": "F76",
@@ -11645,9 +11739,7 @@
         "I744",
         "I745"
       ],
-      "childIds": [
-        "I147"
-      ],
+      "childIds": [],
       "marriageDate": null
     },
     "F273": {
@@ -11763,6 +11855,50 @@
       "childIds": [
         "I768"
       ]
+    },
+    "F284": {
+      "id": "F284",
+      "partnerIds": [
+        "I770",
+        "I771"
+      ],
+      "childIds": [
+        "I150"
+      ],
+      "marriageDate": "16 FEB 1696"
+    },
+    "F285": {
+      "id": "F285",
+      "partnerIds": [
+        "I772",
+        "I773"
+      ],
+      "childIds": [
+        "I632"
+      ],
+      "marriageDate": null
+    },
+    "F286": {
+      "id": "F286",
+      "partnerIds": [
+        "I774",
+        "I775"
+      ],
+      "childIds": [
+        "I770"
+      ],
+      "marriageDate": null
+    },
+    "F287": {
+      "id": "F287",
+      "partnerIds": [
+        "I776",
+        "I777"
+      ],
+      "childIds": [
+        "I774"
+      ],
+      "marriageDate": null
     }
   },
   "graph": {
@@ -12070,7 +12206,7 @@
       {
         "id": "I153",
         "kind": "person",
-        "label": "Augustin STUMP (b. 1628)"
+        "label": "Augustin STUMPF"
       },
       {
         "id": "I154",
@@ -16438,7 +16574,7 @@
         "id": "F75",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "27 APR 1724"
       },
       {
         "id": "F76",
@@ -17017,6 +17153,70 @@
         "kind": "union",
         "label": "",
         "marriageDate": null
+      },
+      {
+        "id": "I770",
+        "kind": "person",
+        "label": "Hanss Jacob JUNG"
+      },
+      {
+        "id": "I771",
+        "kind": "person",
+        "label": "Margaretha NÄTER"
+      },
+      {
+        "id": "I772",
+        "kind": "person",
+        "label": "Hanss Caspar KELLER"
+      },
+      {
+        "id": "I773",
+        "kind": "person",
+        "label": "Elsbeth RÜEGGER"
+      },
+      {
+        "id": "F284",
+        "kind": "union",
+        "label": "",
+        "marriageDate": "16 FEB 1696"
+      },
+      {
+        "id": "F285",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F286",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F287",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I774",
+        "kind": "person",
+        "label": "Hanss JUNG"
+      },
+      {
+        "id": "I775",
+        "kind": "person",
+        "label": "Anna MARSTETTER"
+      },
+      {
+        "id": "I776",
+        "kind": "person",
+        "label": "Barttli JUNG"
+      },
+      {
+        "id": "I777",
+        "kind": "person",
+        "label": "Barbel SCHMIDHUSSER"
       }
     ],
     "edges": [
@@ -21841,7 +22041,7 @@
         "kind": "spouse"
       },
       {
-        "from": "F272",
+        "from": "F75",
         "to": "I147",
         "kind": "descent"
       },
@@ -21929,6 +22129,66 @@
         "from": "F276",
         "to": "I756",
         "kind": "descent"
+      },
+      {
+        "from": "I770",
+        "to": "F284",
+        "kind": "spouse"
+      },
+      {
+        "from": "I771",
+        "to": "F284",
+        "kind": "spouse"
+      },
+      {
+        "from": "I772",
+        "to": "F285",
+        "kind": "spouse"
+      },
+      {
+        "from": "I773",
+        "to": "F285",
+        "kind": "spouse"
+      },
+      {
+        "from": "F284",
+        "to": "I150",
+        "kind": "descent"
+      },
+      {
+        "from": "F285",
+        "to": "I632",
+        "kind": "descent"
+      },
+      {
+        "from": "F286",
+        "to": "I770",
+        "kind": "descent"
+      },
+      {
+        "from": "F287",
+        "to": "I774",
+        "kind": "descent"
+      },
+      {
+        "from": "I774",
+        "to": "F286",
+        "kind": "spouse"
+      },
+      {
+        "from": "I775",
+        "to": "F286",
+        "kind": "spouse"
+      },
+      {
+        "from": "I776",
+        "to": "F287",
+        "kind": "spouse"
+      },
+      {
+        "from": "I777",
+        "to": "F287",
+        "kind": "spouse"
       }
     ]
   }

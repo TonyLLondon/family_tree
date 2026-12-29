@@ -1,3 +1,8 @@
+---
+card_image: media/context/swiss-landscapes/konstanz-bodensee-siege-1633.jpg
+card_focal: [0.5, 0.45]
+---
+
 # The Stumps of Sulgen in 1629
 
 In the second half of **1629** the Sulgen burial register records one Stump after another. Among them was [Blaesi Stump](../people/blaesi-stump.md), the earliest well-attested member of the family's direct line, buried on 7 October.

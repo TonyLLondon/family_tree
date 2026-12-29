@@ -16,62 +16,28 @@ status: hypothesis
 
 # Thoma Mock (early 1600s)
 
-**Thoma Mock** was a Swiss man from **Sulgen**, **Thurgau** in the early-to-mid 17th century. He married [Anna Sprenger](anna-sprenger.md) and became the father of [Johannes Mockh](johannes-mockh-1662.md) (baptized 1661), establishing the Mockh lineage in **Generation 12** that would connect to the Jung and STUMP families through subsequent marriages.
+**A correction on the line of descent:** the Anna Margaretha Jung of this family, christened in 1731, was [buried in 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md). The Stump line descends from [a different woman of the name](anna-margaretha-jung.md), christened in 1735, so this family is no longer shown to be ancestral.
 
-## Life
+Thoma Mock was a Swiss man from Sulgen, Thurgau, probably born around 1630. He is the earliest documented Mockh ancestor in Sulgen. His family settlement there dates back to about 1630, in the period after the Reformation in Switzerland. He is thought to have married [Anna Sprenger](anna-sprenger.md) around 1655. Their son [Johannes Mockh](johannes-mockh-1662.md) was christened in Sulgen on 27 September 1661, recorded as "Johanness Mock". Through marriage, the Mockh line joins the Jungs in the 18th century. Thoma is estimated to have died around 1680, a date worked out from later records in which Johannes appears as head of his own household.
 
-**c. 1630** — Born in **Sulgen**, **Thurgau**, **Switzerland** (estimated from son's birth date).
-
-**c. 1655** — Marriage to [Anna Sprenger](anna-sprenger.md).
-
-**27 Sep 1661** — Birth of son [Johannes Mockh](johannes-mockh-1662.md) (recorded as "Johanness Mock") in Sulgen.
-
-**c. 1680** — Death (estimated, as son Johannes appears as head of household in later records).
-
-## Family
-
-**Marriage:**
-- Wife: [Anna Sprenger](anna-sprenger.md) (b. c. 1635) - from established Thurgau family
-
-**Children:**
-- [Johannes Mockh](johannes-mockh-1662.md) (baptized 27 Sep 1661, Sulgen) - continued Mockh lineage
-
-**Extended Family Through Son:**
-- Daughter-in-law: [Margaretha Schoenholtzer](margaretha-schoenholtzer.md)
-- Granddaughter: [Margreth Mockh](margreth-mockh.md) (1706-?)
-- Great-granddaughter: [Anna Margaretha Jung](anna-margaretha-jung.md) (1731-1807)
-- Great-great-grandson: [Hans Ulrich Stump](hans-ulrich-stump.md) (1767-1807)
+Anna was born around 1635 and came from an established Thurgau family. Johannes married [Margaretha Schoenholtzer](margaretha-schoenholtzer.md), so she was Thoma's daughter-in-law. Their daughter [Margreth Mockh](margreth-mockh.md), born in 1706, was Thoma's granddaughter. Through her, [Anna Margaretha Jung, born 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), was his great-granddaughter.
 
 ## Evidence
 
-**Primary Sources:**
-- **Son's baptism record:** Johanness Mock, 27 Sep 1661, parents Thoma Mock & Anna Sprenger · [reference](../sources/corpus/johannes-mockh-baptism-1661/reference.md) · FamilySearch FV8G-VDQ
+- Christening of Johanness Mock at Sulgen, 27 September 1661, naming Thoma Mock and Anna Sprenger as parents (record FV8G-VDQ, [reference](../sources/corpus/johannes-mockh-baptism-1661/reference.md)).
 
-## Research Notes (2026-04-11)
+## Research notes
 
-**Mock/Mockh Family Establishment:**
-Thoma Mock represents the earliest documented Mockh ancestor in Sulgen, establishing the family presence back to approximately 1630. This places the Mockh family settlement during the post-Reformation period in Switzerland.
+"Thoma" is a Swiss German form of Thomas. The surname appears as both "Mock" and "Mockh" in contemporary records, which is typical of spelling variation in 17th-century parish documents. Thoma lived through the aftermath of the Thirty Years' War (1618–1648) and the period of Swiss economic recovery and population growth in rural communities that followed. The Mockh family remained in Sulgen for over 100 years.
 
-**Name Variations:**
-"Thoma" is a Swiss German form of Thomas, and the surname appears as both "Mock" and "Mockh" in contemporary records - typical of spelling variations in 17th-century parish documentation.
+## Open questions
 
-**Mid-17th Century Context:**
-Living during the mid-1600s, Thoma Mock would have experienced the aftermath of the Thirty Years' War (1618-1648) and the subsequent period of Swiss economic recovery and population growth in rural communities.
-
-**Genealogical Bridge:**
-Thoma Mock serves as a crucial genealogical bridge, connecting the mid-17th century Mockh ancestry to the 18th and 19th-century Jung and STUMP lineages through his son's marriage alliances.
-
-**Generation 12 Foundation:**
-As a Generation 12 ancestor, Thoma Mock established Mockh family roots that would remain in Sulgen for over 100 years, demonstrating remarkable family stability through multiple social and economic changes.
-
-## Open Questions
-
-- Birth record and parents of Thoma Mock
-- Marriage record to Anna Sprenger with date and witnesses
-- Death record and burial location in Sulgen
-- Occupation and economic activities in mid-17th-century Sulgen
-- Additional children beyond Johannes Mockh
-- Mock family origins and early presence in Sulgen
-- Religious practices and community role during post-Reformation period
-- Property ownership or land records in Sulgen parish
-- Relationship to other Mock families documented in contemporary Sulgen records
+- The birth record and parents of Thoma Mock
+- The marriage record to Anna Sprenger, with date and witnesses
+- The death record and burial place in Sulgen
+- His occupation and economic activity in mid-17th-century Sulgen
+- Children beyond Johannes Mockh
+- Where the Mock family came from and how long it had been in Sulgen
+- Religious practice and community role in the period after the Reformation
+- Property or land records in the Sulgen parish
+- Relation to other Mock families in Sulgen records
