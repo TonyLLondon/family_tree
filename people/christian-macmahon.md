@@ -43,6 +43,6 @@ So the link from Christian to Denis rests on Burke's footnote, repeated by Atkin
 
 ## Open questions
 
-- The registered pedigree at Dublin, reported by Everett Stackpole as disagreeing with Burke. Its reference and what it gives as Philip's mother are not known.
+- The registered pedigree at Dublin, reported by Everett Stackpole as disagreeing with Burke. Its reference and what it gives as Philip's mother are not known. Burke's *Landed Gentry of Ireland* (1899 and 1912) gives a Stacpoole of Edenvale lineage that runs from Robert and Clement and does not name Philip of Mountcashel, so it does not answer the question ([Landed Gentry bundle](../sources/corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/reference.md)). The Internet Archive copies of O'Hart's *Irish Pedigrees* and the Royal Historical and Archaeological Association journal do not carry it either.
 - Christian's mother is not named on union **F177**.
 - Date and place of Christian's birth, and any baptism record. If she was Philip's mother c. 1646, she was probably born c. 1615–1630. None is in the vault.

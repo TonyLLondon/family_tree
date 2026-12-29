@@ -17,6 +17,7 @@ The wife of [Thomas Lysaght](thomas-lysagt-burke.md) and mother of [Anastasia Ly
 
 - What was her forename, and which family did she come from?
 - Was Burke her maiden name? No source gives her name.
+- Burke's *Landed Gentry of Ireland* (1899 and 1912) repeats the 1836 Roche entry and gives no wife for Thomas Lysaght ([Landed Gentry bundle](../sources/corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/reference.md)). The Lysaght pedigrees found so far do not name her.
 
 ## Evidence
 
