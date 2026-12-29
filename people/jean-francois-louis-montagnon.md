@@ -1,7 +1,7 @@
 ---
 name: Jean François Louis Montagnon
 treeId: I624
-born: "~1736"
+born: 1737-05-25
 birth_place: Aubonne, Vaud, Switzerland
 died: 1786-02-02
 death_place: Aubonne, Vaud, Switzerland
@@ -17,7 +17,7 @@ also_known_as:
 
 # Jean François Louis Montagnon
 
-Jean François Louis Montagnon, usually written *Jean Louis*, was the son of [Jean Pierre Montagnon](jean-pierre-montagnon.md) and [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md). He was born about 1736 and belonged to the commune of Le Vaud.
+Jean François Louis Montagnon, usually written *Jean Louis*, was the son of [Jean Pierre Montagnon](jean-pierre-montagnon.md) and [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md). He was baptised at Aubonne on 25 May 1737 as a posthumous son of Pierre Montagnon, which means he was born after his father's death in early 1737. The register gives the baptism date, not a birth date. See the [1737 baptism entry](../sources/corpus/1737-baptism-jean-francois-louis-montagnon-aubonne/reference.md).
 
 He married [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) of Céligny in 1761. After a first child at Céligny the couple settled at Aubonne; in 1776, when their son [Louis Montagnon](louis-montagnon.md) was born, they were living at Trévelin.
 
@@ -38,6 +38,7 @@ He died on **2 February 1786**, aged 49, two weeks after his wife.
 
 | Record | Event | Source |
 |---|---|---|
+| ACV Eb 8/5 folio 64 | Baptism 25 May 1737, posthumous son of Pierre Montagnon | [reference](../sources/corpus/1737-baptism-jean-francois-louis-montagnon-aubonne/reference.md) |
 | Family register 6NQL-FNTW | Marriage at Céligny, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |
 | ACV Eb 8/9 p. 120 | Son Louis, 1776 | [reference](../sources/corpus/1776-baptism-louis-montagnon-aubonne/reference.md) |
 | ACV Ed 8/9 p. 232 | Named at son Louis's death, 1833 | [reference](../sources/corpus/1833-death-louis-montagnon/reference.md) |

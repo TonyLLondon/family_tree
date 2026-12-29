@@ -1,0 +1,18 @@
+id: 1737-baptism-jean-francois-louis-montagnon-aubonne
+title: "Aubonne baptism register: Jean François Louis Montagnon, baptised 25 May 1737"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-5
+  archive_ref: ACV Eb 8/5, folio 64 (scan PDF page 71)
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: 71eda0fa9dd5cae5022db0fe629cfd48b2ee43c3aabaabb9983350b64028c5d9
+  bytes: 416255275
+  note: Whole volume PDF kept in ~/.cache/family_tree/davel/ (not in git).
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  images:
+  - images/entry.jpg
+  - images/page-folio-64.jpg

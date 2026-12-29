@@ -403,6 +403,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Burial — Antoine Chenevard, 24 July 1733, Céligny](corpus/1733-burial-antoine-chenevard-celigny/) — `1733-burial-antoine-chenevard-celigny`
 - [1735-baptism-margaretha-jung-sulgen](corpus/1735-baptism-margaretha-jung-sulgen/) — `1735-baptism-margaretha-jung-sulgen`
 - [Savigny marriage register: Borel and Cardinaux, 26 January 1735](corpus/1735-marriage-borel-cardinaux-savigny/) — `1735-marriage-borel-cardinaux-savigny`
+- [Aubonne baptism register: Jean François Louis Montagnon, baptised 25 May 1737](corpus/1737-baptism-jean-francois-louis-montagnon-aubonne/) — `1737-baptism-jean-francois-louis-montagnon-aubonne`
 - [1742-baptism-hans-conrad-haag-hüttwilen](corpus/1742-baptism-hans-conrad-haag-hüttwilen/) — `1742-baptism-hans-conrad-haag-hüttwilen`
 - [Lutry baptism register: Jeanne Elisabeth Borel, 12 August 1742](corpus/1742-baptism-jeanne-elisabeth-borel-lutry/) — `1742-baptism-jeanne-elisabeth-borel-lutry`
 - [Aubonne burial register: Jeane Marechal, 11 July 1742](corpus/1742-burial-jeane-marechal-montagnon-aubonne/) — `1742-burial-jeane-marechal-montagnon-aubonne`

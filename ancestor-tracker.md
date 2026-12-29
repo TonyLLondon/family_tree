@@ -290,7 +290,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 321 | Anna Margaretha | **JUNG** | 1731–1807 | Sulgen, Thurgau, Switzerland | I147 | [page](people/anna-margaretha-jung.md) |
 | 322 | Hans Conrad | **HAAG** | 1742–1803 | Hüttwilen, Thurgau, Switzerland | I182 | [page](people/hans-conrad-haag.md) |
 | 323 | Margaretha | **FREYENMUTH** | 1743– | Wigoltingen, Thurgau, Switzerland | I183 | [page](people/margaretha-freyenmuth.md) |
-| 324 | Jean François Louis | **MONTAGNON** | ~1736–1786 | Aubonne, Vaud, Switzerland | I624 | [page](people/jean-francois-louis-montagnon.md) |
+| 324 | Jean François Louis | **MONTAGNON** | 1737–1786 | Aubonne, Vaud, Switzerland | I624 | [page](people/jean-francois-louis-montagnon.md) |
 | 325 | Jaqueline Suzanne | **CHENEVARD** | 1732–1786 | Céligny, Geneva, Switzerland | I625 | [page](people/jaqueline-suzanne-chenevard.md) |
 | 326 | Jean Gabriel Nicolas | **DUMARTHERAY** | ~1745–1828 | Essertines-sur-Rolle, Vaud, Switzerland | I626 | [page](people/jean-gabriel-nicolas-dumartheray.md) |
 | 327 | Jeanne Elisabeth | **BOREL** | ~1742–1817 | Cully, Vaud, Switzerland | I627 | [page](people/jeanne-elisabeth-borel.md) |

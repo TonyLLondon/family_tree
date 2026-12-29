@@ -27,7 +27,7 @@ Jeane Elizabeth Cusin, also written *Cuzin*, was born about 1685. She married [J
 
 ## Open questions
 
-- Her son's estimated birth (about 1736) would make her about 51 at his birth. Both years are worked back from ages given at burial; his baptism would settle it.
+- Her son was baptised on [25 May 1737](../sources/corpus/1737-baptism-jean-francois-louis-montagnon-aubonne/reference.md), after his father's death. Her birth about 1685, worked back from her age at burial, would make her about 52, so that age is probably overstated.
 
 ## Evidence
 
