@@ -452,10 +452,10 @@ Every name matches the legacy export exactly (Biagio `@I387@`, Maria Schinkouz F
 
 **RESOLVED (Tony's direct reading, Mar 2026).** Full transcription of Entry nº 13:
 
-**"Zara li venticinque 25 Feb.ro Anno 1811 undici"** — married at 6 PM by D. Antonio Can.co Grazovich, Curato of the Metropolitana (Cathedral), with dispensation from banns (Curia nº 50, 23 Feb), in the bride's house.
+**"Zara li venticinque 25 Feb.ro Anno 1811 undici"** — married at 6 PM by D. Antonio Can.co Ercegovich, Curato of the Metropolitana (Cathedral), with dispensation from banns (Curia nº 50, 23 Feb), in the bride's house.
 
-- **Groom:** Sig.r **Vincenzo Addobbati, d'anni 30 c.a, Possidente**, son of the late **Luigi Addobbati** and the late **Maddalena Plavina**.
-- **Bride:** Sig.ra **Vincenza Coltelli, d'anni 24**, daughter of **Paolo Coltelli**, Public Notary, and **Devina Sandri**.
+- **Groom:** Sig.r **Vincenzo Addobbati, d'anni 34 c.a, Possidente**, son of the late **Luigi Addobbati** and the late **Maddalena Plavina**.
+- **Bride:** Sig.ra **Vincenza Coltelli, d'anni 24**, daughter of **Paolo Coltelli**, Public Notary, and **Perina Sandri**.
 - **Witnesses:** Nicolò Sandri (Justice of the Peace, from Vicenza), Francesco Medin (Capo de Dalmati ex Veneti, from Castel dell'Acqua), Giacomo Delosti (Imperial Criminal Court chancellor, from Corfu), Alessandro Sanfici (Public Notary, Zara), Giovanni Felicinovik (provincial government Razionale, Zara).
 
 **Key findings:**
@@ -463,10 +463,10 @@ Every name matches the legacy export exactly (Biagio `@I387@`, Maria Schinkouz F
 | Field | Extracted | Vault / legacy export | Verdict |
 |-------|-----------|----------------|---------|
 | Marriage date | **25 Feb 1811** | None (F14 had no date) | **NEW** |
-| Vincenzo's age | **~30 circa** | Born 1776 (Sabalich) or 1781 (DAZD) | **Supports DAZD 1781** — age ~30 in Feb 1811 = born ~1781; if 1776 he'd be ~35 |
+| Vincenzo's age | **~34 circa** (re-read 29 Dec 2026; earlier read as 30) | Born 1776 (Sabalich) or 1781 (DAZD) | **Open** — age 34 agrees with 1776–77 |
 | Luigi Addobbati | **"fù"** (deceased) | No death info | **NEW** — dead before Feb 1811 |
 | Luigi's wife | **"fù" Maddalena Plavina** | "Plarino" (legacy export) / "Canona" (DAZD) | **Third variant** — "Plavina" = feminine of "Plavinò" (Sabalich's spelling); likely all the same person |
-| Bride's parents | **Paolo Coltelli** (Pub. Notary) + **Devina Sandri** | None recorded | **NEW** — fills Vincenza's parentage |
+| Bride's parents | **Paolo Coltelli** (Pub. Notary) + **Perina Sandri** | None recorded | **NEW** — fills Vincenza's parentage |
 | Ceremony | In Casa della Sposa (bride's house), Cathedral parish | — | New |
 | Witnesses | Five civic/judicial officials | — | Socially significant wedding |
 
@@ -1010,7 +1010,7 @@ Several findings from the two sources reinforce or constrain each other:
 
 | Image | DAZD finding | Convergence |
 |-------|-------------|-------------|
-| **#16 — Matrimonio Addobbati Coltelli 1811** | DAZD-1: Vincenzo birth date clash (1776 vs 1781) | **RESOLVED** — "d'anni 30 c.a" → supports **1781** (DAZD). Marriage date **25 Feb 1811** fills F14. Both Luigi and Maddalena "fù" (deceased). Bride's parents: Paolo Coltelli + Devina Sandri (NEW). |
+| **#16 — Matrimonio Addobbati Coltelli 1811** | DAZD-1: Vincenzo birth date clash (1776 vs 1781) | **Open** — re-read gives "d'anni 34 c.a", which agrees with 1776–77. Marriage date **25 Feb 1811** fills F14. |
 | **#21 — Marriage Luigi Addobbati Plarinò 1766** | DAZD-2: Wife surname Plarino vs Canona | **RESOLVED** — register says **"Maddalena figlia del Sig.r Pietro Plarinò"**. DAZD's "Canona" is wrong. |
 | **#25 — Marriage Daniele Addobbati Lanfranchi 1730** | DAZD-5: 1730 date predates 1733 *cittadini* | The image is independent primary confirmation of the DAZD inventory's pre-1733 dating. |
 | **#27 — Marriage Plarinò Canova 1732** | DAZD-2: Canona surname question | If Plarinò and Canova intermarried in 1732, that explains why the two surnames might be conflated one generation later for Luigi's wife. |
@@ -1025,7 +1025,7 @@ Several findings from the two sources reinforce or constrain each other:
 1. ~~**Re-examine Birth Antonio Zerauschek Sr. 1850** (image #11)~~ — **RESOLVED** (Mar 2026). Father is **Giuseppe [di Biagio] Zerauschek**; "Biagio" is the patronymic. Desktop export chain confirmed. Child's full name: **Antonio Giacomo Vincenzo**. "Illegitimo" crossed out confirms premarital birth + subsequent legitimization. Mother: **Guarino Antonia** = Antonia Maria Guerino.
 2. ~~**Confirm bride's birth year in Marriage Zerauschek Herenda Pago 1878** (image #4)~~ — **RESOLVED** (Mar 2026). Tony confirms **14 February 1859** — matches legacy export exactly.
 3. ~~**Identify entry in Marriage Zerauschek Guerino 1850** (image #9)~~ — **No longer critical** now that the birth record confirms Giuseppe. Still worth extracting for Giuseppe's full vitals and witnesses.
-4. ~~**Extract Vincenzo's age from Matrimonio Addobbati Coltelli 1811** (image #16)~~ — **RESOLVED** (Mar 2026). Tony's direct reading: **"d'anni 30 c.a"** (circa 30) in Feb 1811 → born ~1781. **Strongly supports DAZD birth date of 24 Mar 1781** over Sabalich/legacy export 1776. Also yields: marriage date **25 Feb 1811**, both Luigi Addobbati and Maddalena **deceased** ("fù"), wife's surname **Plavina** (= Plavinò/Plarino), bride's parents **Paolo Coltelli** (notary) + **Devina Sandri** (NEW).
+4. **Read Vincenzo's baptism entry** to settle 1776 against 1781; the 1811 age re-reads as "d'anni 34 c.a".
 
 ### Additional Zerauschek clarifications (Mar 2026)
 

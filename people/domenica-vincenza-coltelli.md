@@ -28,15 +28,14 @@ children:
 ## Family
 
 - Husband: [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md).
-- Parents: [Pietro Paolo Coltelli](pietro-paolo-coltelli.md) (**"Paolo Coltelli, Pub.co Notajo"** in the 1811 marriage register); [Perina Sandri](perina-sandri.md) (parents’ marriage **21 Jun 1777**, **Zara**). The 1811 register names the mother as **"Devina Sandri"** — possibly a variant of "Perina" or a middle/alternate name.
+- Parents: [Pietro Paolo Coltelli](pietro-paolo-coltelli.md) (**"Paolo Coltelli, Pub.co Notajo"** in the 1811 marriage register); [Perina Sandri](perina-sandri.md) (parents’ marriage **21 Jun 1777**, **Zara**). The 1811 register names her mother as **Perina Sandri**.
 - Children include [Pietro Paolo Addobbati](pietro-paolo-addobbati.md) and **Anna** (per DAZD inventory §2.2).
 
 ## Evidence
 
 - **Tree id:** **I55** — unions **F14**, **F61**; source note **@S12@** (*possidente*).
-- **Marriage register, Entry nº 13, 25 Feb 1811:** bride identified as "Vincenza Coltelli, d'anni 24, figlia del Sig.r Paolo Coltelli, Pub.co Notajo, e della Sig.ra Devina Sandri" — [reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md).
+- **Marriage register, Entry nº 13, 25 Feb 1811:** bride identified as "Vincenza Coltelli, d'anni 24, figlia del Sig.r Paolo Coltelli, Pub.co Notajo, e della Sig.ra Perina Sandri" — [reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md).
 
 ## Open questions
 
 - **Possidente** — notarial deeds tying **Coltelli** property to **Addobbati** dowry or inheritance.
-- **Perina vs Devina Sandri** — settle which is the mother's actual given name from the baptism or marriage register of Pietro Paolo Coltelli × Sandri.

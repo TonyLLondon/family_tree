@@ -26,3 +26,4 @@ children:
 ## Open questions
 
 - **Palmanova** → **Zara** move—**fortezza** posting vs trade.
+- No record naming Antonio Grabar is held in the vault. The 1849 Boara–Carobbi marriage bundle ([reference](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md)) names Giovanna Grabar as the groom’s mother but gives no parents for her. The 1819 Zara marriage of Giovanni Battista Boara and Giovanna Grabar is not in the held scans. Still needed: that 1819 entry or Giovanna Grabar’s baptism.

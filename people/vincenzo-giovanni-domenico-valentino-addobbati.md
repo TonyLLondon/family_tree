@@ -25,9 +25,9 @@ He died in Zara on 28 January 1839. The 1845 marriage of his posthumous “voice
 
 ## Life
 
-- **24 Mar 1781** — Born Zara (1811 marriage age “d'anni 30 c.a.”; DAZD inventory cites Archbishop’s baptism book 1778–1791).
+- **24 Mar 1781** — Born Zara, according to the family-fonds biography, which cites the Archbishop’s baptism book 1778–1791. The 1811 marriage register gives his age as about 34.
 - **24 Jun 1804** — Inscribed noble of Nin (*Ivan Vicko Addobbati*) with brother Dr. Petar; municipal confirmation in fonds sig. 19 (1 Jul 1804).
-- **25 Feb 1811** — Marriage Zara to Vincenza Coltelli, 6 PM, bride’s house; officiant D. Antonio Can.co Grazovich; *Possidente*; witnesses include Nicolò Sandri (Justice of the Peace), Francesco Medin, Alessandro Sanfici (notary).
+- **25 Feb 1811** — Marriage Zara to Vincenza Coltelli, 6 PM, bride’s house; officiant D. Antonio Can.co Ercegovich; *Possidente*; witnesses include Nicolò Sandri (Justice of the Peace), Francesco Medin, Alessandro Sanfici (notary).
 - **28 Jan 1839** — Died Zara. Son Pietro’s 1845 marriage lists his occupation as *C. R. Impiegato*; the 1811 act had *Possidente*.
 
 ## Family
@@ -39,8 +39,8 @@ He died in Zara on 28 January 1839. The 1845 marriage of his posthumous “voice
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 508:** “Vincenzo Addobbati q m Luigi (nato 1776)” — parentage confirmed; birth year 1776 **superseded** by 1811 register and DAZD (24 Mar 1781) — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Marriage register, Entry nº 13, 25 Feb 1811:** age “d'anni 30 c.a”, ceremony in bride's house, five civic witnesses; father “fù Luigi”, mother “fù Maddalena Plavina” — [reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md).
+- **Sabalich, *Guida archeologica di Zara* (1897), p. 508:** “Vincenzo Addobbati q m Luigi (nato 1776)”. His age at marriage agrees with this year; the family-fonds biography gives 24 March 1781. The baptism entry is needed to settle it — [reference](../sources/corpus/sabalich-guida-zara/reference.md).
+- **Marriage register, Entry nº 13, 25 Feb 1811:** age “d'anni 34 c.a”, ceremony in bride's house, five civic witnesses; father “fù Luigi”, mother “fù Maddalena Plavina” — [reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md).
 - **Sabalich p. 505:** 1804 Nin diploma: “D.r Petri et Joanes Vincentis fratres Addobbati q m Aloysium.”
 - **Granić 1817 Nin list:** Ivan Vicko Addobbati (son of Lujo) among 1804 admissions; sons Petar and Josip in 1817 generation — [sources/granic-nin-noble-list-1817.md](../sources/granic-nin-noble-list-1817.md) · [full record](../sources/corpus/granic-nin-noble-list-1817/).
 - **DAZD family fonds (HR-DAZD-342):** sig. 19 — 1 July 1804 Nin municipal confirmation — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) · [full record](../sources/corpus/dazd-addobbati-family-fonds/).

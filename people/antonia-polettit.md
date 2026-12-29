@@ -26,3 +26,4 @@ children:
 ## Open questions
 
 - Marriage date—**F57** has no **MARR** block in the tree excerpt used here.
+- No record naming Antonia Polettit is held in the vault, and no Brescia register is held. The Giovanna Grabar records do not name her. Still needed: the Zara 1819 marriage or a baptism of Giovanna Grabar, which would name her mother.

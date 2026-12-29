@@ -24,3 +24,4 @@ children:
 ## Open questions
 
 - Spouse when **F65** includes a wife line.
+- No record naming Antonio Coltelli is held in the vault. The 1811 Addobbati–Coltelli marriage ([reference](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md)) names the bride’s father as Paolo Coltelli, not his father. Still needed: the Zara baptism of Pietro Paolo Coltelli, or the 21 June 1777 marriage record of Pietro Paolo Coltelli and Perina Sandri, which would name Antonio.
