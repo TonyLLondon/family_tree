@@ -170,6 +170,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Gazzetta Ufficiale (1933-10-31) — Manifattura Zaratina rename, Zara](corpus/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename/) — `gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename`
 - [Gazzetta Ufficiale (1938-04-07) — Antonio Zerauschek, presidente E.P.T., Zara](corpus/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara/) — `gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara`
 - [Giuseppe Meazza — Addobbati/Luxardo Geneanet tree](corpus/geneanet-meazza-addobbati/) — `geneanet-meazza-addobbati`
+- [City of Zadar, Palača Cedulin (note on the former hospital complex)](corpus/grad-zadar-palaca-cedulin/) — `grad-zadar-palaca-cedulin`
 - [Popis plemića grada Nina iz 1817. godine (List of nobles of Nin 1817)](corpus/granic-2014-popis-plemenica-nina/) — `granic-2014-popis-plemenica-nina`
 - [Granić — Popis plemića grada Nina iz 1817. godine (Zbornik HAZU Zadar, 32, 2014, pp. 199–244)](corpus/granic-nin-noble-list-1817/) — `granic-nin-noble-list-1817`
 - [Guida Trieste 1923 (excerpt) — Zerauschek F.lli, Zara](corpus/guida-trieste-1923-zerauschek-fratelli-excerpt/) — `guida-trieste-1923-zerauschek-fratelli-excerpt`
@@ -238,6 +239,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1911 Census of Ireland — Celsus White household, 27 Denny Street, Tralee](corpus/1911-census-celsus-white-household-denny-street-tralee/) — `1911-census-celsus-white-household-denny-street-tralee`
 - [1911 Census of Ireland — Cornelius O'Shea, lodger, 4 James Street, Cork City](corpus/1911-census-cornelius-oshea-lodger-james-street-cork/) — `1911-census-cornelius-oshea-lodger-james-street-cork`
 - [Burke, A Genealogical and Heraldic History of the Commoners of Great Britain and Ireland, vol. 1 (1836): Roche of Limerick](corpus/burke-commoners-vol1-1836-roche-of-limerick/) — `burke-commoners-vol1-1836-roche-of-limerick`
+- [Burke's Landed Gentry of Ireland (1899, 1912) and O'Hart: Roche, Stacpoole and Creagh passages](corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/) — `burke-landed-gentry-ireland-roche-stacpoole-creagh`
 - [Catherine Enright 1911](corpus/catherine-enright-1911-30da5b22af/) — `catherine-enright-1911-30da5b22af`
 - [Genealogical report: Catherine Mary Roche (1841–1937) parentage](corpus/catherine-mary-roche-parentage-genealogical-report/) — `catherine-mary-roche-parentage-genealogical-report`
 - [census for whites in 1911 in ireland](corpus/census-for-whites-in-1911-in-ireland-20007ea92c/) — `census-for-whites-in-1911-in-ireland-20007ea92c`

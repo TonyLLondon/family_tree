@@ -1,0 +1,14 @@
+id: grad-zadar-palaca-cedulin
+title: City of Zadar, Palača Cedulin (note on the former hospital complex)
+remote:
+  primary_pdf_url: https://www.grad-zadar.hr/repos/doc/Palaca%20Cedulin.pdf
+fetches:
+- kind: pdf
+  at: '2026-12-29T14:14:18Z'
+  sha256: cc7b0dc1f585d5135bead8cc762eb33a7bbbe23c723a49897c06d97491ccb59b
+  bytes: 71609
+  remote_url: https://www.grad-zadar.hr/repos/doc/Palaca%20Cedulin.pdf
+  http_last_modified: Fri, 19 Jun 2015 13:05:29 GMT
+files:
+  pdf_markdown: extracted.pdf.md
+  pdf: original.pdf
