@@ -29,6 +29,7 @@ Eliza Knight was the wife of [William Roche](william-roche.md) and mother of [Ca
 
 ## Evidence
 
+- [Burke's 1912](../sources/corpus/roche-of-granagh-blg-1912-forgotten-victorians/reference.md) and [Burke's 1833](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md): daughter and co-heir of Christopher Knight and Miss Lacy.
 - **Tree id:** **I360** — unions **F68**, **F180**.
 - [O'Brien Roche offline captures](../sources/corpus/obrien-roche-url-offline-captures/).
 ## Open questions

@@ -17,3 +17,7 @@ children:
 
 - Husband: [Thomas Stephen](thomas-stephen-llandybie.md).
 - Son: [William Stephen](william-stephen-llandybie.md).
+
+## Evidence
+
+- [Baptism of William Stephen, 1790](../sources/corpus/1790-baptism-william-stephen-llandybie/transcription.md): names Jane as his mother.

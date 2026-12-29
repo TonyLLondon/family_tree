@@ -22,6 +22,7 @@ children:
 
 ## Evidence
 
+- [Burke's 1833](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) names Eliza Knight's mother as Miss Lacy.
 - **Tree id:** **I381** — union **F180**.
 
 ## Open questions

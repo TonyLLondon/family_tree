@@ -252,6 +252,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [MyHeritage - Sloan Carmen Lewis ancestors chart - 2020-09-18 002402](corpus/myheritage-sloan-carmen-lewis-ancestors-chart-20-f5225bfa8a/) — `myheritage-sloan-carmen-lewis-ancestors-chart-20-f5225bfa8a`
 - [Old Limerick Journal - Casteleyn Thomas Roche Limerick and Rotterdam 1736-1788 pp34-36](corpus/old-limerick-journal-casteleyn-thomas-roche-lime-36137756bf/) — `old-limerick-journal-casteleyn-thomas-roche-lime-36137756bf`
 - [Princess Obolensky](corpus/princess-obolensky-abbcc58ed8/) — `princess-obolensky-abbcc58ed8`
+- [Roche of Granagh Castle and Rye Hill, Burke's Landed Gentry 1912 (transcribed online)](corpus/roche-of-granagh-blg-1912-forgotten-victorians/) — `roche-of-granagh-blg-1912-forgotten-victorians`
 - [Roche of Limerick – Forgotten Victorians](corpus/roche-of-limerick-forgotten-victorians/) — `roche-of-limerick-forgotten-victorians`
 - [Stump Family Tree](corpus/stump-family-tree-chart/) — `stump-family-tree-chart`
 - [Vera Obolensky death notice NYTimes](corpus/vera-obolensky-death-notice-nytimes-2644e85dac/) — `vera-obolensky-death-notice-nytimes-2644e85dac`

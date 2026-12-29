@@ -22,6 +22,7 @@ Christopher Knight was the husband of [Lacy](lacy.md) and father of [Eliza Knigh
 
 ## Evidence
 
+- [Burke's 1912](../sources/corpus/roche-of-granagh-blg-1912-forgotten-victorians/reference.md) names him as father of Catherine and Eliza, co-heirs, who married two Roche brothers.
 - [Wills and administrations index, 1799 and 1814](../sources/corpus/1799-1814-probate-christopher-knight-brickfield/reference.md).
 - **Tree id:** **I380** — union **F180**.
 
