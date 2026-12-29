@@ -322,8 +322,7 @@
       "deathDate": "1956",
       "birthPlace": "County Cork, Ireland",
       "personPage": "people/catherine-enright.md",
-      "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "sex": "F"
     },
     "I12": {
       "id": "I12",
@@ -343,7 +342,7 @@
     },
     "I120": {
       "id": "I120",
-      "displayName": "ENRIGHT",
+      "displayName": "Denis ENRIGHT",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F60"

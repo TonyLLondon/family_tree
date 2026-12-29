@@ -25,7 +25,7 @@ She enters the vault again through **1901** and **1911** census captures that gr
 
 ## Family
 
-- Parents: [Enright](enright.md); [Catherine](catherine.md). The parent link is **unconfirmed**: the 1901 census supports her mother, Catherine, as a widow heading the household with this Catherine as her daughter, but no record yet names her father.
+- Parents: [Denis Enright](enright.md); [Catherine](catherine.md). Her 1892 marriage entry names her father, **Denis Enright**, and the 1901 census shows her as the daughter of the widowed Catherine ([1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md)).
 - Husband: [Cornelius O'Shea](cornelius-oshea.md) (1856–1929).
 - Daughter: [Mary O'Shea](mary-oshea.md) (1893–1968).
 - Daughter: Teresa Rose O'Shea (1894–1974).
@@ -33,6 +33,7 @@ She enters the vault again through **1901** and **1911** census captures that gr
 
 ## Evidence
 
+- [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md): married Cornelius O'Shea on 2 June 1892; father Denis Enright.
 - [Portrait — Catherine Enright](../media/images/portraits/catherine-enright-oshea.jpg) — solo portrait; hat, belted dress, white collar against a wall. Source: Charlie Ginnane photocopy via Barbara Cantwell.
 - [Catherine with daughters May, Maddy and Rose](../media/docs/Catherine%20Enright%20O%27Shea%20with%20daughters%20May%20Maddy%20and%20Rose.jpg) — group photograph in a garden; Catherine seated, three daughters standing behind. Identifies the O'Shea daughters: May (Mary), Maddy (Madeline, b. 1897), and Rose (Teresa Rose, b. 1894).
 - [Catherine Enright 1911.pdf](../media/docs/Catherine%20Enright%201911.pdf).
@@ -43,5 +44,5 @@ She enters the vault again through **1901** and **1911** census captures that gr
 
 ## Open questions
 
-- Cork civil marriage image (Cornelius × Catherine) — married 2 June 1892, Monkstown, Carrigaline.
+- Her birth or baptism record is not yet found.
 - Death record / burial location — Catherine lived until **1956** per Ancestry profile; she outlived Cornelius by 27 years.

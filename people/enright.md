@@ -1,5 +1,5 @@
 ---
-name: Enright (given name unknown)
+name: Denis Enright
 treeId: I120
 gedcom: "@I120@"
 sex: male
@@ -9,18 +9,20 @@ children:
   - catherine-enright
 ---
 
-# Enright (given name unknown)
+# Denis Enright
 
-**treeId** **I120** has **NAME** line **/ENRIGHT/** (surname only, **SEX M**) as **HUSB** in **F60** with [Catherine (mother of Catherine Enright)](catherine.md) and child [Catherine Enright](catherine-enright.md). **BIRT** and **DEAT** are present as flags without date or place in the working tree.
+**Denis Enright** was the father of [Catherine Enright](catherine-enright.md). Her marriage entry of 2 June 1892 at Monkstown, County Cork, names him and gives his work as "all round man". He was the husband of [Catherine](catherine.md), who was a widow by 1901.
 
 ## Family
 
 - Wife: [Catherine](catherine.md).
-- Children include [Catherine Enright](catherine-enright.md) per **F60**.
+- Daughter: [Catherine Enright](catherine-enright.md).
 
 ## Evidence
 
-- **treeId** **I120**, **F60**— same as YAML / family-tree.json
+- [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md): the bride's father is given as Denis Enright.
+- **Tree id:** **I120**, union **F60**.
+
 ## Open questions
 
-- **Forename** — recover from Cork civil or church marriage to **Catherine** (pre-1871).
+- His birth, death and marriage to Catherine are not yet found.

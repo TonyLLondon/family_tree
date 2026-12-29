@@ -39,7 +39,7 @@ The **[List of Teachers Employed by the Commissioners of National Education on 3
 
 Cornelius was the son of **Michael Shea** (1811–1881) and **Norry Buckley** (1821–1893), and grew up in Inchigeelagh among a large family: brothers Daniel (1842–1903), Patrick (b. 1843), Timothy (b. 1846), Thomas (b. 1849), and Jeremiah (b. 1863); sisters Mary (b. 1850), Joanna — known as Hannah — (1853–1930), and Catherine (b. 1859).
 
-He married [Catherine Enright](catherine-enright.md) on **2 June 1892** at **Monkstown, Carrigaline**, County Cork. The witnesses were **Edmond Fitzpatrick** and **Ellie Enright**, Catherine's sister. Mary's birth certificate names the informant as **Catherine Enright** (her mark), described as "Grandmother, Present at Birth, Castle Terrace, Monkstown" — indicating that Catherine's mother was living with or very near the couple when the first child arrived.
+He married [Catherine Enright](catherine-enright.md) on **2 June 1892** at **Monkstown, Carrigaline**, County Cork. The witnesses were **Edmond Fitzpatrick** and **Ellie Enright**, Catherine's sister. The [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md) gives Cornelius's father as **Michael O'Shea**, tradesman and trader, of Monkstown. Mary's birth certificate names the informant as **Catherine Enright** (her mark), described as "Grandmother, Present at Birth, Castle Terrace, Monkstown" — indicating that Catherine's mother was living with or very near the couple when the first child arrived.
 
 The surviving portrait shows Cornelius in later life: an older man with a long grey beard, wearing a flat cap and a heavy double-breasted overcoat, standing on stone steps in front of a Gothic arched doorway — possibly a church.
 

@@ -119,7 +119,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 44 | William | **WHITE** | 1844–1931 | Carlow Town, County Carlow, Ireland | — | I135 | [page](people/william-obyrne-white.md) |
 | 45 | Katie | **ROCHE** | 1841–1937 | Dublin, Ireland | — | I136 | [page](people/catherine-mary-roche.md) |
 | 46 | Cornelius | **O'SHEA** | 1856–1929 | Inchigeelagh, County Cork, Ireland | — | I118 | [page](people/cornelius-oshea.md) |
-| 47 | Catherine 🔗⚠ | **ENRIGHT** | ~1871–1956 | County Cork, Ireland | — | I119 | [page](people/catherine-enright.md) |
+| 47 | Catherine | **ENRIGHT** | ~1871–1956 | County Cork, Ireland | — | I119 | [page](people/catherine-enright.md) |
 | 48 | William | **EVANS** | 1857– | Islington, London, England | — | I289 | [page](people/william-evans-i289.md) |
 | 49 | Dorothea | **KNECHT** | 1861– | Islington, London, England | — | I578 | [page](people/dorothea-knecht.md) |
 | 50 | David | **FENSOM** | 1864–1929 | Islington, London, England, United Kingdom | — | I292 | [page](people/david-william-fensom-i292.md) |
@@ -171,7 +171,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 91 | Eliza | **KNIGHT** | ?–? | Brickfield, Limerick, Ireland | — | I360 | [page](people/eliza-knight.md) |
 | 92 | Michael | **SHEA** | 1811–1881 | County Cork, Ireland | — | I574 | [page](people/michael-shea-i574.md) |
 | 93 | Norry | **BUCKLEY** | 1821–1893 | County Cork, Ireland | — | I575 | [page](people/norry-buckley-i575.md) |
-| 94 | ENRIGHT | **ENRIGHT** | ?–? | Ireland | — | I120 | [page](people/enright.md) |
+| 94 | Denis | **ENRIGHT** | ?–? | Ireland | — | I120 | [page](people/enright.md) |
 | 95 | Catherine | **—** | ~1832– | Ireland | — | I121 | [page](people/catherine.md) |
 | 96 | Alfred | **EVANS** | ~1821– | Shoreditch, London, England | — | I434 | [page](people/alfred-evans-i434.md) |
 | 97 | Catherine | **BURTON** | ~1824– | Clapton, Hackney, London, England | — | I608 | [page](people/catherine-burton-evans-i608.md) |
@@ -671,7 +671,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | Slot | Person | Issue | Resolution |
 |------|--------|-------|------------|
 | 28–30 | Francisco Cerpa, Ana González, Francisco Pérez | Parent links on the JSON walk are unconfirmed | Chanco 1909 acta; Parral civil; González birth libro 3 |
-| 47, 94 | Catherine Enright (I119); her father Enright (I120) | Father unsupported: no record names him. Mother Catherine (I121) is supported by the 1901 and 1911 census | Cork birth or baptism record for Catherine (c. 1871) naming her father |
 | 58 | Juan González Cardenas (I693) | Death names father Pablo; Illapel 1878 burial may be a different Pablo | Record joining Rinconada and Illapel |
 | 168, 336–337 | Jean-Baptiste Bottin (I740); parents Joanne Battista (I742) and Brigitte Stoudo (I743) | Parent link inferred from the 1816 baptism of a namesake, which names this couple as parents of that infant | Jean-Baptiste's own baptism naming his parents (not on S. Bartolomeo film 9101848 from 1814) |
 | 268 | Morgan Morgans (I659) | Linked to William via 1795 baptism at Llywel; 1776 baptism is plausible match but patronymic names are common | Corroboration from Llywel burial register or land records |
