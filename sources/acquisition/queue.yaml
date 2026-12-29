@@ -762,3 +762,15 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: Record 4VCL-P2W2, image 3:1:3QS7-9964-6F42; FamilySearch Centre or affiliate library only
+
+  # —— Ireland ——
+  - id: shea-iveleary-baptism-1856-nli-register
+    title: Cornelius Shea — Iveleary (Inchigeelagh) baptism register page, 19 September 1856
+    status: blocked
+    priority: P3
+    blocked_reason: registers.nli.ie disallows Claude user agents in robots.txt and answered 403 on 29 December 2026. No automated requests to that site. Index entry held.
+    corpus_slug: 1856-baptism-cornelius-shea-iveleary
+    access:
+      repository: nli
+      site: Dublin
+      practical: National Library of Ireland Catholic parish registers, viewed in person or by a person online

@@ -13,7 +13,7 @@ This is the **typed index entry**. The register page has not been seen.
 
 ## Open gaps
 
-- Register page: not yet checked at the National Library of Ireland's online parish registers.
+- Register page not seen. The National Library of Ireland's register site refuses automated access (29 December 2026).
 
 ## Related
 
