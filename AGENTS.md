@@ -8,7 +8,7 @@
 | `people/*.md` | One file per person; YAML frontmatter + prose + links. Planning: `ancestor-coverage-list.md`, `person-pages-extension-plan.md`. |
 | `ancestor-tracker.md` | **Ahnentafel ancestor chart** rooted at Archer/Sloan Lewis. Tracks every known direct-ancestor slot using standard genealogical numbering (father = 2n, mother = 2n+1). Generated from the JSON ancestor walk by `scripts/generate_ancestor_tracker.py`. Dead-end commentary and research notes stay hand-kept. Unconfirmed parent links are marked 🔗⚠. See **Research approach** below. |
 | `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). **`web/photo-map.json`** maps tree id → repo-relative image path (e.g. `media/images/portraits/…`) for chart + person sidebar. Dev: `cd web && npm install && npm run dev`. **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
-| `projects/` | **Per-project operational folders.** Each is a self-contained workflow with its own `AGENTS.md` (playbook), `state.md` (live dashboard), `inbox/` (gitignored raw drops), `runner/` (scripts), `history/logs.md` (project changelog). Outputs land in canonical repo paths (`sources/corpus/`, `media/`, …). First instance: [`projects/ingest_source/`](projects/ingest_source/AGENTS.md) — source intake + transcription pipeline (probe → Tier A text-layer / Tier B full render / Tier C selective hits + `snippets/` → vision pass → publish). New long-running workflows should follow the same pattern. |
+| `projects/` | **Per-project operational folders.** Each is a self-contained workflow with its own `AGENTS.md` (playbook), `state.md` (live dashboard), `inbox/` (gitignored raw drops), `runner/` (scripts), `history/logs.md` (project changelog). Outputs land in canonical repo paths (`sources/corpus/`, `media/`, …). [`projects/ingest_source/`](projects/ingest_source/AGENTS.md) — source intake + transcription pipeline. [`projects/platform_sessions/`](projects/platform_sessions/AGENTS.md) — FamilySearch / BL (and future FMP) browser-fleet session harvest; search CLIs stay in `scripts/`. [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md) — Iran Press Archive login + harvest. [`projects/scriptorium/`](projects/scriptorium/AGENTS.md) — Scriptorium Vaud press search and page stitch. |
 | `policies/` | **Approved operating policies.** One markdown file per policy: `policies/<slug>.md`. See **Policies** below. |
 
 ## Policies
@@ -27,12 +27,22 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `generated-coverage` | [policies/generated-coverage.md](policies/generated-coverage.md) | Coverage list is the JSON ancestor walk, not the GEDCOM. |
 | `identity-validator` | [policies/identity-validator.md](policies/identity-validator.md) | Vault check fails on identity, topology, vitals, tracker, or coverage drift. |
 | `published-confidence` | [policies/published-confidence.md](policies/published-confidence.md) | JSON may hold an unconfirmed parent link; the mark must stay visible. |
-| `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | Refresh `fs_search.py` bearer token via `.env` + browser-fleet; image access rules. |
+| `platform-sessions` | [policies/platform-sessions.md](policies/platform-sessions.md) | Hub: `projects/platform_sessions/` + shims `scripts/*_session_*`; links per-provider session policies. |
+| `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | FS bearer harvest; **which tool**: CLI for catalog/`fetch`, **browser-fleet** for indexed record search when `records` WAF-blocks; image rules. |
+| `bl-catalogue-session-harvest` | [policies/bl-catalogue-session-harvest.md](policies/bl-catalogue-session-harvest.md) | Refresh `bl_search.py` Primo JWT via `.env` + browser-fleet profile `bl-catalogue`. |
+| `irdc-session-harvest` | [policies/irdc-session-harvest.md](policies/irdc-session-harvest.md) | Sign in to IRDC via `.env` + browser-fleet profile `family-tree`; harvest search, OCR, and page images. |
 | `source-acquisition` | [policies/source-acquisition.md](policies/source-acquisition.md) | Private research vault: pursue and ingest sources; do not skip work on copyright/paywall labels alone. |
 | `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
 | `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
-| `acquisition-queue` | [policies/acquisition-queue.md](policies/acquisition-queue.md) | Track sources in `sources/acquisition/queue.yaml`; hand-edited; agents verify corpus paths manually. |
-| `agent-next-steps` | [policies/agent-next-steps.md](policies/agent-next-steps.md) | **Proposed next steps** = agent tasks only; no visits, purchases, outreach, or **user lookups** (agents run catalogs / searches and write results to the vault). |
+| `acquisition-queue` | [policies/acquisition-queue.md](policies/acquisition-queue.md) | Start at `sources/acquisition/index.md`; queue is `queue.yaml`; agents verify corpus paths manually. |
+| `page-capture-sufficient` | [policies/page-capture-sufficient.md](policies/page-capture-sufficient.md) | Target folio PNG(s) + corpus transcript satisfy acquisition; full PDF only when the row requires the whole work. |
+| `pdf-corpus-handling` | [policies/pdf-corpus-handling.md](policies/pdf-corpus-handling.md) | Keep canonical PDF; OCRmyPDF searchable siblings + marker re-extract for image-only scans; register derivatives in `source.yaml`. |
+| `foreign-primary-excerpts` | [policies/foreign-primary-excerpts.md](policies/foreign-primary-excerpts.md) | Whole foreign-language works: PNG + source-language transcription + English translation per cited passage; wire `reference.md` and people/topics. |
+| `agent-next-steps` | [policies/agent-next-steps.md](policies/agent-next-steps.md) | **Proposed next steps** = agent tasks only; no user actions (visits, purchases, **`manual/` drops**, uploads, or **user lookups**). Agents run catalogs / searches and write results to the vault. **`research/` memo headings** (not chat closings): see that policy § Research memos. |
+| `no-manual-handoff` | [policies/no-manual-handoff.md](policies/no-manual-handoff.md) | Never tell the user to do a task manually. |
+| `automated-source-access` | [policies/automated-source-access.md](policies/automated-source-access.md) | Automate only by permitted routes; stop at the first refusal; FamilySearch use is paced and capped. |
+| `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. PDFs stay out of git. |
+| `direct-ancestor-focus` | [policies/direct-ancestor-focus.md](policies/direct-ancestor-focus.md) | Research direct ancestors, their timelines and key events; no work on cousins, siblings or other descendants. |
 
 Read the matching policy file before applying it. A draft or chat proposal is not policy until it is approved and written to `policies/<slug>.md`.
 
@@ -56,13 +66,13 @@ Scripts (below) handle **sync, ingest, and validation**. They do not replace ope
 | `sources/*.md` | **Citation cards**: short summary, links to people, pointer into corpus. Optional YAML `corpus:` + `kind: pdf\|web`. |
 | `index.md` | Vault map (tables for `media/` layout). |
 | `policies/` | Approved policies, one file per slug (`policies/<slug>.md`). Working vault, not reader-facing genealogy. |
-| `manual/` | **Inbox** for raw drops: **read**, then **move** cited images and source documents into **`media/`** or **`sources/corpus/<slug>/`**, and integrate prose into `people/`, `stories/`, etc.—**never delete** the binaries; only **relocate** them. See `manual/README.md`. |
+| `manual/` | **Gitignored inbox** for rough drops (scans, exports, browser downloads). **Agents:** read what is already there, integrate facts into `people/` / corpus `reference.md`, **relocate** cited binaries to **`media/`** or **`sources/corpus/<slug>/`** (never delete—only move once a canonical path exists). Ingest scripts refresh bundles; the deliverable is vault prose + corpus evidence. `manual/README.md` is a one-line folder label for humans—not agent guidance. |
 
 **Regional hubs (in `topics/`):** `topics/persia.md` (Persia trunk); `topics/zara-italy-dalmatia.md` (Zara); `topics/evans-cerpa-perez-london-chile.md` (London Evans × Chile).
 
 ## Sources: corpus bundles
 
-Path: `sources/corpus/<slug>/` — inventory: [sources/corpus/README.md](sources/corpus/README.md). **Held map:** [sources/master-source-list.md](sources/master-source-list.md). **Acquisition queue:** [sources/acquisition/queue.yaml](sources/acquisition/queue.yaml) (hand-maintained; no queue checker script). **Playbooks:** [sources/wishlist/README.md](sources/wishlist/README.md).
+Path: `sources/corpus/<slug>/` — inventory: [sources/corpus/README.md](sources/corpus/README.md). **Held map:** [sources/master-source-list.md](sources/master-source-list.md). **Acquisition map:** [sources/acquisition/index.md](sources/acquisition/index.md) → queue [`queue.yaml`](sources/acquisition/queue.yaml) (hand-maintained; view script `acquisition_queue_report.py`; no completeness checker). **Playbooks:** [sources/wishlist/README.md](sources/wishlist/README.md).
 
 | File | Meaning |
 |------|---------|
@@ -102,10 +112,15 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `batch_pdf_extract.py` — run `ingest_source.py pdf` for each row in `sources/corpus/pdf-ingest-manifest.yaml` (use `.venv/bin/python scripts/batch_pdf_extract.py`).
 - `ingest_all_media_pdfs.py` — ingest `media/**/*.pdf` not yet in corpus; **default easy tier** skips charts, NYPL scan folders `…/1/`–`9/`, and PDFs **>12 MiB**; `--all` for full sweep (`--dry-run`, `--limit N`).
 - `source_coverage_report.py` — corpus bundles vs `sources/**/*.md` link coverage (excludes `sources/wishlist/`).
+- `acquisition_queue_report.py` — print `sources/acquisition/queue.yaml` views (counts, P1, `access.repository`). Does not verify corpus.
 - `generate_corpus_bibliography.py` — regenerate `sources/corpus-bibliography.md` (one inbound link per `corpus/<slug>/`).
 - `corpus_extract_health.py` — optional inventory of thin machine extracts (still **read** `transcription*` / `translation*` / `reference.md` / PDFs in the bundle).
 - `marker_reextract.py` — re-extract broken `extracted.pdf.md` files using **marker-pdf** (Surya OCR). Handles image-only scans, RTL scripts (Farsi/Arabic), multi-column layouts, and Google Books doubled-text artifacts that `pymupdf4llm` cannot. Single: `--slug <slug>`; batch: `--manifest sources/corpus/reextract-manifest.yaml`. Use `--force-ocr` for image-only PDFs, `--backup` to keep old `.bak`. Manifest (`reextract-manifest.yaml`) lists all broken files with strategy/priority.
 - `generate_ancestor_coverage_list.py` — rebuild `people/ancestor-coverage-list.md` from the JSON ancestor walk rooted at Archer `I7` and Sloan `I6`.
+- `bl_search.py` — British Library catalogue (Primo `primaws`); `make bl-check` or `eval "$(scripts/bl_session_env.sh)"`. Shelf/site: `search "…" --local-first --skip-delivery N` — [policies/bl-catalogue-session-harvest.md](policies/bl-catalogue-session-harvest.md).
+- `irdc_search.py` — Iran Press Archive (`archive.irdc.ir`); `make irdc-check` or `scripts/irdc_search.py login --check`. Credentials: `.env` `IRDC_USERNAME` / `IRDC_PASSWORD`. Policy: [irdc-session-harvest.md](policies/irdc-session-harvest.md). Playbook: [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md).
+- `davel.py` — Archives cantonales vaudoises (`davel-vd.ch`): Vaud parish and civil registers. `harvest` the browser-check cookie, then `get URL -o FILE`. Aubonne is `eb-8-*`. Limits: [automated-source-access.md](policies/automated-source-access.md).
+- `scriptorium_search.py` — BCU Lausanne Scriptorium (`scriptorium.ch`) full-text search, highlight crops, and page stitch. No login. Playbook: [`projects/scriptorium/`](projects/scriptorium/AGENTS.md).
 
 **Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (corpus `reference.md` links), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
 
@@ -229,9 +244,11 @@ The project works **generation by generation, parent by parent**, pushing each d
 
 **Evidence standards:** Every parent-child link should be supported by at least one primary record (baptism, burial, marriage, or family register). Where the link rests on circumstantial evidence only (e.g. sole bearer of a surname in a parish, consistent birth spacing, naming patterns), it is marked 🔗⚠ in the tracker and flagged as "unconfirmed" in the person page. The [sources/wishlist/](sources/wishlist/) captures what would be needed to resolve each gap.
 
+**Scope:** direct ancestors only, with their timelines and key events ([direct-ancestor-focus](policies/direct-ancestor-focus.md)).
+
 **Priorities:** Shallow dead ends first — lines that stop earliest offer the most generational gain per research effort. The tracker's "Dead ends" section ranks these. Currently the shallowest lines are the Chilean (Cerpa/Pérez/González/Escobar, Gen 4–5) and French (Bottin/Baudouin, Gen 6).
 
-**Tools:** `scripts/fs_search.py` queries FamilySearch (catalog, records, detail, image). Session: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `make fs-check` or `eval "$(scripts/fs_session_env.sh)"` (preferred); `fs_session_env.sh --login --check` when logged out. Do not commit live tokens. See policy **FS blocking matrix** before bulk `fetch`. Center-only films need a browser relay; indexed text still lands in `sources/corpus/<slug>/reference.md` when images are blocked.
+**Tools:** `scripts/fs_search.py` for catalog, `films`, `fetch`, `browse`, `detail`, `image`, and **`records`** (try CLI first). **When `records` personas API stalls (WAF):** **browser-fleet** profile **`familysearch`** — policy [§ Indexed record search (browser)](policies/familysearch-session-harvest.md#indexed-record-search-browser) — same query params for any event type; use UI **`f.recordType`** to disambiguate vitals (separate from WAF). Session: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `make fs-check` or `eval "$(scripts/fs_session_env.sh)"`; re-login on the **active fleet lease** via `.env` when the tab is logged out. Do not commit live tokens. See **FS blocking matrix** before bulk `fetch`. Center-only films need a browser relay; evidence lands in `sources/corpus/<slug>/reference.md`.
 
 ## Editorial voice
 
@@ -240,7 +257,7 @@ Treat **reader-facing genealogy** as distinct from **working vault** material.
 | Audience / role | Paths | Voice |
 |-----------------|-------|--------|
 | **Prose & engagement** | `people/*.md`, `topics/*.md`, `stories/*.md` | Continuous prose: clear biographical or topical writing that a non-genealogist can read. Lead with people, places, and story; explain context in plain language. |
-| **Working vault** | `research/`, `manual/`, `index.md`, `policies/`, `sources/*.md` cards, `sources/corpus/*` extracts | Operational detail is fine: tables, filing codes, wishlists, GEDCOM/file-level provenance, sync notes, “next steps.” |
+| **Working vault** | `research/`, `manual/`, `index.md`, `policies/`, `sources/*.md` cards, `sources/corpus/*` extracts | Operational detail is fine: tables, filing codes, wishlists, GEDCOM/file-level provenance, sync notes. Section headings **`research/`** and corpus **`reference.md`**: use **Open gaps**, **Search backlog**, **Acquisition paths**, or **Follow-on searches** — not **Recommended next steps** (reserved for chat closings; [agent-next-steps](policies/agent-next-steps.md)). |
 
 **Banned in reader-facing prose (`people/`, `topics/`, `stories/`):** corrective “It is **X**, not **Y**” / “This is **A**, not **B**” sentences (and close variants). State what the evidence shows; avoid preachy negation and AI-style contrast framing.
 
@@ -270,7 +287,7 @@ Tree person IDs (e.g. `GW1S-CGK`, Geni numeric IDs) are kept in the corpus `refe
 | **Open a page** | `browser-resize-d4c` → `browser-navigate-d4c` → `browser-snapshot-d4c` before click/type. |
 | **Click / type** | Use `ref` + `element` from the latest snapshot (`browser-click-d4c`, `browser-type-d4c`). |
 | **Gated hosts (Picofile)** | Snapshot may omit the link; `browser-evaluate-d4c` for `document.querySelectorAll('a')` or click **دریافت لینک دانلود**, then read `#downloadLinkInput` — curl the direct URL into `manual/`. |
-| **After download** | Move binaries from Chrome Downloads to `manual/`, then file into `media/` or `sources/corpus/` per [manual/README.md](manual/README.md). |
+| **After download** | Relocate binaries from Chrome Downloads via `manual/` into `media/` or `sources/corpus/` (read, cite, integrate—same as **Content types → `manual/`** above). |
 | **Discover tools** | `mcpbundles tools --as mcpbundles_prod --server browser` (slugs include hash suffix, e.g. `-d4c`). |
 
 Typical resize + navigate:
@@ -286,7 +303,7 @@ mcpbundles call browser-navigate-d4c --as mcpbundles_prod --server browser -- ur
 
 This is core agent guidance in `AGENTS.md`, not a policy file.
 
-Every AI reply in this repository ends with **Proposed next steps**: a short list of **agent** follow-on tasks the user can approve, skip, or redirect. Steps must be work the agent can do in-repo or via vault tooling—not physical visits, purchases, contacting third parties, or **delegated lookups** (“search Explore and paste the shelfmark”). Agents run catalog and web searches themselves and record outcomes in the vault; see **No user lookups** in [policies/agent-next-steps.md](policies/agent-next-steps.md). Human-only paths stay in wishlist playbooks and queue notes. If the current task is finished, say so and still name agent follow-ons. Do not use proposed next steps (or sign-offs) to ask to **push** or **deploy** unless the user brought up shipping; see [policies/incremental-local-commits.md](policies/incremental-local-commits.md).
+Every AI reply in this repository ends with **Proposed next steps**: a short list of **agent** follow-on tasks the user can approve, skip, or redirect. Steps must be work the agent can do in-repo or via vault tooling—not user errands (physical visits, purchases, file drops to **`manual/`** or **`media/`**, contacting third parties, or **delegated lookups**). Agents run catalog and web searches themselves and record outcomes in the vault; see [policies/agent-next-steps.md](policies/agent-next-steps.md). Human-only paths stay in wishlist playbooks and queue notes. If the current task is finished, say so and still name agent follow-ons. Do not use proposed next steps (or sign-offs) to ask to **push** or **deploy** unless the user brought up shipping; see [policies/incremental-local-commits.md](policies/incremental-local-commits.md).
 
 ## Conventions
 

@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Read-only report of gaps and errors across tree, people pages, corpus and source cards.
+
+    check_vault.py                 summary
+    check_vault.py --list CODE     every item for one check
+    check_vault.py --direct        only items touching direct ancestors (tree and page checks)
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+import yaml
+
+ROOTS = ("I7", "I6")
+LINK = re.compile(r"\]\(<?((?:[^()\s>]|\([^()\s]*\))+)>?(?:\s+\"[^\"]*\")?\)")
+
+CHECKS = {
+    # code: (level, description)
+    "tree-link": ("error", "Tree: person and union references disagree"),
+    "tree-date": ("error", "Tree: impossible ages or dates"),
+    "page-missing": ("gap", "Direct ancestor with no person page"),
+    "page-header": ("error", "Person page: header missing, unreadable or unknown tree ID"),
+    "page-unsourced": ("gap", "Direct ancestor page with no corpus, source or media link"),
+    "broken-link": ("error", "Markdown link to a file that does not exist"),
+    "lost-picture": ("gap", "Converted text links to a picture that was never saved"),
+    "file-missing": ("error", "source.yaml names a file that does not exist"),
+    "file-changed": ("error", "Original file no longer matches its recorded fingerprint"),
+    "pdf-not-kept": ("gap", "Source came from a PDF address but no PDF is held"),
+    "bundle-yaml": ("error", "Corpus folder: source.yaml missing or unreadable"),
+    "bundle-summary": ("gap", "Corpus folder with no reference.md"),
+    "no-text": ("gap", "Holds a PDF or image but no transcription or extracted text"),
+    "no-translation": ("gap", "Non-English transcription with no English translation"),
+    "no-person": ("gap", "Corpus folder that no person page links to"),
+    "one-way": ("gap", "reference.md names a person page that does not link back"),
+}
+
+
+def year(value) -> int | None:
+    m = re.search(r"\b(1\d{3}|20\d\d)\b", str(value or ""))
+    return int(m[1]) if m else None
+
+
+def direct_line(people, unions) -> set[str]:
+    seen, queue = set(), [r for r in ROOTS if r in people]
+    while queue:
+        pid = queue.pop()
+        if pid in seen:
+            continue
+        seen.add(pid)
+        union = unions.get(people[pid].get("birthUnionId") or "")
+        if union:
+            queue += [p for p in union["partnerIds"] if p in people]
+    return seen
+
+
+def load_yaml(path: Path):
+    try:
+        data = yaml.safe_load(path.read_text())
+    except (OSError, yaml.YAMLError):
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def local_links(path: Path):
+    text = re.sub(r"```.*?```", "", path.read_text(errors="replace"), flags=re.S)
+    for target in LINK.findall(text):
+        target = unquote(target.split("#")[0].split("?")[0])
+        if target and not re.match(r"[a-z]+:|/", target):
+            yield target, (path.parent / target).resolve()
+
+
+def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
+    """Return (issues, direct-ancestor page paths). Each issue is (code, subject, detail)."""
+    root = root.resolve()
+    issues: list[tuple[str, str, str]] = []
+    add = lambda code, subject, detail="": issues.append((code, subject, detail))
+    rel = lambda p: p.relative_to(root).as_posix() if p.is_relative_to(root) else str(p)
+
+    tree = json.loads((root / "family-tree.json").read_text())
+    people, unions = tree["people"], tree["unions"]
+    direct = direct_line(people, unions)
+    direct_pages = {people[i]["personPage"] for i in direct if people[i].get("personPage")}
+
+    for uid, union in unions.items():
+        for key, back in (("partnerIds", "spouseUnionIds"), ("childIds", "birthUnionId")):
+            for pid in union.get(key, []):
+                value = people.get(pid, {}).get(back)
+                if pid not in people or not (value == uid or isinstance(value, list) and uid in value):
+                    add("tree-link", pid, f"{uid}.{key} is not matched by {back}")
+
+    for pid, person in people.items():
+        subject = person.get("personPage") or pid
+        name = person.get("displayName", pid)
+        born, died = year(person.get("birthDate")), year(person.get("deathDate"))
+        if born and died and not 0 <= died - born <= 105:
+            add("tree-date", subject, f"{name}: lived {born}-{died}")
+        union = unions.get(person.get("birthUnionId") or "")
+        if person.get("birthUnionId") and (not union or pid not in union["childIds"]):
+            add("tree-link", pid, f"birthUnionId {person['birthUnionId']} does not list this child")
+        for parent_id in (union or {}).get("partnerIds", []):
+            parent = people.get(parent_id)
+            if not parent or not born:
+                continue
+            mother = parent.get("sex") == "F"
+            pborn, pdied = year(parent.get("birthDate")), year(parent.get("deathDate"))
+            if pborn and not 15 <= born - pborn <= (50 if mother else 75):
+                add("tree-date", subject, f"{name} (b. {born}): {parent['displayName']} was {born - pborn}")
+            if pdied and born > pdied + (0 if mother else 1):
+                add("tree-date", subject, f"{name} born {born}, after {parent['displayName']} died {pdied}")
+        if pid in direct and not (person.get("personPage") and (root / person["personPage"]).is_file()):
+            add("page-missing", pid, name)
+
+    cited: dict[str, set[str]] = collections.defaultdict(set)
+    for page in sorted((root / "people").glob("*.md")):
+        text = page.read_text(errors="replace")
+        name = rel(page)
+        for slug in re.findall(r"corpus/([^/)\s\]]+)", text):
+            cited[slug].add(name)
+        header = re.match(r"---\n(.*?)\n---\n", text, re.S)
+        if header:
+            try:
+                data = yaml.safe_load(header[1]) or {}
+            except yaml.YAMLError:
+                add("page-header", name, "header is not valid YAML")
+                data = {}
+            if data.get("treeId") and data["treeId"] not in people:
+                add("page-header", name, f"treeId {data['treeId']} is not in the tree")
+        elif name in direct_pages:
+            add("page-header", name, "no header")
+        if name in direct_pages and not re.search(r"\]\([^)]*(corpus/|sources/|media/)", text):
+            add("page-unsourced", name)
+
+    markdown = {p for d in ("people", "sources", "stories", "topics") for p in (root / d).rglob("*.md")}
+    for path in sorted(markdown):
+        copied = path.name.startswith(("extracted.", "transcription", "translation"))
+        for target, resolved in local_links(path):
+            if resolved.is_dir() or resolved.is_file() and resolved.stat().st_size:
+                continue
+            if re.search(r"(^|/)_page_\d+_\w+\.(jpe?g|png)$", target):
+                add("lost-picture", rel(path), target)
+            elif not copied:  # text copied from a source may contain its own links
+                add("broken-link", rel(path), target)
+
+    corpus = root / "sources" / "corpus"
+    for bundle in sorted(p for p in corpus.glob("*") if p.is_dir()):
+        name = rel(bundle)
+        files = [p for p in bundle.rglob("*") if p.is_file()]
+        meta = load_yaml(bundle / "source.yaml")
+        if meta is None:
+            add("bundle-yaml", name)
+            meta = {}
+        held: list[Path] = [p for p in files if p.suffix.lower() in {".pdf", ".jpg", ".jpeg", ".png"}]
+
+        listed = meta.get("files") if isinstance(meta.get("files"), dict) else {}
+        fetches = [f for f in meta.get("fetches") or [] if isinstance(f, dict)]
+        named = [v for v in listed.values() if isinstance(v, str)]
+        named += [f["media_reference"] for f in fetches if isinstance(f.get("media_reference"), str)]
+        for value in sorted(set(named)):
+            if not re.search(r"\.[A-Za-z0-9]{2,5}$", value):
+                continue
+            if "*" in value and any(bundle.glob(value)):
+                continue
+            found = next((p for p in (bundle / value, root / value) if p.is_file()), None)
+            if found:
+                if found.suffix.lower() in {".pdf", ".jpg", ".jpeg", ".png"}:
+                    held.append(found)
+            else:
+                add("file-missing", name, value)
+        for fetch in fetches:
+            ref, digest = fetch.get("media_reference"), fetch.get("sha256")
+            if ref and digest and (root / ref).is_file():
+                if hashlib.sha256((root / ref).read_bytes()).hexdigest() != digest:
+                    add("file-changed", name, ref)
+
+        remote = meta.get("remote") if isinstance(meta.get("remote"), dict) else {}
+        if remote.get("primary_pdf_url") and not any(p.suffix.lower() == ".pdf" for p in held):
+            add("pdf-not-kept", name, str(remote["primary_pdf_url"]))
+
+        names = [p.name for p in files]
+        transcripts = [p for p in files if p.name.startswith("transcription")]
+        translated = any(n.startswith("translation") or n.endswith(".en.md") for n in names)
+        if "reference.md" not in names:
+            add("bundle-summary", name)
+        if held and not transcripts and not any(n.startswith("extracted") for n in names):
+            add("no-text", name)
+        foreign = [p for p in transcripts if re.search(r"\.(fr|it|es|de|fa|ru|hy|ka|la|lv|et)\.md$", p.name)]
+        if foreign and not translated:
+            add("no-translation", name, foreign[0].name)
+        if not cited[bundle.name]:
+            add("no-person", name)
+        ref = bundle / "reference.md"
+        if ref.is_file():
+            for _, resolved in local_links(ref):
+                page = rel(resolved)
+                if page.startswith("people/") and resolved.is_file() and page not in cited[bundle.name]:
+                    add("one-way", name, page)
+
+    return issues, direct_pages
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    ap.add_argument("--list", choices=CHECKS, metavar="CODE")
+    ap.add_argument("--direct", action="store_true")
+    args = ap.parse_args()
+
+    issues, direct_pages = check(args.root)
+    if args.direct:
+        issues = [i for i in issues if i[1] in direct_pages or i[0] == "page-missing"]
+    if args.list:
+        for code, subject, detail in issues:
+            if code == args.list:
+                print(f"{subject}\t{detail}")
+        return 0
+
+    counts = collections.Counter(code for code, _, _ in issues)
+    for level in ("error", "gap"):
+        print(f"\n{level.upper()}S")
+        for code, (lvl, text) in CHECKS.items():
+            if lvl == level:
+                print(f"  {counts[code]:5}  {code:15} {text}")
+    return 1 if any(CHECKS[c][0] == "error" for c in counts) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

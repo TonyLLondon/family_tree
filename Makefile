@@ -6,7 +6,7 @@ WEB := web
 REPO := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 PYTHON := $(REPO).venv/bin/python
 
-.PHONY: help preflight preflight-full check-links check-copy check-tree build lint fs-check
+.PHONY: help preflight preflight-full check-links check-copy check-tree build lint fs-check bl-check irdc-check
 
 help:
 	@echo "Vercel build order (web/package.json):"
@@ -22,6 +22,8 @@ help:
 	@echo "  make check-tree      — validate_family_tree_json.py + validate_vault_identity.py"
 	@echo "  make lint            — eslint (web/)"
 	@echo "  make fs-check        — FamilySearch CLI session (fs_session_env.sh --check)"
+	@echo "  make bl-check        — BL catalogue CLI session (bl_session_env.sh --check)"
+	@echo "  make irdc-check      — IRDC login from .env + session check"
 
 # Matches Vercel through static copy; catches link + missing copy-source failures before push.
 preflight: check-links check-copy
@@ -55,3 +57,17 @@ lint:
 fs-check:
 	@test -x $(PYTHON) || { echo "fs-check: need $(PYTHON)"; exit 1; }
 	@eval "$$($(PYTHON) scripts/fs_session_env.py --quiet)" && $(PYTHON) scripts/fs_search.py check
+
+# Requires browser-fleet + profile `bl-catalogue` (policies/bl-catalogue-session-harvest.md).
+bl-check:
+	@test -x $(PYTHON) || { echo "bl-check: need $(PYTHON)"; exit 1; }
+	@eval "$$($(PYTHON) scripts/bl_session_env.py --quiet)" && $(PYTHON) scripts/bl_search.py check
+
+# Requires browser-fleet profile `family-tree` and IRDC_* in `.env`.
+irdc-check:
+	@test -x $(PYTHON) || { echo "irdc-check: need $(PYTHON)"; exit 1; }
+	$(PYTHON) scripts/irdc_search.py login --check
+# Report gaps and errors across tree, people pages, corpus and source cards.
+check-vault:
+	.venv/bin/python -m unittest scripts/test_check_vault.py
+	.venv/bin/python scripts/check_vault.py

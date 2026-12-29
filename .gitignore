@@ -1,3 +1,6 @@
+# Originals stay on this machine (policies/originals-retention.md).
+*.pdf
+
 .venv/
 __pycache__/
 *.pyc
@@ -58,3 +61,7 @@ research/tehran-gazette-p025-ocr-bench/
 
 .DS_Store
 **/.DS_Store
+
+# Library lending (DRM) files stay local.
+*.lcpdf
+*.lcpl

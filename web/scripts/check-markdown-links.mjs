@@ -179,6 +179,8 @@ function filesUrlPathExists(urlPath) {
     .map((seg) => decodeURIComponent(seg))
     .join("/");
   if (rel.includes("..")) return false;
+  // Original PDFs stay on the research machine (policies/originals-retention.md).
+  if (/\.(pdf|lcpdf)$/i.test(rel)) return true;
   return fs.existsSync(path.join(repoRoot, ...rel.split("/")));
 }
 
