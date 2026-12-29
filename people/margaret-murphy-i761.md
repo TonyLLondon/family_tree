@@ -10,12 +10,12 @@ children:
 
 # Margaret Murphy
 
-**Margaret Murphy** is held, unconfirmed, to be the mother of [Norry Buckley](norry-buckley-i575.md). A baptism at **Iveleary (Inchigeelagh)**, County Cork, on **9 April 1819** names a child Norry, daughter of Margt Murphy and Jas Buckly.
+**Margaret Murphy** is accepted as the mother of [Norry Buckley](norry-buckley-i575.md). A baptism at **Iveleary (Inchigeelagh)**, County Cork, on **9 April 1819** names a child Norry, daughter of Margt Murphy and Jas Buckly.
 
 ## Family
 
 - Husband: [James Buckley](james-buckley-i760.md).
-- Daughter (unconfirmed): [Norry Buckley](norry-buckley-i575.md).
+- Daughter: [Norry Buckley](norry-buckley-i575.md).
 
 ## Evidence
 

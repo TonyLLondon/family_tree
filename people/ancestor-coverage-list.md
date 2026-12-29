@@ -76,7 +76,7 @@
 | `I106` | Alma NEWCOMB | `people/alma-newcomb-i106.md` | yes |
 | `I26` | Anna HERENDA | `people/anna-herenda.md` | yes |
 | `I25` | Antonio ZERAUSCHEK | `people/antonio-zerauschek-senior.md` | yes |
-| `I119` | Catherine ENRIGHT | `people/catherine-enright.md` | yes |
+| `I119` | Catherine ENRIGHT 🔗⚠ | `people/catherine-enright.md` | yes |
 | `I174` | Catherine GRIFFITHS | `people/catherine-griffiths.md` | yes |
 | `I597` | Clara WEBB | `people/clara-webb-i597.md` | yes |
 | `I118` | Cornelius O'SHEA | `people/cornelius-oshea.md` | yes |
@@ -86,7 +86,7 @@
 | `I578` | Dorothea KNECHT | `people/dorothea-knecht.md` | yes |
 | `I78` | Fanny BURGESS | `people/fanny-burgess.md` | yes |
 | `I105` | George COOLBEAR | `people/george-gridley-coolbear-i105.md` | yes |
-| `I693` | Juan González Cardenas | `people/juan-gonzalez-cardenas-1838.md` | yes |
+| `I693` | Juan González Cardenas 🔗⚠ | `people/juan-gonzalez-cardenas-1838.md` | yes |
 | `I736` | Juan de Dios CERPA | `people/juan-de-dios-cerpa-chanco.md` | yes |
 | `I77` | Julien BOTTIN | `people/julien-bottin.md` | yes |
 | `I136` | Katie ROCHE | `people/catherine-mary-roche.md` | yes |
@@ -148,7 +148,7 @@
 | `I651` | Marianne MARTIN | `people/marianne-martin-i651.md` | yes |
 | `I327` | Matthew WHITE | `people/matthew-esmond-white.md` | yes |
 | `I574` | Michael SHEA | `people/michael-shea-i574.md` | yes |
-| `I575` | Norry BUCKLEY 🔗⚠ | `people/norry-buckley-i575.md` | yes |
+| `I575` | Norry BUCKLEY | `people/norry-buckley-i575.md` | yes |
 | `I694` | Pabla Cardenas | `people/pabla-cardenas.md` | yes |
 | `I695` | Pablo González | `people/pablo-gonzalez-1798.md` | yes |
 | `I23` | Pietro ADDOBBATI | `people/pietro-paolo-addobbati.md` | yes |
@@ -196,7 +196,7 @@
 | `I760` | James BUCKLEY | `people/james-buckley-i760.md` | yes |
 | `I109` | James COOLBEAR | `people/james-coolbear-i109.md` | yes |
 | `I598` | James GLASSCOCK | `people/james-glasscock-i598.md` | yes |
-| `I740` | Jean-Baptiste BOTTIN | `people/jean-baptiste-bottin-nice.md` | yes |
+| `I740` | Jean-Baptiste BOTTIN 🔗⚠ | `people/jean-baptiste-bottin-nice.md` | yes |
 | `I623` | Jeanne Françoise DUMARTHERAY | `people/jeanne-francoise-dumartheray.md` | yes |
 | `I302` | Johan EYLANDT | `people/johan-jacob-eylandt.md` | yes |
 | `I300` | Johann ERBE | `people/johann-georg-sigismund-erbe.md` | yes |

@@ -10,12 +10,12 @@ children:
 
 # James Buckley
 
-**James Buckley** is held, unconfirmed, to be the father of [Norry Buckley](norry-buckley-i575.md). A baptism at **Iveleary (Inchigeelagh)**, County Cork, on **9 April 1819** names a child Norry, daughter of Jas Buckly and Margt Murphy.
+**James Buckley** is accepted as the father of [Norry Buckley](norry-buckley-i575.md). A baptism at **Iveleary (Inchigeelagh)**, County Cork, on **9 April 1819** names a child Norry, daughter of Jas Buckly and Margt Murphy.
 
 ## Family
 
 - Wife: [Margaret Murphy](margaret-murphy-i761.md).
-- Daughter (unconfirmed): [Norry Buckley](norry-buckley-i575.md).
+- Daughter: [Norry Buckley](norry-buckley-i575.md).
 
 ## Evidence
 

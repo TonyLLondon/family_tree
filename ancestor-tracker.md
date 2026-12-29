@@ -170,7 +170,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 90 | William | **ROCHE** | ~1806–1894 | Limerick, Ireland | — | I137 | [page](people/william-roche.md) |
 | 91 | Eliza | **KNIGHT** | ?–? | Brickfield, Limerick, Ireland | — | I360 | [page](people/eliza-knight.md) |
 | 92 | Michael | **SHEA** | 1811–1881 | County Cork, Ireland | — | I574 | [page](people/michael-shea-i574.md) |
-| 93 | Norry 🔗⚠ | **BUCKLEY** | 1821–1893 | County Cork, Ireland | — | I575 | [page](people/norry-buckley-i575.md) |
+| 93 | Norry | **BUCKLEY** | 1821–1893 | County Cork, Ireland | — | I575 | [page](people/norry-buckley-i575.md) |
 | 94 | ENRIGHT | **ENRIGHT** | ?–? | Ireland | — | I120 | [page](people/enright.md) |
 | 95 | Catherine | **—** | ~1832– | Ireland | — | I121 | [page](people/catherine.md) |
 | 96 | Alfred | **EVANS** | ~1821– | Shoreditch, London, England | — | I434 | [page](people/alfred-evans-i434.md) |
