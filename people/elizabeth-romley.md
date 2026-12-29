@@ -20,6 +20,7 @@ Elizabeth Romley was the wife of [Edward Ridsdale](edward-ridsdale.md) and mothe
 
 ## Evidence
 
+- [Marriage register, 28 July 1772](../sources/corpus/1772-marriage-ridsdale-romley-whitgift/reference.md): of the parish where the marriage took place; signs her name.
 - **Tree id:** **I288** — union **F135**.
 ## Open questions
 

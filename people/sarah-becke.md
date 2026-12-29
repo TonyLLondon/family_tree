@@ -26,4 +26,4 @@ children:
 
 ## Open questions
 
-- **Becke** parentage if a parental union appears elsewhere in the full tree pull.
+- **Parents** — a [Kendal christening of 1679](../sources/corpus/1679-baptism-sarah-becke-kendal/reference.md) names a Sarah, daughter of Edward Becke; not accepted as hers.

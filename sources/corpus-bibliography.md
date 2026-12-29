@@ -386,6 +386,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1667-baptism-francois-montagnon](corpus/1667-baptism-francois-montagnon/) — `1667-baptism-francois-montagnon`
 - [Quaker Birth Register: Brathwaite children (Edward, Agnes, Dorothy), Swarthmoor, 1667–1671](corpus/1667-quaker-births-brathwaite-children-swarthmoor/) — `1667-quaker-births-brathwaite-children-swarthmoor`
 - [1670-baptism-elisabet-montagnon](corpus/1670-baptism-elisabet-montagnon/) — `1670-baptism-elisabet-montagnon`
+- [Baptism index: Sarah Becke, Kendal, 31 August 1679](corpus/1679-baptism-sarah-becke-kendal/) — `1679-baptism-sarah-becke-kendal`
 - [Quaker Burial Register: George Brathwaite (1681), Edward (1684), William (1689), and Benson burials, Swarthmoor](corpus/1681-quaker-burials-brathwaite-swarthmoor/) — `1681-quaker-burials-brathwaite-swarthmoor`
 - [Family register — Antoine Chenevard × Françoise Mestral, 4 March 1688, Céligny](corpus/1688-family-register-chenevard-mestral-celigny/) — `1688-family-register-chenevard-mestral-celigny`
 - [Quaker Burial Register: Agnes Brathwaite (wife of George), Swarthmoor, 1694](corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/) — `1694-quaker-burial-agnes-brathwaite-swarthmoor`
@@ -409,6 +410,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1765-marriage-haag-freyenmuth](corpus/1765-marriage-haag-freyenmuth/) — `1765-marriage-haag-freyenmuth`
 - [Gimel marriage register: Dumartheray × Borel, 4 August 1767](corpus/1767-family-register-dumartheray-borel/) — `1767-family-register-dumartheray-borel`
 - [1772-burial-jean-michel-montagnon](corpus/1772-burial-jean-michel-montagnon/) — `1772-burial-jean-michel-montagnon`
+- [Marriage register: Edward Ridsdale and Elizabeth Romley, 28 July 1772](corpus/1772-marriage-ridsdale-romley-whitgift/) — `1772-marriage-ridsdale-romley-whitgift`
 - [Gimel death register: Jaques Dumartheray, 6 May 1773](corpus/1773-death-jaques-dumartheray/) — `1773-death-jaques-dumartheray`
 - [Marriage licence bond index: Mathew White and Mary Esmond, 1773](corpus/1773-licence-bond-white-esmond/) — `1773-licence-bond-white-esmond`
 - [Gimel baptism register: Jeanne Françoise Dumartheray, born 3 March 1775](corpus/1775-baptism-jeanne-francoise-dumartheray/) — `1775-baptism-jeanne-francoise-dumartheray`

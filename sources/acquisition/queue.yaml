@@ -784,3 +784,13 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: Record X3MX-C1Z4, image 3:1:3Q9M-CSR6-9HYD-T; FamilySearch Centre or affiliate library only
+
+  - id: ridsdale-romley-allegation-1772-fsc
+    title: Ridsdale × Romley — marriage allegation image, Yorkshire, 1772 (may state ages)
+    status: open
+    priority: P2
+    corpus_slug: 1772-marriage-ridsdale-romley-whitgift
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Record C28R-6L6Z, image 3:1:3QSQ-G9F6-HR7Z; FamilySearch Centre or affiliate library only
