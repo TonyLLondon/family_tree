@@ -590,6 +590,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [ana-maria-gonzalez-death-1888](corpus/ana-maria-gonzalez-death-1888/) — `ana-maria-gonzalez-death-1888`
 - [anna-margaretha-jung-baptism-1731](corpus/anna-margaretha-jung-baptism-1731/) — `anna-margaretha-jung-baptism-1731`
 - [antoine-chenevard-burial-1733](corpus/antoine-chenevard-burial-1733/) — `antoine-chenevard-burial-1733`
+- [Sarah Atkinson, Mary Aikenhead: her life, her work, and her friends (1879)](corpus/atkinson-mary-aikenhead-1879/) — `atkinson-mary-aikenhead-1879`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`
 - [Somers Town neighbourhood planning meeting minutes — Helia Evans (Ossulston TRA), 5 Mar 2012](corpus/camdencen-somerstown-neighbourhood-planning-2012-03-05/) — `camdencen-somerstown-neighbourhood-planning-2012-03-05`
@@ -611,6 +612,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili) excerpt](corpus/dumin-1998-georgian-princes-saginov/) — `dumin-1998-georgian-princes-saginov`
 - [early-montagnon-montard-lineage-1550s-1630s](corpus/early-montagnon-montard-lineage-1550s-1630s/) — `early-montagnon-montard-lineage-1550s-1630s`
 - [Abolhassan Ebtehaj — Khaterat ( خاطرات ابوالحسن ابتهاج )](corpus/ebtehaj-khatirat-abolhassan/) — `ebtehaj-khatirat-abolhassan`
+- [Carl Engel, Descriptive Catalogue of the Musical Instruments in the South Kensington Museum (1874)](corpus/engel-south-kensington-musical-instruments-1874/) — `engel-south-kensington-musical-instruments-1874`
 - [تحلیل گفتمانی اصلاحات امیرکبیر در متون منتخب روزنامه وقایع اتفاقیه](corpus/ensani-2014-discourse-amir-kabir-vaqaye/) — `ensani-2014-discourse-amir-kabir-vaqaye`
 - [Nómina de Exonerados Políticos — Montos Pagados Julio 2010](corpus/exonerados-politicos-transparencia-2010/) — `exonerados-politicos-transparencia-2010`
 - [fa-wikipedia-vaqaye-ettefaqiye](corpus/fa-wikipedia-vaqaye-ettefaqiye/) — `fa-wikipedia-vaqaye-ettefaqiye`

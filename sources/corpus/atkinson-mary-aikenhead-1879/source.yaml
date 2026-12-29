@@ -1,0 +1,14 @@
+id: atkinson-mary-aikenhead-1879
+title: "Sarah Atkinson, Mary Aikenhead: her life, her work, and her friends (1879)"
+via: Internet Archive item maryaikenheadher00atki; PDF downloaded 29 December 2026
+remote:
+  webpage_url: https://archive.org/details/maryaikenheadher00atki
+fetches:
+- kind: pdf
+  at: '2026-12-29'
+  sha256: 3696206804438cccd5d84c79fa4c2126d7f434d90f5e6d5e83662e7c4417469a
+  bytes: 30782561
+  media_reference: media/publications/originals/atkinson-mary-aikenhead-1879.pdf
+files:
+  reference: reference.md
+  media_reference: media/publications/originals/atkinson-mary-aikenhead-1879.pdf

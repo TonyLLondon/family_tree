@@ -1,5 +1,5 @@
 ---
-name: Thomas Lysagt Burke
+name: Thomas Lysaght
 treeId: I378
 gedcom: "@I378@"
 sex: male
@@ -9,18 +9,25 @@ children:
   - anastasia-lysagt-burke
 ---
 
-# Thomas Lysagt Burke
+# Thomas Lysaght
 
-Thomas Lysagt Burke was the husband of [Burke](burke.md) and father of [Anastasia Lysagt Burke](anastasia-lysagt-burke.md). The working tree carries no birth or death events for him.
+Thomas is the father of [Anastasia Lysagt Burke](anastasia-lysagt-burke.md) in the tree, and the husband of [Burke](burke.md). No birth or death date for him has been found. The printed source for his daughter calls him **Thomas Lysaght, esq.**, and does not use the surname "Burke" for him.
+
+## What the sources say
+
+- Burke's *Commoners*, vol. 1 (1836), p. 669, entry VI, describes Anastasia as the "elder daughter and co-heir of Thomas Lysaght, esq." Her sister Catherine was the wife of Mr. Apjohn. This is the only printed source found that names him. It gives no forename beyond Thomas, no residence, no date and no wife ([Burke bundle](../sources/corpus/burke-commoners-vol1-1836-roche-of-limerick/reference.md)).
+- The Registry of Deeds index lists a Nicholas Lysaught of Brickfield, Co. Limerick, in 1727. Nothing links him to Thomas ([deeds index bundle](../sources/corpus/deeds-index-name-sets-limerick-gubbins-lysaught/reference.md)).
 
 ## Family
 
-- Wife: [Burke](burke.md).
-- Children include [Anastasia Lysagt Burke](anastasia-lysagt-burke.md).
+- Wife: [Burke](burke.md) (forename and family not found).
+- Child: [Anastasia Lysagt Burke](anastasia-lysagt-burke.md).
 
 ## Evidence
 
 - **Tree id:** **I378** — union **F178**.
+
 ## Open questions
 
-- **Lysaght / Burke** compound — whether **Thomas** is **Lysaght** patriline with **Burke** alliance by marriage.
+- Thomas Lysaght's forename, dates and residence. No primary record has been found.
+- Whether Thomas Lysaght of Limerick is related to Nicholas Lysaught of Brickfield.

@@ -3910,7 +3910,8 @@
         "F175"
       ],
       "personPage": "people/christian-macmahon.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I374": {
       "id": "I374",
@@ -3955,7 +3956,7 @@
     },
     "I378": {
       "id": "I378",
-      "displayName": "Thomas BURKE",
+      "displayName": "Thomas LYSAGHT",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F178"

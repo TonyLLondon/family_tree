@@ -1,0 +1,14 @@
+id: burke-commoners-vol1-1836-roche-of-limerick
+title: "Burke, A Genealogical and Heraldic History of the Commoners of Great Britain and Ireland, vol. 1 (1836): Roche of Limerick"
+via: Internet Archive item heraldichistory01burk (digitised 2013); PDF downloaded 29 December 2026
+remote:
+  webpage_url: https://archive.org/details/heraldichistory01burk
+fetches:
+- kind: pdf
+  at: '2026-12-29'
+  sha256: 25e1acf2cbbde36a5cf1452a9e47e33ffebd2e2602ad4a2d487372df14b0fb78
+  bytes: 93076050
+  media_reference: media/publications/originals/burke-commoners-vol1-1836.pdf
+files:
+  reference: reference.md
+  media_reference: media/publications/originals/burke-commoners-vol1-1836.pdf

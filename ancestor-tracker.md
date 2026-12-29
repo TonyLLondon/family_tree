@@ -426,10 +426,10 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
 | 2880 | Robert | **ROCHE** | ~1631–~1690 | Castletown-Roche, County Cork, Ireland | I369 | [page](people/robert-roche.md) |
 | 2881 | Juliana | **O'MOORE** | ~1636–~1689 | Ballina, County Kildare, Ireland | I370 | [page](people/juliana-omoore.md) |
-| 2882 | Thomas | **BURKE** | ?–? | ? | I378 | [page](people/thomas-lysagt-burke.md) |
+| 2882 | Thomas | **LYSAGHT** | ?–? | ? | I378 | [page](people/thomas-lysagt-burke.md) |
 | 2883 | BURKE | **BURKE** | ?–? | ? | I377 | [page](people/burke.md) |
 | 2884 | James | **STACKPOLE** | 1622– | ? | I372 | [page](people/james-stackpole.md) |
-| 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
+| 2885 | Christian 🔗⚠ | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
 ### Generation 12 (14 of 4096 known)
@@ -520,7 +520,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BRUEWSCHWYLER** | Gen 13 | 1 | 10241 |
 | **BUCKLEY** | Gen 7 | 2 | 93 |
 | **BURGESS** | Gen 9 | 5 | 43 |
-| **BURKE** | Gen 11 | 3 | 1441 |
+| **BURKE** | Gen 11 | 2 | 1441 |
 | **BURTON** | Gen 6 | 1 | 97 |
 | **BUSCH** | Gen 9 | 1 | 665 |
 | **BUSSE** | Gen 10 | 4 | 167 |
@@ -582,6 +582,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **LANFRANCHI** | Gen 9 | 1 | 609 |
 | **LEE** | Gen 8 | 1 | 353 |
 | **LEWIS** | Gen 8 | 9 | 1 |
+| **LYSAGHT** | Gen 11 | 1 | 2882 |
 | **MACKERETH** | Gen 14 | 3 | 5529 |
 | **MACKRETH** | Gen 12 | 1 | 5525 |
 | **MACMAHON** | Gen 12 | 2 | 2885 |

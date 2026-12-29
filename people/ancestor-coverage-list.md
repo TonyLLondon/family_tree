@@ -376,7 +376,7 @@
 | `I377` | BURKE | `people/burke.md` | yes |
 | `I154` | Barbara RUTERSHAUER | `people/barbara-rutershauer.md` | yes |
 | `I644` | Bernard CHENEVARD | `people/bernard-chenevard.md` | yes |
-| `I373` | Christian MACMAHON | `people/christian-macmahon.md` | yes |
+| `I373` | Christian MACMAHON 🔗⚠ | `people/christian-macmahon.md` | yes |
 | `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
 | `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
 | `I617` | George BRATHWAITE | `people/george-brathwaite.md` | yes |
@@ -389,8 +389,8 @@
 | `I767` | Philip GLASCOCK | `people/philip-glascock-i767.md` | yes |
 | `I192` | Richard AYRAY | `people/richard-ayray.md` | yes |
 | `I369` | Robert ROCHE | `people/robert-roche.md` | yes |
-| `I378` | Thomas BURKE | `people/thomas-lysagt-burke.md` | yes |
-| `I92` | Thomas GRAVE | `people/thomas-grave.md` | yes |
+| `I92` | Thomas GRAVE 🔗⚠ | `people/thomas-grave.md` | yes |
+| `I378` | Thomas LYSAGHT | `people/thomas-lysagt-burke.md` | yes |
 | `I322` | Vater ERBE | `people/vater-erbe.md` | yes |
 
 ## Generation 12

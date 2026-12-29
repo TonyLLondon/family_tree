@@ -1,0 +1,14 @@
+id: engel-south-kensington-musical-instruments-1874
+title: "Carl Engel, Descriptive Catalogue of the Musical Instruments in the South Kensington Museum (1874)"
+via: Internet Archive item descriptivecatal1874sout; PDF downloaded 29 December 2026
+remote:
+  webpage_url: https://archive.org/details/descriptivecatal1874sout
+fetches:
+- kind: pdf
+  at: '2026-12-29'
+  sha256: 8e664a917b9e50499971ec4833bc7e754663ba0d2e2448a641fc9691dd8019a6
+  bytes: 25220042
+  media_reference: media/publications/originals/engel-descriptive-catalogue-musical-instruments-1874.pdf
+files:
+  reference: reference.md
+  media_reference: media/publications/originals/engel-descriptive-catalogue-musical-instruments-1874.pdf
