@@ -28,10 +28,10 @@ Contributors to the online tree may attach **source citations** (links to images
 
 Repo-relative links to person notes that reference these Family Tree IDs (often alongside primary or printed evidence):
 
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../../people/vincenzo-giovanni-domenico-valentino-addobbati.md)
-- [D. Joannes Aloysious Addobbati](../../people/d-joannes-aloysious-addobbati.md)
-- [D. Joanes Baptista Addobbati](../../people/d-joanes-baptista-addobbati.md)
-- [D. Jacobus Addobbati](../../people/d-jacobus-addobbati.md)
-- [D. Ioanes Addobbati](../../people/d-ioanes-addobbati.md)
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md)
-- [D. Daniel Addobbati](../../people/d-daniel-addobbati.md)
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md)
+- [D. Joannes Aloysious Addobbati](../../../people/d-joannes-aloysious-addobbati.md)
+- [D. Joanes Baptista Addobbati](../../../people/d-joanes-baptista-addobbati.md)
+- [D. Jacobus Addobbati](../../../people/d-jacobus-addobbati.md)
+- [D. Ioanes Addobbati](../../../people/d-ioanes-addobbati.md)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md)
+- [D. Daniel Addobbati](../../../people/d-daniel-addobbati.md)

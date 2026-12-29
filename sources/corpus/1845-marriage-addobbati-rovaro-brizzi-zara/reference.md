@@ -35,13 +35,13 @@ Marriage in the **Collegiate Parish Church of S. Simeone (Sv. Šime)**, Zara, on
 
 ## People
 
-- [Pietro Paolo Addobbati](../../people/pietro-paolo-addobbati.md) — groom (b. 27 Apr 1815, d. 29 Dec 1888)
-- [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) — bride (b. 12 Jul 1825, d. 10 Mar 1908)
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom’s father (deceased)
-- [(Domenica) Vincenza Coltelli](../../people/domenica-vincenza-coltelli.md) — groom’s mother
-- [Giuseppe Rovaro Brizzi](../../people/giuseppe-rovaro-brizzi.md) — bride’s father
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — bride’s mother
+- [Pietro Paolo Addobbati](../../../people/pietro-paolo-addobbati.md) — groom (b. 27 Apr 1815, d. 29 Dec 1888)
+- [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) — bride (b. 12 Jul 1825, d. 10 Mar 1908)
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom’s father (deceased)
+- [(Domenica) Vincenza Coltelli](../../../people/domenica-vincenza-coltelli.md) — groom’s mother
+- [Giuseppe Rovaro Brizzi](../../../people/giuseppe-rovaro-brizzi.md) — bride’s father
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — bride’s mother
 
 ## Genealogical position
 
-This union — Pietro Paolo and Geralda — produces [Pietro Pio Addobbati](../../people/pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](../../people/simeone-gilberto-addobbati.md). Slot **76 × 77** on the Lewis ahnentafel.
+This union — Pietro Paolo and Geralda — produces [Pietro Pio Addobbati](../../../people/pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](../../../people/simeone-gilberto-addobbati.md). Slot **76 × 77** on the Lewis ahnentafel.

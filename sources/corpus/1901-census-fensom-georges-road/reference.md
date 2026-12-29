@@ -5,11 +5,11 @@
 ## People
 
 - David William Fensom (I292) — head
-- [Minnie Flora Pope](../people/annie-fensom-i291.md) (I293) — wife, née Pope (birthplace: Kent)
+- [Minnie Flora Pope](../../../people/annie-fensom-i291.md) (I293) — wife, née Pope (birthplace: Kent)
 - David Fensom Jr (I581) — son, 14
 - Minnie Fensom Jr (I582) — daughter, 12
 - Fred Fensom (I583) — son, 10
-- [Annie Fensom](../people/annie-fensom-i291.md) (I291) — daughter, 8
+- [Annie Fensom](../../../people/annie-fensom-i291.md) (I291) — daughter, 8
 - Gertie Fensom — daughter, 6
 - William Fensom — son, 3
 - Gwynne Fensom — daughter, 1
@@ -17,4 +17,4 @@
 ## Source
 
 - [transcription](transcription.md)
-- [Census image](../media/docs/1901-census-fenson-household-georges-road-islington-rg13-173.jpg)
+- [Census image](../../../media/docs/1901-census-fenson-household-georges-road-islington-rg13-173.jpg)

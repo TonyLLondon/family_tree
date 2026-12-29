@@ -19,5 +19,6 @@ mother: henriette-bottin
 
 ## Evidence
 
-- [Stump Family Tree chart (PDF)](../sources/stump-family-tree-chart.md).
+- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
+- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier titled for Jean ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
 - **Tree id:** **I396**. Child of **F6**.

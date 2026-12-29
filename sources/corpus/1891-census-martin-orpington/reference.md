@@ -6,7 +6,7 @@
 
 - RG 12/634, page 61, schedule 171
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg)
+- [Census image](../../../media/docs/1891-census-martin-household-orpington-rg12-634.jpg)
 
 ## People
 

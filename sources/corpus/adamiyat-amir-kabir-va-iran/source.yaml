@@ -6,7 +6,6 @@ processing_note: Image scan ~796 pp; Picofile download 2026-10-08.
 files:
   media_reference: media/docs/persia-press-farsi/adamiyat-amir-kabir-va-iran.pdf
   pdf_markdown: extracted.pdf.md
-  reference: reference.md
 fetches:
 - kind: pdf
   at: '2026-10-08T18:34:12Z'

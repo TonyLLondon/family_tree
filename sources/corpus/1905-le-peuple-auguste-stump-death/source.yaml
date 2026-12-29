@@ -1,0 +1,15 @@
+id: 1905-le-peuple-auguste-stump-death
+title: "Le Peuple, 28 October 1905 — death of Auguste Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 316856
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 1821f665232c3b0501e7c5d81f177fa990e9308295b65104840850a7269302e3
+  bytes: 4080384
+  media_reference: media/docs/yverdon/le-peuple-1905-10-28-p3.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/le-peuple-1905-10-28-p3.jpg

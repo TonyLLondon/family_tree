@@ -18,6 +18,6 @@
 **FMP transcript:** [R_870887198](https://www.findmypast.co.uk/transcript?id=R_870887198)
 
 **Linked people:**
-- [Peter Martin](../../people/peter-martin-i596.md) (I596) — the baptised child
-- [Samuel Martin](../../people/samuel-martin-i650.md) (I650) — father
-- [Marianne Martin](../../people/marianne-martin-i651.md) (I651) — mother
+- [Peter Martin](../../../people/peter-martin-i596.md) (I596) — the baptised child
+- [Samuel Martin](../../../people/samuel-martin-i650.md) (I650) — father
+- [Marianne Martin](../../../people/marianne-martin-i651.md) (I651) — mother

@@ -1,9 +1,16 @@
-record_ark: "6NQ2-2PNZ"
-record_url: "https://www.familysearch.org/ark:/61903/1:1:6NQ2-2PNZ"
-collection_id: "4138674"
-collection_title: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-image_ark: "3:1:3Q9M-CS1X-PSMS-F"
-image_status: restricted_to_familysearch_centers
-event_type: burial
-event_date: "1742-07-11"
-person_name: "Jeane Marechal Montagnon"
+id: 1742-burial-jeane-marechal-montagnon-aubonne
+title: "Aubonne burial register: Jeane Marechal, 11 July 1742"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-8
+  archive_ref: ACV Eb 8/8, p. 57
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: c44b5e7f9fb58b7cfacae693eaeb1e460afe8d59a2ac35ac4c3d03a9badd56ab
+  bytes: 831809
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p057-burials-1742.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p057-burials-1742.jpg

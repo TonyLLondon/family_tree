@@ -17,7 +17,7 @@ Wife of [Arthur Roger Stump](arthur-roger-stump.md). Lydia died during the Russi
 
 ## Life
 
-- **Born 6 July 1873** in Tallinn ([EBC 2005](../sources/estonian-biographical-center-stump-report-2005.md)).
+- **Born 6 July 1873** in Tallinn ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)).
 - **Married** Arthur Roger Stump in **Moscow** (date unknown; noted in the 1902–1926 Tallinn Dome register of parishioners).
 - **Died 11 March 1920** in **Grebblo**, Novgorod province, Russia.
 - Obituary published in *Revaler Bote* no. 89-1920. She was mourned by **her siblings** — not by her husband, which is unusual and may indicate Arthur was unreachable at the time (the family was scattered across former Russian Empire territories during the post-1917 upheaval).
@@ -29,7 +29,7 @@ Wife of [Arthur Roger Stump](arthur-roger-stump.md). Lydia died during the Russi
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/estonian-biographical-center-stump-report-2005.md) — birth, death, obituary reference.
+- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — birth, death, obituary reference.
 - *Revaler Bote* no. 89-1920 — obituary (not yet sourced).
 - **treeId** **I561**, family **F206**— same as YAML / family-tree.json
 ## Open questions

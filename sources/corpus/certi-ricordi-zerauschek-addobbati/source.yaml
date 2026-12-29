@@ -19,7 +19,8 @@ description: >
   "Meglio essere il primo al proprio paese... che il secondo a Roma!"
 
 format: physical scrapbook (scanned page images)
-pages: 166
+pages:
+  total: 166
   main: 130 (Nonna000.jpg – Nonna128.jpg)
   supplement: 36 (FLSupplMA-001.jpg – FLSupplMA-036.jpg)
 

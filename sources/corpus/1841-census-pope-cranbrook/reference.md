@@ -6,7 +6,7 @@ Three generations of the Pope family at Cranbrook, Kent. **William Pope** (~40, 
 
 - HO 107/472, page 15
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1841-census-pope-household-cranbrook-ho107-472.jpg)
+- [Census image](../../../media/docs/1841-census-pope-household-cranbrook-ho107-472.jpg)
 
 ## People
 

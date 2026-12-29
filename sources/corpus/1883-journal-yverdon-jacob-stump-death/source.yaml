@@ -1,0 +1,15 @@
+id: 1883-journal-yverdon-jacob-stump-death
+title: "Journal d'Yverdon, February 1883 — death of Jean Jacob Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 321268
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: d275c5b7819eaa8bc122bc75e07ed861f72ee9e382345d889c886a2168af00f6
+  bytes: 3987747
+  media_reference: media/docs/yverdon/journal-yverdon-1883-02-07-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1883-02-07-p2.jpg

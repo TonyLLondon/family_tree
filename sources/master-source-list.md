@@ -1,6 +1,6 @@
 # Master source list (inventory)
 
-One map of **where evidence lives** in this vault. **Structured acquisition queue:** [acquisition/queue.yaml](acquisition/queue.yaml). Per-topic playbooks: [wishlist/](wishlist/).
+One map of **where evidence lives** in this vault. **Outstanding work:** [acquisition/index.md](acquisition/index.md) → [acquisition/queue.yaml](acquisition/queue.yaml). Per-topic playbooks: [wishlist/](wishlist/).
 
 ## Ingested corpus
 
@@ -19,6 +19,10 @@ Thin topical cards in **`sources/*.md`** (work- or site-oriented filenames). Lin
 - [lessona-i-babi-1881.md](lessona-i-babi-1881.md) — Daud kan in Tabriz, 1862.
 - [tsertsvadze-baratashvili-saginashvili.md](tsertsvadze-baratashvili-saginashvili.md) — aznauri Saginashvili house; parentage still open.
 - [saginian-register-web-captures.md](saginian-register-web-captures.md) — remaining collaborative pages from the 26 December 2026 register close-out.
+
+## Vaud parish and civil registers
+
+Single-entry bundles named `<year>-<event>-<person>` under `sources/corpus/`, taken from the Archives cantonales vaudoises through DAVEL (`scripts/davel.py`). Each holds the entry image, French transcription and English translation; full page scans are in [media/docs/vaud-parish/](../media/docs/vaud-parish/).
 
 ## Manual / working extracts
 

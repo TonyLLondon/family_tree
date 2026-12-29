@@ -43,18 +43,18 @@ Vault **tree IDs** and vitals are from project person pages; “coverage” desc
 
 Repo-relative links to person files that descend from this Addobbati line and may draw on Meazza’s research (alongside primary and print sources):
 
-- [D. Ioanes Addobbati](../../people/d-ioanes-addobbati.md)
-- [D. Daniel Addobbati](../../people/d-daniel-addobbati.md)
-- [D. Jacobus Addobbati](../../people/d-jacobus-addobbati.md)
-- [D. Joanes Baptista Addobbati](../../people/d-joanes-baptista-addobbati.md)
-- [D. Joannes Aloysious Addobbati](../../people/d-joannes-aloysious-addobbati.md)
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md)
-- [Luigi Anzolo Alloisio Addobbati](../../people/luigi-anzolo-alloisio-addobbati.md)
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../../people/vincenzo-giovanni-domenico-valentino-addobbati.md)
-- [Pietro Paolo Addobbati](../../people/pietro-paolo-addobbati.md)
-- [Simeone Gilberto Addobbati](../../people/simeone-gilberto-addobbati.md)
-- [Pietro Pio Addobbati](../../people/pietro-pio-addobbati.md)
-- [Dr. Pietro Addobbati](../../people/dr-pietro-addobbati.md)
+- [D. Ioanes Addobbati](../../../people/d-ioanes-addobbati.md)
+- [D. Daniel Addobbati](../../../people/d-daniel-addobbati.md)
+- [D. Jacobus Addobbati](../../../people/d-jacobus-addobbati.md)
+- [D. Joanes Baptista Addobbati](../../../people/d-joanes-baptista-addobbati.md)
+- [D. Joannes Aloysious Addobbati](../../../people/d-joannes-aloysious-addobbati.md)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md)
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md)
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md)
+- [Pietro Paolo Addobbati](../../../people/pietro-paolo-addobbati.md)
+- [Simeone Gilberto Addobbati](../../../people/simeone-gilberto-addobbati.md)
+- [Pietro Pio Addobbati](../../../people/pietro-pio-addobbati.md)
+- [Dr. Pietro Addobbati](../../../people/dr-pietro-addobbati.md)
 
 ## Source bundle
 

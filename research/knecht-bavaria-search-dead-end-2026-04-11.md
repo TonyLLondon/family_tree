@@ -99,7 +99,7 @@ Narrowed searches:
 3. **Search for other Knecht relatives in London** — brothers, cousins who emigrated together
 4. **Hire a German genealogist** familiar with 19th-century Bavarian script and gazetteers
 
-## Next steps (user direction needed)
+## Blocked channels / open gaps
 
 The free online search is exhausted. Proceeding requires either:
 

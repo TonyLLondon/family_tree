@@ -24,8 +24,8 @@ The name Francisco Cerpa recurs across at least two generations in Chanco civil 
 
 Citation: "Chile, Registro Civil, 1880-1933", FamilySearch, Entry for Laureano Cerpa Orellana and Francisco Cerpa.
 
-Image: [1895 Laureano Cerpa Orellana death](../../media/docs/chile-chanco/1895-laureano-cerpa-orellana-death-chanco.jpg)
+Image: [1895 Laureano Cerpa Orellana death](../../../media/docs/chile-chanco/1895-laureano-cerpa-orellana-death-chanco.jpg)
 
 ## People
 
-- [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md) — possible descendant of this earlier Francisco Cerpa line
+- [Miguel Cerpa González](../../../people/miguel-cerpa-gonzalez-i346.md) — possible descendant of this earlier Francisco Cerpa line

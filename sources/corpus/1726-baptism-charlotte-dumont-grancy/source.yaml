@@ -1,0 +1,16 @@
+id: 1726-baptism-charlotte-dumont-grancy
+title: "Grancy baptism register: Anne Marie Charlotte Dumont, 7 April 1726"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-63-3
+  archive_ref: ACV Eb 63/3, p. 20
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: e013fc6759e8ad7cd5101e18fe4e4dd840aee1b6a1400984d94ae17f2e963071
+  bytes: 959491
+  media_reference: media/docs/vaud-parish/ACV-Eb-63-3-p020-baptisms-1726.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-63-3-p020-baptisms-1726.jpg

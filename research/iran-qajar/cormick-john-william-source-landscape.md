@@ -15,6 +15,6 @@ Structured survey of **John Cormick** (d. 1833) and **William Cormick** (1822–
 - **Persian:** *Donya-e-Eqtesad* and related press/history writing; Dr Mahfouzi Museum material on John’s treatise; Persian Wikipedia entries on William Cormick and the Báb (secondary/tertiary).
 - **English:** *Encyclopaedia Iranica* entries (John — Ekbal & Richter-Bernburg; William — Momen); English Wikipedia; Connections BMC blog; Browne’s *Materials* for William’s Báb account; Flannery (*Solas* 2004) cited as print-only.
 
-## Suggested next steps (from the memo)
+## Archival leads (landscape memo)
 
 Archival trawl: British FO/Iran Office, India Office, NLI Ireland, PRO Ireland, AGBU/NAASR — keywords in English and Persian (e.g. جان کورمیک, ویلیام کورمیک, Cormick Persia).

@@ -12,7 +12,7 @@ place: "Liège, Belgium"
 
 FamilySearch indexed civil registration entry **6JB6-VNK1**.
 
-**Image (local):** [1914-alice-bottin-majewski-marriage-liege.jpg](../../media/docs/1914-alice-bottin-majewski-marriage-liege.jpg) (FamilySearch film image ARK `3:1:9Q97-Y93G-LF`)
+**Image (local):** [1914-alice-bottin-majewski-marriage-liege.jpg](../../../media/docs/1914-alice-bottin-majewski-marriage-liege.jpg) (FamilySearch film image ARK `3:1:9Q97-Y93G-LF`)
 
 ## Indexed data
 
@@ -33,6 +33,6 @@ Independent confirmation that **Julien Bottin** and **Fanny Burgess** had a daug
 
 ## People
 
-- [Alice Bottin](../../people/alice-bottin.md)
-- [Julien Bottin](../../people/julien-bottin.md)
-- [Fanny Burgess](../../people/fanny-burgess.md)
+- [Alice Bottin](../../../people/alice-bottin.md)
+- [Julien Bottin](../../../people/julien-bottin.md)
+- [Fanny Burgess](../../../people/fanny-burgess.md)

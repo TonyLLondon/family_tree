@@ -31,7 +31,7 @@ The middle initial **A** on her Edwardian studio postcard (c. 1910) is the only 
 ## Evidence
 
 - **Tree id:** **I337** — union **F87**.
-- Postcard portrait: [FLDavid-I-036.jpg / FLDavid-I-037.jpg](../manual/dump/david-john-lewis-photos/david-ia/FLDavid-I-036.jpg) — source scan in David Lewis's photo collection (david-ia).
+- Postcard portrait: [FLDavid-I-036.jpg / FLDavid-I-037.jpg](../media/images/david-john-lewis/FLDavid-I-036.jpg) — source scan in David Lewis's photo collection (david-ia).
 
 ## Open questions
 

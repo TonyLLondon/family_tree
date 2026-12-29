@@ -25,10 +25,10 @@ The full Italian transcription and English translation of all seven pages are be
 
 ## People
 
-- [Luigi Anzolo Alloisio Addobbati](../people/luigi-anzolo-alloisio-addobbati.md) (I30)
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../people/vincenzo-giovanni-domenico-valentino-addobbati.md) (I29)
-- [Pietro Paolo Addobbati](../people/pietro-paolo-addobbati.md) (I23)
-- [D. Daniele Addobbati](../people/d-daniele-addobbati.md) (I31)
-- [D. Ioanes Addobbati](../people/d-ioanes-addobbati.md) (I32)
-- [Pietro Addobbati](../people/pietro-addobbati.md) (I38) — 1495 progenitor
-- [Dr. Pietro Addobbati](../people/dr-pietro-addobbati.md) (I75) — Golden Spur, Lateran Count
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) (I30)
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) (I29)
+- [Pietro Paolo Addobbati](../../../people/pietro-paolo-addobbati.md) (I23)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md) (I31)
+- [D. Ioanes Addobbati](../../../people/d-ioanes-addobbati.md) (I32)
+- [Pietro Addobbati](../../../people/pietro-addobbati.md) (I38) — 1495 progenitor
+- [Dr. Pietro Addobbati](../../../people/dr-pietro-addobbati.md) (I75) — Golden Spur, Lateran Count

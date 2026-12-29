@@ -3,8 +3,10 @@ import { notFound } from "next/navigation";
 import { MarkdownContent } from "@/components/MarkdownContent";
 import { ClickableImage } from "@/components/ClickableImage";
 import { PageShell } from "@/components/PageShell";
+import { PersonTimeline } from "@/components/PersonTimeline";
 import { getPeopleSlugs, readMarkdownFile } from "@/lib/content";
 import { repoPath } from "@/lib/paths";
+import { loadPersonTimeline } from "@/lib/personTimeline";
 import { photoInfoForPerson } from "@/lib/photos";
 import { getParents, getSpouses, getChildren, getPersonBySlug, loadFamilyTree, personSlugFromPage } from "@/lib/tree";
 import type { Person } from "@/lib/tree";
@@ -165,6 +167,7 @@ export default async function PersonPage({ params }: Props) {
   const aka = person?.alsoKnownAs;
   const vitals = mergeVitals(person, vitalsFromFrontmatter(parsed.data));
   const articleContent = stripLeadingH1(parsed.content);
+  const timeline = loadPersonTimeline(slug);
 
   return (
     <PageShell title={title} hideHeader>
@@ -240,6 +243,8 @@ export default async function PersonPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {timeline ? <PersonTimeline timeline={timeline} /> : null}
 
       {/* Article body */}
       <article className="mx-auto min-w-0 max-w-prose">

@@ -1,6 +1,16 @@
-source: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-collection_id: 4138674
-record_ark: "1:1:6NQL-3F71"
-record_url: https://www.familysearch.org/ark:/61903/1:1:6NQL-3F71
-image_ark: "3:1:3Q9M-CS1X-P91G-H"
-image_status: restricted_to_familysearch_centers
+id: 1786-burial-j-louis-montagnon-aubonne
+title: "Aubonne burial register: J. Louis Montagnon and his wife, 1786"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-8
+  archive_ref: ACV Eb 8/8, p. 301
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 8678809f02206260c67ee8de3d81ae4f52f5bfb828dfcf3015829fadce5e0076
+  bytes: 782023
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p301-burials-1786.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p301-burials-1786.jpg

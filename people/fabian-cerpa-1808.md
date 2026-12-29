@@ -36,6 +36,6 @@ Fabián represents the crucial **intermediate generation** in our **CERPA lineag
 
 ## Sources
 
-- **Primary:** [Fabián Cerpa Death Registration (1888)](../sources/fabian-cerpa-death-1888.md) - FamilySearch Q241-CBB4
-- **Supporting:** [Francisco Cerpa Death Registration (1895)](../sources/francisco-cerpa-death-1895.md) - FamilySearch Q241-8HV9 listing Fabián as father
+- **Primary:** [Fabián Cerpa Death Registration (1888)](../sources/corpus/fabian-cerpa-death-1888/reference.md) - FamilySearch Q241-CBB4
+- **Supporting:** [Francisco Cerpa Death Registration (1895)](../sources/corpus/francisco-cerpa-death-1895/reference.md) - FamilySearch Q241-8HV9 listing Fabián as father
 - **Siblings:** [Ignacio Cerpa Mendez Death (1885)](../sources/ignacio-cerpa-mendez-death-1885.md), [Bruno Cerpa Death (1894)](../sources/bruno-cerpa-death-1894.md) - confirming same parentage

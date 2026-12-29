@@ -7,7 +7,16 @@ fetches:
 - kind: pdf
   at: '2026-06-19T09:00:00Z'
   note: "Page PNGs only in repo; full journal PDF on IA (~26 MB) but print-disabled — borrow required (2026-12-26 curl 401/403)."
+- kind: lcpdf
+  at: '2026-12-26T18:05:00Z'
+  sha256: e70f3ce719254fece011414b0d79650519c439232049ed12d720f9edeaa40ef0
+  bytes: 26517044
+  media_reference: media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf
+  note: "User-supplied IA LCPDF. ZIP holds cover JPEG + Readium LCP AES-256-CBC encrypted PDF. No .lcpl licence on disk; inner file is not a readable PDF. ingest_source.py / extract_source.py cannot run until a decrypted PDF is held."
 files:
+  lcpdf: media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf
+  cover: media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-cover.jpg
+  lcpdf_manifest: lcpdf-manifest.json
   footnote_png: media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png
   sarparast_png: media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-sarparast-askar-khan-daoud.png
   reference: reference.md

@@ -1,6 +1,6 @@
 # Lewis / White / Roche / Obolensky — Ireland & chart source cluster
 
-Machine-ingested source records for **Welsh–Irish–English** lines (census extracts, AncestryLibrary captures, MyHeritage chart PDFs, Limerick press, Obolensky notices). Use with [full record](corpus/obrien-roche-url-offline-captures/) (legacy Roche web captures), [roche-of-limerick-forgotten-victorians.md](roche-of-limerick-forgotten-victorians.md), [london-gazette-1870-white-1st-foot.md](london-gazette-1870-white-1st-foot.md), and person pages under the Lewis / White / Roche tree.
+Machine-ingested source records for **Welsh–Irish–English** lines (census extracts, AncestryLibrary captures, MyHeritage chart PDFs, Limerick press, Obolensky notices). Use with [full record](corpus/obrien-roche-url-offline-captures/) (legacy Roche web captures), [roche-of-limerick-forgotten-victorians.md](corpus/roche-of-limerick-forgotten-victorians/reference.md), [london-gazette-1870-white-1st-foot.md](corpus/london-gazette-1870-white-1st-foot/reference.md), and person pages under the Lewis / White / Roche tree.
 
 ## MyHeritage chart exports
 

@@ -213,10 +213,10 @@
 
 ## Related People
 
-- [José Callapan](../people/jose-callapan-1797.md) - Indigenous father (Picunche)
-- [Manuela Millacoyan](../people/manuela-millacoyan-1797.md) - Indigenous mother (Picunche)  
-- [Justo Cerpa](../people/justo-cerpa.md) - Contemporary in same parish
-- [Rosario Mendez](../people/rosario-mendez.md) - Contemporary in same parish
+- [José Callapan](../../../people/jose-callapan-1797.md) - Indigenous father (Picunche)
+- [Manuela Millacoyan](../../../people/manuela-millacoyan-1797.md) - Indigenous mother (Picunche)  
+- [Justo Cerpa](../../../people/justo-cerpa.md) - Contemporary in same parish
+- [Rosario Mendez](../../../people/rosario-mendez.md) - Contemporary in same parish
 
 ## Sources
 

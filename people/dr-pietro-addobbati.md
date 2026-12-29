@@ -46,7 +46,7 @@ He died in Zara on 4 November 1832. The registers quiet; the briefs and decrees 
 ## Evidence
 
 - Working tree / site graph: birth **1769**, death **4 Nov 1832** (matches YAML **treeId** for this page).
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–508:** principal civic career — [sources/sabalich-guida-zara.md](../sources/sabalich-guida-zara.md) · [full record](../sources/corpus/sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–508:** principal civic career — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
 - **Granić 1817 Nin list:** Dr. Petar among 1804 admissions — [sources/granic-nin-noble-list-1817.md](../sources/granic-nin-noble-list-1817.md) · [full record](../sources/corpus/granic-nin-noble-list-1817/).
 - **DAZD family fonds (HR-DAZD-342):** sig. 19 — Nin confirmation; 1786 Golden Spur diploma — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md).
 - **Fulvia memoir (1996):** Padua investiture, hundred-knight limit, miniature to Peter Martin Lewis — [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md).

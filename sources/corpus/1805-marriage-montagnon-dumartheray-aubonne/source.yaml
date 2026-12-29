@@ -1,0 +1,16 @@
+id: 1805-marriage-montagnon-dumartheray-aubonne
+title: "Aubonne marriage, 17 May 1805 — Louis Montagnon and Jeanne Françoise Dumartheray"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-11
+  archive_ref: ACV Eb 8/11, p. 84
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: dde838a2e9959c2c1c7cf146bec585afcd7867b7ad16be268f427b40a0649592
+  bytes: 1189887
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-11-p084-marriages-1805.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-11-p084-marriages-1805.jpg

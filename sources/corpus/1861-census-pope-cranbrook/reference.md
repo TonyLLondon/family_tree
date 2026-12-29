@@ -6,7 +6,7 @@
 
 - RG 9/507, page 7, schedule 43
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1861-census-pope-household-cranbrook-rg9-507.jpg)
+- [Census image](../../../media/docs/1861-census-pope-household-cranbrook-rg9-507.jpg)
 
 ## People
 

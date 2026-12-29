@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 713,
-    "unionCount": 269,
-    "edgeCount": 969,
+    "personCount": 725,
+    "unionCount": 271,
+    "edgeCount": 982,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
@@ -633,7 +633,7 @@
         "F70"
       ],
       "birthDate": "1834-03-10",
-      "deathDate": "1903-04-03",
+      "deathDate": "1903-04-16",
       "birthPlace": "Erlen, Thurgau, Switzerland",
       "deathPlace": "Yverdon-les-Bains, Switzerland",
       "alsoKnownAs": [
@@ -668,7 +668,9 @@
       "birthDate": "1800-06-15",
       "birthPlace": "Riedt bei Erlen, Thurgau, Switzerland",
       "personPage": "people/hans-jacob-stump-1800.md",
-      "sex": "M"
+      "sex": "M",
+      "deathDate": "JAN 1883",
+      "deathPlace": "Yverdon, Switzerland"
     },
     "I143": {
       "id": "I143",
@@ -677,14 +679,16 @@
       "spouseUnionIds": [
         "F71"
       ],
-      "birthDate": "1805-07-15",
+      "birthDate": "1805-08-08",
       "birthPlace": "Vaud, Switzerland",
       "alsoKnownAs": [
         "Jeanne Benigne Montagnon",
         "Jeanne Bonigne"
       ],
       "personPage": "people/jeanne-benigne-montagnon.md",
-      "sex": "F"
+      "sex": "F",
+      "deathDate": "ABT OCT 1889",
+      "deathPlace": "Yverdon, Switzerland"
     },
     "I144": {
       "id": "I144",
@@ -3508,9 +3512,8 @@
       "spouseUnionIds": [
         "F163"
       ],
-      "birthPlace": "Chile",
       "personPage": "people/francisco-cerpa-i348.md",
-      "role": "Parentage hypothesis — Juan de Dios branch; confirm via acta 59/1909",
+      "role": "1909 index; two 1887 Francisco Antonio Cerpa homonyms (insc 113/119) unlinked; matrimonio 59 decisive; F267 unconfirmed",
       "sex": "M",
       "birthLinkStatus": "unconfirmed"
     },
@@ -3521,12 +3524,14 @@
       "spouseUnionIds": [
         "F163"
       ],
-      "birthPlace": "Chile",
+      "birthDate": "1889-10-08",
+      "birthPlace": "Peldehue, Chanco, Cauquenes, Maule, Chile",
       "alsoKnownAs": [
         "Ana González",
         "González Torres"
       ],
       "personPage": "people/ana-gonzalez-i349.md",
+      "role": "1889/267 libro 3 birth acta not yet on audited FS frame; vitals hypothesis from index",
       "sex": "F",
       "birthLinkStatus": "unconfirmed"
     },
@@ -4151,7 +4156,7 @@
       "birthDate": "1837-07-11",
       "deathDate": "1910-03-08",
       "birthPlace": "Erlen, Thurgau, Switzerland",
-      "deathPlace": "Tallinn, Estonia",
+      "deathPlace": "Morges, Switzerland",
       "personPage": "people/luise-elizabeta-stump.md",
       "sex": "F"
     },
@@ -4160,7 +4165,8 @@
       "displayName": "Theodore STUMP",
       "birthUnionId": "F6",
       "spouseUnionIds": [],
-      "birthDate": "1911",
+      "birthDate": "1911-11-10",
+      "birthPlace": "Morges, Switzerland",
       "personPage": "people/theodore-stump.md",
       "sex": "M"
     },
@@ -6749,7 +6755,6 @@
         "F49"
       ],
       "birthDate": "ABT SEP 1914",
-      "deathDate": "2024",
       "birthPlace": "Holborn, London, England",
       "alsoKnownAs": [
         "Joseph David Evans"
@@ -7089,9 +7094,12 @@
       "spouseUnionIds": [
         "F223"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "birthPlace": "Aubonne, Vaud, Switzerland",
       "personPage": "people/louis-montagnon.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "1776-04-11",
+      "deathDate": "1833-10-04",
+      "deathPlace": "Aubonne, Vaud, Switzerland"
     },
     "I623": {
       "id": "I623",
@@ -7100,8 +7108,8 @@
       "spouseUnionIds": [
         "F223"
       ],
-      "birthDate": "1775",
-      "birthPlace": "Vaud, Switzerland",
+      "birthDate": "1775-03-03",
+      "birthPlace": "Essertines-sur-Rolle, Vaud, Switzerland",
       "personPage": "people/jeanne-francoise-dumartheray.md",
       "sex": "F"
     },
@@ -7112,8 +7120,8 @@
       "spouseUnionIds": [
         "F224"
       ],
-      "birthDate": "~1737",
-      "deathDate": "1786-02-04",
+      "birthDate": "~1736",
+      "deathDate": "1786-02-02",
       "birthPlace": "Aubonne, Vaud, Switzerland",
       "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
@@ -7138,7 +7146,9 @@
         "Susanne Chanevaz"
       ],
       "personPage": "people/jaqueline-suzanne-chenevard.md",
-      "sex": "F"
+      "sex": "F",
+      "deathDate": "1786-01-18",
+      "deathPlace": "Aubonne, Vaud, Switzerland"
     },
     "I626": {
       "id": "I626",
@@ -7147,9 +7157,13 @@
       "spouseUnionIds": [
         "F225"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "birthPlace": "Essertines-sur-Rolle, Vaud, Switzerland",
       "personPage": "people/jean-gabriel-nicolas-dumartheray.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "ABT JAN 1745",
+      "deathDate": "1828-03-09",
+      "deathPlace": "Essertines-sur-Rolle, Vaud, Switzerland",
+      "birthDateAlt": "ABT 1742 (death register)"
     },
     "I627": {
       "id": "I627",
@@ -7158,12 +7172,16 @@
       "spouseUnionIds": [
         "F225"
       ],
-      "birthPlace": "Vaud, Switzerland",
+      "birthPlace": "Cully, Vaud, Switzerland",
       "alsoKnownAs": [
         "Elisabeth Borrel"
       ],
       "personPage": "people/jeanne-elisabeth-borel.md",
-      "sex": "F"
+      "sex": "F",
+      "birthDate": "ABT AUG 1742",
+      "birthDateAlt": "1740 (death register)",
+      "deathDate": "1817-01-15",
+      "deathPlace": "Vaud, Switzerland"
     },
     "I628": {
       "id": "I628",
@@ -7232,7 +7250,10 @@
       ],
       "birthPlace": "Vaud, Switzerland",
       "personPage": "people/jaques-dumartheray.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "ABT 1719",
+      "deathDate": "1773-05-06",
+      "deathPlace": "Essertines-sur-Rolle, Vaud, Switzerland"
     },
     "I636": {
       "id": "I636",
@@ -7376,7 +7397,8 @@
         "François Montagnon"
       ],
       "personPage": "people/jean-francois-montagnon-1666.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I647": {
       "id": "I647",
@@ -7861,7 +7883,6 @@
       "spouseUnionIds": [
         "F266"
       ],
-      "birthDate": "1806",
       "deathDate": "1856",
       "birthPlace": "Chile",
       "personPage": "people/ignacio-perez-1806.md",
@@ -7913,17 +7934,8 @@
       "deathDate": "1842",
       "birthPlace": "Chile",
       "personPage": "people/pedro-gonzalez-1782.md",
-      "sex": "M"
-    },
-    "I698": {
-      "id": "I698",
-      "displayName": "Prudencia [unknown surname]",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F258"
-      ],
-      "birthPlace": "Chile",
-      "sex": "F"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I699": {
       "id": "I699",
@@ -7932,7 +7944,6 @@
       "spouseUnionIds": [
         "F259"
       ],
-      "birthDate": "1780",
       "birthPlace": "Chile",
       "personPage": "people/jose-gonzalez-1780s.md",
       "sex": "M"
@@ -8311,6 +8322,130 @@
       "birthPlace": "Chile",
       "personPage": "people/rosa-rivera-i747.md",
       "sex": "F"
+    },
+    "I750": {
+      "id": "I750",
+      "displayName": "Marie Henriette STUMP",
+      "birthUnionId": "F71",
+      "spouseUnionIds": [
+        "F275"
+      ],
+      "birthDate": "ABT 1842",
+      "deathDate": "1908-04-05",
+      "deathPlace": "Yverdon, Switzerland",
+      "alsoKnownAs": [
+        "Marie Jaccard-Stump"
+      ],
+      "personPage": "people/marie-henriette-stump-jaccard.md",
+      "sex": "F"
+    },
+    "I751": {
+      "id": "I751",
+      "displayName": "Louis-Émile JACCARD",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F275"
+      ],
+      "personPage": "people/louis-emile-jaccard.md",
+      "sex": "M",
+      "birthDate": "ABT 1844",
+      "deathDate": "1876-05-09",
+      "deathPlace": "Yverdon, Switzerland"
+    },
+    "I752": {
+      "id": "I752",
+      "displayName": "Elisabeth JACCARD",
+      "birthUnionId": "F275",
+      "spouseUnionIds": [],
+      "personPage": "people/elisabeth-jaccard.md",
+      "sex": "F"
+    },
+    "I753": {
+      "id": "I753",
+      "displayName": "Jeanne JACCARD",
+      "birthUnionId": "F275",
+      "spouseUnionIds": [],
+      "birthDate": "ABT 1872",
+      "deathDate": "MAY 1895",
+      "personPage": "people/jeanne-jaccard.md",
+      "sex": "F"
+    },
+    "I754": {
+      "id": "I754",
+      "displayName": "Marguerite JACCARD",
+      "birthUnionId": "F275",
+      "spouseUnionIds": [],
+      "birthDate": "ABT 1874",
+      "deathDate": "1889-07-14",
+      "deathPlace": "Yverdon, Switzerland",
+      "personPage": "people/marguerite-jaccard.md",
+      "sex": "F"
+    },
+    "I755": {
+      "id": "I755",
+      "displayName": "Auguste STUMP",
+      "birthUnionId": "F71",
+      "spouseUnionIds": [],
+      "birthDate": "ABT 1839",
+      "deathDate": "OCT 1905",
+      "deathPlace": "Yverdon, Switzerland",
+      "personPage": "people/auguste-stump.md",
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
+    },
+    "I756": {
+      "id": "I756",
+      "displayName": "Charlotte DUMONT",
+      "birthUnionId": "F276",
+      "spouseUnionIds": [
+        "F229"
+      ],
+      "sex": "F",
+      "personPage": "people/charlotte-dumont.md",
+      "birthDate": "ABT APR 1726",
+      "birthPlace": "Grancy, Vaud, Switzerland",
+      "birthLinkStatus": "unconfirmed",
+      "alsoKnownAs": [
+        "Anne Marie Charlotte Dumont"
+      ]
+    },
+    "I757": {
+      "id": "I757",
+      "displayName": "Jeanne Marguerite CARDINAUX",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F230"
+      ],
+      "sex": "F",
+      "personPage": "people/jeanne-marguerite-cardinaux.md",
+      "alsoKnownAs": [
+        "Rose Marguerite Cardinaux",
+        "Jeane Cardinaux",
+        "Marguerite Cardenau"
+      ]
+    },
+    "I758": {
+      "id": "I758",
+      "displayName": "Nicolas DUMONT",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F276"
+      ],
+      "sex": "M",
+      "personPage": "people/nicolas-dumont.md"
+    },
+    "I759": {
+      "id": "I759",
+      "displayName": "Christine MICHOD",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F276"
+      ],
+      "sex": "F",
+      "personPage": "people/christine-michod.md",
+      "alsoKnownAs": [
+        "Cristine Michod"
+      ]
     }
   },
   "unions": {
@@ -10401,7 +10536,9 @@
       ],
       "childIds": [
         "I140",
-        "I393"
+        "I393",
+        "I750",
+        "I755"
       ],
       "marriageDate": "25 SEP 1832"
     },
@@ -10880,7 +11017,8 @@
       ],
       "childIds": [
         "I143"
-      ]
+      ],
+      "marriageDate": "17 MAY 1805"
     },
     "F224": {
       "id": "F224",
@@ -10900,7 +11038,8 @@
       ],
       "childIds": [
         "I623"
-      ]
+      ],
+      "marriageDate": "4 AUG 1767"
     },
     "F226": {
       "id": "F226",
@@ -10925,7 +11064,8 @@
     "F229": {
       "id": "F229",
       "partnerIds": [
-        "I635"
+        "I635",
+        "I756"
       ],
       "childIds": [
         "I626"
@@ -10934,11 +11074,13 @@
     "F230": {
       "id": "F230",
       "partnerIds": [
-        "I636"
+        "I636",
+        "I757"
       ],
       "childIds": [
         "I627"
-      ]
+      ],
+      "marriageDate": "26 JAN 1735"
     },
     "F231": {
       "id": "F231",
@@ -11222,22 +11364,10 @@
       ],
       "marriageDate": null
     },
-    "F258": {
-      "id": "F258",
-      "partnerIds": [
-        "I697",
-        "I698"
-      ],
-      "childIds": [
-        "I695"
-      ],
-      "marriageDate": null
-    },
     "F259": {
       "id": "F259",
       "partnerIds": [
-        "I699",
-        "I720"
+        "I699"
       ],
       "childIds": [
         "I697"
@@ -11392,6 +11522,29 @@
       ],
       "childIds": [],
       "marriageDate": null
+    },
+    "F275": {
+      "id": "F275",
+      "partnerIds": [
+        "I751",
+        "I750"
+      ],
+      "childIds": [
+        "I752",
+        "I753",
+        "I754"
+      ],
+      "marriageDate": "AUG 1871"
+    },
+    "F276": {
+      "id": "F276",
+      "partnerIds": [
+        "I758",
+        "I759"
+      ],
+      "childIds": [
+        "I756"
+      ]
     }
   },
   "graph": {
@@ -16288,8 +16441,8 @@
       {
         "id": "F223",
         "kind": "union",
-        "label": "",
-        "marriageDate": null
+        "label": "17 MAY 1805",
+        "marriageDate": "17 MAY 1805"
       },
       {
         "id": "F224",
@@ -16300,8 +16453,8 @@
       {
         "id": "F225",
         "kind": "union",
-        "label": "",
-        "marriageDate": null
+        "label": "4 AUG 1767",
+        "marriageDate": "4 AUG 1767"
       },
       {
         "id": "F226",
@@ -16581,6 +16734,68 @@
       },
       {
         "id": "F274",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I750",
+        "kind": "person",
+        "label": "Marie Henriette STUMP"
+      },
+      {
+        "id": "I751",
+        "kind": "person",
+        "label": "Louis-Émile JACCARD"
+      },
+      {
+        "id": "I752",
+        "kind": "person",
+        "label": "Elisabeth JACCARD"
+      },
+      {
+        "id": "I753",
+        "kind": "person",
+        "label": "Jeanne JACCARD"
+      },
+      {
+        "id": "F275",
+        "kind": "union",
+        "label": "AUG 1871",
+        "marriageDate": "AUG 1871"
+      },
+      {
+        "id": "I754",
+        "kind": "person",
+        "label": "Marguerite JACCARD"
+      },
+      {
+        "id": "I755",
+        "kind": "person",
+        "label": "Auguste STUMP"
+      },
+      {
+        "id": "I756",
+        "kind": "person",
+        "label": "Charlotte DUMONT"
+      },
+      {
+        "id": "I757",
+        "kind": "person",
+        "label": "Jeanne Marguerite CARDINAUX"
+      },
+      {
+        "id": "I758",
+        "kind": "person",
+        "label": "Nicolas DUMONT"
+      },
+      {
+        "id": "I759",
+        "kind": "person",
+        "label": "Christine MICHOD"
+      },
+      {
+        "id": "F276",
         "kind": "union",
         "label": "",
         "marriageDate": null
@@ -21436,6 +21651,66 @@
         "from": "I747",
         "to": "F274",
         "kind": "spouse"
+      },
+      {
+        "from": "F71",
+        "to": "I750",
+        "kind": "descent"
+      },
+      {
+        "from": "I751",
+        "to": "F275",
+        "kind": "spouse"
+      },
+      {
+        "from": "I750",
+        "to": "F275",
+        "kind": "spouse"
+      },
+      {
+        "from": "F275",
+        "to": "I752",
+        "kind": "descent"
+      },
+      {
+        "from": "F275",
+        "to": "I753",
+        "kind": "descent"
+      },
+      {
+        "from": "F275",
+        "to": "I754",
+        "kind": "descent"
+      },
+      {
+        "from": "F71",
+        "to": "I755",
+        "kind": "descent"
+      },
+      {
+        "from": "I756",
+        "to": "F229",
+        "kind": "spouse"
+      },
+      {
+        "from": "I757",
+        "to": "F230",
+        "kind": "spouse"
+      },
+      {
+        "from": "I758",
+        "to": "F276",
+        "kind": "spouse"
+      },
+      {
+        "from": "I759",
+        "to": "F276",
+        "kind": "spouse"
+      },
+      {
+        "from": "F276",
+        "to": "I756",
+        "kind": "descent"
       }
     ]
   }

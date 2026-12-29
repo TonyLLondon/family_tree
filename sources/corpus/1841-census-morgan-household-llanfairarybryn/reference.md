@@ -8,4 +8,4 @@ Anne Morgan (b. ~1829, their daughter) is absent — likely in service at age ~1
 
 **Transcription:** [transcription](transcription.md)
 
-**People:** [William Morgan](../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Morgan](../people/sarah-morgan.md) (I658), [Anne Morgan](../people/anne-morgan.md) (I423).
+**People:** [William Morgan](../../../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Morgan](../../../people/sarah-morgan.md) (I658), [Anne Morgan](../../../people/anne-morgan.md) (I423).

@@ -25,6 +25,6 @@ Image restricted to FamilySearch Centers (collection 4138674).
 
 ## People
 
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — the subject
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — wife
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — son
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — the subject
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — wife
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — son

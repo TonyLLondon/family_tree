@@ -38,7 +38,7 @@ The surname is most concentrated in **Italy** (38% of bearers) and **France**, w
 
 **[Julien Bottin](../people/julien-bottin.md)** was a French engineer who arrived in Qajar Iran as part of the wave of European technical advisors modernizing the Persian military-industrial apparatus. He secured a contract as **arsenal engineer** at the War Ministry in Tehran — 2,400 tomans salary, 30 students to train, responsibility for a powder factory and cartridge works. He was also active in Tehran's nascent Freemasonry, helping found the lodge *Réveil de l'Iran* in 1906 during the Constitutional Revolution.
 
-Julien married **[Fanny Burgess](../people/fanny-burgess.md)**, granddaughter of [Daoud Khan Saginian](../people/daoud-khan-saginian.md) and daughter of [Edward Burgess](../people/edward-burgess.md) — connecting French technical expertise to the Anglo-Armenian court family that had been embedded in Persian power since the 1830s. Their daughter **[Louise Bottin](../people/louise-bottin.md)** married **[Étienne Stump](../people/etienne-stump.md)**, completing the chain that the Persia hub carries in its title: [Saginian](surname-saginian.md) → Burgess → Bottin → [Stump](surname-stump.md).
+Julien married **[Fanny Burgess](../people/fanny-burgess.md)**, granddaughter of [Daoud Khan Saginian](../people/daoud-khan-saginian.md) and daughter of [Edward Burgess](../people/edward-burgess.md) — connecting French technical expertise to the Anglo-Armenian court family that had been embedded in Persian power since the 1830s. Their daughter **Louise Bottin** married **[Étienne Stump](../people/etienne-stump.md)**, completing the chain that the Persia hub carries in its title: [Saginian](surname-saginian.md) → Burgess → Bottin → [Stump](surname-stump.md).
 
 ---
 

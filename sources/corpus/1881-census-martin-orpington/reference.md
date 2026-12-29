@@ -6,7 +6,7 @@
 
 - RG 11/859, page 36, schedule 161
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1881-census-martin-household-alpine-cottage-frog-lane-orpington-rg11-859.jpg)
+- [Census image](../../../media/docs/1881-census-martin-household-alpine-cottage-frog-lane-orpington-rg11-859.jpg)
 
 ## People
 

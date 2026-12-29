@@ -35,9 +35,9 @@ Baptismal entry **107** in the **Sv. Stošija (St. Anastasia)** Metropolitan par
 
 ## People
 
-- [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) — child (b. 12 Jul 1825, d. 10 Mar 1908)
-- [Giuseppe Rovaro Brizzi](../../people/giuseppe-rovaro-brizzi.md) — father
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — mother
+- [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) — child (b. 12 Jul 1825, d. 10 Mar 1908)
+- [Giuseppe Rovaro Brizzi](../../../people/giuseppe-rovaro-brizzi.md) — father
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — mother
 
 ## Genealogical position
 

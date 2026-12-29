@@ -1,0 +1,15 @@
+id: 1911-journal-morges-theodore-stump-birth
+title: "Journal de Morges, November 1911 — birth of Théodore-Roger Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 362378
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 14915490be9e5267e324d9e0de0f77cabc8d700bfa266167a9a6ec34d9c8fd7b
+  bytes: 3534665
+  media_reference: media/docs/morges/journal-de-morges-1911-11-17-p3.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/morges/journal-de-morges-1911-11-17-p3.jpg

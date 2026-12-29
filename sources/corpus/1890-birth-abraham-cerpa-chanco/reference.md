@@ -20,8 +20,8 @@ FamilySearch indexed record from the Chilean civil registration. Abraham is like
 
 Citation: "Chile, Registro Civil, 1880-1933", FamilySearch, Entry for Abraham del Cármen Cerpa and Francisco Cerpa.
 
-Image: [1890 Abraham Cerpa birth](../../media/docs/chile-chanco/1890-abraham-cerpa-birth-chanco.jpg)
+Image: [1890 Abraham Cerpa birth](../../../media/docs/chile-chanco/1890-abraham-cerpa-birth-chanco.jpg)
 
 ## People
 
-- [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md) — son of Francisco Cerpa (by Ana González), making Abraham a half-sibling
+- [Miguel Cerpa González](../../../people/miguel-cerpa-gonzalez-i346.md) — son of Francisco Cerpa (by Ana González), making Abraham a half-sibling

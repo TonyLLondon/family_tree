@@ -27,7 +27,7 @@ The 1715 baptism of the couple's daughter Margherita names the mother as **Marga
 1. **Same person, double name.** "Francesca Margaritta" or "Margaritta Francesca" was a common Venetian-Italian double-name pattern; either name could be used in different official records.
 2. **Two different Doriceo women.** Possibly sisters; Francesco might have remarried between 1707 and 1715.
 
-The first possibility is more likely given (a) the absence of a recorded second marriage of Francesco between 1707 and 1715, and (b) the daughter Santa Lanfranchi's 1707 baptism (six months after this marriage) naming a mother whose surname reading is uncertain — see `research/image-based-corrections.md` §28 and the [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) page.
+The first possibility is more likely given (a) the absence of a recorded second marriage of Francesco between 1707 and 1715, and (b) the daughter Santa Lanfranchi's 1707 baptism (six months after this marriage) naming a mother whose surname reading is uncertain — see `research/image-based-corrections.md` §28 and the [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) page.
 
 ## Cross-confirmation
 
@@ -40,7 +40,7 @@ The first possibility is more likely given (a) the absence of a recorded second 
 
 - **Francesco Lanfranchi** — groom (Diocese of Bergamo); deceased before Nov 1730
 - **Francesca Doriceo** — bride (daughter of the late Giovanni Doriceo); possibly the same person as Margaritta Doriceo of the 1715 baptism
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — daughter (b. 26 Dec 1715)
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — daughter (b. 26 Dec 1715)
 - **Giovanni Doriceo** — bride’s father (deceased by 1707)
 
 ## Genealogical position

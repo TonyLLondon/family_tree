@@ -9,4 +9,12 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   transcription: transcription.md
+  reference: reference.md
   media_reference: media/publications/persia-iran/Sir Denis Wright_Burials and Memorials of the British in Persia.pdf
+  transcription_burials_burgess_tabriz_en: transcription-burials-burgess-tabriz.en.md
+  transcription_burials_burgess_tehran_en: transcription-burials-burgess-tehran.en.md
+  transcription_bonham_funeral_burgess_en: transcription-bonham-funeral-burgess-letter.en.md
+  excerpt_images:
+  - images/journal-p170-tabriz-edward-burgess.png
+  - images/journal-p168-tehran-anna-burgess.png
+  - images/journal-p171-bonham-funeral-burgess-quote.png

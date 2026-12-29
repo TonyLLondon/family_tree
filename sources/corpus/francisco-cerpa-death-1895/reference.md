@@ -78,5 +78,5 @@ This record establishes **Fabián Cerpa as the patriarch** of the documented CER
 
 ## People
 
-- [Francisco Cerpa](../people/francisco-cerpa-1859.md)
-- [Fabián Cerpa](../people/fabian-cerpa-1808.md)
+- [Francisco Cerpa](../../../people/francisco-cerpa-1859.md)
+- [Fabián Cerpa](../../../people/fabian-cerpa-1808.md)

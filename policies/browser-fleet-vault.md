@@ -14,7 +14,7 @@ Guide: [research/browser-fleet.md](../research/browser-fleet.md).
 | Situation | Tooling |
 |-----------|---------|
 | Paywalled or bot-checked PDF hosts (Ketabnak, Dehlinks, Persian shop sites) | `fleet_acquire` → `fleet_navigate` → `fleet_snapshot` / `fleet_evaluate` → download |
-| FamilySearch session / center images | Profile **`familysearch`** — [familysearch-session-harvest.md](familysearch-session-harvest.md) |
+| FamilySearch session, **indexed record search (WAF fallback)**, centre images | Profile **`familysearch`** — [familysearch-session-harvest.md](familysearch-session-harvest.md) (try `records` CLI first; fleet UI when personas stalls; match `q.*` + `f.recordType` as needed) |
 | IRDC, RA.EE SAAGA, other authenticated harvest runners | Profile **`family-tree`** — project `runner/` lease files |
 | Picofile and similar gated Iranian file lockers | MCPBundles **Hub** browser (`mcpbundles call browser-* --server browser`) per [AGENTS.md](../AGENTS.md) |
 | Historical web snapshots | MCPBundles **`internet-archive`** Wayback tools — not browser-fleet |
@@ -24,9 +24,9 @@ Guide: [research/browser-fleet.md](../research/browser-fleet.md).
 
 1. **`mcpbundles local call browser-fleet fleet_doctor`** — if `ok: true`, continue; do not restart Desktop when doctor passes.
 2. **`fleet_acquire`** — one stable `owner` string per task (e.g. `family-tree-jolfa-pdf`). Use **`profile: "family-tree"`** for general vault acquisition unless the site needs **`familysearch`**. For a **blank anonymous slot** (no named-profile cookies), **omit `profile`** on acquire.
-3. **No harvest scripts by default** — open the browser with acquire/navigate/snapshot only. Do **not** run `fs_session_harvest.py`, IRDC/RA runners, or other login automation unless the task is explicitly that workflow (see [familysearch-session-harvest.md](familysearch-session-harvest.md)).
+3. **Login automation** — default is acquire/navigate/snapshot only. **Exception:** FamilySearch **indexed record search (browser fallback)** or stale **`familysearch`** tabs require **`login_via_fleet`** on the active lease (`.env`; see [familysearch-session-harvest.md § Indexed record search](familysearch-session-harvest.md#indexed-record-search-browser)). Do not run a second acquire on **`familysearch`** while a lease is held. IRDC/RA runners use profile **`family-tree`** per their policies.
 4. **`fleet_navigate`** with `wait_until: "load"` on slow hosts (avoid `networkidle` unless needed). Then **`fleet_snapshot`** before click/type.
-5. **Downloads:** save to Chrome Downloads, then **move** (do not delete) into `manual/` and ingest per [manual/README.md](../manual/README.md) and [source-acquisition.md](source-acquisition.md).
+5. **Downloads:** save to Chrome Downloads, then **move** (do not delete) into `manual/` and file per [AGENTS.md](../AGENTS.md) (`manual/` inbox) and [source-acquisition.md](source-acquisition.md).
 6. **`fleet_release`** when the browse pass ends (same task may re-acquire with the same `owner` next turn). If `local call` MCP times out after a long navigate, run **`fleet_doctor`**; re-acquire with the same `owner` or restart the browser-fleet MCP connection in Desktop if doctor fails.
 
 One MCP tool per shell command. JSON payload is a single quoted argument to `local call`.

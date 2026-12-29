@@ -1,7 +1,7 @@
 ---
 generated: 2026-05-06T15:56:30Z
 generator: pymupdf4llm
-source_file: "manual/Early trade of the northern provinces of Persia a document.pdf"
+source_file: "media/docs/persia-trade/abrahamian-1983-early-trade-northern-provinces-persia.pdf"
 page_markers: true
 ---
 

@@ -34,7 +34,8 @@ He died **1997** at **Lausanne** (Henderson chart; some tree copies read **1996*
 
 ## Evidence
 
-- [Stump Family Tree chart (PDF)](../sources/stump-family-tree-chart.md) · [reference](../sources/corpus/stump-family-tree-chart/).
+- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md) · [reference](../sources/corpus/stump-family-tree-chart/).
+- Swiss Federal Archives, Tehran *Immatriculation* series `E2200.141-02#B.33`: signed-out walk on 27 December 2026 found no dossier titled for Robert. The held family files are Étienne and Theodore ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
 - [Henriette passport](../media/docs/Henriette%20Stump%20passport%20signalement%20born%20Tehran%201886%20photos%20pages%204-5.jpg) · [1909 album page](../media/docs/Album%20page%201909%20Henriette%20Etienne%20Stump%20five%20vintage%20photos%20note.jpg).
 - **Tree id:** **I11**.
 - [White and Stump families, Geneva, c. 1953](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg) — Robert second from left in the back row, with Gerald White, Mary White, Molly (holding Mongie), and May White. Front: Susan, Kitty, Roland. Source: Charlie Ginnane photocopy via Barbara Cantwell.

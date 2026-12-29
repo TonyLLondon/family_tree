@@ -20,10 +20,10 @@ Tallinn Dome Lutheran congregation baptism register. Second child (first survivi
 | **Father** | Markus Franz Stump (indexed also as "Franz Stamp") |
 | **Mother** | Olga Caroline Erbe |
 
-**Image:** [1871-arthur-roger-stump-baptism-tallinn.jpg](../../media/docs/tallinn-stump/1871-arthur-roger-stump-baptism-tallinn.jpg)
+**Image:** [1871-arthur-roger-stump-baptism-tallinn.jpg](../../../media/docs/tallinn-stump/1871-arthur-roger-stump-baptism-tallinn.jpg)
 
 ## People
 
-- [Arthur Roger Stump](../../people/arthur-roger-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Arthur Roger Stump](../../../people/arthur-roger-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

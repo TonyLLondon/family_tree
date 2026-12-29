@@ -22,4 +22,4 @@ Image restricted to FamilySearch Centers.
 
 ## People
 
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — daughter
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — daughter

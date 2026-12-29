@@ -4,9 +4,9 @@ The full Fensom family at 8 Milton Place, Lower Holloway: **David Fensom** (46, 
 
 ## People
 
-- [David Fensom](../people/david-fensom-i202.md) (I202) — head
+- [David Fensom](../../../people/david-fensom-i202.md) (I202) — head
 - Georgiana Grindlay (I203) — wife
-- [Georgina Elizabeth Fensom](../people/georgina-fensom-i205.md) (I205) — daughter
+- [Georgina Elizabeth Fensom](../../../people/georgina-fensom-i205.md) (I205) — daughter
 - David William Fensom (I292) — son
 - Annie Fensom (b. ~1870) — daughter (not in the legacy export)
 - Ellen Fensom (I207) — daughter
@@ -15,4 +15,4 @@ The full Fensom family at 8 Milton Place, Lower Holloway: **David Fensom** (46, 
 ## Source
 
 - [transcription](transcription.md)
-- [Census image](../media/docs/1881-census-fensom-household-milton-place-islington-rg11-244.jpg)
+- [Census image](../../../media/docs/1881-census-fensom-household-milton-place-islington-rg11-244.jpg)

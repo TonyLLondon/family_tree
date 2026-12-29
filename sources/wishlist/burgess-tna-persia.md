@@ -1,5 +1,8 @@
 # Wishlist — Burgess / TNA & British Library (Persia)
-**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/burgess-tna-persia.md`.
+
+**Acquisition map:** [../acquisition/index.md](../acquisition/index.md) · queue rows: filter `legacy_ref: sources/wishlist/burgess-tna-persia.md` in [../acquisition/queue.yaml](../acquisition/queue.yaml).
+
+**Piece-level holds:** FO at **Kew** and IOR at **BL searcharchives** — [research/tna-kew-holds-2026.md](../../research/tna-kew-holds-2026.md). BL published catalogue sites — [research/bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md). **Tehran Gazette** is held in vault — [tehran-gazette-nlir1373.md](../tehran-gazette-nlir1373.md).
 
 Sources at The National Archives (Kew) and the British Library relating to Edward Burgess, his consular work in Tabriz, and his colleague Dr John Cormick. Identified via TNA Discovery API, April 2026.
 
@@ -14,166 +17,62 @@ Sources at The National Archives (Kew) and the British Library relating to Edwar
 
 ---
 
-## NOT DIGITISED — orderable at Kew
+## NOT DIGITISED — order at Kew or BL archives
 
-### Priority 1 — Tabriz consulate vital registers
+Do not keep a second copy of the FO / IOR tables here. Order from the registry:
 
-These are the consular registers Edward Burgess maintained. His children's births and possibly his own marriage (1842) would be recorded here.
+| Cluster | Queue `id` | Where |
+|---------|------------|--------|
+| Tabriz vital registers FO 451 | `burgess-tabriz-consulate-vital-registers` | [Kew registry](../../research/tna-kew-holds-2026.md) |
+| Tabriz correspondence FO 449 | `burgess-tabriz-consulate-correspondence` | same |
+| Tehran legation FO 248 | `burgess-tehran-legation-fo248` | same |
+| FO 881 Confidential Print | `fo-881-confidential-print-persia` | same (Kew, not BL books) |
+| FO 60 / FO 450 / MH 13 supporting | (wishlist search angles below) | same |
+| Cormick IOR L/PS/9 | `dr-john-cormick-ior-political-secret` | BL [searcharchives](https://searcharchives.bl.uk/) |
+| “Edward Burgess” cadet papers | `ior-l-mil-9-142-edward-burgess-cadet` | BL searcharchives |
 
-| Ref | Dates | Description | ID |
-|-----|-------|-------------|-----|
-| FO 451/2 | 1851–1874 | Register of births, Tabriz | C1839104 |
-| FO 451/8 | 1850–1903 | Register of marriages, Tabriz | C1839110 |
-| FO 451/1 | 1856–1923 | General register: baptisms, marriages, POA, property, Tabriz | C1839103 |
-
-Note: Edward's marriage (1842) predates the marriages register (1850). The births register starts 1851 — Edward's later children only.
-
-### Priority 2 — Tabriz consulate correspondence (Edward's operational era)
-
-FO 449 is the Tabriz consulate's own incoming correspondence. FO 449/1 covers almost Edward's entire active period.
-
-| Ref | Dates | Description | ID |
-|-----|-------|-------------|-----|
-| FO 449/1 | 1837–1850 | From Foreign Office | C252188 |
-| FO 449/2 | 1852–1853 | From Legation at Tehran | C252189 |
-| FO 449/3 | 1853–1856 | From Miscellaneous | C252190 |
-
-### Priority 3 — Tehran embassy correspondence from consuls in Persia
-
-FO 248 is the Tehran legation/embassy's general correspondence. These pieces contain dispatches from consuls including Burgess. FO 248/163 covers the period of Edward's death.
-
-| Ref | Dates | Description | ID |
-|-----|-------|-------------|-----|
-| FO 248/98 | 1840–1842 | Corr from consuls in Persia/Turkey | C3614602 |
-| FO 248/107 | 1842–1843 | Corr from consuls in Persia/Turkey | C3614611 |
-| FO 248/118 | 1844–1845 | Corr from consuls in Persia/Turkey | C3614622 |
-| FO 248/125 | 1846–1847 | Corr from consuls in Persia/Turkey | C3614629 |
-| FO 248/132 | 1848–1849 | Corr from consuls in Persia/Turkey | C3614636 |
-| FO 248/142 | 1850 | Corr from consuls in Persia/Turkey | C3614646 |
-| FO 248/145 | 1851 | Corr from consuls in Persia/Turkey | C3614649 |
-| FO 248/163 | 1855–1857 | Corr from Tabriz | C3614667 |
-
-### Priority 4 — FO 60 Persia dispatches (main series)
-
-FO 60 is the Foreign Office's general correspondence on Persia, 1807–1905. Piece-level descriptions name the consuls; Burgess as consular agent is not named directly but his reports are inside the pieces covering his era.
-
-| Ref | Year | Description | ID |
-|-----|------|-------------|-----|
-| FO 60/117 | 1845 | Consuls at Teheran, Tabriz; Abbott, Bonham | C1943345 |
-| FO 60/126 | 1846 | Consuls at Tabriz; Abbott, Stevens | C1943354 |
-| FO 60/133 | 1847 | Consuls at Tabriz, Teheran; Stevens, Abbott | C1943361 |
-
-### Priority 5 — Supporting records
-
-#### Cholera in Tabriz (1847)
-
-Richard Stevens (consul at Tabriz) reporting to Palmerston. Edward Burgess was among the "English residents" who evacuated.
-
-| Ref | Date | Description | ID |
-|-----|------|-------------|-----|
-| MH 13/253/13 | 4 Sept 1847 | "50–60 cases daily... he and other English residents have evacuated" | C14531700 |
-| MH 13/253/27 | 6 Oct 1847 | Tabriz free of cholera; ~5,000 dead in the city | C14531714 |
-
-#### Other Tabriz British
-
-| Ref | Date | Description | ID |
-|-----|------|-------------|-----|
-| PROB 31/1319/1352 | 1833 | Thomas Sheppard of Tabriz, Persia (died on merchant ship Joanna) — probate exhibit | C9893637 |
-
-#### Tabriz consulate letter books and registers
-
-| Ref | Dates | Description | ID |
-|-----|-------|-------------|-----|
-| FO 450/1 | 1855–1858 | Letter book: to Legation at Tehran | C252197 |
-| FO 450/2 | 1858–1859 | Letter book: to Legation at Tehran | C252198 |
-| FO 250 | 1807–1922 | Registers of correspondence, Persia consulates (series) | C7564 |
-| FO 251 | 1807–1944 | Miscellanea: accounts, translations, British claims, title deeds | C7565 |
-
----
-
-## At the British Library (catalogued via TNA Discovery)
-
-On-site procedure: [british-library.md](british-library.md).
-
-### Dr John Cormick correspondence (IOR Political & Secret)
-
-Multiple letters from/about Cormick as physician to Abbas Mirza, 1811–1829. Rich contextual material for the Tabriz British community.
-
-| Ref | Date | Description | ID |
-|-----|------|-------------|-----|
-| IOR/L/PS/9/69/241 | 23 Oct 1824 | Cormick to Willock re Prince Abbas Mirza | ae165c5a... |
-| IOR/L/PS/9/69/227 | 16 Oct 1824 | Willock to Cormick re diplomatic transfer | a41a9ab1... |
-| IOR/L/PS/9/70/137 | 1826 | Abbas Mirza requests Cormick join him in Karabakh | f69788d9... |
-| IOR/L/PS/9/70/110 | 17 Aug 1826 | Russian envoy gifts Cormick a diamond ring | c144b30e... |
-
-### FO 881 Confidential Print — Persia
-
-| Ref | Date | Description | ID |
-|-----|------|-------------|-----|
-| FO 881/136 | 1847–1848 | Report: Consul Abbott's journey to Caspian coast | C3658246 |
-| FO 881/621 | 1851–1853 | Herat engagement with Persia | C3658248 |
-| FO 881/799 | 5 Feb 1855 | Persia/Russia: Russian frontier to the Jaxartes (Consul Abbott) | C3658250 |
-
-### IOR/L/MIL/9/142/51-54 — "Edward Burgess" cadet papers, 1820–1821
-
-East India Company officer cadet papers. Dates don't match our Edward (born c. 1810) but worth ruling out — could be an older relative.
-
----
+On-site BL procedure: [british-library.md](british-library.md).
 
 ---
 
 ## HIGH PRIORITY ADDITIONS (January 2026)
 
-### **Opars Persian Gazette Subscription — Edward's Actual Newspaper**
+### Tehran Gazette — **held**
 
-**🏆 PRIORITY 1** — Access to **all 471 issues** of the *Ruznameh-ye Vaqaye-e Ettefaqiyeh* (1851-1861) that Edward edited.
+The 471-issue *Rūznāma-ye Vaqāyeʿ-e Ettefāqiye* run Edward edited is in the vault as the NLIR 1373 four-volume facsimile. Opars subscription is not needed. Inventory: [tehran-gazette-nlir1373.md](../tehran-gazette-nlir1373.md). Further work is OCR / indexing, not acquisition.
 
-- **URL:** https://www.opars.com/collection/ruznamah-i-vaqayi%CA%BB-i-ittifaqiyah-qajar/
-- **Content:** Complete digitized Persian gazette (1267-1277 H.Q. / 1851-1861 CE)
-- **Significance:** Edward's own publication - **"Burjīs Ṣāḥib"** (برجیس صاحب) listed as translator
-- **Details:** 600-700 print run, published Thursdays, printed by **Haji Abd al-Mohammad** (same person Edward threatened about deadlines!)
-- **Value:** See Edward's actual editorial work, publication changes (Friday→Thursday), and Iran's first systematic exposure to European news
-- **Status:** 💰 Requires purchase/subscription through Opars (Persian digital archives)
+### Wright (1977) — complete book (partial hold)
 
-### **Wright (1977) — COMPLETE BOOK (UPGRADED PRIORITY)**
+**Denis Wright**, *The English Amongst the Persians During the Qajar Period 1787-1921* (London: Heinemann, 1977)
 
-**🔥 CRITICAL SOURCE** — **Denis Wright**, *The English Amongst the Persians During the Qajar Period 1787-1921* (London: Heinemann, 1977)
+- **Pages 96-98:** Charles Henry’s **£30,000 embezzlement** from Abbas Mirza (1836)
+- **Source for Edward’s 1848 succession account** — Edward as eyewitness to Naser al-Din Shah’s accession (Griffiths thesis, 2011)
 
-**THIS BOOK NOW CONTAINS BOTH KEY BURGESS STORIES:**
+Griffiths cites Wright for Edward giving “an account of the march to Tehran” during the 1848 succession crisis when Campbell forwarded £30,000 to fund Bethune’s 24,000 troops against Zill es-Sultan.
 
-- **Pages 96-98:** Charles Henry's **£30,000 embezzlement** from Abbas Mirza (1836)
-- **Source for Edward's 1848 succession account** — Edward as eyewitness to Naser al-Din Shah's accession (discovered in Griffiths thesis, Jan 2026)
+- **Held (partial):** [denis-wright-english-amongst-persians-burgess](../corpus/denis-wright-english-amongst-persians-burgess/reference.md) — ~7-page Ch. 7 scan; **not** the full monograph.
+- **BL (primary):** [alma990073728520109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&search_scope=MyInst_and_CI&lang=en&docid=alma990073728520109251) · ISBN **0434878200** — **print only** (no BL e-book). **Available** at St Pancras **X.800/26004** and **V 20308** (~70 min); spare **77/15879** at Boston Spa (~48 h to London). **Visit checklist:** [british-library.md](british-library.md) (§ Denis Wright 1977). Holds: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md).
+- **Scout (blocked remote PDFs):** [research/wright-1977-acquisition-scout-2026.md](../../research/wright-1977-acquisition-scout-2026.md) — IA borrow N/A; Bahai 6 pp; Google Books preview only.
 
-**NEW DISCOVERY:** Griffiths thesis (2011) cites Wright as source for Edward giving "an account of the march to Tehran" during 1848 succession crisis when Campbell forwarded £30,000 to fund Bethune's 24,000 troops against Zill es-Sultan. **This explains how Edward transitioned from hostage to royal service!**
+Queue row: `wright-1977-burials-british-persia-complete`.
 
-- **Current:** Only partial scan available (6 pages front matter)
-- **Confirmed in bibliography:** Griffiths thesis lists "Wright, Dennis, The English Amongst the Persians, (London: William Heinemann Ltd, 1977)"
-- **Access options:** 
-  - **Library loan/ILL** of complete book (HIGH PRIORITY)
-  - BookFinder.com for used copies
-  - University library digital access
-  - HathiTrust (institutional access)
-- **Alternative:** Bahai Library has partial content: https://bahai-library.com/wright_english_persians_qajar
-
-**Wright (1977) is now THE KEY SOURCE for the entire Burgess betrayal story and Edward's career transformation.**
-
-### **TNA Foreign Office — Burgess Brothers Correspondence**
+### TNA Foreign Office — Burgess brothers correspondence
 
 **Expand existing FO searches** to capture both Charles Henry and Edward:
 
 **Charles Henry Burgess (1806-1854):**
-- **King's Messenger service** — FO messenger records 1830-1836
+- **King’s Messenger service** — FO messenger records 1830-1836
 - **Military mission correspondence** — dispatches mentioning Lt. Burgess under Abbas Mirza
 - **Embezzlement investigation** — any FO inquiries about the £30,000 theft (1836-1840)
 
 **Edward Burgess (1810-1855):**
-- **Village magistrate period** — reports as civil governor under Bahman Mirza (1844-1848)  
+- **Village magistrate period** — reports as civil governor under Bahman Mirza (1844-1848)
 - **Gazette editorship** — FO awareness of British subject editing Persian state newspaper (1851-1855)
-- **Intelligence reports** — Edward's confidential bulletin to Shah may have reached British officials
+- **Intelligence reports** — Edward’s confidential bulletin to Shah may have reached British officials
 
 **Additional FO series to search:**
 - **FO 97** — Supplementary correspondence, Persia (may contain Burgess intelligence)
-- **FO 539** — Various, Confidential Print (Edward's press role would be significant)
+- **FO 539** — Various, Confidential Print (Edward’s press role would be significant)
 - **FO 195** — Embassy archives, Turkey (Constantinople route used by both brothers)
 
 ---
@@ -184,7 +83,7 @@ East India Company officer cadet papers. Dates don't match our Edward (born c. 1
 
 | Lead | Action |
 |------|--------|
-| **Baron F. Korf**, *Vospominaniia o Persii 1834–1835* (SPb., 1838) | Ingest + grep **Burgess** / English merchant Tabriz — [RGO PDF](https://elib.rgo.ru/handle/123456789/217375) or [lib.ru text](http://az.lib.ru/k/korf_f_f/text_1838_vospominania_o_persii.shtml) |
+| **Baron F. Korf**, *Vospominaniia o Persii 1834–1835* (SPb., 1838) | **Processed** — [reference](../corpus/korf-vospominanie-o-persii-1834-1835-rgo/reference.md): excerpt PNGs + RU/EN ([merchants 1834](../corpus/korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md)); **no** Edward/consul/Stevens; **printed pp. 122–123** **Борджесъ / Bonham / Beck**, **790k** rub. **1834**. [RGO catalog](https://elib.rgo.ru/handle/123456789/217375) |
 | ~~**Houtum-Schindler → *Kaveh*** no. 6~~ | **Acquired** — [kaveh-1921-ns-y2-no6-schindler](../corpus/kaveh-1921-ns-y2-no6-schindler/reference.md): **no** princes/**انبار** in issue; scene ***Yadgar*-only** |
 | **Ellis mission, Ramadan/Shaʿban 1251** (~1835) | FO 60 / Campbell embassy congratulatory mission — Burgess at Tabriz reception |
 | **NYPL Mss 431** unpublished letters | Wright’s “Shah forbade Burgess imports” may quote a letter not in the published *NYPL Bulletin* transcript |

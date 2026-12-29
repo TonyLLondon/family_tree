@@ -6,7 +6,7 @@
 
 - HO 107/325, book 14, folio 29, page 19
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1841-census-gridley-servant-bicknacre-danbury-ho107-325.jpg)
+- [Census image](../../../media/docs/1841-census-gridley-servant-bicknacre-danbury-ho107-325.jpg)
 
 ## People
 

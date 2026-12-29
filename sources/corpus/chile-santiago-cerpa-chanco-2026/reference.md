@@ -1,7 +1,7 @@
 # Chanco — Santiago Cerpa cluster (1874–1900)
 
 **Research:** November 2026 · `fs_search.py`  
-**Goal:** Resolve parents of [Francisco Cerpa (I348)](../../people/francisco-cerpa-i348.md) (m. Ana Delia González, 1909, Chanco). The tree still links I348 to [Fabián Cerpa (1808)](../../people/fabian-cerpa-1808.md) via union **F250** — that pairing is **generationally implausible** for a 1909 groom. The Chanco marriage index points at **Santiago Cerpa × Imperatriz Garrido (1900, entry 8)** as a more credible paternal branch.
+**Goal:** Resolve parents of [Francisco Cerpa (I348)](../../../people/francisco-cerpa-i348.md) (m. Ana Delia González, 1909, Chanco). The tree still links I348 to [Fabián Cerpa (1808)](../../../people/fabian-cerpa-1808.md) via union **F250** — that pairing is **generationally implausible** for a 1909 groom. The Chanco marriage index points at **Santiago Cerpa × Imperatriz Garrido (1900, entry 8)** as a more credible paternal branch.
 
 This bundle is **distinct** from [chile-cerpa-line-extension-2026](../chile-cerpa-line-extension-2026/reference.md), which documents **Francisco Cerpa × Bersabé Villegas** → Abraham (1890) → **Francisco Cerpa Fernandez** (d. 1895, Talca) on the **Fabián / Justo** line. At least **two Francisco Cerpas** were active in Maule around 1890–1909; do not merge them without a civil acta.
 
@@ -37,13 +37,13 @@ Also: [images/santiago-cerpa-birth-1874-ark.jpg](images/santiago-cerpa-birth-187
 
 | Event | Index entry | Source |
 |-------|-------------|--------|
-| Marriage **1900** | Santiago Cerpa × Imperatriz Garrido, **8** | [page-0385 crop](../../media/docs/chile-chanco/page-0385-santiago-cerpa-garrido-marriage-1900-crop.jpg) · [corpus](../chanco-index-cerpa-gonzalez-marriages-1900-1909/) |
-| Marriage **1909** | Francisco Cerpa × Ana Delia González / Rosalía González Torres, **59** | [page-0365](../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) · [page-0384](../../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg) |
+| Marriage **1900** | Santiago Cerpa × Imperatriz Garrido, **8** | [page-0385 crop](../../../media/docs/chile-chanco/page-0385-santiago-cerpa-garrido-marriage-1900-crop.jpg) · [corpus](../chanco-index-cerpa-gonzalez-marriages-1900-1909/) |
+| Marriage **1909** | Francisco Cerpa × Ana Delia González / Rosalía González Torres, **59** | [page-0365](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) · [page-0384](../../../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg) |
 
 ## Working hypothesis
 
 1. **Francisco Cerpa (I348)** is likely a **contemporary cousin or son** in the Santiago / Juan de Dios Cerpa network, not a son of Fabián (d. 1888) and Engracia.
-2. **Proof still required:** full **1909 marriage acta (entry 59)** naming Francisco’s parents, or Francisco’s **birth** registration (1880s–1890s) with filiation. FS **has not** surfaced that marriage in indexed civil search yet — browse **catalog 14290** (Chanco civil) or order acta per [chile-maule-civil-records-without-familysearch](../../research/chile-maule-civil-records-without-familysearch.md).
+2. **Proof still required:** full **1909 marriage acta (entry 59)** naming Francisco’s parents, or Francisco’s **birth** registration (1880s–1890s) with filiation. FS **has not** surfaced that marriage in indexed civil search yet — browse **catalog 14290** (Chanco civil) or order acta per [chile-maule-civil-records-without-familysearch](../../../research/chile-maule-civil-records-without-familysearch.md).
 3. If Francisco is **son of Santiago**, Miguel Cerpa González (b. 1910) fits Santiago (b. 1874) as grandfather age.
 
 ## Next FS passes
@@ -55,10 +55,10 @@ Also: [images/santiago-cerpa-birth-1874-ark.jpg](images/santiago-cerpa-birth-187
 
 ## People
 
-- [Francisco Cerpa (I348)](../../people/francisco-cerpa-i348.md)
-- [Ana Delia González (I349)](../../people/ana-gonzalez-i349.md)
-- [Miguel Cerpa González (I346)](../../people/miguel-cerpa-gonzalez-i346.md)
+- [Francisco Cerpa (I348)](../../../people/francisco-cerpa-i348.md)
+- [Ana Delia González (I349)](../../../people/ana-gonzalez-i349.md)
+- [Miguel Cerpa González (I346)](../../../people/miguel-cerpa-gonzalez-i346.md)
 
 ## Hub
 
-- [Evans · Cerpa Pérez — London & Chile](../../topics/evans-cerpa-perez-london-chile.md)
+- [Evans · Cerpa Pérez — London & Chile](../../../topics/evans-cerpa-perez-london-chile.md)

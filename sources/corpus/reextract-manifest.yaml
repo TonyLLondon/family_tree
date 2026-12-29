@@ -8,6 +8,8 @@
 #   skip         — already has human transcription that supersedes the machine extract
 #
 # tier 1: high value, no human version, totally broken
+# korf-vospominanie-o-persii-1834-1835-rgo — OCRmyPDF searchable sibling suffices; skip marker unless markdown layout needed
+
 - slug: petition-swiss-political-department-bern-russian-ee8fdb0857
   strategy: marker+ocr
   issue: 12 pages completely empty — image scan, no text layer

@@ -19,5 +19,5 @@
 
 - [William O'Byrne White](../../../people/william-obyrne-white.md)
 - [1865 commission](../1865-monthly-army-list-obyrne-white-commission/)
-- [Army Medical Department half-pay register](../../../sources/army-medical-department-half-pay-register.md)
+- [Army Medical Department half-pay register](../army-medical-department-half-pay-register/reference.md)
 - [Irish Catholics in the AMD research memo](../../../research/iran-qajar/irish-catholics-army-medical-service-india.md)

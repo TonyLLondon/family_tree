@@ -23,7 +23,7 @@ mother: barbara-rutershauer
 
 ## Life
 
-**27 Nov 1662** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of Augustin Stump and [Barbel Rutershausser](barbel-rutershausser.md).
+**27 Nov 1662** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of Augustin Stump and Barbel Rutershausser.
 
 **c. 1685** — Marriage to [Dorothea Brueschwiler](dorothea-brueschwiler.md).
 
@@ -35,7 +35,7 @@ mother: barbara-rutershauer
 
 **Parents:**
 - Father: published as [Augustin Stumpf](augustin-stumpf.md); the 1662 baptism names Augustin Stump
-- Mother: [Barbel Rutershausser](barbel-rutershausser.md)
+- Mother: Barbel Rutershausser
 
 **Marriage:**
 - Wife: [Dorothea Brueschwiler](dorothea-brueschwiler.md) - from established Sulgen Brueschwiler family

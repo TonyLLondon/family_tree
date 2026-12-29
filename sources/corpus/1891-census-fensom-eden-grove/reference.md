@@ -4,8 +4,8 @@ Household of **David William Fensom** (26, lime worker) and **Minnie** née Pope
 
 ## People
 
-- [David William Fensom](../people/david-william-fensom-i292.md) (I292) — head
-- [Minnie Flora Pope](../people/minnie-pope-i293.md) (I293) — wife
+- [David William Fensom](../../../people/david-william-fensom-i292.md) (I292) — head
+- [Minnie Flora Pope](../../../people/minnie-pope-i293.md) (I293) — wife
 - David Fensom Jr (b. ~1887) — son
 - Minnie Fensom (b. ~1889) — daughter
 - Fred Fensom (b. ~1891) — son
@@ -13,4 +13,4 @@ Household of **David William Fensom** (26, lime worker) and **Minnie** née Pope
 ## Source
 
 - [transcription](transcription.md)
-- [Census image](../media/docs/1891-census-fensom-household-eden-grove-islington-rg12-163.jpg)
+- [Census image](../../../media/docs/1891-census-fensom-household-eden-grove-islington-rg12-163.jpg)

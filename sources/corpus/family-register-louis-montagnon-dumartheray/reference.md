@@ -26,8 +26,10 @@ The Montagnon family was concentrated in the Aubonne–Penthalaz–Rolle area of
 
 Image restricted to FamilySearch Centers.
 
+The original entry is in the [Aubonne marriage register, 17 May 1805](../1805-marriage-montagnon-dumartheray-aubonne/reference.md).
+
 ## People
 
-- [Jeanne Benigne Montagnon](../../people/jeanne-benigne-montagnon.md) — daughter
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — son-in-law
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — grandson
+- [Jeanne Benigne Montagnon](../../../people/jeanne-benigne-montagnon.md) — daughter
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — son-in-law
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — grandson

@@ -1,0 +1,22 @@
+slug: 1903-journal-yverdon-marc-stump-death-notice
+title: "Journal d'Yverdon, 18 April 1903 — Marc Stump death notice"
+date: 1903-04-18
+publication: Journal d'Yverdon, Feuille d'Avis d'Yverdon et du district de Grandson
+type: newspaper
+via: Scriptorium (BCU Lausanne)
+remote:
+  webpage_url: https://www.scriptorium.ch/zoom/312444/view?page=2
+files:
+  media_reference: media/docs/yverdon/journal-yverdon-1903-04-18-p2.jpg
+  page_image: images/printed-p2-journal-yverdon-1903-04-18.png
+  notice_image: images/printed-p2-marc-stump-death-notice.png
+  masthead: media/docs/yverdon/journal-yverdon-1903-04-18-p1-masthead.jpg
+  transcription: transcription-marc-stump-death-notice.fr.md
+  translation: translation-marc-stump-death-notice.en.md
+  reference: reference.md
+people:
+  - marc-francois-stump
+  - etienne-stump
+  - arthur-roger-stump
+  - marguerite-emilie-stump
+id: 1903-journal-yverdon-marc-stump-death-notice

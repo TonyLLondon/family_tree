@@ -9,8 +9,8 @@
 | [people/](people/) | One Markdown article per person · **[ancestor roster](people/ancestor-coverage-list.md)** · **[extension plan](people/person-pages-extension-plan.md)** (Tamar/Cormick, siblings, phases) |
 | [stories/](stories/) | Multi-generation essays |
 | [topics/](topics/index.md) | Places, institutions, cross-cutting themes |
-| [sources/](sources/) | Citation cards · ingested records under [sources/corpus/](sources/corpus/) · [sources/corpus-bibliography.md](sources/corpus-bibliography.md) (slug index) |
-| [manual/](manual/README.md) | Inbox: **move** cited images and source docs into `people/` prose, source records, or `media/`—**never delete** them, only relocate |
+| [sources/](sources/) | Citation cards · ingested records under [sources/corpus/](sources/corpus/) · [sources/corpus-bibliography.md](sources/corpus-bibliography.md) (slug index) · outstanding work: [sources/acquisition/index.md](sources/acquisition/index.md) |
+| [manual/](manual/) | Gitignored inbox — workflow in [AGENTS.md](AGENTS.md) (Content types → `manual/`) |
 | [research/browser-fleet.md](research/browser-fleet.md) | Headed Chrome / MCPBundles **browser-fleet** (FamilySearch, IRDC, SAAGA) |
 | [research/](research/README.md) | Working memos — drain into `people/`, `stories/`, `sources/` |
 | [media/](media/) | Evidence files — see **Media layout** below |
@@ -24,8 +24,9 @@
 | [media/albums/](media/albums/) | Henderson, Henriette, Etienne-house photo sets |
 | [media/collections/](media/collections/) | Burgess Persian Letters, Zerauschek scans, Stump, Meazza |
 | [media/docs/](media/docs/) | Large mixed inbox: census, RAF, Ireland, Iran PDFs, portraits (sub-sort over time) |
+| [media/docs/yverdon/](media/docs/yverdon/) | *Journal d'Yverdon* and *Le Peuple* page scans, plus Vaud civil death-register PDFs — Marc Stump, April 1903 |
 | [media/docs/internet-archive/zerauschek/](media/docs/internet-archive/zerauschek/) | Internet Archive PDFs + page images — Antonio Zerauschek (Il Piccolo, Gazzetta, Guida, Quaderni CRS) |
-| [media/docs/internet-archive/saginian/](media/docs/internet-archive/saginian/) | Internet Archive PDFs + page images — Saginov princes (Dumin & Chikovani 1998 excerpt) |
+| [media/docs/internet-archive/saginian/](media/docs/internet-archive/saginian/) | Internet Archive PDFs + page images — Saginov / Persia cluster (Dumin 1998 excerpt, Ter Hovhaneants vols, *Proche-Orient chrétien* 1972 LCPDF + page crops) |
 | [media/docs/cormick-saginian/](media/docs/cormick-saginian/) | High-resolution Cormick–Saginian photographs + firman (Connections BMC gallery); [CREDITS](media/docs/cormick-saginian/CREDITS.md) |
 | [media/publications/persia-iran/](media/publications/persia-iran/) | Wright, Navasargian, Cormick, missions, Onnerfors, etc. |
 | [media/publications/babi-bahai/](media/publications/babi-bahai/) | Bábí / Bahá'í secondary PDFs |

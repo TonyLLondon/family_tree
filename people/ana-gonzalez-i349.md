@@ -7,6 +7,8 @@ also_known_as:
   - Ana González
   - González Torres
 sex: female
+born: "1889-10-08"
+birth_place: "Peldehue, Chanco, Cauquenes, Maule, Chile"
 married: 1909
 marriage_place: Chanco, Cauquenes, Maule, Chile
 spouses:
@@ -24,8 +26,11 @@ children:
 
 Her children's birth registrations in 1912 are indexed under "Cerpa González," confirming the González maternal surname. No death entry for Ana Delia appears in the Chanco deaths index (covering approximately 1918–1932).
 
+The marriage index’s compound **González Torres** points to a mother surnamed **Torres**. A Chanco **libro 3** birth in **1889** at inscripción **267** is expected off the combined birth index (redirect **Al libro N° 3**). On FamilySearch **`ML28-GPD`**, the image **after** `--pos` **59** is **`3:1:939K-PJ96-CH`** — **1887** págs. 90–91 only; the **1889** folio for inscrip. **267** is **not** in that deepzoom chain ([audit](../research/chanco-acta-image-audit-2026.md)). Treat **Alejandro González** × **Toribia Torres** as hypothesis until **SRCEI**, another volume, or **matrimonio 59** ([working note](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-ana-delia-gonzalez-torres-birth-1889.en.md)). Linking **Alejandro** to [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) and **F251** still needs a proved filiation acta.
+
 ## Evidence
 
+- **Birth acta search (inscrip. 267 / libro 3 / 1889):** [chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md#gonzález-torres-ana-delia-i349--index--hypothesis-acta-gap-dec-2026) · [audit](../research/chanco-acta-image-audit-2026.md) · neighbours [pos 59](../sources/corpus/chanco-cerpa-birth-actas-2026/images/ml28-1889-insc267-hunt-pos-59.jpg) / [pos 61](../sources/corpus/chanco-cerpa-birth-actas-2026/images/ml28-1889-insc267-hunt-pos-61.jpg)
 - **1909 marriage index:** [chile-francisco-cerpa-marriage-1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md) · [chanco-index bundle](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/)
 - **Chanco civil registry birth index** (film page 520): Children "Cerpa González, Manuel Antonio" (entry 65) and "Cerpa González, Juana de Dios" (entry 82) under Año 1912 confirm the González maternal surname.
 - Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
@@ -33,7 +38,6 @@ Her children's birth registrations in 1912 are indexed under "Cerpa González," 
 
 ## Open questions
 
-- **Birth index:** **González Torres, Ana Delia** not on G nacimientos film pp. **174–179** or **191–196**; **1912** child actas not on FS registers — [index pass](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md) · [FS coverage](../sources/corpus/chanco-fs-register-coverage-2026/reference.md).
-
-- Full Chanco civil marriage register entry for 1909, entry 59 — would give Ana Delia's parents' names and ages.
-- Chilean civil entries for her birth and death.
+- **Filiation above Alejandro:** locate **Alejandro González** (b. ~1865) in Chanco/Ñuble records and tie him to [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) × [María Ynes Parra](maria-ynes-parra.md), or revise **F251**.
+- **1909 marriage acta** (entry 59) on FS — parents’ names as stated at marriage.
+- **Death** registration (not in Chanco deaths index film ~1918–1932).

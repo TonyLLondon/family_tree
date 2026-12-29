@@ -10,3 +10,8 @@ fetches:
 files:
   pdf_markdown: extracted.pdf.md
   media_reference: media/docs/Narrative of a mission to Bokhara.pdf
+  reference: reference.md
+  transcription_burgess_tabriz_hostage_en: transcription-burgess-tabriz-hostage.en.md
+  excerpt_images:
+  - images/pdf-p357-ch26-burgess-tabriz.png
+  - images/pdf-p358-ch26-burgess-letter.png

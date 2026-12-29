@@ -44,7 +44,7 @@ Lorenzo married **Anzola Plavino**; son **Zuanne** b. Zara 1731 (DAZD §2.2). Gr
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 503–504:** five sons, civic offices, Lorenzo’s Nadin investiture — [sources/sabalich-guida-zara.md](../sources/sabalich-guida-zara.md) · [full record](../sources/corpus/sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), pp. 503–504:** five sons, civic offices, Lorenzo’s Nadin investiture — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
 - **DAZD family fonds (HR-DAZD-342):** 1745 Bergamo testimonial; 1728 Turanj; 1730/1731 Zara — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) · [full record](../sources/corpus/dazd-addobbati-family-fonds/).
 - **Marriage register, 22 Nov 1730 (Zara):** [reference](../sources/corpus/1730-marriage-addobbati-lanfranchi-zara/reference.md) — Latin entry; Canon Petrus Bado under Zmajević dispensation; banns omitted; witnesses Francesco Armanini, Pietro Pilarino.
 - **Baptism of son Luigi (Anzolo Alloisio), 1 Oct / 2 Nov 1744 (Zara):** [sources/1744-baptism-luigi-addobbati-zara.md](../sources/1744-baptism-luigi-addobbati-zara.md) · [full record](../sources/corpus/1744-baptism-luigi-addobbati-zara/) — names Daniele as *cittadino* father and Margherita Lanfranchi as mother; cross-attested by DAZD sig. 52 (1783 certified copy).

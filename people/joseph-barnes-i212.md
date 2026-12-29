@@ -18,7 +18,7 @@ spouses:
 
 ## Evidence
 
-- [1901 Census — Georgina Fensom, institution, Islington](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg) — same household context before the marriage. [Source card](../sources/1901-census-georgina-fensom-islington.md) · [bundle reference](../sources/corpus/1901-census-georgina-fensom-islington/reference.md).
+- [1901 Census — Georgina Fensom, institution, Islington](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg) — same household context before the marriage. [Source card](../sources/corpus/1901-census-georgina-fensom-islington/reference.md) · [bundle reference](../sources/corpus/1901-census-georgina-fensom-islington/reference.md).
 
 ## Open questions
 

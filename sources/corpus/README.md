@@ -1,6 +1,10 @@
 # Corpus bundles (`sources/corpus/<slug>/`)
 
-Each folder is one **ingested source**: provenance in `source.yaml`, plus whatever readable layers exist (**`transcription*.md`**, **`translation*.md`**, **`reference.md`**, **`extracted.pdf.md`**, **`extracted.web.md`**). **Machine extracts** are starting points; **human transcriptions and translations** are what you usually cite from when building **`people/`** and **`stories/`**. **Local PDFs** stay under `media/` only (`files.media_reference`); **`original.pdf`** appears only for **remote** PDF ingests (`--url`). **Full slug index (regenerate):** [../corpus-bibliography.md](../corpus-bibliography.md) · `scripts/generate_corpus_bibliography.py`.
+Each folder is one **ingested source**: provenance in `source.yaml`, plus whatever readable layers exist (**`transcription*.md`**, **`translation*.md`**, **`reference.md`**, **`extracted.pdf.md`**, **`extracted.web.md`**). **Machine extracts** are starting points; **human transcriptions and translations** are what you usually cite from when building **`people/`** and **`stories/`**. **Local PDFs** stay under `media/` only (`files.media_reference`); **`original.pdf`** appears only for **remote** PDF ingests (`--url`). **Never delete the canonical scan** when adding OCR/searchable siblings — [policies/pdf-corpus-handling.md](../../policies/pdf-corpus-handling.md). **Foreign-language whole works:** for each cited passage, file facsimile PNG + source-language transcription + English translation — [policies/foreign-primary-excerpts.md](../../policies/foreign-primary-excerpts.md) (example: `korf-vospominanie-o-persii-1834-1835-rgo`). **Full slug index (regenerate):** [../corpus-bibliography.md](../corpus-bibliography.md) · `scripts/generate_corpus_bibliography.py`.
+
+### Vault heading conventions (`reference.md`)
+
+Per-bundle backlog in **`reference.md`** belongs under **Follow-on searches**, **Follow-on transcription**, or **Open gaps** — not **Next steps** or **Recommended next steps** (those names are reserved for **Proposed next steps** in agent chat closings). See [policies/agent-next-steps.md](../../policies/agent-next-steps.md).
 
 | Slug | Kind | Notes |
 |------|------|--------|
@@ -30,6 +34,7 @@ Each folder is one **ingested source**: provenance in `source.yaml`, plus whatev
 | `slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror` | Web | Slobodna Dalmacija part 2 — curl Cloudflare challenge shell only |
 | `beytoote-stump-dentist-atabak-ahmadshah` | Web | Beytoote.com — Dr. Stump (Ashtump), dentist of Atabak & Ahmad Shah (Persian) |
 | `savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367` | PNG + MD | Daneshvar *Savushun* — Ghanoonparvar English trans., pp. 366–367 (**Dr. Schtomp**, false teeth); PNG + `transcription.en.md` + Tesseract `ocr-tesseract-en.txt` in `media/docs/` |
+| `ebtehaj-khatirat-abolhassan` | PDF | Abolhassan Ebtehaj memoirs (IA `ebtehaj`); printed pp. 6–7, 9 — boarding house of Dr Clarke and Miss Cappes; Swiss **دکتر «استومپ»** |
 | `iranica-dentistry-article` | Web | Encyclopaedia Iranica — DENTISTRY; names Stump alongside Melczarski |
 | `addobbati-simeone-oesta-kriegsarchiv-excerpts` | PNG + MD | KA/ÖStA typescript excerpts, 1926 Zara letter, 1968 reply, grave — images in `media/docs/addobbati-simeone-gilberto/` |
 | `oesta-kuk-generale-1816-1918` | PDF | ÖStA list k.k./k.u.k. Generale 1816–1918 (remote) |
@@ -67,6 +72,10 @@ Each folder is one **ingested source**: provenance in `source.yaml`, plus whatev
 | `thomas-erbe-deutsches-geschlechterbuch-erbe-index` | Web | Thomas Erbe — *DGB* Erbe index transcript |
 | `difesa-adriatica-1973-antonio-zerauschek-obituary` | JPEG + MD | *Difesa Adriatica* clipping — Antonio Zerauschek obituary (1973); `transcription-*.it.md` + `translation-*.en.md`; scan in `media/docs/` |
 | `digar-revalsche-zeitung-1894-10-15-olga-stump-notice-static` | PDF + JPEG + MD | DIGAR — *Revalsche Zeitung* 15 Oct 1894; **Olga Stump geb. Erbe** *Familien-Nachrichten* `transcription-*.de.md` + `translation-*.en.md` |
+| `1903-journal-yverdon-marc-stump-death-notice` | PNG + MD | *Journal d'Yverdon* 18 Apr 1903 — Marc Stump death notice; Étienne listed at Yverdon |
+| `1903-le-peuple-marc-stump-death-list` | PNG + MD | *Le Peuple* 18 Apr 1903 — April death list: Marc Stump, 16 Apr, rue Haldimand 38 |
+| `1903-yverdon-civil-death-marc-stump` | PDF + PNG + MD | Yverdon civil death act 73, 16 Apr 1903 — Marc François Stump; Étienne declared the death |
+| `hedayat-safarnameh-makkeh-1904-america-chapter` | PNG + MD | Hedayat America chapter pp. 140–148; pp. 143 and 145 still missing |
 | `digar-revalsche-zeitung-1908-01-23-nr19-static` | PDF + JPEG + MD | DIGAR — *Revalsche Zeitung* nr. 19, 23 Jan 1908; **Eugen Erbe** obituary `transcription-*.de.md` + `translation-*.en.md` |
 | `digar-revalsche-zeitung-1908-01-23-nr19-reader` | Web | DIGAR reader shell for same issue |
 | `raee-fotis-eugen-erbe-portrait-record` | Web | RA.EE Fotis — Eugen Erbe portrait record (HTML viewer) |

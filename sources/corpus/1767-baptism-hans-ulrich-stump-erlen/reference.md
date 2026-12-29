@@ -26,6 +26,6 @@ No downloadable image — index-only collection.
 
 ## People
 
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — the subject
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — son
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — grandson
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — the subject
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — son
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — grandson

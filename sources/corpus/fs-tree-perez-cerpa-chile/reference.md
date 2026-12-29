@@ -11,13 +11,14 @@ This bundle documents **FamilySearch Family Tree** (the collaborative, user-edit
 
 ## What the tree provides (as used in this vault)
 
-The vault cites **Family Tree person ID `GJ1B-GS3`** (stored on [Laurencia Pérez Escobar](../../../people/laurencia-perez-escobar-i347.md) as her FamilySearch Tree identifier). The same identifier is referenced on [Francisco Antonio Pérez Avejares](../../../people/francisco-antonio-perez-i350.md) for father-level details visible in that tree context.
+The vault cites **Family Tree person ID `GJ1B-GS3`** on [Laurencia Pérez Escobar](../../../people/laurencia-perez-escobar-i347.md) (frontmatter `familysearch:`). Parents in Tree: **GW1Q-H7J** (Francisco Antonio Pérez Avejares) · **GWB4-RBJ** (Soraida del Carmen Escobar Muñoz). **Agent harvest:** in-tab `GET api.familysearch.org/platform/tree/persons/{id}` — see [research memo](../../../research/perez-escobar-fs-tree-api-lead-2026.md).
 
 | Topic | Tree assertion (summary) |
 |-------|---------------------------|
-| **Person ID** | `GJ1B-GS3` |
-| **Household focus** | Pérez / Escobar line, Parral / Linares, Maule, Chile |
-| **Father (display)** | **Francisco Antonio Pérez Avejares** — birth year **1882**; second surname **Avejares** (vault JSON label may shorten to “Francisco PEREZ”) |
+| **Laurencia** | `GJ1B-GS3` — b. **16 July 1912**, Parral |
+| **Father (Tree)** | **GW1Q-H7J** — **Francisco Antonio Pérez Avejares**, b. **1882**; birth-registration place asserted **San Javier** (Tree only) |
+| **Mother (Tree)** | **GWB4-RBJ** — Soraida; b./chr. **1885** / **1886** Linares |
+| **Marriage (contributor note, unproved)** | Possible **1908** **Parral**, **libro 1**, inscrip. **138** — custom fact on **GWB4-RBJ** only; **`/sources`** empty (Dec 2026); Parral DGS **4702604** dual-index audit **disproves** couple at **138** (item **3** has no **1908**; items **1–2** = vital homonyms **Espinoza** / **Pino**) — [transcription](../parral-matrimonio-index-dgs-map-2026/transcription-tree-lead-1908.md) |
 | **Child — Laurencia** | **Laurencia** (del Carmen) **Pérez Escobar** — birth **16 July 1912**, Parral, Linares, Maule |
 | **Other children (tree)** | María Estela, Jorge Antonio (b. 1918), María Lucinda (b. 1919) — as represented in the tree; not all have `people/` stubs yet |
 

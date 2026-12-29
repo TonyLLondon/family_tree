@@ -84,7 +84,7 @@ The first structured read (from the full-page `Q2SG-D46H-death-1888.jpg`) report
 
 ---
 
-## Next steps
+## Follow-on searches
 
 1. **Full-page re-read** of entry 129 on `Q2SG-D46H-death-1888.jpg` at maximum zoom — focus on **Estado** (spouse name) and **Nombre de sus padres** columns.
 2. If spouse is confirmed as "Valentín Pérez" (≠ I700), the adjacent entry 132 with Valentín Pérez Fuentes dying the same week explains the connection.
@@ -109,9 +109,9 @@ The first structured read (from the full-page `Q2SG-D46H-death-1888.jpg`) report
 
 ## Related people
 
-- [Isabel Mora (Q2SG-D46H)](../people/isabel-mora-ranquil-1858.md) — **I733**
-- [Isabel Mora (Valentin’s mother)](../people/isabel-mora.md) — **I701**
-- [Mabricio Marianjel](../people/mabricio-marianjel.md) — **I726**
+- [Isabel Mora (Q2SG-D46H)](../../../people/isabel-mora-ranquil-1858.md) — **I733**
+- [Isabel Mora (Valentin’s mother)](../../../people/isabel-mora.md) — **I701**
+- [Mabricio Marianjel](../../../people/mabricio-marianjel.md) — **I726**
 
 ## Wishlist
 

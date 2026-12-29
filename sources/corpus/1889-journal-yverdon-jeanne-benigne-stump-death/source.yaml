@@ -1,0 +1,15 @@
+id: 1889-journal-yverdon-jeanne-benigne-stump-death
+title: "Journal d'Yverdon, November 1889 — death of Jeanne Bénigne Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 311958
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: b80e904f060e519c7e8539901d37816a350f7e75d72489f88c083169f115e93d
+  bytes: 4399991
+  media_reference: media/docs/yverdon/journal-yverdon-1889-11-06-p4.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1889-11-06-p4.jpg

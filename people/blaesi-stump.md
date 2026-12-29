@@ -15,13 +15,13 @@ children:
 
 # Blaesi Stump
 
-**Blaesi Stump**—Latin registers often read **Blasius**—was born about **1565** at **Sulgen**, **Thurgau**, and died **7 October 1629**. He married twice, first to [Madalena Bruewschwyler](madalena-bruewschwyler.md) and later to [Helena Bruewschwyler](helena-bruewschwyler.md), likely sisters. He was father of at least six children and represents our deepest confirmed ancestor in the STUMP line, extending the genealogy back to Generation 13 (approximately 475+ years).
+**Blaesi Stump**—Latin registers often read **Blasius**—was born about **1565** at **Sulgen**, **Thurgau**, and died **7 October 1629**. He married twice, first to [Madalena Bruewschwyler](madalena-bruewschwyler.md) and later to Helena Bruewschwyler, likely sisters. He was father of at least six children and represents our deepest confirmed ancestor in the STUMP line, extending the genealogy back to Generation 13 (approximately 475+ years).
 
 ## Family
 
 **Parents:**
 - Father: **[Conradt Stumpp](conradt-stumpp.md)** (c. 1500-1560, also **Cunrat Stump**)
-- Mother: **[Margreth Zällerin](margreth-zaellerin.md)** (died 18 May 1550)
+- Mother: **Margreth Zällerin** (died 18 May 1550)
 
 **Extended STUMP Lineage Discovery (2026-04-11):**
 Major genealogical breakthrough identified Blaesi's father as identical to **Cunrat Stump**, who had daughter **Elsbeth STUMP** baptized 27 May 1534 in Zürich. This pushes documented STUMP ancestry back to approximately **1500-1510**, establishing **425+ years** of Swiss Protestant lineage from the early Reformation period.
@@ -30,17 +30,17 @@ Major genealogical breakthrough identified Blaesi's father as identical to **Cun
 
 **Wives:**
 - First wife: [Madalena Bruewschwyler](madalena-bruewschwyler.md)
-- Second wife: [Helena Bruewschwyler](helena-bruewschwyler.md) (likely sister of Madalena)
+- Second wife: Helena Bruewschwyler (likely sister of Madalena)
 
 **Children with Madalena:**
-- [Jacob Stumpp](jacob-stumpp-1594.md) (christened 20 Oct 1594)
-- [Ursula Stumpp](ursula-stumpp-1591.md) (christened 18 Aug 1591)  
-- [Ursula Stumpp](ursula-stumpp-1593.md) (christened 7 Feb 1593)
+- Jacob Stumpp (christened 20 Oct 1594)
+- Ursula Stumpp (christened 18 Aug 1591)  
+- Ursula Stumpp (christened 7 Feb 1593)
 
 **Children with Helena:**
 - [Caspar Stumpp](caspar-stumpp.md) (christened 26 Oct 1596)
-- [Ursula Stumpp](ursula-stumpp-1599.md) (christened 6 Feb 1599)
-- [Blaesi Stumpp](blaesi-stumpp-1601.md) (christened 4 Jan 1601)
+- Ursula Stumpp (christened 6 Feb 1599)
+- Blaesi Stumpp (christened 4 Jan 1601)
 
 ## Evidence
 

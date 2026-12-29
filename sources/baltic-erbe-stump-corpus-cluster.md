@@ -16,6 +16,9 @@ Source records for **Olga Erbe / Marc Stump / Étienne Stump**, **Tallinn / Reva
 
 - [full record](corpus/hvtg-kirchgemeinden-pfarrbuecher-thurgau/)
 - [full record](corpus/petition-swiss-political-department-bern-russian-ee8fdb0857/)
+- [Journal d'Yverdon, 18 April 1903 — Marc Stump death notice](corpus/1903-journal-yverdon-marc-stump-death-notice/)
+- [Le Peuple, 18 April 1903 — April death list naming Marc Stump](corpus/1903-le-peuple-marc-stump-death-list/)
+- [Yverdon civil death act, 16 April 1903 — Marc François Stump](corpus/1903-yverdon-civil-death-marc-stump/)
 
 ## Charts & web mirrors (Erbe)
 

@@ -43,4 +43,6 @@ Parents on the **1912 child actas** (confirm Francisco × Ana Delia filiation an
 
 ## Matrimonios digitization cap
 
-Latest **Matrimonios** row seen: **1902–1903** (4702852). **1909** marriage book absent — consistent with prior session notes.
+Latest **Matrimonios** row on catalog **14290** (Dec 2026 scout): **1902–1903** (ítems 4–5; DGS **4702852** family). **No** *Matrimonios* item for **1904–1909** — **1909** inscrip. **59** (Francisco Cerpa × Ana Delia) is **index-only** on FS until SRCEI / regional archive or a new film upload.
+
+**Agent:** re-run `fs_search.py films 14290` periodically; do not expect home browse for **matrimonio 59/1909**.

@@ -1,7 +1,7 @@
 ---
 generated: 2026-03-21T19:47:33Z
 generator: pymupdf4llm
-source_file: "media/publications/persia-iran/Dr William Cormick \u2013 Connections.pdf"
+source_file: "media/publications/persia-iran/Dr William Cormick – Connections.pdf"
 ---
 
 9/10/2020 

@@ -37,7 +37,7 @@ FamilySearch film image ARK `3:1:3QSQ-G99X-26RK` (collection **2040054**).
 
 ## People
 
-- [Giuseppe Zerauschek](../../people/giuseppe-zerauschek.md) — groom
-- [Antonia Maria Guerino](../../people/antonia-maria-guerino.md) — bride
-- [Antonio Guerino](../../people/antonio-guerino.md) — bride’s father (deceased)
-- [Maria Zuajetto](../../people/maria-zuajetto.md) — bride’s mother (as *Quajetto Maria*)
+- [Giuseppe Zerauschek](../../../people/giuseppe-zerauschek.md) — groom
+- [Antonia Maria Guerino](../../../people/antonia-maria-guerino.md) — bride
+- [Antonio Guerino](../../../people/antonio-guerino.md) — bride’s father (deceased)
+- [Maria Zuajetto](../../../people/maria-zuajetto.md) — bride’s mother (as *Quajetto Maria*)

@@ -33,15 +33,15 @@ status: hypothesis
 
 **7 Feb 1593** — Birth of daughter Ursula Stumpp with Madalena Bruewschwyler.
 
-**20 Oct 1594** — Birth of son [Jacob Stumpp](jacob-stumpp-1594.md) with Madalena Bruewschwyler.
+**20 Oct 1594** — Birth of son Jacob Stumpp with Madalena Bruewschwyler.
 
-**c. 1595** — Second marriage to [Helena Bruewschwyler](helena-bruewschwyler.md) (possibly after Madalena's death).
+**c. 1595** — Second marriage to Helena Bruewschwyler (possibly after Madalena's death).
 
-**26 Oct 1596** — Birth of son [Caspar Stumpp](caspar-stumpp-1596.md) with Helena Bruewschwyler.
+**26 Oct 1596** — Birth of son Caspar Stumpp with Helena Bruewschwyler.
 
 **6 Feb 1599** — Birth of daughter Ursula Stumpp with Helena Bruewschwyler.
 
-**4 Jan 1601** — Birth of son [Blaesi Stumpp](blaesi-stumpp-1601.md) with Helena Bruewschwyler.
+**4 Jan 1601** — Birth of son Blaesi Stumpp with Helena Bruewschwyler.
 
 **7 Oct 1629** — Died **Sulgen** during the **European plague epidemic** that devastated Switzerland.
 
@@ -49,15 +49,15 @@ status: hypothesis
 
 **Multiple Marriages:**
 - **First wife:** [Madalena Bruewschwyler](madalena-bruewschwyler.md) - mother of children 1591-1594
-- **Second wife:** [Helena Bruewschwyler](helena-bruewschwyler.md) - mother of children 1596-1601
+- **Second wife:** Helena Bruewschwyler - mother of children 1596-1601
 
 **Children (documented):**
 - Ursula Stumpp (baptized 18 Aug 1591, mother Madalena)
 - Ursula Stumpp (baptized 7 Feb 1593, mother Madalena)  
-- [Jacob Stumpp](jacob-stumpp-1594.md) (baptized 20 Oct 1594, mother Madalena)
-- [Caspar Stumpp](caspar-stumpp-1596.md) (baptized 26 Oct 1596, mother Helena)
+- Jacob Stumpp (baptized 20 Oct 1594, mother Madalena)
+- Caspar Stumpp (baptized 26 Oct 1596, mother Helena)
 - Ursula Stumpp (baptized 6 Feb 1599, mother Helena)
-- [Blaesi Stumpp](blaesi-stumpp-1601.md) (baptized 4 Jan 1601, mother Helena)
+- Blaesi Stumpp (baptized 4 Jan 1601, mother Helena)
 
 **Extended STUMP Connections:**
 Blaesi was part of a **multiple STUMP family establishment** in Sulgen including:

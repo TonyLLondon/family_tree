@@ -56,8 +56,8 @@ Grep lithograph transcriptions as they land (`scripts/grep_tehran_gazette_marker
 
 | Expectation | Evidence so far |
 |-------------|-----------------|
-| **Leave to England (Feb 1855)** | Edward: not secure until **published in the Gazette** ([letter 26 Feb 1855](../../burgess-persian-letters-full-volume/transcription.md)). **Found:** [issue ~219, vol. 2 p. 581](../tehran-gazette-nlir1373-vol02/burgess-p581-sick-leave.md) — **اذن مریض** to **England / London**. |
-| **Illness (late 1853)** | London press: substitute editor while **Mr. Burgess** had **fever** — [1853 Standard](../../1853-london-evening-standard-persia-burgess-gazette/transcription.md). May appear as routine news **without** naming him. |
+| **Leave to England (Feb 1855)** | Edward: not secure until **published in the Gazette** ([letter 26 Feb 1855](../burgess-persian-letters-full-volume/transcription.md)). **Found:** [issue ~219, vol. 2 p. 581](../tehran-gazette-nlir1373-vol02/burgess-p581-sick-leave.md) — **اذن مریض** to **England / London**. |
+| **Illness (late 1853)** | London press: substitute editor while **Mr. Burgess** had **fever** — [1853 Standard](../1853-london-evening-standard-persia-burgess-gazette/transcription.md). May appear as routine news **without** naming him. |
 | **Death (12 Jun 1855, Tabriz)** | **No obituary found yet** in vol. 1 preface or early issues. Qajar state papers rarely eulogise foreign staff; **Anna** and **letters** are primary for death. Still grep full run for **برجیس**, **وفات**, **مرگ**, **تسلیت**. |
 | **Named as staff** | NLIR **1373 preface p.4** only (modern typeset), not 1850s columns. |
 

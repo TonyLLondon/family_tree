@@ -6,8 +6,8 @@
 
 ## Use in this research
 
-- Article text names **Stump (Austrian)** alongside Melczarski (Polish). This vault treats Stump as **Swiss**; see [Étienne Stump](../people/etienne-stump.md) for misattributions (Austrian / German) in memoirs and secondary works.
+- Article text names **Stump (Austrian)** alongside Melczarski (Polish). This vault treats Stump as **Swiss**; see [Étienne Stump](../../../people/etienne-stump.md) for misattributions (Austrian / German) in memoirs and secondary works.
 
 ## People linked
 
-- [Étienne Stump](../people/etienne-stump.md)
+- [Étienne Stump](../../../people/etienne-stump.md)

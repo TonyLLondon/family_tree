@@ -6,7 +6,7 @@
 
 - RG 10/949, folio 70, page 10, schedule 54
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1871-census-pope-household-mill-street-cranbrook-rg10-949.jpg)
+- [Census image](../../../media/docs/1871-census-pope-household-mill-street-cranbrook-rg10-949.jpg)
 
 ## People
 
@@ -15,5 +15,5 @@
 - George Pope Jr — son, 17
 - Frank Pope — son, 12
 - Arthur Pope — son, 7
-- [Minnie Flora Pope](../people/annie-fensom-i291.md) (I293) — daughter, 5
+- [Minnie Flora Pope](../../../people/annie-fensom-i291.md) (I293) — daughter, 5
 - Gertrude Pope — daughter, 3

@@ -1,0 +1,15 @@
+id: 1889-journal-yverdon-marguerite-jaccard-death
+title: "Journal d'Yverdon, July 1889 — death of Marguerite Jaccard"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 311880
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 003320e0ead79cd61d69272385b393c063d62c6c08b96fab76e46fbefe7955b2
+  bytes: 4106248
+  media_reference: media/docs/yverdon/journal-yverdon-1889-07-16-p4.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1889-07-16-p4.jpg

@@ -50,7 +50,7 @@ The civic chronicle is dense—*Casa di Pietà*, *Università* of the citizens, 
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–506:** career arc and kin — [sources/sabalich-guida-zara.md](../sources/sabalich-guida-zara.md) → [sabalich-guida-zara/](../sources/corpus/sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–506:** career arc and kin — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) → [sabalich-guida-zara/](../sources/corpus/sabalich-guida-zara/).
 - **Granić 1817 Nin list:** 1793 petition — [sources/granic-nin-noble-list-1817.md](../sources/granic-nin-noble-list-1817.md) → [granic-nin-noble-list-1817/](../sources/corpus/granic-nin-noble-list-1817/).
 - **DAZD family fonds (HR-DAZD-342):** sig. 19 — Nin confirmation; sig. 53 — Giuseppe Addobbati and Domenico Calvi to Doge on sardine rights (1788) — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) → [dazd-addobbati-family-fonds/](../sources/corpus/dazd-addobbati-family-fonds/).
 - **Celić 1806 census:** family in Zara citizen council — [sources/celic-zadarsko-plemstvo-francuska-uprava.md](../sources/celic-zadarsko-plemstvo-francuska-uprava.md).

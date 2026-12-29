@@ -13,7 +13,7 @@
 
 ### **Primary Ancestral Line (Branch A)**
 - **Jean Montagnon** (active 1660s-1670s)  
-  - François Montagnon (bapt. 22 Dec 1667) - [corpus](corpus/francois-montagnon-baptism-1667/reference.md)  
+  - François Montagnon (bapt. 22 Dec 1667) - [corpus](corpus/1667-baptism-francois-montagnon/reference.md)  
   - Elisabet Montagnon (bapt. 7 Nov 1670)  
   - → Jean Pierre Montagnon (1692-1737) - [corpus](corpus/jean-pierre-montagnon-burial-1737/reference.md)  
   - → Jean François Louis Montagnon → Louis Montagnon → **Jeanne Bénigne Montagnon**  
@@ -53,7 +53,7 @@ The parallel documentation of multiple MONTAGNON families validates:
 ## Source records created
 
 1. **[Jean Pierre Montagnon burial 1737](corpus/jean-pierre-montagnon-burial-1737/reference.md)** - Key ancestor in main line  
-2. **[François Montagnon baptism 1667](corpus/francois-montagnon-baptism-1667/reference.md)** - Earliest documented child of Jean Montagnon  
+2. **[François Montagnon baptism 1667](corpus/1667-baptism-francois-montagnon/reference.md)** - Earliest documented child of Jean Montagnon  
 3. **[Sebastien Montagnon family records](corpus/sebastien-montagnon-family-records/reference.md)** - Complete parallel branch documentation  
 
 ## Research Priority

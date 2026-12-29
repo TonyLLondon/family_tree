@@ -38,7 +38,7 @@ Anna's marriage to Caspar Stump connects the **SCHUEMPERLI lineage** to the **ST
 | FVN4-VJ7 | Marriage — Caspar Stump × Anna Schuemperli | [reference](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md) |
 
 **Research context:**  
-Extensive SCHUEMPERLI family network documented in Sulgen 1590s-1625 - [source card](../sources/schuemperli-ancestry-extension-2026.md)
+Extensive SCHUEMPERLI family network documented in Sulgen 1590s-1625 - [source card](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md)
 
 **Tree id:** **I164** — unions **F82**, **F84**; FamilySearch **LW8F-1GM**.
 

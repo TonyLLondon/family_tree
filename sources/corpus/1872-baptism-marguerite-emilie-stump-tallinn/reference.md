@@ -20,10 +20,10 @@ Tallinn Dome Lutheran congregation baptism register. Third child of Marc Franço
 | **Father** | Marc Francois Stump (indexed as "Marc Francris") |
 | **Mother** | Olga Caroline Erbe |
 
-**Image:** [1872-marguerite-emilie-stump-baptism-tallinn.jpg](../../media/docs/tallinn-stump/1872-marguerite-emilie-stump-baptism-tallinn.jpg)
+**Image:** [1872-marguerite-emilie-stump-baptism-tallinn.jpg](../../../media/docs/tallinn-stump/1872-marguerite-emilie-stump-baptism-tallinn.jpg)
 
 ## People
 
-- [Marguerite Emilie Stump](../../people/marguerite-emilie-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Marguerite Emilie Stump](../../../people/marguerite-emilie-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

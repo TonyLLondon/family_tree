@@ -23,6 +23,6 @@ A duplicate record exists: [66V3-R9S9](https://www.familysearch.org/ark:/61903/1
 
 ## People
 
-- [Margaretha Freyenmuth](../../people/margaretha-freyenmuth.md) — the subject
-- [Hans Conrad Haag](../../people/hans-conrad-haag.md) — husband
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — daughter
+- [Margaretha Freyenmuth](../../../people/margaretha-freyenmuth.md) — the subject
+- [Hans Conrad Haag](../../../people/hans-conrad-haag.md) — husband
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — daughter

@@ -1,6 +1,6 @@
 # Chanco Cerpa birth actas — index → FamilySearch (Nov 2026)
 
-Pulling **pre-1904** register images where the combined index (DGS 004702560) and civil index agree. Goal: groom **Francisco Cerpa (I348)** filiation — not yet found; collateral branches documented.
+Pulling **pre-1904** register images where the combined index (DGS 004702560) and civil index agree. Goal: groom **Francisco Cerpa (I348)** filiation — **candidate acta (Dec 2026)** below; collateral branches documented.
 
 ## Isabel del Carmen Cerpa — index 1898 / inscrip. **131**
 
@@ -82,7 +82,31 @@ Also [345](images/mlk2-gp6-pos-345.jpg) · [330](images/mlk2-gp6-pos-330.jpg) ·
 
 **I349 / libro 3:** Combined index p. **192** ends **G** **1891** with **“Al libro N° 3”** ([scan](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0192.jpg)) — early **González Torres, Ana Delia** (and other omitted **G** lines) likely on **register libro 3**, not the inverted-index film. Next browse: **4702843** / **4699344** nacimientos volumes for **libro 3** header and **1890–1892** inscrip. band.
 
-**I348:** No indexed **Chanco** civil birth for **Francisco Cerpa** as the child in **1885–1892** search passes (Nov 2026). Groom still depends on **1909 acta** or unindexed **libro 2** register browse.
+**Libro 3 register browse (Dec 2026):** Chanco headers ***núm. tres*** on **MLK2-GP6** and **ML28-GPD**. **MLK2** reel order is **not monotonic**; **ML28** **1889** nac. is usable but **interleaved** with **1887** at adjacent `--pos` (see [audit](../../../research/chanco-acta-image-audit-2026.md)). **I349:** **1889** inscrip. **267** is **between** ML28 `--pos` **59** (→ inscrip. **266**) and **61** (→ **273**); **`--pos 60`** is **1887** only — gap unsolved. Sweeps: `mlk2-libro3-sweep-pos-*`, `ml28-1889-*`. **Francisco Cerpa** (I348): **no proved birth acta**; ML28 **`--pos` 35** inscrip. **125** = **Olga Rosa Fuentes** **1889** (**rejected**); inscrip. **340** @ pos 72 **rejected** ([verify-cerpa-pos-72.jpg](images/verify-cerpa-pos-72.jpg)).
+
+**I348:** No indexed **Chanco** civil birth for **Francisco Cerpa** as the child in **1885–1892** search passes (Nov 2026). **`records --father-given "Juan de Dios" --surname Cerpa --birth-place Chanco`** surfaces **Santiago (1874)** only — no sibling **Francisco** persona. Groom still depends on **1909 acta** or **full** unindexed **libro 2/3** register browse.
+
+**Libro 3 sweep (26 Dec 2026, FS session via `.env`):**
+
+| Reel | Pos band | Chanco header | Inscrip. band | Cerpa |
+|------|----------|---------------|---------------|-------|
+| **ML28-GPD** | mixed | libro **3** | varies | **1887/1889 interleave** — check header; e.g. [pos 58](images/ml28-libro3-hunt-pos-58.jpg) = **1887**; [pos 56](images/ml28-1889-bridge-pos-56.jpg) = **1889** |
+| **MLK2-GP6** | 400–445 | **1888** libro **3** | **246–349** | none ([mlk2-1888-early-pos-410.jpg](images/mlk2-1888-early-pos-410.jpg), [mlk2-1888-cerpa-hunt-pos-430.jpg](images/mlk2-1888-cerpa-hunt-pos-430.jpg) …) |
+| **DGS 4701059** | 20–80 | **1885** prose libro | **73–155** | none ([dgs4701059-nac-pos-60.jpg](images/dgs4701059-nac-pos-60.jpg) etc.) |
+
+**Remaining for I348:** sweep **libro 3** (and index) for **Francisco Cerpa** child; **matrimonio 59/1909** for parents; **F267** stays hypothesis until primary filiation.
+
+## Francisco Cerpa (I348) — birth acta **open**; homonyms on libro 3 (Dec 2026)
+
+| Lead | Result |
+|------|--------|
+| ML28 **`--pos` 35** / inscrip. **125** | **Olga Rosa Fuentes** **1889** — [image](images/olga-rosa-fuentes-birth-1889-insc125-ml28-pos35-hires.jpg) |
+| ML28 **`--pos` 33** / inscrip. **113** | **Candidate:** **Francisco Antonio Cerpa**, b. **7 Jun 1887**, **Adolfo Cerpa** × **Dolores Castillo** — [transcript](transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md) |
+| ML28 **`--pos` 34** / inscrip. **119** | **Candidate:** **Francisco Antonio Cerpa**, b. **25 May 1887**, **José María Cerpa** × **María Estanislada Torres** — [hires](images/francisco-antonio-cerpa-birth-1887-insc119-ml28-pos34-hires.jpg) · [transcript](transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md) |
+| ML28 **pos 72** / inscrip. **340** | **Rejected** (Francisca María) |
+| FS index | No **Francisco Cerpa** child hit Chanco **1885–1892** (groom off-index) |
+
+**Decisive:** **matrimonio 59/1909** parent lines — two same-name **1887** boys until then. **F267** stays hypothesis.
 
 ## Register browse pass (Nov 2026, home FS)
 
@@ -103,9 +127,21 @@ Earlier scout frames **180–200** used pre-fix `--pos` (off-by-one); prefer **`
 
 **Mis-hit (not I349):** FS [Q24R-QCJV](https://www.familysearch.org/ark:/61903/1:1:Q24R-QCJV) *Ana Delia de las Mercedes González* b. **1893 Talca** (mother Virjinia) — [image](images/ana-delia-gonzalez-talca-1893-Q24R-QCJV-not-chanco-bride.jpg). Chanco bride still index-only.
 
-## González Torres, Ana Delia (I349)
+## González Torres, Ana Delia (I349) — **index + hypothesis; acta gap (Dec 2026)**
 
-No birth index line on film pp. **174–179**, **191–196**. Marriage index only: **González Torres, Ana Delia** ([matrimonio 59/1909](../chanco-index-cerpa-gonzalez-marriages-1900-1909/reference.md)). Civil index search does not surface her Chanco birth.
+| Field | Status |
+|-------|--------|
+| Marriage index | **González Torres, Ana Delia** · inscrip. **59** / **1909** — [chile-francisco-cerpa-marriage-1909](../chile-francisco-cerpa-marriage-1909/reference.md) |
+| Expected birth | **libro 3** · **1889** · inscrip. **267** (not on combined birth index) |
+| Audited frames | [ml28-1889-insc267-hunt-pos-59.jpg](images/ml28-1889-insc267-hunt-pos-59.jpg) (**1889**, ends **266**) · [ml28-1889-insc267-hunt-pos-61.jpg](images/ml28-1889-insc267-hunt-pos-61.jpg) (**1889**, starts **273**) |
+| **1887** interleave @ `--pos` **60** | [chanco-1887-nac-libro3-insc267-ml28-pos60.jpg](images/chanco-1887-nac-libro3-insc267-ml28-pos60.jpg) — **not** I349 (deleted mis-file) |
+| Working hypothesis | [transcription-ana-delia-gonzalez-torres-birth-1889.en.md](transcription-ana-delia-gonzalez-torres-birth-1889.en.md) (fields **unproved**) |
+
+**Waypoint:** `ML28-GPD:125170701,125827302,125984601` · **FS gap:** pos **59** → **Next** ARK `3:1:939K-PJ96-CH` is **1887** págs. 90–91 only ([image](images/i349-ark-after-pos59-PJ96-CH.jpg)); pos **61** **Prev** = same — **1889** inscrip. **267** not on this film chain. Need **SRCEI** / alternate volume / **matrimonio 59** parents.
+
+**Rejected mis-hit:** inscrip. **360** — **Torres, Ana Delia** (padre **Belisario Torres** × **Delfina Espinoza**), [ml28-nac-libro3-pos-75.jpg](images/ml28-nac-libro3-pos-75.jpg).
+
+**Index film (C):** **Cerpa, Francisco Javier** **419** (1893) on [page-0196.jpg](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0196.jpg) — collateral, not I348 groom.
 
 ## See also
 

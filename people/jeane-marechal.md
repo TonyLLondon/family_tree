@@ -13,17 +13,19 @@ children:
 
 # Jeane Marechal
 
-Jeane Marechal was born around 1665 and died on **11 July 1742** at Aubonne in the Pays de Vaud. Her burial record names her as "Jeane Marechal Montagnon" (maiden + married surname, per Vaudois convention) and identifies her husband as **François Montagnon** — i.e. [Jean François Montagnon](jean-francois-montagnon-1666.md) (b. ~1667, d. 1732).
+Jeane Marechal was born about 1665. She married [Jean François Montagnon](jean-francois-montagnon-1666.md) and was buried at Aubonne on **11 July 1742**, aged about 77, as the widow of François Montagnon.
 
-She survived her husband by ten years. She is the probable but **unconfirmed** mother of [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692), a second Jean François (b. 1694), and Jean Michel (b. 1699) — no record explicitly names her children.
+![Aubonne burial register: Jeane Marechal, 1742](../sources/corpus/1742-burial-jeane-marechal-montagnon-aubonne/images/entry.jpg)
+
+She is the probable, unconfirmed, mother of [Jean Pierre Montagnon](jean-pierre-montagnon.md).
 
 ## Family
 
-- Husband: [Jean François Montagnon](jean-francois-montagnon-1666.md) (b. ~1667, d. 1732, Aubonne)
-- Probable son: [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692, d. 1737) — direct ancestor, **unconfirmed**
+- Husband: [Jean François Montagnon](jean-francois-montagnon-1666.md)
+- Probable son: [Jean Pierre Montagnon](jean-pierre-montagnon.md) (unconfirmed)
 
 ## Evidence
 
-| Record | Event | Source record |
-|--------|-------|--------|
-| 6NQ2-2PNZ | Burial — Jeane Marechal Montagnon, 11 Jul 1742, Aubonne, b. 1665, spouse François Montagnon | [reference](../sources/corpus/1742-burial-jeane-marechal-montagnon-aubonne/reference.md) |
+| Record | Event | Source |
+|---|---|---|
+| ACV Eb 8/8 p. 57 | Buried 11 Jul 1742 | [reference](../sources/corpus/1742-burial-jeane-marechal-montagnon-aubonne/reference.md) |

@@ -1,15 +1,17 @@
 # Étienne Stump — held sources & wishlist
 **Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/stump.md`.
 
+**Removed from queue (Dec 2026, evidence pages in corpus):** Ghanoonparvar *Savushun* pp. **366–367** ([`savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367`](../corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/)) — full IA novel PDF not required ([page-capture-sufficient](../../policies/page-capture-sufficient.md)).
+
 Person: [Étienne Stump](../../people/etienne-stump.md). Annotated English walkthrough of the Beytoote article: [translation.en.md](../../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md).
 
 **Mahmoudieh house / Mustawfi / Tehran encyclopedia / provenance (email to Henderson):** [mahmoudieh-mustawfi-house.md](mahmoudieh-mustawfi-house.md)
 
 ## Quick scan
 
-**Free / online first:** Savushun (IA borrow) · Ebtehaj (Google Books) · Elgood snippet · Mustawfi Persian PDFs · ICD history + archive contact · Kamareh'i catalog · Yazdi bio pages — details below.
+**Free / online first:** Ebtehaj (Google Books) · Elgood snippet · Mustawfi Persian PDFs · ICD history + archive contact · Kamareh'i catalog · Yazdi bio pages — details below. **Savushun** Stump passage **held** (corpus pp. 366–367).
 
-**Buy / hold (priority):** (1) Elgood *Medical History of Persia* ~£47 CUP · (2) Mustawfi English (Mazda) ~$80–120 · (3) *Savushun* English (Mage) ~$15–25 · (4) Kamareh'i diary · (5) Yazdi *Siri dar Tarikh-e Dandanpezeshki-ye Iran* · (6) Najm-Abadi *Tarikh-e tebb dar Iran* (1974).
+**Buy / hold (priority):** (1) Elgood *Medical History of Persia* ~£47 CUP · (2) Mustawfi English (Mazda) ~$80–120 · (3) Kamareh'i diary · (4) Yazdi *Siri dar Tarikh-e Dandanpezeshki-ye Iran* · (5) Najm-Abadi *Tarikh-e tebb dar Iran* (1974). Optional *Savushun* Mage edition if more than the held pages are needed.
 
 ---
 
@@ -19,7 +21,7 @@ Person: [Étienne Stump](../../people/etienne-stump.md). Annotated English walkt
 |----------|----------|--------|
 | [../corpus/beytoote-stump-dentist-atabak-ahmadshah/](../corpus/beytoote-stump-dentist-atabak-ahmadshah/) | `mirror.html` (~119 KB) + `extracted.web.md` + `source.yaml` | Full web capture |
 | [../corpus/iranica-dentistry/](../corpus/iranica-dentistry/) | `extracted.web.md` + `source.yaml` | Full article extract; no raw HTML (Cloudflare) |
-| [../estonian-biographical-center-stump-report-2005.md](../estonian-biographical-center-stump-report-2005.md) | Citation card → [corpus/estonian-biographical-center-stump-report-2005/](../corpus/estonian-biographical-center-stump-report-2005/) | Tallinn Stump/Erbe parish digest (2005) |
+| [../estonian-biographical-center-stump-report-2005.md](../corpus/estonian-biographical-center-stump-report-2005/reference.md) | Citation card → [corpus/estonian-biographical-center-stump-report-2005/](../corpus/estonian-biographical-center-stump-report-2005/) | Tallinn Stump/Erbe parish digest (2005) |
 | [../../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md](../../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) | Annotated EN translation + reference catalog | in bundle |
 | [../corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/](../corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) | `reference.md`, `transcription.en.md`, Tesseract OCR, PNG scan | Ghanoonparvar *Savushun* trans. pp. **366–367** — “ordering a set of false **teeth** by **Dr. Schtomp**” |
 | [../mustawfi-mahmoudieh-stump.md](../mustawfi-mahmoudieh-stump.md) | Legacy email summary of Mustawfi vol. 1 (Mahmoudieh / dentist) | Not full memoir text |
@@ -34,7 +36,7 @@ Person: [Étienne Stump](../../people/etienne-stump.md). Annotated English walkt
 | `iranica-dentistry-article` | Enc. Iranica DENTISTRY — Stump, Melczarski, bibliography | `extracted.web.md`, `source.yaml` |
 | `estonian-biographical-center-stump-family-resear-856c90185e` | EBC commissioned report — Tallinn Stump family (2005) | `extracted.pdf.md`, `source.yaml` |
 | `dental-register-stump-mandamus-1902` | Chicago Tribune mandamus ruling (1902) | `transcription.en.md`, `extracted.pdf.md`, `source.yaml` |
-| `1902-dental-digest-etienne-stump-mandamus` | *Dental Digest* Aug 1902 — full mandamus coverage (IA) | `transcription.md`, `source.yaml`; PNGs in `media/docs/internet-archive/etienne-stump/` |
+| `1902-dental-digest-etienne-stump-mandamus` | *Dental Digest* Aug 1902 — mandamus coverage and Stump letter of 21 Aug (IA) | `transcription.md`, `transcription-stump-letter.en.md`, `source.yaml`; PNGs in bundle `images/` and `media/docs/internet-archive/etienne-stump/` |
 | `davoudabadi-1297-eshtomp-dental-school` | Cabinet minute, 3 Mehr 1297: 1,300 tomans, guardhouse opposite the British Embassy | `extracted.web.md`, `translation.en.md`, `reference.md` |
 | `irdc-eshtomp-press-search-2026` | Iran Press Archive search اشتمپ — 20 public snippets, 1303–1357 | `reference.md` (full OCR behind login) |
 | `atlantic-1931-baum-stump-wild-ass` | Baum, *The Atlantic*, Aug 1931 — Swiss doctor Stump, ~30 years in Persia | `reference.md` (site returned 403; quotations only) |
@@ -65,18 +67,16 @@ No separate ingest planned — use as alternate stable URLs or Wayback targets.
 
 ## URLs to hit (free, open now)
 
-### 1. Savushun — Internet Archive (borrow)
+### 1. Savushun — excerpt held (IA full text optional)
 
-- **URL:** <https://archive.org/details/savushunnovelabo00dani>
-- **What:** Simin Daneshvar, *Savushun: A Novel About Modern Iran*, trans. M. R. Ghanoonparvar (Mage Publishers, 1990)
-- **Action:** Borrow (1-hour loan), search for "Stamp" / "Stump" / "Eshtamp" / "Schtomp" / "dentist". The Persian original uses the phrase «یک دست دندان حسابی پیش دکتر اشتمپ گذاشتن» ("getting a proper set of teeth from Dr. Eshtamp"). **Repo capture:** [corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/](../corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) — pp. **366–367** of the Ghanoonparvar English translation (user scan + transcript).
-- **Why it matters:** Shows Stump's name entered popular Iranian culture; confirms public fame.
+- **Held:** [corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/](../corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) — pp. **366–367** Ghanoonparvar English trans. (PNG + transcript). Satisfies the Stump citation; no queue row for the full novel.
+- **Optional IA:** <https://archive.org/details/savushunnovelabo00dani> — borrow + grep only if another passage is needed beyond the held pages.
+- **Why it matters:** Shows Stump's name entered popular Iranian culture; confirms public fame. Persian original: «یک دست دندان حسابی پیش دکتر اشتمپ گذاشتن».
 
-### 2. Ebtehaj memoirs — Google Books
+### 2. Ebtehaj memoirs — **held**
 
-- **URL:** <https://books.google.com/books?id=kHPIAwAAQBAJ>
-- **What:** ابوالحسن ابتهاج, *خاطرات ابوالحسن ابتهاج* (London, 1991), 2 vols., 900 pp.
-- **Action:** Use Google Books search to look for اشتومپ / استمپ in the preview. The passage is about Ebtehaj as a student c. 1916 living with two American women whom Stump visited.
+- **Held:** [corpus/ebtehaj-khatirat-abolhassan/](../corpus/ebtehaj-khatirat-abolhassan/reference.md) — IA scan [ebtehaj](https://archive.org/details/ebtehaj). Printed **pp. 6–7, 9**: Tehran boarding house of Dr Clarke and Miss Cappes; Swiss **دکتر «استومپ»**. Index **p. 876**: **استمپ، دکتر ۷۷** (facsimile header of the passage is p. 7).
+- **Google Books:** <https://books.google.com/books?id=kHPIAwAAQBAJ>
 - **Also on:** [Open Library](https://openlibrary.org/works/OL38662880W)
 
 ### 3. Elgood — Google Books snippet view
@@ -129,6 +129,7 @@ The only English-language published source that directly names Stump. Page 536, 
 | CUP paperback reprint (2010) | £47 | Same link above; ISBN 9781108015882 |
 | Rare book dealer (1st ed. 1951) | $250 | <https://www.alexandremaps.com/pages/books/B6961/cyril-elgood/a-medical-history-of-persia-and-the-eastern-caliphate-from-the-earliest-times-until-the-year-a-d-1932> |
 | DOI | — | `10.1017/CBO9780511710766` |
+| **British Library** | — | Alma [alma990102232210109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990102232210109251) · shelf **W91/4424** · **Boston Spa** (London delivery ~48 h). Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md). The 1934 *Medicine in Persia* is at **St Pancras** **ORW.1986.a.4866**. |
 
 ### 2. Mustawfi, *Sharh-e Zendegani-ye Man* — English translation
 
@@ -138,6 +139,7 @@ The Mazda Publishers 1997 English translation covers the Mahmoudieh land ownersh
 |--------|-------|------|
 | Mazda Publishers (3-vol set, 1338 pp.) | ~$80–120 | <http://www.mazdapublishers.com/book/administrative-and-social-history-of-the-qajar-period> |
 | Used copies | varies | Search AbeBooks, Amazon for "Administrative and Social History of the Qajar Period" Mostofi-Glenn |
+| **British Library** | — | **No local holding** of the Mazda translation (2026-12-27). Persian original *Sharḥ-i zindagānī-i man* (1945–): [alma990131521300109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990131521300109251) · **14773.ee.22** · **St Pancras**. Confirm volumes on the record. |
 
 ### 3. Daneshvar, *Savushun* — English translation (if Internet Archive borrow doesn't suffice)
 
@@ -159,18 +161,17 @@ Contains Stump's own 1922 *Nasvan* magazine article reproduced in full.
 |--------|-------|------|
 | Published in Persian, likely Tehran University press | Unknown | Contact Tehran University Faculty of Dentistry; Iranian book dealers |
 
-### 6. Najm-Abadi, *Tarikh-e tebb dar Iran pas az Eslam* (Persian, 1974)
+### 6. Najm-Abadi, account of Dr Stump (c. 1964–1965)
 
-The core biographical source for Stump per Iranica bibliography. Contains: nationality, arrival story, clinic location, residential address, death date and age.
+Sayyah, writing in 1344 Š. (1965), says Mahmoud Najm-Abadi had recently written about Stump, and gives the New York hire from it. The publication is not named. It is probably an article in an Iranian medical or dental periodical.
 
-| Option | Price | Link |
-|--------|-------|------|
-| M. Najmābādī, Tehran, 1353 Š./1974 | Unknown | Iranian academic bookshops; university libraries |
+The 1974 book *Tārīḵ-e ṭebb dar Īrān pas az Eslām* runs from the rise of Islam to the Mongol period ([publisher listing](https://press.ut.ac.ir/book_3120.html)) and is not a source for Stump.
 
 ---
 
 ## Not acquirable (physical archives only)
 
+- **Swiss Federal Archives, Bern** — Tehran representation *Immatriculation* dossiers, series `E2200.141-02#B.33`. Signed-out catalogue search on 27 December 2026 walked **308** titles. Only two family files: **Stump Etienne.** `E2200.141-02#1000/195#164*` (H.II.95) and **Stump Théodore.** `E2200.141-02#1000/195#266*` (H.II.206), both **1936–1946**, Prüfung nötig, not digitized. No Henriette, Bottin, Robert, Irene, Jacques, or Jean dossier in that series. Queue rows: `bar-tehran-stump-etienne-immatriculation-1936`, `bar-tehran-stump-theodore-immatriculation-1936`. Search note: [marriage-register search](../corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md).
 - **National Archives of Iran** — file **297/34821**, dated 1334 AH in the Mirsaeedi/Dandane chain: Stump & Stepanian dental school proposal to the Ministry of Education. Call number not confirmed against the archive. See [dandane-mirsaeedi-eshtomp.md](../dandane-mirsaeedi-eshtomp.md).
 - **Iran Press Archive** — logged-in harvest complete for the core اشتمپ cluster (estate, boundaries, press, WWI, dental memoirs). Index: [irdc-eshtomp-press-search-2026](../corpus/irdc-eshtomp-press-search-2026/reference.md).
 - **Primary MoJ / Rasmi gazette for Ahmad Shah cash suit (1346)** — quoted in *Ettelaʿat* 29 Esfand 1346 but **not** in IRDC OCR under اشتمپ. Next steps: [gazette search memo](../../research/irdc-eshtomp-ahmadshah-suit-1346-gazette-search.md) · [digital archives & sign-ups](../../research/iran-digital-archives-for-stump.md) (start with **SANA**).

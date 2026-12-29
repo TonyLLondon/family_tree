@@ -1,0 +1,36 @@
+id: ebtehaj-khatirat-abolhassan
+title: Abolhassan Ebtehaj — Khaterat ( خاطرات ابوالحسن ابتهاج )
+remote:
+  webpage_url: https://archive.org/details/ebtehaj
+  primary_pdf_url: https://archive.org/download/ebtehaj/
+fetches:
+- kind: pdf
+  at: '2026-12-27T09:42:38Z'
+  sha256: 8bd7683d628710ecff7b0353c90f9367ab10f9ccd27cdba0f0e5604298c1e7e2
+  bytes: 64111734
+  media_reference: media/docs/internet-archive/ebtehaj/ebtehaj-khatirat-1371.pdf
+- kind: pdf
+  at: '2026-12-27T09:42:40Z'
+  sha256: f97e011de0ef8d5cb4444d554f35aacf790dc442367c13331f1fbedd51af91a3
+  bytes: 18168945
+  media_reference: media/docs/internet-archive/ebtehaj/ebtehaj-khatirat-1371-text.pdf
+  note: IA Additional Text PDF; used for extracted.pdf.md
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/docs/internet-archive/ebtehaj/ebtehaj-khatirat-1371.pdf
+  searchable_pdf: media/docs/internet-archive/ebtehaj/ebtehaj-khatirat-1371-text.pdf
+  ocr_text: media/docs/internet-archive/ebtehaj/ebtehaj-khatirat-1371-djvu.txt
+  reference: reference.md
+  transcription_american_boarding_house_fa: transcription-american-boarding-house.fa.md
+  translation_american_boarding_house_en: translation-american-boarding-house.en.md
+  transcription_stump_boarding_house_fa: transcription-stump-boarding-house.fa.md
+  translation_stump_boarding_house_en: translation-stump-boarding-house.en.md
+  transcription_clarke_cappes_1919_fa: transcription-clarke-cappes-1919.fa.md
+  translation_clarke_cappes_1919_en: translation-clarke-cappes-1919.en.md
+  transcription_index_stump_fa: transcription-index-stump.fa.md
+  translation_index_stump_en: translation-index-stump.en.md
+  excerpt_images:
+  - images/printed-p6-american-boarding-house.png
+  - images/printed-p7-stump.png
+  - images/printed-p9-clarke-cappes-1919.png
+  - images/printed-p876-index-stump.png

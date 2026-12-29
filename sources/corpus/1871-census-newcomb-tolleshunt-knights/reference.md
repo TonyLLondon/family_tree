@@ -6,8 +6,8 @@
 
 - RG 10/1675, page 14, schedule 82
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1871-census-newcomb-servant-park-farm-tolleshunt-knights-rg10-1675.jpg)
+- [Census image](../../../media/docs/1871-census-newcomb-servant-park-farm-tolleshunt-knights-rg10-1675.jpg)
 
 ## People
 
-- [Alma Newcomb](../people/alma-newcomb-i106.md) (I106) — servant, 16
+- [Alma Newcomb](../../../people/alma-newcomb-i106.md) (I106) — servant, 16

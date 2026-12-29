@@ -6,11 +6,11 @@
 
 - RG 9/1102, page 4, schedule 23
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1861-census-cousins-newcomb-household-tiptree-heath-great-wigborough-rg9-1102.png)
+- [Census image](../../../media/docs/1861-census-cousins-newcomb-household-tiptree-heath-great-wigborough-rg9-1102.png)
 
 ## People
 
-- [Alma Newcomb](../people/alma-newcomb-i106.md) (I106) — granddaughter, 5
+- [Alma Newcomb](../../../people/alma-newcomb-i106.md) (I106) — granddaughter, 5
 - John Cousins — head, ag. lab., possible maternal grandfather
 - Elizabeth Cousins — wife
 - Susan Cousins — visitor, mariner's wife

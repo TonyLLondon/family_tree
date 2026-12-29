@@ -63,7 +63,7 @@ All photographs above: Connections BMC family blog; provenance and the Kensal Gr
 
 - **Cormick family tree chart** — **William** × **Tamar DAOUDIAN**, **m. 1850 Tabriz**; William **b. 1819 Tabriz** (chart) vs **1822** / `birthDateAlt` **1819-07-19** in structured tree — reconcile from primary register when possible: [source card](../sources/cormick-family-tree-chart-william-tamar-daoudian.md) · [reference](../sources/corpus/cormick-family-tree-chart-william-tamar-daoudian/reference.md) · [PNG](../media/docs/cormick-family-tree-chart-william-tamar-daoudian.png).
 - [Cormick / Saginian interview](../sources/connectionsbmc-saginian-interview.md).
-- [Wikipedia — William Cormick](../sources/wikipedia-william-cormick.md).
+- [Wikipedia — William Cormick](../sources/corpus/wikipedia-william-cormick/reference.md).
 - PDFs (research shelf):
  - [John & William Cormick — executive summary (source landscape)](../media/publications/persia-iran/cormick-john-william-research-executive-summary.pdf) — **extract:** [ingest text](../sources/corpus/cormick-john-william-research-executive-summary/extracted.pdf.md) · [source card](../sources/cormick-john-william-research-executive-summary.md) · [memo](../research/iran-qajar/cormick-john-william-source-landscape.md)
  - [Dr William Cormick – Connections](../media/publications/persia-iran/Dr%20William%20Cormick%20%E2%80%93%20Connections.pdf) — **extract:** [ingest text](../sources/corpus/william-cormick-connections/extracted.pdf.md)

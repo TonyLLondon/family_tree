@@ -34,12 +34,12 @@ Marriage on **4 April 1766** in the parish of **Sv. Stošija**, Zara, **in the b
 
 ## People
 
-- [Luigi Anzolo Alloisio Addobbati](../../people/luigi-anzolo-alloisio-addobbati.md) — groom (b. 1 Oct 1744, d. before 1811)
-- [Maddelena Plarino](../../people/maddelena-plarino.md) — bride (b. 1736, d. before 1811)
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md) — groom’s father
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — groom’s mother
-- [Pietro Plarinò](../../people/pietro-plarino.md) — bride’s father
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) — groom (b. 1 Oct 1744, d. before 1811)
+- [Maddelena Plarino](../../../people/maddelena-plarino.md) — bride (b. 1736, d. before 1811)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md) — groom’s father
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — groom’s mother
+- [Pietro Plarinò](../../../people/pietro-plarino.md) — bride’s father
 
 ## Genealogical position
 
-Slot **304 × 305 (Generation 8)** on the Lewis ahnentafel. The marriage produces [Vincenzo Giovanni Domenico Valentino Addobbati](../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) ("Ivan Vicko"), who in 1804 was inscribed as a Nin noble.
+Slot **304 × 305 (Generation 8)** on the Lewis ahnentafel. The marriage produces [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) ("Ivan Vicko"), who in 1804 was inscribed as a Nin noble.

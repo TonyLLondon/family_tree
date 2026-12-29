@@ -4,16 +4,17 @@ Query the British Library catalogue (Primo NDE) from the CLI.
 
 Uses the signed-in JSON endpoint (same Bearer as the catalogue web app).
 
-Token refresh:
-    Open catalogue.bl.uk in Chrome → DevTools → Network → a primaws request →
-    copy the Authorization header value (after ``Bearer ``).
-    Paste into BL_BEARER_TOKEN below (same pattern as FS_BEARER_TOKEN in fs_search.py).
+Token refresh (preferred):
+    Repo `.env` with BL_USERNAME / BL_PASSWORD →
+    `scripts/bl_session_env.sh --login --check` or `python scripts/bl_session_harvest.py --login`
+    See policies/bl-catalogue-session-harvest.md.
 
 Examples:
     python scripts/bl_search.py search "English amongst the Persians Qajar"
     python scripts/bl_search.py search Denis Wright Persians --limit 5
     python scripts/bl_search.py search "Dr John Cormick" --offset 10 --json
     python scripts/bl_search.py search "IOR/L/PS" --local-first
+    python scripts/bl_search.py search "Medical History of Persia Elgood" --local-first --skip-delivery N
     python scripts/bl_search.py resolve Denis Wright English amongst Persians 1977
     python scripts/bl_search.py check
 
@@ -25,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import textwrap
@@ -94,6 +96,9 @@ BL_BEARER_TOKEN = (
 
 
 def _bl_token() -> str:
+    env = (os.environ.get("BL_SESSION_BEARER") or "").strip()
+    if env:
+        return env.replace(" ", "")
     return BL_BEARER_TOKEN.replace(" ", "").strip()
 
 
@@ -605,6 +610,38 @@ def _strip_primo_subfields(s: str) -> str:
     return " ".join(out) if out else s.strip()
 
 
+def _strip_html(text: str) -> str:
+    return re.sub(r"<[^>]+>", "", text or "").strip()
+
+
+def summarize_delivery(doc: dict[str, Any]) -> list[str]:
+    """Shelfmark + storage site lines from Primo delivery (skipDelivery=N)."""
+    delivery = doc.get("delivery") or {}
+    if not isinstance(delivery, dict):
+        return []
+    holdings = delivery.get("holding")
+    rows: list[dict[str, Any]] = []
+    if isinstance(holdings, list):
+        rows = [h for h in holdings if isinstance(h, dict)]
+    best = delivery.get("bestlocation")
+    if not rows and isinstance(best, dict):
+        rows = [best]
+    lines: list[str] = []
+    seen: set[tuple[str, str]] = set()
+    for hold in rows:
+        call = str(hold.get("callNumber") or "").strip()
+        site = _strip_html(str(hold.get("subLocation") or hold.get("mainLocation") or ""))
+        status = str(hold.get("availabilityStatus") or "").strip()
+        key = (call, site)
+        if key in seen:
+            continue
+        seen.add(key)
+        bits = [p for p in (call, site, status) if p]
+        if bits:
+            lines.append("      hold: " + " · ".join(bits))
+    return lines
+
+
 def summarize_doc(rank: int, doc: dict[str, Any], *, verbose: bool) -> str:
     ctx = doc.get("context", "?")
     pnx_root = doc.get("pnx") or {}
@@ -645,6 +682,8 @@ def summarize_doc(rank: int, doc: dict[str, Any], *, verbose: bool) -> str:
         bits.append("      " + " ".join(identifiers))
     if sid:
         bits.append(catalogue_fulldisplay_url(sid, context=str(ctx)))
+
+    bits.extend(summarize_delivery(doc))
 
     if verbose:
         isp = _one_line_rr(_strip_primo_subfields(_join_display(pnx_root, "ispartof")))
@@ -699,6 +738,7 @@ def run_search(args: argparse.Namespace) -> None:
         newspapers_active=not args.no_newspapers_boost,
         newspapers_search=args.newspapers_search,
         pc_availability=args.pc_availability,
+        skip_delivery=args.skip_delivery,
     )
     data = _api_get(url)
 
@@ -719,7 +759,7 @@ def run_search(args: argparse.Namespace) -> None:
     print()
     for i, doc in enumerate(docs, start=1):
         rank = args.offset + i
-        print(summarize_doc(rank, doc, verbose=args.verbose))
+        print(summarize_doc(rank, doc, verbose=args.verbose or args.skip_delivery == "N"))
         print()
 
 
@@ -731,7 +771,20 @@ def run_check(_args: argparse.Namespace) -> None:
     )
     data = _api_get(url)
     tot = (data.get("info") or {}).get("total")
-    print(f"OK — Primo endpoint reachable (sample total≈{tot}).")
+    token = _bl_token()
+    name = None
+    if token.count(".") >= 2:
+        try:
+            import base64
+
+            payload = token.split(".")[1]
+            pad = "=" * (-len(payload) % 4)
+            claims = json.loads(base64.urlsafe_b64decode(payload + pad))
+            name = claims.get("displayName") or claims.get("userName")
+        except (ValueError, json.JSONDecodeError, IndexError):
+            pass
+    who = f" as {name}" if name else ""
+    print(f"OK{who} — Primo endpoint reachable (sample total≈{tot}).")
 
 
 def main() -> None:
@@ -746,6 +799,7 @@ def main() -> None:
 
             examples:
               %(prog)s search "English Amongst the Persians"
+              %(prog)s search "Medical History of Persia Elgood" --local-first --skip-delivery N
               %(prog)s search --raw-q "creator,contains,Wright Denis" --limit 10
               %(prog)s resolve Denis Wright English amongst the Persians 1977
               %(prog)s resolve 0434878200 --creator \"Wright, Denis\"
@@ -808,6 +862,12 @@ def main() -> None:
         help="Print raw JSON response (same idea as fs_search.py --json)",
     )
     sr.add_argument("-v", "--verbose", action="store_true", help="Extra fields for remote hits")
+    sr.add_argument(
+        "--skip-delivery",
+        choices=("Y", "N"),
+        default="Y",
+        help="Primo skipDelivery (default Y). Use N to fetch shelfmark, storage site, and availability.",
+    )
     sr.set_defaults(func=run_search)
 
     rs = sub.add_parser(

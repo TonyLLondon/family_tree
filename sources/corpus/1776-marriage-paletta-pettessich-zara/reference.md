@@ -37,7 +37,7 @@ Field-level transcription (date, ages, parents of both parties, witnesses, paris
 
 ## People
 
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — likely granddaughter (b. 1799)
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — likely granddaughter (b. 1799)
 
 ## Genealogical position
 

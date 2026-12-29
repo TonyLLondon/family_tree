@@ -1,12 +1,21 @@
 id: chanco-cerpa-birth-actas-2026
-title: "Chanco — Cerpa birth actas from index hits (1890, 1898)"
+title: "Chanco — Cerpa branch + González Torres Ana Delia birth actas (1889–1898)"
 date: 1890-1898
 language: es
 description: >
-  FamilySearch register images for index-backed Chanco nacimientos:
-  Eulogio/Nicolas line (1890/1891) and Isabel (1898 inscrip. 131).
-  Supports libro 2/3 index pass; does not identify I348 groom Francisco.
+  FamilySearch Chanco nacimientos libro 3 browse: I348 birth still open (pos 35
+  insc 125 = Olga Rosa Fuentes 1889); I349 Ana Delia 1889/267 gap; collateral
+  Cerpa lines and audit frames.
 files:
   reference_md: reference.md
   isabel_1898: images/isabel-cerpa-birth-1898-Q24R-NBVC.jpg
   eulogio_1890: images/eulogio-cerpa-birth-1890-Q24R-TZ58.jpg
+  audit_1887_insc267_ml28_pos60: images/chanco-1887-nac-libro3-insc267-ml28-pos60.jpg
+  audit_1887_ark_after_pos59: images/i349-ark-after-pos59-PJ96-CH.jpg
+  transcription_ana_delia_1889: transcription-ana-delia-gonzalez-torres-birth-1889.en.md
+  olga_rosa_fuentes_1889_125: images/olga-rosa-fuentes-birth-1889-insc125-ml28-pos35-hires.jpg
+  transcription_olga_fuentes_1889_125: transcription-olga-rosa-fuentes-birth-1889-insc125.en.md
+  francisco_cerpa_1887_insc119_candidate: images/francisco-antonio-cerpa-birth-1887-insc119-ml28-pos34-hires.jpg
+  francisco_cerpa_1887_insc113_candidate: images/francisco-antonio-cerpa-birth-1887-insc113-ml28-pos33.jpg
+  transcription_francisco_insc119: transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md
+  transcription_francisco_insc113: transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md

@@ -35,7 +35,7 @@ Confirmation requires reading both this 1796 entry and the 1799 baptism entry, t
 
 ## People
 
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — likely daughter (b. 1799)
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — likely daughter (b. 1799)
 
 ## Genealogical position
 

@@ -8,11 +8,24 @@ remote:
   webpage_url: https://archive.org/details/sim_dental-digest_the-dental-digest_1902-08_8_8
   primary_pdf_url: https://archive.org/download/sim_dental-digest_the-dental-digest_1902-08_8_8/sim_dental-digest_the-dental-digest_1902-08_8_8.pdf
 files:
-  media_reference: media/docs/internet-archive/etienne-stump/dental-digest-1902-08-p77-stump.png
+  media_reference: media/docs/internet-archive/etienne-stump/sim_dental-digest_the-dental-digest_1902-08_8_8.pdf
+  pdf_markdown: extracted.pdf.md
   page_image_editorial: media/docs/internet-archive/etienne-stump/dental-digest-1902-08-p71-stump.png
   page_image_caption: media/docs/internet-archive/etienne-stump/dental-digest-1902-08-p77-stump.png
   page_image_ruling: media/docs/internet-archive/etienne-stump/dental-digest-1902-08-p82-stump.png
+  page_image_letter_693: images/printed-p693-stump-letter.png
+  page_image_letter_694: images/printed-p694-stump-letter.png
+  transcription: transcription.md
+  transcription_stump_letter_en: transcription-stump-letter.en.md
+  reference: reference.md
 people:
   - etienne-stump
 related:
   - dental-register-stump-mandamus-1902
+id: 1902-dental-digest-etienne-stump-mandamus
+fetches:
+  - kind: pdf
+    at: "2026-12-27T11:06:36Z"
+    sha256: 4df662aac07b5ae98a91cc193819e126e015309b951100a4ccc5cda08d5d35cf
+    bytes: 16585793
+    media_reference: media/docs/internet-archive/etienne-stump/sim_dental-digest_the-dental-digest_1902-08_8_8.pdf

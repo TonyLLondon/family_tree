@@ -9,7 +9,7 @@ Sources needed to deepen the William O'Byrne White and Gerald Sebastian White re
 **Resolved via London Gazette and War Office station lists** (no BL visit needed):
 - London Gazette, 15 Mar 1870, issue 23598, p. 1738 — "vice William O'Byrne White, appointed to 1st Foot" → **2nd Bn, 1st (Royal) Regiment of Foot (Royal Scots)**
 - Station lists: 2nd Bn/1st Foot at Jubbulpore from 1866 through at least 1879
-- See [sources/london-gazette-1870-white-1st-foot.md](../london-gazette-1870-white-1st-foot.md)
+- See [sources/london-gazette-1870-white-1st-foot.md](../corpus/london-gazette-1870-white-1st-foot/reference.md)
 
 **Campaign medals (Afghan War):** Internet Archive regimental history (`recordsroyalscots`) shows **2nd Bn/1st Foot detained at Jubbulpore** during 1878–1880 — **no frontier deployment**; Afghanistan 1878–80 medal **unlikely**. Corpus: [1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore](../corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/). Remaining gap: named medal roll or service file only.
 
@@ -30,10 +30,12 @@ Would give: exact dates of Gerald's tenure, appointment letter, and whether he c
 
 ## Priority 4 — Bombay marriage register, 1869
 
-**Ecclesiastical records, IOR/N/3 (Bombay Presidency, Bengal and Bombay registers)**
+**Ecclesiastical records, IOR/N/3 (Bombay Presidency)**
 William O'Byrne White × Catherine Mary Roche, 8 February 1869.
 A possible second "Cork marriage notice 18 Mar 1869" may be a newspaper announcement rather than a second ceremony — the Bombay civil register would settle this.
 Available on Findmypast and FamilySearch (partial).
+
+**BL searcharchives (2026-12-27):** [IOR/N/3/43](https://searcharchives.bl.uk/catalog/040-000116617) — *Bombay: Baptisms, Marriages, Burials*, **1869**, 1 volume. No QDL digitisation found. Registry: [tna-kew-holds-2026.md](../../research/tna-kew-holds-2026.md).
 
 ## Priority 5 — CO 762/110/12 — Matthew O'Byrne White, Irish Grants Committee (TNA)
 

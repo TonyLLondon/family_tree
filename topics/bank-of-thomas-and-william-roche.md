@@ -69,7 +69,7 @@ Thomas's brother William Roche MP is **not** in the direct line (he died unmarri
 - [Leinster Express, 22 Dec 1855 — Thomas Roche death](../sources/corpus/1855-leinster-express-thomas-roche-death/transcription.md) ([scan](../media/docs/1855-leinster-express-thomas-roche-death-elder-brother.png)) — "surviving partner of the late Bank of Thomas and William Roche, of Limerick."
 - [Limerick Chronicle / Limerick Leader — Roche merchant family roots](../sources/corpus/limerick-chronicle-roche-merchant-family/extracted.web.md) — Sharon Slater (2018): full Chronicle obituary of Thomas Roche, family structure, James Roche's biography.
 - Eoin O'Kelly, *The Old Private Banks and Bankers of Munster* — background to the 1820 crisis (cited in irishpapermoney.com).
-- Burke's *History of Commoners* (1833) — [Roche of Limerick](../sources/roche-of-limerick-forgotten-victorians.md): "William, M.P. for his native city of Limerick, and its first catholic representative."
+- Burke's *History of Commoners* (1833) — [Roche of Limerick](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md): "William, M.P. for his native city of Limerick, and its first catholic representative."
 - [Jim Kemmy, "James Roche," *The Old Limerick Journal* (French Edition)](../sources/corpus/james-roche-manual-excerpt/transcription.md) — "one of the four to survive the calamitous year of 1820"; Provincial Bank takeover dated 1 November 1825.
 
 ## People linked

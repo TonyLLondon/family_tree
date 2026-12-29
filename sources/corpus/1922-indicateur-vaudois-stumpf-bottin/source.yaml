@@ -1,0 +1,15 @@
+id: 1922-indicateur-vaudois-stumpf-bottin
+title: "Indicateur vaudois 1922 — Stumpf-Bottin, Henriette"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 170226
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 82d839650e4b4c7142f256d0d0eeed739242c65a9fe75fa157a28a13a609dfb0
+  bytes: 1252128
+  media_reference: media/docs/yverdon/indicateur-vaudois-1922-p328.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/indicateur-vaudois-1922-p328.jpg

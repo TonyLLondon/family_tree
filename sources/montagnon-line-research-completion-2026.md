@@ -76,14 +76,14 @@ This represents one of the **most extensively researched paternal lineages** in 
 ## Documentation
 
 **Source records created:**
-- [sources/corpus/francois-montagnon-baptism-1667/reference.md](sources/corpus/francois-montagnon-baptism-1667/reference.md)
-- [sources/corpus/jean-pierre-montagnon-burial-1737/reference.md](sources/corpus/jean-pierre-montagnon-burial-1737/reference.md)
+- [sources/corpus/1667-baptism-francois-montagnon/reference.md](corpus/1667-baptism-francois-montagnon/reference.md)
+- [sources/corpus/jean-pierre-montagnon-burial-1737/reference.md](corpus/jean-pierre-montagnon-burial-1737/reference.md)
 
 **Source Documentation:**
-- [sources/montagnon-paternal-lineage-extension-2026.md](sources/montagnon-paternal-lineage-extension-2026.md)
+- [sources/montagnon-paternal-lineage-extension-2026.md](montagnon-paternal-lineage-extension-2026.md)
 
 **People Page Updates:**
-- [people/jeanne-benigne-montagnon.md](people/jeanne-benigne-montagnon.md) - Comprehensive lineage documentation
+- [people/jeanne-benigne-montagnon.md](../people/jeanne-benigne-montagnon.md) - Comprehensive lineage documentation
 
 ## Research Conclusion
 

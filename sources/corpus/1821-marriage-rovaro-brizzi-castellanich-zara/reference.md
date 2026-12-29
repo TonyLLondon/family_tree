@@ -6,7 +6,7 @@ register: "Zadar — Marriages 1821"
 
 # Marriage register — Giuseppe Rovaro Brizzi & Anastasia Castellanich, 25 August 1821, Zadar
 
-Marriage of [Giuseppe Rovaro Brizzi](../../people/giuseppe-rovaro-brizzi.md) and [Anastasia Castellanich](../../people/anastasia-castellanich.md) on **25 August 1821** in Zara — date and parish cross-attested by the 1825 birth register of their daughter [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md), which records "matrimonio del 25 Agosto 1821" in this parish.
+Marriage of [Giuseppe Rovaro Brizzi](../../../people/giuseppe-rovaro-brizzi.md) and [Anastasia Castellanich](../../../people/anastasia-castellanich.md) on **25 August 1821** in Zara — date and parish cross-attested by the 1825 birth register of their daughter [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md), which records "matrimonio del 25 Agosto 1821" in this parish.
 
 ## What is documented (cross-attested)
 
@@ -27,9 +27,9 @@ Field-level transcription (witnesses, ages, parents of both parties, address at 
 
 ## People
 
-- [Giuseppe Rovaro Brizzi](../../people/giuseppe-rovaro-brizzi.md) — groom
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — bride
-- [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) — daughter (b. 1825)
+- [Giuseppe Rovaro Brizzi](../../../people/giuseppe-rovaro-brizzi.md) — groom
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — bride
+- [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) — daughter (b. 1825)
 
 ## Genealogical position
 

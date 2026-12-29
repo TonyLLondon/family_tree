@@ -1,0 +1,16 @@
+id: 1742-baptism-jeanne-elisabeth-borel-lutry
+title: "Lutry baptism register: Jeanne Elisabeth Borel, 12 August 1742"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-78-2
+  archive_ref: ACV Eb 78/2, p. 59
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 926e44fe996db66f88099ce43a76567e9db899d953152b26a727700718db0f18
+  bytes: 1467763
+  media_reference: media/docs/vaud-parish/ACV-Eb-78-2-p059-baptisms-1742.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-78-2-p059-baptisms-1742.jpg

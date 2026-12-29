@@ -10,9 +10,9 @@ First wife Mary had died between c. 1848 and March 1851.
 
 ## People
 
-- [Lewis Lewis](../people/lewis-lewis.md)
+- [Lewis Lewis](../../../people/lewis-lewis.md)
 
 ## Evidence
 
-- [Census image](../media/docs/1851-census-lewis-lewis-household-aberavon-ho107-2467.jpg)
+- [Census image](../../../media/docs/1851-census-lewis-lewis-household-aberavon-ho107-2467.jpg)
 - [transcription](transcription.md)

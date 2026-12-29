@@ -24,25 +24,25 @@ Three register pages from the Tallinn Dome Lutheran congregation (Toomkirik) rec
 
 ### 1. Marriage list (Getraute im Jahre 1868)
 
-- **Image:** [1868-marc-stump-olga-erbe-marriage-tallinn.jpg](../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-marriage-tallinn.jpg)
+- **Image:** [1868-marc-stump-olga-erbe-marriage-tallinn.jpg](../../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-marriage-tallinn.jpg)
 - **FamilySearch:** [6DQZ-6NCL](https://www.familysearch.org/ark:/61903/1:1:6DQZ-6NCL) — indexed as "Markus Franz Stamp"
 - **Image ARK:** 3:1:3Q9M-CSM1-VSDR-D
 - Entry #6, left page.
 
 ### 2. Betrothal and family register (Verlobte, Aufgebotene und Getraute im Jahre 1868)
 
-- **Image:** [1868-marc-stump-olga-erbe-family-register-tallinn.jpg](../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-family-register-tallinn.jpg)
+- **Image:** [1868-marc-stump-olga-erbe-family-register-tallinn.jpg](../../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-family-register-tallinn.jpg)
 - **FamilySearch:** [6DQZ-37PP](https://www.familysearch.org/ark:/61903/1:1:6DQZ-37PP) — indexed as "Markus Franz Slump"
 - **Image ARK:** 3:1:S3HT-6R73-T81
 - Entry #7. Names groom's profession and bride's father.
 
 ### 3. Second register page
 
-- **Image:** [1868-marc-stump-olga-erbe-register-2-tallinn.jpg](../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-register-2-tallinn.jpg)
+- **Image:** [1868-marc-stump-olga-erbe-register-2-tallinn.jpg](../../../media/docs/tallinn-stump/1868-marc-stump-olga-erbe-register-2-tallinn.jpg)
 - **FamilySearch:** [6DQZ-3J7C](https://www.familysearch.org/ark:/61903/1:1:6DQZ-3J7C) — indexed as "Markus Franz Humse"
 - **Image ARK:** 3:1:S3HT-DZ17-F5K
 
 ## People
 
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — groom
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — bride
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — groom
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — bride

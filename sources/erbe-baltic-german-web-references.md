@@ -1,6 +1,6 @@
 # Erbe / Eylandt — Baltic German line (web references)
 
-Secondary and tertiary **web** sources that corroborate or contextualize **[Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md)**, **[Emilie Ida Eylandt](../people/emilie-ida-eylandt.md)**, and their children including **[Olga Caroline Erbe](../people/olga-caroline-erbe.md)**. **Primary** vitals for Olga’s marriage to Stump and the Tallinn household remain the **[Estonian Biographical Center report (2005)](estonian-biographical-center-stump-report-2005.md)** and parish books.
+Secondary and tertiary **web** sources that corroborate or contextualize **[Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md)**, **[Emilie Ida Eylandt](../people/emilie-ida-eylandt.md)**, and their children including **[Olga Caroline Erbe](../people/olga-caroline-erbe.md)**. **Primary** vitals for Olga’s marriage to Stump and the Tallinn household remain the **[Estonian Biographical Center report (2005)](corpus/estonian-biographical-center-stump-report-2005/reference.md)** and parish books.
 
 ## Local source records (offline mirrors)
 
@@ -54,7 +54,7 @@ Standalone **Emilie** biographies (Wikipedia, Wikidata) were **not** located in 
 
 | Source | URL | Notes |
 |--------|-----|--------|
-| **Vault narrative + EBC** | [stories/stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md) §4 · [estonian-biographical-center-stump-report-2005.md](estonian-biographical-center-stump-report-2005.md) | **St. Petersburg** birth and **1868** Tallinn marriage to **Marc François Stump** come from **Legacy export + EBC**; not yet matched to a **BBLD** or **Wikipedia** article. |
+| **Vault narrative + EBC** | [stories/stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md) §4 · [estonian-biographical-center-stump-report-2005.md](corpus/estonian-biographical-center-stump-report-2005/reference.md) | **St. Petersburg** birth and **1868** Tallinn marriage to **Marc François Stump** come from **Legacy export + EBC**; not yet matched to a **BBLD** or **Wikipedia** article. |
 | **Open web (Mar 2026)** | — | Targeted searches did **not** surface a dedicated biography or newspaper corpus page for **“Olga Caroline Erbe”** / Stump under that string; treat **EBC**, parish books, and future **RA.EE** / **DIGAR** hits as the path forward. |
 
 **Sibling anchor (proves Erbe–Eylandt household in Reval):** [Eugen Edmund Erbe](../people/eugen-edmund-erbe.md) — tertiary bios: [English Wikipedia](https://en.wikipedia.org/wiki/Eugen_Edmund_Eduard_Erbe), [Estonian](https://et.wikipedia.org/wiki/Eugen_Erbe_(s%C3%BCndik)), [BBLD](https://bbld.de/GND1173663347), [Wikidata Q12362430](https://www.wikidata.org/wiki/Q12362430), [Commons category](https://commons.wikimedia.org/wiki/Category:Eugen_Edmund_Erbe).

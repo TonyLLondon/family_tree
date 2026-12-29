@@ -14,6 +14,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Globe, 13 October 1875 — The Shah of Persia's Physician: Queen grants licence to William Cormick](corpus/1875-globe-william-cormick-shah-physician/) — `1875-globe-william-cormick-shah-physician`
 - [1901 Census — Bottin household, Blomfield Road, Hammersmith, London](corpus/1901-census-bottin-household-hammersmith/) — `1901-census-bottin-household-hammersmith`
 - [Marriage — Alice Jeanne Olga Bottin & Ladislas Majewski, 12 September 1914, Liège](corpus/1914-marriage-alice-bottin-liege/) — `1914-marriage-alice-bottin-liege`
+- [Indicateur vaudois 1921 — Stumpf-Bottin, Henriette](corpus/1921-indicateur-vaudois-stumpf-bottin/) — `1921-indicateur-vaudois-stumpf-bottin`
+- [Indicateur vaudois 1922 — Stumpf-Bottin, Henriette](corpus/1922-indicateur-vaudois-stumpf-bottin/) — `1922-indicateur-vaudois-stumpf-bottin`
 - [امیر کبیر و ایران (Fereydoun Adamiyat)](corpus/adamiyat-amir-kabir-va-iran/) — `adamiyat-amir-kabir-va-iran`
 - [Adrian OSullivan - Espionage and Counterintelligence in Occupied Persia Iran 2015 Palgrave sample](corpus/adrian-osullivan-espionage-and-counterintelligen-3234f4d10b/) — `adrian-osullivan-espionage-and-counterintelligen-3234f4d10b`
 - [Alam & Eghbal Mehran (2024) — Qajar support for Armenians subject to Echmiadzin](corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/) — `alam-eghbal-2024-qajar-armenians-echmiadzin`
@@ -45,6 +47,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Eghbal Mehran, Alam and Avagyan (2025) — Iranian Armenians in the Iran-Russia Wars](corpus/eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran/) — `eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran`
 - [en-wikipedia-edward-burgess-merchant](corpus/en-wikipedia-edward-burgess-merchant/) — `en-wikipedia-edward-burgess-merchant`
 - [Etemad al-Saltanah chronicles — Burgess khilʿat passages (Ahlulbayt Library search excerpts)](corpus/etemad-saltanah-chronicles-burgess-khilat/) — `etemad-saltanah-chronicles-burgess-khilat`
+- [Étienne Stump × Henriette Bottin — FamilySearch marriage search (Dec 2026)](corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/) — `etienne-stump-henriette-bottin-fs-marriage-search-2026`
 - [FO correspondence index 1929 — Saginian / Cormick K13255](corpus/fo-index-1929-saginian-cormick-k13255/) — `fo-index-1929-saginian-cormick-k13255`
 - [Gabriele Yonan - Lest We Perish - Christian Assyrians Turkey and Persia 1996](corpus/gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3/) — `gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3`
 - [Henderson Burgess-Stump Family Tree (spreadsheet)](corpus/henderson-burgess-stump-family-tree/) — `henderson-burgess-stump-family-tree`
@@ -94,6 +97,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Persian-language research: portrait labelled Portrait of Tamar Saginian (attribution)](corpus/persia-tamar-saginian-portrait-persian-research/) — `persia-tamar-saginian-portrait-persian-research`
 - [The Portfolio (1836) — Charles Burgess, Brief Notice on northern Persia trade, addressed to T. H. Villiers](corpus/portfolio-1836-burgess-brief-notice-persia-villiers/) — `portfolio-1836-burgess-brief-notice-persia-villiers`
 - [Proche-Orient chrétien 1972 — Daoud Khan Saginian / Séguinoff (excerpt)](corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) — `proche-orient-chretien-1972-daoud-khan-saginian-seguinoff`
+- [Harvard Women's Worlds — Iran-i naw year 1 no. 25, 6 Ramadan 1327, p. 2 clipping](corpus/qajarwomen-iran-i-naw-1327-issue-25/) — `qajarwomen-iran-i-naw-1327-issue-25`
 - [تاریخ جراید و مجلات ایران جلد ۱ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol1/) — `sadre-hashemi-jarayed-iran-vol1`
 - [تاریخ جراید و مجلات ایران جلد ۲ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol2/) — `sadre-hashemi-jarayed-iran-vol2`
 - [تاریخ جراید و مجلات ایران جلد ۳ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol3/) — `sadre-hashemi-jarayed-iran-vol3`
@@ -146,6 +150,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Simeon(e) Addobbati — Kriegsarchiv / ÖStA typescript excerpts, Zara 1926 letter, grave (PNG)](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `addobbati-simeone-oesta-kriegsarchiv-excerpts`
 - [Antonio Zerauschek obituary — ZARA (A.N.D.A.Z.), Apr–May 1973](corpus/andaz-zara-1973-antonio-zerauschek-obituary/) — `andaz-zara-1973-antonio-zerauschek-obituary`
 - [ARHiNET — Općina Nin (fond HR-DAZD-12), Državni arhiv u Zadru](corpus/arhinet-hr-dazd-12-opcina-nin/) — `arhinet-hr-dazd-12-opcina-nin`
+- [DAZD — Boara × Carobbi marriage (Sv. Šime, 8 Aug 1849)](corpus/boara-carobbi-sv-sime-marriage-1849/) — `boara-carobbi-sv-sime-marriage-1849`
 - [Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave u Dalmaciji (Radovi HAZU Zadar, 2014)](corpus/celic-zadarsko-plemstvo-francuska-uprava/) — `celic-zadarsko-plemstvo-francuska-uprava`
 - [certi-ricordi-zerauschek-addobbati](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
 - [Dalbello — Gli albori consolari italiani (mentions I.R. postal assistant, Venetian civic families in Dalmatia)](corpus/dalbello-consular-italiani-spalato/) — `dalbello-consular-italiani-spalato`
@@ -261,14 +266,29 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1807-burial-hans-ulrich-stump-sulgen](corpus/1807-burial-hans-ulrich-stump-sulgen/) — `1807-burial-hans-ulrich-stump-sulgen`
 - [Family register — Jakob Stump and Jeanne Bonigne (Montagnon), Erlen, entry dated 25 Sep 1832](corpus/1832-family-register-jakob-stump-montagnon-erlen/) — `1832-family-register-jakob-stump-montagnon-erlen`
 - [Baptism of Markus Franz Stump, 25 April 1834, Erlen, Thurgau](corpus/1834-baptism-markus-franz-stump-erlen/) — `1834-baptism-markus-franz-stump-erlen`
+- [Feuille d'avis d'Yverdon, November 1835 — Jacob Stump, shoemaker](corpus/1835-feuille-yverdon-jacob-stump-shoemaker/) — `1835-feuille-yverdon-jacob-stump-shoemaker`
 - [Marriage of Markus Franz Stump and Olga Caroline Erbe, 22 June 1868, Tallinn Dome Church](corpus/1868-marriage-stump-erbe-tallinn-dome/) — `1868-marriage-stump-erbe-tallinn-dome`
 - [Baptism of Jean Jaque Herman Eugen Stump, 3 August 1869, Tallinn Dome Church](corpus/1869-baptism-jean-jaque-stump-tallinn/) — `1869-baptism-jean-jaque-stump-tallinn`
 - [Baptism of Arthur Roger Stump, 11 April 1871, Tallinn Dome Church](corpus/1871-baptism-arthur-roger-stump-tallinn/) — `1871-baptism-arthur-roger-stump-tallinn`
+- [Feuille d'avis de Sainte-Croix, August 1871 — marriage Jaccard × Stump](corpus/1871-sainte-croix-jaccard-stump-marriage/) — `1871-sainte-croix-jaccard-stump-marriage`
 - [Baptism of Marguerite Emilie Stump, 31 December 1872, Tallinn Dome Church](corpus/1872-baptism-marguerite-emilie-stump-tallinn/) — `1872-baptism-marguerite-emilie-stump-tallinn`
 - [Baptism of Antoinette Stump, 3 February 1874, Tallinn Dome Church](corpus/1874-baptism-antoinette-stump-tallinn/) — `1874-baptism-antoinette-stump-tallinn`
 - [Burial of Jean Jaque Herman Eugen Stump, 10 May 1874, Tallinn Dome Church](corpus/1874-burial-jean-jaque-stump-tallinn/) — `1874-burial-jean-jaque-stump-tallinn`
+- [Feuille d'avis de Sainte-Croix, 10 May 1876 — death of Émile Jaccard-Stump](corpus/1876-sainte-croix-emile-jaccard-stump-death/) — `1876-sainte-croix-emile-jaccard-stump-death`
 - [Baptism of Étienne Marc Theodore Stump, 6 April 1880, Tallinn Dome Church](corpus/1880-baptism-etienne-stump-tallinn/) — `1880-baptism-etienne-stump-tallinn`
+- [Journal d'Yverdon, February 1883 — death of Jean Jacob Stump](corpus/1883-journal-yverdon-jacob-stump-death/) — `1883-journal-yverdon-jacob-stump-death`
+- [Journal d'Yverdon, November 1889 — death of Jeanne Bénigne Stump](corpus/1889-journal-yverdon-jeanne-benigne-stump-death/) — `1889-journal-yverdon-jeanne-benigne-stump-death`
+- [Journal de Morges, October 1898 — Mlle Stump, Place du Manège](corpus/1898-journal-morges-louise-stump-manege/) — `1898-journal-morges-louise-stump-manege`
 - [The Dental Digest, August 1902 — Étienne Stump mandamus (German-American Dental College)](corpus/1902-dental-digest-etienne-stump-mandamus/) — `1902-dental-digest-etienne-stump-mandamus`
+- [Journal d'Yverdon, 18 April 1903 — Marc Stump death notice](corpus/1903-journal-yverdon-marc-stump-death-notice/) — `1903-journal-yverdon-marc-stump-death-notice`
+- [Le Peuple, 18 April 1903 — April death list naming Marc Stump](corpus/1903-le-peuple-marc-stump-death-list/) — `1903-le-peuple-marc-stump-death-list`
+- [Yverdon civil death register, 16 April 1903 — Marc François Stump, act 73](corpus/1903-yverdon-civil-death-marc-stump/) — `1903-yverdon-civil-death-marc-stump`
+- [Le Peuple, 28 October 1905 — death of Auguste Stump](corpus/1905-le-peuple-auguste-stump-death/) — `1905-le-peuple-auguste-stump-death`
+- [Journal d'Yverdon, 7 April 1908 — death of Marie Jaccard-Stump](corpus/1908-journal-yverdon-jaccard-stump-death-notice/) — `1908-journal-yverdon-jaccard-stump-death-notice`
+- [Journal de Morges, March 1910 — death of Louise Stump](corpus/1910-journal-morges-louise-stump-death/) — `1910-journal-morges-louise-stump-death`
+- [Journal de Morges, 17 March 1911 — legacy of Mlle Stump](corpus/1911-journal-morges-louise-stump-legacy/) — `1911-journal-morges-louise-stump-legacy`
+- [Journal de Morges, November 1911 — birth of Théodore-Roger Stump](corpus/1911-journal-morges-theodore-stump-birth/) — `1911-journal-morges-theodore-stump-birth`
+- [Journal de Morges, February 1920 — birth of Jacques-Armand Stump](corpus/1920-journal-morges-jacques-stump-birth/) — `1920-journal-morges-jacques-stump-birth`
 - [James E. Baum, Hunting the Wild Ass (The Atlantic, August 1931) — Swiss doctor Stump](corpus/atlantic-1931-baum-stump-wild-ass/) — `atlantic-1931-baum-stump-wild-ass`
 - [augustin-stump-baptism-1628](corpus/augustin-stump-baptism-1628/) — `augustin-stump-baptism-1628`
 - [AustriaWiki: Eugen Edmund Erbe](corpus/austria-wiki-eugen-edmund-erbe/) — `austria-wiki-eugen-edmund-erbe`
@@ -281,6 +301,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [blasius-stump-christening-1631](corpus/blasius-stump-christening-1631/) — `blasius-stump-christening-1631`
 - [caspar-stump-baptism-1662](corpus/caspar-stump-baptism-1662/) — `caspar-stump-baptism-1662`
 - [caspar-stump-marriage-anna-schuemperli](corpus/caspar-stump-marriage-anna-schuemperli/) — `caspar-stump-marriage-anna-schuemperli`
+- [chicago-city-directory-1902-etienne-stump](corpus/chicago-city-directory-1902-etienne-stump/) — `chicago-city-directory-1902-etienne-stump`
 - [conradt-stumpp-burial-1560](corpus/conradt-stumpp-burial-1560/) — `conradt-stumpp-burial-1560`
 - [cunrat-stump-family-1534](corpus/cunrat-stump-family-1534/) — `cunrat-stump-family-1534`
 - [Cabinet minute, 3 Mehr 1297: 1,300 tomans to Dr Eshtomp (Stump) for a dental school](corpus/davoudabadi-1297-eshtomp-dental-school/) — `davoudabadi-1297-eshtomp-dental-school`
@@ -367,45 +388,58 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Family register — Antoine Chenevard × Françoise Mestral, 4 March 1688, Céligny](corpus/1688-family-register-chenevard-mestral-celigny/) — `1688-family-register-chenevard-mestral-celigny`
 - [Quaker Burial Register: Agnes Brathwaite (wife of George), Swarthmoor, 1694](corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/) — `1694-quaker-burial-agnes-brathwaite-swarthmoor`
 - [1720-marriage-register-chenevard-nerfin-celigny](corpus/1720-marriage-register-chenevard-nerfin-celigny/) — `1720-marriage-register-chenevard-nerfin-celigny`
+- [Grancy baptism register: Anne Marie Charlotte Dumont, 7 April 1726](corpus/1726-baptism-charlotte-dumont-grancy/) — `1726-baptism-charlotte-dumont-grancy`
 - [1732-baptism-jaqueline-suzanne-chenevard-celigny](corpus/1732-baptism-jaqueline-suzanne-chenevard-celigny/) — `1732-baptism-jaqueline-suzanne-chenevard-celigny`
+- [Aubonne burial register: Jean François Montagnon, 15 September 1732](corpus/1732-burial-jean-francois-montagnon-aubonne/) — `1732-burial-jean-francois-montagnon-aubonne`
 - [Burial — Antoine Chenevard, 24 July 1733, Céligny](corpus/1733-burial-antoine-chenevard-celigny/) — `1733-burial-antoine-chenevard-celigny`
 - [1735-baptism-margaretha-jung-sulgen](corpus/1735-baptism-margaretha-jung-sulgen/) — `1735-baptism-margaretha-jung-sulgen`
+- [Savigny marriage register: Borel and Cardinaux, 26 January 1735](corpus/1735-marriage-borel-cardinaux-savigny/) — `1735-marriage-borel-cardinaux-savigny`
 - [1742-baptism-hans-conrad-haag-hüttwilen](corpus/1742-baptism-hans-conrad-haag-hüttwilen/) — `1742-baptism-hans-conrad-haag-hüttwilen`
-- [1742-burial-jeane-marechal-montagnon-aubonne](corpus/1742-burial-jeane-marechal-montagnon-aubonne/) — `1742-burial-jeane-marechal-montagnon-aubonne`
+- [Lutry baptism register: Jeanne Elisabeth Borel, 12 August 1742](corpus/1742-baptism-jeanne-elisabeth-borel-lutry/) — `1742-baptism-jeanne-elisabeth-borel-lutry`
+- [Aubonne burial register: Jeane Marechal, 11 July 1742](corpus/1742-burial-jeane-marechal-montagnon-aubonne/) — `1742-burial-jeane-marechal-montagnon-aubonne`
 - [1743-baptism-margaretha-freyenmuth-wigoltingen](corpus/1743-baptism-margaretha-freyenmuth-wigoltingen/) — `1743-baptism-margaretha-freyenmuth-wigoltingen`
+- [Gimel baptism register: Jean Nicolas Dumartheray, January 1745](corpus/1745-baptism-jean-nicolas-dumartheray/) — `1745-baptism-jean-nicolas-dumartheray`
 - [1745-burial-francois-louis-montagnon-aubonne](corpus/1745-burial-francois-louis-montagnon-aubonne/) — `1745-burial-francois-louis-montagnon-aubonne`
 - [1747-burial-benjamin-chenevard-celigny](corpus/1747-burial-benjamin-chenevard-celigny/) — `1747-burial-benjamin-chenevard-celigny`
+- [Aubonne burial register: Jeane Elizabeth Cusin, 4 December 1753](corpus/1753-burial-jeane-elizabeth-cusin-aubonne/) — `1753-burial-jeane-elizabeth-cusin-aubonne`
 - [1761-family-register-montagnon-chenevard](corpus/1761-family-register-montagnon-chenevard/) — `1761-family-register-montagnon-chenevard`
 - [1764-baptism-henri-samuel-montagnon-aubonne](corpus/1764-baptism-henri-samuel-montagnon-aubonne/) — `1764-baptism-henri-samuel-montagnon-aubonne`
 - [1765-marriage-haag-freyenmuth](corpus/1765-marriage-haag-freyenmuth/) — `1765-marriage-haag-freyenmuth`
-- [1767-family-register-dumartheray-borel](corpus/1767-family-register-dumartheray-borel/) — `1767-family-register-dumartheray-borel`
+- [Gimel marriage register: Dumartheray × Borel, 4 August 1767](corpus/1767-family-register-dumartheray-borel/) — `1767-family-register-dumartheray-borel`
 - [1772-burial-jean-michel-montagnon](corpus/1772-burial-jean-michel-montagnon/) — `1772-burial-jean-michel-montagnon`
-- [1775-baptism-jeanne-francoise-dumartheray](corpus/1775-baptism-jeanne-francoise-dumartheray/) — `1775-baptism-jeanne-francoise-dumartheray`
+- [Gimel death register: Jaques Dumartheray, 6 May 1773](corpus/1773-death-jaques-dumartheray/) — `1773-death-jaques-dumartheray`
+- [Gimel baptism register: Jeanne Françoise Dumartheray, born 3 March 1775](corpus/1775-baptism-jeanne-francoise-dumartheray/) — `1775-baptism-jeanne-francoise-dumartheray`
+- [Aubonne baptism register: Louis Montagnon, born 11 April 1776](corpus/1776-baptism-louis-montagnon-aubonne/) — `1776-baptism-louis-montagnon-aubonne`
 - [Baptism — Morgan Morgans, Llywel, 27 December 1776](corpus/1776-baptism-morgan-morgans-llywel/) — `1776-baptism-morgan-morgans-llywel`
 - [1778-burial-jean-francois-montagnon-aubonne](corpus/1778-burial-jean-francois-montagnon-aubonne/) — `1778-burial-jean-francois-montagnon-aubonne`
 - [Marriage of William Lewis and Mary David, 10 September 1780, Briton Ferry](corpus/1780-marriage-william-lewis-mary-david-briton-ferry/) — `1780-marriage-william-lewis-mary-david-briton-ferry`
-- [1786-burial-j-louis-montagnon-aubonne](corpus/1786-burial-j-louis-montagnon-aubonne/) — `1786-burial-j-louis-montagnon-aubonne`
+- [Aubonne burial register: J. Louis Montagnon and his wife, 1786](corpus/1786-burial-j-louis-montagnon-aubonne/) — `1786-burial-j-louis-montagnon-aubonne`
 - [Christening — Margaret David, Conwil-gaio, 20 Apr 1787](corpus/1787-christening-margaret-david-conwil-gaio/) — `1787-christening-margaret-david-conwil-gaio`
 - [Baptism of William Stephen, 9 May 1790, Llandybie](corpus/1790-baptism-william-stephen-llandybie/) — `1790-baptism-william-stephen-llandybie`
 - [Baptism of David Lewis, 7 January 1794, Briton Ferry](corpus/1794-baptism-david-lewis-briton-ferry/) — `1794-baptism-david-lewis-briton-ferry`
 - [Baptism — Thomas Morgan, Llywel, 15 February 1794](corpus/1794-baptism-thomas-morgan-llywel/) — `1794-baptism-thomas-morgan-llywel`
 - [Baptism — William Morgan, Llywel, 15 September 1795](corpus/1795-baptism-william-morgan-llywel/) — `1795-baptism-william-morgan-llywel`
 - [1803-burial-hans-conrad-haag-hüttwilen](corpus/1803-burial-hans-conrad-haag-hüttwilen/) — `1803-burial-hans-conrad-haag-hüttwilen`
-- [1805-baptism-jeanne-benigne-montagnon](corpus/1805-baptism-jeanne-benigne-montagnon/) — `1805-baptism-jeanne-benigne-montagnon`
+- [Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805](corpus/1805-baptism-jeanne-benigne-montagnon/) — `1805-baptism-jeanne-benigne-montagnon`
+- [Aubonne marriage, 17 May 1805 — Louis Montagnon and Jeanne Françoise Dumartheray](corpus/1805-marriage-montagnon-dumartheray-aubonne/) — `1805-marriage-montagnon-dumartheray-aubonne`
 - [1807-burial-margaretha-jung-sulgen](corpus/1807-burial-margaretha-jung-sulgen/) — `1807-burial-margaretha-jung-sulgen`
 - [Banns/Marriage of Henry Prichard and Gwenllian Harries, 27 November 1807, Neath St Thomas](corpus/1807-marriage-henry-prichard-gwenllian-harries-neath/) — `1807-marriage-henry-prichard-gwenllian-harries-neath`
 - [Baptism of Mary Prichard, 4 July 1808, Neath St Thomas](corpus/1808-baptism-mary-prichard-neath/) — `1808-baptism-mary-prichard-neath`
+- [Aubonne baptism, 10 September 1809 — Montagnon × Dumartheray](corpus/1809-baptism-montagnon-aubonne-parents/) — `1809-baptism-montagnon-aubonne-parents`
 - [Marriage of David Lewis and Ann Davies, 23 May 1812, Briton Ferry](corpus/1812-marriage-david-lewis-ann-davies-briton-ferry/) — `1812-marriage-david-lewis-ann-davies-briton-ferry`
 - [Baptism of Lewis Lewis, Briton Ferry, 14 March 1813](corpus/1813-baptism-lewis-lewis-briton-ferry/) — `1813-baptism-lewis-lewis-briton-ferry`
 - [Parish marriage — David Griffiths and Margaret Davies, Llywell, 22 December 1815](corpus/1815-marriage-david-griffiths-margaret-davies-llywell/) — `1815-marriage-david-griffiths-margaret-davies-llywell`
 - [Christening — John Griffiths, Llywel, 4 February 1816](corpus/1816-christening-john-griffiths-llywel/) — `1816-christening-john-griffiths-llywel`
 - [1817-burial-jean-louis-montagnon](corpus/1817-burial-jean-louis-montagnon/) — `1817-burial-jean-louis-montagnon`
+- [Gimel death register: Jeanne Elisabeth Borel, 15 January 1817](corpus/1817-death-jeanne-elisabeth-borel/) — `1817-death-jeanne-elisabeth-borel`
 - [Marriage of Thomas Morgan and Charlotte Davies, 5 July 1823, Aberystruth](corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/) — `1823-marriage-thomas-morgan-charlotte-davies-aberystruth`
 - [Parish Baptism — Keziah Morgan, 4 Jul 1824, Aberystruth](corpus/1824-baptism-keziah-morgan-aberystruth/) — `1824-baptism-keziah-morgan-aberystruth`
 - [Baptism of Rachel Stephen, Llanarthne, 9 October 1825](corpus/1825-baptism-rachel-stephen-llanarthne/) — `1825-baptism-rachel-stephen-llanarthne`
 - [Baptism — Ann Mainwaring, 16 July 1826, St Mary's, Swansea](corpus/1826-baptism-ann-mainwaring-swansea/) — `1826-baptism-ann-mainwaring-swansea`
+- [Gimel civil death register: Gabriel Nicolas Dumartheray, 9 March 1828](corpus/1828-death-gabriel-nicolas-dumartheray/) — `1828-death-gabriel-nicolas-dumartheray`
 - [Non-Conformist Baptisms — Thomas Griffiths (1830) and Thomas Griffith (1828), Saron Independent, Llywell, Breconshire](corpus/1830-baptism-thomas-griffiths-saron-llywell/) — `1830-baptism-thomas-griffiths-saron-llywell`
 - [Marriage — William Morgan × Sarah Watkins, Llanfair-ar-y-bryn, 24 October 1831](corpus/1831-marriage-william-morgan-sarah-watkins/) — `1831-marriage-william-morgan-sarah-watkins`
+- [Aubonne civil death register: Louis Montagnon, 4 October 1833](corpus/1833-death-louis-montagnon/) — `1833-death-louis-montagnon`
 - [Marriage of Lewis Lewis and Mary Ann Prichard, Briton Ferry, 28 June 1834](corpus/1834-marriage-lewis-lewis-prichard-briton-ferry/) — `1834-marriage-lewis-lewis-prichard-briton-ferry`
 - [Peter Martin baptism, Bexley, 23 Feb 1840](corpus/1840-bexley-baptism-peter-martin/) — `1840-bexley-baptism-peter-martin`
 - [1841 Census — George Coolbear, apprentice carpenter with Stebbings, Hamlet of Bicknacre, Danbury, Essex](corpus/1841-census-coolbear-bicknacre/) — `1841-census-coolbear-bicknacre`
@@ -476,6 +510,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Larceny — Thomas Cushen, tramping labourer](corpus/1884-merthyr-express-thomas-cushen-larceny/) — `1884-merthyr-express-thomas-cushen-larceny`
 - [Burial — Sarah Morgan, St Fagan's, Aberdare, 27 June 1887](corpus/1887-burial-sarah-morgan-aberdare/) — `1887-burial-sarah-morgan-aberdare`
 - [GRO Death Index — Thomas Cushen, Q3 1889, Merthyr Tydfil](corpus/1889-death-thomas-cushen-merthyr/) — `1889-death-thomas-cushen-merthyr`
+- [Journal d'Yverdon, July 1889 — death of Marguerite Jaccard](corpus/1889-journal-yverdon-marguerite-jaccard-death/) — `1889-journal-yverdon-marguerite-jaccard-death`
 - [1890-birth-abraham-cerpa-chanco](corpus/1890-birth-abraham-cerpa-chanco/) — `1890-birth-abraham-cerpa-chanco`
 - [1891 Census of England & Wales — Glan Road, Aberdare (David Lewis household, schedule 41)](corpus/1891-census-aberdare-david-lewis/) — `1891-census-aberdare-david-lewis`
 - [1891 Census — Coolbear household, St Peter, Maldon, Essex](corpus/1891-census-coolbear-maldon/) — `1891-census-coolbear-maldon`
@@ -485,6 +520,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1891 Census — Martin household, Orpington, Kent](corpus/1891-census-martin-orpington/) — `1891-census-martin-orpington`
 - [Maldon County Court — Coolbear greens dispute](corpus/1891-chelmsford-chronicle-coolbear-maldon-county-court/) — `1891-chelmsford-chronicle-coolbear-maldon-county-court`
 - [1895-death-laureano-cerpa-orellana-chanco](corpus/1895-death-laureano-cerpa-orellana-chanco/) — `1895-death-laureano-cerpa-orellana-chanco`
+- [Journal d'Yverdon, 29 May 1895 — death of Jeanne Jaccard](corpus/1895-journal-yverdon-jeanne-jaccard-death/) — `1895-journal-yverdon-jeanne-jaccard-death`
 - [Looking Ahead — Paddington Times, 22 October 1897](corpus/1897-paddington-times-knecht-subsidence-chichester/) — `1897-paddington-times-knecht-subsidence-chichester`
 - [Paddington Times, 30 September 1898 — Death and obituary of George Knecht, Paddington vestryman](corpus/1898-paddington-times-george-knecht-death-obituary/) — `1898-paddington-times-george-knecht-death-obituary`
 - [1900-death-cerpa-villegas-chanco](corpus/1900-death-cerpa-villegas-chanco/) — `1900-death-cerpa-villegas-chanco`
@@ -497,6 +533,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [A Builder's Claim — Paddington Times, 15 May 1903](corpus/1903-paddington-times-knecht-builders-claim/) — `1903-paddington-times-knecht-builders-claim`
 - [A Couple of Deserters — Thomas Cushen and John Keefe](corpus/1906-merthyr-express-thomas-cushen-deserter/) — `1906-merthyr-express-thomas-cushen-deserter`
 - [GRO Death Index — David Cushen, Q3 1907, Merthyr Tydfil](corpus/1907-death-david-cushen-merthyr-tydfil/) — `1907-death-david-cushen-merthyr-tydfil`
+- [Journal d'Yverdon, 9 April 1908 — deaths registered in April](corpus/1908-journal-yverdon-deces-april/) — `1908-journal-yverdon-deces-april`
 - [Paddington Times / Kilburn Times / Daily Telegraph, November 1908 — Inquest on Eliza Knecht, gas suffocation at 19 Chichester Road](corpus/1908-paddington-times-eliza-knecht-gas-suffocation/) — `1908-paddington-times-eliza-knecht-gas-suffocation`
 - [1911 Census — Annie Fensom, boarder at 17 North Road, Holloway](corpus/1911-census-annie-fensom-holloway/) — `1911-census-annie-fensom-holloway`
 - [1911 Census — Fensom household, 9 Hope Street, Lower Holloway](corpus/1911-census-fensom-hope-street/) — `1911-census-fensom-hope-street`
@@ -534,7 +571,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Cartilla del Retornado Nº 3 — Nómina de Personas con Prohibición de Ingreso](corpus/cartilla-retornado-prohibicion-ingreso-1985/) — `cartilla-retornado-prohibicion-ingreso-1985`
 - [Estad(i)o Nacional de Chile: más de 400 mujeres detenidas](corpus/cctt-mujeres-estadio-nacional-2018/) — `cctt-mujeres-estadio-nacional-2018`
 - [Freemasonry and fraternalism in the Middle East](corpus/cemoti-intro19-footnote-url/) — `cemoti-intro19-footnote-url`
-- [Chanco — Cerpa birth actas from index hits (1890, 1898)](corpus/chanco-cerpa-birth-actas-2026/) — `chanco-cerpa-birth-actas-2026`
+- [Chanco — Cerpa branch + González Torres Ana Delia birth actas (1889–1898)](corpus/chanco-cerpa-birth-actas-2026/) — `chanco-cerpa-birth-actas-2026`
 - [Chanco catalog 14290 — digitized register coverage (Nov 2026)](corpus/chanco-fs-register-coverage-2026/) — `chanco-fs-register-coverage-2026`
 - [Chanco civil registry index — Cerpa × González / Garrido marriages (1900, 1909)](corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/) — `chanco-index-cerpa-gonzalez-marriages-1900-1909`
 - [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/) — `chile-cerpa-line-extension-2026`
@@ -546,6 +583,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [dumartheray-borel-maternal-extension-2026](corpus/dumartheray-borel-maternal-extension-2026/) — `dumartheray-borel-maternal-extension-2026`
 - [Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili) excerpt](corpus/dumin-1998-georgian-princes-saginov/) — `dumin-1998-georgian-princes-saginov`
 - [early-montagnon-montard-lineage-1550s-1630s](corpus/early-montagnon-montard-lineage-1550s-1630s/) — `early-montagnon-montard-lineage-1550s-1630s`
+- [Abolhassan Ebtehaj — Khaterat ( خاطرات ابوالحسن ابتهاج )](corpus/ebtehaj-khatirat-abolhassan/) — `ebtehaj-khatirat-abolhassan`
 - [تحلیل گفتمانی اصلاحات امیرکبیر در متون منتخب روزنامه وقایع اتفاقیه](corpus/ensani-2014-discourse-amir-kabir-vaqaye/) — `ensani-2014-discourse-amir-kabir-vaqaye`
 - [Nómina de Exonerados Políticos — Montos Pagados Julio 2010](corpus/exonerados-politicos-transparencia-2010/) — `exonerados-politicos-transparencia-2010`
 - [fa-wikipedia-vaqaye-ettefaqiye](corpus/fa-wikipedia-vaqaye-ettefaqiye/) — `fa-wikipedia-vaqaye-ettefaqiye`
@@ -553,7 +591,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [family-register-louis-montagnon-dumartheray](corpus/family-register-louis-montagnon-dumartheray/) — `family-register-louis-montagnon-dumartheray`
 - [felipe-escobar-death-1895](corpus/felipe-escobar-death-1895/) — `felipe-escobar-death-1895`
 - [francisco-cerpa-death-1895](corpus/francisco-cerpa-death-1895/) — `francisco-cerpa-death-1895`
-- [francois-montagnon-baptism-1667](corpus/francois-montagnon-baptism-1667/) — `francois-montagnon-baptism-1667`
+- [Francisco Pérez × Soraida Escobar — FS indexed civil marriage search (Dec 2026)](corpus/francisco-perez-soraida-fs-indexed-search-2026/) — `francisco-perez-soraida-fs-indexed-search-2026`
 - [Jose Antonio Cerpa + Tomasa Mendez Marriage Connection](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/) — `fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez`
 - [Manuela Cerpa Muñoz (1764-1844) Maule Region Burial](corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/) — `fs-6bv5-21lg-manuela-cerpa-munoz-1764`
 - [fs-6jlx-q9q9-blas-cerpa-death-1888](corpus/fs-6jlx-q9q9-blas-cerpa-death-1888/) — `fs-6jlx-q9q9-blas-cerpa-death-1888`
@@ -574,6 +612,9 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Ordine della Milizia Aurata o dello Speron d'Oro — Wikipedia compilation (2009)](corpus/golden-spur-order-wikipedia-2009/) — `golden-spur-order-wikipedia-2009`
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
+- [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–148](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
+- [Huerta del Maule (Linares) catalog 36356 — FS civil coverage (Dec 2026)](corpus/huerta-del-maule-fs-coverage-2026/) — `huerta-del-maule-fs-coverage-2026`
+- [Huerta del Maule parish catalog 52158 — FS coverage (Dec 2026)](corpus/huerta-parish-fs-coverage-2026/) — `huerta-parish-fs-coverage-2026`
 - [Hungaricana — Kriegs-Marine / Schematismus 1909, pp. 169–172 (Landwehr brigade excerpt)](corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/) — `hungaricana-kriegsmarine-schematismus-1909-pp169-172`
 - [Hungaricana — Militär-Almanach/Schematismus 1887, pp. 471–472 (officer list excerpt)](corpus/hungaricana-militar-almanach-1887-pp471-472/) — `hungaricana-militar-almanach-1887-pp471-472`
 - [Imperial Gerold: titled families — Saginov (Saginashvili)](corpus/imperialgerold-saginov-princely/) — `imperialgerold-saginov-princely`
@@ -585,7 +626,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [irishpapermoney-crisis-of-1820](corpus/irishpapermoney-crisis-of-1820/) — `irishpapermoney-crisis-of-1820`
 - [jean-gabriel-dumartheray-baptism-1753](corpus/jean-gabriel-dumartheray-baptism-1753/) — `jean-gabriel-dumartheray-baptism-1753`
 - [jean-jacques-dumartherey-baptism-1643](corpus/jean-jacques-dumartherey-baptism-1643/) — `jean-jacques-dumartherey-baptism-1643`
-- [jean-pierre-montagnon-burial-1737](corpus/jean-pierre-montagnon-burial-1737/) — `jean-pierre-montagnon-burial-1737`
+- [Aubonne burial register: Jean Pierre Montagnon, 5 March 1737](corpus/jean-pierre-montagnon-burial-1737/) — `jean-pierre-montagnon-burial-1737`
 - [jehan-jacque-borrel-baptism-1599](corpus/jehan-jacque-borrel-baptism-1599/) — `jehan-jacque-borrel-baptism-1599`
 - [johannes-jung-baptism-1667](corpus/johannes-jung-baptism-1667/) — `johannes-jung-baptism-1667`
 - [johannes-mockh-baptism-1661](corpus/johannes-mockh-baptism-1661/) — `johannes-mockh-baptism-1661`
@@ -598,11 +639,13 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [keep-britain-tidy-history](corpus/keep-britain-tidy-history/) — `keep-britain-tidy-history`
 - [keep-britain-tidy-wikipedia](corpus/keep-britain-tidy-wikipedia/) — `keep-britain-tidy-wikipedia`
 - [Naturalisation certificate of George Knecht, 1864](corpus/knecht-george-naturalisation-1864/) — `knecht-george-naturalisation-1864`
+- [Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)](corpus/korf-vospominanie-o-persii-1834-1835-rgo/) — `korf-vospominanie-o-persii-1834-1835-rgo`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`
 - [L'Adige — Lewis lace collection sold to Provincia di Trento (Dec 2006, two articles)](corpus/ladige-2006-lewis-lace-collection-trento/) — `ladige-2006-lewis-lace-collection-trento`
 - [Linares (city) catalog 96018 — digitized civil register coverage (Dec 2026)](corpus/linares-fs-register-coverage-2026/) — `linares-fs-register-coverage-2026`
 - [Linares San Ambrosio parish catalog 17546 — FS coverage (Dec 2026)](corpus/linares-parish-fs-coverage-2026/) — `linares-parish-fs-coverage-2026`
 - [loc-authority-keep-britain-tidy-group](corpus/loc-authority-keep-britain-tidy-group/) — `loc-authority-keep-britain-tidy-group`
+- [Longaví (Linares) catalog 225591 — FS civil metadata (Dec 2026)](corpus/longavi-fs-coverage-2026/) — `longavi-fs-coverage-2026`
 - [luxardo-history](corpus/luxardo-history/) — `luxardo-history`
 - [mabricio-marianjel-isabel-mora-death-1888](corpus/mabricio-marianjel-isabel-mora-death-1888/) — `mabricio-marianjel-isabel-mora-death-1888`
 - [La prohibición de vivir en la patria: El exilio chileno 1973–1990](corpus/malaespina-exilio-chileno-1973-1990/) — `malaespina-exilio-chileno-1973-1990`
@@ -612,6 +655,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Abdollah Mustowfi — Mahmoudieh, Mohammadieh, and Dr. Stemp (Sharh-e Zendegani-ye Man, vol. 1, p. 51)](corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — `mustowfi-mahmoudieh-dr-stemp-dli-508037`
 - [Nice S. Bartolomeo — Baudoin / Barbé surname cluster (browse pass Nov 2026)](corpus/nice-baudoin-giuseppa-search-2026/) — `nice-baudoin-giuseppa-search-2026`
 - [Nice S. Bartolomeo — Gilli / Baudoin follow-up browse (Nov 2026)](corpus/nice-gilli-baudouin-followup-2026/) — `nice-gilli-baudouin-followup-2026`
+- [Nirivilo civil catalog 14481 — FS coverage (Dec 2026)](corpus/nirivilo-fs-coverage-2026/) — `nirivilo-fs-coverage-2026`
 - [Nobility.pro: Saginashvili princely house](corpus/nobility-pro-saginashvili/) — `nobility-pro-saginashvili`
 - [NPLG biographical dictionary: Alexander Saginov / Saginashvili](corpus/nplg-alexander-saginashvili/) — `nplg-alexander-saginashvili`
 - [Report on the Situation of Human Rights in Chile — Chapter VI(a): Right of Residence and Movement](corpus/oas-iachr-chile-1985-residence-movement/) — `oas-iachr-chile-1985-residence-movement`
@@ -631,6 +675,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Russia-Armenia: Battle of Arpachai (Saginov as Tiflis Armenian)](corpus/russia-armenia-arpachai-99920/) — `russia-armenia-arpachai-99920`
 - [Russia-Armenia: Saginov article 21663](corpus/russia-armenia-saginov-21663/) — `russia-armenia-saginov-21663`
 - [Obituary notices for Samuel Lewis (d. 7 Aug 1967)](corpus/samuel-lewis-obituary-1967/) — `samuel-lewis-obituary-1967`
+- [San Javier civil catalog 26728 — FS coverage (Dec 2026)](corpus/san-javier-fs-coverage-2026/) — `san-javier-fs-coverage-2026`
 - [Simin Daneshvar, Savushun — English trans. M. R. Ghanoonparvar (Mage), pp. 366–367 (Dr. Schtomp, false teeth)](corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) — `savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367`
 - [schuemperli-ancestry-extension-2026](corpus/schuemperli-ancestry-extension-2026/) — `schuemperli-ancestry-extension-2026`
 - [sebastien-montagnon-family-records](corpus/sebastien-montagnon-family-records/) — `sebastien-montagnon-family-records`
@@ -648,6 +693,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Nómina de Prisioneros Políticos y Torturados — Comisión Asesora para la Calificación de Detenidos Desaparecidos, Ejecutados Políticos y Víctimas de Prisión Política y Tortura (Valech II, 2011)](corpus/valech-ii-nomina-victimas/) — `valech-ii-nomina-victimas`
 - [valentin-perez-death-1892](corpus/valentin-perez-death-1892/) — `valentin-perez-death-1892`
 - [Vallancey, *Collectanea de Rebus Hibernicis*, vol. I, pp. 568–571](corpus/vallancey-collectanea-vol1-obrien-arran/) — `vallancey-collectanea-vol1-obrien-arran`
+- [Villa Alegre (Linares) catalog 36252 — FS civil index coverage (Dec 2026)](corpus/villa-alegre-fs-coverage-2026/) — `villa-alegre-fs-coverage-2026`
+- [Villa Alegre parish catalog 52291 — FS coverage (Dec 2026)](corpus/villa-alegre-parish-fs-coverage-2026/) — `villa-alegre-parish-fs-coverage-2026`
 - [Per Maria Callas questa villa è una catapecchia](corpus/villa-callas-catapecchia-magazine-c1959/) — `villa-callas-catapecchia-magazine-c1959`
 - [Wikipedia: Anton II of Georgia](corpus/wikipedia-anton-ii-of-georgia/) — `wikipedia-anton-ii-of-georgia`
 - [Wikipedia: Eskandar Khan Setkhanian](corpus/wikipedia-eskandar-khan-setkhanian/) — `wikipedia-eskandar-khan-setkhanian`

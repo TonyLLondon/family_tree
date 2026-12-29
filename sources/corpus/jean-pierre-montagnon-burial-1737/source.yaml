@@ -1,21 +1,16 @@
+id: jean-pierre-montagnon-burial-1737
+title: "Aubonne burial register: Jean Pierre Montagnon, 5 March 1737"
+via: DAVEL / Archives cantonales vaudoises
 remote:
-  primary_url: "https://www.familysearch.org/ark:/61903/1:1:6NQL-QVQK"
-  collection: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-  collection_id: "4138674"
-  
+  webpage_url: https://davel-vd.ch/eb-8-8
+  archive_ref: ACV Eb 8/8, p. 38
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 3b2cbcda95b5307c46de99fa22ff91bd315d8c4aa72f3d49fe28dad25e2f19de
+  bytes: 927724
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p038-burials-1737.jpg
 files:
-  reference: reference.md
-
-provenance:
-  discovered: "2026-04-11"
-  method: "FamilySearch search via fs_search.py"
-  record_id: "6NQL-QVQK"
-  image_ark: "3:1:3Q9M-CS1X-PSMQ-S"
-  
-content_summary: "Burial record of Jean Pierre Montagnon, 5 March 1737, Aubonne, Vaud, Switzerland. Born 1692, extends MONTAGNON lineage back to late 1600s."
-
-related_people:
-  - "jean-pierre-montagnon-1692" # Jean Pierre MONTAGNON (subject)
-  - "jean-francois-louis-montagnon" # Jean François Louis MONTAGNON (son)
-  - "louis-montagnon" # Louis MONTAGNON (grandson)
-  - "jeanne-benigne-montagnon" # Jeanne Bénigne MONTAGNON (great-granddaughter)
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p038-burials-1737.jpg

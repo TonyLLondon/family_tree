@@ -1,7 +1,16 @@
-source: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-collection_id: 4138674
-record_ark: "1:1:6JCK-2SH2"
-record_url: https://www.familysearch.org/ark:/61903/1:1:6JCK-2SH2
-image_ark: "3:1:3Q9M-CSXW-73K2-V"
-kind: index
-image_status: "restricted — FamilySearch Centers only"
+id: 1767-family-register-dumartheray-borel
+title: "Gimel marriage register: Dumartheray × Borel, 4 August 1767"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-60-3
+  archive_ref: ACV Eb 60/3, marriages p. 3
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: a52b87b351ba7c134744c5383551b981a921a1e9b3dc7154507640b5a736a4d7
+  bytes: 1235175
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-3-marriages-p003-1767.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-3-marriages-p003-1767.jpg

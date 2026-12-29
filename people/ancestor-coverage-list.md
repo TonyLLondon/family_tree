@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 338
+**Total distinct people on this walk:** 341
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -211,7 +211,7 @@
 | `I614` | Mary STEPHEN | `people/mary-stephen-i614.md` | yes |
 | `I329` | Mathew WHITE | `people/mathew-white.md` | yes |
 | `I703` | Pascuala Villanueva | `people/pascuala-villanueva.md` | yes |
-| `I697` | Pedro González | `people/pedro-gonzalez-1782.md` | yes |
+| `I697` | Pedro González 🔗⚠ | `people/pedro-gonzalez-1782.md` | yes |
 | `I696` | Prudencia Arancibia | `people/prudencia-arancibia-i696.md` | yes |
 | `I599` | Sarah Ann HOLLES | `people/sarah-ann-holles-i599.md` | yes |
 | `I592` | Sarah POPE | `people/sarah-pope-i592.md` | yes |
@@ -261,7 +261,6 @@
 | `I600` | John GLASSCOCK | `people/john-glasscock-i600.md` | yes |
 | `I86` | Joseph BURGESS | `people/joseph-burgess.md` | yes |
 | `I699` | José González | `people/jose-gonzalez-1780s.md` | yes |
-| `I720` | Juan Mendez | `people/juan-mendez-1750s.md` | yes |
 | `I706` | Juan Perez | `people/juan-perez-1690s.md` | yes |
 | `I344` | Lawrence WHITE | `people/lawrence-white.md` | yes |
 | `I221` | Lenard Brown | — | **no** |
@@ -298,6 +297,7 @@
 | `I639` | Benjamin CHENEVARD | `people/benjamin-chenevard.md` | yes |
 | `I312` | Caspar EYLANDT | `people/caspar-martin-i-eylandt.md` | yes |
 | `I317` | Catharia KORBER | `people/catharia-dorothea-korber.md` | yes |
+| `I756` | Charlotte DUMONT 🔗⚠ | `people/charlotte-dumont.md` | yes |
 | `I640` | Christine NERFIN | `people/christine-nerfin.md` | yes |
 | `I31` | Daniele ADDOBBATI | `people/d-daniele-addobbati.md` | yes |
 | `I688` | Elssbeth STRAUB (early 1700s) | `people/elssbeth-straub.md` | yes |
@@ -314,6 +314,7 @@
 | `I635` | Jaques DUMARTHERAY | `people/jaques-dumartheray.md` | yes |
 | `I637` | Jean Pierre MONTAGNON 🔗⚠ | `people/jean-pierre-montagnon.md` | yes |
 | `I638` | Jeane Elizabeth CUSIN | `people/jeane-elizabeth-cusin.md` | yes |
+| `I757` | Jeanne Marguerite CARDINAUX | `people/jeanne-marguerite-cardinaux.md` | yes |
 | `I628` | Johann Conrad HAAG | `people/johann-conrad-haag.md` | yes |
 | `I318` | Johann SCHULTZ | `people/johann-andreas-schultz.md` | yes |
 | `I362` | John O'Bryen | `people/john-obryen.md` | yes |
@@ -342,6 +343,7 @@
 | `I686` | Caspar STUMP (b. 1662) 🔗⚠ | `people/caspar-stump-1662.md` | yes |
 | `I321` | Catharina Nabgten | `people/catharina-elisabeth-nabgten.md` | yes |
 | `I366` | Christian Creagh | `people/christian-jane-creagh.md` | yes |
+| `I759` | Christine MICHOD | `people/christine-michod.md` | yes |
 | `I687` | Dorothea BRUESCHWILER | `people/dorothea-brueschwiler.md` | yes |
 | `I643` | Françoise MESTRAL | `people/francoise-mestral.md` | yes |
 | `I680` | George BUSSE | `people/george-busse-elder.md` | yes |
@@ -349,10 +351,11 @@
 | `I310` | Hinrich BISCHANZ | `people/hinrich-bischanz.md` | yes |
 | `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
 | `I32` | Ioanes ADDOBBATI | `people/d-ioanes-addobbati.md` | yes |
-| `I646` | Jean François MONTAGNON | `people/jean-francois-montagnon-1666.md` | yes |
+| `I646` | Jean François MONTAGNON 🔗⚠ | `people/jean-francois-montagnon-1666.md` | yes |
 | `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
 | `I190` | Joseph AYREY | `people/joseph-ayrey.md` | yes |
 | `I90` | Joseph GRAVE | `people/joseph-grave.md` | yes |
+| `I758` | Nicolas DUMONT | `people/nicolas-dumont.md` | yes |
 | `I340` | Pasquale ARCOLIN | `people/pasquale-arcolin.md` | yes |
 | `I365` | Philip Stackpole | `people/philip-of-limerick-stackpole.md` | yes |
 | `I91` | Sarah BECKE | `people/sarah-becke.md` | yes |
@@ -439,7 +442,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **330** / **338**
+- Person files that exist today: **333** / **341**
 - Missing articles: **8**
 
 ---

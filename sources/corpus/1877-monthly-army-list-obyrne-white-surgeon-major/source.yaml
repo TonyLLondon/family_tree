@@ -12,3 +12,9 @@ files:
   page_image: media/docs/internet-archive/obyrne-white/monthly-army-list-1877-may-p1014-obyrne-white-surgeon-major.png
 people:
   - william-obyrne-white
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: 5ce07b53c22a2d5aa26df7e8567a22bf36aa19831fc27af8d5c39ce857795cd1
+  bytes: 90097228
+  media_reference: media/publications/originals/MonthlyArmyList1877May.pdf

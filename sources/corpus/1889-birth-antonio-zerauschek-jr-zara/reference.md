@@ -32,6 +32,6 @@ FamilySearch film image ARK `3:1:3QSQ-G99X-PLW3` (collection **2040054**).
 
 ## People
 
-- [Antonio Zerauschek](../../people/antonio-zerauschek.md) — child
-- [Antonio Zerauschek (senior)](../../people/antonio-zerauschek-senior.md) — father
-- [Anna Herenda](../../people/anna-herenda.md) — mother
+- [Antonio Zerauschek](../../../people/antonio-zerauschek.md) — child
+- [Antonio Zerauschek (senior)](../../../people/antonio-zerauschek-senior.md) — father
+- [Anna Herenda](../../../people/anna-herenda.md) — mother

@@ -26,13 +26,13 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 1 | Parents | 2 | 2 | 100% | 2 | 2 |
 | 2 | Grandparents | 4 | 4 | 100% | 4 | 4 |
 | 3 | Great-grandparents | 8 | 8 | 100% | 8 | 8 |
-| 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
+| 4 | 2×great | 16 | 16 | 100% | 15 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
-| 7 | 5×great | 128 | 59 | 46% | 43 | 55 |
-| 8 | 6×great | 256 | 53 | 21% | 33 | 51 |
-| 9 | 7×great | 512 | 44 | 9% | 22 | 42 |
-| 10 | 8×great | 1024 | 24 | 2% | 17 | 24 |
+| 7 | 5×great | 128 | 59 | 46% | 44 | 55 |
+| 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
+| 9 | 7×great | 512 | 46 | 9% | 24 | 44 |
+| 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
 | 11 | 9×great | 2048 | 19 | 1% | 10 | 19 |
 | 12 | 10×great | 4096 | 14 | 0% | 7 | 14 |
 | 13 | 11×great | 8192 | 9 | 0% | 4 | 9 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 341 ancestor slots across 17 generations.** (337 unique individuals.)
+**Total: 344 ancestor slots across 17 generations.** (340 unique individuals.)
 
 ---
 
@@ -74,7 +74,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 9 | Fulvia | **ZERAUSCHEK** | 1923–2000 | Zara, Dalmatia | — | I9 | [page](people/fulvia-ottilia-antonia-zerauschek.md) |
 | 10 | Robert | **STUMP** | 1910–1997 | Tehran, Iran | — | I11 | [page](people/robert-marc-murard-stump.md) |
 | 11 | Molly | **WHITE** | 1919–2006 | Madras, India | — | I10 | [page](people/maureen-catherine-finbarr-white.md) |
-| 12 | Joseph | **EVANS** | ~1914–2024 | Holborn, London, England | — | I99 | [page](people/joseph-evans-i99.md) |
+| 12 | Joseph | **EVANS** | ~1914– | Holborn, London, England | — | I99 | [page](people/joseph-evans-i99.md) |
 | 13 | May | **COOLBEAR** | 1916– | Southend-on-Sea, Essex, England | — | I100 | [page](people/may-coolbear-i100.md) |
 | 14 | Miguel | **CERPA GONZALEZ** | 1912–1966 | Chanco, Cauquenes, Maule, Chile | — | I346 | [page](people/miguel-cerpa-gonzalez-i346.md) |
 | 15 | Laurencia | **PEREZ ESCOBAR** | 1912–2002 | Parral, Linares, Maule, Chile | — | I347 | [page](people/laurencia-perez-escobar-i347.md) |
@@ -95,8 +95,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 25 | Annie | **FENSOM** | 1893–~1972 | Islington, London, England, United Kingdom | — | I291 | [page](people/annie-fensom-i291.md) |
 | 26 | Archibald | **COOLBEAR** | 1892–1928 | Maldon, Essex, England, United Kingdom | — | I103 | [page](people/archibald-percy-coolbear.md) |
 | 27 | Rosina | **A MARTIN** | 1891– | Orpington, Kent, England | — | I104 | [page](people/rosina-a-martin-i104.md) |
-| 28 | Francisco 🔗⚠ | **CERPA** | ?–? | Chile | — | I348 | [page](people/francisco-cerpa-i348.md) |
-| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | ?–? | Chile | — | I349 | [page](people/ana-gonzalez-i349.md) |
+| 28 | Francisco 🔗⚠ | **CERPA** | ?–? | ? | — | I348 | [page](people/francisco-cerpa-i348.md) |
+| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | 1889– | Peldehue, Chanco, Cauquenes, Maule, Chile | — | I349 | [page](people/ana-gonzalez-i349.md) |
 | 30 | Francisco 🔗⚠ | **PEREZ** | 1882– | Chile | — | I350 | [page](people/francisco-antonio-perez-i350.md) |
 | 31 | Zoraida | **ESCOBAR** | 1885– | Linares, Maule, Chile | — | I351 | [page](people/zoraida-escobar-i351.md) |
 
@@ -157,8 +157,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 77 | Geralda | **ROVERO BRIZZI** | 1825–1908 | Zara, Dalmatia | — | I24 | [page](people/geralda-rovero-brizzi.md) |
 | 78 | Simeone | **BOARA** | 1820–1896 | Zara, Dalmatia | — | I22 | [page](people/simeone-vincenzo-boara.md) |
 | 79 | Vittoria | **CAROBBI** | 1828–1902 | Zara, Dalmatia | — | I27 | [page](people/vittoria-elisa-carobbi.md) |
-| 80 | Hans Jacob | **STUMP** | 1800– | Riedt bei Erlen, Thurgau, Switzerland | — | I142 | [page](people/hans-jacob-stump-1800.md) |
-| 81 | Jeanne Bénigne | **MONTAGNON** | 1805– | Vaud, Switzerland | — | I143 | [page](people/jeanne-benigne-montagnon.md) |
+| 80 | Hans Jacob | **STUMP** | 1800–1883 | Riedt bei Erlen, Thurgau, Switzerland | — | I142 | [page](people/hans-jacob-stump-1800.md) |
+| 81 | Jeanne Bénigne | **MONTAGNON** | 1805–~1889 | Vaud, Switzerland | — | I143 | [page](people/jeanne-benigne-montagnon.md) |
 | 82 | Hermann | **ERBE** | 1814–1872 | Rakvere Linn, Estonia | — | I298 | [page](people/hermann-eberhard-erbe.md) |
 | 83 | Emilie | **EYLANDT** | 1812–1872 | Tallinn, Estonia | — | I299 | [page](people/emilie-ida-eylandt.md) |
 | 84 | Charles | **BOTTIN** | 1829– | Nice, Saint-Barthélemy | — | I138 | [page](people/charles-bottin.md) |
@@ -191,7 +191,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 111 | Charlotte | **WILLOUGHBY** | ~1832– | St Paul's Cray, Kent, England | — | I653 | [page](people/charlotte-willoughby-i653.md) |
 | 116 | Pablo | **González** | 1798–1878 | Chile | — | I695 | [page](people/pablo-gonzalez-1798.md) |
 | 117 | Pabla | **Cardenas** | ?–? | Chile | — | I694 | [page](people/pabla-cardenas.md) |
-| 120 | Ignacio | **Perez** | 1806–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
+| 120 | Ignacio | **Perez** | ?–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
 | 121 | Isabel | **Mora** | 1787–1877 | Chile | — | I701 | [page](people/isabel-mora.md) |
 
 ## Generations 7– — deep ancestry (known slots only)
@@ -228,8 +228,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 159 | Marianna | **BILLICICH** | 1795–1860 | Cattaro, Dalmatia, Austria | I64 | [page](people/marianna-billicich.md) |
 | 160 | Hans Ulrich | **STUMP** | 1767–1807 | Riedt bei Erlen, Thurgau, Switzerland | I144 | [page](people/hans-ulrich-stump.md) |
 | 161 | Anna | **HAGG** | ?–? | Thurgau, Switzerland | I145 | [page](people/anna-margaretha-hagg.md) |
-| 162 | Louis | **MONTAGNON** | ?–? | Vaud, Switzerland | I622 | [page](people/louis-montagnon.md) |
-| 163 | Jeanne Françoise | **DUMARTHERAY** | 1775– | Vaud, Switzerland | I623 | [page](people/jeanne-francoise-dumartheray.md) |
+| 162 | Louis | **MONTAGNON** | 1776–1833 | Aubonne, Vaud, Switzerland | I622 | [page](people/louis-montagnon.md) |
+| 163 | Jeanne Françoise | **DUMARTHERAY** | 1775– | Essertines-sur-Rolle, Vaud, Switzerland | I623 | [page](people/jeanne-francoise-dumartheray.md) |
 | 164 | Johann | **ERBE** | 1771–1841 | Gotha, Thuringen, Germany | I300 | [page](people/johann-georg-sigismund-erbe.md) |
 | 165 | Caroline | **HEIMBERGER** | 1781–1850 | Gotha, Thüringen, Germany | I301 | [page](people/caroline-sophie-heimberger.md) |
 | 166 | Johan | **EYLANDT** | 1774–1831 | Leal | I302 | [page](people/johan-jacob-eylandt.md) |
@@ -257,12 +257,12 @@ From here only known ancestors are listed. Empty slots omitted.
 | 209 | Elizabeth | **RAND** | 1797– | England | I110 | [page](people/elizabeth-rand-i110.md) |
 | 212 | William | **NEWCOMB** | ~1793– | Essex, England | I186 | [page](people/william-newcomb-i186.md) |
 | 213 | Elizabeth | **NEWCOMB** | ~1792–1867 | Witham, Essex, England | I187 | [page](people/elizabeth-newcomb-i187.md) |
-| 232 | Pedro | **González** | 1782–1842 | Chile | I697 | [page](people/pedro-gonzalez-1782.md) |
+| 232 | Pedro 🔗⚠ | **González** | 1782–1842 | Chile | I697 | [page](people/pedro-gonzalez-1782.md) |
 | 233 | Prudencia | **Arancibia** | ?–? | Chile | I696 | [page](people/prudencia-arancibia-i696.md) |
 | 240 | Simon | **Perez** | 1763–1845 | Chile | I704 | [page](people/simon-perez-1763.md) |
 | 241 | Pascuala | **Villanueva** | ?–? | Chile | I703 | [page](people/pascuala-villanueva.md) |
 
-### Generation 8 (53 of 256 known)
+### Generation 8 (52 of 256 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -288,10 +288,10 @@ From here only known ancestors are listed. Empty slots omitted.
 | 321 | Anna Margaretha | **JUNG** | 1731–1807 | Sulgen, Thurgau, Switzerland | I147 | [page](people/anna-margaretha-jung.md) |
 | 322 | Hans Conrad | **HAAG** | 1742–1803 | Hüttwilen, Thurgau, Switzerland | I182 | [page](people/hans-conrad-haag.md) |
 | 323 | Margaretha | **FREYENMUTH** | 1743– | Wigoltingen, Thurgau, Switzerland | I183 | [page](people/margaretha-freyenmuth.md) |
-| 324 | Jean François Louis | **MONTAGNON** | ~1737–1786 | Aubonne, Vaud, Switzerland | I624 | [page](people/jean-francois-louis-montagnon.md) |
-| 325 | Jaqueline Suzanne | **CHENEVARD** | 1732– | Céligny, Geneva, Switzerland | I625 | [page](people/jaqueline-suzanne-chenevard.md) |
-| 326 | Jean Gabriel Nicolas | **DUMARTHERAY** | ?–? | Vaud, Switzerland | I626 | [page](people/jean-gabriel-nicolas-dumartheray.md) |
-| 327 | Jeanne Elisabeth | **BOREL** | ?–? | Vaud, Switzerland | I627 | [page](people/jeanne-elisabeth-borel.md) |
+| 324 | Jean François Louis | **MONTAGNON** | ~1736–1786 | Aubonne, Vaud, Switzerland | I624 | [page](people/jean-francois-louis-montagnon.md) |
+| 325 | Jaqueline Suzanne | **CHENEVARD** | 1732–1786 | Céligny, Geneva, Switzerland | I625 | [page](people/jaqueline-suzanne-chenevard.md) |
+| 326 | Jean Gabriel Nicolas | **DUMARTHERAY** | ~1745–1828 | Essertines-sur-Rolle, Vaud, Switzerland | I626 | [page](people/jean-gabriel-nicolas-dumartheray.md) |
+| 327 | Jeanne Elisabeth | **BOREL** | ~1742–1817 | Cully, Vaud, Switzerland | I627 | [page](people/jeanne-elisabeth-borel.md) |
 | 328 | Sigmund | **ERBE** | 1746– | Ohrdruf, Gotha, Germany | I314 | [page](people/sigmund-johann-bartholomaus-erbe.md) |
 | 329 | Johanna | **SCHULTZ** | 1749–1803 | Ohrdruf, Germany | I315 | [page](people/johanna-magdalena-schultz.md) |
 | 332 | Carl | **EYLANDT** | 1743–1826 | Haggers | I304 | [page](people/carl-gustav-eylandt.md) |
@@ -315,12 +315,11 @@ From here only known ancestors are listed. Empty slots omitted.
 | 403 | Elizabeth | **—** | ?–? | ? | I222 | — |
 | 416 | James | **COOLBEAR** | 1770– | Purleigh, Essex, England, United Kingdom | I188 | [page](people/james-coolbear-i188.md) |
 | 417 | Hannah | **Harrington** | 1774–1836 | Purleigh, Essex, England, United Kingdom | I189 | [page](people/hannah-harrington-i189.md) |
-| 464 | José | **González** | 1780– | Chile | I699 | [page](people/jose-gonzalez-1780s.md) |
-| 465 | Juan | **Mendez** | 1750– | Chile | I720 | [page](people/juan-mendez-1750s.md) |
+| 464 | José | **González** | ?–? | Chile | I699 | [page](people/jose-gonzalez-1780s.md) |
 | 480 | Juan | **Perez** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **Vásquez** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
 
-### Generation 9 (44 of 512 known)
+### Generation 9 (46 of 512 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -348,8 +347,10 @@ From here only known ancestors are listed. Empty slots omitted.
 | 649 | Jeane Elizabeth | **CUSIN** | 1685–1753 | Aubonne, Vaud, Switzerland | I638 | [page](people/jeane-elizabeth-cusin.md) |
 | 650 | Benjamin | **CHENEVARD** | ~1688–1747 | Céligny, Geneva, Switzerland | I639 | [page](people/benjamin-chenevard.md) |
 | 651 | Christine | **NERFIN** | ?–? | ? | I640 | [page](people/christine-nerfin.md) |
-| 652 | Jaques | **DUMARTHERAY** | ?–? | Vaud, Switzerland | I635 | [page](people/jaques-dumartheray.md) |
+| 652 | Jaques | **DUMARTHERAY** | ~1719–1773 | Vaud, Switzerland | I635 | [page](people/jaques-dumartheray.md) |
+| 653 | Charlotte 🔗⚠ | **DUMONT** | ~1726– | Grancy, Vaud, Switzerland | I756 | [page](people/charlotte-dumont.md) |
 | 654 | Gabriel | **BOREL** | ?–? | Vaud, Switzerland | I636 | [page](people/gabriel-borel.md) |
+| 655 | Jeanne Marguerite | **CARDINAUX** | ?–? | ? | I757 | [page](people/jeanne-marguerite-cardinaux.md) |
 | 656 | Georg | **ERBE** | 1714– | Ohrdruf, Germany | I316 | [page](people/georg-christian-erbe.md) |
 | 657 | Catharia | **KORBER** | ?–? | Germany | I317 | [page](people/catharia-dorothea-korber.md) |
 | 658 | Johann | **SCHULTZ** | ?–? | Ohrdruf, Germany | I318 | [page](people/johann-andreas-schultz.md) |
@@ -369,7 +370,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 804 | William | **Brown** | ?–? | ? | I227 | — |
 | 805 | Ann | **—** | ?–? | ? | I228 | — |
 
-### Generation 10 (24 of 1024 known)
+### Generation 10 (26 of 1024 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -377,11 +378,13 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1254 | Pasquale | **ARCOLIN** | ?–1740 | ? | I340 | [page](people/pasquale-arcolin.md) |
 | 1280 | Caspar 🔗⚠ | **STUMP** | 1662–1729 | Sulgen, Thurgau, Switzerland | I686 | [page](people/caspar-stump-1662.md) |
 | 1281 | Dorothea | **BRUESCHWILER** | ?–? | ? | I687 | [page](people/dorothea-brueschwiler.md) |
-| 1296 | Jean François | **MONTAGNON** | ~1667–1732 | Vaud, Switzerland | I646 | [page](people/jean-francois-montagnon-1666.md) |
+| 1296 | Jean François 🔗⚠ | **MONTAGNON** | ~1667–1732 | Vaud, Switzerland | I646 | [page](people/jean-francois-montagnon-1666.md) |
 | 1297 | Jeane | **MARECHAL** | 1665–1742 | Aubonne, Vaud, Switzerland | I647 | [page](people/jeane-marechal.md) |
 | 1300 | Antoine | **CHENEVARD** | 1657–1733 | Céligny, Geneva, Switzerland | I641 | [page](people/antoine-chenevard.md) |
 | 1301 | Françoise | **MESTRAL** | ?–? | ? | I643 | [page](people/francoise-mestral.md) |
 | 1302 | Humbert | **NERFIN** | ?–? | ? | I642 | [page](people/humbert-nerfin.md) |
+| 1306 | Nicolas | **DUMONT** | ?–? | ? | I758 | [page](people/nicolas-dumont.md) |
+| 1307 | Christine | **MICHOD** | ?–? | ? | I759 | [page](people/christine-michod.md) |
 | 1312 | Hanns | **ERBE** | 1680– | Schweinau | I320 | [page](people/hanns-erbe.md) |
 | 1313 | Catharina | **Nabgten** | 1684– | ? | I321 | [page](people/catharina-elisabeth-nabgten.md) |
 | 1336 | George | **BUSSE** | ?–? | ? | I680 | [page](people/george-busse-elder.md) |
@@ -513,6 +516,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BYRNE** | Gen 6 | 1 | 89 |
 | **CANCINO** | Gen 5 | 1 | 57 |
 | **Cardenas** | Gen 6 | 2 | 58 |
+| **CARDINAUX** | Gen 9 | 1 | 655 |
 | **CAROBBI** | Gen 8 | 3 | 79 |
 | **CASTELLANICH** | Gen 7 | 1 | 155 |
 | **CERPA** | Gen 5 | 2 | 28 |
@@ -529,6 +533,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **CUSIN** | Gen 9 | 1 | 649 |
 | **DAVIES** | Gen 7 | 3 | 129 |
 | **DUMARTHERAY** | Gen 9 | 3 | 163 |
+| **DUMONT** | Gen 10 | 2 | 653 |
 | **ENRIGHT** | Gen 6 | 2 | 47 |
 | **ERBE** | Gen 11 | 7 | 41 |
 | **ERBIG** | Gen 9 | 1 | 645 |
@@ -577,8 +582,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | **MAINWARING** | Gen 7 | 3 | 69 |
 | **MARECHAL** | Gen 10 | 1 | 1297 |
 | **MARTIN** | Gen 6 | 3 | 54 |
-| **Mendez** | Gen 8 | 1 | 465 |
 | **MESTRAL** | Gen 11 | 2 | 1301 |
+| **MICHOD** | Gen 10 | 1 | 1307 |
 | **MOCKH** | Gen 9 | 1 | 643 |
 | **MONTAGNON** | Gen 11 | 6 | 81 |
 | **Mora** | Gen 6 | 1 | 121 |

@@ -6,12 +6,12 @@
 
 - RG 11/1775, page 19, schedule 92
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1881-census-coolbear-household-bambridge-road-maldon-rg11-1775.jpg)
+- [Census image](../../../media/docs/1881-census-coolbear-household-bambridge-road-maldon-rg11-1775.jpg)
 
 ## People
 
-- [George Gridley Coolbear](../people/george-gridley-coolbear-i105.md) (I105) — head, bill poster & hawker
-- [Alma Newcomb](../people/alma-newcomb-i106.md) (I106) — wife
+- [George Gridley Coolbear](../../../people/george-gridley-coolbear-i105.md) (I105) — head, bill poster & hawker
+- [Alma Newcomb](../../../people/alma-newcomb-i106.md) (I106) — wife
 - Ellen Alice Coolbear — daughter, 13 (b. ~1868, Maldon)
 - Charles Coolbear — son, 10 (b. ~1871, Witham)
 - George Coolbear Jr — son, 5 (b. ~1876, Maldon)

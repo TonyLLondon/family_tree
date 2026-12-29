@@ -89,7 +89,7 @@ EBC cited **Ministry of Internal Affairs fond 131** for parishioner registers; i
 | 2025-12-05 | **VAU draft** (3 lines, copy order €0.80/image, genealogical purpose): **EAA.402.2.24638**, **EAA.105.1.2432**, **EAA.2113.1.272** — awaiting **Compose** + payment in VAU ([draft](https://www.ra.ee/vau/index.php/en/order/index?scope=clientDraft)). |
 | 2026-03-30 | **FamilySearch** Dome images already in [media/docs/tallinn-stump/](../media/docs/tallinn-stump/) + corpus bundles (`1868-marriage-*`, `1880-baptism-etienne-*`, …). |
 
-## Next actions (priority)
+## Acquisition paths & open gaps (priority)
 
 1. **VAU** — user **Compose** + pay the three draft copy orders; add phone on VAU account if prompted.
 2. **TLA.237.2** in AIS — check which marriage/birth volume is SAAGA-digitized (if any) for RA-native scans beyond FamilySearch.
@@ -106,3 +106,14 @@ EBC cited **Ministry of Internal Affairs fond 131** for parishioner registers; i
 - Gymnasium fond: <https://ais.ra.ee/en/description-unit/search?refcode=EAA.101&size=30>
 - Foreign ministry: <https://ais.ra.ee/en/description-unit/view?id=223705650103>
 - Family register Erbe / Tallinn: <https://ais.ra.ee/en/content/family/search?last_name=Erbe&admin_unit=10990372>
+## Newspaper search for Étienne's departure, December 2026
+
+Question: when did [Étienne](../people/etienne-stump.md) leave Tallinn (1898–1904)?
+
+- `dea.digar.ee` answered a plain request for its crawling rules with HTTP 403 and a bot check. Searching stopped there, under [automated-source-access](../policies/automated-source-access.md).
+- The library's [text-access page](https://digilab.rara.ee/en/tools/access-to-dea-texts/) offers the article texts through an R environment that requires an approved data request. No open route was found.
+- **Status: blocked.** Open gap unless the library grants data access.
+
+## Lausanne directories after 1922
+
+Scriptorium highlight crops for the 1923–1925 *Indicateur vaudois* volumes and for the 1940s and 1950s volumes showed no *Stumpf-Bottin Henriette* line. Highlights may not show every match on a page.

@@ -23,5 +23,5 @@ Image exists (ARK `3:1:3Q9M-CSLF-JSXP-X`) but restricted to FamilySearch Centers
 
 ## People
 
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — daughter of the subject
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — son-in-law
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — daughter of the subject
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — son-in-law

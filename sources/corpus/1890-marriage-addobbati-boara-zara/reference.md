@@ -40,14 +40,14 @@ Marriage entry **N. 8** in the **Basilica Metropolitana** of **Zara** (cathedral
 
 ## People
 
-- [Pietro Pio Addobbati](../../people/pietro-pio-addobbati.md) — groom (b. 5 May 1852, d. 8 Apr 1919)
-- [Ottilia Anna Vincenza Boara](../../people/ottilia-anna-vincenza-boara.md) — bride (b. 14 Apr 1865, d. 1937)
-- [Pietro Paolo Addobbati](../../people/pietro-paolo-addobbati.md) — groom’s father (deceased)
-- [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) — groom’s mother (living, *Pensionata*)
-- [Simeone Vincenzo Boara](../../people/simeone-vincenzo-boara.md) — bride’s father (*Possidente*, living)
-- [Vittoria Elisa Carobbi](../../people/vittoria-elisa-carobbi.md) — bride’s mother (*Civile*, living)
-- [Simeone Gilberto Addobbati](../../people/simeone-gilberto-addobbati.md) — witness (groom’s brother, k.k. captain)
+- [Pietro Pio Addobbati](../../../people/pietro-pio-addobbati.md) — groom (b. 5 May 1852, d. 8 Apr 1919)
+- [Ottilia Anna Vincenza Boara](../../../people/ottilia-anna-vincenza-boara.md) — bride (b. 14 Apr 1865, d. 1937)
+- [Pietro Paolo Addobbati](../../../people/pietro-paolo-addobbati.md) — groom’s father (deceased)
+- [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) — groom’s mother (living, *Pensionata*)
+- [Simeone Vincenzo Boara](../../../people/simeone-vincenzo-boara.md) — bride’s father (*Possidente*, living)
+- [Vittoria Elisa Carobbi](../../../people/vittoria-elisa-carobbi.md) — bride’s mother (*Civile*, living)
+- [Simeone Gilberto Addobbati](../../../people/simeone-gilberto-addobbati.md) — witness (groom’s brother, k.k. captain)
 
 ## Genealogical position
 
-This marriage produces [Ester Addobbati](../../people/ester-addobbati.md), Fulvia Zerauschek’s mother — slot **18 × 19** on the Lewis ahnentafel. The four witnesses define the Addobbati civic milieu in late-Habsburg Zara: a Lieutenancy accountant kinsman, a serving k.k. officer in Vienna, an imperial councillor, and a local notable.
+This marriage produces [Ester Addobbati](../../../people/ester-addobbati.md), Fulvia Zerauschek’s mother — slot **18 × 19** on the Lewis ahnentafel. The four witnesses define the Addobbati civic milieu in late-Habsburg Zara: a Lieutenancy accountant kinsman, a serving k.k. officer in Vienna, an imperial councillor, and a local notable.

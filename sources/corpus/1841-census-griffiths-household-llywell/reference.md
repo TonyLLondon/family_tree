@@ -6,4 +6,4 @@
 
 **Transcription:** [transcription](transcription.md)
 
-**People:** [David Griffiths](../people/david-griffiths-llywel.md), [Margaret](../people/margaret-griffiths-mother.md), [Thomas Griffiths](../people/thomas-griffiths.md).
+**People:** [David Griffiths](../../../people/david-griffiths-llywel.md), [Margaret](../../../people/margaret-griffiths-mother.md), [Thomas Griffiths](../../../people/thomas-griffiths.md).

@@ -29,6 +29,6 @@ FamilySearch film image ARK `3:1:3QS7-899X-KWRZ` (collection **2040054**).
 
 ## People
 
-- [Antonio Zerauschek (senior)](../../people/antonio-zerauschek-senior.md) — child
-- [Giuseppe Zerauschek](../../people/giuseppe-zerauschek.md) — father
-- [Antonia Maria Guerino](../../people/antonia-maria-guerino.md) — mother
+- [Antonio Zerauschek (senior)](../../../people/antonio-zerauschek-senior.md) — child
+- [Giuseppe Zerauschek](../../../people/giuseppe-zerauschek.md) — father
+- [Antonia Maria Guerino](../../../people/antonia-maria-guerino.md) — mother

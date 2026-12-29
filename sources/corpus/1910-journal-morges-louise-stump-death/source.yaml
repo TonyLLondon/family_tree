@@ -1,0 +1,15 @@
+id: 1910-journal-morges-louise-stump-death
+title: "Journal de Morges, March 1910 — death of Louise Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 362882
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: fcb12b7ce3b92e9d1396d2a7f44ce6a6e50b6494ce6facf4fa74f09f6891f560
+  bytes: 3028842
+  media_reference: media/docs/morges/journal-de-morges-1910-03-11-p3.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/morges/journal-de-morges-1910-03-11-p3.jpg

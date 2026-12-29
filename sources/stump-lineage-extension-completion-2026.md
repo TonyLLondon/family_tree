@@ -48,21 +48,21 @@
 - **Record:** FV8Z-WY9
 - **Parents:** Blaesi Stumpp + Madalena Bruewschwyler
 - **Significance:** Confirms Blaesi's second marriage and additional children
-- **Source record:** [jacob-stumpp-christening-1594](sources/corpus/jacob-stumpp-christening-1594/reference.md)
+- **Source record:** [jacob-stumpp-christening-1594](corpus/jacob-stumpp-christening-1594/reference.md)
 
 ### **2. Conradt Stumpp Burial 1560**
 - **Record:** 6F8J-XV39  
 - **Significance:** Earliest STUMP ancestor, potential father of Blaesi
-- **Source record:** [conradt-stumpp-burial-1560](sources/corpus/conradt-stumpp-burial-1560/reference.md)
+- **Source record:** [conradt-stumpp-burial-1560](corpus/conradt-stumpp-burial-1560/reference.md)
 
 ### **3. Cunrat Stump Family 1534**
 - **Record:** 66JT-TBFH (daughter Elsbeth baptism)
 - **Significance:** Confirms Cunrat/Conradt identity, pushes lineage to 1500s
-- **Source record:** [cunrat-stump-family-1534](sources/corpus/cunrat-stump-family-1534/reference.md)
+- **Source record:** [cunrat-stump-family-1534](corpus/cunrat-stump-family-1534/reference.md)
 
 ### **4. People Page Creation**
-- **[Conradt Stumpp](people/conradt-stumpp.md)** - Comprehensive documentation with Cunrat identity
-- Updated **[Blaesi STUMP](people/blaesi-stump.md)** with new parental information
+- **[Conradt Stumpp](../people/conradt-stumpp.md)** - Comprehensive documentation with Cunrat identity
+- Updated **[Blaesi STUMP](../people/blaesi-stump.md)** with new parental information
 
 ## Research Significance
 
@@ -142,15 +142,15 @@ This research establishes the STUMP family as having **extraordinary depth** in 
 ## Documentation Updates
 
 ### **Source records:**
-- [sources/corpus/jacob-stumpp-christening-1594/](sources/corpus/jacob-stumpp-christening-1594/)
-- [sources/corpus/conradt-stumpp-burial-1560/](sources/corpus/conradt-stumpp-burial-1560/)  
-- [sources/corpus/cunrat-stump-family-1534/](sources/corpus/cunrat-stump-family-1534/)
+- [sources/corpus/jacob-stumpp-christening-1594/](corpus/jacob-stumpp-christening-1594)
+- [sources/corpus/conradt-stumpp-burial-1560/](corpus/conradt-stumpp-burial-1560)  
+- [sources/corpus/cunrat-stump-family-1534/](corpus/cunrat-stump-family-1534)
 
 ### **People Pages:**
-- [people/conradt-stumpp.md](people/conradt-stumpp.md) - New comprehensive page
-- [people/blaesi-stump.md](people/blaesi-stump.md) - Updated with new discoveries
+- [people/conradt-stumpp.md](../people/conradt-stumpp.md) - New comprehensive page
+- [people/blaesi-stump.md](../people/blaesi-stump.md) - Updated with new discoveries
 
 ### **Research Documentation:**
-- [sources/stump-lineage-extension-completion-2026.md](sources/stump-lineage-extension-completion-2026.md) - This summary
+- [sources/stump-lineage-extension-completion-2026.md](stump-lineage-extension-completion-2026.md) - This summary
 
 **Research Status:** COMPLETE - STUMP Swiss lineage extended to practical documentary limits.

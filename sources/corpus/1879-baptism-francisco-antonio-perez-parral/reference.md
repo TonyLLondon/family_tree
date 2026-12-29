@@ -31,5 +31,5 @@ The indexed transcription splits the name awkwardly ("Anto- Nio") suggesting a l
 
 ## People
 
-- [Laurencia Pérez Escobar](../../people/laurencia-perez-escobar-i347.md) — possible daughter (if this is the same Francisco Antonio Pérez Escobar)
-- [Helia Cerpa Pérez](../../people/helia-cerpa-perez.md) — possible granddaughter
+- [Laurencia Pérez Escobar](../../../people/laurencia-perez-escobar-i347.md) — possible daughter (if this is the same Francisco Antonio Pérez Escobar)
+- [Helia Cerpa Pérez](../../../people/helia-cerpa-perez.md) — possible granddaughter

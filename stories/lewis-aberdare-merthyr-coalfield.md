@@ -8,7 +8,7 @@ Multi-generation Welsh thread from an Aberavon porter's household to Aberdare de
 
 The line begins not in the coalfield but on the coast. [Lewis Lewis](../people/lewis-lewis.md), born about **1813** at **Briton Ferry**, worked as a **porter** at **Aberavon** — the small town near what is now Port Talbot, where docks, tinplate works, and the railway met the shore of Swansea Bay. His wife [Rachel](../people/rachel-james.md), twelve years his junior, had come from **Llanarthne** in Carmarthenshire.
 
-The [1871 census](../sources/1871-census-aberavon-lewis-lewis.md) catches the household at its fullest: Lewis at 58, Rachel at 41, and **nine children** — every one born at Aberavon. The eldest was [David](../people/david-john-lewis-1857.md), thirteen and still a scholar, [baptised at Aberavon on 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) (Wales Births & Baptisms batch C02533-2). Below him came Margaret (12), Jane (10), John (9), Lewis junior (8), Rachel (7), William (5), Thomas (3), and Samuel (2) — a household of eleven in a port town far from the deep shafts.
+The [1871 census](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) catches the household at its fullest: Lewis at 58, Rachel at 41, and **nine children** — every one born at Aberavon. The eldest was [David](../people/david-john-lewis-1857.md), thirteen and still a scholar, [baptised at Aberavon on 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) (Wales Births & Baptisms batch C02533-2). Below him came Margaret (12), Jane (10), John (9), Lewis junior (8), Rachel (7), William (5), Thomas (3), and Samuel (2) — a household of eleven in a port town far from the deep shafts.
 
 An older version of the working tree placed this family at **Gelligaer** and called Lewis Lewis a **carpenter** (census references RG09/4046, RG10/5388, RG11/5308). Those references belong to a **different Lewis Lewis**. The actual 1871 reference is **RG10/5424**, Aberavon. David himself would later report his birthplace as "Aberdare" on every census from 1891 onward — the two names, Aberavon and Aberdare, both beginning with "Aber-" and both in Glamorganshire, were evidently confused by the family or the enumerator. The baptism record and the 1871 census settle it: he was an Aberavon boy.
 
@@ -22,13 +22,13 @@ David had a spell in the **South Wales Borderers** — service number 1082, reco
 
 He married [Catherine Griffiths](../people/catherine-griffiths.md) at Merthyr around **February 1884** (civil marriage index 11A/611). Catherine had grown up in her father's Aberdare household (1871, RG10/5405); in 1881, aged about eighteen, she was working as a **tin worker** at Aberdare (RG11/5320).
 
-The [1891 census](../sources/1891-census-aberdare-david-lewis.md) is the first to catch David and Catherine as a married household: **Glan Road, Aberdare**, David a coal miner at 32, Catherine 28, three small children — Mary Ann (5), Samuel (3), and infant Thomas — plus two Hereford boarders labouring underground. Thomas would be dead within the decade. David died about **May 1925** at Merthyr (civil deaths 11A/814, line 110).
+The [1891 census](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) is the first to catch David and Catherine as a married household: **Glan Road, Aberdare**, David a coal miner at 32, Catherine 28, three small children — Mary Ann (5), Samuel (3), and infant Thomas — plus two Hereford boarders labouring underground. Thomas would be dead within the decade. David died about **May 1925** at Merthyr (civil deaths 11A/814, line 110).
 
 ---
 
 ## 2.5. The 1901 census — Glen Road, Aberdare
 
-The [1901 census](../sources/1901-census-aberdare-david-john-lewis.md) caught the household at **Glen Road, Gadlys** on 31 March 1901 — nine people in the house, seven family and two boarders:
+The [1901 census](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) caught the household at **Glen Road, Gadlys** on 31 March 1901 — nine people in the house, seven family and two boarders:
 
 | Person | Age | Occupation |
 |--------|-----|-----------|
@@ -52,7 +52,7 @@ James’s full name is recorded as **James Griffiths Lewis** — his mother’s 
 
 ## 2.6. The 1921 lockout — Bwllfa idle
 
-The [1921 census](../sources/1921-census-aberdare-david-john-lewis.md) was taken on **19 June 1921**, ten weeks into the coal lockout that shut every pit in South Wales. The government had returned the mines to private ownership on 31 March; the owners demanded wage cuts of up to 50 per cent; the miners refused. From 1 April to 1 July the coalfield was silent.
+The [1921 census](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) was taken on **19 June 1921**, ten weeks into the coal lockout that shut every pit in South Wales. The government had returned the mines to private ownership on 31 March; the owners demanded wage cuts of up to 50 per cent; the miners refused. From 1 April to 1 July the coalfield was silent.
 
 At **41 Glan Road, Aberdare** the household schedule — signed by Samuel, not his ageing father — records every working man as **out of work**:
 
@@ -113,10 +113,10 @@ His son [David John Lewis](../people/david-john-lewis.md) (1918–2000) broke th
 ## Evidence quick list
 
 - [Baptism — Aberavon, 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) ([transcription](../sources/corpus/aberavon-baptism-david-lewis-1857/transcription.md)) — FamilySearch index, batch C02533-2; father Lewis Lewis, mother Rachael
-- [1871 census — Aberavon, Lewis Lewis household](../sources/1871-census-aberavon-lewis-lewis.md) ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)) — RG 10/5424, schedule 460; Lewis Lewis (58, Porter, Briton Ferry), Rachel (41, Carmarthen), David (13) + 8 siblings
-- [1891 census — Glan Road, Aberdare](../sources/1891-census-aberdare-david-lewis.md) ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md) · [image](../media/docs/1891-census-glan-road-aberdare-david-lewis-household-rg12-4444.jpg)) — RG 12/4444, page 7, schedule 41
-- [1901 census — Glen Road, Aberdare](../sources/1901-census-aberdare-david-john-lewis.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)) — RG 13/5035, folio 70, p. 41, schedule 242
-- [1921 census — 41 Glan Road, Aberdare](../sources/1921-census-aberdare-david-john-lewis.md) ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)) — RG 15/26875, schedule 43
+- [1871 census — Aberavon, Lewis Lewis household](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)) — RG 10/5424, schedule 460; Lewis Lewis (58, Porter, Briton Ferry), Rachel (41, Carmarthen), David (13) + 8 siblings
+- [1891 census — Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md) · [image](../media/docs/1891-census-glan-road-aberdare-david-lewis-household-rg12-4444.jpg)) — RG 12/4444, page 7, schedule 41
+- [1901 census — Glen Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)) — RG 13/5035, folio 70, p. 41, schedule 242
+- [1921 census — 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)) — RG 15/26875, schedule 43
 - [1911 census image — 41 Glen Road, Aberdare](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) (schedule 77 in RG14/32495)
 - Some **obsolete pedigree exports** embedded census text for persons **I17**, **I173**, **I174**, **I427**, **I428** (union **F87**). **Note:** those exports attached census districts for a different **Lewis Lewis** (RG09/4046, RG10/5388, RG11/5308) — not this Aberavon line.
 - [Structured family tree](../family-tree.json) — union F87, persons I17, I173, I174

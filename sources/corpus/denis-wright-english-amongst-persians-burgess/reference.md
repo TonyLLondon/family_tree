@@ -46,7 +46,7 @@ Key claims relevant to Edward:
 
 ## Cross-Confirmations
 
-- The commercial route context supports the Trebizond / Erzerum / Tabriz route in Charles Burgess's *Brief Notice*: [`../brief-notice-trade-northern-provinces-persia-villiers/transcription.md`](../brief-notice-trade-northern-provinces-persia-villiers/transcription.md).
+- The commercial route context supports the Trebizond / Erzerum / Tabriz route in Charles Burgess's *Brief Notice*: [`../brief-notice-trade-northern-provinces-persia-villiers/transcription.md`](../brief-notice-trade-northern-provinces-persia-villiers/reference.md).
 - Abrahamian's introduction to the *Brief Notice* frames Charles as the likely first Englishman to trade with Iran through the Black Sea and describes Edward as stranded when Charles returned to Britain: [`../early-trade-northern-provinces-persia-document/extracted.pdf.md`](../early-trade-northern-provinces-persia-document/extracted.pdf.md).
 - Edward's own letters and Anna's interview remain the primary source base in the Burgess Persian Letters bundle: [`../burgess-persian-letters-full-volume/`](../burgess-persian-letters-full-volume/).
 - Wright's summary independently matches the Edward Burgess person-page narrative on detention for Charles's debts, Persian service, newspaper editorship, and death at Tabriz.

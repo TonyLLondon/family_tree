@@ -16,18 +16,18 @@ also_known_as:
 
 # Jeane Elizabeth Cusin
 
-Jeane Elizabeth Cusin was born around **1685** and buried **4 December 1753** at Aubonne, Vaud. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692, d. 1737) and was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md).
+Jeane Elizabeth Cusin, also written *Cuzin*, was born about 1685. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) and was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). She outlived her husband by sixteen years and was buried at Aubonne on **4 December 1753**, aged about 68.
 
-She outlived her husband by 16 years. Her name appears in records as both "Cusin" and "Cuzin."
+![Aubonne burial register: Jeane Elizabeth Cuzin, 1753](../sources/corpus/1753-burial-jeane-elizabeth-cusin-aubonne/images/entry.jpg)
 
 ## Family
 
-- Husband: [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692, d. 5 Mar 1737, Aubonne)
-- Son: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md) (b. ~1737, d. 1786)
+- Husband: [Jean Pierre Montagnon](jean-pierre-montagnon.md)
+- Son: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
 
 ## Evidence
 
-| Record | Event | Source record |
-|--------|-------|--------|
-| 6NQK-33DR | Burial — 4 Dec 1753, Aubonne, b. 1685, spouse Pierre Montagnon | — |
-| 6NQL-FNTW | Named as mother "Jeanne Cusin" in son's marriage register, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |
+| Record | Event | Source |
+|---|---|---|
+| ACV Eb 8/8 p. 98 | Buried 4 Dec 1753 | [reference](../sources/corpus/1753-burial-jeane-elizabeth-cusin-aubonne/reference.md) |
+| Family register 6NQL-FNTW | Named as mother, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |

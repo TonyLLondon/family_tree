@@ -1,0 +1,16 @@
+id: 1809-baptism-montagnon-aubonne-parents
+title: "Aubonne baptism, 10 September 1809 — Montagnon × Dumartheray"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-10
+  archive_ref: ACV Eb 8/10, p. 397
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 77e6b2da370c51e5a5c46feee6edab28073bfe70b8aa65866cc67391a9f13249
+  bytes: 1221821
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-10-p397-baptisms-1809.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-10-p397-baptisms-1809.jpg

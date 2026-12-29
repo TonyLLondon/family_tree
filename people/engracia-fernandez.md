@@ -25,5 +25,5 @@ Engracia represents the **maternal line** connecting the documented CERPA lineag
 
 ## Sources
 
-- [Francisco Cerpa Death Registration (1895)](../sources/francisco-cerpa-death-1895.md) - FamilySearch Q241-8HV9
-- [Fabián Cerpa Death Registration (1888)](../sources/fabian-cerpa-death-1888.md) - FamilySearch Q241-CBB4
+- [Francisco Cerpa Death Registration (1895)](../sources/corpus/francisco-cerpa-death-1895/reference.md) - FamilySearch Q241-8HV9
+- [Fabián Cerpa Death Registration (1888)](../sources/corpus/fabian-cerpa-death-1888/reference.md) - FamilySearch Q241-CBB4

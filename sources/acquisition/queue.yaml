@@ -8,35 +8,37 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/saginian.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: saginashvili-georgian-archives-remote-query
     title: Georgian National Archives — Saginashvili (open-web finding aids + published references)
     status: open
     priority: P1
     legacy_ref: sources/wishlist/saginashvili-georgian-archives.md
+    access:
+      repository: georgian-archives
+      site: Tbilisi
+      practical: Finding aids online; fonds request via archive.gov.ge
 
   - id: tarikh-e-jolfa-2000-persian
     title: Persian 2000 Tarikh-e Jolfa (Der Hovhanian) — full PDF
     status: blocked
     priority: P3
-    blocked_reason: No free remote PDF; paid retail declined. Substitute Ter Hovhaneants held. Shelf/read capture — playbook sources/wishlist/british-library.md (Explore OL13107383M).
+    blocked_reason: No free remote PDF; paid retail declined. Substitute Ter Hovhaneants held. BL catalogue 2026-12-27 still has no Persian 2000 hit; Armenian ed. St Pancras 17030.cc.6. Playbook sources/wishlist/british-library.md.
     legacy_ref: sources/wishlist/british-library.md
-
-  - id: proche-orient-chretien-1972-vol22-full
-    title: Proche-Orient chrétien 1972 vol. 22 — full PDF
-    status: partial
-    priority: P2
-    corpus_slug: proche-orient-chretien-1972-daoud-khan-saginian-seguinoff
-    legacy_ref: sources/wishlist/british-library.md
-    notes: Excerpts ingested; IA borrow N/A. BL 6850.605500 lacks t.22 on shelf (2026-12-26 catalogue) — research/bl-proche-orient-catalog-2026.md; try Dialnet/publisher/NYPL microfilm. saginian.md.
-    signals:
-      requires_pdf: true
+    access:
+      repository: bl
+      site: St Pancras
+      practical: Persian 2000 imprint unconfirmed; Ter Hovhaneants at St Pancras 17030.cc.6
 
   - id: armen-saginian-2022-full-pdf
     title: Armen Saginian (2022 memoir) — full PDF/epub
     status: partial
     corpus_slug: armen-saginian-2022-thank-you-america-dawood-khan-chapter
     legacy_ref: sources/wishlist/saginian.md
+    notes: "BL catalogue 2026-12-27: no local holding."
     signals:
       requires_pdf: true
 
@@ -46,52 +48,75 @@ items:
     priority: P2
     legacy_ref: sources/wishlist/enikolopian-1811-conversion-rumour-russian-records.md
 
-  # —— Burgess / TNA & BL ——
+  # —— Burgess / TNA & BL —— Registry: research/tna-kew-holds-2026.md (FO @ Kew; IOR @ BL)
   - id: burgess-tabriz-consulate-vital-registers
     title: TNA FO 451 — Tabriz consulate vital registers
     status: open
     priority: P1
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: burgess-tabriz-consulate-correspondence
     title: TNA FO 449 — Tabriz consulate incoming correspondence
     status: open
     priority: P2
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: burgess-tehran-legation-fo248
     title: TNA FO 248 — Tehran legation correspondence from consuls (Burgess era)
     status: open
     priority: P3
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: fo-881-confidential-print-persia
     title: TNA FO 881 — Confidential Print, Persia
     status: open
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: ior-l-mil-9-142-edward-burgess-cadet
     title: IOR/L/MIL/9/142/51–54 — Edward Burgess cadet papers
     status: open
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    access:
+      repository: bl
+      site: searcharchives / St Pancras
+      catalogue_id: "041-000638203"
+      practical: "Not digitised; request IOR/L/MIL/9/142/51-54"
 
   - id: dr-john-cormick-ior-political-secret
     title: Dr John Cormick — IOR Political & Secret correspondence
     status: open
     legacy_ref: sources/wishlist/burgess-tna-persia.md
-
-  - id: opars-persian-gazette-edward-burgess
-    title: Opars / Vaqaye Ettefaqiyeh — Burgess translator evidence
-    status: open
-    legacy_ref: sources/wishlist/burgess-tna-persia.md
+    notes: "All four items digitised on QDL 2026-12-27; ingest images next. Registry research/tna-kew-holds-2026.md."
+    access:
+      repository: bl
+      site: searcharchives / St Pancras
+      practical: "QDL digitised; physical IOR at St Pancras if images fail"
 
   - id: wright-1977-burials-british-persia-complete
     title: Wright (1977) — complete book beyond burial excerpt
     status: partial
     corpus_slug: wright-burials-british-in-persia
     legacy_ref: sources/wishlist/burgess-tna-persia.md
+    notes: "Ch.7 + 1998 article held. Full PDF: BL print available St Pancras X.800/26004 + V 20308 (~70m); Boston Spa 77/15879 (~48h). No BL e-book. IA/Bahai blocked — research/wright-1977-acquisition-scout-2026.md. Row = full book bytes."
     signals:
       requires_pdf: true
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990073728520109251
+      practical: St Pancras X.800/26004; extra copy Boston Spa 77/15879
 
   - id: burgess-farsi-press-history-monographs
     title: Farsi Qajar press-history monographs (Rezvani, Modares thesis, etc.)
@@ -109,43 +134,47 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/stump.md
+    access:
+      repository: bl
+      site: Boston Spa
+      catalogue_id: alma990102232210109251
+      practical: "Shelf W91/4424; Boston Spa; London delivery ~48 h"
 
   - id: mustawfi-sharh-zendegani-persian-full
     title: Mustawfi — Sharh-e Zendegani-ye Man (Persian, 3 vols.)
     status: partial
     corpus_slug: mustowfi-mahmoudieh-dr-stemp-dli-508037
     legacy_ref: sources/wishlist/stump.md
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990131521300109251
+      practical: "Shelf 14773.ee.22; record format 3 v."
 
   - id: mustawfi-qajar-history-english-mazda
     title: Mustowfi — Administrative and Social History of the Qajar Period (Mazda trans.)
     status: open
     legacy_ref: sources/wishlist/stump.md
-
-  - id: savushun-full-text-ia
-    title: Daneshvar — Savushun (Ghanoonparvar trans.) full text
-    status: partial
-    corpus_slug: savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367
-    legacy_ref: sources/wishlist/stump.md
-
-  - id: ebtehaj-memoirs-khatirat
-    title: Ebtehaj — Khatirat (1991)
-    status: open
-    legacy_ref: sources/wishlist/stump.md
+    notes: "BL catalogue 2026-12-27: no local holding of the Mazda translation."
 
   - id: kamareh-i-diary
     title: Kamareh'i diary
     status: open
     legacy_ref: sources/wishlist/stump.md
+    notes: "BL catalogue 2026-12-27: no local holding."
 
   - id: yazdi-siri-tarikh-dandanpezeshki-iran
     title: Yazdi — Siri dar Tarikh-e Dandanpezeshki-ye Iran
     status: open
     legacy_ref: sources/wishlist/stump.md
+    notes: "BL catalogue 2026-12-27: no local holding."
 
-  - id: najm-abadi-tarikh-tebb-iran-1974
-    title: Najm-Abadi — Tarikh-e tebb dar Iran pas az Eslam (1974)
+  - id: najm-abadi-stump-account-c1965
+    title: Najm-Abadi — account of Dr Stump, written shortly before Sayyah 1344 (1965)
     status: open
     legacy_ref: sources/wishlist/stump.md
+    access:
+      practical: "Venue unknown; search Iranian medical and dental periodicals c. 1343-1344 Sh."
 
   - id: esmail-yazdi-bio-pages
     title: Dr Esmail Yazdi — bio pages
@@ -157,10 +186,39 @@ items:
     status: open
     legacy_ref: sources/wishlist/stump.md
 
+  - id: bar-tehran-stump-etienne-immatriculation-1936
+    title: BAR E2200.141-02 — Stump Etienne Tehran registration dossier, 1936–1946
+    status: blocked
+    priority: P1
+    blocked_reason: "Catalogue hit only. Signed-out BAR search 2026-12-27: dossier E2200.141-02#1000/195#164*, file mark H.II.95, Prüfung nötig, not digitized. Ordering needs a BAR login. Reading-room playbook: sources/wishlist/stump.md."
+    legacy_ref: sources/wishlist/stump.md
+    access:
+      repository: bar
+      site: Bern
+      catalogue_id: E2200.141-02#1000/195#164*
+      practical: "Swiss Federal Archives; not digitized; order after BAR login"
+
+  - id: bar-tehran-stump-theodore-immatriculation-1936
+    title: BAR E2200.141-02 — Stump Théodore Tehran registration dossier, 1936–1946
+    status: blocked
+    priority: P1
+    blocked_reason: "Catalogue hit only. Signed-out BAR search 2026-12-27: dossier E2200.141-02#1000/195#266*, file mark H.II.206, Prüfung nötig, not digitized. Ordering needs a BAR login. Reading-room playbook: sources/wishlist/stump.md."
+    legacy_ref: sources/wishlist/stump.md
+    access:
+      repository: bar
+      site: Bern
+      catalogue_id: E2200.141-02#1000/195#266*
+      practical: "Swiss Federal Archives; not digitized; order after BAR login"
+
   - id: daneshnameh-tehran-bozorg-vol2-mohammadiyeh
     title: Daneshnameh-ye Tehran-e Bozorg vol. 2 — Mohammadieh entry
     status: open
     legacy_ref: sources/wishlist/mahmoudieh-mustawfi-house.md
+    access:
+      repository: bl
+      site: Boston Spa
+      catalogue_id: alma990167736500109251
+      practical: "YP.2015.b.20 / YP.2021.b.303 Boston Spa; contents list vols 1–3 incl. vol. 2 Shemiranat"
 
   - id: haj-mirza-aqasi-abbasiyeh-context
     title: Haj Mirza Aqasi / Abbasiyeh — Mahmoudieh land context
@@ -172,31 +230,49 @@ items:
     title: Griffiths × Davies marriage register, Llywell, 1815
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: griffiths-david-baptism-llywel-c1774
     title: David Griffiths baptism, Llywel, ~1774–1778
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: griffiths-david-burial-confirmation-1857
     title: David Griffith burial confirmation, 1857
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: griffiths-margaret-david-baptism-conwil-1787
     title: Margaret David baptism, Conwil Gaio, 1787
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: griffiths-john-baptism-llywel-1816
     title: John Griffiths baptism, Llywel, 1816
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: griffiths-sarah-baptism-llywel-1825
     title: Sarah Griffiths baptism, Llywel, ~1825
     status: open
     legacy_ref: sources/wishlist/griffiths-davies-welsh-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   # —— Glasscock / Knecht ——
   - id: naturalisation-papers-glasscock-knecht
@@ -204,12 +280,19 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: abraham-glasscock-bishops-stortford-registers
     title: Abraham Glasscock — Bishop's Stortford baptism/marriage register images
     status: open
     priority: P1
     legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: fmp
+      site: Findmypast
+      practical: Hertfordshire parish register images
 
   - id: richard-glascock-marriage-1670-mile-end
     title: Richard Glascock marriage, 1670 (Mile End)
@@ -231,6 +314,10 @@ items:
     status: blocked
     blocked_reason: Register images centre-only at home. Agent path exhausted for remote images; playbook sources/wishlist/familysearch-centre.md. Line context — sources/wishlist/glasscock-knecht-line.md.
     legacy_ref: sources/wishlist/familysearch-centre.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: Register images centre-only at home
 
   # —— Lewis Welsh ——
   - id: william-mary-stephen-rachel-parents
@@ -259,36 +346,61 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/roche-knight.md
+    access:
+      repository: irishgenealogy
+      site: Dublin
+      practical: IrishGenealogy / NLI church records
 
   - id: roche-william-eliza-marriage-1832-westland-row
     title: William Roche × Eliza Knight marriage, 1832 St Andrew's
     status: open
     legacy_ref: sources/wishlist/roche-knight.md
+    access:
+      repository: irishgenealogy
+      site: Dublin
 
   - id: roche-william-will-administration-1894
     title: William Roche — will / administration 1894 Dublin
     status: open
     legacy_ref: sources/wishlist/roche-knight.md
+    access:
+      repository: nai
+      site: Dublin
+      practical: National Archives of Ireland / calendars of wills
 
   - id: white-bombay-marriage-1869-roche
     title: Bombay marriage register 1869 — White × Catherine Roche
     status: open
     legacy_ref: sources/wishlist/white-india.md
+    access:
+      repository: bl
+      site: searcharchives / St Pancras
+      catalogue_id: "040-000116617"
+      practical: "IOR/N/3/43 (1869); not on QDL; also partial FMP/FS"
 
   - id: white-gerald-law-society-admission
     title: Gerald Sebastian White — Law Society / SRA admission roll
     status: open
     legacy_ref: sources/wishlist/white-india.md
+    access:
+      repository: sra
+      site: London
 
   - id: white-gerald-madras-hc-personnel
     title: Gerald Sebastian White — Madras High Court registrar personnel
     status: open
     legacy_ref: sources/wishlist/white-india.md
+    access:
+      repository: tamil-nadu-archives
+      site: Chennai
 
   - id: white-co762-matthew-irish-grants
     title: TNA CO 762/110/12 — Matthew O'Byrne White, Irish Grants Committee
     status: open
     legacy_ref: sources/wishlist/white-india.md
+    access:
+      repository: tna
+      site: Kew
 
   # —— Zara / Adriatic ——
   - id: boara-dazd-sv-sime-parish-registers
@@ -298,49 +410,79 @@ items:
     corpus_slug: boara-carobbi-sv-sime-marriage-1849
     legacy_ref: sources/wishlist/boara-carobbi-zara.md
     notes: Marriage 1849 ingested (INV.1529 MKV); baptisms + deaths still outstanding.
+    access:
+      repository: dazd
+      site: Zadar
+      practical: DAZD portal digitized registers
 
   - id: carobbi-kotor-marriage-1820
     title: Kotor — Casimiro Carobbi × Marianna Billicich marriage 1820
     status: open
     legacy_ref: sources/wishlist/boara-carobbi-zara.md
+    access:
+      repository: montenegro-archives
+      site: Cetinje
 
   - id: addobbati-dazd-parchments-1745-1786
     title: DAZD — Addobbati nobility parchments (kut. 1 br. 41 & 7)
     status: open
     priority: P1
     legacy_ref: sources/wishlist/addobbati-dazd-zkzd.md
+    access:
+      repository: dazd
+      site: Zadar
 
   - id: addobbati-zkzd-ms910
     title: ZKZd Ms. 910 — copy of 1745 Bergamo instrument
     status: open
     legacy_ref: sources/wishlist/addobbati-dazd-zkzd.md
+    access:
+      repository: zkzd
+      site: Zadar
 
   - id: lanfranchi-santa-1707-birth-paleography
     title: Lanfranchi — Santa 1707 birth entry mother-name re-read
     status: open
     priority: P1
     legacy_ref: sources/wishlist/lanfranchi-doriceo-zara.md
+    access:
+      repository: dazd
+      site: Zadar
+      practical: Re-read held image; holding archive DAZD
 
   - id: lanfranchi-sibling-baptisms-1708-1717
     title: Lanfranchi — sibling baptisms 1708–1717 (mother's name)
     status: open
     legacy_ref: sources/wishlist/lanfranchi-doriceo-zara.md
+    access:
+      repository: dazd
+      site: Zadar
 
   - id: riccardo-arolsen-follow-up
     title: Riccardo Zerauschek — Arolsen Archives follow-up after S-1920
     status: open
     priority: P1
     legacy_ref: sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md
+    access:
+      repository: arolsen
+      site: Bad Arolsen
+      practical: Online ITS collections portal
 
   - id: riccardo-trieste-stato-civile-post-1947
     title: Archivio di Stato Trieste — post-1947 stato civile
     status: open
     legacy_ref: sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md
+    access:
+      repository: archivio-trieste
+      site: Trieste
 
   - id: riccardo-hnk-split-payroll-1945-1947
     title: HNK Split — chorus/payroll lists 1945–1947
     status: open
     legacy_ref: sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md
+    access:
+      repository: hnk
+      site: Split
 
   - id: riccardo-emigration-manifests
     title: Riccardo Zerauschek — post-1951 emigration manifests (US/Canada)
@@ -352,6 +494,10 @@ items:
     title: TLA / Saaga — Tallinn parish books (Erbe / Stump)
     status: open
     legacy_ref: sources/wishlist/erbe-baltic-german-line.md
+    access:
+      repository: saaga
+      site: Tallinn
+      practical: RA.EE Saaga portal
 
   - id: erbe-germany-schweinau-ohrdruf-parish
     title: Germany — Schweinau / Ohrdruf parish (Vater Erbe chain)
@@ -369,49 +515,83 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/david-john-lewis-military.md
+    notes: "BL catalogue 2026-12-27: no local holding (ISBN 9781783310876)."
 
   - id: djl-welch-war-diary-wo169-172
     title: 1st Welch war diary — WO 169 / WO 172
     status: open
     legacy_ref: sources/wishlist/david-john-lewis-military.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: djl-silver-star-wo373-recommendation
     title: Silver Star recommendation — WO 373 (US awards)
     status: open
     legacy_ref: sources/wishlist/david-john-lewis-military.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: djl-kbt-environmental-conservation-1978-full
     title: KBT article — Environmental Conservation 5(1) 1978 full text
     status: open
     priority: P1
     legacy_ref: sources/wishlist/david-john-lewis-kbt.md
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990114585310109251
+      practical: "Science Reading Room open shelves (P) CC 30 -E(12); 5(1) Spring 1978"
 
   - id: djl-kbt-lse-brunner-annual-reports
     title: LSE Brunner Papers — KBT annual reports 1961–1978
     status: open
     legacy_ref: sources/wishlist/david-john-lewis-kbt.md
+    access:
+      repository: lse
+      site: Women's Library
+      practical: Prefer LSE Brunner/4 over BL Boston Spa annuals
 
   - id: djl-libya-fo1015-district-files
     title: TNA FO 1015 — Tripolitania administration (Sabratha era)
     status: open
     priority: P1
     legacy_ref: sources/wishlist/david-john-lewis-libya.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: djl-libya-operation-idris-synge
     title: Synge — Operation Idris (book)
     status: open
     legacy_ref: sources/wishlist/david-john-lewis-libya.md
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990174044810109251
+      practical: "Shelf YC.2016.a.2968; ~70 min"
 
   # —— Kavkaz ——
   - id: kavkaz-digital-archive-eastview
     title: Kavkaz newspaper — East View digital archive access
     status: open
     legacy_ref: sources/wishlist/kavkaz-berzhe.md
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma99217081518109251
+      practical: On-site database terminal only
 
   - id: berzhe-caucasian-archaeographical-commission
     title: Berzhe / Caucasian Archaeographical Commission — Saginian search
     status: open
     legacy_ref: sources/wishlist/kavkaz-berzhe.md
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990036373200109251
+      practical: "Akty 1712.a.1; Archive Editions reprint YC.2001.b.481 / Mic.F.786"
 
   # —— Chile ——
   - id: chile-mora-isabel-burial-1877-fsc-image
@@ -419,30 +599,85 @@ items:
     status: blocked
     blocked_reason: Film images centre-only at home. Agent path — FS index/catalog text only until images ingested; playbook sources/wishlist/familysearch-centre.md.
     legacy_ref: sources/wishlist/chile-mora-parish-films-fsc.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: chile-mora-ignacio-isabel-marriage-1818-fsc-image
     title: FS 6RQ6-ZSQW — Ignacio × Isabel marriage 1818 (FSC image)
     status: blocked
     blocked_reason: Film images centre-only at home. Agent path — FS index/catalog text only until images ingested; playbook sources/wishlist/familysearch-centre.md.
     legacy_ref: sources/wishlist/chile-mora-parish-films-fsc.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
 
   - id: chanco-francisco-cerpa-marriage-acta-1909
     title: Chanco matrimonio 1909 n. 59 — Francisco Cerpa parents (FS / civil)
-    status: open
+    status: blocked
     priority: P1
+    blocked_reason: "Matrimonios register 1909 not on catalog 14290 (latest matrimonios ~1902–1903). Index in repo (DGS 004702560). SRCEI or Archivo Regional Maule if register copy needed."
     legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md
+    notes: "Settles I348 vs inscrip 113/119 homonyms + F267. Corpus index chile-francisco-cerpa-marriage-1909."
+    access:
+      repository: archivo-nacional-chile
+      site: Archivo Regional del Maule
+      practical: "Agent — re-scout FS catalog 14290 periodically; no home browse path Dec 2026"
+
+  - id: chanco-ana-delia-gonzalez-birth-1889-267
+    title: Chanco nacimiento 1889 n. 267 libro 3 — Ana Delia González Torres (I349)
+    status: blocked
+    priority: P1
+    blocked_reason: "Combined index → libro 3 only. ML28-GPD deepzoom chain missing 1889 págs 90–91 (ARK after browse pos 59 = 1887 only). research/chanco-acta-image-audit-2026.md"
+    legacy_ref: sources/wishlist/chanco-srcei-certificate-orders.md
+    notes: "Hypothesis parents Alejandro González × Toribia Torres until acta. Corpus chanco-cerpa-birth-actas-2026."
+    access:
+      repository: archivo-nacional-chile
+      site: Archivo Regional del Maule
+      practical: "SRCEI copia inscripción template in wishlist; alternate DGS 4702843 item scout if FS re-films"
+
+  - id: chanco-francisco-cerpa-birth-libro3-1887
+    title: Chanco nac. libro 3 ~1887 — Francisco Cerpa groom (I348 homonyms)
+    status: partial
+    priority: P1
+    legacy_ref: sources/corpus/chanco-cerpa-birth-actas-2026/reference.md
+    corpus_slug: chanco-cerpa-birth-actas-2026
+    notes: "Candidates inscrip 113 (Adolfo×Dolores) and 119 (José María×María Estanislada Torres) on ML28; link via matrimonio 59."
+    access:
+      repository: familysearch
+      site: home browse
+      practical: "ML28-GPD pos 33–34 audited; no FS index child hit"
 
   - id: francisco-perez-soraida-marriage-1910-parral-linares
-    title: Francisco Pérez × Soraida Escobar civil marriage ~1910–1911
+    title: Francisco Pérez × Soraida Escobar civil marriage ~1910–1912
     status: open
     priority: P1
     legacy_ref: sources/wishlist/francisco-perez-soraida-marriage-1910.md
+    notes: "Home agents Dec 2026: Linares-dept civil inverted indexes negative; indexed 1630787 marriage facet 0; Parral 96022 films 27 Dec — sole inverted index reel 4702604 (items 1–7); matrimonio actas end 1901–1902 online; Tree 1908/138 disproved on 4702604 dual index. Parish Image Restricted — familysearch-centre.md § Maule parish."
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Parish matrimonios Villa Alegre DGS 7846517 / Huerta 7848227 ~1910–1912; civil acta may be SRCEI row"
+
+  - id: francisco-perez-soraida-marriage-srcei-maule
+    title: Francisco Pérez × Soraida Escobar — SRCEI matrimonio inscripción 1910–1912
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/francisco-perez-soraida-marriage-1910.md
+    notes: "Search by names; years 1908 (Tree secondary) + 1910–1912. Do not quote Parral FS libro 1 inscrip. 138 as proved. Plantilla wishlist § SRCEI; Parral + Linares ciudad; collateral Laurencia nac. 1912 inscrip. 532 Parral."
+    access:
+      repository: chile-registro-civil
+      site: SRCEI / Archivo Regional del Maule
+      practical: "registrocivil.gob.cl; archivoregionaldelmaule@archivonacional.gob.cl — human/agent-in-Chile path per chanco-srcei template pattern"
 
   - id: helia-italian-embassy-roster-caja-271
     title: Archivo Nacional — Italian embassy refugee roster caja 271
     status: open
     priority: P1
     legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md
+    access:
+      repository: archivo-nacional-chile
+      site: Santiago
 
   - id: helia-indh-valech-case-files
     title: INDH — Valech case files (Pérez Escobar / Cerpa González)
@@ -473,11 +708,19 @@ items:
     title: UK arrival — Home Office / Living Refugee Archive (JWG)
     status: open
     legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md
+    access:
+      repository: tna
+      site: Kew
+      practical: HO series; also Living Refugee Archive UEL
 
   - id: helia-evans-marriage-1982-gro
     title: Evans × Cerpa Pérez marriage 1982 — GRO certificate
     status: open
     legacy_ref: sources/wishlist/helia-cerpa-perez-chile.md
+    access:
+      repository: gro
+      site: UK
+      practical: GRO index / certificate order
 
   # —— Switzerland ——
   - id: montagnon-aubonne-baptisms-1690s-fsc
@@ -485,3 +728,6 @@ items:
     status: open
     priority: P1
     legacy_ref: sources/wishlist/montagnon-aubonne-registers.md
+    access:
+      repository: familysearch
+      site: FamilySearch Centre

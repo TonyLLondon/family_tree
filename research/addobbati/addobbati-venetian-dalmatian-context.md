@@ -87,11 +87,8 @@ State Archive of Zara (Državni arhiv u Zadru)
 
 ⸻
 
-If you want next step
+## Agent backlog (DAZD / ZKZd)
 
-I can:
-	•	Extract every named Addobbati individual from the DAZD fonds
-	•	Build a document-level citation map (who appears where)
-	•	Or reconstruct a social-status timeline (1600–1900) showing exactly how the family moved through Venetian → Austrian systems
-
-Just tell me 👍
+- Extract every named Addobbati individual from the DAZD fonds
+- Document-level citation map (who appears where)
+- Social-status timeline (1600–1900) across Venetian → Austrian systems

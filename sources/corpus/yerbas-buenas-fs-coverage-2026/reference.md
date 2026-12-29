@@ -25,6 +25,9 @@ Matrimonio *con* spreads use **two frames per letter** when needed: an **older**
 | [358](images/matrimonio-p-1910/frame-00358.jpg) | **P** | 1922–1932 |
 | **[359](images/matrimonio-p-1910/frame-00359.jpg)** | **P** | **1901–1920** — **1910–1912** block read Dec 2026 |
 | [360](images/matrimonio-p-1910/frame-00360.jpg) | **P** | 1885–1901 |
+| [328](images/matrimonio-e-1910/frame-fetch-00328.jpg) | **E** | 1914–1930 (recent band) |
+| **[329](images/matrimonio-e-1910/frame-fetch-00329.jpg)** | **E** | **1899–1913** — **1910–1912** Escobar grooms read Dec 2026 |
+| [327](images/matrimonio-e-1910/frame-fetch-00327.jpg) | **D** | 1885–1901 (older band; not E) |
 | [361–362](images/matrimonio-p-1910/frame-00361.jpg) | **Q** | 1897–1932 / 1888–1896 |
 | [363–364](images/matrimonio-p-1910/frame-00363.jpg) | **R** | 1928–1932 / 1912–1928 |
 | [378](images/matrimonio-p-1910/frame-00378.jpg) · [380](images/matrimonio-p-1910/frame-00380.jpg) | **V** | 1928–1932 / 1906–1915 |
@@ -39,7 +42,13 @@ Matrimonio *con* spreads use **two frames per letter** when needed: an **older**
 
 **Actas** for **1910+** matrimonios are **not** on FS registers here (catalog item **18** stops **1903**); a Yerbas civil marriage would be **index-only** on this reel until SRCEI adds volumes.
 
-Unlike **Parral** **4702604**, Yerbas **4702605** *does* index matrimonios through **~1912** on letter tabs such as **J** and **P** — but this couple is **not** on the Yerbas **P** pages above.
+Unlike **Parral** **4702604**, Yerbas **4702605** *does* index matrimonios through **~1912** on letter tabs such as **J**, **P**, and **E** — but this couple is **not** on the Yerbas **P** or **E** pages below.
+
+### Escobar tab — same couple (~1910–1911)
+
+**[329](images/matrimonio-e-1910/frame-fetch-00329.jpg)** (DGS fetch, Dec 2026) lists **Escobar** grooms **1908–1912**, including **1912** *Escobar González, Aníbal*; **1911** *Escobar Alvarez, Salustiano*; **1910** has **Espinosa** lines only (no **Escobar** groom that year on this spread). **No** bride **Pérez** / **no** *Soraida* / *Zoraida* **Escobar** × **Francisco Pérez**. Bride would still appear under **P** if indexed as groom **Pérez** — already negative on **[359](images/matrimonio-p-1910/frame-00359.jpg)**.
+
+**Conclusion (home FS):** Yerbas Buenas civil index **does not** record this marriage under **P** or **E** for **~1910–1912**.
 
 ## Genealogical use
 

@@ -23,4 +23,4 @@ Image restricted to FamilySearch Centers (ARK `3:1:3QS7-99LV-NRSD`).
 
 ## People
 
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — son (also buried this day)
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — son (also buried this day)

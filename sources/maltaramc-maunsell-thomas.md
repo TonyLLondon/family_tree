@@ -26,5 +26,5 @@ The Kerry/Cecilia Street/AMD chain in Maunsell's case makes it plausible that Wh
 ## Related
 
 - [sources/army-list-amd-surgeon-lt-colonels.md](army-list-amd-surgeon-lt-colonels.md)
-- [sources/army-medical-department-half-pay-register.md](army-medical-department-half-pay-register.md)
+- [sources/army-medical-department-half-pay-register.md](corpus/army-medical-department-half-pay-register/reference.md)
 - [people/william-obyrne-white.md](../people/william-obyrne-white.md)

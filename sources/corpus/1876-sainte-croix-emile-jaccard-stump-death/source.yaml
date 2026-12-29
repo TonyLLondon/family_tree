@@ -1,0 +1,15 @@
+id: 1876-sainte-croix-emile-jaccard-stump-death
+title: "Feuille d'avis de Sainte-Croix, 10 May 1876 — death of Émile Jaccard-Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 331388
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 0b78d6c3b64d2f6c1f53735dbf179eabd59576f0765d233a4c36f78dec0a9c0a
+  bytes: 3312503
+  media_reference: media/docs/yverdon/feuille-sainte-croix-1876-05-10-p1.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/feuille-sainte-croix-1876-05-10-p1.jpg

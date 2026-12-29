@@ -1,7 +1,7 @@
 ---
 generated: 2026-03-22T08:53:24Z
 generator: pymupdf4llm
-source_file: "manual_output/Zbornik 32 10 Granic.pdf"
+source_file: "media/publications/zadar/Granic-2014-Popis-plemenica-Nina-1817.pdf"
 page_markers: true
 ---
 

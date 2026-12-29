@@ -6,7 +6,7 @@
 
 - HO 107/1778, page 11, schedule 47
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1851-census-newcomb-household-tolleshunt-knights-ho107-1778.png)
+- [Census image](../../../media/docs/1851-census-newcomb-household-tolleshunt-knights-ho107-1778.png)
 
 ## People
 
@@ -14,4 +14,4 @@
 - Elizabeth Newcomb — wife (born Layer Breton)
 - James Newcomb — son, 28 (Alma's father)
 - Susannah Newcomb née South — daughter-in-law, 27 (Alma's mother)
-- [Alma Newcomb](../people/alma-newcomb-i106.md) (I106) — not yet born
+- [Alma Newcomb](../../../people/alma-newcomb-i106.md) (I106) — not yet born

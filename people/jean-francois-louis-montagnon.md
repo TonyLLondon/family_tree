@@ -1,9 +1,9 @@
 ---
 name: Jean François Louis Montagnon
 treeId: I624
-born: "~1737"
+born: "~1736"
 birth_place: Aubonne, Vaud, Switzerland
-died: 1786-02-04
+died: 1786-02-02
 death_place: Aubonne, Vaud, Switzerland
 sex: male
 father: jean-pierre-montagnon
@@ -17,28 +17,28 @@ also_known_as:
 
 # Jean François Louis Montagnon
 
-Jean François Louis Montagnon was born around 1737 at Aubonne, Vaud, the son of [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692, d. 1737) and [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md) (b. 1685, d. 1753). His father died in March 1737, the same year he was born — he may have been a posthumous child.
+Jean François Louis Montagnon, usually written *Jean Louis*, was the son of [Jean Pierre Montagnon](jean-pierre-montagnon.md) and [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md). He was born about 1736 and belonged to the commune of Le Vaud.
 
-On **28 October 1761** he married [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) (b. 1732, Céligny, daughter of Benjamin Chenevard + Christine Nerfin) at the Reformed church of Céligny, his wife's home parish. Their first child Jean Gédéon was baptised at Céligny on 9 May 1762, after which the couple settled at **Aubonne**, where the remaining children were born between 1764 and 1776.
+He married [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) of Céligny in 1761. After a first child at Céligny the couple settled at Aubonne; in 1776, when their son [Louis Montagnon](louis-montagnon.md) was born, they were living at Trévelin.
 
-He died on **4 February 1786** at Aubonne, aged about 49.
+![Aubonne baptism register, 1776](../sources/corpus/1776-baptism-louis-montagnon-aubonne/images/entry.jpg)
 
-His son [Louis Montagnon](louis-montagnon.md) married Jeanne Françoise Dumartheray and fathered [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md), who married [Hans Jacob Stump](hans-jacob-stump-1800.md) in 1832.
+He died on **2 February 1786**, aged 49, two weeks after his wife.
 
-**Parentage correction:** An earlier research pass mistakenly identified this man's parents as Jean Michel Montagnon + Catherine Vougaz, based on a burial record (6NQ2-TV9P, d. 1817). That burial is for a different Jean Louis Montagnon (b. 1743, son of Jean Michel) who married Jeanne Françoise Vougaz in 1780. The correct parents (Jean Pierre + Jeanne Cusin) are confirmed by multiple family register entries at Céligny (6NQL-FNTW, 6NQ2-K2PD, etc.).
+![Aubonne burial register: J. Louis Montagnon, 1786](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/images/entry-husband.jpg)
 
 ## Family
 
-- Father: [Jean Pierre Montagnon](jean-pierre-montagnon.md) (b. 1692, d. 5 Mar 1737, Aubonne)
-- Mother: [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md) (b. 1685, d. 4 Dec 1753, Aubonne)
-- Wife: [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) (b. 26 Oct 1732, Céligny)
+- Father: [Jean Pierre Montagnon](jean-pierre-montagnon.md)
+- Mother: [Jeane Elizabeth Cusin](jeane-elizabeth-cusin.md)
+- Wife: [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md)
 - Son: [Louis Montagnon](louis-montagnon.md)
 
 ## Evidence
 
-| Record | Event | Source record |
-|--------|-------|--------|
-| 6NQL-FNTW | Family register — JF Louis × Chenevard, 28 Oct 1761, parents confirmed | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |
-| 6NQL-3F71 | Burial — J Louis Montagnon, 4 Feb 1786, Aubonne, b. 1737 | [reference](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/reference.md) |
-| 6NQV-CLT5 | Baptism — son Henri Samuel, 12 Oct 1764, Aubonne | [reference](../sources/corpus/1764-baptism-henri-samuel-montagnon-aubonne/reference.md) |
-| 6NQG-YBTS | Family register — son Louis Montagnon × Dumartheray | [reference](../sources/corpus/family-register-louis-montagnon-dumartheray/reference.md) |
+| Record | Event | Source |
+|---|---|---|
+| Family register 6NQL-FNTW | Marriage at Céligny, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |
+| ACV Eb 8/9 p. 120 | Son Louis, 1776 | [reference](../sources/corpus/1776-baptism-louis-montagnon-aubonne/reference.md) |
+| ACV Ed 8/9 p. 232 | Named at son Louis's death, 1833 | [reference](../sources/corpus/1833-death-louis-montagnon/reference.md) |
+| ACV Eb 8/8 p. 301 | Died 2 Feb 1786 | [reference](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/reference.md) |

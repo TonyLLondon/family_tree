@@ -28,8 +28,14 @@
 
 [Page image](../../media/docs/internet-archive/etienne-stump/dental-digest-1902-08-p82-stump.png)
 
+## Stump’s letter (printed pp. 693–694)
+
+The editorial on p. 699 says Stump’s letter is published in this issue. Full transcription: [transcription-stump-letter.en.md](transcription-stump-letter.en.md). Facsimiles: [p. 693](images/printed-p693-stump-letter.png) · [p. 694](images/printed-p694-stump-letter.png).
+
+Dated **Chicago, August 21, 1902**, and signed **ETIENNE STUMP**. He says he came to Chicago late in 1900, entered the German-American Dental College, graduated in April 1902, was refused a licence by Dr. Reid and by the State Board, accepts Chetlain’s ruling, and has retained John W. E. Wayman to seek restitution with Dr. Frida Mueller.
+
 ## Notes
 
-- **Spelling:** Caption and Board record use **Etienne Stump** — matches parish Tallinn (**Étienne Marc Theodore Stump**, b. 7 March 1880).
-- Same proceeding as [Chicago Tribune, 10 Aug 1902](../dental-register-stump-mandamus-1902/transcription.en.md) / [*Dental Register* reprint](../../dental-register-stump-mandamus-1902/extracted.pdf.md); this IA volume adds the **full Digest layout** and editorial framing.
+- **Spelling:** Caption, Board record, and letter signature use **Etienne Stump** — matches parish Tallinn (**Étienne Marc Theodore Stump**, b. 7 March 1880).
+- Same proceeding as [Chicago Tribune, 10 Aug 1902](../dental-register-stump-mandamus-1902/transcription.en.md) / [*Dental Register* reprint](../../dental-register-stump-mandamus-1902/extracted.pdf.md); this IA volume adds the **full Digest layout**, editorial framing, and Stump’s letter.
 - License refusal (**April 1902**) precedes the **~1904 New York hire** with **Atabak** and departure for Iran ([Beytoote translation](../beytoote-stump-dentist-atabak-ahmadshah/translation.en.md)).

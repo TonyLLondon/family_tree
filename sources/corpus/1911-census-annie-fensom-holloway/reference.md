@@ -4,10 +4,10 @@
 
 ## People
 
-- [Annie Fensom](../people/annie-fensom-i291.md) (I291) — boarder
+- [Annie Fensom](../../../people/annie-fensom-i291.md) (I291) — boarder
 - Rose Elizabeth M Watts — friend and colleague; witness at Annie's 1912 marriage
 
 ## Source
 
 - [transcription](transcription.md)
-- [Census image](../media/docs/1911-census-annie-fensom-boarder-north-road-holloway-rg14-845.jpg)
+- [Census image](../../../media/docs/1911-census-annie-fensom-boarder-north-road-holloway-rg14-845.jpg)

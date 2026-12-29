@@ -50,7 +50,7 @@ Anglo-Armenian–Persian court family, **c. 1800–1950** — continuous elite i
 
   - **Tamar:** Sister of Anna; vitals **unknown** in vault; **not** a separate “main trunk” from Anna in narrative terms — same **Saginian family network**, different court channel.
   - **William Cormick:** Irish-Armenian physician, **b. Tabriz 1822; d. 1877**; physician to **Mohammad Shah Qajar**; personal physician to Crown Prince **Naser al-Din Shah**; direct **royal household** access; part of **modernization of medicine** in Persia.
-  - **Sources:** [connectionsbmc-saginian-interview.md](../sources/connectionsbmc-saginian-interview.md) · [Cormick–Saginian photographs](../media/docs/cormick-saginian/CREDITS.md) · [William Cormick](../people/william-cormick.md) · [wikipedia-william-cormick.md](../sources/wikipedia-william-cormick.md).
+  - **Sources:** [connectionsbmc-saginian-interview.md](../sources/connectionsbmc-saginian-interview.md) · [Cormick–Saginian photographs](../media/docs/cormick-saginian/CREDITS.md) · [William Cormick](../people/william-cormick.md) · [wikipedia-william-cormick.md](../sources/corpus/wikipedia-william-cormick/reference.md).
 
 ### Generation 3 — Late Qajar: industry, lodges, War Ministry
 
@@ -60,7 +60,7 @@ Anglo-Armenian–Persian court family, **c. 1800–1950** — continuous elite i
   - **Fanny:** **1854–1938** (grave **6 Nov 1938**, age **84**, Tehran Protestant Cemetery); NYPL names **“Fanny Burgess Bottin”**; daughter of Anna + Edward.
   - **Julien:** French engineer, **Tehran**, late 19th–early 20th c.; **Alliance Française** (Tehran); Freemason lodge **“Orient de Tehran”** (1898); **Ministry of War** contract — *Ingénieur mécanicien de l’Arsenal et des manufactures militaires*; **2 years**, **2400 tomans**; arsenal machinery, **30 students** applied mechanics; attendance arsenal, powder factory, cartridge works; ties family to **Persian military-industrial** state, not peripheral expatriate role.
   - **Issue:** [Henriette Bottin Burgess](../people/henriette-bottin.md).
-  - **Sources:** [nypl-burgess-papers.md](../sources/nypl-burgess-papers.md), [levantine-freemasonry-middle-east.md](../sources/cemoti-intro19-footnote-url-middle-east.md), [bottin-government-contract.md](../sources/bottin-government-contract.md).
+  - **Sources:** [nypl-burgess-papers.md](../sources/nypl-burgess-papers.md), [levantine-freemasonry-middle-east.md](../sources/cemoti-intro19-footnote-url-middle-east.md), [bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md).
 
 ### Generation 4 — Qajar–Pahlavi transition: scientific profession
 
@@ -70,10 +70,10 @@ Anglo-Armenian–Persian court family, **c. 1800–1950** — continuous elite i
   - **Henriette:** **c. 1880s** (estimated from parents); death **unknown** in vault; daughter of Fanny + Julien.
   - **Étienne:** **Swiss** dentist (often misprinted Austrian/German in sources); **1880–1951** (Tehran Protestant Cemetery); Iran practice **c. 1904–1951** per Persian scholarship; among **first modern dentists**; Iranica text says **Stump (Austrian)** — vault uses **Swiss**; overlaps **late Qajar collapse** and **Reza Shah Pahlavi** rise; **Mustawfi** memoir, **Mahmoudieh** house — [mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md).
   - **Correction (canonical):** Fanny did **not** marry Stump; line is **Fanny → Julien → Henriette → Étienne**.
-  - **Sources:** [iranica-dentistry.md](../sources/iranica-dentistry.md), [mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md), [estonian-biographical-center-stump-report-2005.md](../sources/estonian-biographical-center-stump-report-2005.md) (Baltic parents: [Marc Francois Stump](../people/marc-francois-stump.md), [Olga Caroline Erbe](../people/olga-caroline-erbe.md)), [stories/stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md) (Europe-only Thurgau → Tallinn essay), [archive/index.md](../archive/index.md).
+  - **Sources:** [iranica-dentistry.md](../sources/corpus/iranica-dentistry/reference.md), [mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md), [estonian-biographical-center-stump-report-2005.md](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) (Baltic parents: [Marc Francois Stump](../people/marc-francois-stump.md), [Olga Caroline Erbe](../people/olga-caroline-erbe.md)), [stories/stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md) (Europe-only Thurgau → Tallinn essay), [archive/index.md](../archive/index.md).
   - **Narrative:** [From Reval to Tehran — Étienne Stump](../stories/etienne-stump-reval-to-tehran.md) — full life arc (scrollytelling).
 
-- **[Marc Francois Stump](../people/marc-francois-stump.md)** — Étienne’s father; **Tallinn** *Oberlehrer* of **French** (from **1868**); **Tartu** exams **1865**; d. **3 Apr 1903** **Yverdon** per **Tallinn Dome** register digest ([EBC 2005](../sources/estonian-biographical-center-stump-report-2005.md)); long-form **Europe** context [stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md).
+- **[Marc Francois Stump](../people/marc-francois-stump.md)** — Étienne’s father; **Tallinn** *Oberlehrer* of **French** (from **1868**); **Tartu** exams **1865**; d. **16 Apr 1903** **Yverdon** per the [Vaud civil death act](../sources/corpus/1903-yverdon-civil-death-marc-stump/translation-marc-stump-death-act.en.md); long-form **Europe** context [stump-thurgau-tallinn-baltic-line.md](../stories/stump-thurgau-tallinn-baltic-line.md).
 - **[Olga Caroline Erbe](../people/olga-caroline-erbe.md)** — Étienne’s mother; **St. Petersburg** **1844**; m. **22 Jun 1868** Tallinn; d. **15 Oct 1894** Tallinn (same report).
 
 ---
@@ -167,7 +167,7 @@ flowchart TB
 | Fanny ↔ Julien | Marriage | War Ministry + Tehran institutional footprint. |
 | Fanny → Henriette | Parentage | **Not** Stump’s spouse. |
 | Julien → Henriette | Parentage | Bottin engineering line → Stump medical line. |
-| Marc ↔ Olga | Marriage **22 Jun 1868** Tallinn | Stump–Erbe; Baltic household; [EBC 2005](../sources/estonian-biographical-center-stump-report-2005.md). |
+| Marc ↔ Olga | Marriage **22 Jun 1868** Tallinn | Stump–Erbe; Baltic household; [EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md). |
 | Marc / Olga → Étienne | Parentage | Parish register extract (birth **7 Mar 1880**). |
 | Henriette ↔ Étienne | Marriage | Pahlavi-transition professional stratum. |
 
@@ -223,11 +223,11 @@ The three sources are first-hand illustrated travel books, all in the public dom
 | Persia — modern scholarship PDFs | [sources/persia-modern-scholarship-corpus-cluster.md](../sources/persia-modern-scholarship-corpus-cluster.md) |
 | Missions / Bahá'í / Bábí books | [sources/missions-bahai-babi-corpus-cluster.md](../sources/missions-bahai-babi-corpus-cluster.md) |
 | Connections BMC (Anna, Tamar, Daoud Khan) | [sources/connectionsbmc-saginian-interview.md](../sources/connectionsbmc-saginian-interview.md) |
-| Wikipedia — William Cormick | [sources/wikipedia-william-cormick.md](../sources/wikipedia-william-cormick.md) |
+| Wikipedia — William Cormick | [sources/wikipedia-william-cormick.md](../sources/corpus/wikipedia-william-cormick/reference.md) |
 | Levantine Heritage — Freemasonry / Bottin | [sources/levantine-freemasonry-middle-east.md](../sources/cemoti-intro19-footnote-url-middle-east.md) |
-| Encyclopaedia Iranica — dentistry (Stump) | [sources/iranica-dentistry.md](../sources/iranica-dentistry.md) |
-| Bottin government contract (primary) | [sources/bottin-government-contract.md](../sources/bottin-government-contract.md) |
-| Estonian Biographical Center — Stump Tallinn research (2005) | [sources/estonian-biographical-center-stump-report-2005.md](../sources/estonian-biographical-center-stump-report-2005.md) |
+| Encyclopaedia Iranica — dentistry (Stump) | [sources/iranica-dentistry.md](../sources/corpus/iranica-dentistry/reference.md) |
+| Bottin government contract (primary) | [sources/bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md) |
+| Estonian Biographical Center — Stump Tallinn research (2005) | [sources/estonian-biographical-center-stump-report-2005.md](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) |
 | Mustawfi memoir / Mahmoudieh / Stump | [sources/mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md) |
 | **Shermazanean 1890 — *Nivter*** pp. 377–380 (David and Zaal Saginean in the Suleyman Khan chapter) | [Source card](../sources/shermazanean-1890-nivter.md) · [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [Armenian](../sources/corpus/shermazanean-1890-nivter/transcription-pp377-380-suleyman-saginean.hy.md) |
 | **Maeda 2019 — Lives of the Enikolopians** (Saginean flight, wrestling pretext, Grigorian conversion) | [Reference](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) · [snippets](../sources/corpus/maeda-2019-enikolopians-saginian-flight/transcription.snippets.md) |
@@ -241,7 +241,7 @@ The three sources are first-hand illustrated travel books, all in the public dom
 | **Archive** (legacy exports, Gramps/RM, Mahmoudieh paths in catalog) | [archive/index.md](../archive/index.md) · stub [sources/legacy-index.md](../sources/legacy-index.md) |
 | **Media — Assyrians / Persia** (Yonan monograph PDF in `media/docs/`) | [Gabriele Yonan — *Lest We Perish* (1996) PDF](../media/docs/Gabriele%20Yonan%20-%20Lest%20We%20Perish%20-%20Christian%20Assyrians%20Turkey%20and%20Persia%201996.pdf) |
 | **Media — Central Asia context** (Eden dissertation PDF) | [Jeffrey Eden — *Slavery and Empire in Central Asia* (Harvard diss., 2016) PDF](../media/docs/Jeffrey%20Eden%20-%20Slavery%20and%20Empire%20in%20Central%20Asia%20-%20Harvard%20dissertation%202016.pdf) |
-| **Offline web capture** (curl / browser tools) | Each ingested source folder has `mirror.html`, `source.yaml`, etc.; **inventory:** [sources/corpus-bibliography.md](../sources/corpus-bibliography.md). **Inbox:** [manual/](../manual/README.md). |
+| **Offline web capture** (curl / browser tools) | Each ingested source folder has `mirror.html`, `source.yaml`, etc.; **inventory:** [sources/corpus-bibliography.md](../sources/corpus-bibliography.md). **Inbox:** `manual/` — [AGENTS.md](../AGENTS.md). |
 
 Primary documents: [sources/documents/](../sources/documents/) · **media** (albums, scans, PDFs): [media/](../media/) — see [index.md](../index.md)
 
@@ -273,7 +273,7 @@ family_tree/
 ├── scripts/
 │ ├── validate_family_tree_json.py ← checks structured tree JSON
 │ └── ingest_source.py ← PDF/HTML → sources/corpus/ (ingested source tree)
-├── manual/ ← inbox: **move** files into sources / media / people — cited binaries are **relocated**, not deleted (see manual/README.md)
+├── manual/ ← gitignored inbox (relocate → media / corpus; see AGENTS.md)
 ├── sources/ ← citation cards + ingested source folders
 │ ├── corpus/ ← extracts + source.yaml; mirror.html / original.pdf as needed (on-disk layout name unchanged)
 │ └── documents/ ← optional small primary uploads

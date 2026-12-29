@@ -19,13 +19,13 @@ status: hypothesis
 
 # Augustin Stump (b. 1628)
 
-**Augustin Stump** (baptized 22 December 1628) was the son of [Jacob Stump](jacob-stump-1606.md) and [Barbel Cuntz](barbel-cuntz.md) in **Sulgen**, **Thurgau**, **Switzerland**. He lived an exceptional 84 years (1628-1713), married [Barbel Rutershausser](barbel-rutershausser.md), and became the father of [Caspar Stump](caspar-stump-1662.md), representing Generation 13 in the Swiss STUMP lineage during the early 17th to early 18th century.
+**Augustin Stump** (baptized 22 December 1628) was the son of [Jacob Stump](jacob-stump-1606.md) and [Barbel Cuntz](barbel-cuntz.md) in **Sulgen**, **Thurgau**, **Switzerland**. He lived an exceptional 84 years (1628-1713), married Barbel Rutershausser, and became the father of [Caspar Stump](caspar-stump-1662.md), representing Generation 13 in the Swiss STUMP lineage during the early 17th to early 18th century.
 
 ## Life
 
 **22 Dec 1628** — Christened **Sulgen**, **Thurgau**, **Switzerland**. Son of [Jacob Stump](jacob-stump-1606.md) and [Barbel Cuntz](barbel-cuntz.md).
 
-**c. 1650** — Marriage to [Barbel Rutershausser](barbel-rutershausser.md).
+**c. 1650** — Marriage to Barbel Rutershausser.
 
 **27 Nov 1662** — Birth of son [Caspar Stump](caspar-stump-1662.md) in Sulgen (Augustin age 33).
 
@@ -38,7 +38,7 @@ status: hypothesis
 - Mother: [Barbel Cuntz](barbel-cuntz.md) - established local family
 
 **Marriage:**
-- Wife: [Barbel Rutershausser](barbel-rutershausser.md) - from established Sulgen Rutershausser family
+- Wife: Barbel Rutershausser - from established Sulgen Rutershausser family
 
 **Children:**
 - [Caspar Stump](caspar-stump-1662.md) (baptized 27 Nov 1662) - continued STUMP lineage

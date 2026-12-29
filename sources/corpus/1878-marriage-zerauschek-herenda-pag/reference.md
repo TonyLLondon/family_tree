@@ -26,7 +26,7 @@ Marriage entry **N. 8** in the parish register of **Pago (Pag)**, Zara circle, H
 | **Witness 1** | Andrea Armiani — *civile*, Pago |
 | **Witness 2** | Andrea Beveroni / Devercovi — merchant, Novigno |
 
-The bride’s parents were both still alive at the wedding day, despite the family memoir’s recollection that Anna was “orphaned at sixteen” (an emotional rather than literal reading); see [Anna Herenda](../../people/anna-herenda.md). The groom’s parents were both dead by 1878, consistent with his independent standing as a Zara cabinet-maker by his late twenties.
+The bride’s parents were both still alive at the wedding day, despite the family memoir’s recollection that Anna was “orphaned at sixteen” (an emotional rather than literal reading); see [Anna Herenda](../../../people/anna-herenda.md). The groom’s parents were both dead by 1878, consistent with his independent standing as a Zara cabinet-maker by his late twenties.
 
 ## Cross-confirmation
 
@@ -35,13 +35,13 @@ The bride’s parents were both still alive at the wedding day, despite the fami
 
 ## People
 
-- [Antonio Zerauschek (senior)](../../people/antonio-zerauschek-senior.md) — groom (b. 15 Mar 1850 Zara)
-- [Anna Herenda](../../people/anna-herenda.md) — bride (b. 14 Feb 1859 Pago)
-- [Giuseppe Zerauschek](../../people/giuseppe-zerauschek.md) — groom’s father (deceased by 1878)
-- [Antonia Maria Guerino](../../people/antonia-maria-guerino.md) — groom’s mother (deceased by 1878)
-- [Giovanni Erenda](../../people/giovanni-erenda.md) — bride’s father (living)
-- [Giuseppina Magassich](../../people/giuseppina-magassich.md) — bride’s mother (living)
+- [Antonio Zerauschek (senior)](../../../people/antonio-zerauschek-senior.md) — groom (b. 15 Mar 1850 Zara)
+- [Anna Herenda](../../../people/anna-herenda.md) — bride (b. 14 Feb 1859 Pago)
+- [Giuseppe Zerauschek](../../../people/giuseppe-zerauschek.md) — groom’s father (deceased by 1878)
+- [Antonia Maria Guerino](../../../people/antonia-maria-guerino.md) — groom’s mother (deceased by 1878)
+- [Giovanni Erenda](../../../people/giovanni-erenda.md) — bride’s father (living)
+- [Giuseppina Magassich](../../../people/giuseppina-magassich.md) — bride’s mother (living)
 
 ## Genealogical position
 
-This is the marriage that produces [Antonio Zerauschek](../../people/antonio-zerauschek.md) — Fulvia Zerauschek’s grandfather, the inter-war Zara hotelier — and so sits at slot **36 × 37 (Generation 5)** on the Lewis ahnentafel.
+This is the marriage that produces [Antonio Zerauschek](../../../people/antonio-zerauschek.md) — Fulvia Zerauschek’s grandfather, the inter-war Zara hotelier — and so sits at slot **36 × 37 (Generation 5)** on the Lewis ahnentafel.

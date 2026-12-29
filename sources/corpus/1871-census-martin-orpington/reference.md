@@ -6,11 +6,11 @@
 
 - RG 10/878, page 2, schedule 6
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1871-census-martin-household-frog-lane-orpington-rg10-878.jpg)
+- [Census image](../../../media/docs/1871-census-martin-household-frog-lane-orpington-rg10-878.jpg)
 
 ## People
 
-- [Peter Martin](../people/peter-martin-i596.md) (I596) — head, chimney sweep
+- [Peter Martin](../../../people/peter-martin-i596.md) (I596) — head, chimney sweep
 - Catherine Martin — first wife, born Bexleyheath
 - James Martin — son, 12 (eldest, not in later censuses)
 - Samuel Martin — son, 9

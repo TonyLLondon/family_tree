@@ -19,7 +19,7 @@
 
 Item-level list (expanded in catalogue, 2026-12-26) runs **1987 VOL 37** through **1992 VOL 42** only. No **1972** or **VOL 22** line. St Pancras visit on shelfmark **6850.605500** would **not** yield t. 22 without a separate acquisition or ILL.
 
-**Vault need (unchanged):** footnote **(125)** ~p. 404 — already excerpted in [corpus](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/). Full t. 22 still **partial** on queue `proche-orient-chretien-1972-vol22-full`.
+**Vault need:** footnote **(125)** ~p. 404 — held in [corpus](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) (PNG + transcript; off acquisition queue Dec 2026 per [page-capture-sufficient](../policies/page-capture-sufficient.md)). Optional full-tome readable PDF — LCPDF filed 2026-12-26 remains encrypted.
 
 ## Remote access (full detail)
 

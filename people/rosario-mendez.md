@@ -26,5 +26,5 @@ Rosario represents the **colonial-era CERPA maternal line**, mother of the docum
 
 ## Sources
 
-- **Primary:** [Rosario Mendez Death Registration (1826)](../sources/rosario-mendez-death-1826.md) - FamilySearch 62XX-M8W7
+- **Primary:** [Rosario Mendez Death Registration (1826)](../sources/corpus/rosario-mendez-death-1826/reference.md) - FamilySearch 62XX-M8W7
 - **Supporting:** [Chilean CERPA Line Extension 2026](../sources/corpus/chile-cerpa-line-extension-2026/) - Multiple death records showing Rosario as mother

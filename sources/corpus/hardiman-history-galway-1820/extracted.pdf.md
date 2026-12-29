@@ -1,7 +1,7 @@
 ---
 generated: 2026-03-29T16:40:00Z
 generator: pymupdf4llm
-source_file: "manual/historyoftowncou00hard.pdf"
+source_file: "media/publications/originals/historyoftowncou00hard.pdf"
 page_markers: true
 ---
 

@@ -27,7 +27,7 @@ status: hypothesis
 ## Family
 
 **Parents:**
-- Father: [Jacob Muntz](jacob-muntz.md) - established Sulgen family (per marriage record evidence)
+- Father: Jacob Muntz - established Sulgen family (per marriage record evidence)
 
 **Marriage:**
 - Husband: [Johannes Jung](johannes-jung-1667.md) (1667-1726) - son of Hanss Jung & Anna Marstetter

@@ -1,3 +1,5 @@
+> **Superseded 28 December 2026.** This 1753 baptism is not the ancestor of this line: Jean Gabriel Nicolas married in 1767. See the [1745 baptism](../1745-baptism-jean-nicolas-dumartheray/reference.md).
+
 # Jean Gabriel Dumartheray Baptism Record, 1753
 
 **Source:** Switzerland, Catholic and Reformed Church Records, 1418-1996  

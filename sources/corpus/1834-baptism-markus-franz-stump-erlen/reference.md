@@ -25,6 +25,6 @@ No downloadable image — this collection is an extracted index without linked o
 
 ## People
 
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — the subject
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — father (Jakob)
-- [Jeanne Benigne Montagnon](../../people/jeanne-benigne-montagnon.md) — mother
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — the subject
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — father (Jakob)
+- [Jeanne Benigne Montagnon](../../../people/jeanne-benigne-montagnon.md) — mother

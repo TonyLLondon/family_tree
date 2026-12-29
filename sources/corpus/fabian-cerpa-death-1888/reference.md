@@ -82,5 +82,5 @@ This record completes the **major CERPA lineage extension** back to colonial anc
 
 ## People
 
-- [Fabián Cerpa](../people/fabian-cerpa-1808.md)
-- [Justo Cerpa](../people/justo-cerpa.md)
+- [Fabián Cerpa](../../../people/fabian-cerpa-1808.md)
+- [Justo Cerpa](../../../people/justo-cerpa.md)

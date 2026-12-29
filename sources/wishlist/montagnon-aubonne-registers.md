@@ -1,41 +1,29 @@
-# Montagnon — Aubonne Reformed church register images (FamilySearch Center visit)
+# Montagnon — baptisms of the 1690s
+
 **Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/montagnon-aubonne-registers.md`.
 
-**Goal:** Confirm Jean François Montagnon (b. ~1667, d. 1732) as father of Jean Pierre Montagnon (b. 1692, d. 1737) by viewing the original Aubonne baptismal register for the 1690s.
+**Goal:** a record naming the parents of [Jean Pierre Montagnon](../../people/jean-pierre-montagnon.md) (born about 1692), the one unconfirmed step in the Montagnon line.
 
-## Why this is needed
+## Searched in the originals (December 2026)
 
-The Jean François → Jean Pierre link is the one unconfirmed step in the Montagnon chain. Strong circumstantial evidence supports it (sole Montagnon patriarch at Aubonne, consistent birth spacing, naming patterns), but no indexed record explicitly names Jean François as Jean Pierre's father. The reason: **Aubonne baptismal registers for the 1690s appear to be unindexed** by FamilySearch — baptisms from the 1660s–1670s are indexed, and records from the 1720s onward are well covered, but the 1690s is a gap.
+| Register | Covers | Result |
+|---|---|---|
+| Burtigny, ACV Eb 21/1 | 1656–1699, lacuna 1672 to July 1692 | No Montagnon in the name index |
+| Aubonne, Eb 8/1-2 | 1629–June 1695, lacuna 1671–1676; 1704 | No Montagnon |
+| Lavigny annex, Eb 8/13 | 1637–1789 | No Montagnon in the baptism index |
 
-## What to look for
+Marriage indexes: Aubonne (Eb 8/1-2) stops in 1671 and lists no Montagnon; Burtigny's marriages (Eb 21/1) run 1656–1671 and 1692–1700. The Aubonne parish volumes seen do not include marriages for 1672–1703.
 
-The images are in FamilySearch collection **4138674** ("Switzerland, Catholic and Reformed Church Records, 1418-1996"). The relevant image ARKs bracket the gap:
+## Follow-on searches
 
-| Reference point | Image ARK | Date |
-|-----------------|-----------|------|
-| Jean François burial | `3:1:3Q9M-CS1X-P9YT-Y` | 15 Sep 1732 |
-| Jean Pierre burial | `3:1:3Q9M-CS1X-PSMQ-S` | 5 Mar 1737 |
-| Jeane Marechal burial | `3:1:3Q9M-CS1X-PSMS-F` | 11 Jul 1742 |
-| François bap (father Jean) | `3:1:3Q9M-C39V-MS39` | 22 Dec 1667 |
-| Elisabet bap (father Jean) | `3:1:3Q9M-C39V-MS3P` | 7 Nov 1670 |
+- Lavigny annex marriages (Eb 8/13) for the 1680s, if the volume reaches that far back.
+- Le Vaud notarial or commune records. A DAVEL catalogue search for Le Vaud notaries returned nothing.
 
-The baptism images (`C39V-...` series) are from a different register volume than the burials (`CS1X-...`). Browse the baptism register volume forward from the 1670 entry to find entries from the 1690s. Look for:
+## Already held from the originals
 
-1. **Baptism of Jean Pierre Montagnon** (~1692) — should name his father
-2. **Baptism of Jean François Montagnon** (~1694) — the second Jean François, who died 1778
-3. **Baptism of Jean Michel Montagnon** (~1699) — died 1772
-4. Any **family register page** listing Jean François (b. ~1667) with wife Jeane Marechal and children
-
-## Access
-
-[familysearch-centre.md](familysearch-centre.md) — images restricted to **FamilySearch Centers and affiliated libraries**.
-
-## Existing records (confirmed)
-
-| Record ARK | What | Person page |
-|------------|------|-------------|
-| [6NQK-Q676](https://www.familysearch.org/ark:/61903/1:1:6NQK-Q676) | Baptism — François Montagnon, 22 Dec 1667, father Jean Montagnon | [jean-francois-montagnon-1666.md](../../people/jean-francois-montagnon-1666.md) |
-| [6NQ2-1RZ1](https://www.familysearch.org/ark:/61903/1:1:6NQ2-1RZ1) | Burial — Jean François Montagnon, 15 Sep 1732, Aubonne, b. 1666 | [jean-francois-montagnon-1666.md](../../people/jean-francois-montagnon-1666.md) |
-| [6NQ2-2PNZ](https://www.familysearch.org/ark:/61903/1:1:6NQ2-2PNZ) | Burial — Jeane Marechal Montagnon, 11 Jul 1742, spouse François | [jeane-marechal.md](../../people/jeane-marechal.md) |
-| [6NQL-QVQK](https://www.familysearch.org/ark:/61903/1:1:6NQL-QVQK) | Burial — Jean Pierre Montagnon, 5 Mar 1737, b. 1692 | [jean-pierre-montagnon.md](../../people/jean-pierre-montagnon.md) |
-| [6NQL-FNRY](https://www.familysearch.org/ark:/61903/1:1:6NQL-FNRY) | Family register — JF Louis, parents Jean Pierre × Jeanne Cusin, 1761 | [jean-francois-louis-montagnon.md](../../people/jean-francois-louis-montagnon.md) |
+| Record | Reference |
+|---|---|
+| Burial of Jean François, 15 Sep 1732 | [bundle](../corpus/1732-burial-jean-francois-montagnon-aubonne/reference.md) |
+| Burial of Jean Pierre, 5 Mar 1737 | [bundle](../corpus/jean-pierre-montagnon-burial-1737/reference.md) |
+| Burial of Jeane Marechal, widow of François, 11 Jul 1742 | [bundle](../corpus/1742-burial-jeane-marechal-montagnon-aubonne/reference.md) |
+| Burial of Jeane Elizabeth Cusin, 4 Dec 1753 | [bundle](../corpus/1753-burial-jeane-elizabeth-cusin-aubonne/reference.md) |

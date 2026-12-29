@@ -84,7 +84,7 @@ A letter from **Anne (Grasbois)**, writing from Nemaries, 62 rue de Paris, to he
 
 ### Genealogy
 
-- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/roche-of-limerick-forgotten-victorians.md) — James listed as child of Stephen Roche × Sarah O'Bryen (second marriage).
+- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) — James listed as child of Stephen Roche × Sarah O'Bryen (second marriage).
 - [Limerick Chronicle / Limerick Leader — Roche merchant family roots (2018)](../sources/corpus/limerick-chronicle-roche-merchant-family/extracted.web.md) — Sharon Slater: full family structure and siblings table.
 - [UCC Heritage — portrait biography](https://www.ucc.ie/en/heritage/collections/portrait-james-butler-brenan-james-roche.html) — detailed provenance and career summary from UCC's heritage collections.
 

@@ -22,6 +22,10 @@ Then the trap closed. Charles's commercial ventures failed, and he returned to E
 
 *"I am made responsible for his debts in this country and am nailed down to Tabreez,"* Edward wrote to his brother George. He could not leave without settling with creditors, and Charles sent neither money nor letters to the Shah that might ease his situation. From Isfahan in 1840, Edward's frustration boiled over: *"One angry word from the Shah or his minister and I have the prospect of a prison before me. A few lines from Charles to either H.M. or his minister would save me from this and this small favor he denies me."*
 
+Among the traces of Charles's last year in Persia is his own drawing of a pair of double-barrelled pistols, to match a design for the belt of Mohammed Shah, dated 30 June 1836.
+
+![Charles Burgess's drawing of a pistol for Mohammed Shah, 1836](../media/collections/burgess-persian-letters/plates/charles-burgess-pistol-drawing-1836.jpg)
+
 Charles spent the next fifteen years wandering from one European watering-place to another, trying to recover his health. He tried his hand at various ventures, all apparently brought to an end by illness. Edward — trapped, abandoned, indebted — had to build a new life from the ruins of his brother's reputation.
 
 Denis Wright, in *The English Amongst the Persians*, adds the vivid (and unverified here against a civil register) detail that Charles lived for some years at **Aix-la-Chapelle** and succumbed to **advanced syphilis** around the time of Edward's last decline — a secondary strand the person page keeps beside Abrahamian's differing dates for Charles.

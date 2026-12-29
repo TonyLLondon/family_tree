@@ -9,4 +9,4 @@ people:
 
 Vault research PDF (Gazette-led methodology and gaps). **Canonical file:** [media/docs/william-obyrne-white-regimental-india-primary-sources-memo.pdf](../media/docs/william-obyrne-white-regimental-india-primary-sources-memo.pdf). **Source record:** [full record](corpus/william-obyrne-white-regimental-india-primary-sources-memo/) — [extracted.pdf.md](corpus/william-obyrne-white-regimental-india-primary-sources-memo/extracted.pdf.md) · [source.yaml](corpus/william-obyrne-white-regimental-india-primary-sources-memo/source.yaml).
 
-Context: [research/iran-qajar/irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md) · [sources/london-gazette-1870-white-1st-foot.md](london-gazette-1870-white-1st-foot.md).
+Context: [research/iran-qajar/irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md) · [sources/london-gazette-1870-white-1st-foot.md](corpus/london-gazette-1870-white-1st-foot/reference.md).

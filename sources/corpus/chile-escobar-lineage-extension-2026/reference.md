@@ -241,7 +241,7 @@ Central Chilean regions across colonial and republican periods:
 
 ## Related People
 
-- [Zoraida Escobar](../people/zoraida-escobar-i351.md) — starting research point
+- [Zoraida Escobar](../../../people/zoraida-escobar-i351.md) — starting research point
 - Future people pages needed for extended ancestors
 
 ## Collections Used

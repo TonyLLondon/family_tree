@@ -18,4 +18,4 @@
 ## Source
 
 - [transcription](transcription.md)
-- [Census image](../media/docs/1911-census-fenson-household-hope-street-holloway-rg14-860.jpg)
+- [Census image](../../../media/docs/1911-census-fenson-household-hope-street-holloway-rg14-860.jpg)

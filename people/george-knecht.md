@@ -38,7 +38,7 @@ Wife: [Eliza Sarah Glasscock](eliza-knecht.md) (born ~1828, Bethnal Green; bapti
 - **[Naturalisation bundle, 1864](../sources/knecht-george-naturalisation-1864.md)** — HO 1/117/4524. **[PDF (6 pages)](../media/docs/knecht-george-naturalisation-1864-ho-1-117-4524.pdf)** · [transcription](../sources/corpus/knecht-george-naturalisation-1864/reference.md). Memorial: **"a subject of Wasserlos in Bavaria"**, age 49 (born c. 1815), UK **12 years** (arrived c. 1852), **coach builder** with **Great Western Railway Company**, No. 1 Canonbury Terrace, Islington. Certificate **7799**, October 1864. **[Memorial page image](../sources/corpus/knecht-george-naturalisation-1864/images/page-3.png)**.
 - GRO Marriage Index: George Knecht / Eliza Sarah Glasscock, Q3 1856, Islington, Vol 1B, p. 267.
 - [1871 Census — Knecht household, Pembroke Street, Islington](../media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg) — RG10/263, folio 36, p. 67, schedule 316.
-- [1881 Census — Knecht household, Paddington](../media/docs/1881-census-knecht-household-paddington-rg11-4181079.jpg) — RG 11, piece 4181079, folio 35, p. 102, schedule 206. [Source card](../sources/1881-census-knecht-paddington.md) · [transcription](../sources/corpus/1881-census-knecht-paddington/transcription.md).
+- [1881 Census — Knecht household, Paddington](../media/docs/1881-census-knecht-household-paddington-rg11-4181079.jpg) — RG 11, piece 4181079, folio 35, p. 102, schedule 206. [Source card](../sources/corpus/1881-census-knecht-paddington/reference.md) · [transcription](../sources/corpus/1881-census-knecht-paddington/transcription.md).
 - [1891 Census — 19 Chichester Road, Paddington](../media/docs/1891-census-george-eliza-knecht-chichester-road-paddington-rg12-2.jpg) — RG 12/2, p. 123, schedule 243: George (65, cabinet maker, Germany) and Eliza (51, London).
 - **GRO Death Index, Q3 1898** — Johann George Knecht, b. ~1825, Paddington.
 
@@ -70,9 +70,7 @@ George appears extensively in Paddington local press from 1873 to 1898: *Maryleb
 
 **Resolved from the 1864 memorial (HO 1/117/4524):** George wrote that he was **"a subject of Wasserlos in Bavaria"** — see **[memorial scan](../sources/corpus/knecht-george-naturalisation-1864/images/page-3.png)** and **[PDF](../media/docs/knecht-george-naturalisation-1864-ho-1-117-4524.pdf)**. **Wasserlos** (Alzenau district, Unterfranken) is in Bavaria, not Hesse-Nassau; the 1881/1891 census birthplace is treated as enumerator or self-report error.
 
-**Still open:** Parents and exact baptism — search **Alzenau** Catholic/Lutheran registers for **Johann Georg Knecht**, 1814–1816 (many records are not on FamilySearch; Archion, Bavarian State Archives, or on-site research).
-
-**Next steps:** Alzenau parish search; optional GRO death certificate for father's name to narrow the baptism entry.
+**Still open:** Parents and exact baptism — search **Alzenau** Catholic/Lutheran registers for **Johann Georg Knecht**, 1814–1816 (many records are not on FamilySearch; Archion, Bavarian State Archives, or on-site research). A GRO death certificate could name the father and narrow the baptism entry.
 
 ### Other gaps
 

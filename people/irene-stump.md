@@ -27,6 +27,7 @@ Tehran district-court heirship notices in Esfand 1330 and Ordibehesht 1331 name 
 
 - [IRDC heirship notices 1330–1331](../sources/irdc-eshtomp-estate-notices-1330-1331.md).
 - ***Ettelaʿat*** 29 Esfand 1346 names **Dr Eshtomp** in a cash claim against exiled **Ahmad Shah**, with **Haj Morteza Khan** — plausibly **estate litigation** after her father’s 1330 death; the notice does not name Irene ([press transcript](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md) §2).
-- [Stump Family Tree chart (PDF)](../sources/stump-family-tree-chart.md).
+- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
+- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier titled for Irene or Loulou ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
 - **Tree id:** **I397**. Child of **F6**.
 - [Étienne Stump — death in the Tehran press](etienne-stump.md).

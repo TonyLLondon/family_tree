@@ -1,7 +1,16 @@
-source: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-collection_id: 4138674
-record_ark: "1:1:6JCK-8LQQ"
-record_url: https://www.familysearch.org/ark:/61903/1:1:6JCK-8LQQ
-image_ark: "3:1:3Q9M-CSXW-73JK-C"
-kind: index
-image_status: "restricted — FamilySearch Centers only"
+id: 1775-baptism-jeanne-francoise-dumartheray
+title: "Gimel baptism register: Jeanne Françoise Dumartheray, born 3 March 1775"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-60-3
+  archive_ref: ACV Eb 60/3, p. 50
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 01da43f44289f09d774a148e3a72bc69116357855c4d7cc16d6c4d912fef29f7
+  bytes: 1254773
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-3-p050-baptisms-1775.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-3-p050-baptisms-1775.jpg

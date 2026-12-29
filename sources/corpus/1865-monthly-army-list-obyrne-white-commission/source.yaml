@@ -14,3 +14,9 @@ files:
   page_image_posting: media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p489.png
 people:
   - william-obyrne-white
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: 6a2a29c776e29764278e5125db77a4607a3caa16034630dc207cfbab1094bf0e
+  bytes: 85816227
+  media_reference: media/publications/originals/MonthlyArmyList1865Oct.pdf

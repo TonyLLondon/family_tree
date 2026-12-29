@@ -1,7 +1,7 @@
 ---
 generated: 2026-03-29T16:28:46Z
 generator: pymupdf4llm
-source_file: "manual/b28770481_0002.pdf"
+source_file: "media/publications/originals/b28770481_0002.pdf"
 page_markers: true
 ---
 

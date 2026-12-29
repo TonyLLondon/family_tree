@@ -16,7 +16,7 @@ Husband of [Marguerite Emilie Stump](marguerite-emilie-stump.md). A Baltic noble
 
 ## Life
 
-- **Married 11 August 1902** in Tallinn Dome congregation to Marguerite Emilie Stump ([EBC 2005](../sources/estonian-biographical-center-stump-report-2005.md); matches **F207** in the working tree).
+- **Married 11 August 1902** in Tallinn Dome congregation to Marguerite Emilie Stump ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md); matches **F207** in the working tree).
 - At the time of marriage he lived in **Valmiera, Latvia**.
 - **1910** — listed in the **Louise Stump obituary** as *"Kuno Frey and wife in Libaži"* (**Limbazi**, Latvia).
 
@@ -27,7 +27,7 @@ Husband of [Marguerite Emilie Stump](marguerite-emilie-stump.md). A Baltic noble
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/estonian-biographical-center-stump-report-2005.md) — marriage, residence in Valmiera and Limbazi.
+- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — marriage, residence in Valmiera and Limbazi.
 - **treeId** **I562**, family **F207** — same as YAML frontmatter.
 
 ## Open questions

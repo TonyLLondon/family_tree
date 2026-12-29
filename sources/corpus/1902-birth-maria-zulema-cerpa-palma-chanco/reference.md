@@ -22,8 +22,8 @@ The surname discrepancy (Villegas in 1890/1900 records, Palma in 1902) could ref
 
 Citation: "Chile, Registro Civil, 1880-1933", FamilySearch, Entry for Maria Zulema Cerpa Palma and Francisco Cerpa.
 
-Image: [1902 María Zulema Cerpa Palma birth](../../media/docs/chile-chanco/1902-maria-zulema-cerpa-palma-birth-chanco.jpg)
+Image: [1902 María Zulema Cerpa Palma birth](../../../media/docs/chile-chanco/1902-maria-zulema-cerpa-palma-birth-chanco.jpg)
 
 ## People
 
-- [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md) — half-sibling (same father Francisco Cerpa, different mother)
+- [Miguel Cerpa González](../../../people/miguel-cerpa-gonzalez-i346.md) — half-sibling (same father Francisco Cerpa, different mother)

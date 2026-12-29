@@ -1,0 +1,37 @@
+id: 1903-yverdon-civil-death-marc-stump
+title: "Yverdon civil death register, 16 April 1903 — Marc François Stump, act 73"
+date: 1903-04-16
+type: civil_death_register
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/sb-267-107-3-7
+  archive_ref: SB 267/107/3/7
+fetches:
+- kind: pdf
+  at: '2026-12-27T11:38:00Z'
+  sha256: 01a0dff50342a8629931738cac4f1127f3f101b9c5ee4ec4795c34a387e3d473
+  bytes: 35819115
+  media_reference: media/docs/yverdon/SB-267-107-3-7-yverdon-deaths-1901-1903.pdf
+  note: Yverdon deaths, register A, 16 October 1901 – 16 April 1903
+- kind: pdf
+  at: '2026-12-27T11:38:00Z'
+  sha256: acee46b261e4360f37e4acea3777f93147183ffd1718de884f03a995331a61d9
+  bytes: 35108515
+  media_reference: media/docs/yverdon/SB-267-107-3-8-yverdon-deaths-1903-1905.pdf
+  note: Next Yverdon death volume; not needed for this act
+files:
+  media_reference: media/docs/yverdon/SB-267-107-3-7-yverdon-deaths-1901-1903.pdf
+  next_volume: media/docs/yverdon/SB-267-107-3-8-yverdon-deaths-1903-1905.pdf
+  title_page: images/register-title-yverdon-deaths-a.png
+  index_page: images/index-1903-s-stump-marc-francois.png
+  page_image: images/folio-141-act-73-page.png
+  act_image: images/folio-141-act-73-marc-stump.png
+  transcription: transcription-marc-stump-death-act.fr.md
+  translation: translation-marc-stump-death-act.en.md
+  reference: reference.md
+people:
+  - marc-francois-stump
+  - etienne-stump
+  - hans-jacob-stump-1800
+  - jeanne-benigne-montagnon
+  - olga-caroline-erbe

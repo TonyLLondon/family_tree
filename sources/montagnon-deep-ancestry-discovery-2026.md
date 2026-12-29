@@ -66,7 +66,7 @@ Multiple contemporary "Mont-" families suggest:
 ### **Primary Evidence**
 - **[Early MONTAGNON/Montard Lineage 1550s-1630s](corpus/early-montagnon-montard-lineage-1550s-1630s/reference.md)** - Comprehensive analysis of all early "Mont-" surname records
 - **[Sebastien Montagnon Family Records](corpus/sebastien-montagnon-family-records/reference.md)** - Parallel contemporary branch  
-- **[François Montagnon baptism 1667](corpus/francois-montagnon-baptism-1667/reference.md)** - Bridge to established lineage
+- **[François Montagnon baptism 1667](corpus/1667-baptism-francois-montagnon/reference.md)** - Bridge to established lineage
 
 ### **Updated People Pages**
 - **[Jeanne Bénigne Montagnon](../people/jeanne-benigne-montagnon.md)** - Comprehensive integration of potential deep ancestry

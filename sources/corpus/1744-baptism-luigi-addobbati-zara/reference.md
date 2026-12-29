@@ -31,9 +31,9 @@ Names recorded in the Venetian-Italian orthography of the 1740s Zara registers; 
 
 ## People
 
-- [Luigi Anzolo Alloisio Addobbati](../../people/luigi-anzolo-alloisio-addobbati.md) — child (b. 1 Oct 1744, d. before 1811)
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md) — father (b. 1702; arrived Zara by 1730; *cittadino originario* 1733)
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — mother (b. 26 Dec 1715 Zara; d. 1749 Zara)
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) — child (b. 1 Oct 1744, d. before 1811)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md) — father (b. 1702; arrived Zara by 1730; *cittadino originario* 1733)
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — mother (b. 26 Dec 1715 Zara; d. 1749 Zara)
 
 ## Genealogical position
 

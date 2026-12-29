@@ -24,6 +24,6 @@ James Lynch Fitz-Ambrose, merchant, had obtained a mortgage of the entire island
 
 ---
 
-**Source PDF:** `manual/historyoftowncou00hard.pdf` (834 pages; OCR quality fair-to-poor on some pages).
+**Source PDF:** `media/publications/originals/historyoftowncou00hard.pdf` (834 pages; OCR quality fair-to-poor on some pages).
 
 **Note:** Burke's *History of Commoners* (1833) and the Wikipedia article on Murrough mac Toirdelbach Ó Briain attribute to Hardiman (p. 207, note) the statement that **"John O'Brien of Clonthis [Clounties], County Limerick"** was the **"direct chief of that princely family"** in the late 18th century. The OCR of the footnote on p. 207 is too degraded to confirm the exact wording, but the passage is consistent with the by-law text and the Addenda account of the Mac Tiege line.

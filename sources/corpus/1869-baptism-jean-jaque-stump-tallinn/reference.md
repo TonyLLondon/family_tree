@@ -20,10 +20,10 @@ Tallinn Dome Lutheran congregation baptism register. First child of Marc Franço
 | **Father** | Marcus Franz Stump (indexed also as "Stamp") |
 | **Mother** | Olga Caroline Erbe |
 
-**Image:** [1869-jean-jaque-stump-baptism-tallinn.jpg](../../media/docs/tallinn-stump/1869-jean-jaque-stump-baptism-tallinn.jpg)
+**Image:** [1869-jean-jaque-stump-baptism-tallinn.jpg](../../../media/docs/tallinn-stump/1869-jean-jaque-stump-baptism-tallinn.jpg)
 
 ## People
 
-- [Jean Jacque Stump](../../people/jean-jacque-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Jean Jacque Stump](../../../people/jean-jacque-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

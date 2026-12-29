@@ -185,7 +185,7 @@ The will may name executors, beneficiaries, or witnesses from the Tabriz British
 
 ---
 
-## Next steps for full transcription
+## Follow-on transcription
 
 1. **Enhanced image processing:** Apply contrast/brightness adjustments to the PNG images in `images/` to improve legibility
 2. **Paleographic analysis:** Engage someone with experience reading 19th-century English legal hands
@@ -235,5 +235,5 @@ Cross-reference with the Tabriz consulate registers (FO 451/1, FO 451/2, FO 451/
 
 ## Links
 
-- [Burgess / TNA wishlist](wishlist/burgess-tna-persia.md) — other Tabriz records to order
-- [Persia topic hub](../topics/persia.md)
+- [Burgess / TNA wishlist](../../wishlist/burgess-tna-persia.md) — other Tabriz records to order
+- [Persia topic hub](../../../topics/persia.md)

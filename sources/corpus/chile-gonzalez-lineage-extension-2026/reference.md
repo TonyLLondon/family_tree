@@ -265,7 +265,7 @@ Northern and central Chilean regions during colonial-to-republican transition:
 
 ## Related People
 
-- [Ana González](../people/ana-gonzalez-i349.md) — starting research point
+- [Ana González](../../../people/ana-gonzalez-i349.md) — starting research point
 - Future people pages needed for extended ancestors
 
 ## Collections Used

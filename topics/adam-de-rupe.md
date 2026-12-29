@@ -102,7 +102,7 @@ If the fork is a **younger son of V6**, then **V7** and **V8** drop toward **zer
 - [Adam de Rupe — person page](../people/adam-de-rupe.md)
 - [John Roche of Castletown-Roche](../people/john-roche.md) — earliest **proved** patrilineal anchor in this vault
 - [Surname: Roche](surname-roche.md) — etymology and Limerick descent
-- [Roche of Limerick — Forgotten Victorians (Burke’s 1833)](../sources/roche-of-limerick-forgotten-victorians.md)
+- [Roche of Limerick — Forgotten Victorians (Burke’s 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md)
 - **Sources (web capture):** [Lewis, Castletown-Roche (1837)](../sources/corpus/lewis-topographical-castletown-roche-1837/extracted.web.md) · [Wikipedia — David Roche, 7th Viscount Fermoy](../sources/corpus/wikipedia-david-roche-7th-viscount-fermoy/extracted.web.md)
 
 ### External reference shelf (not duplicated in the source shelves here)

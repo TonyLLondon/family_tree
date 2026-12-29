@@ -27,6 +27,6 @@ The **1st (Royal) Regiment of Foot** — the Royal Scots — was the senior line
 ## Related
 
 - [Army List — non-effective surgeon Lt. Colonels](../../../sources/army-list-amd-surgeon-lt-colonels.md)
-- [Army Medical Department half-pay register](../../../sources/army-medical-department-half-pay-register.md)
+- [Army Medical Department half-pay register](../army-medical-department-half-pay-register/reference.md)
 - [FIBIS — Jubbulpore / Jabalpur](../../../sources/fibis-jubbulpore.md)
 - [William O'Byrne White](../../../people/william-obyrne-white.md)

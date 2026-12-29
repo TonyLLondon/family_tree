@@ -1,0 +1,16 @@
+id: 1732-burial-jean-francois-montagnon-aubonne
+title: "Aubonne burial register: Jean François Montagnon, 15 September 1732"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-8
+  archive_ref: ACV Eb 8/8, p. 23
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: c558ddb310b5c4aa8c9be99ca01a5916edc2f80b9f37d90b871dad9abcfb7dd2
+  bytes: 789845
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p023-burials-1732.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p023-burials-1732.jpg

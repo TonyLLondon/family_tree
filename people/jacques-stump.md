@@ -24,5 +24,10 @@ Spouse and further descendants: see **Tree id** below (working-tree union **F185
 
 ## Evidence
 
-- [Stump Family Tree chart (PDF)](../sources/stump-family-tree-chart.md).
+- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
+- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier titled for Jacques ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
 - **Tree id:** **I395**. Child of **F6**; marriage **F185**.
+
+## Birth notice
+
+The Morges civil-register column records **Jacques-Armand Stump**, born there on **10 February 1920** to Étienne and Henriette, who were staying in the town ([notice](../sources/corpus/1920-journal-morges-jacques-stump-birth/reference.md)).

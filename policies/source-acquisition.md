@@ -16,7 +16,9 @@ This vault is a **private research project**. The operational goal is to **hold*
 - **Do not** treat “copyrighted” or “paywalled” as a reason to skip acquisition, decline a user request to “get everything outstanding,” or leave wishlist rows in a permanent “do not obtain” state. If a copy cannot be found after a real search, record what was tried in `reference.md` or the wishlist—not a blanket refusal on rights grounds.
 - **Do not** ask the user to run catalog lookups or paste back identifiers the agent can pursue with tools; see [agent-next-steps.md](agent-next-steps.md) (**No user lookups**).
 - After bytes are in the repo, file `source.yaml`, `reference.md`, and source cards as usual. Reader-facing `people/` / `topics/` / `stories/` prose still follows editorial rules (e.g. no raw platform URLs); that is separate from **vault** acquisition.
-- Track outstanding and partial holdings in [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) (hand-edited; agents verify `corpus_slug` and status manually — [acquisition-queue](acquisition-queue.md)).
+- Track outstanding and partial holdings in [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml) (start at [acquisition/index.md](../sources/acquisition/index.md); hand-edited; agents verify `corpus_slug` and status manually — [acquisition-queue](acquisition-queue.md)).
+- When only **specific pages** matter, holding facsimile PNG(s) plus corpus transcription satisfies acquisition — [page-capture-sufficient.md](page-capture-sufficient.md). Do not keep queue rows open solely to obtain a full-work PDF.
+- After PDF bytes are filed: keep the **canonical** scan, add searchable/OCR derivatives per [pdf-corpus-handling.md](pdf-corpus-handling.md); never delete the facsimile PDF because OCR exists.
 
 ## Distinction
 

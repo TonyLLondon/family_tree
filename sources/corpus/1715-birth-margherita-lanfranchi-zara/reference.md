@@ -33,7 +33,7 @@ Birth and baptism record of **Regina Margaritta Lanfranchi** in the **Duomo di Z
 
 ## People
 
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — child (b. 26 Dec 1715, d. 1749)
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — child (b. 26 Dec 1715, d. 1749)
 - **Francesco Lanfranchi** — father (Diocese of Bergamo)
 - **Margaritta Doriceo** — mother
 - **Giovanni Maria Canova** — godfather

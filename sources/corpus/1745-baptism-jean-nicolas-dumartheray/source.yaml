@@ -1,0 +1,16 @@
+id: 1745-baptism-jean-nicolas-dumartheray
+title: "Gimel baptism register: Jean Nicolas Dumartheray, January 1745"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-60-2
+  archive_ref: ACV Eb 60/2, p. 183
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: e4b991c7ca125afc7bfe65409d3800fe4127b31ef1da5b31d317ba5757bccfea
+  bytes: 873338
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-2-p183-baptisms-1745.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-2-p183-baptisms-1745.jpg

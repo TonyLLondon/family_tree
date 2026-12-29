@@ -3,7 +3,7 @@
 
 **Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/saginian.md`.
 
-**Removed from queue (Dec 2026, inventory in corpus):** Missionary Herald vol. 45 Jan 1849 ([`missionary-herald-1849-vol45-nestorian-patriarch-hostility`](../corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/)); Maeda 2019 chapter PDF ([`maeda-2019-enikolopians-saginian-flight`](../corpus/maeda-2019-enikolopians-saginian-flight/)). **Dropped without FO bundle:** TNA FO — Daoud Khan Nestorian appointment (1845) — narrative closure from Anderson / mission cluster.
+**Removed from queue (Dec 2026, inventory in corpus):** Missionary Herald vol. 45 Jan 1849 ([`missionary-herald-1849-vol45-nestorian-patriarch-hostility`](../corpus/missionary-herald-1849-vol45-nestorian-patriarch-hostility/)); Maeda 2019 chapter PDF ([`maeda-2019-enikolopians-saginian-flight`](../corpus/maeda-2019-enikolopians-saginian-flight/)); *Proche-Orient chrétien* t. 22 footnote **125** + Sarparast pages ([`proche-orient-chretien-1972-daoud-khan-saginian-seguinoff`](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/)) — full-volume PDF not required ([page-capture-sufficient](../../policies/page-capture-sufficient.md)). **Dropped without FO bundle:** TNA FO — Daoud Khan Nestorian appointment (1845) — narrative closure from Anderson / mission cluster.
 
 People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Saginian](../../people/anna-saginian.md) · [Tamar Saginian](../../people/tamar-saginian.md).
 
@@ -82,13 +82,11 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 ---
 
-### *Proche-Orient chrétien* t. 22 (1972) — **partial** (full volume → **BL**)
+### *Proche-Orient chrétien* t. 22 (1972) — excerpt **held**
 
-**Held:** footnote **(125)** + Sarparast passage — [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/reference.md) · IA item https://archive.org/details/proche-orient-chretien_1972_22 (**Borrow not available**).
+**Held:** footnote **(125)** + Sarparast passage — [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/reference.md) · page PNGs in `media/docs/internet-archive/saginian/`. Genealogy target satisfied; no acquisition-queue row.
 
-**Full volume:** no open PDF — [research/proche-orient-remote-access-2026.md](../../research/proche-orient-remote-access-2026.md). BL **6850.605500** lacks 1972 on shelf ([BL memo](../../research/bl-proche-orient-catalog-2026.md)). **NYPL** microfilm **\*ZAN-1540:** [nypl-proche-orient-microfilm.md](nypl-proche-orient-microfilm.md). **Dialnet** metadata when live fails → **Wayback** (see remote-access memo), not a substitute for the PDF.
-
-**Queue:** `proche-orient-chretien-1972-vol22-full` → `partial`; `legacy_ref` → `british-library.md`.
+**Optional full volume (readable PDF):** playbook only — [research/proche-orient-remote-access-2026.md](../../research/proche-orient-remote-access-2026.md). IA item https://archive.org/details/proche-orient-chretien_1972_22 (**Borrow not available**). Local **LCPDF** at [`proche-orient-chretien_1972_22.lcpdf`](../../media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf) remains encrypted. BL **6850.605500** lacks 1972 on shelf ([BL memo](../../research/bl-proche-orient-catalog-2026.md)). **NYPL** \*ZAN-1540: [nypl-proche-orient-microfilm.md](nypl-proche-orient-microfilm.md).
 
 ---
 
@@ -104,7 +102,7 @@ The recovered 46-item register has now been ingested wherever a file or page cou
 
 ### TNA FO — Daoud Khan’s Nestorian governor appointment (1845)
 
-**Vault stance:** **closed — not pursued.** The **April–May 1845** Nestorian / **Urmia** posting is **fully argued** from **[Anderson (1872)](../rufus-anderson-1872-history-missions-oriental-churches.md)**, **Uffindell (2018)** PDF text, and the **mission cluster** in the [was-anna-saginian](../topics/was-anna-saginian.md) diagram — **without** assuming a future **Foreign Office** or **farmān** image. A distinct **FO** lead for **Cormick × Tamar** **1850** (**FO 749/34**, marriage register f. 1) is **only** that marriage line (see Uffindell bibliog excerpt).
+**Vault stance:** **closed — not pursued.** The **April–May 1845** Nestorian / **Urmia** posting is **fully argued** from **[Anderson (1872)](../rufus-anderson-1872-history-missions-oriental-churches.md)**, **Uffindell (2018)** PDF text, and the **mission cluster** in the [was-anna-saginian](../../topics/was-anna-saginian.md) diagram — **without** assuming a future **Foreign Office** or **farmān** image. A distinct **FO** lead for **Cormick × Tamar** **1850** (**FO 749/34**, marriage register f. 1) is **only** that marriage line (see Uffindell bibliog excerpt).
 
 **Anchor (historical):** `#tna-fo--daoud-khans-nestorian-governor-appointment-1845` — kept for old deep links; content above supersedes earlier “wish” wording.
 

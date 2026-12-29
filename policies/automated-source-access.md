@@ -1,0 +1,42 @@
+---
+slug: automated-source-access
+status: approved
+---
+
+# Automated source access
+
+Research is automated, using routes the source permits.
+
+## Every source
+
+- Stop at the first refusal (HTTP 429, a block page, or a terms notice). Read the whole message before any further request.
+- Do not get round a refusal by changing tool, browser, session, account or request pacing.
+- Space requests across separate runs as well as within one. A pause inside one script run does not cover a loop that restarts the script.
+- No wildcard sweeps and no "all pages" on large result sets. Narrow the query first.
+- Prefer official APIs and bulk downloads.
+- Then follow [no-manual-handoff.md](no-manual-handoff.md).
+
+## FamilySearch
+
+On 28 December 2026 FamilySearch answered record searches with HTTP 429:
+
+> Any programmatic access, reformatting, or rerouting of this data without permission is prohibited.
+
+Later that day the user confirmed that the vault may use FamilySearch, provided requests are paced carefully. Use it within these limits:
+
+- One request at a time, with at least **15 seconds** between requests, counted across separate runs and tools.
+- At most **20 searches or record reads** in a session and **60** in a day. Images count towards both.
+- Look up named people with a place or date. No wildcards, no name loops, no paging through large result sets, no whole films.
+- Try an open source that holds the same record first (for Vaud parish registers, DAVEL).
+- On any 429, block page or terms notice, stop all FamilySearch access, tell the user, and wait for their answer.
+
+The harvest steps in [familysearch-session-harvest.md](familysearch-session-harvest.md) apply within these limits.
+
+## DAVEL (Archives cantonales vaudoises)
+
+`davel-vd.ch` puts a JavaScript browser check in front of its pages. The user approved passing it with the vault browser. `scripts/davel.py harvest` stores the cookie that the check sets, and `scripts/davel.py get` reuses it.
+
+- One request at a time, at least **10 seconds** apart.
+- Fetch the registers the research needs, not whole series.
+- Keep downloaded volumes in `~/.cache/family_tree/davel/` (they run to hundreds of megabytes). File the cited pages in `media/docs/`.
+- On a CAPTCHA, 429 or block page, stop and tell the user.

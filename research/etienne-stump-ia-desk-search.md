@@ -47,7 +47,7 @@
 
 1. **Elgood** (CUP) — p. 536 English naming of Stump.
 2. **Mustowfi** vol. 1 Persian PDF or Mazda English — Mahmoudieh / extraction passages.
-3. **Najm-Abadi** *Tarikh-e tebb* (1974) — core biographical synthesis cited by Beytoote/Iranica.
+3. **Najm-Abadi** *Tarikh-e tebb* (1974) — medieval history ending at the Mongol period; no Stump content. The account to find is the c. 1965 one Sayyah mentions.
 4. **National Archives of Iran** — Stump & Stepanian dental-school proposal (1334 AH).
 5. **Islamic Majlis** — 1912 automobile anecdote.
 6. **Institut Le Rosey** — see [Robert Stump desk search](le-rosey-robert-stump-ia-desk-search.md) (separate line).

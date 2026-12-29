@@ -44,6 +44,6 @@ Reel marker at DGS frame **431**: *MATRIMONIOS*, item **3** ([matrimonio marker]
 
 ## Related
 
-- [Laurencia Pérez Escobar](../../people/laurencia-perez-escobar-i347.md) · [Francisco Antonio Pérez](../../people/francisco-antonio-perez-i350.md)
+- [Laurencia Pérez Escobar](../../../people/laurencia-perez-escobar-i347.md) · [Francisco Antonio Pérez](../../../people/francisco-antonio-perez-i350.md)
 - [parral-fs-register-coverage-2026](../parral-fs-register-coverage-2026/reference.md)
 - [helia-ancestor-confidence-2026](../../../research/helia-ancestor-confidence-2026.md)

@@ -1,0 +1,16 @@
+id: 1776-baptism-louis-montagnon-aubonne
+title: "Aubonne baptism register: Louis Montagnon, born 11 April 1776"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-9
+  archive_ref: ACV Eb 8/9, p. 120
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 100bb7ebcb81d18d05d1538c904c25724777ff94f6c9cce3da219276a422b4f3
+  bytes: 996573
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-9-p120-baptisms-1776.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-9-p120-baptisms-1776.jpg

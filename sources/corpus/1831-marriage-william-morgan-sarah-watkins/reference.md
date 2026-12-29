@@ -6,4 +6,4 @@ Identifies Sarah's maiden name as **Watkins**. Their eldest child Anne was born 
 
 **Transcription:** [transcription](transcription.md)
 
-**People:** [William Morgan](../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Watkins/Morgan](../people/sarah-morgan.md) (I658).
+**People:** [William Morgan](../../../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Watkins/Morgan](../../../people/sarah-morgan.md) (I658).

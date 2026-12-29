@@ -23,4 +23,4 @@
 
 - [William O'Byrne White](../../../people/william-obyrne-white.md)
 - [1877 surgeon-major promotion](../1877-monthly-army-list-obyrne-white-surgeon-major/)
-- [Army Medical Department half-pay register](../../../sources/army-medical-department-half-pay-register.md)
+- [Army Medical Department half-pay register](../army-medical-department-half-pay-register/reference.md)

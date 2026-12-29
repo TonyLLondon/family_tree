@@ -67,7 +67,7 @@ Riccardo’s dates (**singer from Apr 1945 to Apr 1947** with Split named) overl
 
 ---
 
-## Recommended next documents to obtain
+## Acquisition paths (archives)
 
 1. **Arolsen Archives** — Any **follow-up IRO / resettlement** sheets for the same family after Aug 1951; **emigration case file** if USA/Canada application proceeded from Trieste.
 2. **Archivio di Stato di Trieste** — **Stato civile** (residence, death) for **Riccardo Zerauschek** after 1947; **cittadinanza** files if Italian optioning generated a paper trail.

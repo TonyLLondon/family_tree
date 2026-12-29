@@ -6,7 +6,6 @@ also_known_as:
   - Joseph David Evans
 born: ABT SEP 1914
 birth_place: Holborn, London, England
-died: 2024
 sex: male
 father: alfred-evans-i101
 mother: annie-fensom-i291
@@ -24,16 +23,16 @@ Joseph is absent from the **1939 Register** (29 September) — he was not with h
 
 He married [May Coolbear](may-coolbear-i100.md) about **August 1940**; their son [Joseph (1940)](joseph-evans-i18.md) was born that same month, the man who would marry **Helia** and father **Jacqueline**.
 
-He died **2024** (year in tree; citation when filed).
-
 ## Evidence
 
-- [1921 Census, 4 Bratton Street, Islington](../sources/1921-census-evans-islington.md) — TNA RG 15/00915, schedule 243: Joseph David Evans, son, age 6 years 9 months, born Holborn, London. Both parents alive. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
+- [1921 Census, 4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md) — TNA RG 15/00915, schedule 243: Joseph David Evans, son, age 6 years 9 months, born Holborn, London. Both parents alive. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
 - Portrait: [elderly-man-holding-baby-pink-fleece-armchair.jpg](../media/images/portraits/elderly-man-holding-baby-pink-fleece-armchair.jpg) → tree id in [web/photo-map.json](../web/photo-map.json).
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 - **Tree id:** **I99**. Unions **F50** (parents) / **F49** (May).
 
 ## Open questions
 
+- **Death date:** not yet filed. The 2024 date belongs to his son, [Joseph (1940)](joseph-evans-i18.md).
+- **Portrait:** confirm whether the photograph shows him or his son.
 - **GRO** birth quarter **Holborn c. Sep 1914** (registered Q4 Oct–Dec 1914); marriage entry for union with May.
 - **1939 Register:** Not found at his parents' address (37 Oldershaw Road) or elsewhere in Islington. Possibly enlisted, or living at an untraced address. A search of WW2 service records for Joseph David Evans (b. ~Sep 1914, Holborn) would clarify.

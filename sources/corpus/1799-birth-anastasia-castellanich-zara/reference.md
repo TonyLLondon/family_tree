@@ -6,7 +6,7 @@ register: "Zadar — Births 1799"
 
 # Birth register — Anastasia Castellanich, Zadar, 1799
 
-Baptismal entry from the **1799** Zadar parish register for **Anastasia Castellanich** — mother of [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) and grandmother of [Pietro Pio Addobbati](../../people/pietro-pio-addobbati.md). The 1799 register sits in the brief Habsburg interval between the fall of the Republic of Venice (May 1797) and the Napoleonic Illyrian Provinces (1809).
+Baptismal entry from the **1799** Zadar parish register for **Anastasia Castellanich** — mother of [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) and grandmother of [Pietro Pio Addobbati](../../../people/pietro-pio-addobbati.md). The 1799 register sits in the brief Habsburg interval between the fall of the Republic of Venice (May 1797) and the Napoleonic Illyrian Provinces (1809).
 
 ## What is documented (cross-attested)
 
@@ -33,9 +33,9 @@ The collection holds the **1796 marriage register entry of Castellanich × Palet
 
 ## People
 
-- [Anastasia Castellanich](../../people/anastasia-castellanich.md) — subject (b. 1799)
-- [Giuseppe Rovaro Brizzi](../../people/giuseppe-rovaro-brizzi.md) — husband (m. 25 Aug 1821 Zara)
-- [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) — daughter (b. 12 Jul 1825)
+- [Anastasia Castellanich](../../../people/anastasia-castellanich.md) — subject (b. 1799)
+- [Giuseppe Rovaro Brizzi](../../../people/giuseppe-rovaro-brizzi.md) — husband (m. 25 Aug 1821 Zara)
+- [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) — daughter (b. 12 Jul 1825)
 
 ## Genealogical position
 

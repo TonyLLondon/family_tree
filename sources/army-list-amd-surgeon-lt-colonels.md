@@ -25,7 +25,7 @@ The list is populated with many Irish names — O'Brien, O'Reilly, MacSwiney, Mc
 
 ## Related
 
-- [Army Medical Department half-pay register](army-medical-department-half-pay-register.md) — rank progression dates
+- [Army Medical Department half-pay register](corpus/army-medical-department-half-pay-register/reference.md) — rank progression dates
 - [people/william-obyrne-white.md](../people/william-obyrne-white.md)
 - [full record](corpus/maltaramc-obrien-henry-joseph/) — comparable Irish AMD officer (1865 entry, same retirement rank)
 - [full record](corpus/maltaramc-maunsell-thomas/) — Thomas Maunsell, Dingle/Kerry, AMD, Cecilia Street → Surgeon General

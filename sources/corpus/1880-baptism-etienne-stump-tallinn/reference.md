@@ -21,10 +21,10 @@ From the Tallinn Dome Lutheran congregation baptism register (Verzeichnis der Ge
 | **Father's profession** | Lehrer des Französ. Sprache des evang. Gymnasium (teacher of French at the evangelical gymnasium) |
 | **Mother** | Olga geb. Erbe (Olga née Erbe) |
 
-**Image:** [1880-etienne-stump-baptism-tallinn.jpg](../../media/docs/tallinn-stump/1880-etienne-stump-baptism-tallinn.jpg)
+**Image:** [1880-etienne-stump-baptism-tallinn.jpg](../../../media/docs/tallinn-stump/1880-etienne-stump-baptism-tallinn.jpg)
 
 ## People
 
-- [Étienne Stump](../../people/etienne-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Étienne Stump](../../../people/etienne-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

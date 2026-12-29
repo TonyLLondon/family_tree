@@ -11,7 +11,7 @@ register_page: 164
 
 FamilySearch person index **XQMM-TLJZ** (film image ARK `3:1:3QS7-899X-KSRD`, register **page 164**).
 
-**Enhanced local image:** [anna-herenda-birth-1859-page-enhanced.jpg](../../media/docs/pag-herenda/anna-herenda-birth-1859-page-enhanced.jpg)
+**Enhanced local image:** [anna-herenda-birth-1859-page-enhanced.jpg](../../../media/docs/pag-herenda/anna-herenda-birth-1859-page-enhanced.jpg)
 
 ## Indexed data (FamilySearch)
 
@@ -24,10 +24,10 @@ FamilySearch person index **XQMM-TLJZ** (film image ARK `3:1:3QS7-899X-KSRD`, re
 | Father | Giovanni Erenda Or Marzo |
 | Mother | Giuseppina Magarich |
 
-The parish register text (transcribed on [Anna Herenda](../../people/anna-herenda.md)) gives additional detail: mother **da Trieste**, parents **Negozianti**, marriage **20 September 1854** at **Santa Maria Maggiore, Trieste**, midwife **Tomasina Zarò**, etc.
+The parish register text (transcribed on [Anna Herenda](../../../people/anna-herenda.md)) gives additional detail: mother **da Trieste**, parents **Negozianti**, marriage **20 September 1854** at **Santa Maria Maggiore, Trieste**, midwife **Tomasina Zarò**, etc.
 
 ## People
 
-- [Anna Herenda](../../people/anna-herenda.md)
-- [Giovanni Erenda](../../people/giovanni-erenda.md)
-- [Giuseppina Magassich](../../people/giuseppina-magassich.md)
+- [Anna Herenda](../../../people/anna-herenda.md)
+- [Giovanni Erenda](../../../people/giovanni-erenda.md)
+- [Giuseppina Magassich](../../../people/giuseppina-magassich.md)

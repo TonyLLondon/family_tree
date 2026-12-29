@@ -22,7 +22,7 @@ First World War **soldier-turned-airman** (**RAF official number 125257**) whose
 ### Before the war
 
 - **Mar 1892** — Born **Maldon, Essex** (vitals from working tree aligned to structured tree). Parents: [George Gridley Coolbear](george-gridley-coolbear-i105.md) and [Alma Newcomb](alma-newcomb-i106.md); their marriage **1879** in the working tree. Father died the same year (~1892).
-- **1901 Census** — aged 9, living as step-son of **Reuben South** (farm dayman) at Little Totham, Essex. Mother Alma had remarried. [Source card](../sources/1901-census-south-coolbear-little-totham.md).
+- **1901 Census** — aged 9, living as step-son of **Reuben South** (farm dayman) at Little Totham, Essex. Mother Alma had remarried. [Source card](../sources/corpus/1901-census-south-coolbear-little-totham/reference.md).
 - **Civilian occupation** — **Chimney sweep** (RAF service form, field 5a).
 - **28 Oct 1911** — Marriage to [Rosina A Martin](rosina-a-martin-i104.md). Town on the service form is partially legible (possibly Bottlewell / Southwell). The working tree had **December 1911**; the form's **28.10.11** is primary evidence and takes precedence.
 - **Mar 1916** — Daughter [May Coolbear](may-coolbear-i100.md) born (tree).
@@ -124,11 +124,11 @@ The full **AIR 79** service file (TNA piece **1122**, Fold3 job 17-039) is in ha
 
 ### 1891 Census — Martin family, Orpington (RG 12/634)
 
-Rosina's birth family: **Peter Martin** (48, chimney sweep, born Woolwich) and **Clara Martin** (40) at 1 Alfrons Cottages, Orpington, with seven sons and infant daughter Rosina. Three Martins are already sweeps: Peter Sr, Peter Jr (20), and Arthur (13). Edward Martin (3) is the brother-in-law later found in the 1921 Coolbear household. [Source card](../sources/1891-census-martin-orpington.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg).
+Rosina's birth family: **Peter Martin** (48, chimney sweep, born Woolwich) and **Clara Martin** (40) at 1 Alfrons Cottages, Orpington, with seven sons and infant daughter Rosina. Three Martins are already sweeps: Peter Sr, Peter Jr (20), and Arthur (13). Edward Martin (3) is the brother-in-law later found in the 1921 Coolbear household. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg).
 
 ### 1921 Census (RG 15/9065)
 
-The family at Southend-on-Sea, Essex. Archibald (29, head) is a self-employed **chimney sweep, carpet beater, chair caner**. Wife Rosina (30, born Orpington, Kent). Four children: Archibald Jr (9, b. Rochford), May (5, b. Southend), Henry Charles (3, b. Southend), Irene (infant, b. Southend). Rosina's brother Edward Martin (31, stoker) also in the household. [Source card](../sources/1921-census-coolbear-southend.md) · [transcription](../sources/corpus/1921-census-coolbear-southend/transcription.md) · [census image](../media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg).
+The family at Southend-on-Sea, Essex. Archibald (29, head) is a self-employed **chimney sweep, carpet beater, chair caner**. Wife Rosina (30, born Orpington, Kent). Four children: Archibald Jr (9, b. Rochford), May (5, b. Southend), Henry Charles (3, b. Southend), Irene (infant, b. Southend). Rosina's brother Edward Martin (31, stoker) also in the household. [Source card](../sources/corpus/1921-census-coolbear-southend/reference.md) · [transcription](../sources/corpus/1921-census-coolbear-southend/transcription.md) · [census image](../media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg).
 
 ### Duplicate source copies
 
@@ -174,7 +174,7 @@ The Coolbear surname traces to a single Essex cluster around Mundon and Maldon o
 - **Cause of death (1928):** Died at ~36, ten years after the war. The repeated hospitalisations for dysentery, diarrhoea, and rheumatism across Gallipoli, France, and England suggest long-term health consequences of service. The death certificate would clarify.
 - **Ingest:** If a single consolidated **PDF** of the RAF record is obtained, add `sources/corpus/<slug>/` and replace long image lists with one canonical bundle link plus key crops here.
 
-## Research next steps
+## Outstanding records
 
 | Priority | Action | Archive / Series | Expected yield |
 |----------|--------|------------------|----------------|

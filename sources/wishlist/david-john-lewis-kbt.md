@@ -13,7 +13,7 @@ Person: [David John Lewis](../../people/david-john-lewis.md)
 
 | Source | What it gives | Cost / access | Status |
 |--------|---------------|---------------|--------|
-| **"The Keep Britain Tidy Group"**, David J. Lewis, *Environmental Conservation* 5(1): 56, Spring 1978 (Cambridge University Press) | Full text would confirm Lewis's exact title and describe his vision for the organisation. Currently only the abstract page is captured. | Single article purchase from [Cambridge Core](https://doi.org/10.1017/S037689290003811X) or institutional library access (JSTOR / Cambridge Core) | Not yet acquired |
+| **"The Keep Britain Tidy Group"**, David J. Lewis, *Environmental Conservation* 5(1): 56, Spring 1978 (Cambridge University Press) | Full text would confirm Lewis's exact title and describe his vision for the organisation. Currently only the abstract page is captured. | BL print: [alma990114585310109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990114585310109251) · Science Reading Room open shelves **(P) CC 30 -E(12)** at St Pancras. Also Cambridge Core / JSTOR. | Print held; full text not yet captured |
 
 ## Priority 2 — Queen Mother patronage date (LSE Brunner Papers)
 
@@ -26,7 +26,7 @@ Person: [David John Lewis](../../people/david-john-lewis.md)
 
 | Source | What it gives | Where to look |
 |--------|---------------|---------------|
-| **Keep Britain Tidy Group annual reports (1970s–1980s)** | Would name the Director General by title, describe the organisation's programme of work under Lewis's leadership, and give dates of tenure. | British Library (legal deposit copies), The National Archives, or Keep Britain Tidy directly (current office: Elizabeth House, The Pier, Wigan WN3 4EX) |
+| **Keep Britain Tidy Group annual reports (1970s–1980s)** | Would name the Director General by title, describe the organisation's programme of work under Lewis's leadership, and give dates of tenure. | **British Library** legal-deposit serial — catalogue [alma990041238600109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990041238600109251). **Vault note (2026-12-26):** stock at **Boston Spa** (West Yorkshire), not on open shelves at St Pancras — **impractical** for a casual London reading day unless pre-ordered to London well ahead. Prefer **LSE Brunner/4** (Priority 2) or **Keep Britain Tidy** direct. Detail: [research/bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md). |
 | **Companies House — predecessor company** | If the pre-1998 Keep Britain Tidy Group was a company limited by guarantee, dissolved company records at Companies House would list directors. | Companies House dissolved companies search |
 
 ## Priority 4 — London Gazette civil honours

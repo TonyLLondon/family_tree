@@ -24,10 +24,10 @@ Tallinn Dome Lutheran congregation burial register (Verstorbene im Jahre 1874), 
 
 First child of Marc François Stump and Olga Caroline Erbe. See [baptism record](../1869-baptism-jean-jaque-stump-tallinn/reference.md).
 
-**Image:** [1874-jean-jaque-stump-burial-tallinn.jpg](../../media/docs/tallinn-stump/1874-jean-jaque-stump-burial-tallinn.jpg)
+**Image:** [1874-jean-jaque-stump-burial-tallinn.jpg](../../../media/docs/tallinn-stump/1874-jean-jaque-stump-burial-tallinn.jpg)
 
 ## People
 
-- [Jean Jacque Stump](../../people/jean-jacque-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Jean Jacque Stump](../../../people/jean-jacque-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

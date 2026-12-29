@@ -17,7 +17,7 @@
 
 | Target | Result |
 |--------|--------|
-| IA `proche-orient-chretien_1972_22` | Restricted; **Borrow not available** — full t. 22 on [BL acquisition list](../sources/wishlist/british-library.md). |
+| IA `proche-orient-chretien_1972_22` | Restricted; **Borrow not available**. Local LCPDF filed 2026-12-26; readable PDF still on [BL / NYPL playbooks](../sources/wishlist/british-library.md). |
 | TNA `C7315436` (Charles Knecht) | **Service Unavailable** (outage continues). |
 
 ## Next agent pass

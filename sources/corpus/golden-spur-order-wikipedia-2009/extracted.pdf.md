@@ -1,7 +1,7 @@
 ---
 generated: 2026-03-25T20:09:24Z
 generator: pymupdf4llm
-source_file: "manual/Speron d'Oro-091209.doc.pdf"
+source_file: "media/docs/Speron d'Oro-091209.doc.pdf"
 page_markers: true
 ---
 

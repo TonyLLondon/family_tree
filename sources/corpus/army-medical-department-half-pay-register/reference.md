@@ -2,7 +2,7 @@
 
 Printed register page headed "Half or Retired Pay — Medical Department," covering Lieutenant-Colonels and Surgeon-Majors. Columns: Name / Date as Assistant Surgeon / Date as Surgeon / Date as Surgeon Major / Date as Lt. Col. / Date of Retired/Half Pay.
 
-**Scan:** [media/docs/Army Medical Department half pay register page 1080 Lt Colonels and Surgeon Majors.jpg](../media/docs/Army%20Medical%20Department%20half%20pay%20register%20page%201080%20Lt%20Colonels%20and%20Surgeon%20Majors.jpg)
+**Scan:** [media/docs/Army Medical Department half pay register page 1080 Lt Colonels and Surgeon Majors.jpg](../../../media/docs/Army%20Medical%20Department%20half%20pay%20register%20page%201080%20Lt%20Colonels%20and%20Surgeon%20Majors.jpg)
 
 ## Entry for William O'Byrne White
 

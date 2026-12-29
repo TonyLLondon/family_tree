@@ -1,0 +1,15 @@
+id: 1908-journal-yverdon-jaccard-stump-death-notice
+title: "Journal d'Yverdon, 7 April 1908 — death of Marie Jaccard-Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 320550
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 91209eb8fc7313593407cf71b0fe6b6e8a033be49e62da2e19f95a0aa3da6b4f
+  bytes: 5347747
+  media_reference: media/docs/yverdon/journal-yverdon-1908-04-07-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1908-04-07-p2.jpg

@@ -16,6 +16,6 @@
 **FMP transcript:** [R_849370149](https://www.findmypast.co.uk/transcript?id=R_849370149)
 
 **Linked people:**
-- [Richard Webb](../../people/richard-webb-i652.md) (I652) — groom
-- [Charlotte Willoughby](../../people/charlotte-willoughby-i653.md) (I653) — bride
-- [Clara Webb](../../people/clara-webb-i597.md) (I597) — daughter, born same quarter
+- [Richard Webb](../../../people/richard-webb-i652.md) (I652) — groom
+- [Charlotte Willoughby](../../../people/charlotte-willoughby-i653.md) (I653) — bride
+- [Clara Webb](../../../people/clara-webb-i597.md) (I597) — daughter, born same quarter

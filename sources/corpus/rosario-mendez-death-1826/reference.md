@@ -53,6 +53,6 @@ This record **extends the CERPA maternal line** back from Rosario Mendez (coloni
 
 ## People
 
-- [Rosario Mendez](../people/rosario-mendez.md)
-- [Juan Mendez](../people/juan-mendez-1750s.md)
-- [Nieves Castillo](../people/nieves-castillo.md)
+- [Rosario Mendez](../../../people/rosario-mendez.md)
+- [Juan Mendez](../../../people/juan-mendez-1750s.md)
+- [Nieves Castillo](../../../people/nieves-castillo.md)

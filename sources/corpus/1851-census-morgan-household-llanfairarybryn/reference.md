@@ -8,4 +8,4 @@
 
 **Transcription:** [transcription](transcription.md)
 
-**People:** [William Morgan](../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Morgan](../people/sarah-morgan.md) (I658).
+**People:** [William Morgan](../../../people/william-morgan-llanfairarybryn.md) (I657), [Sarah Morgan](../../../people/sarah-morgan.md) (I658).

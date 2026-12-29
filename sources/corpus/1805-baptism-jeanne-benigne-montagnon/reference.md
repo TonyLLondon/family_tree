@@ -1,28 +1,20 @@
----
-source: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-collection_id: 4138674
-record_ark: "1:1:6JCV-BDKJ"
-record_url: https://www.familysearch.org/ark:/61903/1:1:6JCV-BDKJ
----
+# Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805
 
-# Baptism — Jeanne Bénigne Montagnon, 15 July 1805
+## Summary
 
-FamilySearch indexed record from the Swiss church registers. This is the baptism record of Jeanne Bénigne Montagnon, wife of Hans Jacob Stump (b. 1800) and mother of Marc François Stump.
+Jeanne Bénigne was born on **8 August 1805** and baptised at **Essertines** on **15 September 1805**. Her father is *of the commune of Le Vaud*. Her godparents were her mother's brother and sister, Jean Charles and Jeanne Bénigne Dumartheray.
+
+![Register entry](images/entry.jpg)
 
 | Field | Value |
-|-------|-------|
-| **Name** | Jeanne Bénigne Montagnon |
-| **Baptised** | 15 July 1805 |
-| **Place** | Switzerland (Canton de Vaud) |
-| **Father** | Louis Montagnon |
-| **Mother** | Jeanne Françoise Dumartheray |
+|---|---|
+| Archive reference | `ACV Eb 60/5, p. 11` |
+| Full page | [scan](../../../media/docs/vaud-parish/ACV-Eb-60-5-p011-baptisms-1805.jpg) |
+| Text | [French](transcription.fr.md) · [English](translation.en.md) |
+| Index | The FamilySearch index (6JCV-BDKJ, duplicate 6JCV-BDKV) dates the baptism 15 July 1805 and places it in Schwyz. The register writes *15e 7bre*, which is September, and the church is Essertines-sur-Rolle in Vaud. |
 
-This record corrects the GEDCOM export, which placed Jeanne's birth at "1800" in "France." She was actually born in 1805 in the Canton de Vaud, the French-speaking region of western Switzerland — not France proper. The Montagnon family was concentrated in the Aubonne area near Lac Léman, and they were Reformed Protestants, which explains how a French-speaker ended up in the Reformed parish of Erlen, Thurgau.
+## Related
 
-Image exists (ARK `3:1:3Q9M-CSXW-73J8-V`) but is restricted to FamilySearch Centers.
-
-## People
-
-- [Jeanne Benigne Montagnon](../../people/jeanne-benigne-montagnon.md) — the subject
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — husband
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — son
+- [Jeanne Bénigne Montagnon](../../../people/jeanne-benigne-montagnon.md)
+- [Louis Montagnon](../../../people/louis-montagnon.md)
+- [Jeanne Françoise Dumartheray](../../../people/jeanne-francoise-dumartheray.md)

@@ -6,10 +6,10 @@ Published November 1985 by the **Comité Pro-Retorno de Exiliados** with the **V
 
 ## People
 
-- [Helia Cerpa Pérez](../people/helia-cerpa-perez.md)
+- [Helia Cerpa Pérez](../../../people/helia-cerpa-perez.md)
 
 ## Evidence images
 
-- [Cover](../media/docs/1985-cartilla-retornado-3-comite-pro-retorno-cover.jpg)
-- [List header — page 7](../media/docs/1985-cartilla-retornado-3-sexto-listado-header-page-7.jpg)
-- [Helia's entry — page 12](../media/docs/1985-cartilla-retornado-3-cerpa-perez-helia-page-12.jpg)
+- [Cover](../../../media/docs/1985-cartilla-retornado-3-comite-pro-retorno-cover.jpg)
+- [List header — page 7](../../../media/docs/1985-cartilla-retornado-3-sexto-listado-header-page-7.jpg)
+- [Helia's entry — page 12](../../../media/docs/1985-cartilla-retornado-3-cerpa-perez-helia-page-12.jpg)

@@ -23,8 +23,8 @@ This record, together with the 1890 birth of Abraham del Carmen Cerpa (also Fran
 
 Citation: "Chile, Registro Civil, 1880-1933", FamilySearch, Entry for Cerpa Villegas and Francisco Cerpa.
 
-Image: [1900 Cerpa Villegas death](../../media/docs/chile-chanco/1900-cerpa-villegas-death-chanco.jpg)
+Image: [1900 Cerpa Villegas death](../../../media/docs/chile-chanco/1900-cerpa-villegas-death-chanco.jpg)
 
 ## People
 
-- [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md) — son of Francisco Cerpa by his second wife Ana González
+- [Miguel Cerpa González](../../../people/miguel-cerpa-gonzalez-i346.md) — son of Francisco Cerpa by his second wife Ana González

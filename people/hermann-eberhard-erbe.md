@@ -32,7 +32,7 @@ The Geni block bundled into the working tree lists many children besides Olga (E
 
 **Press (son’s obituary):** Eugen’s *Revalsche Zeitung* necrology (**23 Jan 1908**) names his father as **Schloßvogt und Syndikus der Stadt Reval** — align with **BBLD** (Schlossvogt, advocate, Pernau, St Petersburg consistory) in [transcription (DE)](../sources/corpus/digar-revalsche-zeitung-1908-01-23-nr19-static/transcription-eugen-erbe-nekrolog-1908-01-23.de.md) · [English](../sources/corpus/digar-revalsche-zeitung-1908-01-23-nr19-static/translation-eugen-erbe-nekrolog-1908-01-23.en.md). **Fraktur original (page 2 of nr. 19):** [page-02 JPEG](../sources/corpus/digar-revalsche-zeitung-1908-01-23-nr19-static/pages-jpeg/page-02-of-04.jpg) · [bundle notes](../sources/corpus/digar-revalsche-zeitung-1908-01-23-nr19-static/reference.md).
 
-**Press (Hermann death, not found in DIGAR text layer):** The full-issue *Revalsche Zeitung* PDF for **24 Jan 1872** ([static link](../sources/erbe-baltic-digar-newspaper-urls.md)) was searched **2026-03-23** via the PDF **embedded text** for **Familien-Nachrichten**, **Hermann Erbe**, **Eylandt** — **no** matching death line; notices may be absent, under another rubric, or Fraktur-only without a usable layer (visual skim still possible).
+**Press (Hermann death, not found in DIGAR text layer):** The full-issue *Revalsche Zeitung* PDF for **24 Jan 1872** ([static link](../sources/corpus/erbe-baltic-digar-newspaper-urls/reference.md)) was searched **2026-03-23** via the PDF **embedded text** for **Familien-Nachrichten**, **Hermann Erbe**, **Eylandt** — **no** matching death line; notices may be absent, under another rubric, or Fraktur-only without a usable layer (visual skim still possible).
 
 ## Family
 

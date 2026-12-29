@@ -2,7 +2,7 @@
 
 Will Gray's 2015 blog transcription of the Roche of Limerick entry from **Burke's History of Commoners of Great Britain and Ireland**, Vol. 1 (London, 1833), pp. 669–671. Full text and machine extracts live in this folder (`extracted.web.md`, etc.).
 
-**Files:** `source.yaml`, `mirror.html`, `extracted.web.md` · **PDF:** [Roche of Limerick – Forgotten Victorians.pdf](../media/publications/genealogy-regional/Roche%20of%20Limerick%20%E2%80%93%20Forgotten%20Victorians.pdf)
+**Files:** `source.yaml`, `mirror.html`, `extracted.web.md` · **PDF:** [Roche of Limerick – Forgotten Victorians.pdf](../../../media/publications/genealogy-regional/Roche%20of%20Limerick%20%E2%80%93%20Forgotten%20Victorians.pdf)
 
 ## Key passage — Catherine Mary Roche's parents (p. 4 of extract)
 
@@ -34,6 +34,6 @@ This matches legacy export `@I136@`'s parents **exactly**: Catherine Mary Roche'
 
 ## People linked
 
-- [Catherine Mary Roche](../people/catherine-mary-roche.md)
-- [William O'Byrne White](../people/william-obyrne-white.md)
-- [Gerald Sebastian White](../people/gerald-sebastian-white.md)
+- [Catherine Mary Roche](../../../people/catherine-mary-roche.md)
+- [William O'Byrne White](../../../people/william-obyrne-white.md)
+- [Gerald Sebastian White](../../../people/gerald-sebastian-white.md)

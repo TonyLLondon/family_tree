@@ -1,3 +1,5 @@
+> **Superseded 28 December 2026.** The links proposed here are not used. The original registers give [Jaques Dumartheray × Charlotte Dumont](../1745-baptism-jean-nicolas-dumartheray/reference.md) as the probable parents of Jean Gabriel Nicolas, and [Gabriel Borel of Villette](../1767-family-register-dumartheray-borel/reference.md) as the bride's father.
+
 # DUMARTHERAY-BOREL Family Extension, 1600s-1800s
 
 **Source:** Switzerland, Catholic and Reformed Church Records, 1418-1996  
@@ -206,7 +208,7 @@ The research establishes that both sides of Marc François Stump's ancestry repr
 
 ## People Pages Updated
 
-- **[Jeanne Bénigne Montagnon](../people/jeanne-benigne-montagnon.md)** - Added complete maternal line extension, updated family context and evidence table
+- **[Jeanne Bénigne Montagnon](../../../people/jeanne-benigne-montagnon.md)** - Added complete maternal line extension, updated family context and evidence table
 
 ## Research Priority
 

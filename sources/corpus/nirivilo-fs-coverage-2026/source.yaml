@@ -1,0 +1,13 @@
+id: nirivilo-fs-coverage-2026
+title: "Nirivilo civil catalog 14481 — FS coverage (Dec 2026)"
+date: 2026-12-27
+language: en
+description: >
+  FamilySearch catalog 14481 (Nirivilo, Linares): combined inverted index DGS 4702564
+  through 1932; digitized register films end 1903 online (matrimonios DGS 4702838).
+files:
+  reference_md: reference.md
+  images:
+    - images/matrimonio-e-1910/frame-00271.jpg
+    - images/matrimonio-p-1910-1912/frame-00306.jpg
+    - images/index-board/frame-00328-fin-matrimonios.jpg

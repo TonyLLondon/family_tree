@@ -6,7 +6,7 @@
 
 - HO 107/1619, folio 134, page 2, schedule 6
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1851-census-pope-household-cranbrook-ho107-1619.jpg)
+- [Census image](../../../media/docs/1851-census-pope-household-cranbrook-ho107-1619.jpg)
 
 ## People
 

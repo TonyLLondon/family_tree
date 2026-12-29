@@ -26,5 +26,5 @@ Image restricted to FamilySearch Centers.
 
 ## People
 
-- [Jeanne Benigne Montagnon](../../people/jeanne-benigne-montagnon.md) — great-great-granddaughter
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — 3×great-grandson
+- [Jeanne Benigne Montagnon](../../../people/jeanne-benigne-montagnon.md) — great-great-granddaughter
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — 3×great-grandson

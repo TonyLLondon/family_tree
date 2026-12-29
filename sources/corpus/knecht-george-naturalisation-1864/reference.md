@@ -280,7 +280,7 @@ Five years later, **Charles Knecht from Württemberg** was naturalised (HO 1/157
 
 ---
 
-## Next steps
+## Follow-on searches
 
 1. **Download Charles Knecht naturalisation (1869)** — compare to George's for family connections
 2. **Alzenau / Wasserlos church registers** — baptism Johann Georg Knecht, 1814–1816

@@ -1,0 +1,16 @@
+id: 1817-death-jeanne-elisabeth-borel
+title: "Gimel death register: Jeanne Elisabeth Borel, 15 January 1817"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-60-4
+  archive_ref: ACV Eb 60/4, p. 161
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 7b3db2970b882dbf88760942a67feff7b9633e058f1ab03e9571621a9452906e
+  bytes: 1209846
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-4-p161-deaths-1817.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-4-p161-deaths-1817.jpg

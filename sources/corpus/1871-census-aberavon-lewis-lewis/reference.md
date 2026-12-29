@@ -1,6 +1,6 @@
 ## Summary
 
-Census of England & Wales, 2 April 1871. **Lewis Lewis** (58, Porter, born Briton Ferry) as head at Aberavon with wife **Rachel** (41, born Carmarthen, Carmarthenshire) and nine children, all born at Aberavon. The eldest is **David Lewis** (13, Scholar) — [David John Lewis (1857)](../people/david-john-lewis-1857.md), baptised at Aberavon the same year.
+Census of England & Wales, 2 April 1871. **Lewis Lewis** (58, Porter, born Briton Ferry) as head at Aberavon with wife **Rachel** (41, born Carmarthen, Carmarthenshire) and nine children, all born at Aberavon. The eldest is **David Lewis** (13, Scholar) — [David John Lewis (1857)](../../../people/david-john-lewis-1857.md), baptised at Aberavon the same year.
 
 Lewis Lewis's occupation as Porter places the family in the coastal economy around Port Talbot and Briton Ferry, not the inland coalfield. David's later migration to Aberdare represents a generational shift from dockside/railway labour to deep mining.
 
@@ -8,9 +8,9 @@ Lewis Lewis's occupation as Porter places the family in the coastal economy arou
 
 ## People
 
-- [Lewis Lewis](../people/lewis-lewis.md) — head, age 58, Porter
-- [Rachel Stephen](../people/rachel-james.md) — wife, age 41
-- [David John Lewis (1857)](../people/david-john-lewis-1857.md) — son, age 13, Scholar
+- [Lewis Lewis](../../../people/lewis-lewis.md) — head, age 58, Porter
+- [Rachel Stephen](../../../people/rachel-james.md) — wife, age 41
+- [David John Lewis (1857)](../../../people/david-john-lewis-1857.md) — son, age 13, Scholar
 - Margaret Lewis — daughter, age 12
 - Jane Lewis — daughter, age 10
 - John Lewis — son, age 9

@@ -13,13 +13,13 @@ mother: madalena-bruewschwyler
 
 # Caspar Stumpp
 
-**Caspar Stumpp**—also recorded as **Casper STUMP**—was christened **26 October 1596** at **Sulgen**, **Thurgau**. He married [Anna Schuemperli](anna-schuemperli.md) around 1630-1631 and was father of [Augustin Stumpf](augustin-stumpf.md) and [Blasius Stump](blasius-stump-1631.md). His parents were [Blaesi Stump](blaesi-stump.md) and [Helena Bruewschwyler](helena-bruewschwyler.md), representing the second wife of Blaesi.
+**Caspar Stumpp**—also recorded as **Casper STUMP**—was christened **26 October 1596** at **Sulgen**, **Thurgau**. He married [Anna Schuemperli](anna-schuemperli.md) around 1630-1631 and was father of [Augustin Stumpf](augustin-stumpf.md) and Blasius Stump. His parents were [Blaesi Stump](blaesi-stump.md) and Helena Bruewschwyler, representing the second wife of Blaesi.
 
 ## Family
 
 **Parents:**
 - Father: [Blaesi Stump](blaesi-stump.md) (~1565-1629)
-- Mother: [Helena Bruewschwyler](helena-bruewschwyler.md) (second wife of Blaesi)
+- Mother: Helena Bruewschwyler (second wife of Blaesi)
 
 **Wife:**
 - [Anna Schuemperli](anna-schuemperli.md) (married ~1630-1631)
@@ -27,7 +27,7 @@ mother: madalena-bruewschwyler
   - Mother: Barbela Weber
 
 **Children:**
-- [Blasius Stump](blasius-stump-1631.md) (christened 16 Aug 1631)
+- Blasius Stump (christened 16 Aug 1631)
 - [Augustin Stumpf](augustin-stumpf.md) (continuing the direct line)
 
 ## Evidence

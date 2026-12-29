@@ -62,4 +62,4 @@ This record establishes the crucial connection enabling the **deepest Chilean li
 
 ## People
 
-- [Valentin Perez](../people/valentin-perez-1827.md)
+- [Valentin Perez](../../../people/valentin-perez-1827.md)

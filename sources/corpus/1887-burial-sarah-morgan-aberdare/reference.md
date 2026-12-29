@@ -6,4 +6,4 @@ Death registered in the Merthyr Tydfil district. Confirmed by three indexes: Nat
 
 **Transcription:** [transcription](transcription.md)
 
-**People:** [Sarah Morgan](../people/sarah-morgan.md) (I658).
+**People:** [Sarah Morgan](../../../people/sarah-morgan.md) (I658).

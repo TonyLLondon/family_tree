@@ -17,7 +17,7 @@ Fourth child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline
 
 ## Life
 
-- **Born 13 December 1873** at 5:30 PM in Tallinn ([EBC 2005](../sources/estonian-biographical-center-stump-report-2005.md)).
+- **Born 13 December 1873** at 5:30 PM in Tallinn ([EBC 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)).
 - **Baptised 3 February 1874** at home, registered in **Tallinn Dome** congregation. Godparents: Mrs **von Transtel** (wife of a governor's councilor), Miss **Elisabeth Schmidt**, Mr Dr **Haag**.
 - **Died 29 April 1881** at 3 PM in Tallinn; cause of death: **heart disorder**.
 - **Buried 2 May 1881** AM, Tallinn Dome congregation.
@@ -31,5 +31,5 @@ Fourth child of [Marc Francois Stump](marc-francois-stump.md) and [Olga Caroline
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/estonian-biographical-center-stump-report-2005.md) — birth, baptism, godparents, death, burial.
+- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — birth, baptism, godparents, death, burial.
 - **Tree id:** **I401** — union **F70**.

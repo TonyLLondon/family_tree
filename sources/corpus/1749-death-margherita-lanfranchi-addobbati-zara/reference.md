@@ -31,9 +31,9 @@ Field-level transcription (exact day-and-month, cause, burial parish, officiant,
 
 ## People
 
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — subject (b. 26 Dec 1715, d. 1749)
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md) — husband (remarried Laura Tori 12 Mar 1749)
-- [Luigi Anzolo Alloisio Addobbati](../../people/luigi-anzolo-alloisio-addobbati.md) — son (age 4 at her death)
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — subject (b. 26 Dec 1715, d. 1749)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md) — husband (remarried Laura Tori 12 Mar 1749)
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) — son (age 4 at her death)
 
 ## Genealogical position
 

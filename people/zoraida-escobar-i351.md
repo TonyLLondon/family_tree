@@ -27,6 +27,7 @@ She married [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md)
 
 - **Tree id:** **I351** — union **F164**; parents **F253**.
 - Baptism, Linares, 25 April 1886 — [soraida-escobar-baptism-1886-linares](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md) (record **6ZH2-ZBRV**).
+- Indexed Chile civil **1630787** matrimonio search **1909–1913** (Soraida/Zoraida × Pérez) — **0** personas — [francisco-perez-soraida-fs-indexed-search-2026](../sources/corpus/francisco-perez-soraida-fs-indexed-search-2026/reference.md); synthesis — [perez-escobar-marriage-fs-synthesis-2026](../research/perez-escobar-marriage-fs-synthesis-2026.md).
 - Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
 ## Open questions

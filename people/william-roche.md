@@ -18,7 +18,7 @@ children:
 
 # William Roche
 
-**Crown Solicitor for the County and City of Limerick** and senior partner of **William Roche & Sons**, Solicitors, **72 Harcourt Street, Dublin**. A son of the **[Roche of Limerick](../sources/roche-of-limerick-forgotten-victorians.md)** Catholic merchant-gentry family documented in Burke's 1833, William built one of Dublin's prominent Catholic legal practices and held his Crown appointment from 1861 until retirement. He married **[Eliza Knight](eliza-knight.md)**, co-heiress daughter of "— Knight, Esq." Their children married into the legal and medical professions across Ireland and the Empire: one daughter ([Catherine Mary](catherine-mary-roche.md)) married military surgeon [William O'Byrne White](william-obyrne-white.md); another married the Crown Solicitor for Galway; another married a County Court Judge; a son became Professor of Medical Jurisprudence at the Catholic University.
+**Crown Solicitor for the County and City of Limerick** and senior partner of **William Roche & Sons**, Solicitors, **72 Harcourt Street, Dublin**. A son of the **[Roche of Limerick](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md)** Catholic merchant-gentry family documented in Burke's 1833, William built one of Dublin's prominent Catholic legal practices and held his Crown appointment from 1861 until retirement. He married **[Eliza Knight](eliza-knight.md)**, co-heiress daughter of "— Knight, Esq." Their children married into the legal and medical professions across Ireland and the Empire: one daughter ([Catherine Mary](catherine-mary-roche.md)) married military surgeon [William O'Byrne White](william-obyrne-white.md); another married the Crown Solicitor for Galway; another married a County Court Judge; a son became Professor of Medical Jurisprudence at the Catholic University.
 
 ## Life
 
@@ -56,7 +56,7 @@ The pattern is striking: Crown Solicitor father, Crown Solicitor son-in-law (O'F
 
 ### Burke's 1833
 
-[Roche of Limerick — Forgotten Victorians](../sources/roche-of-limerick-forgotten-victorians.md) · [full record](../sources/corpus/roche-of-limerick-forgotten-victorians/): "**3. William, a solicitor in Dublin, married Eliza, another daughter and co-heir of — Knight, esq.**"
+[Roche of Limerick — Forgotten Victorians](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [full record](../sources/corpus/roche-of-limerick-forgotten-victorians/): "**3. William, a solicitor in Dublin, married Eliza, another daughter and co-heir of — Knight, esq.**"
 
 ### British & Irish Newspaper Archive (FindMyPast, March 2026)
 

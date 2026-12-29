@@ -1,0 +1,15 @@
+id: 1895-journal-yverdon-jeanne-jaccard-death
+title: "Journal d'Yverdon, 29 May 1895 — death of Jeanne Jaccard"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 310724
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 1acc39c0b21e0ae79a03c120d91b195b24e675782453640b6e6685a0f32fc800
+  bytes: 4290687
+  media_reference: media/docs/yverdon/journal-yverdon-1895-05-29-p3.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1895-05-29-p3.jpg

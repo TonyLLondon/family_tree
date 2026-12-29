@@ -27,5 +27,5 @@ Image restricted to FamilySearch Centers.
 
 ## People
 
-- [Antoine Chenevard](../../people/antoine-chenevard.md)
-- [Bernard Chenevard](../../people/bernard-chenevard.md)
+- [Antoine Chenevard](../../../people/antoine-chenevard.md)
+- [Bernard Chenevard](../../../people/bernard-chenevard.md)

@@ -28,10 +28,10 @@ Field-level transcription (age at death, occupation, cause, address, burial pari
 
 ## People
 
-- [Casimiro Carobbi](../../people/casimiro-carobbi.md) — subject (b. Senj; d. 5 Apr 1866 Zara)
-- [Marianna Billicich](../../people/marianna-billicich.md) — wife
-- [Vittoria Elisa Carobbi](../../people/vittoria-elisa-carobbi.md) — daughter
-- [Giovanni Battista Carobbi](../../people/giovanni-battista-carobbi.md) — father
+- [Casimiro Carobbi](../../../people/casimiro-carobbi.md) — subject (b. Senj; d. 5 Apr 1866 Zara)
+- [Marianna Billicich](../../../people/marianna-billicich.md) — wife
+- [Vittoria Elisa Carobbi](../../../people/vittoria-elisa-carobbi.md) — daughter
+- [Giovanni Battista Carobbi](../../../people/giovanni-battista-carobbi.md) — father
 
 ## Genealogical position
 

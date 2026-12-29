@@ -24,6 +24,6 @@ No downloadable image — index-only collection.
 
 ## People
 
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — groom
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — bride
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — son
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — groom
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — bride
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — son

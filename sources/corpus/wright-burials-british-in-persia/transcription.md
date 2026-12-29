@@ -3,6 +3,7 @@ source_file: media/publications/persia-iran/Sir Denis Wright_Burials and Memoria
 transcription_date: 2026-04-11
 transcriber: Tony Lewis
 sections: Complete transcription of key passages from Wright (1998)
+superseded_for_citations: See reference.md — transcription-burials-burgess-*.en.md with facsimiles (Dec 2026).
 ---
 
 # Sir Denis Wright — Burials and Memorials of the British in Persia

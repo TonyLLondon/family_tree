@@ -6,4 +6,4 @@ Short card for the logged-in **IRDC** pass over Saginian / Burgess / Bottin / St
 
 **New substance:** Iranian press excerpts on **Dr Cormick** (Abbas Mirza’s English physician; **John Cormick** d. 1833, 23 years at court).
 
-**People:** [William Cormick](people/william-cormick.md)
+**People:** [William Cormick](../people/william-cormick.md)

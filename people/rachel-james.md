@@ -17,7 +17,7 @@ Rachel was the **second wife** of [Lewis Lewis](lewis-lewis.md) (1813–1872). B
 
 The GRO marriage index confirms the wedding: **Q4 1856**, Neath district, Vol 11A p. 784. MarriageFinder cross-references Lewis Lewis to **Rachel Stephens** and Betsey Williams — since we know the wife was Rachel, her maiden name was **Stephen(s)**. The working tree once used **James** as her maiden name (**I428**); that was wrong. Their eldest son [David](david-john-lewis-1857.md) was baptised at Aberavon in August 1857, six months after the marriage was registered.
 
-By the [1871 census](../sources/1871-census-aberavon-lewis-lewis.md) Rachel gave her age as 41 (implying a birth of ~1830), five years younger than her actual baptism date. She was described as "Porter's Wife," with nine of her own children in the house — none of Lewis's first-marriage children remained. Lewis died in December 1872 and was buried at Aberavon, leaving Rachel a widow at 47 with nine children aged three to fifteen.
+By the [1871 census](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) Rachel gave her age as 41 (implying a birth of ~1830), five years younger than her actual baptism date. She was described as "Porter's Wife," with nine of her own children in the house — none of Lewis's first-marriage children remained. Lewis died in December 1872 and was buried at Aberavon, leaving Rachel a widow at 47 with nine children aged three to fifteen.
 
 ## Family
 
@@ -38,7 +38,7 @@ By the [1871 census](../sources/1871-census-aberavon-lewis-lewis.md) Rachel gave
 - **Baptism, 9 October 1825, Llanarthne** — Rachel, daughter of William and Mary Stephen. Father: farmer. Parish register, p. 81, No. 648 ([image](../media/docs/1825-baptism-rachel-stephen-llanarthne-carmarthenshire.png)).
 - **Marriage of William Stephen × Rachel Morley, 27 Jan 1826, Llanarthne** — both of Llanarthne, p. 54 ([FMP](https://www.findmypast.co.uk/transcript?id=GBPRS/M/872009835/1)).
 - **GRO marriage index, Q4 1856** — Lewis Lewis, Neath district, Vol 11A p. 784. MarriageFinder cross-references **Rachel Stephens** and Betsey Williams — confirming maiden name as Stephen(s).
-- [1871 census — Aberavon](../sources/1871-census-aberavon-lewis-lewis.md) — wife, age 41 (actually ~46), born Carmarthen, Carmarthenshire; nine children ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)). RG 10/5424, schedule 460.
+- [1871 census — Aberavon](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) — wife, age 41 (actually ~46), born Carmarthen, Carmarthenshire; nine children ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)). RG 10/5424, schedule 460.
 - [Baptism of David Lewis, Aberavon, 1857](../sources/aberavon-baptism-david-lewis-1857.md) — mother listed as "Rachael" (no surname) ([transcription](../sources/corpus/aberavon-baptism-david-lewis-1857/transcription.md)).
 
 **Tree ids (corrected):**

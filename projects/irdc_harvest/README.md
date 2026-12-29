@@ -2,24 +2,22 @@
 
 Local tooling for [archive.irdc.ir](https://archive.irdc.ir/) (Iran Press Archive): search, record metadata, per-page OCR, and IIIF images. Outputs feed [`sources/corpus/irdc-eshtomp-press-search-2026/`](../../sources/corpus/irdc-eshtomp-press-search-2026/) and [`people/etienne-stump.md`](../../people/etienne-stump.md).
 
-## Auth (no Keychain, no superuser)
+## Auth
 
 IRDC’s session lives in **HttpOnly** cookies (`ravi_token`). JavaScript on the page cannot read them; that is normal.
 
-**Use browser-fleet relay** — the harvest script sends each API call through a leased Chrome tab (`fetch(..., { credentials: "include" })`). You only store a **lease token** in `runner/.irdc_lease`, not the secret cookie.
+**Use browser-fleet MCP relay** — the harvest script sends each API call through a leased Chrome tab (`fetch(..., { credentials: "include" })`). Store only a **lease token** in `runner/.irdc_lease`.
+
+Credentials: repo `.env` keys `IRDC_USERNAME` and `IRDC_PASSWORD`.
 
 ```bash
-# Fleet — see research/browser-fleet.md (embedded MCP via MCPBundles is usual; standalone serve only if 9477 HTTP is down)
 mcpbundles local call browser-fleet fleet_doctor
-
-.venv/bin/python projects/irdc_harvest/runner/irdc_search.py token-mint --acquire --check
+.venv/bin/python scripts/irdc_search.py login --check
 ```
 
-If `token-mint` says serve on 9477 is missing: start MCPBundles Desktop (embedded fleet) or see [research/browser-fleet.md](../../research/browser-fleet.md).
+`login` / `check` / `search` acquire the **`family-tree`** profile, sign in from `.env` when `/api/bff/auth/user` is 401, and relay later calls through that tab.
 
-Log in once in the **`family-tree`** profile Chrome window if `check` fails.
-
-**Do not use automated cookie decryption** (`pycookiecheat` / `browser_cookie3`) on the fleet profile: macOS will nag for **Keychain “Chrome Safe Storage”** access, and newer Chrome often still yields an empty `ravi_token`. The script no longer does this unless you pass `token-mint --try-keychain` (not recommended).
+**Do not use automated cookie decryption** (`pycookiecheat` / `browser_cookie3`) on the fleet profile: macOS will nag for Keychain “Chrome Safe Storage” access, and newer Chrome often still yields an empty `ravi_token`.
 
 **Optional HTTP mode (manual):** DevTools → Network → any `/api/bff/` request → copy `Cookie` header into `runner/.irdc_cookies` if you want `httpx` without per-request fleet relay. Paste only; never commit.
 
@@ -28,18 +26,11 @@ Never commit `.irdc_lease`, `.irdc_cookies`, `.irdc_session.json`, or `runner/ou
 ## Commands
 
 ```bash
-# Verify login
-.venv/bin/python projects/irdc_harvest/runner/irdc_search.py check
-
-# Search اشتمپ (all pages) → runner/out/search-eshtomp.json
-.venv/bin/python projects/irdc_harvest/runner/irdc_search.py search -q اشتمپ --all-pages
-
-# One record: JSON + OCR per page + JPEGs
-.venv/bin/python projects/irdc_harvest/runner/irdc_search.py record \
-  --id 01M5EM144KDJNF07Q75CG4EJ39
-
-# Priority IDs from the 2026 index (estate notices, boundaries, Mahmoudieh)
-.venv/bin/python projects/irdc_harvest/runner/irdc_search.py batch-priority
+.venv/bin/python scripts/irdc_search.py login --check
+.venv/bin/python scripts/irdc_search.py check
+.venv/bin/python scripts/irdc_search.py search -q اشتمپ --all-pages
+.venv/bin/python scripts/irdc_search.py record --id 01M5EM144KDJNF07Q75CG4EJ39
+.venv/bin/python scripts/irdc_search.py batch-priority
 ```
 
 ## API notes (discovered Dec 2026)

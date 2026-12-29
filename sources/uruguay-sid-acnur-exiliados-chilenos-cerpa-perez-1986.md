@@ -24,5 +24,5 @@ kind: pdf
 
 ## See also
 
-- [cartilla-retornado-prohibicion-ingreso-1985.md](cartilla-retornado-prohibicion-ingreso-1985.md) — 1985 police ban (p. 12)
+- [cartilla-retornado-prohibicion-ingreso-1985.md](corpus/cartilla-retornado-prohibicion-ingreso-1985/reference.md) — 1985 police ban (p. 12)
 - [estadio-nacional-mujeres-detenidas-2018.md](estadio-nacional-mujeres-detenidas-2018.md) — Estadio detention list

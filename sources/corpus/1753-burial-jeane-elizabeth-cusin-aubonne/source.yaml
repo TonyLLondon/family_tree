@@ -1,0 +1,16 @@
+id: 1753-burial-jeane-elizabeth-cusin-aubonne
+title: "Aubonne burial register: Jeane Elizabeth Cusin, 4 December 1753"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-8
+  archive_ref: ACV Eb 8/8, p. 98
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 2ec27776b797da81d74fb02327fb7d37fb7dcab0cd1fc434aeffcd6d8f90fccc
+  bytes: 925433
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p098-burials-1753.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-8-8-p098-burials-1753.jpg

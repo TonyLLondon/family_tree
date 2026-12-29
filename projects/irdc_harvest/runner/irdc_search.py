@@ -2,11 +2,12 @@
 """
 IRDC (archive.irdc.ir) search + record harvest for family_tree research.
 
-Auth: browser-fleet relay (default) or Cookie header in runner/.irdc_cookies.
+Auth: browser-fleet MCP relay (default) or Cookie header in runner/.irdc_cookies.
+Credentials: repo `.env` keys `IRDC_USERNAME` / `IRDC_PASSWORD`.
 
-  .venv/bin/python projects/irdc_harvest/runner/irdc_search.py token-fleet --write --check
-  .venv/bin/python projects/irdc_harvest/runner/irdc_search.py search -q اشتمپ --all-pages
-  .venv/bin/python projects/irdc_harvest/runner/irdc_search.py record --id 01M5EM144KDJNF07Q75CG4EJ39
+  .venv/bin/python scripts/irdc_search.py login --check
+  .venv/bin/python scripts/irdc_search.py search -q اشتمپ --all-pages
+  .venv/bin/python scripts/irdc_search.py record --id 01M5EM144KDJNF07Q75CG4EJ39
 """
 from __future__ import annotations
 
@@ -15,6 +16,7 @@ import base64
 import json
 import os
 import re
+import subprocess
 import sys
 import textwrap
 import time
@@ -30,12 +32,17 @@ except ImportError:
     httpx = None  # type: ignore
 
 RUNNER_DIR = Path(__file__).resolve().parent
+REPO_ROOT = RUNNER_DIR.parents[2]
 OUT_DIR = RUNNER_DIR / "out"
 LEASE_FILE = RUNNER_DIR / ".irdc_lease"
 COOKIE_FILE = RUNNER_DIR / ".irdc_cookies"
 
 IRDC_ORIGIN = "https://archive.irdc.ir"
+IRDC_LOGIN_URL = IRDC_ORIGIN + "/en/login"
 FLEET_DEFAULT = "http://127.0.0.1:9477"
+FLEET_PROFILE = "family-tree"
+FLEET_OWNER = "family-tree-irdc"
+MCP_FLEET = ("mcpbundles", "local", "call", "browser-fleet")
 
 # Ok to hardcode for local learning runs; override with IRDC_LEASE env.
 IRDC_LEASE = ""
@@ -111,6 +118,70 @@ PRIORITY_RECORD_IDS = [
 ]
 
 
+def load_dotenv() -> None:
+    env_path = REPO_ROOT / ".env"
+    if not env_path.is_file():
+        return
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, val = line.split("=", 1)
+        os.environ.setdefault(key.strip(), val.strip().strip('"').strip("'"))
+
+
+def _mcp_fleet(tool: str, payload: dict[str, Any]) -> dict[str, Any]:
+    proc = subprocess.run(
+        [*MCP_FLEET, tool, json.dumps(payload)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if proc.returncode != 0:
+        err = (proc.stderr or proc.stdout or "").strip()
+        raise RuntimeError(err or f"fleet {tool} failed")
+    outer = json.loads(proc.stdout)
+    inner = json.loads(outer["content_text"])
+    if inner.get("ok") is False and inner.get("error"):
+        err = inner["error"]
+        msg = err.get("message") if isinstance(err, dict) else err
+        raise RuntimeError(f"{tool}: {msg}")
+    return inner
+
+
+def fleet_acquire(*, owner: str = FLEET_OWNER, profile: str = FLEET_PROFILE) -> str:
+    acq = _mcp_fleet(
+        "fleet_acquire",
+        {"owner": owner, "profile": profile, "new_window": False},
+    )
+    lease = str(acq.get("lease_token") or "").strip()
+    if not lease:
+        raise RuntimeError("fleet_acquire returned no lease_token")
+    return lease
+
+
+def fleet_release(lease: str) -> None:
+    if lease.strip():
+        try:
+            _mcp_fleet("fleet_release", {"lease_token": lease.strip()})
+        except RuntimeError:
+            pass
+
+
+def fleet_navigate(lease: str, url: str) -> None:
+    _mcp_fleet(
+        "fleet_navigate",
+        {"lease_token": lease, "url": url, "wait_until": "load"},
+    )
+
+
+def fleet_evaluate(lease: str, function: str) -> Any:
+    return _mcp_fleet(
+        "fleet_evaluate",
+        {"lease_token": lease, "function": function},
+    ).get("value")
+
+
 def _read_lease() -> str:
     for src in (
         os.environ.get("IRDC_LEASE", "").strip(),
@@ -173,23 +244,16 @@ class IrdcClient:
 
     @classmethod
     def auto(cls, fleet_url: str = FLEET_DEFAULT, prefer_fleet: bool = False) -> IrdcClient:
-        lease = _read_lease()
         cookie = _read_cookie_header()
-        if prefer_fleet or (lease and not cookie):
-            if not lease:
-                raise SystemExit(
-                    "No IRDC lease: run token-fleet --write or set IRDC_LEASE / runner/.irdc_lease"
-                )
-            return cls(fleet_url=fleet_url, lease=lease, cookie="")
-        if cookie:
+        if cookie and not prefer_fleet:
             if not httpx:
                 raise SystemExit("httpx required for cookie mode: pip install httpx")
             return cls(fleet_url=fleet_url, lease="", cookie=cookie)
-        if lease:
-            return cls(fleet_url=fleet_url, lease=lease, cookie="")
-        raise SystemExit(
-            "No auth: fleet lease (token-fleet --write) or runner/.irdc_cookies Cookie header"
-        )
+        try:
+            lease = ensure_session(acquire=True, login=True)
+        except RuntimeError as exc:
+            raise SystemExit(str(exc)) from exc
+        return cls(fleet_url=fleet_url, lease=lease, cookie="")
 
     def close(self) -> None:
         if self._http:
@@ -249,25 +313,39 @@ class IrdcClient:
     content_type: r.headers.get("content-type") || ""
   }};
 }}"""
-        body = json.dumps({"function": fn}).encode()
-        req = Request(
-            f"{self.fleet_url}/v1/ops/evaluate",
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "X-Lease-Token": self.lease,
-            },
-        )
-        with urlopen(req, timeout=180) as resp:
-            data = json.loads(resp.read())
-        if not data.get("ok"):
-            raise RuntimeError(f"Fleet evaluate failed: {data}")
-        value = data.get("value") or {}
-        if value.get("status") and value["status"] >= 400:
-            raise RuntimeError(f"{path} → HTTP {value['status']}: {value}")
-        if expect_json:
-            return value.get("json")
-        return value
+        last_value: dict[str, Any] = {}
+        for attempt in range(5):
+            value = fleet_evaluate(self.lease, fn) or {}
+            if not isinstance(value, dict):
+                raise RuntimeError(f"Fleet evaluate returned non-object: {value!r}")
+            last_value = value
+            status = int(value.get("status") or 0)
+            err_json = value.get("json") if isinstance(value.get("json"), dict) else {}
+            err_codes = [
+                str(item.get("code") or "")
+                for item in (err_json.get("errors") or [])
+                if isinstance(item, dict)
+            ]
+            if status == 429 and "person_check_required" in err_codes:
+                raise RuntimeError(
+                    f"{path} → HTTP 429 person_check_required. "
+                    "Open https://archive.irdc.ir/en/panel/account/person-check "
+                    "in the family-tree fleet profile, answer the six-digit picture, then retry."
+                )
+            if status == 429 and attempt < 4:
+                wait = 8 * (attempt + 1)
+                print(f"IRDC 429 on {path}; retry in {wait}s", file=sys.stderr)
+                time.sleep(wait)
+                continue
+            if status >= 400:
+                raise RuntimeError(f"{path} → HTTP {status}: {value}")
+            if expect_json:
+                payload = value.get("json")
+                if payload is None:
+                    raise RuntimeError(f"{path} → empty JSON payload: {value}")
+                return payload
+            return value
+        raise RuntimeError(f"{path} → HTTP {last_value.get('status')}: {last_value}")
 
 
 def ocr_blocks_to_text(blocks: list[dict[str, Any]]) -> str:
@@ -711,6 +789,9 @@ def run_batch_priority(client: IrdcClient, args: argparse.Namespace) -> None:
             run_record(client, ns)
         except Exception as exc:
             print(f"ERROR {rid}: {exc}", file=sys.stderr)
+            if "person_check_required" in str(exc):
+                print("Stopping batch: IRDC person-check required.", file=sys.stderr)
+                break
         if args.sleep:
             time.sleep(args.sleep)
 
@@ -729,32 +810,17 @@ def run_check(client: IrdcClient, args: argparse.Namespace) -> None:
         print(json.dumps(payload, ensure_ascii=False, indent=2))
 
 
-def _fleet_post_json(
-    fleet_url: str,
-    path: str,
-    lease: str,
-    payload: dict[str, Any] | None = None,
-) -> dict[str, Any]:
-    body = json.dumps(payload if payload is not None else {}).encode()
-    req = Request(
-        f"{fleet_url.rstrip('/')}{path}",
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "X-Lease-Token": lease,
-        },
-        method="POST",
-    )
-    with urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read())
-
-
 def _fleet_heartbeat(lease: str, fleet_url: str = FLEET_DEFAULT) -> None:
-    _fleet_post_json(fleet_url, "/v1/leases/heartbeat", lease, {})
+    del fleet_url
+    try:
+        _mcp_fleet("fleet_status", {"lease_token": lease})
+    except RuntimeError:
+        pass
 
 
 def _fleet_navigate(lease: str, url: str, fleet_url: str = FLEET_DEFAULT) -> None:
-    _fleet_post_json(fleet_url, "/v1/ops/navigate", lease, {"url": url, "wait_until": "load"})
+    del fleet_url
+    fleet_navigate(lease, url)
 
 
 def _try_mint_cookie_header_from_profile() -> str:
@@ -788,24 +854,95 @@ def _try_mint_cookie_header_keychain() -> str:
 
 
 def _harvest_auth_via_fleet(lease: str, fleet_url: str) -> dict[str, Any]:
+    del fleet_url
     fn = """async function() {
   const r = await fetch("/api/bff/auth/user", {credentials: "include"});
-  return {status: r.status, json: await r.json()};
+  let json = null;
+  try { json = await r.json(); } catch (e) { json = null; }
+  return {status: r.status, json};
 }"""
-    body = json.dumps({"function": fn}).encode()
-    req = Request(
-        f"{fleet_url.rstrip('/')}/v1/ops/evaluate",
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "X-Lease-Token": lease,
-        },
-    )
-    with urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read())
-    if not data.get("ok"):
-        raise RuntimeError(data)
-    return data.get("value") or {}
+    value = fleet_evaluate(lease, fn) or {}
+    if not isinstance(value, dict):
+        raise RuntimeError(f"auth probe returned {value!r}")
+    return value
+
+
+def _login_form_js(username: str, password: str) -> str:
+    return f"""() => {{
+      function setVal(el, value) {{
+        if (!el) return false;
+        const desc = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value');
+        if (desc && desc.set) desc.set.call(el, value);
+        el.dispatchEvent(new Event('input', {{ bubbles: true }}));
+        el.dispatchEvent(new Event('change', {{ bubbles: true }}));
+        return true;
+      }}
+      const u = document.querySelector('input[name=login]')
+        || document.querySelector('input[autocomplete=username]')
+        || document.querySelector('input[type=text]');
+      const p = document.querySelector('input[name=password]')
+        || document.querySelector('input[type=password]');
+      const okU = setVal(u, {json.dumps(username)});
+      const okP = setVal(p, {json.dumps(password)});
+      const btn = [...document.querySelectorAll('button')].find(b =>
+        /sign in|log in|ورود/i.test((b.innerText || ''))
+      );
+      if (btn) btn.click();
+      else document.querySelector('form')?.requestSubmit();
+      return {{ okU, okP, clicked: !!btn, href: location.href }};
+    }}"""
+
+
+def login_via_fleet(lease: str) -> dict[str, Any]:
+    load_dotenv()
+    user = os.environ.get("IRDC_USERNAME", "").strip()
+    pwd = os.environ.get("IRDC_PASSWORD", "").strip()
+    if not user or not pwd:
+        raise RuntimeError("IRDC_USERNAME and IRDC_PASSWORD required in .env")
+    fleet_navigate(lease, IRDC_ORIGIN + "/en/")
+    probe = _harvest_auth_via_fleet(lease, FLEET_DEFAULT)
+    if probe.get("status") == 200:
+        return probe
+    fleet_navigate(lease, IRDC_LOGIN_URL)
+    time.sleep(1.0)
+    filled = fleet_evaluate(lease, _login_form_js(user, pwd)) or {}
+    if not filled.get("okU") or not filled.get("okP"):
+        raise RuntimeError(f"IRDC login form fill failed: {filled}")
+    for _ in range(12):
+        time.sleep(1.0)
+        fleet_navigate(lease, IRDC_ORIGIN + "/en/")
+        probe = _harvest_auth_via_fleet(lease, FLEET_DEFAULT)
+        if probe.get("status") == 200:
+            return probe
+    raise RuntimeError("IRDC login did not produce a signed-in session")
+
+
+def ensure_session(*, acquire: bool = True, login: bool = True) -> str:
+    lease = ""
+    if acquire:
+        lease = fleet_acquire()
+    else:
+        lease = _read_lease()
+    if not lease:
+        raise RuntimeError("No IRDC fleet lease")
+    try:
+        fleet_navigate(lease, IRDC_ORIGIN + "/en/")
+        probe = _harvest_auth_via_fleet(lease, FLEET_DEFAULT)
+    except RuntimeError:
+        if LEASE_FILE.is_file():
+            LEASE_FILE.unlink()
+        lease = fleet_acquire()
+        fleet_navigate(lease, IRDC_ORIGIN + "/en/")
+        probe = _harvest_auth_via_fleet(lease, FLEET_DEFAULT)
+    if probe.get("status") != 200:
+        if not login:
+            raise RuntimeError("IRDC session is logged out")
+        probe = login_via_fleet(lease)
+    LEASE_FILE.write_text(lease + "\n", encoding="utf-8")
+    user = ((probe.get("json") or {}).get("user") or {}).get("data") or {}
+    username = (user.get("attributes") or {}).get("username") or "?"
+    print(f"IRDC session OK user={username}", file=sys.stderr)
+    return lease
 
 
 def run_token_fleet(args: argparse.Namespace) -> None:
@@ -861,43 +998,39 @@ def run_token_fleet(args: argparse.Namespace) -> None:
         run_check(client, argparse.Namespace(verbose=False))
 
 
+def run_login(args: argparse.Namespace) -> None:
+    try:
+        lease = ensure_session(acquire=True, login=True)
+    except RuntimeError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
+    if args.check:
+        client = IrdcClient(fleet_url=args.fleet_url, lease=lease)
+        try:
+            run_check(client, argparse.Namespace(verbose=False))
+        finally:
+            client.close()
+
+
 def run_token_mint(args: argparse.Namespace) -> None:
     """Refresh fleet lease, warm IRDC session, attempt cookie export, write local auth files."""
     fleet_url = args.fleet_url
     lease = (args.lease or _read_lease()).strip()
     if args.acquire or not lease:
-        import subprocess
-
-        fm = os.environ.get(
-            "FM_BROWSER_FLEET",
-            "/Users/tonylewis/Documents/Projects/firstmate/bin/fm-browser-fleet.sh",
-        )
-        proc = subprocess.run(
-            [
-                fm,
-                "acquire",
-                "--owner",
-                "family-tree-etienne",
-                "--profile",
-                "family-tree",
-            ],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if proc.returncode != 0:
-            print(proc.stderr or proc.stdout, file=sys.stderr)
+        try:
+            lease = fleet_acquire()
+        except RuntimeError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
             raise SystemExit(
-                "browser-fleet acquire failed — see research/browser-fleet.md (MCPBundles embedded fleet or serve on 9477)"
-            )
-        lease = str(json.loads(proc.stdout).get("lease_token") or "").strip()
-        if not lease:
-            raise SystemExit("acquire returned no lease_token")
+                "browser-fleet acquire failed — see research/browser-fleet.md"
+            ) from exc
 
     try:
         _fleet_navigate(lease, IRDC_ORIGIN + "/en/", fleet_url)
         _fleet_heartbeat(lease, fleet_url)
         probe = _harvest_auth_via_fleet(lease, fleet_url)
+        if probe.get("status") != 200:
+            probe = login_via_fleet(lease)
     except (HTTPError, OSError, RuntimeError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         raise SystemExit(1) from exc
@@ -964,7 +1097,8 @@ def build_parser() -> argparse.ArgumentParser:
         epilog=textwrap.dedent(
             f"""\
             Examples:
-              %(prog)s token-fleet --write --check
+              %(prog)s login --check
+              %(prog)s token-mint --acquire --check
               %(prog)s search -q {DEFAULT_QUERY} --all-pages
               %(prog)s record --id {PRIORITY_RECORD_IDS[0]}
               %(prog)s batch-priority
@@ -991,6 +1125,10 @@ def build_parser() -> argparse.ArgumentParser:
     tf.add_argument("--check", action="store_true", help="Run check after harvest")
     tf.set_defaults(func=run_token_fleet)
 
+    lg = sub.add_parser("login", help="Acquire fleet lease and sign in from .env")
+    lg.add_argument("--check", action="store_true", help="Run check after login")
+    lg.set_defaults(func=run_login)
+
     tm = sub.add_parser(
         "token-mint",
         help="Acquire fleet lease, warm IRDC tab, write .irdc_lease (+ cookie stub)",
@@ -999,7 +1137,7 @@ def build_parser() -> argparse.ArgumentParser:
     tm.add_argument(
         "--acquire",
         action="store_true",
-        help="Run fm-browser-fleet acquire if no lease",
+        help="Acquire a browser-fleet lease if none is stored",
     )
     tm.add_argument("--check", action="store_true", help="Run check after mint")
     tm.add_argument(
@@ -1075,6 +1213,9 @@ def main() -> None:
 
     if args.cmd == "token-fleet":
         run_token_fleet(args)
+        return
+    if args.cmd == "login":
+        run_login(args)
         return
     if args.cmd == "token-mint":
         run_token_mint(args)

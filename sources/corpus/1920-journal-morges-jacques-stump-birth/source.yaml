@@ -1,0 +1,15 @@
+id: 1920-journal-morges-jacques-stump-birth
+title: "Journal de Morges, February 1920 — birth of Jacques-Armand Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 363349
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: f4d2806ba483e070275bd78d5c42ef737b4bab331349b917c2cc050e213a542f
+  bytes: 3893104
+  media_reference: media/docs/morges/journal-de-morges-1920-02-20-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/morges/journal-de-morges-1920-02-20-p2.jpg

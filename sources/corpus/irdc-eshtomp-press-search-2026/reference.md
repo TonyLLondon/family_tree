@@ -74,7 +74,7 @@ The base search **اشتمپ** returns **20** hits. Other strings surface **addi
 | **اشتمپ** / **دکتر اشتمپ** | 20 / 16 | Same cluster as this index. |
 | **دکتر اشتومپ** | 4 | WWI arrest, dentist-colleague memoir, overlaps with **اشتومپ**. |
 | **استامپ** | 896 | Homophone noise (stamp duty, “Mrs Stamp”, aircraft **Stampe**, וכו). |
-| **استمپ** | 31 | Mixed noise; one athletics line may say **دکتر استمپ** (needs page image). |
+| **استمپ** | 31 | Mixed noise. Étienne hits: **دکتر استمپ** as running and jumping judge in *Pahlavi* no. 39, page 12; the same spelling among the judges in no. 40, page 13; and the *Nahid* dental joke naming **دکتر میلچارسکی یا دکتر استمپ** ([press notices](../irdc-eshtomp-press-notices-1303-1353/translation.en.md) §§11–13). |
 | **اشتوپ** | 13 | Usually import-list “ash-tray” (**اشتوپ**); one **1304/07/26** swimming notice names **دکتر اشتوپ** beside lifeguard judges — likely the same dentist, OCR vowel slip. |
 | **اتین اشتمپ** | 0 | — |
 | **ایرن مارگریت دوره** | 97 | Many false positives (Dutch royal **Irene**/**Margriet**); genuine gazette lines match the four estate hits above, plus a **1331/01/21** republication with OCR **اشتوپ** ([01M5F31CGXAY3TC8P28W4VWWCZ](https://archive.irdc.ir/records/01M5F31CGXAY3TC8P28W4VWWCZ)). |

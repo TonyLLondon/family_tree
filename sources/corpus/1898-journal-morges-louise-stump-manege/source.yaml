@@ -1,0 +1,15 @@
+id: 1898-journal-morges-louise-stump-manege
+title: "Journal de Morges, October 1898 — Mlle Stump, Place du Manège"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 360159
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 526324e2ab9f3d91915619a41e9e885ba3a65cfe57c51b6e9df30a73a988a73e
+  bytes: 3835458
+  media_reference: media/docs/morges/journal-de-morges-1898-10-28-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/morges/journal-de-morges-1898-10-28-p2.jpg

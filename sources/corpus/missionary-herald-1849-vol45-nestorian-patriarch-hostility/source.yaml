@@ -10,4 +10,11 @@ fetches:
 files:
   media_reference: media/docs/internet-archive/missionary-herald/sim_missionary-herald_1849-01_vol45-iss1.pdf
   reference: reference.md
-  transcription: transcription-nestorian-patriarch-pp26-31.en.md
+  transcription_nestorian_patriarch_pp26_31_en: transcription-nestorian-patriarch-pp26-31.en.md
+  excerpt_images:
+  - images/pdf-p26-nestorian-patriarch.png
+  - images/pdf-p27-nestorian-patriarch.png
+  - images/pdf-p28-nestorian-patriarch.png
+  - images/pdf-p29-nestorian-patriarch.png
+  - images/pdf-p30-nestorian-patriarch.png
+  - images/pdf-p31-nestorian-patriarch.png

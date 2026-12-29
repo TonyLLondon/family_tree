@@ -37,13 +37,13 @@ Marriage entry **nº 13** in the Metropolitan parish of **Sv. Stošija (St. Anas
 
 ## People
 
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom (b. 24 Mar 1781, d. 28 Jan 1839)
-- [(Domenica) Vincenza Coltelli](../../people/domenica-vincenza-coltelli.md) — bride (b. 4 Apr 1786, d. 13 Mar 1851)
-- [Luigi Anzolo Alloisio Addobbati](../../people/luigi-anzolo-alloisio-addobbati.md) — groom’s father (deceased)
-- [Maddelena Plarino](../../people/maddelena-plarino.md) — groom’s mother (deceased)
-- [Pietro Paolo Coltelli](../../people/pietro-paolo-coltelli.md) — bride’s father (notary)
-- [Perina Sandri](../../people/perina-sandri.md) — bride’s mother (register: "Devina Sandri")
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom (b. 24 Mar 1781, d. 28 Jan 1839)
+- [(Domenica) Vincenza Coltelli](../../../people/domenica-vincenza-coltelli.md) — bride (b. 4 Apr 1786, d. 13 Mar 1851)
+- [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) — groom’s father (deceased)
+- [Maddelena Plarino](../../../people/maddelena-plarino.md) — groom’s mother (deceased)
+- [Pietro Paolo Coltelli](../../../people/pietro-paolo-coltelli.md) — bride’s father (notary)
+- [Perina Sandri](../../../people/perina-sandri.md) — bride’s mother (register: "Devina Sandri")
 
 ## Genealogical position
 
-Slot **152 × 153** on the Lewis ahnentafel. The marriage produces [Pietro Paolo Addobbati](../../people/pietro-paolo-addobbati.md). The civic witnesses — a Justice of the Peace, two notaries — record exactly the kind of assembly the *cittadini originari* class of Zara would muster for a bridge-of-generations marriage between an Addobbati and a Coltelli notary household.
+Slot **152 × 153** on the Lewis ahnentafel. The marriage produces [Pietro Paolo Addobbati](../../../people/pietro-paolo-addobbati.md). The civic witnesses — a Justice of the Peace, two notaries — record exactly the kind of assembly the *cittadini originari* class of Zara would muster for a bridge-of-generations marriage between an Addobbati and a Coltelli notary household.

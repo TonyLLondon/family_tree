@@ -59,7 +59,7 @@
 
 ---
 
-## Research gaps & next steps
+## Research gaps
 
 ### 1. Bavarian baptism for George
 

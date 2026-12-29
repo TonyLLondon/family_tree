@@ -6,12 +6,12 @@
 
 - RG 12/1398, page 45, schedule 276
 - [Transcription](transcription.md)
-- [Census image](../media/docs/1891-census-coolbear-household-maldon-rg12-1398.jpg)
+- [Census image](../../../media/docs/1891-census-coolbear-household-maldon-rg12-1398.jpg)
 
 ## People
 
-- [George Gridley Coolbear](../people/george-gridley-coolbear-i105.md) (I105) — head, general dealer
-- [Alma Newcomb](../people/alma-newcomb-i106.md) (I106) — wife (born Tolleshunt Knights)
+- [George Gridley Coolbear](../../../people/george-gridley-coolbear-i105.md) (I105) — head, general dealer
+- [Alma Newcomb](../../../people/alma-newcomb-i106.md) (I106) — wife (born Tolleshunt Knights)
 - Kate A Coolbear — daughter, 14
 - Florence A Coolbear — daughter, 11
 - Harold A Coolbear — son, 9

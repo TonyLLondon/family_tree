@@ -1,6 +1,6 @@
 # Wishlist — NYPL microfilm *Proche-Orient chrétien* (t. 22 / 1972)
 
-**Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — parent row `proche-orient-chretien-1972-vol22-full` · line context [saginian.md](saginian.md).
+**Playbook only** (excerpt off queue Dec 2026) · line context [saginian.md](saginian.md).
 
 When **Internet Archive** borrow is blocked and **British Library** shelfmark **6850.605500** has no 1972 on shelf, NYPL holds microfilm covering **t. 22 (1972)**.
 
@@ -20,7 +20,7 @@ When **Internet Archive** borrow is blocked and **British Library** shelfmark **
 
 ## Remote access notes
 
-- **IA item** `proche-orient-chretien_1972_22` — restricted; borrow N/A — [remote-access memo](../../research/proche-orient-remote-access-2026.md).
+- **IA item** `proche-orient-chretien_1972_22` — restricted; borrow N/A — [remote-access memo](../../research/proche-orient-remote-access-2026.md). Local LCPDF filed 2026-12-26; inner PDF still encrypted, so NYPL microfilm remains a readable-copy path.
 - **Dialnet** — use **Wayback** when live site resets: [2021 snapshot](https://web.archive.org/web/20210309144048/https://dialnet.unirioja.es/servlet/revista?codigo=16757) (sumarios **2011–2019** only; no 1972 in that capture).
 
 Reprographics and reading-room requests are **human** steps; this card records catalogue targets only.

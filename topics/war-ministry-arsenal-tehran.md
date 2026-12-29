@@ -48,7 +48,7 @@ Bottin also appears in the **Alliance Française** committee in Tehran alongside
 |--------|----------|
 | Bottin government contract (scan) | [media/albums/henderson/Bottin Contract.pdf](../media/albums/henderson/Bottin%20Contract.pdf) |
 | Contract extract | [Bottin contract (ingest text)](../sources/corpus/bottin-government-contract/extracted.pdf.md) |
-| Citation card | [sources/bottin-government-contract.md](../sources/bottin-government-contract.md) |
+| Citation card | [sources/bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md) |
 
 ## Narrative
 

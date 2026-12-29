@@ -21,5 +21,5 @@ No downloadable image — index-only collection.
 
 ## People
 
-- [Anna Margaretha Hagg](../../people/anna-margaretha-hagg.md) — daughter
-- [Hans Ulrich Stump](../../people/hans-ulrich-stump.md) — son-in-law
+- [Anna Margaretha Hagg](../../../people/anna-margaretha-hagg.md) — daughter
+- [Hans Ulrich Stump](../../../people/hans-ulrich-stump.md) — son-in-law

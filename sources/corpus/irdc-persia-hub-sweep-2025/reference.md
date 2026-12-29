@@ -4,7 +4,7 @@
 
 **Raw searches (gitignored):** `projects/irdc_harvest/runner/out/persia-sweep-*.json` (24 queries). Machine rank: `persia-sweep-ranked.json`.
 
-**Story hub:** [Saginian → Burgess → Bottin → Stump](../../stories/saginian-burgess-bottin-stump.md)
+**Story hub:** [Saginian → Burgess → Bottin → Stump](../../../stories/saginian-burgess-bottin-stump.md)
 
 ---
 

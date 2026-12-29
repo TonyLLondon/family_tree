@@ -79,7 +79,7 @@ The younger Isabel Mora on the D46H film (1888 death, ~1858) is a **different** 
 
 ## Links
 
-- [Valentín person page](../../people/valentin-perez-1827.md)  
+- [Valentín person page](../../../people/valentin-perez-1827.md)  
 - [chile-mora-line-evidence-status-2026.md](../../chile-mora-line-evidence-status-2026.md)
 
 ---
@@ -105,4 +105,4 @@ This record extends the Chilean PÉREZ lineage from Generation 5 back to Generat
 
 ## People
 
-- [Valentin Perez](../people/valentin-perez-1827.md)
+- [Valentin Perez](../../../people/valentin-perez-1827.md)

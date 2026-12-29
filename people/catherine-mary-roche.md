@@ -78,7 +78,7 @@ The 1883 marriage notice for Maria Josephine independently confirms the Burke's 
 
 ### Roche ancestry and Tralee
 
-- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/roche-of-limerick-forgotten-victorians.md) · [full record](../sources/corpus/roche-of-limerick-forgotten-victorians/).
+- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [full record](../sources/corpus/roche-of-limerick-forgotten-victorians/).
 - [William Roche — full evidence list](william-roche.md) (obituary, Crown Solicitor appointment, sibling marriages).
 - **Tree id:** **I136** — union **F67** with William.
 

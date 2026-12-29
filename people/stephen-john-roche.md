@@ -46,7 +46,7 @@ He succeeded his father [John Lysaght Roche](john-lysaght-roche.md) — a "merch
 
 - [Aberdeen Press and Journal, 7 Mar 1804 — death of Stephen Roche](../sources/corpus/1804-aberdeen-press-stephen-roche-death/transcription.md) ([scan](../media/docs/1804-aberdeen-press-stephen-roche-oldest-merchant.png)) — "At Limerick, in his 80th year, Stephen Roche, Esq. the oldest merchant in that city."
 - [Sun (London), 7 Jan 1802 — citizens' meeting, Limerick](../sources/corpus/1802-sun-london-limerick-citizens-meeting/transcription.md) ([scan](../media/docs/1802-sun-london-limerick-citizens-meeting-roche.png)) — "Banks of … Thomas and William Roche"; Stephen Roche also listed as attendee.
-- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/roche-of-limerick-forgotten-victorians.md) — full genealogy of all three marriages.
+- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) — full genealogy of all three marriages.
 - [Limerick Chronicle / Limerick Leader — Roche merchant family roots (2018)](../sources/corpus/limerick-chronicle-roche-merchant-family/extracted.web.md) — family structure and the Sarah O'Brien estates.
 - [Saunders's News-Letter, 17 Aug 1789 — Sarah Roche × Francis French marriage](../sources/corpus/1789-saunders-sarah-roche-french-marriage/transcription.md) — "Miss Roche, daughter Stephen Roche John, Esq." married Francis French of Portacarrow, Co. Galway. Confirms Burke's.
 - [Dublin Evening Post, 12 May 1792 — Catholic petition](../sources/corpus/1792-dublin-evening-post-catholic-petition-roche/transcription.md) — "Stephen Roche John, city of Limerick, [Philip] Roche John, city of Limerick" — both brothers listed as signatories.

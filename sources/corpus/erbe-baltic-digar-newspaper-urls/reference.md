@@ -11,7 +11,7 @@ Under **„Familien-Nachrichten“** / **„Verstorben“** on **page 3**:
 - Human transcription (normalized from PDF text layer + Fraktur on scan): [transcription (DE)](transcription-olga-stump-familien-nachricht-1894.de.md) · [translation (EN)](translation-olga-stump-familien-nachricht-1894.en.md)
 - **Page image:** `pages-jpeg/page-03-of-04.jpg`
 
-**Line (sense):** Mrs. **Olga Stump**, née **Erbe**, died **15 October** in **Reval** — same calendar date as parish summary in [EBC Stump report](../../estonian-biographical-center-stump-report-2005.md).
+**Line (sense):** Mrs. **Olga Stump**, née **Erbe**, died **15 October** in **Reval** — same calendar date as parish summary in [EBC Stump report](../estonian-biographical-center-stump-report-2005/reference.md).
 
 ## Page JPEGs
 
@@ -109,6 +109,6 @@ No stable public **DIGAR** title match for **“Revaler Beobachter”** turned u
 
 ## People / hub
 
-- [erbe-baltic-german-web-references.md](erbe-baltic-german-web-references.md)
-- [wishlist/erbe-baltic-german-line.md](wishlist/erbe-baltic-german-line.md)
+- [erbe-baltic-german-web-references.md](../../erbe-baltic-german-web-references.md)
+- [wishlist/erbe-baltic-german-line.md](../../wishlist/erbe-baltic-german-line.md)
 

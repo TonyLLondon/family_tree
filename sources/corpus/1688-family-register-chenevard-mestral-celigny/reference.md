@@ -26,8 +26,8 @@ Image restricted to FamilySearch Centers.
 
 ## People
 
-- [Antoine Chenevard](../../people/antoine-chenevard.md)
-- [Françoise Mestral](../../people/francoise-mestral.md)
-- [Bernard Chenevard](../../people/bernard-chenevard.md)
-- [Estienne Mestral](../../people/estienne-mestral.md)
-- [Benjamin Chenevard](../../people/benjamin-chenevard.md) — son (baptisms at Céligny follow this union)
+- [Antoine Chenevard](../../../people/antoine-chenevard.md)
+- [Françoise Mestral](../../../people/francoise-mestral.md)
+- [Bernard Chenevard](../../../people/bernard-chenevard.md)
+- [Estienne Mestral](../../../people/estienne-mestral.md)
+- [Benjamin Chenevard](../../../people/benjamin-chenevard.md) — son (baptisms at Céligny follow this union)

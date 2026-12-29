@@ -27,5 +27,5 @@ Legal instruments: **Decreto Ley 81** (1973), **Decreto Ley 604** (10 August 197
 
 ## Related
 
-- [Cartilla del Retornado Nº 3 — Prohibición de Ingreso (1985)](cartilla-retornado-prohibicion-ingreso-1985.md) — the booklet that published the list with Helia's name
+- [Cartilla del Retornado Nº 3 — Prohibición de Ingreso (1985)](corpus/cartilla-retornado-prohibicion-ingreso-1985/reference.md) — the booklet that published the list with Helia's name
 - [Estadio Nacional — 405 Women Prisoners (2018)](estadio-nacional-mujeres-detenidas-2018.md) — Helia's detention

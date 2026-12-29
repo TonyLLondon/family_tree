@@ -1,7 +1,16 @@
-source: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-collection_id: 4138674
-record_ark: "1:1:6JCV-BDKJ"
-record_url: https://www.familysearch.org/ark:/61903/1:1:6JCV-BDKJ
-image_ark: "3:1:3Q9M-CSXW-73J8-V"
-kind: index
-image_status: "restricted — FamilySearch Centers only"
+id: 1805-baptism-jeanne-benigne-montagnon
+title: "Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/eb-60-5
+  archive_ref: ACV Eb 60/5, p. 11
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 721a971aafc9129129741d40f6892d0bfb4d24b8a31124c9f53e92c8700a2cb6
+  bytes: 1148185
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-5-p011-baptisms-1805.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Eb-60-5-p011-baptisms-1805.jpg

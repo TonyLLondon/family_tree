@@ -32,16 +32,16 @@ These facts are documented in the family papers and on the parish marriage regis
 
 ## People
 
-- [Simeone Vincenzo Boara](../../people/simeone-vincenzo-boara.md) — groom (b. 23 Jul 1820, d. 3 Apr 1896)
-- [Vittoria Elisa Carobbi](../../people/vittoria-elisa-carobbi.md) — bride (b. 10 Oct 1828, d. 11 Dec 1902)
-- [Giovanni Battista Boara](../../people/giovanni-battista-boara.md) — groom’s father (b. 15 Sep 1780)
-- [Giovanna Grabar](../../people/giovanna-grabar.md) — groom’s mother
-- [Casimiro Carobbi](../../people/casimiro-carobbi.md) — bride’s father (b. Senj; d. 5 Apr 1866 Zara)
-- [Marianna Billicich](../../people/marianna-billicich.md) — bride’s mother
+- [Simeone Vincenzo Boara](../../../people/simeone-vincenzo-boara.md) — groom (b. 23 Jul 1820, d. 3 Apr 1896)
+- [Vittoria Elisa Carobbi](../../../people/vittoria-elisa-carobbi.md) — bride (b. 10 Oct 1828, d. 11 Dec 1902)
+- [Giovanni Battista Boara](../../../people/giovanni-battista-boara.md) — groom’s father (b. 15 Sep 1780)
+- [Giovanna Grabar](../../../people/giovanna-grabar.md) — groom’s mother
+- [Casimiro Carobbi](../../../people/casimiro-carobbi.md) — bride’s father (b. Senj; d. 5 Apr 1866 Zara)
+- [Marianna Billicich](../../../people/marianna-billicich.md) — bride’s mother
 
 ## Genealogical position
 
-Slot **78 × 79** on the Lewis ahnentafel. This marriage produces [Ottilia Anna Vincenza Boara](../../people/ottilia-anna-vincenza-boara.md), Tony's 2×g-grandmother on the Addobbati line.
+Slot **78 × 79** on the Lewis ahnentafel. This marriage produces [Ottilia Anna Vincenza Boara](../../../people/ottilia-anna-vincenza-boara.md), Tony's 2×g-grandmother on the Addobbati line.
 
 ## Open questions
 

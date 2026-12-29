@@ -1,0 +1,16 @@
+id: 1833-death-louis-montagnon
+title: "Aubonne civil death register: Louis Montagnon, 4 October 1833"
+via: DAVEL / Archives cantonales vaudoises
+remote:
+  webpage_url: https://davel-vd.ch/ed-8-9
+  archive_ref: ACV Ed 8/9, p. 232, no. 666
+fetches:
+- kind: image
+  at: '2026-12-29T00:00:00Z'
+  sha256: 9f3aca2b700e1e541af2a005248160e9ce6444d02733fa982cfb4f32985b2292
+  bytes: 802955
+  media_reference: media/docs/vaud-parish/ACV-Ed-8-9-p232-deaths-1833.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/vaud-parish/ACV-Ed-8-9-p232-deaths-1833.jpg

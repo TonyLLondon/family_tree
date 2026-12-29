@@ -52,7 +52,7 @@ One tool invocation per shell command when using MCP; JSON payloads for `local c
 
 | Profile | Use |
 |---------|-----|
-| **`familysearch`** | FamilySearch login and center-restricted images; session refresh for `scripts/fs_search.py`. |
+| **`familysearch`** | FamilySearch login; **indexed record search UI (WAF fallback)** for any `records` query; centre-restricted images; Bearer harvest for catalog/`fetch`. See [policy § Indexed record search](../policies/familysearch-session-harvest.md#indexed-record-search-browser). |
 | **`family-tree`** | IRDC (`archive.irdc.ir`), RA.EE / SAAGA, other vault harvests using fleet relay. |
 
 Profiles live under `~/.browser-fleet/profiles/named/`. Log in once per site in the headed window when `check` or auth probes fail.
@@ -61,8 +61,9 @@ Profiles live under `~/.browser-fleet/profiles/named/`. Log in once per site in 
 
 | Task | Entry |
 |------|--------|
-| **FamilySearch CLI token** | [policies/familysearch-session-harvest.md](../policies/familysearch-session-harvest.md) → `scripts/fs_session_env.sh --check` (preferred). Shared logic: `scripts/fs_session_fleet.py` (Bearer verify — cookie-only platform `fetch` is unreliable). |
-| **Profile logged out / stale** | `scripts/fs_session_env.sh --login --check` or `scripts/fs_session_harvest.py` |
+| **FamilySearch / BL CLI tokens** | [policies/platform-sessions.md](../policies/platform-sessions.md) → `projects/platform_sessions/runner/`; entrypoints `scripts/fs_session_env.sh`, `scripts/bl_session_env.sh`. Bearer verify — cookie-only platform `fetch` is unreliable for FS. |
+| **FamilySearch indexed record search** | **`fs_search.py records` first**; if personas times out → profile **`familysearch`**, `fleet_navigate` → `/en/search/record/results?…` (mirror `q.*`; [Record-type facets](../policies/familysearch-session-harvest.md#record-type-facets) when needed). |
+| **Profile logged out / stale** | On an **active lease**: `login_via_fleet` via `familysearch_session_fleet.py` + `.env`. Otherwise `scripts/fs_session_env.sh --login --check` (no second acquire on busy profile). |
 | **HTTP :9477 up only** | `scripts/fs_search.py token-fleet --write --check` |
 | **IRDC press archive** | [projects/irdc_harvest/](../projects/irdc_harvest/) → `irdc_search.py token-mint --acquire --check` |
 | **RA.EE SAAGA** | [projects/ra_harvest/](../projects/ra_harvest/) → `saaga_harvest.py` with `runner/.ra_lease` |
@@ -80,6 +81,7 @@ Fleet relay pattern: lease a tab, `fetch(url, { credentials: 'include' })` insid
 | `browser-fleet acquire failed — serve on 9477?` (IRDC script) | No API at 9477 | Start Desktop (embedded) **or** run standalone `browser-fleet serve` per upstream README |
 | `fm-browser-fleet.sh serve` exits 0 immediately | Serve not used in embedded setup | Use MCP path instead |
 | Login form not filled (FamilySearch) | Wrong URL or React form | Use `https://www.familysearch.org/auth/familysearch/login?lang=en` + `requestSubmit()` evaluate — see familysearch policy |
+| `fs_search.py records` timeout (90s) / personas 403 | WAF on indexed search API | **browser-fleet** record search UI with same `q.*` params; confirm tab signed in; fix **`f.recordType`** if hits are wrong event type |
 | `fs_search.py image` / `fetch` 403 with valid `check` | FSC-only film or CDN rate limit | See policy **FS blocking matrix**; stop bulk fetch; fleet relay |
 | `token-fleet` connection refused | Embedded fleet | `eval "$(scripts/fs_session_env.sh)"` instead |
 

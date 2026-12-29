@@ -8,10 +8,10 @@ Lewis Lewis (25), labourer, born Glamorgan; wife Mary (30); children Ann (6), He
 
 ## People
 
-- [Lewis Lewis](../people/lewis-lewis.md)
+- [Lewis Lewis](../../../people/lewis-lewis.md)
 - Mary Lewis (first wife)
 
 ## Evidence
 
-- [Census image](../media/docs/1841-census-lewis-lewis-household-giants-grave-briton-ferry-ho107-1421.jpg)
+- [Census image](../../../media/docs/1841-census-lewis-lewis-household-giants-grave-briton-ferry-ho107-1421.jpg)
 - [transcription](transcription.md)

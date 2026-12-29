@@ -7,7 +7,7 @@ kind: pdf
 
 Two-volume set in the vault (machine extracts). Complements **Cemeteries in Iran** and British-official presence research.
 
-- **Main volume:** [full record](corpus/wright-burials-british-in-persia/) — `extracted.pdf.md`
+- **Main volume:** [reference](corpus/wright-burials-british-in-persia/reference.md) — Burgess excerpts with facsimiles; legacy [transcription.md](corpus/wright-burials-british-in-persia/transcription.md)
 - **Further notes:** [full record](corpus/wright-burials-british-in-persia-further-notes/)
 
 ## Topics & people

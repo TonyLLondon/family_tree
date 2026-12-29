@@ -10,7 +10,7 @@ page: "1"
 
 Enumeration **31 March 1901**. Household at **Blomfield Road**, **Hammersmith**, London (piece **RG 13/42**, page **1** on the local scan). The schedule shows **Fanny Burgess** as head with her children; **Julien Bottin** is absent (documented in Tehran on arsenal work).
 
-**Local scan:** [1901 census London Hammersmith Blomfield Road RG13-42 page 1 Bottin household.png](../../media/docs/1901%20census%20London%20Hammersmith%20Blomfield%20Road%20RG13-42%20page%201%20Bottin%20household.png)
+**Local scan:** [1901 census London Hammersmith Blomfield Road RG13-42 page 1 Bottin household.png](../../../media/docs/1901%20census%20London%20Hammersmith%20Blomfield%20Road%20RG13-42%20page%201%20Bottin%20household.png)
 
 ## FamilySearch indexed entries (same household)
 
@@ -25,9 +25,9 @@ Collection: **England and Wales Census, 1901** (FamilySearch collection 1888129)
 
 ## People
 
-- [Alice Bottin](../../people/alice-bottin.md)
-- [Edward Bottin](../../people/edward-bottin.md)
-- [René Bottin](../../people/rene-bottin.md)
-- [George Bottin](../../people/george-bottin.md)
-- [Fanny Burgess](../../people/fanny-burgess.md) — household head on schedule
-- [Julien Bottin](../../people/julien-bottin.md) — father, not enumerated here
+- [Alice Bottin](../../../people/alice-bottin.md)
+- [Edward Bottin](../../../people/edward-bottin.md)
+- [René Bottin](../../../people/rene-bottin.md)
+- [George Bottin](../../../people/george-bottin.md)
+- [Fanny Burgess](../../../people/fanny-burgess.md) — household head on schedule
+- [Julien Bottin](../../../people/julien-bottin.md) — father, not enumerated here

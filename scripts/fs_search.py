@@ -9,6 +9,8 @@ Catalog search:
 Records search (historical records):
     python scripts/fs_search.py records --surname addobati --place zadar
     python scripts/fs_search.py records --surname Guerino --given Antonio --place Venice --birth-year 1800 --birth-range 15
+    python scripts/fs_search.py records --given Francisco --surname Perez --spouse-surname Escobar \\
+        --marriage-year 1911 --marriage-place "Parral, Maule, Chile" --collection 1630787 --record-type marriage
 
 Browse image collections (unindexed registers):
     python scripts/fs_search.py browse 9R2H-K61:391644801,392276701       # list register groups under Sv. Stošija
@@ -54,7 +56,7 @@ import textwrap
 import time
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 # ── Rate limiting ────────────────────────────────────────────────────────────
 MIN_REQUEST_INTERVAL = 1.5
@@ -73,7 +75,7 @@ CATALOG_ITEM_URL = "https://www.familysearch.org/service/search/catalog/item"
 CHILE_CIVIL_COLLECTION = "1630787"
 
 # Paste fssessionid from DevTools Authorization, or fleet profile cookie fssessionid=…
-FS_BEARER_TOKEN = "p0-76U7Hv1p1jW.euZA3ANtihv"
+FS_BEARER_TOKEN = "p0-NMi1jqB5Yr2.rD7r6aB8tvj"
 
 _BROWSER_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -134,7 +136,13 @@ def _handle_http_error(exc: HTTPError) -> None:
     sys.exit(1)
 
 
-def _api_get(url: str, *, accept: str = "application/json", referer: str = "") -> dict:
+def _api_get(
+    url: str,
+    *,
+    accept: str = "application/json",
+    referer: str = "",
+    timeout: float | None = None,
+) -> dict:
     """GET from a FamilySearch API endpoint."""
     _rate_limit()
     headers = {
@@ -146,7 +154,7 @@ def _api_get(url: str, *, accept: str = "application/json", referer: str = "") -
         headers["Referer"] = referer
     req = Request(url, headers=headers)
     try:
-        with urlopen(req) as resp:
+        with urlopen(req, timeout=timeout) as resp:
             raw = resp.read()
             text = raw.decode(errors="replace")
             if not text.strip():
@@ -160,6 +168,28 @@ def _api_get(url: str, *, accept: str = "application/json", referer: str = "") -
     except HTTPError as exc:
         _handle_http_error(exc)
         return {}
+    except TimeoutError:
+        _print_timeout_error(url, timeout)
+        sys.exit(1)
+    except URLError as exc:
+        reason = getattr(exc, "reason", None)
+        if isinstance(reason, TimeoutError) or (
+            reason is not None and type(reason).__name__ == "timeout"
+        ):
+            _print_timeout_error(url, timeout)
+            sys.exit(1)
+        raise
+
+
+def _print_timeout_error(url: str, timeout: float | None) -> None:
+    print(f"ERROR: Request timed out ({timeout}s): {url}", file=sys.stderr)
+    if "service/search/hr/v2/personas" in url:
+        print(
+            "  Historical records search often stalls here when FamilySearch WAF blocks CLI access.\n"
+            "  Catalog/films/fetch may still work. This is not a 'zero hits' result.\n"
+            "  Fallback: policies/familysearch-session-harvest.md#indexed-record-search-browser",
+            file=sys.stderr,
+        )
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -345,6 +375,17 @@ def run_catalog(args: argparse.Namespace) -> None:
 #  RECORDS SEARCH  (historical records — GedcomX)
 # ══════════════════════════════════════════════════════════════════════════════
 
+# Record Search UI facet f.recordType (same param on hr/v2/personas when API allows).
+_RECORD_TYPE_FACET: dict[str, str] = {
+    "birth": "1",
+    "christening": "1",
+    "baptism": "1",
+    "death": "2",
+    "marriage": "3",
+    "burial": "4",
+}
+
+
 def _build_records_params(
     *,
     surname: str | None = None,
@@ -365,6 +406,7 @@ def _build_records_params(
     spouse_surname: str | None = None,
     spouse_given: str | None = None,
     event_type: str | None = None,
+    record_type: str | None = None,
     collection: str | None = None,
     count: int = 20,
     offset: int = 0,
@@ -411,6 +453,13 @@ def _build_records_params(
         params["q.spouseSurname"] = spouse_surname
     if spouse_given:
         params["q.spouseGivenName"] = spouse_given
+    if record_type:
+        rt_key = record_type.lower()
+        facet = _RECORD_TYPE_FACET.get(rt_key)
+        if facet is None and rt_key.isdigit():
+            facet = rt_key
+        if facet:
+            params["f.recordType"] = facet
     if event_type:
         # Collection category IDs used by the FS facet system
         _CATEGORY_MAP = {
@@ -616,6 +665,8 @@ def run_records(args: argparse.Namespace) -> None:
         args.surname, args.given, args.place,
         getattr(args, "birth_year", None), getattr(args, "birth_place", None),
         getattr(args, "death_year", None), getattr(args, "death_place", None),
+        getattr(args, "marriage_year", None), getattr(args, "marriage_place", None),
+        getattr(args, "residence_place", None),
         getattr(args, "father_surname", None), getattr(args, "mother_surname", None),
         getattr(args, "spouse_surname", None), getattr(args, "collection", None),
     ])
@@ -645,6 +696,7 @@ def run_records(args: argparse.Namespace) -> None:
             spouse_surname=getattr(args, "spouse_surname", None),
             spouse_given=getattr(args, "spouse_given", None),
             event_type=getattr(args, "event_type", None),
+            record_type=getattr(args, "record_type", None),
             collection=getattr(args, "collection", None),
             count=count, offset=offset,
         )
@@ -653,6 +705,7 @@ def run_records(args: argparse.Namespace) -> None:
             url,
             accept="application/x-gedcomx-v1+json, application/json",
             referer="https://www.familysearch.org/en/search/record/results",
+            timeout=90,
         )
 
         total = data.get("results", 0)
@@ -1422,8 +1475,13 @@ def main() -> None:
     rec.add_argument("--spouse-surname", help="Spouse's surname")
     rec.add_argument("--spouse-given", help="Spouse's given name")
     rec.add_argument("--event-type",
-                      help="Record type: birth, christening, death, burial, "
+                      help="Collection category facet: birth, christening, death, burial, "
                            "marriage, census, immigration, military, naturalization")
+    rec.add_argument(
+        "--record-type",
+        help="Vital event facet (f.recordType): birth, death, marriage, burial, or numeric id "
+             "(e.g. 3=marriage); distinct from --event-type",
+    )
     rec.add_argument("--collection", help="FamilySearch collection ID (e.g. 1803754)")
     _add_common_args(rec)
     rec.set_defaults(func=run_records)

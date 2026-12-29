@@ -12,3 +12,9 @@ files:
   page_image: media/docs/internet-archive/obyrne-white/solicitors-journal-1938-01-08-gerald-white-obe-p19.png
 people:
   - gerald-sebastian-white
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: bde81f1aa98a306bf34c5d9136f56b42a80e513615b81e74f1f1df03a879439e
+  bytes: 11335048
+  media_reference: media/publications/originals/sim_solicitors-journal_1938-01-08_82_2.pdf

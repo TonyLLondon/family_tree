@@ -1,8 +1,10 @@
 ---
 name: Louis Montagnon
 treeId: I622
-birth_place: Vaud, Switzerland
-birthDate: "1775"
+birth_place: Aubonne, Vaud, Switzerland
+born: 1776-04-11
+died: 1833-10-04
+death_place: Aubonne, Vaud, Switzerland
 sex: male
 father: jean-francois-louis-montagnon
 mother: jaqueline-suzanne-chenevard
@@ -14,19 +16,37 @@ children:
 
 # Louis Montagnon
 
-Louis Montagnon was the father of [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md) and the husband of [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md). He was the son of **Jean François Louis Montagnon** (b. ~1737, d. 1786, Aubonne) and **Jaqueline Suzanne Chenevard** (b. 1732, Céligny).
+Louis Montagnon was born on **11 April 1776** to [Jean François Louis Montagnon](jean-francois-louis-montagnon.md) and [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md), who were living at Trévelin, a hamlet of Aubonne. He was baptised on 30 April as **Jean Louis François César**. The family belonged to the commune of **Le Vaud**, above Nyon.
 
-The family register (6NQG-YBTS) identifies both his parents (Jean Louis Montagnon + Susanne Cheneveau) and his wife's parents (Jean Gabriel Nicolas Dumartheray + Elisabeth Borrel). The Montagnon family was concentrated around Aubonne on the northern shore of Lac Léman in western Switzerland.
+![Aubonne baptism register: Louis Montagnon, 1776](../sources/corpus/1776-baptism-louis-montagnon-aubonne/images/entry.jpg)
+
+His parents died a fortnight apart in the winter of 1786, when he was nine. On 17 May 1805 he married [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md) at Aubonne.
+
+![Aubonne marriage register, 17 May 1805](../sources/corpus/1805-marriage-montagnon-dumartheray-aubonne/images/entry.jpg)
+
+Their daughter [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md) was born that August. In 1809 the couple were baptising another child at Aubonne.
+
+![Aubonne baptism register, 1809](../sources/corpus/1809-baptism-montagnon-aubonne-parents/images/entry.jpg)
+
+He died at Aubonne on **4 October 1833**, aged 57.
+
+![Aubonne death register: Louis Montagnon, 1833](../sources/corpus/1833-death-louis-montagnon/images/entry.jpg)
 
 ## Family
 
-- Father: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md) (b. ~1737, d. 4 Feb 1786, Aubonne)
-- Mother: [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) (b. 26 Oct 1732, Céligny)
-- Wife: [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md) (b. 1775)
-- Daughter: [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md) (b. 15 Jul 1805)
+- Father: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
+- Mother: [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md)
+- Wife: [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md)
+- Daughter: [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md)
 
 ## Evidence
 
-| Record | Event | Reference |
-|--------|-------|-----------|
-| 6NQG-YBTS | Family register — Louis Montagnon × Dumartheray | [reference](../sources/corpus/family-register-louis-montagnon-dumartheray/reference.md) |
+| Record | Event | Source |
+|---|---|---|
+| ACV Eb 8/9 p. 120 | Born 11 Apr 1776, baptised 30 Apr | [reference](../sources/corpus/1776-baptism-louis-montagnon-aubonne/reference.md) |
+| ACV Eb 8/8 p. 301 | Parents' deaths, 1786 | [reference](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/reference.md) |
+| ACV Eb 8/11 p. 84 | Marriage, 17 May 1805 | [reference](../sources/corpus/1805-marriage-montagnon-dumartheray-aubonne/reference.md) |
+| ACV Eb 60/5 p. 11 | Daughter Jeanne Bénigne, 1805 | [reference](../sources/corpus/1805-baptism-jeanne-benigne-montagnon/reference.md) |
+| ACV Eb 8/10 | Child baptised at Aubonne, 1809 | [reference](../sources/corpus/1809-baptism-montagnon-aubonne-parents/reference.md) |
+| ACV Ed 8/9 p. 232 | Died 4 Oct 1833 | [reference](../sources/corpus/1833-death-louis-montagnon/reference.md) |
+| Family register 6NQG-YBTS | Index of the marriage | [reference](../sources/corpus/family-register-louis-montagnon-dumartheray/reference.md) |

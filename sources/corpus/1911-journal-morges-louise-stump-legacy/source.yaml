@@ -1,0 +1,15 @@
+id: 1911-journal-morges-louise-stump-legacy
+title: "Journal de Morges, 17 March 1911 — legacy of Mlle Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 362268
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 822ce2fb25ab7a1f30b5768dc78e05fea6406b63315671ccbba58abb08ed7660
+  bytes: 4469609
+  media_reference: media/docs/morges/journal-de-morges-1911-03-17-p1.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/morges/journal-de-morges-1911-03-17-p1.jpg

@@ -25,6 +25,6 @@ This 1735 Margreth is a different Sulgen Jung daughter from Anna Margaretha Jung
 
 ## People
 
-- [Hans Jacob Jung](../../people/hans-jacob-jung.md) — father
-- [Maria Keller](../../people/maria-keller.md) — mother
-- [Anna Margaretha Jung](../../people/anna-margaretha-jung.md) — 1731 baptism names different parents
+- [Hans Jacob Jung](../../../people/hans-jacob-jung.md) — father
+- [Maria Keller](../../../people/maria-keller.md) — mother
+- [Anna Margaretha Jung](../../../people/anna-margaretha-jung.md) — 1731 baptism names different parents

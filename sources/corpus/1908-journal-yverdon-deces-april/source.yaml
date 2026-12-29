@@ -1,0 +1,15 @@
+id: 1908-journal-yverdon-deces-april
+title: "Journal d'Yverdon, 9 April 1908 — deaths registered in April"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 320660
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: 914421d3ecb8d584ec80dd3b5c45a214d554a870dc8ab3dba86ec1b36ad16513
+  bytes: 5507116
+  media_reference: media/docs/yverdon/journal-yverdon-1908-04-09-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/journal-yverdon-1908-04-09-p2.jpg

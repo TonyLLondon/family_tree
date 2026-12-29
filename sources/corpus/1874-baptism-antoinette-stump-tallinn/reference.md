@@ -20,10 +20,10 @@ Tallinn Dome Lutheran congregation baptism register. Fourth child of Marc Franç
 | **Father** | Marc Francois Stump (indexed also as "Mare Francois Hamp", "Mark Francois Stump") |
 | **Mother** | Olga Caroline Erbe (indexed also as "Olga Caroline Erbl") |
 
-**Image:** [1874-antoinette-stump-baptism-tallinn.jpg](../../media/docs/tallinn-stump/1874-antoinette-stump-baptism-tallinn.jpg)
+**Image:** [1874-antoinette-stump-baptism-tallinn.jpg](../../../media/docs/tallinn-stump/1874-antoinette-stump-baptism-tallinn.jpg)
 
 ## People
 
-- [Antoinette Stump](../../people/antoinette-stump.md) — the subject
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — father
-- [Olga Caroline Erbe](../../people/olga-caroline-erbe.md) — mother
+- [Antoinette Stump](../../../people/antoinette-stump.md) — the subject
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — father
+- [Olga Caroline Erbe](../../../people/olga-caroline-erbe.md) — mother

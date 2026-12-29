@@ -32,8 +32,8 @@ Marriage entered in **Latin** in the Metropolitan parish of **Sv. Stošija**, Za
 
 ## People
 
-- [D. Daniele Addobbati](../../people/d-daniele-addobbati.md) — groom (b. 1702)
-- [Margherita Lanfranchi](../../people/margherita-lanfranchi.md) — bride (b. 26 Dec 1715, d. 1749)
+- [D. Daniele Addobbati](../../../people/d-daniele-addobbati.md) — groom (b. 1702)
+- [Margherita Lanfranchi](../../../people/margherita-lanfranchi.md) — bride (b. 26 Dec 1715, d. 1749)
 
 ## Genealogical position
 

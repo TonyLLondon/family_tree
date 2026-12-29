@@ -60,7 +60,7 @@ For the Lewis family in this tree — rooted in [Aberdare](aberdare-welsh-valley
 
 ## In this tree
 
-The Lewis patriline runs through the South Wales coalfield: **[Samuel Lewis](../people/samuel-lewis.md)** and **[Lily Cushen](../people/lily-cushen.md)** of Aberdare; their son **[David John Lewis](../people/david-john-lewis.md)**, educated at Aberdare Grammar School, who served in Italy during the Second World War and received the **Silver Star**; and onward to **[Anthony Robert Lewis](../people/anthony-robert-lewis.md)**. Whether the line traces deeper into Glamorgan or Carmarthenshire — or whether Samuel was himself a migrant to the coalfield from agricultural west Wales — remains an open question.
+The Lewis patriline runs through the South Wales coalfield: **[Samuel Lewis](../people/samuel-lewis.md)** and **[Lily Cushen](../people/elizabeth-lilian-cushen.md)** of Aberdare; their son **[David John Lewis](../people/david-john-lewis.md)**, educated at Aberdare Grammar School, who served in Italy during the Second World War and received the **Silver Star**; and onward to **[Anthony Robert Lewis](../people/anthony-robert-lewis.md)**. Whether the line traces deeper into Glamorgan or Carmarthenshire — or whether Samuel was himself a migrant to the coalfield from agricultural west Wales — remains an open question.
 
 ### Related
 

@@ -21,7 +21,7 @@ This note separates what the vault holds on **دکان و انباری** (shop +
 
 ## B. Mohammad Shah boycott and **انبار برجیس** (night princes)
 
-**Verdict (Dec 2025):** Full ***Kāveh*** no. 6 acquired ([PDF](../../../media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf); IRDC OCR whole issue). The printed Schindler footnote **stops** at shop/warehouse + **Ghaffari** + death + **Bottin** — **no** Mohammad Shah, **Ellis**, night **انبار**, or **Korff**. *Yadgar* 1324 still **attributes** the boycott tableau to Schindler **after** the closed quotation; treat the drama as ***Yadgar* continuation** unless a longer Schindler manuscript surfaces.
+**Verdict (Dec 2025):** Full ***Kāveh*** no. 6 acquired ([PDF](../../../media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf); IRDC OCR whole issue). The printed Schindler footnote **stops** at shop/warehouse + **Ghaffari** + death + **Bottin** — **no** Mohammad Shah, **Ellis**, night **انبار**, or **Korf**. *Yadgar* 1324 still **attributes** the boycott tableau to Schindler **after** the closed quotation; treat the drama as ***Yadgar* continuation** unless a longer Schindler manuscript surfaces.
 
 Only in ***Yadgar* 1324 p12** in the vault (not in *Kāveh* no. 6):
 
@@ -30,13 +30,13 @@ Only in ***Yadgar* 1324 p12** in the vault (not in *Kāveh* no. 6):
 | **Ramadan 1251** | **Master Ellis** mission; Burgess trading in **Tabriz**, met the envoy |
 | **Shaʿban 1251** | Mohammad Shah, promoting domestic goods, forbade courtiers/princes from buying **مال‌التجاره‌های برجیس**; customs said paid |
 | (undated) | **Three princes** came **at night** to **Burgess’s warehouse** and bought anyway; Burgess before the shah, gift, **Ellis** urged no complaint; shah reversed tone and ordered courtiers to buy the forbidden goods |
-| (attribution) | Baron **Korff** (Russian traveller-painter), early Mohammad Shah reign: Burgess importing English goods, trading in **Tabriz** |
+| (attribution) | Baron **Korf** (Russian traveller-painter), early Mohammad Shah reign: Burgess importing English goods, trading in **Tabriz** |
 
 **Facsimile:** [yadgar-1324-p12-mohammad-shah-warehouse.jpg](../../../media/docs/irdc-edward-burgess/yadgar-1324-p12-mohammad-shah-warehouse.jpg)
 
 **Primary gap:** The published **NYPL Burgess Persian Letters** transcript in corpus does **not** quote the boycott or night-warehouse episode. Wright’s “Shah forbade… Burgess imports” (citing Edward ~**1833**) is a **lighter** version — treat as related memory, not proof of the three-princes tableau.
 
-**Korff gap:** [Baron Feodor Korf, *Vospominaniia o Persii 1834–1835* (St Petersburg, 1838)](http://az.lib.ru/k/korf_f_f/text_1838_vospominania_o_persii.shtml) is the work *Yadgar* names; the vault has **no** ingested passage naming **Burgess** (full-text skim Dec 2025). Next step: searchable ingest of RGO PDF or lib.ru text and index **Бургесс / английский купец / Tabriz**.
+**Korf (Dec 2026):** RGO scan + excerpt bundle — [translation-tabriz-merchants-1834.en.md](../../korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md) · [reference](../../korf-vospominanie-o-persii-1834-1835-rgo/reference.md). **No** boycott / Ellis / night **анبار**; **printed pp. 122–123** list Tabriz English merchants **Борджесъ, Бономъ, Бикъ** with **1834** import turnover **790k** rub. Surname **Борджесъ** = **Burgess** (merchant context); does not confirm *Yadgar*’s Mohammad Shah tableau.
 
 ---
 
@@ -68,7 +68,7 @@ Raw JSON: `projects/irdc_harvest/runner/out/warehouse-*.json`.
 ## E. Priority acquisitions
 
 1. ~~***Kāveh*** no. 6 (new series)~~ — **Done** ([bundle](../kaveh-1921-ns-y2-no6-schindler/reference.md)): warehouse **legend** not in issue; only ***Yadgar***.
-2. **Korf 1838** — find **Burgess** or equivalent (**английский купец** in Tabriz, **1834–35**).
+2. ~~**Korf 1838**~~ — **Done** ([reference](../../korf-vospominanie-o-persii-1834-1835-rgo/reference.md)): merchant **Борджесъ** + **Bonham** + **Beck**, Tabriz **1834**; no warehouse episode.
 3. **FO / Ellis 1251** congratulatory mission — consular material naming Burgess at Tabriz ([wishlist/burgess-tna-persia.md](../../../sources/wishlist/burgess-tna-persia.md)).
 4. **NYPL Mss 431** — unread letters 1834–1836 for boycott/warehouse wording Wright may have used.
 5. **Unpublished Schindler → Taqizadeh** papers (if any survive in Berlin/Leipzig collections) — only path to prove whether *Yadgar* fairly extended Schindler or invented the princes scene.
@@ -90,4 +90,4 @@ Summary of what ***Kāveh*** no. 6 (8 **June 1921**) actually prints — for rea
 | **~1853** (*Montazam-e Naseri*, ah **1270**) | Named **gazette overseer and diwan translator** (khilʿat list — corroborates other sources) |
 | **~1912–1914** (Schindler writing ah **1330** / **1332**) | Memorandum tail: daughter → **Monsieur Bottin**, Tehran, court post |
 
-**Not in *Kāveh*:** Mohammad Shah import ban, **Ellis** mission, princes **at night** at the **warehouse**, Baron **Korff** — those lines are in ***Yadgar* 1945** only ([translation](translation-yadgar-1324-01M5AQBP.en.md) · [p12 facsimile](../../../media/docs/irdc-edward-burgess/yadgar-1324-p12-mohammad-shah-warehouse.jpg)).
+**Not in *Kāveh*:** Mohammad Shah import ban, **Ellis** mission, princes **at night** at the **warehouse**, Baron **Korf** — those lines are in ***Yadgar* 1945** only ([translation](translation-yadgar-1324-01M5AQBP.en.md) · [p12 facsimile](../../../media/docs/irdc-edward-burgess/yadgar-1324-p12-mohammad-shah-warehouse.jpg)).

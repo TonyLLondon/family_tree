@@ -12,21 +12,21 @@
 
 Étienne grew up between two worlds. The Stump line traced back through generations of Reformed Protestants in the Swiss canton of Thurgau — [a story told separately](stump-thurgau-tallinn-baltic-line.md). The Erbe line was Baltic German, Lutheran, rooted in Tallinn's merchant and professional networks. Marc taught French; Olga kept house on Tatari and later Mere streets, where the family rented rooms to a baker and a pharmacist. It was a comfortable, multilingual, middle-class life in a cosmopolitan corner of the Russian Empire — French at home, German at school, Russian on the street.
 
-Marc died on 3 April 1903 in Yverdon, Switzerland, far from the Baltic. By then Étienne was already gone — across the Atlantic.
+Marc died in Yverdon, Switzerland, at half past one in the morning on **16 April 1903**, aged 69, of kidney cancer. The civil act records him as domiciled in the town. Étienne declared the death that day. The *Journal d'Yverdon* of 18 April listed **Etienne Stump** among the mourners, and *Le Peuple* printed Marc’s death on the 16th in the April list. Étienne had left Chicago after the summer of 1902; by the spring of 1903 he was back in his father's Swiss country.
 
 ## 2. The German-American Dental College (1900–1902)
 
-How Étienne ended up studying dentistry in Chicago is not recorded. What survives is the wreckage. He enrolled at the **German-American Dental College**, a small institution founded in 1891 as the "North American-German Dental College" at 569 Wells Street, near Lincoln Park. The school was run almost single-handedly by its dean, **Dr. Huxmann**, and catered to the city's large German-speaking population.
+Étienne later wrote that he came to Chicago **late in 1900**, a stranger in America, with letters of introduction to reputable schools. He entered the **German-American Dental College** because his English was then weak, and because catalogues he had seen in Europe called the school reputable. The college, founded in 1891 as the "North American-German Dental College" at 569 Wells Street, near Lincoln Park, was run almost single-handedly by its dean, **Dr. Huxmann**, and catered to the city's large German-speaking population ([Stump’s letter](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription-stump-letter.en.md)).
 
-Étienne graduated and, on 30 April 1902, presented his diploma to the **Illinois State Board of Dental Examiners**. The Board refused to issue him a license. The German-American Dental College, they ruled, was not an institution of sufficient standing and repute.
+He graduated in April 1902 and presented his diploma first to **Dr. Reid**, secretary of the Board, and then to the **Illinois State Board of Dental Examiners**. Both refused a license. The German-American Dental College, the Board ruled, was not an institution of sufficient standing and repute.
 
 Stump fought back. He petitioned the Cook County courts for a writ of mandamus to compel the Board to license him. On 9 August 1902 **Judge Chetlain** dismissed the petition and delivered a withering judgment. Huxmann, the judge found, had kept no matriculation books, held no faculty meetings, promised students speedy graduation, and furnished examination answers in advance. Worse, Huxmann had sat on the Board itself for part of the preceding decade — translating the very exam papers his own students sat — a conflict the judge called "at least illegal and unjust."
 
-The *Chicago Tribune* printed the ruling on 10 August 1902. The *Dental Register* reprinted it that November. A [photograph from the Henderson family album](../media/albums/henderson/Etienne%20-%20Chicago%201902%20(1).jpg) shows Étienne in Chicago that same year — a young man with a diploma nobody would honour.
+The *Chicago Tribune* printed the ruling on 10 August 1902. On **21 August** Stump wrote to the *Dental Digest* that he accepted the decision, would take no appeal, and had retained **John W. E. Wayman** to seek restitution from the college with **Dr. Frida Mueller**. The *Dental Register* reprinted the Tribune piece that November. A [photograph from the Henderson family album](../media/albums/henderson/Etienne%20-%20Chicago%201902%20(1).jpg) shows Étienne in Chicago that same year — a young man with a diploma nobody would honour.
 
 ## 3. Hired in New York (c. 1903–1904)
 
-The license refusal closed America to Étienne. What happened next comes from a single chain of Persian-language sources — Dr. Najm-Abadi's *Tarikh-e tebb dar Iran* (1974), cited by Dr. Mohsen Sayyah and republished by [Beytoote](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md).
+The license refusal closed America to Étienne. He was in Yverdon by April 1903 for his father's funeral. Family memory says he first heard of a Persian dental post at a Swiss railway station. The hire itself, as told in Persian sources, comes from Dr. Najm-Abadi's *Tarikh-e tebb dar Iran* (1974), cited by Dr. Mohsen Sayyah and republished by [Beytoote](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md).
 
 In 1904, **Mirza Ali-Asghar Khan**, the powerful Qajar grand vizier known as **Atabak** or **Amin al-Sultan**, was dismissed from the premiership and embarked on a long journey around the world — through Russia, China, Japan, Mecca, and Europe. According to Najm-Abadi, the tour also passed through the United States, and Atabak was accompanied by **Mehdi-Qoli Hedayat** (Mokhber al-Saltaneh). In **New York**, they hired a young Swiss dentist as Atabak's personal practitioner. That dentist was Étienne Stump.
 
@@ -36,11 +36,13 @@ It was a remarkable stroke of fortune. A man who could not get licensed in Illin
 
 Étienne set up practice in Tehran at the corner of **Manuchehri and Ferdowsi streets**. Atabak was assassinated in 1907, but Stump stayed. He became **Ahmad Shah's court dentist** — the young king's personal practitioner — and was appointed the **first teacher of dentistry** at the **Dar al-Funun**, Iran's first modern university. The British physician [Cyril Elgood](../sources/wishlist/stump.md) recorded both facts in his *Medical History of Persia* (1951).
 
+In August 1915, during the First World War, Russian soldiers arrested Stump alongside the Ottoman ambassador and the Austrian military attaché at Vardavard on the Karaj–Tehran road. He was sent to Qazvin but quickly released — his Swiss nationality, not Austrian, secured his freedom.
+
+In **1295 / 1916** the young Abolhassan Ebtehaj boarded in Tehran with two American women near Tupkhaneh Square, on Ala al-Dowleh Street: the physician Dr Clarke and Miss Cappes of the Tarbiyat school. Among the visitors to that house he later named the Swiss Dr “Stump,” Ahmad Shah’s dentist. He saw Stump there and sometimes went to Stump’s own home, where the talk turned on the scientific questions of the day. Ebtehaj stayed with Clarke and Cappes until 1298 / 1919 ([memoir excerpt](../sources/corpus/ebtehaj-khatirat-abolhassan/translation-stump-boarding-house.en.md)).
+
 By the 1920s, according to Dr. Sayyah, Stump was one of only **three qualified dentists in all of Tehran**. His clinic near the end of Lalezar Street was always packed. His European assistant, **Monsieur Gol**, sold imported porcelain denture sets at thirty-five tomans apiece — a significant sum. After Stump's death, Gol ran the practice.
 
 Stump published an article on dental hygiene in *Nasvan* magazine in 1922 and was elected a **Fellow of the International College of Dentists** in 1929 — among the earliest Fellows, just two years after the ICD's founding in Chicago. Persian-language sources describe him among the **second generation of foreign-trained dentists** in Iran, alongside **Hartioun Stepanian** (Armenian, American-trained) and **Falak Kush Melczarski** (Polish, Reza Shah's personal dentist). The rivalry with Melczarski was bitter: it kept Stump off examining boards and blocked his joint dental-school proposal with Stepanian — submitted to the Ministry of Education in 1916, years before Melczarski's school opened.
-
-In August 1915, during the First World War, Russian soldiers arrested Stump alongside the Ottoman ambassador and the Austrian military attaché at Vardavard on the Karaj–Tehran road. He was sent to Qazvin but quickly released — his Swiss nationality, not Austrian, secured his freedom.
 
 Simin Daneshvar's novel *Savushun* — the best-selling Persian novel of the twentieth century — uses the idiom of getting "a proper set of teeth from Dr. Eshtamp" as a byword for quality. Stump had become a household name.
 
@@ -82,15 +84,17 @@ The arc of Étienne Stump's life — from a French teacher's son in Russian Tall
 
 ## Evidence
 
-- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/estonian-biographical-center-stump-report-2005.md) — Baltic birth, siblings, parish records.
+- [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — Baltic birth, siblings, parish records.
 - [Chicago Tribune — Stump mandamus dismissed (10 Aug 1902)](../sources/dental-register-stump-mandamus-1902.md) — German-American Dental College ruling.
+- [*Dental Digest*, August 1902 — Stump letter, 21 Aug](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription-stump-letter.en.md) — Chicago arrival late 1900; college repudiated; restitution counsel retained.
 - [Beytoote — دندانساز اتابک و دندانپزشک احمدشاه](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) — Persian biographical article with annotated translation.
-- [Encyclopaedia Iranica — Dentistry](../sources/iranica-dentistry.md) — Stump and Melczarski named.
+- [Encyclopaedia Iranica — Dentistry](../sources/corpus/iranica-dentistry/reference.md) — Stump and Melczarski named.
 - [Mustawfi memoir / Mahmoudieh](../sources/mustawfi-mahmoudieh-stump.md) — estate provenance.
 - [Hamshahri (2022)](../sources/hamshahri-mahmoudieh-stump.md) — Mahmoudieh land history.
 - [*Forever Russian* — Stump extract](../sources/forever-russian-stump-extract.md) — Georges Obolensky on the guesthouse.
 - [Henderson Burgess-Stump Family Tree](../sources/henderson-burgess-stump-family-tree.md) — genealogy spreadsheet.
 - [Grave marker scan](../media/docs/Grave%20marker%20Etienne%20Stump%201880-1951%20ICI%20REPOSE.png).
+- [Ebtehaj memoirs, pp. 6–7, 9](../sources/corpus/ebtehaj-khatirat-abolhassan/reference.md) — American boarding house on Ala al-Dowleh; Swiss Dr “Stump,” Ahmad Shah’s dentist.
 
 ## Related
 

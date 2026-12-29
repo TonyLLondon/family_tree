@@ -6,7 +6,6 @@ remote:
   primary_pdf_url: https://archive.org/details/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787
   webpage_url: https://archive.org/details/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787
 files:
-  media_reference: manual/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787_hocr_searchtext.txt
   scans:
     - media/docs/ferrar-history-limerick-1787-pp40-41-obrien-moyvanine.png
     - media/docs/ferrar-history-limerick-1787-pp128-129-catherine-john-roche.png
@@ -20,3 +19,9 @@ notes: >
   Sir Boyle Roche); pp. 486–487 (Ballynegall, Roche Dominican monastery).
   Subscriber list includes "John O'Brien, esq" and several Roche family members
   including "Phil. Roche John" and "Mr. Phil. Roche Stephen."
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: a5b30325df4407388598ed49f9e05b5ff9058ecb61d69c0b93b1fa59ef2ce5e7
+  bytes: 383226027
+  media_reference: media/publications/originals/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787.pdf

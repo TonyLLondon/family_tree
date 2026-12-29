@@ -1,6 +1,6 @@
 ## Summary
 
-Enumerator's book for the 1861 Census of England & Wales, **7 April 1861**. Five persons at **Clive Place, Cwmdare, Aberdare**: [Thomas Griffiths](../people/thomas-griffiths.md) as head and ironworks labourer; wife [Ann](../people/anne-morgan.md); two daughters — Margaret (6, scholar) and Elizabeth (1); plus a boarder Thomas Thomas (29, blocklayer, born Llywel). Thomas's birthplace is given as **Llywel**, matching his baptismal record.
+Enumerator's book for the 1861 Census of England & Wales, **7 April 1861**. Five persons at **Clive Place, Cwmdare, Aberdare**: [Thomas Griffiths](../../../people/thomas-griffiths.md) as head and ironworks labourer; wife [Ann](../../../people/anne-morgan.md); two daughters — Margaret (6, scholar) and Elizabeth (1); plus a boarder Thomas Thomas (29, blocklayer, born Llywel). Thomas's birthplace is given as **Llywel**, matching his baptismal record.
 
 ## Archive
 
@@ -10,8 +10,8 @@ Enumerator's book for the 1861 Census of England & Wales, **7 April 1861**. Five
 
 ## People
 
-- [Thomas Griffiths](../people/thomas-griffiths.md) (I422) — head, ironworks labourer
-- [Anne Morgan](../people/anne-morgan.md) (I423) — wife
+- [Thomas Griffiths](../../../people/thomas-griffiths.md) (I422) — head, ironworks labourer
+- [Anne Morgan](../../../people/anne-morgan.md) (I423) — wife
 - Margaret Griffiths (I656) — daughter, age 6 (died 1863)
 - Elizabeth Griffiths (I424) — daughter, age 1
 - Thomas Thomas — boarder (not in tree)

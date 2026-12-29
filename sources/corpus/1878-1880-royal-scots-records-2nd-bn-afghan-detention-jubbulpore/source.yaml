@@ -12,3 +12,9 @@ files:
   page_image: media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png
 people:
   - william-obyrne-white
+fetches:
+- kind: pdf
+  at: '2026-12-29T00:00:00Z'
+  sha256: e62ebd967934162ec5c97834ec64e894829e28e88038ec8d1b184a01898f8b3f
+  bytes: 40787473
+  media_reference: media/publications/originals/RecordsRoyalScots.pdf

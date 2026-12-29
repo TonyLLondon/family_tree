@@ -1,6 +1,6 @@
 ## Summary
 
-Census schedule for the household of **[Alfred Evans](../people/alfred-evans-i101.md)** and **[Annie Evans née Fensom](../people/annie-fensom-i291.md)** at **4 Bratton Street, Islington**, enumerated **19 June 1921**. Five persons: Alfred (head, 28, costermonger, own account), Annie (wife, 28, brush maker, Star Brush Company), and three children — **Alfred Charles** (8), **[Joseph David](../people/joseph-evans-i99.md)** (6), and **Annie** (4).
+Census schedule for the household of **[Alfred Evans](../../../people/alfred-evans-i101.md)** and **[Annie Evans née Fensom](../../../people/annie-fensom-i291.md)** at **4 Bratton Street, Islington**, enumerated **19 June 1921**. Five persons: Alfred (head, 28, costermonger, own account), Annie (wife, 28, brush maker, Star Brush Company), and three children — **Alfred Charles** (8), **[Joseph David](../../../people/joseph-evans-i99.md)** (6), and **Annie** (4).
 
 ## Archive
 
@@ -12,8 +12,8 @@ Census schedule for the household of **[Alfred Evans](../people/alfred-evans-i10
 
 ## People
 
-- [Alfred Evans](../people/alfred-evans-i101.md) (head)
-- [Annie Fensom](../people/annie-fensom-i291.md) (wife)
-- [Alfred Charles Evans](../people/alfred-charles-evans-i576.md) (son)
-- [Joseph David Evans](../people/joseph-evans-i99.md) (son)
-- [Annie Evans](../people/annie-evans-i577.md) (daughter)
+- [Alfred Evans](../../../people/alfred-evans-i101.md) (head)
+- [Annie Fensom](../../../people/annie-fensom-i291.md) (wife)
+- [Alfred Charles Evans](../../../people/alfred-charles-evans-i576.md) (son)
+- [Joseph David Evans](../../../people/joseph-evans-i99.md) (son)
+- [Annie Evans](../../../people/annie-evans-i577.md) (daughter)

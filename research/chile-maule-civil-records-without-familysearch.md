@@ -16,12 +16,24 @@ The full index is in the repo. Letter sections interleave **nacimientos → matr
 
 Read pages with vision or tone-curve crops; do **not** need FS to search the index.
 
-## 2. Order register copies (SRCEI)
+## 2. Acquisition queue (Dec 2026)
+
+| Queue id | Target |
+|----------|--------|
+| `chanco-ana-delia-gonzalez-birth-1889-267` | Nac. **1889/267** libro **3** — FS **blocked** (film gap) |
+| `chanco-francisco-cerpa-marriage-acta-1909` | Mat. **1909/59** — FS **blocked** (register not digitized) |
+| `chanco-francisco-cerpa-birth-libro3-1887` | Groom birth homonyms — **partial** on FS |
+| `francisco-perez-soraida-marriage-1910-parral-linares` | Pérez × Escobar — **open** |
+
+See [`sources/acquisition/queue.yaml`](../sources/acquisition/queue.yaml).
+
+## 3. Order register copies (SRCEI)
 
 Indexed acta numbers are enough to request **copia de inscripción** for genealogy.
 
 | Priority | Circunscripción | Tipo | Año | Nº inscrip. | Libro | Person(s) | Index source |
 |----------|-----------------|------|-----|-------------|-------|-----------|--------------|
+| **P1** | Chanco | Nacimiento | 1889 | 267 | 3 | **Ana Delia González** (padres Alejandro González × Toribia Torres) | Index only; FS browse **gap** ML28 **`--pos` 59→61** ([audit](../research/chanco-acta-image-audit-2026.md)) |
 | **P1** | Chanco | Matrimonio | 1909 | 59 | 1 | Francisco Cerpa × Ana Delia González | film p. ~365 |
 | **P1** | Chanco | Matrimonio | 1909 | 57 | 1 | Rosalía González Torres × Francisco Cerpa (bride index) | film p. ~384 |
 | **P1** | Chanco | Matrimonio | 1900 | 8 | 1 | Santiago Cerpa × Imperatriz Garrido | film p. ~385 |
@@ -38,7 +50,7 @@ Indexed acta numbers are enough to request **copia de inscripción** for genealo
 
 Marriage actas **59/1909** and **8/1900** name **both spouses’ parents and ages** — that resolves Francisco’s father (Santiago vs Fabián) without FS.
 
-## 3. Vault corpora already captured (secondary)
+## 4. Vault corpora already captured (secondary)
 
 These bundles hold transcribed or collaborative-tree data; they do **not** replace Chanco actas but orient the search:
 
@@ -50,15 +62,15 @@ These bundles hold transcribed or collaborative-tree data; they do **not** repla
 | [chile-escobar-lineage-extension-2026](../sources/corpus/chile-escobar-lineage-extension-2026/) | Escobar trunk to 1746 |
 | [chile-perez-line-extension-2026](../sources/corpus/chile-perez-line-extension-2026/) | Valentin Pérez × Rosario González line |
 
-**Tree (Nov 2026):** `I348` on **F267** (Juan de Dios × Rosa Mercedes) as **hypothesis** — F250/Fabián link removed. Confirm via **1909 matrimonio acta 59** when available.
+**Tree (Dec 2026):** `I348` **no** proved birth acta; ML28 **pos 35** inscrip. **125** = **Olga Rosa Fuentes** **1889** ([audit](../research/chanco-acta-image-audit-2026.md)). **F267** (Juan de Dios × Rosa Mercedes) **unconfirmed** — **1909 matrimonio acta 59** + register sweep.
 
-## 4. Parral line (Pérez / Escobar)
+## 5. Parral line (Pérez / Escobar)
 
 **FS catalog:** [96022](https://www.familysearch.org/search/catalog/96022) — *Registros civiles, 1885–1932*, Parral. **Nacimientos** browse ends ~**1901–1902**; **1910–1925 birth index** on DGS **4702604** (home fetch; Laurencia **Libro 1 / inscrip. 532** — [parral-index-nacimientos-1910-1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md)). Register gap as Chanco for **1912** acta image — [parral-fs-register-coverage-2026](../sources/corpus/parral-fs-register-coverage-2026/reference.md).
 
 **In repo:** [1879 baptism index](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/) (father **Manuel Jesús** vs tree **F252**); [Manuel Pérez d. 1890](../sources/corpus/manuel-perez-death-1890/) (Valentin filiation); parish **34263** / **17546** coverage logs (Dec 2026).
 
-**Parish FS caps (Dec 2026):** Parral **matrimonios** browse → **1904** ([parral-parish-fs-coverage-2026](../sources/corpus/parral-parish-fs-coverage-2026/reference.md)); Linares **matrimonios** → **1903** ([linares-parish-fs-coverage-2026](../sources/corpus/linares-parish-fs-coverage-2026/reference.md)). Civil inverted index on DGS **4702604** has **no 1910–11** matrimonio line ([map](../sources/corpus/parral-matrimonio-index-dgs-map-2026/reference.md)). Adjacent **Yerbas Buenas** DGS **4702605** **does** index **P** matrimonios through **1912** (frame **359**) but **no Francisco Pérez × Escobar** there ([yerbas-buenas-fs-coverage-2026](../sources/corpus/yerbas-buenas-fs-coverage-2026/reference.md)).
+**Parish FS caps (Dec 2026):** Parral **matrimonios** browse → **1904** ([parral-parish-fs-coverage-2026](../sources/corpus/parral-parish-fs-coverage-2026/reference.md)); Linares **matrimonios** → **1903** ([linares-parish-fs-coverage-2026](../sources/corpus/linares-parish-fs-coverage-2026/reference.md)). Civil inverted index on DGS **4702604** has **no 1910–11** matrimonio line ([map](../sources/corpus/parral-matrimonio-index-dgs-map-2026/reference.md)). Adjacent **Yerbas Buenas** DGS **4702605** indexes **P** and **E** matrimonios through **~1912** (frames **359**, **329**) but **no Francisco Pérez × Escobar** there ([yerbas-buenas-fs-coverage-2026](../sources/corpus/yerbas-buenas-fs-coverage-2026/reference.md)). Same negative on **San Javier**, **Nirivilo**, and **Villa Alegre** combined indexes (Dec 2026) — commune table [linares-dept-fs-marriage-index-gaps-2026](linares-dept-fs-marriage-index-gaps-2026.md). Sweep synthesis: [perez-escobar-marriage-fs-synthesis-2026](perez-escobar-marriage-fs-synthesis-2026.md).
 
 Non-FS: **SRCEI** plantillas only — [francisco-perez-soraida-marriage-1910](../sources/wishlist/francisco-perez-soraida-marriage-1910.md); [chanco-srcei-certificate-orders](../sources/wishlist/chanco-srcei-certificate-orders.md) (**59/1909**). Centre visits **not pursued**.
 
@@ -70,14 +82,14 @@ Non-FS: **SRCEI** plantillas only — [francisco-perez-soraida-marriage-1910](..
 | **Chanco FS browse** | **Matrimonio 1900** acta in [chile-santiago-cerpa-chanco-2026](../sources/corpus/chile-santiago-cerpa-chanco-2026/); **birth actas** on **MLK2-GP6** (**1888** band swept, no groom Francisco); **nacimientos libro 3** after index **“Al libro N° 3”** on p. **192** ([chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/)) |
 | **Parral civil ≤~1902** | Catalog **96022** birth/matrimonio registers when index gives año + inscrip. — disambiguate **Francisco Antonio** pre-1912 |
 | **Parral DGS 4702604** | **Nacimientos** inverted index **1910–1925** (home `fetch`); more **defunciones** / nacimientos letters if child deaths or siblings needed |
-| **Yerbas Buenas** | DGS **4702605** matrimonio **P** **[359](../sources/corpus/yerbas-buenas-fs-coverage-2026/images/matrimonio-p-1910/frame-00359.jpg)** read — **not** Francisco × Escobar; try **E** tab or other communes |
+| **Yerbas Buenas** | DGS **4702605** matrimonio **P** **[359](../sources/corpus/yerbas-buenas-fs-coverage-2026/images/matrimonio-p-1910/frame-00359.jpg)** and **E** **[329](../sources/corpus/yerbas-buenas-fs-coverage-2026/images/matrimonio-e-1910/frame-fetch-00329.jpg)** read — **not** Francisco × Escobar; try other Maule communes |
 | **Pérez filiation** | [manuel-perez-death-1890](../sources/corpus/manuel-perez-death-1890/), [valentin-perez-death-1892](../sources/corpus/valentin-perez-death-1892/) — civil/parish already partly held |
 | **Escobar / Sofanor** | Indexed **Soraida** parents on **6ZH2-ZBRV**; push **Sofanor** baptism/marriage on Linares/Parral FS **index + open films** (not 403) |
 | **Secondary** | [fs-tree-perez-cerpa-chile](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md) — hints only |
 
 **Blocked from home without new film:** Parral **matrimonio ~1910–11** (index gap); Chanco **matrimonio 59/1909** register; **1912** Parral/Chanco birth **register** images; parish facsimiles that return **403** on `fetch`.
 
-## 5. Next index passes (local only)
+## 6. Next index passes (local only)
 
 - [x] **C nacimientos** pp. **191–198**, **518–522** — no groom **Francisco** hit ([log](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md))
 - [x] **G nacimientos** pp. **174–179**, **191–196** — no **González Torres / Ana Delia** birth hit ([log](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md))
@@ -87,7 +99,7 @@ Non-FS: **SRCEI** plantillas only — [francisco-perez-soraida-marriage-1910](..
 - [x] **FS browse:** index **1898/131** (Isabel Cerpa) — acta on FS ([chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)); **1891/1** Eulogio/Nicolás image pulled
 - [x] **FS browse:** ML28-GPD scout **pos 180–200** + DGS **4701059** samples — no groom **Francisco** on spreads; DGS path works ([actas corpus](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md))
 - [x] **Libro 2/3** index annotations mapped — **register** volumes 2–3 ([actas corpus](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)); **no Cerpa / Francisco** row with index libro **2** on pp. **191–198**, **518–522**
-- [ ] Browse FS **nacimientos libro 2** registers (**4701886** / **4702843**) — **systematic** pass remaining (~451 images on **ML28-GPD**; **~35 frames** sampled Nov 2026, no groom **Francisco** yet)
+- [x] Browse FS **nacimientos libro 3** — **I348:** ML28 **pos 35** **rejected** (inscrip. **125** / **1889** Fuentes). **I349:** **1889/267** gap (**pos 59–61**) · [audit](../research/chanco-acta-image-audit-2026.md). **Pending:** matrimonio **59/1909**; Cerpa birth on **libro 3**; recover Ana Delia **págs. 90–91**.
 - [x] **CLI fixes:** `films 14290`, `browse --chile`, **`browse --pos`** = FS 1-based offset, `token-fleet` for cookie harvest
 - [x] **FS index caveat:** persona **Q24R-TZ42** (Francisco×Bersabé Abraham) points at **1898** acta — see [chanco-cerpa-birth-actas-2026](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md)
 - ~~SRCEI matrimonio 59/1909~~ — [wishlist only](../sources/wishlist/chanco-srcei-certificate-orders.md) (not pursued)

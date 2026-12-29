@@ -52,7 +52,7 @@ They are staying at the **Majestic Hotel, Paris**. He asks the competent courts 
 
 ### Flight notice (Junkers)
 
-**Aeroplane flight.** On 11 May the Junkers company is giving a sightseeing flight around Tehran in honour of Baron von Ribbentrop, head of the Eastern Department of the German Foreign Ministry. Professor Hertzfeld will accompany the party and provide information on ruins of the old city. The aircraft will **depart in the morning** and **return at 8 o’clock**. **Dr Eshtomp** and his wife will also be aboard. Pilot: Monsieur Sezzo; Monsieur Will, technical head of the department.
+**Aeroplane flight.** On 11 May the Junkers company is giving a sightseeing flight around Tehran in honour of Baron von Ribbentrop, head of the Eastern Department of the German Foreign Ministry. Professor Hertzfeld will accompany the party and provide information on ruins of the old city. The aircraft will **depart in the morning** and **return at 8 o’clock**. **Dr Eshtomp** and his wife will also be aboard. The notice does not give the wife’s given name. Pilot: Monsieur Sezzo; Monsieur Will, technical head of the department.
 
 ---
 
@@ -100,7 +100,7 @@ In the waiting room a patient complains that this foreign dentist charges fifty 
 
 ## 7. `01M580YX6KSB5Y67SYZD7JTBJB` — *Pahlavi*, page 10
 
-**Issue no. 37** — horse-racing results.
+**Issue no. 39** — the masthead on this page prints no. 39. IRDC catalogues the record as `1303/02/02`. Horse-racing results.
 
 ### Round 14 — spring banner (broodmares)
 
@@ -168,8 +168,458 @@ Programme includes 100-metre speed swimming (out-and-back) and a list of swimmer
 
 ---
 
+## 11. `01M4SYS4M15A6RVY03VX6R5Q0W` — *Pahlavi*, page 12
+
+**Issue no. 39.** IRDC date **14 Aban 1303** (5 November 1924). Continuation of the Officers’ Sports Club meet; the swimming day was already printed in no. 37.
+
+### Various athletic contests
+
+*(Officers’ Sports Club)*
+
+As previously announced in *Pahlavi*, the various athletic contests were held on the appointed days. Below we give our esteemed readers the programme of each event, with the results obtained.
+
+The first day, the swimming contest, was held; its account was printed in no. **37**.
+
+**Second, third, and fourth days**  
+(Monday 28 Mizan and Wednesday 30 Mizan)  
+(and Friday 1 Aqrab)  
+(half past two in the afternoon)  
+on the Mashq parade ground  
+
+Contest: running — football — jumping  
+
+**Judges for the running and jumping contests**
+
+- Jenab Sartip Morteza Khan  
+- Naser al-Dowleh  
+- Ali Khan  
+- Abd al-Reza Khan  
+- Jenab Mr Nayyer al-Molk  
+- **Mr Dr Stump**  
+- **Mr Warren Campf**
+
+**Judges for the football match**
+
+- Mr MacMurray, referee  
+- Mr Shirk  
+- Mr A. J.  
+- Linesmen  
+
+**Second day**  
+(Monday 28 Mizan)  
+(half past two in the afternoon)
+
+Entrants for the 100-metre race:
+
+1. Mr J. Frabek  
+2. Mr Mal. Junkers  
+3. Joseph Miroff  
+4. Asadollah Khan Naqdi  
+5. Musa Khan Nayeb  
+6. Esfandiar Goudarz  
+7. Aqa Seyyed Hasan  
+8. Nosratollah Khan Azimi  
+9. Aqa Hossein  
+
+Page 12 ends with that list of runners. The rest of the programme is on pages 13 and 14.
+
+The printed spelling here is **استمپ**. Stump and Warren Campf are the same pair already named as swimming judges in no. 37.
+
+**Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg)
+
+### Page 13 — rest of the 100 metres, football, pole vault, day three
+
+10. Mr Mostafa Khan Ahmadi  
+11. Abdallah Khan Nabat  
+12. Ebrahim Khan Marat  
+13. Seyyed Ahmad Khan Moin Nayeb  
+14. Abbas Khan  
+15. Abdallah Khan  
+16. Khan Khaqan  
+17. Mohammad Khan Nayeb  
+18. Abd Ali Khan Shokouhi  
+19. Soltan Azizollah Khan  
+20. Soltan Majid Khan  
+
+**Football match**  
+*(Nezam team and the English team)*  
+*(first match)*  
+*(half past three in the afternoon)*  
+
+**Nezam team**  
+Gentlemen:  
+Khan Khaqan — Mehdi Qoli Khan — Mohammad Ali Khan  
+Mostafa Khan — Soltan Majid Khan — Soltan Azizollah Khan  
+Nayeb Mahmud Khan Pol — Ahmad Ali Khan  
+Hasan Ali Khan — Karim Khan — Seyyed Mohammad Khan  
+Nur Bakhsh Khan — Seyyed Ahmad Khan Vazirzadeh  
+
+**English team**  
+Gentlemen:  
+Scott — Brin — Redkin — Suter  
+Howard — Verar — Bishop — Freese  
+Whitney — Shennan — Haddow  
+Matthews and Tanner were reserves  
+
+**Pole vault**  
+1. Mr Mir Ahmad Khan Safavi  
+2. Abolqasem Khan Bazargan  
+3. Mr Khan Pirayesh  
+4. Mr Hossein Khan Mofidi  
+5. Mr Hossein Khalvati  
+6. Mr Ehsan Rezaei  
+
+**Third day**  
+Wednesday 30 Mizan, half past two in the afternoon  
+200-metre race  
+Gentlemen:  
+1. Mr J. Frabek  
+2. Asadollah Khan Naqdi  
+3. Seyyed Ahmad Khan  
+4. Esfandiar Goudarz  
+5. Nosratollah Khan Azimi  
+6. Aqa Hossein  
+
+The 200-metre names at the foot of page 13 are faint. They are read from that page and from the continuation on page 14.
+
+**Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p013.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p013.jpg)
+
+### Page 14 — rest of the 200 metres, running long jump, second football match, day four
+
+7. Mr Musa Khan  
+8. Abdallah Khan Nabat  
+9. Ebrahim Khan Marat  
+10. Mr Seyyed Ahmad Khan Moin Nayeb  
+11. Abdallah Khan  
+12. Khan Khaqan  
+13. Nayeb Mohammad Khan  
+14. Mohammad Ali Khan Shokouhi  
+15. Soltan Azizollah Khan  
+16. Soltan Majid Khan  
+17. Seyyed Mohammad Khan  
+
+**Running long jump**  
+1. Mr Asadollah Khan Naqdi  
+2. T. S. Gurney  
+3. Mir Ahmad Khan Safavi  
+4. Abolqasem Khan Bazargan  
+5. Mohammad Khan Faridal  
+6. Ehsan Rezaei  
+7. Standing  
+8. Musa Khan  
+9. Mohammad Ali Khan Nahidi  
+10. Abbas Khan  
+11. Khan Khaqan  
+12. Esmail Khan Salimi  
+13. Morteza Khan  
+14. Soltan Majid Khan  
+
+**Football match between the Tehran team and the Iranian Youth Association team**  
+Second match, half past three in the afternoon  
+
+**Tehran team**  
+Gentlemen:  
+Naser Khan — Ali Khan Meftah — Ali Khan —  
+Hasan Khan — Aqa Mohammad — Reza Qoli Khan — Fakhreddin Khan  
+Asghar Khan Esfahani — Seyfollah Khan — Abdallah Khan  
+Aziz Khan — Esmail Khan — Reza Khan — Siavosh  
+Moghan — were reserves  
+
+**Iranian Youth Association team**  
+Gentlemen:  
+Mokias — Kaloustian — Meftah — Nun —  
+Bohlul — Asatur — Varnan — Baser Khan — Georges  
+Esfandiar — Mirand —  
+Amir Nosrat — Arslan Khan — Mosaddegh al-Dowleh  
+Manuchehr Khan was reserve  
+
+**Fourth day — Friday 1 Aqrab 1303**  
+400-metre race  
+1. Mr Joseph Miroff  
+2. Asadollah Khan Naqdi  
+
+Page 14 ends with those two names. The rest of the 400-metre list, the high jump, and the remaining results are on pages 15 and 16.
+
+**Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p014.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p014.jpg)
+
+### Page 15 — rest of the 400 metres, 110-metre hurdles, high jump, final football match
+
+3. Mr T. S. Gurney  
+4. Aqa Seyyed Rahim  
+5. Abdallah Khan Nejat  
+6. Ebrahim Khan Marat  
+7. Ahmad Khan Rafa  
+8. Khachatur  
+9. Abdallah Khan  
+10. W. S. Freese  
+11. Nayeb Mohammad Khan  
+12. Mohammad Ali Khan Shokouhi  
+13. Soltan Azizollah Khan  
+14. Mehr Ahmad Safavi  
+
+**110-metre hurdles**  
+1. Mr Joseph Miroff  
+2. Mir Ahmad Safavi  
+3. Abolqasem Khan Bazargan  
+4. Soltan Azizollah Khan  
+5. Soltan Majid Khan  
+
+**High jump**  
+1. Mr Eugene Schmidt  
+2. Nayeb Dovvom Mahmud Khan  
+3. Mohammad Khan Faridal  
+4. Musa Khan  
+5. Fariborz  
+6. Ehsan Rezaei  
+7. Morteza Khan  
+8. Khan Khaqan  
+9. Mohammad Ali Khan Shokouhi  
+10. Has Khan  
+11. Soltan Azizollah Khan  
+12. Soltan Majid Khan  
+
+**Final football match**  
+Half past three in the afternoon  
+Between the two distinguished teams of the previous days:  
+The English team  
+The Iranian Youth Association team  
+
+**Winners of the contests above**  
+Pole vault — first Mr Abolqasem Khan Bazargan; second Mr Mir Ahmad Khan Safavi  
+200 metres — first Mr Khan Khaqan; second Mr Asadollah Khan Naqdi  
+Running long jump — first Mr Khan Khaqan; second Mr Asadollah Khan Naqdi  
+Standing long jump — first Mr Khan Khaqan; second Mr Abbas Khan  
+
+**Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p015.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p015.jpg)
+
+### Page 16 — remaining results
+
+400 metres — first Mr T. S. Gurney; second Mr W. S. Freese  
+110-metre hurdles — first Mr Abolqasem Khan Bazargan; second Mr Soltan Azizollah Khan  
+Running high jump — first Mr Eugene Schmidt; second Mr Khan Khaqan  
+Standing high jump — first Mr Khan Khaqan; second Mr Mohammad Ali Khan Shokouhi  
+
+The account of the remaining athletic contests will be printed in later issues of the magazine. Many photographs of the contests and of the winners have been taken; they will be printed here once the blocks are ready.
+
+**Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p016.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p016.jpg)
+
+---
+
+## 13. `01M5F5WR118GRK1XVDTFC6GDZA` — *Pahlavi*, no. 40
+
+**IRDC date:** `1303/09/07`. The masthead prints issue **40**. The same issue is also held as `01M5EKD0KQ1XA2T9K52C9SYTQJ` with IRDC date `1303/09/17`. The scans below are IRDC 300-pixel previews; the page viewer did not finish loading in this pass.
+
+### Page 13 — fifth and sixth days; judges
+
+The right-hand column is a military-government telegram. The left-hand column continues the meet.
+
+**Various athletic contests**  
+*(Officers’ Sports Club)*
+
+Fifth and sixth days  
+Contests: running — wrestling — club swinging — cycling  
+fencing — boxing —
+
+**(Judges)**
+
+- Jenab Sartip Morteza Khan — Jenab Sartip Naser al-Dowleh  
+- Ali Khan — Abd al-Reza Khan  
+- Jenab Mr Nayyer al-Molk  
+- **Mr Dr Stump**  
+- Mr Mamari — Sherkat  
+- Masruri  
+- Varenkaf  
+
+**Fifth day**  
+(Sunday 3 Aqrab, half past two in the afternoon)  
+On the Mashq parade ground
+
+**Scan:** [media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p013.jpg](../../../media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p013.jpg)
+
+### Page 14 — 800 metres, wrestling, clubs, cycling, fencing, boxing
+
+**800-metre race**
+
+1. Mr Georges Miroff  
+2. Mr T. S. Gurney  
+3. Nayeb Mahmud Khan  
+4. Nosratollah Khan Azimi  
+5. Seyyed Hasan Khan  
+6. Musa Khan  
+7. Abdallah Khan Nejat  
+8. Seyyed Ahmad Khan Mina  
+9. Ahmad Khan Rafa  
+10. Khachatur  
+11. Abdallah Khan  
+12. Khan Khaqan  
+13. Hado  
+14. W. S. Freese  
+15. Mohammad Khan  
+16. Mohammad Ali Khan Shokouhi  
+17. Soltan Azizollah Khan  
+18. Abolfath Khan Etesami  
+
+**Wrestling**
+
+1. Mashhadi Esmail, street seller  
+2. Mashhadi Haji  
+3. Haji Ebrahim  
+4. Mashhadi Qasem  
+5. Aqa Mehdi  
+6. Esmail Khan Vakil-bashi  
+…  
+13. Sadeq Khan Azimi  
+
+**Club swinging**
+
+1. Mashhadi Akbar  
+2. Mashhadi Ramazan  
+
+**2,000-metre bicycle race**
+
+1. Asadollah Khan Naqdi  
+2. Naser Khan Rafi  
+3. Nosratollah Khan Azimi  
+4. Nadrantik Abramian  
+5. Nikola Eslamboli  
+6. Musa Khan  
+7. Gholamhossein Khan Mofidi  
+8. Nader Khan  
+9. Mirza Mohammad Khan  
+10. Mehdi Khan  
+11. Abolfath Khan Etesami  
+12. Hambartzun  
+14. Sadeq Khan Azimi  
+
+**Sixth day**  
+(Tuesday 5 Aqrab)  
+(half past two in the afternoon)  
+At the Officers’ Sports Club  
+
+**Fencing**
+
+1. Nayeb Mahmud Khan  
+2. Mohammad Khan Qavidel  
+3. Naser Khan Rafi  
+4. Nayeb Mohammad Khan  
+5. Abd al-Hossein Khan  
+6. Mir Hossein Khan Parviz  
+7. Nayeb Dovvom Seyyed Kazem Khan  
+
+**Boxing**
+
+1. Sherkat  
+2. Mir Ahmad Khan Safavi  
+3. Haji Morteza Giahi  
+4. Naser Khan Rafi  
+5. Mohammad Ali Khan Shokouhi  
+6. Khan Khaqan  
+
+**Winners of the contests above**
+
+800 metres — first Mr W. S. Freese; second Mr Mohammad Ali Khan Shokouhi  
+Wrestling — first Mashhadi Haji, the grocer; second Esmail Aqa Vakil-bashi  
+
+**Scan:** [media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p014.jpg](../../../media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p014.jpg)
+
+### Page 15 — remaining winners
+
+2,000-metre bicycle — first Mr Asadollah Khan Naqdi; second Mr Naser Khan Rafi  
+
+Fencing — first Nayeb Mahmud Khan Kashanian; the second name is unstable on this preview (Sadeq Khan Azimi / Mohammad Khan Qavidel).  
+
+Boxing — first Mr Sherkat; second Mohammad Ali Khan Shokouhi  
+
+**Scan:** [media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p015.jpg](../../../media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p015.jpg)
+
+### Page 20 — first winner photograph
+
+**Sport**
+
+As promised in the last issue, we shall print the photographs of the various athletic contests, little by little, in the pages of *Pahlavi* for our respected readers.
+
+This is the photograph of Mr Khan Khaqan, who came first in the following contests: the 200-metre race, the standing long jump, and the running long jump. The running long jump measured 5.12 metres.
+
+The two photographs at the foot of the page are soldiers killed in Lorestan. They are not part of the meet.
+
+**Scan:** [media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p020.jpg](../../../media/docs/irdc-eshtomp-f5wr118g-1303-09-07-p020.jpg)
+
+---
+
+## 14. `01M5EKD247JXPDVR373RWSW6JH` — *Pahlavi*, no. 44, page 20
+
+**IRDC date:** `1303/11/20`; masthead **serial no. 44**, 20 Dalv 1303. The cover list promises “photographs of the various sports, page 20.” IRDC stores that printed page as file page 22.
+
+Upper photograph: a group scene, captioned **various athletic contests — photograph**.  
+Lower photograph: the Mashq ground, captioned **400-metre race — on 1 Aqrab**.
+
+**Scan:** [media/docs/irdc-eshtomp-ekd247jx-1303-11-20-p022.jpg](../../../media/docs/irdc-eshtomp-ekd247jx-1303-11-20-p022.jpg)
+
+---
+
+## 15. `01M57YS4Z3PCNTN6ARNNDQ7094` — *Pahlavi*, no. 46, page 20
+
+**IRDC date:** `1303/12/29`. The cover list has “sports photographs, page 20.” The file page is 22.
+
+**Wrestling**
+
+1. Mashhadi Haji, the grocer, who came first  
+2. Mashhadi Esmail, the street seller, who came third  
+
+Under the group photograph: **football match**.
+
+**Scan:** [media/docs/irdc-eshtomp-ys4z3pcn-1303-12-29-p022.jpg](../../../media/docs/irdc-eshtomp-ys4z3pcn-1303-12-29-p022.jpg)
+
+---
+
+## 16. `01M5AT5DMKQFP1WK3Z2NSZAZAH` — *Pahlavi*, no. 47, pages 1 and 20
+
+**IRDC date:** `1304/03/02`; masthead **serial no. 47**, 2 Khordad 1304 (23 May 1925), Saturday 29 Shawwal 1343. The cover list promises “photographs of the contest winners, page 1” and “photographs of the cycling winners and a notice, page 20.” IRDC stores printed page 20 as file page 22.
+
+### Page 1 — winners of the 110-metre hurdles
+
+3. First winner — Mr Abolqasem Khan Bazargan  
+4. Second winner — Mr Soltan Azizollah Khan Afkham Ebrahimi
+
+### Page 20 — autumn cycling, 2000-metre ground
+
+Gentlemen who came first in the autumn cycling contest on the 2000-metre ground
+
+1. Mr Naser Khan  
+2. Mr Sadeq Khan Azimi
+
+**Scan:** [p. 1](../../../media/docs/irdc-pahlavi-1304-03-02-n47-p001.jpg) · [p. 20](../../../media/docs/irdc-pahlavi-1304-03-02-n47-p020.jpg)
+
+---
+
+## 17. `01M4SYS4YCW8HWQ28ZBD1Y60EF` — *Pahlavi*, no. 48, page 20
+
+**IRDC date:** `1304/03/24`; masthead **serial no. 48**, 24 Khordad 1304 (14 June 1925). The cover list has “sports photograph, page 20.” IRDC stores printed page 20 as file page 22.
+
+This photograph was taken during the club-swinging contest.
+
+**Scan:** [media/docs/irdc-pahlavi-1304-03-24-n48-p020.jpg](../../../media/docs/irdc-pahlavi-1304-03-24-n48-p020.jpg)
+
+---
+
+## 12. `01M5F09MQ75F6EW03T6KRJT4H7` — *Nahid*, page 3
+
+**Issue no. 18.** IRDC date **9 Mehr 1305** (1 October 1926). Column of mock complaints signed **منشی‌باشی ناهید**.
+
+I don’t know why we keep trying to put the morsel into our mouths from behind our heads! I don’t know why we worry and ruin our teeth on knots that a flick of the hand and fingers would undo, so that tomorrow we have to go to the surgery of Dr Milcharski or Dr Stump?!
+
+The joke is that people make easy things hard. A knot that fingers could untie gets chewed until the teeth break, and then the patient needs one of the two well-known Tehran dentists. The printed spelling is **دکتر استمپ**.
+
+**Scan:** [full page](../../../media/docs/irdc-eshtomp-f09mq75f-1305-07-09-p003.jpg) · [joke crop](../../../media/docs/irdc-eshtomp-f09mq75f-1305-07-09-p003-joke.jpg)
+
+---
+
 ## Editorial notes
 
 - **Eshtomp / Eshtim / Eshtop** spellings vary by newspaper; transcriptions normalise to **Eshtomp** except direct quotation from *Shafq-e Sorukh*.
 - IRDC index dates may not match issue mastheads (e.g. record `1321/04/22` vs *Eqdam* **1331**); both are recorded.
 - Raw OCR: `runner/out/<id>/ocr/page-NNN.txt`.
+- *Pahlavi* no. 39 pp. 12–16, nos. 40, 44, 46, 47, and 48 scans filed on 27 December 2026 are stitched from IRDC IIIF 256-pixel tiles at the original page size. The viewer canvas itself stayed on “Loading…”.
+- Issue 41 (`1303/09/16`) prints a sports essay, not the remaining results. Issues 42 and 43 continue military news; issue 43 still carries the sports essay.
+- Issue 49 (`1304/04/10`) has chess and a puzzle, and no further meet photographs.
+- Held *Pahlavi* issues after no. 48 in 1304 (nos. 51, 52, 54, 55, 57–58, 59, 60, 61, 62–63) print no leftover photographs of the 1303 officers’ meet. No. 50 is not in the IRDC *Pahlavi* run. Nos. 57–58 announce a new 1304 meet and promise winners later; later 1304 issues print football notes, not those winner photographs.

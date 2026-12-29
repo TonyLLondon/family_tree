@@ -1,0 +1,23 @@
+id: korf-vospominanie-o-persii-1834-1835-rgo
+title: Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)
+remote:
+  webpage_url: https://elib.rgo.ru/handle/123456789/217375
+fetches:
+- kind: pdf
+  at: '2026-12-26T21:37:22Z'
+  sha256: 9632b65733e7263d46f52f77d2a7b93b14188bab3a8957b834fd6324e6518d9a
+  bytes: 56164435
+  media_reference: media/docs/korf-vospominanie-o-persii-1838-rgo.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/docs/korf-vospominanie-o-persii-1838-rgo.pdf
+  searchable_pdf: media/docs/korf-vospominanie-o-persii-1838-rgo-searchable.pdf
+  reference: reference.md
+  transcription_tabriz_trebizond_route_ru: transcription-tabriz-trebizond-route.ru.md
+  translation_tabriz_trebizond_route_en: translation-tabriz-trebizond-route.en.md
+  transcription_tabriz_merchants_1834_ru: transcription-tabriz-merchants-1834.ru.md
+  translation_tabriz_merchants_1834_en: translation-tabriz-merchants-1834.en.md
+  excerpt_images:
+  - images/printed-p121-trebizond-english-route.png
+  - images/printed-p122-tabriz-english-merchants-1834.png
+  - images/printed-p123-posylin-russian-merchant-tabriz.png

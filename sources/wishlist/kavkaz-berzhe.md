@@ -26,6 +26,8 @@ Russian Orientalist historian and archaeographer specialising in the Caucasus. S
 
 **Wikipedia:** [Adolf Berzhe](https://en.wikipedia.org/wiki/Adolf_Berzhe)
 
+**British Library (2026-12-27):** Caucasian Archaeographical Commission *Akty*, vols 1–12, [alma990036373200109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990036373200109251) · **1712.a.1** · St Pancras. Archive Editions reprint + microfilm: [alma990114038390109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990114038390109251) · **YC.2001.b.481** · **Mic.F.786**. Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md).
+
 ---
 
 ## Search ideas for the Persia line

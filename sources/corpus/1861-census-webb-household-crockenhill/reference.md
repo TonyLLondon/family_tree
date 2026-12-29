@@ -13,6 +13,6 @@
 **Archive reference:** RG 9/469, folio 73, page 3, schedule 13. Enumeration district 6, sub-district 3 Farningham. Ecclesiastical parish: All Souls, Crockenhill.
 
 **Linked people:**
-- [Richard Webb](../../people/richard-webb-i652.md) (I652)
-- [Charlotte Willoughby](../../people/charlotte-willoughby-i653.md) (I653) — née Willoughby
-- [Clara Webb](../../people/clara-webb-i597.md) (I597)
+- [Richard Webb](../../../people/richard-webb-i652.md) (I652)
+- [Charlotte Willoughby](../../../people/charlotte-willoughby-i653.md) (I653) — née Willoughby
+- [Clara Webb](../../../people/clara-webb-i597.md) (I597)

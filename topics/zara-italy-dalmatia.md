@@ -96,7 +96,7 @@ The Italian Dalmatian exodus is covered in [Esuli Dalmati — Zara and exile](es
 | Source | Location |
 |--------|----------|
 | Fulvia Zerauschek — family history memoir (1996) | [source card](../sources/famhist-nonna-memoir-1996.md) |
-| *Difesa Adriatica* — Antonio Zerauschek obituary (1973) | [source card](../sources/difesa-adriatica-1973-zerauschek-obituary.md) |
+| *Difesa Adriatica* — Antonio Zerauschek obituary (1973) | [source card](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/reference.md) |
 | *Il Piccolo* — Antonio Zerauschek death notice (3 Mar 1973) | [source card](../sources/piccolo-1973-03-03-antonio-zerauschek-obituary.md) |
 | *Gazzetta Ufficiale* — Antonio Zerauschek, presidente E.P.T. (1938) | [source card](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md) |
 | *Guida generale di Trieste* 1924 — A. Zerauschek, Ufficio Cambio | [source card](../sources/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt.md) |
@@ -113,7 +113,7 @@ The Italian Dalmatian exodus is covered in [Esuli Dalmati — Zara and exile](es
 | *Il Piccolo* — Riccardo Zerauschek obituary (14 Feb 1978) | [source card](../sources/piccolo-1978-02-14-riccardo-zerauschek-obituary.md) |
 | Quaderni del CRS Rovigno n. 24 — Zara industry (2013) | [source card](../sources/quaderni-crs-rovigno-24-zerauschek-zara-industry.md) |
 | Internet Archive — Zerauschek PDFs (2026 intake) | [media/docs/internet-archive/zerauschek/](../media/docs/internet-archive/zerauschek/) · [README](../media/docs/internet-archive/zerauschek/README.md) |
-| Sabalich — *Guida archeologica di Zara* (1897) | [source card](../sources/sabalich-guida-zara.md) |
+| Sabalich — *Guida archeologica di Zara* (1897) | [source card](../sources/corpus/sabalich-guida-zara/reference.md) |
 | DAZD Addobbati family fonds (HR-DAZD-342) | [source card](../sources/dazd-addobbati-family-fonds.md) |
 | Granić — Nin noble list 1817 | [source card](../sources/granic-nin-noble-list-1817.md) |
 | ITS/IRO — Riccardo Zerauschek displaced persons file | [source card](../sources/its-iro-riccardo-zerauschek-1951.md) |

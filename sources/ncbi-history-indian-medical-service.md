@@ -26,5 +26,5 @@ Peer-reviewed article on the history of the Indian Medical Service. Secondary so
 
 ## Related
 
-- [sources/army-medical-department-half-pay-register.md](army-medical-department-half-pay-register.md) — White's specific rank dates
+- [sources/army-medical-department-half-pay-register.md](corpus/army-medical-department-half-pay-register/reference.md) — White's specific rank dates
 - [research/iran-qajar/irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md)

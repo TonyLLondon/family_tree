@@ -23,7 +23,7 @@ Index spelling on p. 520: **Cerpa Gonsales** (clerical **z** for **González**) 
 | 521 | 1909 | 244 | Cerpa, **Alfredo** | Too late / wrong name |
 | 521 | 1909 | 176 | Cerpa Sánchez, José del Carmen | Other branch |
 
-**Groom Francisco (1880s–1890s):** no hit on C nacimientos film pp. **191–198** or album-2 **518–522**.
+**Groom Francisco (1880s–1890s):** no hit on C nacimientos film pp. **191–198** or album-2 **518–522**. **Dec 2026:** groom likely on **register libro 3** only; ML28 **pos 35** inscrip. **125** is **not** the groom ([Olga Rosa Fuentes 1889](../chanco-cerpa-birth-actas-2026/transcription-olga-rosa-fuentes-birth-1889-insc125.en.md)).
 
 **Libro 2/3 notes:** mark **register books**, not a missing index film — full table in [chanco-cerpa-birth-actas-2026](../chanco-cerpa-birth-actas-2026/reference.md). Groom may appear under **libro 2** with bare **Cerpa** on index.
 
@@ -35,7 +35,7 @@ Index spelling on p. 520: **Cerpa Gonsales** (clerical **z** for **González**) 
 
 | Film p. | Years on page | Result |
 |---------|---------------|--------|
-| 191–196 | 1895 → 1891 (G continuation) | Many **González** / **Gutiérrez**; **no González Torres, Ana Delia** |
+| 191–196 | 1895 → 1891 (G continuation) | Many **González** / **Gutiérrez**; **no González Torres, Ana Delia** on index (expected on **register libro 3** — [chanco-cerpa-birth-actas-2026](../chanco-cerpa-birth-actas-2026/reference.md); FS frame still open — [audit](../../../research/chanco-acta-image-audit-2026.md)) |
 | 174 | 1909, 1908 | Many **González**; no **Torres** compound for bride |
 | 175–179 | 1907 → 1895 | Many **González**; no **González Torres / Ana Delia** |
 | 172–173 | 1898 → 1893 | **F** / **Cancindes** band — not G |

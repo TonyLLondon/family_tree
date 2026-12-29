@@ -29,6 +29,6 @@ The entry date of 25 September 1832 likely represents either the marriage date o
 
 ## People
 
-- [Hans Jacob Stump (b. 1800)](../../people/hans-jacob-stump-1800.md) — husband (Jakob)
-- [Jeanne Benigne Montagnon](../../people/jeanne-benigne-montagnon.md) — wife (Jeanne Bonigne)
-- [Marc Francois Stump](../../people/marc-francois-stump.md) — son
+- [Hans Jacob Stump (b. 1800)](../../../people/hans-jacob-stump-1800.md) — husband (Jakob)
+- [Jeanne Benigne Montagnon](../../../people/jeanne-benigne-montagnon.md) — wife (Jeanne Bonigne)
+- [Marc Francois Stump](../../../people/marc-francois-stump.md) — son

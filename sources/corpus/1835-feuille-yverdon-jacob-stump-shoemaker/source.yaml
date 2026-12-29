@@ -1,0 +1,15 @@
+id: 1835-feuille-yverdon-jacob-stump-shoemaker
+title: "Feuille d'avis d'Yverdon, November 1835 — Jacob Stump, shoemaker"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 311516
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: fae29b0317ead8dcbe15e82d8a075c2fe0f144ce81b12d554425e151cf1447aa
+  bytes: 1551367
+  media_reference: media/docs/yverdon/feuille-yverdon-1835-11-07-p2.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/feuille-yverdon-1835-11-07-p2.jpg

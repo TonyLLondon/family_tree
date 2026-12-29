@@ -1,8 +1,8 @@
 # Source wishlists
 
-**Queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — hand-maintained targets ([policy](../../policies/acquisition-queue.md)). This folder holds **playbooks** (URLs, archive notes); add matching rows in the queue when you track a source.
+**Start here:** [../acquisition/index.md](../acquisition/index.md). Outstanding work → [../acquisition/queue.yaml](../acquisition/queue.yaml) ([policy](../../policies/acquisition-queue.md)). This folder holds **playbooks** (URLs, archive notes); add matching rows in the queue when you track a source.
 
-**Visit playbooks (no paywall retail):** Human reading-room / centre steps only — documented here for your notes, not agent closing steps ([policy](../../policies/agent-next-steps.md)).
+**Playbooks vs agent closings:** Wishlists and visit playbooks may describe **human** paths (BL/NYPL/FS centre visits, purchases, photography). That is **vault documentation**, not **Proposed next steps** at the end of an agent thread. Allowed section headings: playbooks → **Acquisition paths**, **After a visit**; `research/` → **Open gaps**, **Search backlog**, **Acquisition paths**; corpus **`reference.md`** → **Follow-on searches** / **Follow-on transcription**. Never **Recommended next steps** or **## Next steps** in vault files ([policy](../../policies/agent-next-steps.md)).
 
 | Playbook | Use when |
 |----------|----------|

@@ -14,7 +14,11 @@ Dr. Joseph Wolff's account of his 1843–1844 journey from England through Persi
 
 ## Key passages for this project
 
-### Edward Burgess (Ch. XXVI, corpus lines ~4928–4948)
+### Edward Burgess (Ch. XXVI)
+
+**Corpus:** [transcription-burgess-tabriz-hostage.en.md](corpus/narrative-mission-bokhara/transcription-burgess-tabriz-hostage.en.md) · [reference.md](corpus/narrative-mission-bokhara/reference.md)
+
+*(Legacy block quote — see corpus for facsimile-linked text.)*
 
 > "I must not forget also to name an interesting and unfortunate young gentleman at Tabreez, whose name is Edward Burgess, well acquainted with the Persian language. This excellent young gentleman is employed by Prince Bahman Mirza, as translator of the English Newspapers. His brother was employed by the Persian Government, and sent by them with several thousand tomauns to England to buy merchandize, and poor Edward Burgess remained guarantee for his brother's honour. His brother most shamefully neglected to redeem his honour, and abandoned Edward to the consequences of his generous devotion. He is therefore detained in Persia for his brother the defaulter. The poor man would be in the utmost distress if Mr. Bonham and the Russian Consul-General, and the Greek merchants, did not do all in their power to serve him."
 

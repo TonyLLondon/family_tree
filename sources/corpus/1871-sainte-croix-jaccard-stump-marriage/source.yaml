@@ -1,0 +1,15 @@
+id: 1871-sainte-croix-jaccard-stump-marriage
+title: "Feuille d'avis de Sainte-Croix, August 1871 — marriage Jaccard × Stump"
+remote:
+  webpage_url: https://www.scriptorium.ch/
+  scriptorium_item: 330917
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: d9564a588f02a9578e40eef109e5e1595780d4401f0f1b82496b1a52a9d232fe
+  bytes: 3938661
+  media_reference: media/docs/yverdon/feuille-sainte-croix-1871-08-19-p4.jpg
+files:
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  media_reference: media/docs/yverdon/feuille-sainte-croix-1871-08-19-p4.jpg

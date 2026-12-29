@@ -22,7 +22,7 @@ Long-form PDFs ingested for **mission history**, **Bábí / Bahá'í** context, 
 
 ## Related cards & people
 
-- [wikipedia-william-cormick.md](wikipedia-william-cormick.md) · [cormick-john-william-research-executive-summary.md](cormick-john-william-research-executive-summary.md)
+- [wikipedia-william-cormick.md](corpus/wikipedia-william-cormick/reference.md) · [cormick-john-william-research-executive-summary.md](cormick-john-william-research-executive-summary.md)
 - [William Cormick](../people/william-cormick.md) · [Tamar Saginian](../people/tamar-saginian.md)
 
 ## Index

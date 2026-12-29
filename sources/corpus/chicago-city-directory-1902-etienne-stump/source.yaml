@@ -1,0 +1,13 @@
+id: chicago-city-directory-1902-etienne-stump
+title: Lakeside City Directory of Chicago, 1902 — Stump, Etienne, dentist
+remote:
+  webpage_url: https://archive.org/details/LakesideCityDirectoryOfChicago1902
+fetches:
+- kind: image
+  at: '2026-12-28T00:00:00Z'
+  sha256: a6a86b4e625a4e884cb2643c377cc78b5902c75adea559492599583178e5f670
+  bytes: 2868441
+  media_reference: media/docs/internet-archive/etienne-stump/lakeside-directory-1902-p1964.jpg
+files:
+  transcription: transcription.md
+  media_reference: media/docs/internet-archive/etienne-stump/lakeside-directory-1902-p1964.jpg

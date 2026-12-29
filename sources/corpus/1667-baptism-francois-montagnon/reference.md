@@ -15,13 +15,13 @@
 | Father | **Jean Montagnon** |
 | Gender | Male |
 
-## Significance
+## Open gaps
 
-This is almost certainly the baptism of **Jean François Montagnon** (buried 15 Sep 1732 at Aubonne, recorded as born 1666). The one-year discrepancy between the burial age (giving 1666) and the baptism date (giving late 1667) is typical of age-at-death estimates in early modern Swiss Reformed registers.
-
-This record establishes **Jean Montagnon** as the father of Jean François — pushing the Montagnon line back one further generation. A sister, Elisabet Montagnon, was baptised at the same parish on 7 Nov 1670 with the same father listed.
+- The parish of this baptism. The index gives only *Switzerland*.
+- The entry is in none of these originals: Burtigny (ACV Eb 21/1; lacuna 1672 to mid-1692), Aubonne (Eb 8/1-2; lacuna 1671–1676), Lavigny (Eb 8/13). None of their baptism name indexes lists a Montagnon.
+- The link from this child to the man buried at Aubonne in 1732 is unconfirmed.
 
 ## People linked
 
-- [Jean François Montagnon](../../../people/jean-francois-montagnon-1666.md) (probable subject)
-- Jean Montagnon (father — earliest known Montagnon ancestor)
+- [Jean François Montagnon](../../../people/jean-francois-montagnon-1666.md) (unconfirmed)
+- [Jean Montagnon](../../../people/jean-montagnon.md)
