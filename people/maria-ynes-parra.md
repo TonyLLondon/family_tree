@@ -21,4 +21,9 @@ The published tree places **[Ana Delia González](ana-gonzalez-i349.md)** as the
 ## Evidence
 
 - Juan González Cardenas death, Rinconada, 1898 — [corpus](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md).
+- Civil death registration of their son **Pedro González Parra**, 23 Sep 1900, Ñuble — parents Juan Gonzalez and María Inés Parra. This confirms the couple. It does not name Ana Delia. ([index bundle](../sources/corpus/fs-q2s2-bbpf-pedro-gonzalez-parra-1875/reference.md))
 - Tree id **I725**.
+
+## Open questions
+
+- Birthplace, birth date, and parents not found. A baptism or marriage record for María Inés Parra in a Ñuble parish register is needed.

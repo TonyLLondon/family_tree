@@ -618,14 +618,18 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Francisco Pérez × Soraida Escobar — FS indexed civil marriage search (Dec 2026)](corpus/francisco-perez-soraida-fs-indexed-search-2026/) — `francisco-perez-soraida-fs-indexed-search-2026`
 - [Jose Antonio Cerpa + Tomasa Mendez Marriage Connection](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/) — `fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez`
 - [Manuela Cerpa Muñoz (1764-1844) Maule Region Burial](corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/) — `fs-6bv5-21lg-manuela-cerpa-munoz-1764`
+- [John Glasscock baptism, 14 February 1773 (FamilySearch index)](corpus/fs-6dh3-1vpg-john-glasscock-baptism-1773/) — `fs-6dh3-1vpg-john-glasscock-baptism-1773`
 - [fs-6jlx-q9q9-blas-cerpa-death-1888](corpus/fs-6jlx-q9q9-blas-cerpa-death-1888/) — `fs-6jlx-q9q9-blas-cerpa-death-1888`
 - [Juan Cerpa Farias (1744-1809) Colonial Death Record](corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/) — `fs-6ppw-trcg-juan-cerpa-farias-1744`
 - [fs-6rq6-zsqw-ignacio-isabel-marriage-1818](corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/) — `fs-6rq6-zsqw-ignacio-isabel-marriage-1818`
 - [fs-6y8r-3qpv-isabel-mora-burial-1877](corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/) — `fs-6y8r-3qpv-isabel-mora-burial-1877`
 - [FamilySearch: Estonia Church Books — Eylandt / Busse family records](corpus/fs-estonia-church-books-eylandt-busse/) — `fs-estonia-church-books-eylandt-busse`
+- [Morgan Morgans index entries, Breconshire (FamilySearch index), 1776 baptism and 1839 burial](corpus/fs-kcvb-bq7-morgan-morgans-index-1776-1839/) — `fs-kcvb-bq7-morgan-morgans-index-1776-1839`
 - [fs-q241-8dl9-bruno-cerpa-death-1894](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/) — `fs-q241-8dl9-bruno-cerpa-death-1894`
 - [fs-q241-cyqs-ignacio-cerpa-death-1885](corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/) — `fs-q241-cyqs-ignacio-cerpa-death-1885`
+- [Pedro González Parra (1875–1900), Ñuble civil death registration (FamilySearch index)](corpus/fs-q2s2-bbpf-pedro-gonzalez-parra-1875/) — `fs-q2s2-bbpf-pedro-gonzalez-parra-1875`
 - [FamilySearch Family Tree — Pérez / Cerpa, Maule, Chile](corpus/fs-tree-perez-cerpa-chile/) — `fs-tree-perez-cerpa-chile`
+- [Rachel Stephen christening, 9 October 1825, Llanarthney (FamilySearch index)](corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/) — `fs-x1rf-9yk-rachel-stephen-christening-1825`
 - [gap-chile-mujeres-estadio-nacional-2018](corpus/gap-chile-mujeres-estadio-nacional-2018/) — `gap-chile-mujeres-estadio-nacional-2018`
 - [gbopera-2009-telefoni-e-rose-sirmione-callas](corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/) — `gbopera-2009-telefoni-e-rose-sirmione-callas`
 - [Geogen: 1783 Georgian nobility list](corpus/geogen-1783-nobility-list/) — `geogen-1783-nobility-list`

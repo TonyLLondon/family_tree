@@ -876,3 +876,13 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: "Record 68VT-NP5L, image 3:1:3QS7-89LV-NPDN; FamilySearch Centre or affiliate library only"
+
+  - id: morgan-morgans-baptism-llywel-1776-image-kcvb-bq7
+    title: "Morgan Morgans baptism, Breconshire, 27 Dec 1776 — register image"
+    status: open
+    priority: P2
+    corpus_slug: fs-kcvb-bq7-morgan-morgans-index-1776-1839
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Record KCVB-BQ7, image 3:1:S3HY-DZHY-XC; restricted to FamilySearch Centre / affiliate libraries (refused 29 Dec 2026, not retried). Needed to name the parish and the parents against the Llywel transcription."
