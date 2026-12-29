@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 363
+**Total distinct people on this walk:** 365
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -370,6 +370,7 @@
 | `I771` | Margaretha NÄTER | `people/margaretha-nater.md` | yes |
 | `I758` | Nicolas DUMONT | `people/nicolas-dumont.md` | yes |
 | `I340` | Pasquale ARCOLIN | `people/pasquale-arcolin.md` | yes |
+| `I781` | Pernette MEYTRAUX | `people/pernette-meytraux.md` | yes |
 | `I365` | Philip STACKPOLE 🔗⚠ | `people/philip-of-limerick-stackpole.md` | yes |
 | `I91` | Sarah BECKE | `people/sarah-becke.md` | yes |
 | `I367` | Stephen ROCHE | `people/stephen-omoore-roche.md` | yes |
@@ -387,6 +388,7 @@
 | `I373` | Christian MACMAHON 🔗⚠ | `people/christian-macmahon.md` | yes |
 | `I780` | Claude CUSIN | `people/claude-cusin.md` | yes |
 | `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
+| `I782` | Denise REGAMAY | `people/denise-regamay.md` | yes |
 | `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
 | `I617` | George BRATHWAITE | `people/george-brathwaite.md` | yes |
 | `I774` | Hanss JUNG 🔗⚠ | `people/hanss-jung.md` | yes |
@@ -464,7 +466,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **363** / **363**
+- Person files that exist today: **365** / **365**
 - Missing articles: **0**
 
 ---

@@ -1,221 +1,147 @@
 #!/usr/bin/env python3
+"""Add map coordinates for direct-ancestor places missing from web/place-geo.json.
+
+The map only plots places listed in that file. This looks up each missing one on
+OpenStreetMap (Nominatim, one request at a time) and accepts only a town or area
+whose name matches. Falling back to the surrounding area is reported as
+approximate; anything unmatched is left off and reported.
+
+    scripts/geocode_places.py            # look up and write
+    scripts/geocode_places.py --check    # list missing places, exit 1 if any
 """
-One-shot geocoding of every unique place string in family-tree.json.
-
-Reads birthPlace, deathPlace, burialPlace from family-tree.json, geocodes each
-unique string via OpenStreetMap Nominatim (free, 1 req/sec), and writes
-web/place-geo.json — a static lookup checked into the repo.
-
-Usage:
-    .venv/bin/python scripts/geocode_places.py [--force]
-
-    --force   Re-geocode even if web/place-geo.json already exists
-              (existing manual overrides are preserved).
-"""
-
-import argparse
+import difflib
 import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-TREE_PATH = REPO_ROOT / "family-tree.json"
-OUT_PATH = REPO_ROOT / "web" / "place-geo.json"
-
-NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-USER_AGENT = "family-tree-geocoder/1.0 (private genealogy project)"
-RATE_LIMIT_SEC = 1.1
-
-NON_PLACE_RE = re.compile(r"^(before|after|about)\s", re.IGNORECASE)
-
-MANUAL_OVERRIDES: dict[str, dict] = {
-    "Zara, Dalmatia": {"lat": 44.1194, "lng": 15.2314},
-    "Reval": {"lat": 59.4370, "lng": 24.7536},
-    "Reval (Tallinn), Harjumaa": {"lat": 59.4370, "lng": 24.7536},
-    "Talinn, Estonia": {"lat": 59.4370, "lng": 24.7536},
-    "Kirbla Parish, Lääne County, Estonia": {"lat": 58.7833, "lng": 23.7500},
-    "Kirrefer, Livland, Estonia": {"lat": 58.4667, "lng": 25.5833},
-    "Clerkenwell, Holborn, London & Middlesex, England, London, Middlesex": {
-        "lat": 51.5246, "lng": -0.1050,
-    },
-    "Hammersmith, Fulham, London & Middlesex, England, London, Middlesex": {
-        "lat": 51.4927, "lng": -0.2248,
-    },
-    "St Andrew's, Middlesex, England, United Kingdom": {
-        "lat": 51.5246, "lng": -0.1050,
-    },
-    "Haggers, Estonia": {"lat": 59.2833, "lng": 24.8500},
-    "Fellin, Estonia": {"lat": 58.3597, "lng": 25.5900},
-    "Leal, Estonia": {"lat": 58.7441, "lng": 23.4147},
-    "Parnu, Estonia": {"lat": 58.3859, "lng": 24.4971},
-    # Nominatim failures — manually resolved
-    "Ballynastra, Ireland": {"lat": 52.1800, "lng": -7.5000},
-    "Bicester, Oxfordshire, England, Great Britain": {"lat": 51.9003, "lng": -1.1517},
-    "Burneshead, Westmorland, England": {"lat": 54.3400, "lng": -2.7600},
-    "Cattaro, Dalmatia": {"lat": 42.4247, "lng": 18.7712},
-    "Cattaro, Dalmatia, Austria": {"lat": 42.4247, "lng": 18.7712},
-    "Charterhouse St Thomas, Middlesex, England, United Kingdom": {
-        "lat": 51.5230, "lng": -0.0990,
-    },
-    "Curwarragher, County Cork, Ireland": {"lat": 51.8500, "lng": -8.5500},
-    "East Sheen Cemetery, London SW14": {"lat": 51.4600, "lng": -0.2700},
-    "Great Honeyborough, Essex": {"lat": 51.7000, "lng": 0.7000},
-    "Haiba'scher Krug, Haggers, Livland, Estonia": {"lat": 59.2833, "lng": 24.8500},
-    "Hailston, Westmorland, England": {"lat": 54.3600, "lng": -2.7500},
-    "Hailweston, Hunts, England": {"lat": 52.2400, "lng": -0.2900},
-    "Kirbla kirikumõis (Pastorat Kirrefer), Kirbla Parish, Lääne County, Estonia": {
-        "lat": 58.7833, "lng": 23.7500,
-    },
-    "Kirkenewton, Fowberry, Northumberland, England": {"lat": 55.5700, "lng": -2.0900},
-    "Kirrefer": {"lat": 58.7833, "lng": 23.7500},
-    "Moyvanine and Clounties, Limerick, Ireland": {"lat": 52.5000, "lng": -8.7500},
-    "Orest Head, Westmorland, England": {"lat": 54.3700, "lng": -2.9100},
-    "Pernau, Kreis Pernau, Livland, Russiches": {"lat": 58.3859, "lng": 24.4971},
-    "Stevington, Bedfordshire, England, Great Britain": {"lat": 52.1689, "lng": -0.5554},
-    "Surrey North Eastern, Surrey, England": {"lat": 51.3500, "lng": -0.1500},
-    "Tehran Protestant Cemetery": {"lat": 35.7060, "lng": 51.4230},
-    "Tolleshunt Knight, Essex, England": {"lat": 51.7941, "lng": 0.7911},
-    "Võnnu Parish, Tartu County, Estonia": {"lat": 58.2200, "lng": 26.9700},
-    # Lived places — historical names that Nominatim won't resolve
-    "Fort Jameson, Northern Rhodesia": {"lat": -13.6391, "lng": 32.6458},
-    "Chinsali, Northern Rhodesia": {"lat": -10.5563, "lng": 32.0817},
-    "Livingstone, Northern Rhodesia": {"lat": -17.8419, "lng": 25.8544},
-    "Ndola, Northern Rhodesia": {"lat": -12.9587, "lng": 28.6366},
-    "Sirmione, Lake Garda, Italy": {"lat": 45.4688, "lng": 10.6078},
-    # Nominatim misidentifications — wrong country
-    "Georgia": {"lat": 41.7151, "lng": 44.8271},
-    "UK": {"lat": 54.0000, "lng": -2.0000},
-    "Brighton, Sussex": {"lat": 50.8229, "lng": -0.1363},
-    "Leal": {"lat": 58.6846, "lng": 23.8324},
-    "Pago, Zara, Dalmatia, Austria": {"lat": 44.4400, "lng": 15.0500},
-    "Maesyffynnon, Aberaman, Glamorganshire, Wales": {"lat": 51.7139, "lng": -3.4300},
-    "Richmond, Surrey, England": {"lat": 51.4613, "lng": -0.3037},
-}
-
-SEARCH_REWRITES: dict[str, str] = {
-    "Zara, Dalmatia": "Zadar, Croatia",
-    "Reval": "Tallinn, Estonia",
-    "England": "England, United Kingdom",
-    "Ireland": "Ireland",
-    "France": "France",
-    "Chile": "Chile",
-    "Talinn, Estonia": "Tallinn, Estonia",
-}
+ROOT = Path(__file__).resolve().parent.parent
+GEO = ROOT / "web" / "place-geo.json"
+# Record wording the lookup cannot resolve -> the modern name to search for.
+ALIASES = ROOT / "web" / "place-aliases.json"
+ROOT_PERSON = "I7"  # same focus as web/lib/lewisLineageFocus.ts
+NON_PLACE = re.compile(r"^(before|after|about)\s", re.I)
+PARENTHETICAL = re.compile(r"^(.*)\s+\([^)]+\)\s*$")
 
 
-def extract_unique_places(tree: dict) -> set[str]:
-    places: set[str] = set()
-    for person in tree["people"].values():
-        for key in ("birthPlace", "deathPlace", "burialPlace"):
-            val = (person.get(key) or "").strip()
-            if val and not NON_PLACE_RE.match(val):
-                places.add(val)
-
-    lived_path = REPO_ROOT / "web" / "lived-places.json"
-    if lived_path.exists():
-        lived = json.loads(lived_path.read_text())
-        for person_data in lived.values():
-            for lp in person_data.get("livedPlaces", []):
-                val = (lp.get("place") or "").strip()
-                if val:
-                    places.add(val)
-
-    return places
+def is_mapped(place, geo):
+    s = place.strip()
+    while s:
+        if s in geo:
+            return True
+        m = PARENTHETICAL.match(s)
+        if not m:
+            return False
+        s = m[1].strip()
+    return False
 
 
-def geocode_nominatim(query: str) -> dict | None:
-    params = urllib.parse.urlencode({
-        "q": query, "format": "json", "limit": 1,
-    })
-    url = f"{NOMINATIM_URL}?{params}"
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read())
-        if data:
-            return {"lat": float(data[0]["lat"]), "lng": float(data[0]["lon"])}
-    except Exception as exc:
-        print(f"  ERROR: {exc}", file=sys.stderr)
+def ancestor_places():
+    tree = json.loads((ROOT / "family-tree.json").read_text())
+    seen, stack = set(), [ROOT_PERSON]
+    while stack:
+        pid = stack.pop()
+        if pid in seen or pid not in tree["people"]:
+            continue
+        seen.add(pid)
+        union = tree["unions"].get(tree["people"][pid].get("birthUnionId") or "")
+        stack += union["partnerIds"] if union else []
+    places = set()
+    for pid in seen:
+        person = tree["people"][pid]
+        places.update(person.get(k) for k in ("birthPlace", "deathPlace", "burialPlace"))
+        places.update(r["place"] for r in person.get("residences", []))
+    return sorted(p for p in places if p and not NON_PLACE.match(p))
+
+
+def plain(text):
+    """Lower case, no accents or punctuation, for comparing place names."""
+    text = re.sub(r"\bb(ei|\.)\s", "bei ", text)
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def search(query):
+    """First settlement or area whose own name matches the first part of the query."""
+    url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+        {"q": query, "format": "json", "limit": 10, "accept-language": "en"}
+    )
+    request = urllib.request.Request(url, headers={"User-Agent": "place-geocoder/1.0"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        hits = json.load(response)
+    time.sleep(1.5)
+    wanted = query.split(",")[0]
+    for hit in hits:
+        name = hit.get("name") or hit["display_name"].split(",")[0]
+        area = hit.get("class") in ("place", "boundary")
+        if area and same_name(wanted, name):
+            return hit
     return None
 
 
-def geocode_place(place: str) -> dict | None:
-    if place in MANUAL_OVERRIDES:
-        return MANUAL_OVERRIDES[place]
-
-    query = SEARCH_REWRITES.get(place, place)
-    result = geocode_nominatim(query)
-    if result:
-        return result
-
-    parts = [p.strip() for p in place.split(",")]
-    if len(parts) >= 3:
-        short_query = ", ".join([parts[0], parts[-1]])
-        result = geocode_nominatim(short_query)
-        if result:
-            return result
-
-    return None
+def same_name(wanted, found):
+    """Equal, a hyphenated longer form ("Yverdon-les-Bains"), or one letter apart."""
+    a, b = plain(wanted), plain(found)
+    if a == b or plain(found.split("-")[0]) == a:
+        return True
+    return difflib.SequenceMatcher(None, a, b).ratio() >= 0.93
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--force", action="store_true")
-    args = parser.parse_args()
+def candidates(place):
+    """Queries to try, most exact first, as (query, is_exact)."""
+    name = re.sub(r"\s*\([^)]*\)", "", place).split(" / ")[0].strip()
+    parts = [p.strip() for p in name.split(",")]
+    yield ", ".join(parts), True
+    if len(parts) > 2:  # skip historic county names: "Swansea, Wales"
+        yield f"{parts[0]}, {parts[-1]}", True
+    # Drop leading parts, but never fall back to a country on its own.
+    for start in range(1, len(parts) - 1):
+        yield ", ".join(parts[start:]), False
+        if len(parts) - start > 2:
+            yield f"{parts[start]}, {parts[-1]}", False
 
-    existing: dict[str, dict] = {}
-    if OUT_PATH.exists():
-        existing = json.loads(OUT_PATH.read_text())
-        if not args.force:
-            print(f"place-geo.json exists with {len(existing)} entries. Use --force to re-geocode.")
 
-    tree = json.loads(TREE_PATH.read_text())
-    places = sorted(extract_unique_places(tree))
-    print(f"Found {len(places)} unique place strings to geocode.")
+def main():
+    geo = json.loads(GEO.read_text())
+    missing = [p for p in ancestor_places() if not is_mapped(p, geo)]
+    if "--check" in sys.argv:
+        print("\n".join(missing) or "All ancestor places are on the map.")
+        return 1 if missing else 0
 
-    geo: dict[str, dict] = {}
-    failed: list[str] = []
-    skipped = 0
-    overridden = 0
-
-    for i, place in enumerate(places):
-        if place in MANUAL_OVERRIDES:
-            geo[place] = MANUAL_OVERRIDES[place]
-            overridden += 1
-            continue
-
-        if not args.force and place in existing:
-            geo[place] = existing[place]
-            skipped += 1
-            continue
-
-        print(f"  [{i + 1}/{len(places)}] {place} ... ", end="", flush=True)
-        result = geocode_place(place)
-        if result:
-            geo[place] = result
-            print(f"({result['lat']:.4f}, {result['lng']:.4f})")
+    aliases = json.loads(ALIASES.read_text())
+    for place in missing:
+        hit, exact = None, False
+        if place in aliases:
+            hit = search(aliases[place])
+        elif " " not in place and "," not in place:
+            pass  # a bare word matches places worldwide; see the reuse pass below
         else:
-            failed.append(place)
-            print("FAILED")
-
-        time.sleep(RATE_LIMIT_SEC)
-
-    OUT_PATH.write_text(json.dumps(geo, indent=2, ensure_ascii=False) + "\n")
-    print(f"\nWrote {len(geo)} entries to {OUT_PATH.relative_to(REPO_ROOT)}")
-    if overridden:
-        print(f"  ({overridden} from manual overrides)")
-    if skipped:
-        print(f"  ({skipped} reused from existing file)")
-    if failed:
-        print(f"\n{len(failed)} places could not be geocoded:")
-        for p in failed:
-            print(f"  - {p}")
-        print("\nAdd manual overrides in MANUAL_OVERRIDES dict and re-run with --force.")
+            for query, exact in candidates(place):
+                hit = search(query)
+                if hit:
+                    break
+        if hit:
+            geo[place] = {"lat": round(float(hit["lat"]), 7), "lng": round(float(hit["lon"]), 7)}
+            note = "ok         " if exact else "APPROXIMATE"
+            print(f"{note} {place}  ->  {hit['display_name']}", flush=True)
+        GEO.write_text(json.dumps(geo, indent=2, ensure_ascii=False) + "\n")
+    # A shorter spelling of a place we hold ("Llywel" for "Llywel, Powys") is the same place.
+    for place in missing:
+        if place in geo:
+            continue
+        fuller = sorted(k for k in geo if k.startswith(f"{place}, "))
+        if fuller:
+            geo[place] = geo[fuller[0]]
+            print(f"ok          {place}  ->  same as {fuller[0]}")
+        else:
+            print(f"NOT FOUND   {place}")
+    GEO.write_text(json.dumps(geo, indent=2, ensure_ascii=False) + "\n")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -1,0 +1,11 @@
+id: 1724-marriage-montagnon-cusin-aubonne
+title: "Aubonne marriage of Montagnon and Elisabet Cusin, 22 June 1724"
+via: "Archives cantonales vaudoises, Eb 8/5, marriages page 1 (scan page 440 of 565), DAVEL"
+remote:
+  webpage_url: https://davel-vd.ch/eb-8-5
+files:
+  reference: reference.md
+  page_image: images/page.jpg
+  entry_image: images/entry.jpg
+  transcription: transcription.fr.md
+  translation: translation.en.md

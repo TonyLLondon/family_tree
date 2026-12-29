@@ -61,7 +61,7 @@ In the 1871 Census (age 10) and the 1881 Census (age 20), Dorothea was recorded 
 
 ### Clerkenwell to Islington
 
-The family is still in **Clerkenwell** in 1891 — the parish where William was born and worked. By the 1901 Census they had moved to **44 Pembroke Street, Islington**, the street where Dorothea had grown up in the Knecht household. The move to Islington, probably in the mid-1890s, accompanied the arrival of the remaining six children (Alfred in 1893, then Ernest, Arthur, Lilian Emily, and Frank Edward through 1900).
+The family is still in **Clerkenwell** in 1891 — the parish where William was born and worked. By the 1901 Census they had moved to **77 Pembroke Street, Islington**, the street where Dorothea had grown up in the Knecht household. The move to Islington, probably in the mid-1890s, accompanied the arrival of the remaining six children (Alfred in 1893, then Ernest, Arthur, Lilian Emily, and Frank Edward through 1900).
 
 ---
 

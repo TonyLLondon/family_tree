@@ -44,31 +44,13 @@ export type MapData = {
 type PlaceGeoEntry = { lat: number; lng: number };
 type PlaceGeo = Record<string, PlaceGeoEntry>;
 
-type LivedPlaceEntry = { place: string; period?: string };
-type LivedPlacesFile = Record<
-  string,
-  { displayName: string; livedPlaces: LivedPlaceEntry[] }
->;
-
 let geoCache: PlaceGeo | null = null;
-let livedCache: LivedPlacesFile | null = null;
 
 function loadPlaceGeo(): PlaceGeo {
   if (geoCache) return geoCache;
   const filePath = path.join(WEB_ROOT, "place-geo.json");
   geoCache = JSON.parse(fs.readFileSync(filePath, "utf8")) as PlaceGeo;
   return geoCache;
-}
-
-function loadLivedPlaces(): LivedPlacesFile {
-  if (livedCache) return livedCache;
-  const filePath = path.join(WEB_ROOT, "lived-places.json");
-  try {
-    livedCache = JSON.parse(fs.readFileSync(filePath, "utf8")) as LivedPlacesFile;
-  } catch {
-    livedCache = {};
-  }
-  return livedCache;
 }
 
 /**
@@ -123,7 +105,6 @@ function addToLocationMap(
 
 export function buildMapData(tree: FamilyTree): MapData {
   const placeGeo = loadPlaceGeo();
-  const livedPlaces = loadLivedPlaces();
   const locationMap = new Map<string, MapLocation>();
   const lineageIds = collectDirectAncestorIds(tree, LEWIS_LINEAGE_FOCUS_ID);
 
@@ -142,11 +123,8 @@ export function buildMapData(tree: FamilyTree): MapData {
       addToLocationMap(locationMap, placeGeo, person.burialPlace, p, "burial", person.deathDate ?? null);
     }
 
-    const lived = livedPlaces[person.id];
-    if (lived) {
-      for (const lp of lived.livedPlaces) {
-        addToLocationMap(locationMap, placeGeo, lp.place, p, "lived", null, lp.period);
-      }
+    for (const r of person.residences ?? []) {
+      addToLocationMap(locationMap, placeGeo, r.place, p, "lived", null, r.period);
     }
   }
 

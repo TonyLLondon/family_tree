@@ -36,6 +36,7 @@ The **1939 Register** found her with Alfred at **37 Oldershaw Road, Lower Hollow
 
 ## Evidence
 
+- [1939 Register — Alfred and Annie Evans, 37 Oldershaw Road, Holloway](../sources/corpus/1939-register-evans-alfred-islington/reference.md)
 - [1891 Census, 11 Eden Grove, Islington](../sources/corpus/1891-census-fensom-eden-grove/reference.md) — RG 12/163, schedule 15: father David Fensom (26, lime worker) and mother Minnie (25) with three older siblings. Annie not yet born. [Transcription](../sources/corpus/1891-census-fensom-eden-grove/transcription.md).
 - [1901 Census, 65 Georges Road, Islington](../sources/corpus/1901-census-fensom-georges-road/reference.md) — RG 13/173, schedule 165 (indexed as "Fenson"): Annie (8) with parents and six siblings. Minnie's birthplace recorded as **Kent**. [Transcription](../sources/corpus/1901-census-fensom-georges-road/transcription.md).
 - [1911 Census, 9 Hope Street, Holloway](../sources/corpus/1911-census-fensom-hope-street/reference.md) — RG 14/860, schedule 164 (indexed as "Fenson"): parents with eight children at home; Annie has left. Minnie's birthplace: **Cranbrook, Kent**. 11 children born alive. [Transcription](../sources/corpus/1911-census-fensom-hope-street/transcription.md).

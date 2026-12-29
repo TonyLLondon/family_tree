@@ -1,9 +1,17 @@
+id: 1667-baptism-francois-montagnon
+title: "Penthaz baptism register: François Montagnon, 1667, with his father's daughters, 1664 and 1670"
+via: "Archives cantonales vaudoises, Eb 105/1, baptisms pages 20, 28 and 34 (scan pages 31, 39 and 45 of 92), DAVEL"
 record_ark: "6NQK-Q676"
 record_url: "https://www.familysearch.org/ark:/61903/1:1:6NQK-Q676"
-collection_id: "4138674"
-collection_title: "Switzerland, Catholic and Reformed Church Records, 1418-1996"
-image_ark: "3:1:3Q9M-C39V-MS39"
-image_status: restricted_to_familysearch_centers
-event_type: baptism
-event_date: "1667-12-22"
-person_name: "François Montagnon"
+remote:
+  webpage_url: https://davel-vd.ch/eb-105-1
+files:
+  reference: reference.md
+  page_image_s39: images/page-s39.jpg
+  entry_image_s39: images/entry-s39.jpg
+  page_image_s31: images/page-s31.jpg
+  entry_image_s31: images/entry-s31.jpg
+  page_image_s45: images/page-s45.jpg
+  entry_image_s45: images/entry-s45.jpg
+  transcription: transcription.fr.md
+  translation: translation.en.md

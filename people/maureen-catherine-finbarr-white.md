@@ -17,6 +17,7 @@ spouses:
 children:
   - catherine-stump
 role: Teacher
+portrait: "media/images/portraits/robert-stump-molly-white.jpg"
 ---
 
 # Maureen Catherine Finbarr White

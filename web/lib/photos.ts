@@ -1,14 +1,14 @@
 import fs from "fs";
 import path from "path";
+import matter from "gray-matter";
+import { personSlugFromPage } from "./genealogy";
+import { loadFamilyTree } from "./tree";
 import { repoPath, WEB_ROOT } from "./paths";
 import { cropKey } from "./portraits";
 
 /**
- * Each entry in photo-map.json is either:
- *   - null                              → no photo
- *   - "media/path/to/image.jpg"         → default center focal point [0.5, 0.5]
- *   - { src: "media/...", focal: [x,y], zoom?: n } → custom focal point (0–1 normalised)
- *     zoom > 1 crops tighter around the focal point (useful for faces in group photos).
+ * A person's portrait: a repo-relative image, with an optional focal point (0–1 normalised)
+ * and zoom (> 1 crops tighter, useful for faces in group photos).
  */
 export type RawPhotoEntry = string | { src: string; focal?: [number, number]; zoom?: number } | null;
 export type RawPhotoMap = Record<string, RawPhotoEntry>;
@@ -18,23 +18,37 @@ export const PHOTO_MAP_PATH = path.join(WEB_ROOT, "photo-map.json");
 
 export type PhotoInfo = { url: string; focal: [number, number]; zoom: number };
 
-let cached: RawPhotoMap | null = null;
-let cachedMtimeMs: number | null = null;
+/** `photo-map.json` holds only the hand-chosen framing for each person's portrait. */
+export type PhotoCrops = Record<string, { focal?: [number, number]; zoom?: number }>;
 
+export function loadPhotoCrops(): PhotoCrops {
+  if (!fs.existsSync(PHOTO_MAP_PATH)) return {};
+  return JSON.parse(fs.readFileSync(PHOTO_MAP_PATH, "utf8")) as PhotoCrops;
+}
+
+let cached: { map: RawPhotoMap; at: number } | null = null;
+/** Pages are re-read this often in dev; a build reads them once. */
+const MAX_AGE_MS = process.env.NODE_ENV === "production" ? Infinity : 3000;
+
+export function clearPhotoMapCache(): void {
+  cached = null;
+}
+
+/** Each person's portrait is named by `portrait:` on their page; the crop comes from `photo-map.json`. */
 export function loadRawPhotoMap(): RawPhotoMap {
-  const mapPath = PHOTO_MAP_PATH;
-  if (!fs.existsSync(mapPath)) {
-    cached = {};
-    cachedMtimeMs = null;
-    return cached;
+  if (cached && Date.now() - cached.at < MAX_AGE_MS) return cached.map;
+  const crops = loadPhotoCrops();
+  const map: RawPhotoMap = {};
+  for (const person of Object.values(loadFamilyTree().people)) {
+    const slug = personSlugFromPage(person.personPage);
+    if (!slug) continue;
+    const page = repoPath(`people/${slug}.md`);
+    if (!fs.existsSync(page)) continue;
+    const src: unknown = matter(fs.readFileSync(page, "utf8")).data.portrait;
+    if (typeof src === "string") map[person.id] = { src, ...crops[person.id] };
   }
-  const mtimeMs = fs.statSync(mapPath).mtimeMs;
-  if (cached != null && cachedMtimeMs === mtimeMs) {
-    return cached;
-  }
-  cached = JSON.parse(fs.readFileSync(mapPath, "utf8")) as RawPhotoMap;
-  cachedMtimeMs = mtimeMs;
-  return cached;
+  cached = { map, at: Date.now() };
+  return map;
 }
 
 /** @deprecated – still used by person-page sidebar; returns bare path strings. */

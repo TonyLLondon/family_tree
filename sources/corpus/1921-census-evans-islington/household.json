@@ -1,0 +1,16 @@
+{
+  "address": "4 Bratton Street",
+  "area": "Islington",
+  "lat": 51.538,
+  "lng": -0.112,
+  "family": "evans-son",
+  "year": 1921,
+  "source": "Census (RG15)",
+  "links": {
+    "Alfred Evans, Head": "alfred-evans-i101",
+    "Annie Evans, Wife": "annie-fensom-i291",
+    "Alfred Charles Evans, Son": "alfred-charles-evans-i576",
+    "Joseph David Evans, Son": "joseph-evans-i99",
+    "Annie Evans, Daughter": "annie-evans-i577"
+  }
+}

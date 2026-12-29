@@ -76,6 +76,9 @@ The *Kilburn Times* of 20 November 1908 reported "Old Resident Suffocated" ([tra
 
 ## Evidence
 
+- [1901 Census — Eliza Knecht, 14 Freeling Street, Islington](../sources/corpus/1901-census-knecht-eliza-islington/reference.md)
+- [1891 Census — George and Eliza Knecht, 19 Chichester Road, Paddington](../sources/corpus/1891-census-knecht-household-paddington/reference.md)
+- [1871 Census — Knecht household, 50 Upper Pembroke Street, Islington](../sources/corpus/1871-census-knecht-household-islington/reference.md)
 - Baptism, Bethnal Green, 15 January 1832: Eliza Glasscock, born about 1828. Father: James Glasscock. Mother: Sarah. Joint baptism with brother James George. Collection: England Births and Baptisms, 1538–1975.
 - [1851 Census, 11 Satchwell Rents, Bethnal Green](../media/docs/1851-census-james-glasscock-household-satchwell-rents-bethnal-green-ho107-1541.jpg), HO 107/1541, p. 19, schedule 90: James Glasscock (59, painter), wife Sarah (42), son James (19, cabinet maker), daughter "Eliza Thorbourn" (22, widow, winder), granddaughter Elizabeth Thorbourn (3).
 - GRO marriage index: George Knecht and Eliza Sarah Glasscock, third quarter 1856, Islington, Vol 1B, p. 267.

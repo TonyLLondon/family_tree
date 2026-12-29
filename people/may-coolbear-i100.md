@@ -10,6 +10,7 @@ spouses:
   - joseph-evans-i99
 children:
   - joseph-evans-i18
+portrait: "media/images/portraits/woman-blue-dress-holding-baby-wingback-chair.jpg"
 ---
 
 # May Coolbear
@@ -20,6 +21,7 @@ Her name threads the [Evans · Cerpa Pérez hub](../topics/evans-cerpa-perez-lon
 
 ## Evidence
 
+- [1939 Register — Coolbear household, 28 Crown Mansions, Holloway](../sources/corpus/1939-register-coolbear-household-islington/reference.md)
 - [1921 census: Coolbear household, Southend](../sources/corpus/1921-census-coolbear-southend/reference.md)
 - Paternal dossier narrative: [Archibald Percy Coolbear](archibald-percy-coolbear.md).
 - **1939 Register** — RG101/0291J/007, schedule 82: May Evans (Coolbear), b. 25 Jan 1916, single, factory hand packer, 28 Crown Mansions, Lower Holloway. Household of five with brother Archibald (general labourer), sister-in-law Rosina Angus (head, b. 25 Mar 1909), brother Henry (general labourer), sister Irene Barbara (factory hand machinery). Mother Rosina Martin absent from household.

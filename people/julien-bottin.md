@@ -21,6 +21,7 @@ children:
 father: charles-bottin
 mother: josephine-baudouin
 generation: 3
+portrait: "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg"
 ---
 
 # Julien Bottin

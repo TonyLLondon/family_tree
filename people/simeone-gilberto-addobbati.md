@@ -11,6 +11,7 @@ father: pietro-paolo-addobbati
 mother: geralda-rovero-brizzi
 spouses: []
 children: []
+portrait: "media/images/portraits/simeone-gilberto-addobbati-uniform.jpg"
 ---
 
 # Simeone Gilberto Addobbati

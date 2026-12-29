@@ -13,6 +13,7 @@ export type Person = {
   alsoKnownAs?: string[];
   role?: string;
   birthLinkStatus?: string;
+  residences?: { place: string; period?: string }[];
 };
 
 export type Union = {

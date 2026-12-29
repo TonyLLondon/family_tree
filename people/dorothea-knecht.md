@@ -18,7 +18,7 @@ Dorothea was born in the first quarter of 1861 in Islington. The GRO birth index
 
 The 1871 census found ten-year-old Dorothea already at work as an artificial flower maker, one of the sweated trades of Victorian London, glueing silk petals and wiring stems at home or in small workshops. Her older sister Elizabeth (12) did the same work, and her brother Francis Henry (14) was a bookbinder. The younger children, George William, Hannah and baby Louisa Sarah, were still at school or in the cradle.
 
-In the fourth quarter of 1878 (October to December), aged seventeen, she married [William Evans](william-evans-i289.md) at Pancras. The 1911 census records them as married 32 years, which is consistent with late 1878. The 1881 census finds them at 3 Swinton Street, St Pancras, just the two of them with no children, and Dorothea still working as a flower maker at twenty. They later settled in Islington. By 1901 they were living at 44 Pembroke Street, the very street where Dorothea had grown up.
+In the fourth quarter of 1878 (October to December), aged seventeen, she married [William Evans](william-evans-i289.md) at Pancras. The 1911 census records them as married 32 years, which is consistent with late 1878. The 1881 census finds them at 3 Swinton Street, St Pancras, just the two of them with no children, and Dorothea still working as a flower maker at twenty. They later settled in Islington. By 1901 they were living at 77 Pembroke Street, the very street where Dorothea had grown up.
 
 William and Dorothea had at least ten children. The census returns confirm the following. Dorothea, born about 1879, was 12 in 1891. In the third quarter of 1907 she married Osmund Allan Moffat in Islington. In 1911 she was at 68 Westbury Avenue, Tottenham, with her husband and son Ronald, and her birthplace was recorded as "Swinton St King X", matching her parents' 1881 address. William Henry, born about 1883, was a garment clerk in 1901 and still at home in 1911. Louisa, born about 1888, was a blouse maker in 1911. Herbert, born about 1890, was an electrical engineer in 1911. [Alfred](alfred-evans-i101.md), born on 2 February 1893, was a jewellers assistant in 1911, and in 1912 he married [Annie Fensom](annie-fensom-i291.md). Ernest, born about 1894, was a lawyer's junior clerk in 1911 and an electrician by 1939. Arthur, born about 1896, was a messenger boy in 1911. Lilian Emily was born about 1898. Frank Edward, born about 1900, was a bus conductor by 1939.
 
@@ -42,11 +42,17 @@ The exact birthplace of her father, George Knecht, in Germany is not yet known. 
 
 ## Evidence
 
+- [1921 Census — Dorothea Moffat household, 6 Gibson Square, Islington](../sources/corpus/1921-census-moffat-household-islington/reference.md)
+- [1939 Register — Dorothea Evans, 61 Theberton Street, Islington](../sources/corpus/1939-register-evans-dorothea-islington/reference.md)
+- [1921 Census — William Evans household, 6 Gibson Square, Islington](../sources/corpus/1921-census-evans-william-household-islington/reference.md)
+- [1911 Census — Evans household, 124 Barnsbury Road, Islington](../sources/corpus/1911-census-evans-household-islington/reference.md)
+- [1901 Census — Evans household, 77 Pembroke Street, Islington](../sources/corpus/1901-census-evans-household-islington/reference.md)
+- [1871 Census — Knecht household, 50 Upper Pembroke Street, Islington](../sources/corpus/1871-census-knecht-household-islington/reference.md)
 - [1871 Census — Knecht household, Pembroke Street](../media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg).
 - [GRO Marriage Index — Knecht/Evans, fourth quarter 1878](../media/docs/1878-gro-marriage-index-knecht-evans-pancras.jpg), Pancras.
 - [1881 Census — Evans household, 3 Swinton Street, St Pancras](../media/docs/1881-census-evans-household-swinton-street-st-pancras-rg11-194.jpg): Dorothea (20, Flower Maker), William (24, Brass Founder). [Source card](../sources/corpus/1881-census-evans-swinton-street/reference.md) · [transcription](../sources/corpus/1881-census-evans-swinton-street/transcription.md).
 - [1891 Census — Evans household, Clerkenwell](../media/docs/1891-census-evans-household-clerkenwell-rg12-229.jpg): Dorothea (30), William (33, Brass Dresser), 4 children. [Source card](../sources/corpus/1891-census-evans-clerkenwell/reference.md) · [transcription](../sources/corpus/1891-census-evans-clerkenwell/transcription.md).
-- [1901 Census — Evans household, 44 Pembroke Street](../media/docs/1901-census-evans-household-pembroke-street-islington-rg13-182.jpg).
+- [1901 Census — Evans household, 77 Pembroke Street](../media/docs/1901-census-evans-household-pembroke-street-islington-rg13-182.jpg).
 - [1911 Census — Evans household, 124 Barnsbury Road](../media/docs/1911-census-evans-household-barnsbury-road-islington-rg14-878.jpg).
 - [1921 Census — Evans household, 6 Gibson Square](../media/docs/1921-census-evans-william-sr-household-islington-rg15-998.jpg): William (64), Dorothea (60), Herbert (32), Ernest (28), Lilian (23), Francis (21).
 - [1939 Register — Dorothea Evans, 61 Theberton Street](../media/docs/1939-register-dorothea-evans-islington.jpg): Dorothea (born 8 February 1861, widowed, unpaid domestic duties), Ernest (electrician), Francis E. (bus conductor).

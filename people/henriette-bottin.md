@@ -21,6 +21,7 @@ children:
   - jacques-stump
   - jean-stump
 generation: 4
+portrait: "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg"
 ---
 
 # Henriette Bottin Burgess

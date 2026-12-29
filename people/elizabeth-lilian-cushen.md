@@ -16,6 +16,7 @@ spouses:
   - samuel-lewis
 children:
   - david-john-lewis
+portrait: "media/images/portraits/lily-cushen-studio-portrait-c1910s.jpg"
 ---
 
 # Elizabeth Lilian Cushen

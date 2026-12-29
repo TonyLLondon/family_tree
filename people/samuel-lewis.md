@@ -15,6 +15,7 @@ children:
   - david-john-lewis
   - brynmor-keith-lewis
 ignore_gedcom_death: true
+portrait: "media/images/portraits/samuel-lewis-studio-portrait-c1910s.jpg"
 ---
 
 # Samuel Lewis

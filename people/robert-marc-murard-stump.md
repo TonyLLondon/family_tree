@@ -14,6 +14,7 @@ spouses:
 children:
   - catherine-stump
 role: Le Rosey — art and tennis teacher; artist
+portrait: "media/images/portraits/robert-stump-molly-white.jpg"
 ---
 
 # Robert Marc Murard Stump

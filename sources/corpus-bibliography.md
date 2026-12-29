@@ -401,17 +401,21 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Aubonne baptism of Barthélemi Cusin, 28 July 1639](corpus/1639-baptism-barthelemi-cusin-aubonne/) — `1639-baptism-barthelemi-cusin-aubonne`
 - [Quaker Birth Register: Ann Brathwaite, Swarthmoor, 1663](corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/) — `1663-quaker-birth-ann-brathwaite-swarthmoor`
 - [Quaker Marriage Register: George Brathwaite & Agnes Benson, Swarthmoor, 1666](corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/) — `1666-quaker-marriage-brathwaite-benson-swarthmoor`
-- [1667-baptism-francois-montagnon](corpus/1667-baptism-francois-montagnon/) — `1667-baptism-francois-montagnon`
+- [Penthaz baptism register: François Montagnon, 1667, with his father's daughters, 1664 and 1670](corpus/1667-baptism-francois-montagnon/) — `1667-baptism-francois-montagnon`
 - [Quaker Birth Register: Brathwaite children (Edward, Agnes, Dorothy), Swarthmoor, 1667–1671](corpus/1667-quaker-births-brathwaite-children-swarthmoor/) — `1667-quaker-births-brathwaite-children-swarthmoor`
 - [1670-baptism-elisabet-montagnon](corpus/1670-baptism-elisabet-montagnon/) — `1670-baptism-elisabet-montagnon`
 - [Baptism index: Sarah Becke, Kendal, 31 August 1679](corpus/1679-baptism-sarah-becke-kendal/) — `1679-baptism-sarah-becke-kendal`
 - [Quaker Burial Register: George Brathwaite (1681), Edward (1684), William (1689), and Benson burials, Swarthmoor](corpus/1681-quaker-burials-brathwaite-swarthmoor/) — `1681-quaker-burials-brathwaite-swarthmoor`
 - [Burial index: Sarah Beck, Kendal, 19 February 1682](corpus/1682-burial-sarah-beck-kendal/) — `1682-burial-sarah-beck-kendal`
+- [Marriage of Barthélemi Cuzin and Pernette Meytraux, 1685 (index)](corpus/1685-marriage-barthelemi-cuzin-pernette-meytraux/) — `1685-marriage-barthelemi-cuzin-pernette-meytraux`
 - [Family register — Antoine Chenevard × Françoise Mestral, 4 March 1688, Céligny](corpus/1688-family-register-chenevard-mestral-celigny/) — `1688-family-register-chenevard-mestral-celigny`
+- [Morges baptism register: François Montagnon and family, 1689–1696](corpus/1689-1696-montagnon-entries-morges/) — `1689-1696-montagnon-entries-morges`
 - [Aubonne baptism of Jeanne Isabeth Cusin, 23 August 1694](corpus/1694-baptism-jeanne-isabeth-cusin-aubonne/) — `1694-baptism-jeanne-isabeth-cusin-aubonne`
 - [Quaker Burial Register: Agnes Brathwaite (wife of George), Swarthmoor, 1694](corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/) — `1694-quaker-burial-agnes-brathwaite-swarthmoor`
 - [1720-marriage-register-chenevard-nerfin-celigny](corpus/1720-marriage-register-chenevard-nerfin-celigny/) — `1720-marriage-register-chenevard-nerfin-celigny`
+- [Aubonne marriage of Montagnon and Elisabet Cusin, 22 June 1724](corpus/1724-marriage-montagnon-cusin-aubonne/) — `1724-marriage-montagnon-cusin-aubonne`
 - [Grancy baptism register: Anne Marie Charlotte Dumont, 7 April 1726](corpus/1726-baptism-charlotte-dumont-grancy/) — `1726-baptism-charlotte-dumont-grancy`
+- [Aubonne baptism of Jeanne Louise Montagnon, 16 December 1729](corpus/1729-baptism-jeanne-louise-montagnon-aubonne/) — `1729-baptism-jeanne-louise-montagnon-aubonne`
 - [1732-baptism-jaqueline-suzanne-chenevard-celigny](corpus/1732-baptism-jaqueline-suzanne-chenevard-celigny/) — `1732-baptism-jaqueline-suzanne-chenevard-celigny`
 - [Aubonne burial register: Jean François Montagnon, 15 September 1732](corpus/1732-burial-jean-francois-montagnon-aubonne/) — `1732-burial-jean-francois-montagnon-aubonne`
 - [Burial — Antoine Chenevard, 24 July 1733, Céligny](corpus/1733-burial-antoine-chenevard-celigny/) — `1733-burial-antoine-chenevard-celigny`
@@ -515,6 +519,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1871 Census — George G Coolbear, lodger, Wantz Road, St Peter, Maldon](corpus/1871-census-coolbear-maldon/) — `1871-census-coolbear-maldon`
 - [1871 Census of England & Wales — Clive Street, Aberdare (Thomas Griffiths household, schedule 76)](corpus/1871-census-griffiths-household-aberdare/) — `1871-census-griffiths-household-aberdare`
 - [1871 Census — Keziah Morgan household, Dowlais Ward, Merthyr Tydfil](corpus/1871-census-keziah-morgan-household-dowlais/) — `1871-census-keziah-morgan-household-dowlais`
+- [1871 Census — Knecht household, 50 Upper Pembroke Street, Islington](corpus/1871-census-knecht-household-islington/) — `1871-census-knecht-household-islington`
 - [1871 Census — Martin household, Frog Lane, Orpington, Kent](corpus/1871-census-martin-orpington/) — `1871-census-martin-orpington`
 - [1871 Census — Alma Newcomb, servant at Park Farm, Tolleshunt Knights, Essex](corpus/1871-census-newcomb-tolleshunt-knights/) — `1871-census-newcomb-tolleshunt-knights`
 - [1871 Census — Pat Cushion, boarder in Pat Welsh household, Dowlais](corpus/1871-census-pat-cushion-boarder-dowlais/) — `1871-census-pat-cushion-boarder-dowlais`
@@ -550,6 +555,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1891 Census — David Cushen household, Dowlais, Merthyr Tydfil](corpus/1891-census-david-cushen-household-dowlais/) — `1891-census-david-cushen-household-dowlais`
 - [1891 Census — Evans household, Clerkenwell](corpus/1891-census-evans-clerkenwell/) — `1891-census-evans-clerkenwell`
 - [1891 Census — Fensom household, 11 Eden Grove, Islington](corpus/1891-census-fensom-eden-grove/) — `1891-census-fensom-eden-grove`
+- [1891 Census — George and Eliza Knecht, 19 Chichester Road, Paddington](corpus/1891-census-knecht-household-paddington/) — `1891-census-knecht-household-paddington`
 - [1891 Census — Martin household, Orpington, Kent](corpus/1891-census-martin-orpington/) — `1891-census-martin-orpington`
 - [Maldon County Court — Coolbear greens dispute](corpus/1891-chelmsford-chronicle-coolbear-maldon-county-court/) — `1891-chelmsford-chronicle-coolbear-maldon-county-court`
 - [Death registration index: Norah Shea, Macroom, July to September 1893](corpus/1893-death-registration-norah-shea-macroom/) — `1893-death-registration-norah-shea-macroom`
@@ -560,8 +566,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1900-death-cerpa-villegas-chanco](corpus/1900-death-cerpa-villegas-chanco/) — `1900-death-cerpa-villegas-chanco`
 - [1901 Census of England & Wales — Glen Road, Aberdare (David John Lewis household, schedule 242)](corpus/1901-census-aberdare-david-john-lewis/) — `1901-census-aberdare-david-john-lewis`
 - [1901 Census — David Cushion [Cushen] household, 15 Pond Street, Dowlais](corpus/1901-census-david-cushion-household-pond-street-dowlais/) — `1901-census-david-cushion-household-pond-street-dowlais`
+- [1901 Census — Evans household, 77 Pembroke Street, Islington](corpus/1901-census-evans-household-islington/) — `1901-census-evans-household-islington`
+- [1901 Census — David and Georgina Fensom, 13 Eden Grove, Islington](corpus/1901-census-fensom-david-household-islington/) — `1901-census-fensom-david-household-islington`
 - [1901 Census — Fensom household, 65 Georges Road, Islington](corpus/1901-census-fensom-georges-road/) — `1901-census-fensom-georges-road`
 - [1901 Census — Georgina Fensom, institution, Islington](corpus/1901-census-georgina-fensom-islington/) — `1901-census-georgina-fensom-islington`
+- [1901 Census — Eliza Knecht, 14 Freeling Street, Islington](corpus/1901-census-knecht-eliza-islington/) — `1901-census-knecht-eliza-islington`
 - [1901 Census — South/Coolbear household, Little Totham, Essex](corpus/1901-census-south-coolbear-little-totham/) — `1901-census-south-coolbear-little-totham`
 - [1902-birth-maria-zulema-cerpa-palma-chanco](corpus/1902-birth-maria-zulema-cerpa-palma-chanco/) — `1902-birth-maria-zulema-cerpa-palma-chanco`
 - [A Builder's Claim — Paddington Times, 15 May 1903](corpus/1903-paddington-times-knecht-builders-claim/) — `1903-paddington-times-knecht-builders-claim`
@@ -570,6 +579,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Journal d'Yverdon, 9 April 1908 — deaths registered in April](corpus/1908-journal-yverdon-deces-april/) — `1908-journal-yverdon-deces-april`
 - [Paddington Times / Kilburn Times / Daily Telegraph, November 1908 — Inquest on Eliza Knecht, gas suffocation at 19 Chichester Road](corpus/1908-paddington-times-eliza-knecht-gas-suffocation/) — `1908-paddington-times-eliza-knecht-gas-suffocation`
 - [1911 Census — Annie Fensom, boarder at 17 North Road, Holloway](corpus/1911-census-annie-fensom-holloway/) — `1911-census-annie-fensom-holloway`
+- [1911 Census — Evans household, 124 Barnsbury Road, Islington](corpus/1911-census-evans-household-islington/) — `1911-census-evans-household-islington`
 - [1911 Census — Fensom household, 9 Hope Street, Lower Holloway](corpus/1911-census-fensom-hope-street/) — `1911-census-fensom-hope-street`
 - [1911 Census — Mary Cushen (widow), 25 Pond Street, Dowlais](corpus/1911-census-mary-cushen-widow-pond-street-dowlais/) — `1911-census-mary-cushen-widow-pond-street-dowlais`
 - [Chelmsford Chronicle, 10 May 1912 — Archibald Percy Coolbear, chimney sweep, charged at Southend](corpus/1912-chelmsford-chronicle-coolbear-sweep-at-meters/) — `1912-chelmsford-chronicle-coolbear-sweep-at-meters`
@@ -580,8 +590,13 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1921 Census of England & Wales — 41 Glan Road, Aberdare (David John Lewis household, schedule 43)](corpus/1921-census-aberdare-david-john-lewis/) — `1921-census-aberdare-david-john-lewis`
 - [1921 Census — Coolbear household, Southend-on-Sea, Essex](corpus/1921-census-coolbear-southend/) — `1921-census-coolbear-southend`
 - [1921 Census of England & Wales — Evans household, 4 Bratton Street, Islington (schedule 243)](corpus/1921-census-evans-islington/) — `1921-census-evans-islington`
+- [1921 Census — William Evans household, 6 Gibson Square, Islington](corpus/1921-census-evans-william-household-islington/) — `1921-census-evans-william-household-islington`
+- [1921 Census — Dorothea Moffat household, 6 Gibson Square, Islington](corpus/1921-census-moffat-household-islington/) — `1921-census-moffat-household-islington`
 - [Holloway Press, 18 September 1926 — Archibald Percy Coolbear, Queensland Road, Holloway, stolen railings](corpus/1926-holloway-press-coolbear-stolen-railings/) — `1926-holloway-press-coolbear-stolen-railings`
 - [Death register: Cornelius O'Shea, Cork, 12 June 1929](corpus/1929-death-cornelius-oshea-cork/) — `1929-death-cornelius-oshea-cork`
+- [1939 Register — Coolbear household, 28 Crown Mansions, Holloway](corpus/1939-register-coolbear-household-islington/) — `1939-register-coolbear-household-islington`
+- [1939 Register — Alfred and Annie Evans, 37 Oldershaw Road, Holloway](corpus/1939-register-evans-alfred-islington/) — `1939-register-evans-alfred-islington`
+- [1939 Register — Dorothea Evans, 61 Theberton Street, Islington](corpus/1939-register-evans-dorothea-islington/) — `1939-register-evans-dorothea-islington`
 - [Carmel (C.M.) — Mr. Samuel Lewis resigns financial secretary](corpus/1940-aberdare-leader-carmel-samuel-lewis-resigns/) — `1940-aberdare-leader-carmel-samuel-lewis-resigns`
 - [Caedraw School's New Head / Other Posts — Merthyr Express, 21 February 1948](corpus/1948-merthyr-express-david-lewis-quakers-yard/) — `1948-merthyr-express-david-lewis-quakers-yard`
 - [Y.P. Societies Open New Session — Carmel (Trecynon) tea](corpus/1949-aberdare-leader-carmel-trecynon-yps-tea/) — `1949-aberdare-leader-carmel-trecynon-yps-tea`

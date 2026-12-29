@@ -1,0 +1,13 @@
+{
+  "address": "3 Swinton Street",
+  "area": "St Pancras",
+  "lat": 51.5289,
+  "lng": -0.1184,
+  "family": "evans-william",
+  "year": 1881,
+  "source": "Census (RG11/194)",
+  "links": {
+    "W. Evans, Head": "william-evans-i289",
+    "D. Evans, Wife": "dorothea-knecht"
+  }
+}

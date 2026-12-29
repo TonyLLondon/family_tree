@@ -1,0 +1,13 @@
+{
+  "address": "6 Paradise Place",
+  "area": "Islington",
+  "lat": 51.536,
+  "lng": -0.11,
+  "family": "evans-parents",
+  "year": 1881,
+  "source": "Census (RG11/265)",
+  "links": {
+    "Alfred Evans, Head": "alfred-evans-i434",
+    "Catherine Evans, Wife": "catherine-burton-evans-i608"
+  }
+}

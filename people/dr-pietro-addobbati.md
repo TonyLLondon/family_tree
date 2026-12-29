@@ -9,6 +9,7 @@ father: luigi-anzolo-alloisio-addobbati
 mother: maddelena-plarino
 also_known_as:
   - Dr. Petar Addobbati
+portrait: "media/images/portraits/pietro-addobbati-golden-spur-1769.jpg"
 ---
 
 # Dr. Pietro Addobbati

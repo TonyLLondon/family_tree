@@ -159,6 +159,7 @@ def main() -> int:
         "era",
         "personPage",
         "birthLinkStatus",
+        "residences",
     })
     for pid, rec in people.items():
         if rec.get("id") != pid:
@@ -185,6 +186,13 @@ def main() -> int:
                 if v is not None and not isinstance(v, str):
                     print(f"people[{pid}] {sk} must be string or null", file=sys.stderr)
                     errs += 1
+            res = rec.get("residences")
+            if res is not None and not (
+                isinstance(res, list)
+                and all(isinstance(r, dict) and isinstance(r.get("place"), str) for r in res)
+            ):
+                print(f"people[{pid}] residences must be a list of {{place, period}}", file=sys.stderr)
+                errs += 1
             bls = rec.get("birthLinkStatus")
             if bls is not None and bls != "unconfirmed":
                 print(

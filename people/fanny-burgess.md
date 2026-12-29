@@ -21,6 +21,7 @@ children:
   - rene-bottin
   - george-bottin
 generation: 3
+portrait: "media/images/portraits/anna-saginian-fanny-burgess.jpg"
 ---
 
 # Fanny Burgess

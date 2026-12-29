@@ -1,5 +1,5 @@
 import fs from "fs";
-import { PHOTO_MAP_PATH, loadRawPhotoMap, type RawPhotoMap } from "@/lib/photos";
+import { PHOTO_MAP_PATH, clearPhotoMapCache, loadPhotoCrops, type PhotoCrops } from "@/lib/photos";
 
 /**
  * Dev-only editor backend for chart face framing (`photo-map.json`).
@@ -19,22 +19,19 @@ function clamp01(n: number): number {
 
 type SaveBody = {
   id?: string;
-  src?: string;
   focal?: [number, number];
   zoom?: number;
 };
 
-function formatEntry(v: RawPhotoMap[string]): string {
-  if (v == null) return "null";
-  if (typeof v === "string") return JSON.stringify(v);
-  const parts = [`"src": ${JSON.stringify(v.src)}`];
+function formatEntry(v: PhotoCrops[string]): string {
+  const parts: string[] = [];
   if (v.focal) parts.push(`"focal": [${v.focal[0]}, ${v.focal[1]}]`);
   if (v.zoom != null && v.zoom !== 1) parts.push(`"zoom": ${v.zoom}`);
   return `{ ${parts.join(", ")} }`;
 }
 
 /** Keep the compact, one-line-per-entry aligned style of photo-map.json so saves produce minimal diffs. */
-function serializePhotoMap(map: RawPhotoMap): string {
+function serializePhotoMap(map: PhotoCrops): string {
   const keys = Object.keys(map);
   const tokens = keys.map((k) => `${JSON.stringify(k)}:`);
   const col = Math.max(...tokens.map((t) => t.length)) + 2;
@@ -56,9 +53,9 @@ export async function POST(req: Request) {
     return Response.json({ ok: false, error: "Invalid JSON body" }, { status: 400 });
   }
 
-  const { id, src } = body;
-  if (!id || !src) {
-    return Response.json({ ok: false, error: "id and src are required" }, { status: 400 });
+  const { id } = body;
+  if (!id) {
+    return Response.json({ ok: false, error: "id is required" }, { status: 400 });
   }
 
   const fx = clamp01(Number(body.focal?.[0]));
@@ -67,13 +64,14 @@ export async function POST(req: Request) {
   const zoom = Number.isFinite(zoomRaw) ? Math.min(8, Math.max(1, zoomRaw)) : 1;
 
   const focal: [number, number] = [Number(fx.toFixed(2)), Number(fy.toFixed(2))];
-  const entry: { src: string; focal: [number, number]; zoom?: number } = { src, focal };
+  const entry: PhotoCrops[string] = { focal };
   if (zoom !== 1) entry.zoom = Number(zoom.toFixed(2));
 
-  const map: RawPhotoMap = loadRawPhotoMap();
+  const map = loadPhotoCrops();
   map[id] = entry;
 
   fs.writeFileSync(PHOTO_MAP_PATH, serializePhotoMap(map), "utf8");
+  clearPhotoMapCache();
 
   return Response.json({ ok: true, id, entry });
 }

@@ -10,6 +10,7 @@ father: simeone-vincenzo-boara
 mother: vittoria-elisa-carobbi
 spouses:
   - pietro-pio-addobbati
+portrait: "media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-and-liana.jpg"
 ---
 
 # Ottilia Anna Vincenza Boara

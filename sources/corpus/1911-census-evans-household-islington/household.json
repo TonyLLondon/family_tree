@@ -1,0 +1,14 @@
+{
+  "address": "124 Barnsbury Road",
+  "area": "Islington",
+  "lat": 51.544,
+  "lng": -0.109,
+  "family": "evans-william",
+  "year": 1911,
+  "source": "Census (RG14/878)",
+  "links": {
+    "William Evans, Head": "william-evans-i289",
+    "Dorothea Evans, Wife": "dorothea-knecht",
+    "Alfred Evans, Son": "alfred-evans-i101"
+  }
+}

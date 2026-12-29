@@ -24,6 +24,7 @@ generation: 1
 children:
   - anna-saginian
   - tamar-saginian
+portrait: "media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg"
 ---
 
 # Daoud Khan Saginian ("Mayor Khan")

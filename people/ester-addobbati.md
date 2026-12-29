@@ -13,6 +13,7 @@ spouses:
   - antonio-zerauschek
 children:
   - fulvia-ottilia-antonia-zerauschek
+portrait: "media/images/portraits/ester-addobbati-passport-1964.jpg"
 ---
 
 # Ester Addobbati

@@ -2,6 +2,42 @@ version: 1
 # Outstanding acquisition targets only (open · partial · blocked).
 # Rows removed once ingested or deliberately dropped; inventory: sources/corpus/ + sources/master-source-list.md.
 items:
+  # —— London household scans (filed from index transcripts) ——
+  - id: 1901-census-fensom-david-household-islington-image
+    title: "1901 census image: 13 Eden Grove (RG 13/173, folio 58)"
+    status: partial
+    priority: P3
+    corpus_slug: 1901-census-fensom-david-household-islington
+    notes: "Household filed from the index transcript; scan not held."
+
+  - id: 1901-census-knecht-eliza-islington-image
+    title: "1901 census image: 14 Freeling Street (RG 13/182, schedule 100)"
+    status: partial
+    priority: P3
+    corpus_slug: 1901-census-knecht-eliza-islington
+    notes: "Household filed from the index transcript; scan not held."
+
+  - id: 1921-census-moffat-household-islington-image
+    title: "1921 census image: 6 Gibson Square (RG 15/998, schedule 133)"
+    status: partial
+    priority: P3
+    corpus_slug: 1921-census-moffat-household-islington
+    notes: "Household filed from the index transcript; scan not held."
+
+  - id: 1939-register-evans-alfred-islington-image
+    title: "1939 Register image: 37 Oldershaw Road (RG 101/0291F/005, schedule 61)"
+    status: partial
+    priority: P3
+    corpus_slug: 1939-register-evans-alfred-islington
+    notes: "Household filed from the index transcript; scan not held."
+
+  - id: 1939-register-coolbear-household-islington-image
+    title: "1939 Register image: 28 Crown Mansions (RG 101/0291J/007, schedule 82)"
+    status: partial
+    priority: P3
+    corpus_slug: 1939-register-coolbear-household-islington
+    notes: "Household filed from the index transcript; scan not held."
+
   # —— Saginian / Persia ——
   - id: tna-fo-749-34-cormick-tamar-marriage-1850
     title: TNA FO 749/34 — Tabriz marriage register f.1 (Cormick × Tamar, 1850)
@@ -1143,6 +1179,17 @@ items:
     priority: P3
     legacy_ref: sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md
     notes: "Names Valentín Pérez and Rosario González; may give ages or home parish. Image ARK 3:1:3Q9M-CS79-292H-8."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: vaud-cuzin-meytraux-marriage-1685-image
+    title: "Vaud register — marriage of Barthélemi Cuzin and Pernette Meytraux, 23 January 1685"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/1685-marriage-barthelemi-cuzin-pernette-meytraux/reference.md
+    notes: "Should give the parish and may name both fathers. Image ARK 3:1:3Q9M-CSV7-5LSQ."
     access:
       repository: familysearch-center
       site: any FamilySearch Center or affiliate library

@@ -1,0 +1,14 @@
+{
+  "address": "77 Pembroke Street",
+  "area": "Islington",
+  "lat": 51.5401,
+  "lng": -0.1201,
+  "family": "evans-william",
+  "year": 1901,
+  "source": "Census (RG13/182)",
+  "links": {
+    "William Evans, Head": "william-evans-i289",
+    "Dorothea Evans, Wife": "dorothea-knecht",
+    "Alfred Evans, Son": "alfred-evans-i101"
+  }
+}

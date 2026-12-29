@@ -612,8 +612,8 @@
     "lng": -1.25
   },
   "Pago, Zara, Dalmatia, Austria": {
-    "lat": 44.44,
-    "lng": 15.05
+    "lat": 44.4439,
+    "lng": 15.0561
   },
   "Palermo, Palermo, Sicily, Italy": {
     "lat": 38.1112268,
@@ -959,8 +959,312 @@
     "lat": 44.4439,
     "lng": 15.0561
   },
-  "Pago, Zara, Dalmatia, Austria": {
-    "lat": 44.4439,
-    "lng": 15.0561
+  "Aberavon, Glamorganshire, Wales": {
+    "lat": 51.60014,
+    "lng": -3.7954912
+  },
+  "Aberdare, Glamorganshire, Wales": {
+    "lat": 51.713353,
+    "lng": -3.445555
+  },
+  "Aberystruth, Monmouthshire, Wales": {
+    "lat": 51.7766474,
+    "lng": -3.1524093
+  },
+  "Aubonne, Vaud, Switzerland": {
+    "lat": 46.4952916,
+    "lng": 6.3915748
+  },
+  "Bethnal Green, London, England": {
+    "lat": 51.5303456,
+    "lng": -0.0561633
+  },
+  "Bexley, Kent, England": {
+    "lat": 51.4416793,
+    "lng": 0.150488
+  },
+  "Bishop's Stortford, Hertfordshire, England": {
+    "lat": 51.8676279,
+    "lng": 0.1631961
+  },
+  "Bolsena, Italy": {
+    "lat": 42.6441069,
+    "lng": 11.9849554
+  },
+  "Briton Ferry, Glamorganshire, Wales": {
+    "lat": 51.6360419,
+    "lng": -3.8216718
+  },
+  "Carmarthenshire, Wales": {
+    "lat": 51.8937469,
+    "lng": -4.2173336
+  },
+  "Castletown-Roche, County Cork, Ireland": {
+    "lat": 51.9175359,
+    "lng": -8.5859773
+  },
+  "City of London": {
+    "lat": 51.5156177,
+    "lng": -0.0919983
+  },
+  "Clapton, Hackney, London, England": {
+    "lat": 51.558602,
+    "lng": -0.0558777
+  },
+  "Coquimbo, Chile": {
+    "lat": -29.9531851,
+    "lng": -71.3379503
+  },
+  "Cranbrook, Kent, England": {
+    "lat": 51.0965459,
+    "lng": 0.5321089
+  },
+  "Cully, Vaud, Switzerland": {
+    "lat": 46.4883249,
+    "lng": 6.7296804
+  },
+  "Céligny, Geneva, Switzerland": {
+    "lat": 46.3505844,
+    "lng": 6.1949435
+  },
+  "Dingle, Kerry, Ireland": {
+    "lat": 52.1407781,
+    "lng": -10.2687161
+  },
+  "Dowlais, Glamorgan, Wales": {
+    "lat": 51.7625134,
+    "lng": -3.3555584
+  },
+  "Dowlais, Merthyr Tydfil, Glamorganshire, Wales": {
+    "lat": 51.7625134,
+    "lng": -3.3555584
+  },
+  "Essertines-sur-Rolle, Vaud, Switzerland": {
+    "lat": 46.4924891,
+    "lng": 6.3170166
+  },
+  "Essex, England": {
+    "lat": 51.7704679,
+    "lng": 0.4646698
+  },
+  "Eynsford, Kent, England": {
+    "lat": 51.3558441,
+    "lng": 0.1996878
+  },
+  "George's Street, Limerick, Ireland": {
+    "lat": 52.661252,
+    "lng": -8.6301239
+  },
+  "Gotha, Thuringen, Germany": {
+    "lat": 50.9494849,
+    "lng": 10.7014435
+  },
+  "Grancy, Vaud, Switzerland": {
+    "lat": 46.5915221,
+    "lng": 6.4649462
+  },
+  "Grayrigg, Westmorland, England": {
+    "lat": 54.3682048,
+    "lng": -2.6498542
+  },
+  "Hinckley, Leicestershire, England": {
+    "lat": 52.5410591,
+    "lng": -1.3729379
+  },
+  "Holy Cross Church graveyard, Killeshin, County Laois, Ireland": {
+    "lat": 52.8490299,
+    "lng": -6.9938912
+  },
+  "Illapel, Coquimbo, Chile": {
+    "lat": -31.6326932,
+    "lng": -71.1683039
+  },
+  "Inchigeelagh, County Cork, Ireland": {
+    "lat": 51.8606629,
+    "lng": -9.082912
+  },
+  "Kent, England": {
+    "lat": 51.2070749,
+    "lng": 0.7210362
+  },
+  "Leicester, Leicestershire, England": {
+    "lat": 52.6362,
+    "lng": -1.1331969
+  },
+  "Limerick, Ireland": {
+    "lat": 52.661252,
+    "lng": -8.6301239
+  },
+  "Linares, Maule, Chile": {
+    "lat": -35.8452905,
+    "lng": -71.5977173
+  },
+  "Little Sisters of the Poor, Cork City, Ireland": {
+    "lat": 51.8897795,
+    "lng": -8.4653846
+  },
+  "Llanarthne, Carmarthenshire, Wales": {
+    "lat": 51.8607427,
+    "lng": -4.1284448
+  },
+  "Llandybie, Carmarthenshire, Wales": {
+    "lat": 51.8201909,
+    "lng": -4.0065715
+  },
+  "Llywel, Brecknockshire, Wales": {
+    "lat": 51.9575999,
+    "lng": -3.6464031
+  },
+  "Llywel, Breconshire, Wales": {
+    "lat": 51.9575999,
+    "lng": -3.6464031
+  },
+  "Longriggs, Lancashire, England": {
+    "lat": 53.8611712,
+    "lng": -2.5650945
+  },
+  "Luton, Bedfordshire, England": {
+    "lat": 51.8876905,
+    "lng": -0.4508907
+  },
+  "Luton, Hertfordshire, England": {
+    "lat": 51.8876905,
+    "lng": -0.4508907
+  },
+  "Marylebone, London, England": {
+    "lat": 51.5196374,
+    "lng": -0.1519627
+  },
+  "Moyvanine and Clounties, County Limerick, Ireland": {
+    "lat": 52.5188316,
+    "lng": -8.7958347
+  },
+  "Nantyglo, Aberystruth, Monmouthshire, Wales": {
+    "lat": 51.7894523,
+    "lng": -3.172733
+  },
+  "Nice, Saint-Barthélemy, France": {
+    "lat": 43.7009358,
+    "lng": 7.2683912
+  },
+  "Orpington, Kent, England": {
+    "lat": 51.3796373,
+    "lng": 0.1053732
+  },
+  "Paddington, London, England": {
+    "lat": 51.5161629,
+    "lng": -0.1744856
+  },
+  "Pallas, County Limerick, Ireland": {
+    "lat": 52.644416,
+    "lng": -8.8602098
+  },
+  "Port Talbot, Aberavon, Glamorganshire, Wales": {
+    "lat": 51.5952353,
+    "lng": -3.7824148
+  },
+  "Quirihue, Ñuble, Chile": {
+    "lat": -36.2827085,
+    "lng": -72.5408101
+  },
+  "Riedt bei Erlen, Thurgau, Switzerland": {
+    "lat": 47.5450764,
+    "lng": 9.2142923
+  },
+  "Rinconada, Ñuble, Chile": {
+    "lat": -36.6121475,
+    "lng": -72.319656
+  },
+  "Shoreditch, London, England": {
+    "lat": 51.5266694,
+    "lng": -0.0798926
+  },
+  "St Albans, Hertfordshire, England": {
+    "lat": 51.753051,
+    "lng": -0.3379675
+  },
+  "St Paul's Cray, Kent, England": {
+    "lat": 51.4031797,
+    "lng": 0.1183273
+  },
+  "Stepney, London, England": {
+    "lat": 51.5174023,
+    "lng": -0.0462189
+  },
+  "Swansea, Glamorganshire, Wales": {
+    "lat": 51.6195955,
+    "lng": -3.9459248
+  },
+  "Swarthmoor, Lancashire, England": {
+    "lat": 54.1854403,
+    "lng": -3.1147646
+  },
+  "Tillingham, Essex, England": {
+    "lat": 51.6967602,
+    "lng": 0.8806385
+  },
+  "Tolleshunt Knights, Essex, England": {
+    "lat": 51.7940875,
+    "lng": 0.7910631
+  },
+  "Vaud, Switzerland": {
+    "lat": 46.6356963,
+    "lng": 6.5320717
+  },
+  "Wasserlos, Alzenau, Unterfranken, Bavaria, Germany": {
+    "lat": 50.0715369,
+    "lng": 9.07428
+  },
+  "Whitechapel, London, England": {
+    "lat": 51.5174861,
+    "lng": -0.0659685
+  },
+  "Witham, Essex, England": {
+    "lat": 51.8000552,
+    "lng": 0.6398
+  },
+  "Yverdon, Switzerland": {
+    "lat": 46.7785711,
+    "lng": 6.6409158
+  },
+  "Aberystruth": {
+    "lat": 51.7766474,
+    "lng": -3.1524093
+  },
+  "Leicester, Leicestershire": {
+    "lat": 52.6362,
+    "lng": -1.1331969
+  },
+  "Llywel": {
+    "lat": 51.9575999,
+    "lng": -3.6464031
+  },
+  "Nice, Saint-Barthélemy": {
+    "lat": 43.7009358,
+    "lng": 7.2683912
+  },
+  "Richmond, Surrey": {
+    "lat": 51.4613,
+    "lng": -0.3037
+  },
+  "Armenian cemetery outside the walls of Tabriz": {
+    "lat": 38.0738612,
+    "lng": 46.2978789
+  },
+  "Builth, Brecknockshire / Llanddaysaint, Carmarthenshire, Wales": {
+    "lat": 52.1493287,
+    "lng": -3.4058015
+  },
+  "Cayo": {
+    "lat": 52.0417208,
+    "lng": -3.9321304
+  },
+  "St Fagan's, Aberdare": {
+    "lat": 51.7220442,
+    "lng": -3.4575317
+  },
+  "Sindol, Carniola": {
+    "lat": 46.0500268,
+    "lng": 14.5069289
   }
 }

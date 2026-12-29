@@ -12,6 +12,7 @@ spouses:
   - gerald-sebastian-white
 children:
   - maureen-catherine-finbarr-white
+portrait: "media/docs/Mary (May) O'Shea.jpg"
 ---
 
 # Mary O'Shea

@@ -1,0 +1,13 @@
+{
+  "address": "Clerkenwell",
+  "area": "Finsbury",
+  "lat": 51.5237,
+  "lng": -0.1056,
+  "family": "evans-william",
+  "year": 1891,
+  "source": "Census (RG12/229)",
+  "links": {
+    "W. Evans, Head": "william-evans-i289",
+    "D. Evans, Wife": "dorothea-knecht"
+  }
+}

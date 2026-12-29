@@ -14,6 +14,7 @@ father: hermann-eberhard-erbe
 mother: emilie-ida-eylandt
 siblings:
   - olga-caroline-erbe
+portrait: "media/images/portraits/eugen-edmund-erbe-portrait-c1870.png"
 ---
 
 # Eugen Edmund Erbe

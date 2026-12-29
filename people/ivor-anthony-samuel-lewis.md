@@ -12,6 +12,7 @@ spouses:
   - catherine-stump
 children:
   - anthony-robert-lewis
+portrait: "media/docs/Man with glasses presenting salt-crusted whole fish restaurant.JPG"
 ---
 
 # Ivor Anthony Samuel Lewis

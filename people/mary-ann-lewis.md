@@ -9,6 +9,7 @@ birth_place: Aberdare, Merthyr Tydfil, Glamorganshire, Wales
 sex: female
 father: david-john-lewis-1857
 mother: catherine-griffiths
+portrait: "media/images/portraits/mary-ann-lewis-c1910.jpg"
 ---
 
 # Mary Lewis (b. 1886)

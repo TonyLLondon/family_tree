@@ -1,0 +1,17 @@
+id: 1689-1696-montagnon-entries-morges
+title: "Morges baptism register: François Montagnon and family, 1689–1696"
+via: "Archives cantonales vaudoises, Eb 86/3, baptisms pages 227, 251, 262 and 271 (scan pages 232, 256, 267 and 276 of 347), DAVEL"
+remote:
+  webpage_url: https://davel-vd.ch/eb-86-3
+files:
+  reference: reference.md
+  page_image_p227: images/page-p227.jpg
+  entry_image_p227: images/entry-p227.jpg
+  page_image_p251: images/page-p251.jpg
+  entry_image_p251: images/entry-p251.jpg
+  page_image_p262: images/page-p262.jpg
+  entry_image_p262: images/entry-p262.jpg
+  page_image_p271: images/page-p271.jpg
+  entry_image_p271: images/entry-p271.jpg
+  transcription: transcription.fr.md
+  translation: translation.en.md

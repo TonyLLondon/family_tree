@@ -27,6 +27,7 @@ By **1891** his son David William was living two doors down at **11 Eden Grove**
 
 ## Evidence
 
+- [1901 Census — David and Georgina Fensom, 13 Eden Grove, Islington](../sources/corpus/1901-census-fensom-david-household-islington/reference.md)
 - [Birthplace records](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md): the baptism of a William Fensom at St Albans, 1803 (parentage of David still unconfirmed).
 - **1881 Census** — 8 Milton Place, Islington (RG 11/244, folio 100, p. 57, schedule 332): David Fensom (head, 46, house decorator, born Luton, Hertfordshire) with wife Georgiana (45) and five children. David W (16) already a plumber; Annie (11) present but not in the working tree. [Source card](../sources/corpus/1881-census-fensom-milton-place/reference.md) · [transcription](../sources/corpus/1881-census-fensom-milton-place/transcription.md).
 - **1891 Census** — son David William Fensom at 11 Eden Grove, Islington (RG 12/163, folio 65, p. 5, schedule 15): head, 26, lime worker. Two doors from #13 where David Sr would be recorded in 1901. [Source card](../sources/corpus/1891-census-fensom-eden-grove/reference.md) · [transcription](../sources/corpus/1891-census-fensom-eden-grove/transcription.md).

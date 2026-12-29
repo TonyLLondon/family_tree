@@ -32,15 +32,15 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 7 | 5×great | 128 | 61 | 48% | 45 | 61 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 52 |
 | 9 | 7×great | 512 | 50 | 10% | 24 | 50 |
-| 10 | 8×great | 1024 | 32 | 3% | 20 | 32 |
-| 11 | 9×great | 2048 | 25 | 1% | 11 | 25 |
+| 10 | 8×great | 1024 | 33 | 3% | 20 | 33 |
+| 11 | 9×great | 2048 | 26 | 1% | 11 | 26 |
 | 12 | 10×great | 4096 | 16 | 0% | 8 | 16 |
 | 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
 | 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 366 ancestor slots across 17 generations.** (362 unique individuals.)
+**Total: 368 ancestor slots across 17 generations.** (364 unique individuals.)
 
 ---
 
@@ -376,7 +376,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 804 | William | **BROWN** | ?–? | ? | I227 | [page](people/william-brown-i227.md) |
 | 805 | Ann | **—** | ?–? | ? | I228 | [page](people/ann-i228.md) |
 
-### Generation 10 (32 of 1024 known)
+### Generation 10 (33 of 1024 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -392,6 +392,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1296 | Jean François 🔗⚠ | **MONTAGNON** | ~1667–1732 | Vaud, Switzerland | I646 | [page](people/jean-francois-montagnon-1666.md) |
 | 1297 | Jeane | **MARECHAL** | 1665–1742 | Aubonne, Vaud, Switzerland | I647 | [page](people/jeane-marechal.md) |
 | 1298 | Barthélemi 🔗⚠ | **CUSIN** | ~1639– | Aubonne, Vaud, Switzerland | I779 | [page](people/barthelemy-cusin.md) |
+| 1299 | Pernette | **MEYTRAUX** | ?–? | ? | I781 | [page](people/pernette-meytraux.md) |
 | 1300 | Antoine | **CHENEVARD** | 1657–1733 | Céligny, Geneva, Switzerland | I641 | [page](people/antoine-chenevard.md) |
 | 1301 | Françoise | **MESTRAL** | ?–? | ? | I643 | [page](people/francoise-mestral.md) |
 | 1302 | Humbert | **NERFIN** | ?–? | ? | I642 | [page](people/humbert-nerfin.md) |
@@ -413,7 +414,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (25 of 2048 known)
+### Generation 11 (26 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -424,6 +425,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2569 | Anna | **MARSTETTER** | ?–? | ? | I775 | [page](people/anna-marstetter.md) |
 | 2574 | Johannes | **RÜEGGER** | ?–? | ? | I778 | [page](people/johannes-ruegger.md) |
 | 2592 | Jean | **MONTAGNON** | ?–? | ? | I648 | [page](people/jean-montagnon.md) |
+| 2593 | Denise | **REGAMAY** | ?–? | ? | I782 | [page](people/denise-regamay.md) |
 | 2596 | Claude | **CUSIN** | ?–? | Aubonne, Vaud, Switzerland | I780 | [page](people/claude-cusin.md) |
 | 2600 | Bernard | **CHENEVARD** | ?–? | Céligny, Geneva, Switzerland | I644 | [page](people/bernard-chenevard.md) |
 | 2602 | Estienne | **MESTRAL** | ?–? | ? | I645 | [page](people/estienne-mestral.md) |
@@ -607,6 +609,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **MARSTETTER** | Gen 11 | 1 | 2569 |
 | **MARTIN** | Gen 6 | 3 | 54 |
 | **MESTRAL** | Gen 11 | 2 | 1301 |
+| **MEYTRAUX** | Gen 10 | 1 | 1299 |
 | **MICHOD** | Gen 10 | 1 | 1307 |
 | **MONTAGNON** | Gen 11 | 6 | 81 |
 | **MORA** | Gen 6 | 1 | 121 |
@@ -630,6 +633,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **QUAIFE** | Gen 6 | 1 | 103 |
 | **RAND** | Gen 7 | 1 | 209 |
 | **REES** | Gen 8 | 1 | 257 |
+| **REGAMAY** | Gen 11 | 1 | 2593 |
 | **RIDSDALE** | Gen 8 | 2 | 173 |
 | **ROBUSTELLA** | Gen 9 | 2 | 313 |
 | **ROCHE** | Gen 12 | 8 | 45 |

@@ -14,6 +14,7 @@ spouses:
   - simeone-vincenzo-boara
 children:
   - ottilia-anna-vincenza-boara
+portrait: "media/images/portraits/vittoria-carobbi.jpg"
 ---
 
 # Vittoria Elisa Carobbi

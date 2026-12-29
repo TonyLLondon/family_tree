@@ -16,6 +16,7 @@ spouses:
   - joseph-evans-i18
 children:
   - jacqueline-caroline-evans-i5
+portrait: "media/images/portraits/three-generations-outdoors-flowering-tree.jpg"
 ---
 
 # Helia del Carmen Cerpa Pérez

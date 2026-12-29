@@ -43,15 +43,15 @@ npm start
 
 ## Photos
 
-Edit **`photo-map.json`** in this folder:
+Name a person's chart and sidebar image in the front matter of their page, as a path from the repository root:
 
-```json
-{
-  "I1": "media/docs/Young man black shirt arms crossed purple studio portrait.jpg"
-}
+```yaml
+portrait: "media/images/portraits/name.jpg"
 ```
 
-Paths are **relative to the repository root** (parent of `web/`). Missing files are ignored.
+To change how a face is framed, run the dev server and open `/dev/focal`. It saves `focal` and `zoom` to **`photo-map.json`**, which holds only those crops.
+
+`scripts/check_vault.py` lists portraits that point at a missing file, and pages that show a portrait without naming it.
 
 ## Vercel
 

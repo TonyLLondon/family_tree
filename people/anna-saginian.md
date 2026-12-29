@@ -19,6 +19,7 @@ siblings:
 marriage_1851: edward-burgess
 generation: 2
 father: daoud-khan-saginian
+portrait: "media/images/portraits/anna-saginian-fanny-burgess.jpg"
 ---
 
 # Anna Saginian

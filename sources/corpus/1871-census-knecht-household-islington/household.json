@@ -1,0 +1,14 @@
+{
+  "address": "50 Upper Pembroke Street",
+  "area": "Islington",
+  "lat": 51.54,
+  "lng": -0.12,
+  "family": "knecht",
+  "year": 1871,
+  "source": "Census (RG10/263)",
+  "links": {
+    "George Knecht, Head": "george-knecht",
+    "Eliza Knecht, Wife": "eliza-knecht",
+    "Dorothea Knecht, Daughter": "dorothea-knecht"
+  }
+}

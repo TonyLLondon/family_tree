@@ -11,6 +11,7 @@ spouses:
   - cornelius-oshea
 children:
   - mary-oshea
+portrait: "media/images/portraits/catherine-enright-oshea.jpg"
 ---
 
 # Catherine Enright

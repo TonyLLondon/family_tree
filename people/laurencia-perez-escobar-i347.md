@@ -19,6 +19,7 @@ children:
   - miguel-cerpa-perez-i352
 siblings:
   - maria-perez-escobar-i382
+portrait: "media/images/portraits/laurencia-perez-escobar.png"
 ---
 
 # Laurencia del Carmen Pérez Escobar

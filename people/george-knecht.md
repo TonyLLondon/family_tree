@@ -35,6 +35,8 @@ His wife was [Eliza Sarah Glasscock](eliza-knecht.md) (born about 1828, Bethnal 
 
 ## Evidence
 
+- [1891 Census — George and Eliza Knecht, 19 Chichester Road, Paddington](../sources/corpus/1891-census-knecht-household-paddington/reference.md)
+- [1871 Census — Knecht household, 50 Upper Pembroke Street, Islington](../sources/corpus/1871-census-knecht-household-islington/reference.md)
 - [Naturalisation bundle, 1864](../sources/knecht-george-naturalisation-1864.md) — [PDF (6 pages)](../media/docs/knecht-george-naturalisation-1864-ho-1-117-4524.pdf) · [transcription](../sources/corpus/knecht-george-naturalisation-1864/reference.md). Memorial: "a subject of Wasserlos in Bavaria", age 49 (born c. 1815), UK 12 years (arrived c. 1852), coach builder with Great Western Railway Company, No. 1 Canonbury Terrace, Islington. Certificate 7799, October 1864. [Memorial page image](../sources/corpus/knecht-george-naturalisation-1864/images/page-3.png).
 - GRO Marriage Index: George Knecht and Eliza Sarah Glasscock, third quarter 1856, Islington, Vol 1B, p. 267.
 - [1871 Census — Knecht household, Pembroke Street, Islington](../media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg): RG10/263, folio 36, p. 67, schedule 316.

@@ -15,6 +15,7 @@ spouses:
   - mary-oshea
 children:
   - maureen-catherine-finbarr-white
+portrait: "media/docs/White and Stump families Geneva c1953.jpg"
 ---
 
 # Gerald Sebastian White

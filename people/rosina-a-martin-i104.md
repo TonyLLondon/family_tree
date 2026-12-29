@@ -37,6 +37,7 @@ Archibald died in 1928, and Rosina remarried. By the 1939 Register all four of h
 
 ## Evidence
 
+- [1939 Register — Coolbear household, 28 Crown Mansions, Holloway](../sources/corpus/1939-register-coolbear-household-islington/reference.md)
 - [1891 census, Orpington](../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md): 1 Alfrons Cottages, Orpington (RG 12/634, p. 61, schedule 171). Rosina Martin, daughter, infant, born Orpington. Father Peter Martin (48, chimney sweep), mother Clara Martin (40).
 - [1881 census, Orpington](../sources/corpus/1881-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1881-census-martin-orpington/transcription.md): Alpine Cottage, Frog Lane, Orpington (RG 11/859, p. 36, schedule 161). This is the household before Rosina's birth. Peter Martin (41, master chimney sweep, born Sevenoaks) and Clara Webb (27, unmarried, housekeeper, born Chelsfield). Four Martin children from Peter's first wife, and three Webb children (Arthur, William, Albert) from Clara.
 - 1901 census: not found. The Martin family is missing from all 1901 results for Rosina Martin born about 1891 in Kent.

@@ -11,6 +11,7 @@ spouses:
   - helia-cerpa-perez
 children:
   - jacqueline-caroline-evans-i5
+portrait: "media/docs/Outdoor wedding guests man boutonniere sunglasses woman laughing.jpg"
 ---
 
 # Joseph Evans (1940)

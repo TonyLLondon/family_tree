@@ -21,6 +21,7 @@ spouses:
   - william-cormick
 generation: 2
 father: daoud-khan-saginian
+portrait: "media/docs/cormick-saginian/tamar-saginian-portrait-colourised-cdv-h-dixon.jpg"
 ---
 
 # Tamar Saginian

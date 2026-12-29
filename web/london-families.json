@@ -1,0 +1,32 @@
+[
+  {
+    "id": "evans-parents",
+    "label": "Alfred & Catherine Evans",
+    "color": "#2563eb"
+  },
+  {
+    "id": "evans-william",
+    "label": "William & Dorothea Evans",
+    "color": "#dc2626"
+  },
+  {
+    "id": "evans-son",
+    "label": "Alfred Jr & Annie Evans",
+    "color": "#ea580c"
+  },
+  {
+    "id": "knecht",
+    "label": "Knecht family",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "fensom",
+    "label": "Fensom family",
+    "color": "#059669"
+  },
+  {
+    "id": "coolbear",
+    "label": "Coolbear family",
+    "color": "#d97706"
+  }
+]

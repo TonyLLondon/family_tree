@@ -1,0 +1,16 @@
+{
+  "address": "20 Queensland Road",
+  "area": "Holloway",
+  "lat": 51.5533,
+  "lng": -0.1081,
+  "family": "coolbear",
+  "year": 1926,
+  "source": "Holloway Press report",
+  "note": "Address from 1926 newspaper report; Rosina also on pension card at 10 Queensland Road",
+  "people": [
+    {
+      "name": "Archibald Percy Coolbear",
+      "detail": "34, named as living at this address"
+    }
+  ]
+}

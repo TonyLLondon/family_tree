@@ -7,7 +7,7 @@
 | `family-tree.json` | **Single source of truth** for structured tree (web app). **Schema 2:** topology + rich optional fields (vitals, `alsoKnownAs`, `personPage`, `birthLinkStatus`, etc.). **Master workflow:** edit JSON for topology and published vitals; `people/*.md` (`treeId`) may fill empty JSON fields via `scripts/sync_family_tree_json.py`. Sync does not overwrite a JSON vital that is already set, and does not move parents. Validate: `scripts/validate_family_tree_json.py` and `scripts/validate_vault_identity.py`. |
 | `people/*.md` | One file per person; YAML frontmatter + prose + links. Planning: `ancestor-coverage-list.md`, `person-pages-extension-plan.md`. |
 | `ancestor-tracker.md` | **Ahnentafel ancestor chart** rooted at Archer/Sloan Lewis. Tracks every known direct-ancestor slot using standard genealogical numbering (father = 2n, mother = 2n+1). Generated from the JSON ancestor walk by `scripts/generate_ancestor_tracker.py`. Dead-end commentary and research notes stay hand-kept. Unconfirmed parent links are marked 🔗⚠. See **Research approach** below. |
-| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). **`web/photo-map.json`** maps tree id → repo-relative image path (e.g. `media/images/portraits/…`) for chart + person sidebar. Dev: `scripts/web_dev.sh start` ([local-dev-server](policies/local-dev-server.md)). **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
+| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). A person page's **`portrait:`** front matter names their chart + sidebar image (repo-relative); **`web/photo-map.json`** holds only the hand-chosen crop (`focal`, `zoom`) per tree id. Residences go in `family-tree.json` as `residences: [{place, period}]`. Dev: `scripts/web_dev.sh start` ([local-dev-server](policies/local-dev-server.md)). **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
 | `projects/` | **Per-project operational folders.** Each is a self-contained workflow with its own `AGENTS.md` (playbook), `state.md` (live dashboard), `inbox/` (gitignored raw drops), `runner/` (scripts), `history/logs.md` (project changelog). Outputs land in canonical repo paths (`sources/corpus/`, `media/`, …). [`projects/ingest_source/`](projects/ingest_source/AGENTS.md) — source intake + transcription pipeline. [`projects/platform_sessions/`](projects/platform_sessions/AGENTS.md) — FamilySearch / BL (and future FMP) browser-fleet session harvest; search CLIs stay in `scripts/`. [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md) — Iran Press Archive login + harvest. [`projects/scriptorium/`](projects/scriptorium/AGENTS.md) — Scriptorium Vaud press search and page stitch. |
 | `policies/` | **Approved operating policies.** One markdown file per policy: `policies/<slug>.md`. See **Policies** below. |
 
@@ -83,6 +83,7 @@ Path: `sources/corpus/<slug>/` — inventory: [sources/corpus/README.md](sources
 | `source.yaml` | `remote.primary_pdf_url`, `remote.webpage_url`, `fetches[]` (sha256, etag, last-modified). |
 | `files.media_reference` | **Canonical PDF** under repo root (e.g. `media/...`) when the scan lives in `media/` — corpus does **not** duplicate bytes. |
 | `original.pdf` | Only for **remote** ingests (`--url`); PDF stored in the bundle. Local ingests omit this. |
+| `household.json` (optional) | Puts the record on `/map/london`: address, position, family (`web/london-families.json`), year, source, and `links` keyed `"Name, Relationship"` to person slugs. Names, ages and occupations are read from the table in `transcription.md`; do not repeat them here. |
 | `extracted.pdf.md` | Machine extract (pymupdf4llm); frontmatter `source_file` points at `media/...` or `original.pdf`. |
 | `mirror.html` | Raw HTML snapshot. |
 | `extracted.web.md` | Trafilatura extract from mirror. |
@@ -106,11 +107,14 @@ Do **not** commit or edit `.venv/`, `__pycache__/`, `.mypy_cache/`.
 
 Optional tooling—not a substitute for reading corpus files and editing prose.
 
+**New sites:** when research starts using a site through the browser, write a `scripts/<site>.py` for the requests it makes (search, record, download), with the site's pacing and stop-on-refusal, and list it below.
+
 **Vault prose and markdown:** do not add unmaintained repo-wide “rewrite” scripts over `people/`, `topics/`, `stories/`, or `sources/corpus/` (regex sweeps, batch find-replace tools, etc.). Prefer deliberate, reviewable edits—e.g. focused chat sessions or small hand-edited diffs—so tone, links, and evidence stay accurate.
 
 - `validate_family_tree_json.py` — validate `family-tree.json` (schema 1 or 2).
 - `validate_vault_identity.py` — fail on slug `treeId`s, YAML/JSON parent or vital disagreement, tracker drift, or coverage-list drift.
 - `sync_family_tree_json.py` — fill empty JSON vitals from `people/*.md` (`treeId`); JSON wins when a field is already set. Does not move topology or overwrite display names. Vault-only (no GEDCOM). `merge_gedcom_vitals_into_family_tree.py` is a backward-compatible wrapper.
+- `geocode_places.py` — add OpenStreetMap coordinates to `web/place-geo.json` for direct-ancestor places the map is missing; `--check` lists them. Run after adding places. Do not type coordinates by hand when the lookup can find them.
 - `generate_ancestor_tracker.py` — rebuild ancestor slot tables in `ancestor-tracker.md` from the JSON walk; preserve dead-end commentary.
 - `ingest_source.py` — corpus PDF/web ingest + provenance (`--no-page-markers` to skip `<!-- page N -->` breaks). **Web:** optional `--public-url` when `--url` is a fetch-only endpoint (e.g. MediaWiki REST HTML); **403** from Wikimedia falls back to **curl** for the same URL.
 - `batch_pdf_extract.py` — run `ingest_source.py pdf` for each row in `sources/corpus/pdf-ingest-manifest.yaml` (use `.venv/bin/python scripts/batch_pdf_extract.py`).
@@ -123,7 +127,7 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `generate_ancestor_coverage_list.py` — rebuild `people/ancestor-coverage-list.md` from the JSON ancestor walk rooted at Archer `I7` and Sloan `I6`.
 - `bl_search.py` — British Library catalogue (Primo `primaws`); `make bl-check` or `eval "$(scripts/bl_session_env.sh)"`. Shelf/site: `search "…" --local-first --skip-delivery N` — [policies/bl-catalogue-session-harvest.md](policies/bl-catalogue-session-harvest.md).
 - `irdc_search.py` — Iran Press Archive (`archive.irdc.ir`); `make irdc-check` or `scripts/irdc_search.py login --check`. Credentials: `.env` `IRDC_USERNAME` / `IRDC_PASSWORD`. Policy: [irdc-session-harvest.md](policies/irdc-session-harvest.md). Playbook: [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md).
-- `davel.py` — Archives cantonales vaudoises (`davel-vd.ch`): Vaud parish and civil registers. `harvest` the browser-check cookie, then `get URL -o FILE`. Aubonne is `eb-8-*`. Limits: [automated-source-access.md](policies/automated-source-access.md).
+- `davel.py` — Archives cantonales vaudoises (`davel-vd.ch`): Vaud parish and civil registers. `harvest` the browser-check cookie, then `search`, `volume`, `download` (into `~/.cache/family_tree/davel/`), `pages` (thumbnail sheets or full pages, run with `.venv/bin/python`) and `get URL -o FILE`. Aubonne is `eb-8-*`. Limits: [automated-source-access.md](policies/automated-source-access.md).
 - `bmdregisters_search.py` — free name index of TNA non-parochial registers (RG 4–8, including Quakers) at bmdregisters.co.uk; no login; one page per run, 10 s apart. Never requests paid details or images. Searching a parent's name lists children as `[Father: …]`.
 - `scriptorium_search.py` — BCU Lausanne Scriptorium (`scriptorium.ch`) full-text search, highlight crops, and page stitch. No login. Playbook: [`projects/scriptorium/`](projects/scriptorium/AGENTS.md).
 
@@ -185,7 +189,7 @@ The `/files/[...path]` API route uses `fs.readFileSync` at runtime, which works 
 | `web/node_modules/`, `web/.next/` | Build artifacts |
 | `web/public/files/` | Generated at build time by the prebuild copy script |
 
-**Portrait images:** Extracted JPGs from the sun-chart PPTX live in `media/images/portraits/`. Previously in `archive/sun-charts/…` (gitignored). Referenced by `web/photo-map.json` and `stories/*.scrolly.json`.
+**Portrait images:** Extracted JPGs from the sun-chart PPTX live in `media/images/portraits/`. Previously in `archive/sun-charts/…` (gitignored). Referenced by `portrait:` on person pages and by `stories/*.scrolly.json`.
 
 ## Building a story
 

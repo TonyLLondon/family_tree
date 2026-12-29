@@ -30,6 +30,7 @@ children:
 migration_to_persia: c. 1904 (Beytoote/Najm-Abadi); in Tehran by Mehr 1297 (cabinet minute); Baum 1931 says almost thirty years; Iranica ~1921 — see open questions
 burial: Tehran Protestant Cemetery
 generation: 4
+portrait: "media/albums/henderson/Etienne - Chicago 1902 (1).jpg"
 ---
 
 # Étienne Stump

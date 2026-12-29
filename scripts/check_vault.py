@@ -18,6 +18,9 @@ from urllib.parse import unquote
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).parent))
+from geocode_places import NON_PLACE, is_mapped  # noqa: E402
+
 ROOTS = ("I7", "I6")
 LINK = re.compile(r"\]\(<?((?:[^()\s>]|\([^()\s]*\))+)>?(?:\s+\"[^\"]*\")?\)")
 
@@ -29,6 +32,10 @@ CHECKS = {
     "page-missing": ("gap", "Direct ancestor with no person page"),
     "birthplace-missing": ("gap", "Direct ancestor with no birthplace in the tree"),
     "birthplace-unmapped": ("gap", "Birthplace the fan chart cannot colour"),
+    "portrait-file": ("error", "Page names a portrait file that does not exist"),
+    "portrait-unset": ("gap", "Page shows a portrait image but has no `portrait:` field"),
+    "london-link": ("error", "London map link to a missing person page or table row"),
+    "place-unmapped": ("gap", "Direct-ancestor place left off the map (run scripts/geocode_places.py)"),
     "tree-island": ("gap", "Group of people with no family link to the direct line"),
     "page-header": ("error", "Person page: header missing, unreadable or unknown tree ID"),
     "page-unsourced": ("gap", "Direct ancestor page with no corpus, source or media link"),
@@ -106,6 +113,8 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
     direct = direct_line(people, unions)
     direct_pages = {people[i]["personPage"] for i in direct if people[i].get("personPage")}
     patterns = chart_patterns(root)
+    geo_file = root / "web" / "place-geo.json"
+    geo = json.loads(geo_file.read_text()) if geo_file.is_file() else None
 
     # Living people need no record: born 1930 or later with no death date.
     living = {p.get("personPage") for p in people.values()
@@ -164,6 +173,31 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
             add("birthplace-missing", subject, name)
         elif pid in direct and patterns and not any(r.search(place.lower()) for r in patterns):
             add("birthplace-unmapped", subject, f"{name}: {place}")
+        if pid in direct and geo is not None:
+            for key in ("birthPlace", "deathPlace", "burialPlace"):
+                value = (person.get(key) or "").strip()
+                if value and not NON_PLACE.match(value) and not is_mapped(value, geo):
+                    add("place-unmapped", subject, f"{name}: {value}")
+            for residence in person.get("residences", []):
+                if not is_mapped(residence["place"], geo):
+                    add("place-unmapped", subject, f"{name}: {residence['place']}")
+
+    for page in sorted((root / "people").glob("*.md")):
+        text = page.read_text(errors="replace")
+        field = re.search(r'^portrait:\s*"?(.*?)"?\s*$', text.split("\n---", 1)[0], re.M)
+        if field and not (root / field[1]).is_file():
+            add("portrait-file", rel(page), field[1])
+        elif not field and re.search(r"!\[[^\]]*\]\([^)]*portrait", text, re.I):
+            add("portrait-unset", rel(page))
+
+    for file in sorted((root / "sources" / "corpus").glob("*/household.json")):
+        household, bundle = json.loads(file.read_text()), file.parent
+        text = (bundle / "transcription.md").read_text() if (bundle / "transcription.md").is_file() else ""
+        for key, slug in household.get("links", {}).items():
+            if not (root / "people" / f"{slug}.md").is_file():
+                add("london-link", bundle.name, f"people/{slug}.md")
+            if f"| {key.rsplit(', ', 1)[0]} |" not in text:
+                add("london-link", bundle.name, f"'{key}' is not in the transcription")
 
     cited: dict[str, set[str]] = collections.defaultdict(set)
     for page in sorted((root / "people").glob("*.md")):
@@ -262,7 +296,7 @@ def main() -> int:
 
     issues, direct_pages = check(args.root)
     if args.direct:
-        issues = [i for i in issues if i[1] in direct_pages or i[0] in ("page-missing", "birthplace-missing", "birthplace-unmapped")]
+        issues = [i for i in issues if i[1] in direct_pages or i[0] in ("page-missing", "birthplace-missing", "birthplace-unmapped", "place-unmapped")]
     if args.list:
         for code, subject, detail in issues:
             if code == args.list:

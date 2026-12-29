@@ -15,6 +15,7 @@ spouses:
   - vittoria-elisa-carobbi
 children:
   - ottilia-anna-vincenza-boara
+portrait: "media/images/portraits/simeone-boara.jpg"
 ---
 
 # Simeone Vincenzo Boara (Šimun)

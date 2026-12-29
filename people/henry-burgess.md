@@ -15,6 +15,7 @@ spouses:
   - frances-ridsdale
 children:
   - edward-burgess
+portrait: "media/images/portraits/henry-burgess.jpg"
 ---
 
 # Henry Burgess

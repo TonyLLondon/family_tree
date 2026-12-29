@@ -24,6 +24,7 @@ Parents: David Fensom (I202) and Georgiana Talbot Grindlay (I203), married 18 Ju
 
 ## Evidence
 
+- [1901 Census — David and Georgina Fensom, 13 Eden Grove, Islington](../sources/corpus/1901-census-fensom-david-household-islington/reference.md)
 - [1901 Census — Georgina Fensom, institution, Islington](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg) — RG13/170, folio 39, p. 11: Georgina Fensom, inmate, 38, single, domestic servant, born Barnsbury. [Source card](../sources/corpus/1901-census-georgina-fensom-islington/reference.md) · [transcription](../sources/corpus/1901-census-georgina-fensom-islington/transcription.md).
 
 ## Open questions

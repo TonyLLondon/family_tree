@@ -9,6 +9,7 @@ Usage:
 """
 
 import json
+import re
 import os
 import sys
 import argparse
@@ -41,13 +42,29 @@ def draw_focal_dot(img: Image.Image, focal_x: float, focal_y: float) -> Image.Im
     return out
 
 
+def load_portraits() -> dict:
+    """`portrait:` from each person's page, with any hand-chosen crop from photo-map.json."""
+    with open(PHOTO_MAP) as f:
+        crops = json.load(f)
+    people = json.loads((REPO / "family-tree.json").read_text())["people"]
+    out = {}
+    for pid, person in people.items():
+        page = REPO / (person.get("personPage") or "")
+        if not page.is_file():
+            continue
+        head = page.read_text().split("\n---", 1)[0]
+        field = re.search(r'^portrait:\s*"?(.*?)"?\s*$', head, re.M)
+        if field:
+            out[pid] = {"src": field[1], **crops.get(pid, {})}
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     args = parser.parse_args()
 
-    with open(PHOTO_MAP) as f:
-        photo_map: dict = json.load(f)
+    photo_map = load_portraits()
 
     out_dir: Path = args.out
     out_dir.mkdir(parents=True, exist_ok=True)

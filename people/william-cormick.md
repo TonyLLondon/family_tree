@@ -15,6 +15,7 @@ era: Qajar
 spouses:
   - tamar-saginian
 generation: 2
+portrait: "media/docs/cormick-saginian/william-cormick-portrait-fez-decorations.jpg"
 ---
 
 # Dr. William Cormick

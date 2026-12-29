@@ -11,6 +11,7 @@ spouses:
   - ivor-anthony-samuel-lewis
 children:
   - anthony-robert-lewis
+portrait: "media/docs/Smiling woman white jacket gold geometric necklace outdoor bright.jpg"
 ---
 
 # Catherine Stump

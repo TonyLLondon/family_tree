@@ -20,6 +20,7 @@ spouses:
 children:
   - helia-cerpa-perez
   - miguel-cerpa-perez-i352
+portrait: "media/docs/miguel-cerpa-gonzalez.jpg"
 ---
 
 # Miguel Luis Cerpa González

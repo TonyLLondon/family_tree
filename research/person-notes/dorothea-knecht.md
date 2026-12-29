@@ -14,7 +14,7 @@ Record references, search results and to-do lines moved out of the page during t
 - 1911 census, 68 Westbury Avenue, Tottenham: RG14/7303, schedule 40. Birthplace recorded as "Swinton St King X".
 - 1881 census, 3 Swinton Street, St Pancras: RG11/194, folio 100, p. 18, schedule 366.
 - 1891 census, Clerkenwell: RG12/229, p. 15, schedule 263.
-- 1901 census, 44 Pembroke Street: RG13/182, p. 27.
+- 1901 census, 77 Pembroke Street: RG13/182, p. 27.
 - 1911 census, 124 Barnsbury Road: RG14/878, schedule 203.
 - 1921 census, 6 Gibson Square: RG15/00998, RD 10 RS 6 ED 37, schedule 134.
 - 1939 Register, 61 Theberton Street: TNA RG101/0272B/006, schedule 78.

@@ -1,0 +1,14 @@
+{
+  "address": "1 Clarks Place, Anglers Gardens",
+  "area": "Islington",
+  "lat": 51.533,
+  "lng": -0.095,
+  "family": "evans-parents",
+  "year": 1861,
+  "source": "Census (RG9/146)",
+  "links": {
+    "Alfred Evans, Head": "alfred-evans-i434",
+    "Catherine Evans, Wife": "catherine-burton-evans-i608",
+    "William Evans, Son": "william-evans-i289"
+  }
+}

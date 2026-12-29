@@ -13,6 +13,7 @@ spouses:
   - may-coolbear-i100
 children:
   - joseph-evans-i18
+portrait: "media/images/portraits/elderly-man-holding-baby-pink-fleece-armchair.jpg"
 ---
 
 # Joseph Evans (c. 1914)

@@ -12,6 +12,7 @@ father: pietro-paolo-addobbati
 mother: geralda-rovero-brizzi
 spouses:
   - ottilia-anna-vincenza-boara
+portrait: "media/images/portraits/adolobati-family-group-handwritten-names-italian-caption.jpg"
 ---
 
 # Pietro Pio Addobbati
