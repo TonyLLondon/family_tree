@@ -6646,6 +6646,7 @@
     "I90": {
       "id": "I90",
       "displayName": "Joseph GRAVE",
+      "birthPlace": "Westmorland, England",
       "birthUnionId": "F44",
       "spouseUnionIds": [
         "F43"
@@ -6658,6 +6659,7 @@
     "I91": {
       "id": "I91",
       "displayName": "Sarah BECKE",
+      "birthPlace": "Grayrigg, Westmorland, England",
       "birthUnionId": "F279",
       "spouseUnionIds": [
         "F43"
