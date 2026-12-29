@@ -17,7 +17,7 @@ children:
 
 **Norry Buckley** of **County Cork** is the working-tree mother of **[Cornelius O’Shea](cornelius-oshea.md)**.
 
-They married on **23 February 1841**.
+Norry married [Michael Shea](michael-shea-i574.md) on **23 February 1841**.
 
 ## Family
 
