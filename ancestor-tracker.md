@@ -29,7 +29,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 4 | 2×great | 16 | 16 | 100% | 15 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
-| 7 | 5×great | 128 | 59 | 46% | 44 | 55 |
+| 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
 | 9 | 7×great | 512 | 46 | 9% | 24 | 44 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 344 ancestor slots across 17 generations.** (340 unique individuals.)
+**Total: 346 ancestor slots across 17 generations.** (342 unique individuals.)
 
 ---
 
@@ -170,7 +170,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 90 | William | **ROCHE** | ~1806–1894 | Limerick, Ireland | — | I137 | [page](people/william-roche.md) |
 | 91 | Eliza | **KNIGHT** | ?–? | Brickfield, Limerick, Ireland | — | I360 | [page](people/eliza-knight.md) |
 | 92 | Michael | **SHEA** | 1811–1881 | County Cork, Ireland | — | I574 | [page](people/michael-shea-i574.md) |
-| 93 | Norry | **BUCKLEY** | 1821–1893 | County Cork, Ireland | — | I575 | [page](people/norry-buckley-i575.md) |
+| 93 | Norry 🔗⚠ | **BUCKLEY** | 1821–1893 | County Cork, Ireland | — | I575 | [page](people/norry-buckley-i575.md) |
 | 94 | ENRIGHT | **ENRIGHT** | ?–? | Ireland | — | I120 | [page](people/enright.md) |
 | 95 | Catherine | **—** | ~1832– | Ireland | — | I121 | [page](people/catherine.md) |
 | 96 | Alfred | **EVANS** | ~1821– | Shoreditch, London, England | — | I434 | [page](people/alfred-evans-i434.md) |
@@ -198,7 +198,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 
 From here only known ancestors are listed. Empty slots omitted.
 
-### Generation 7 (59 of 128 known)
+### Generation 7 (61 of 128 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -245,6 +245,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 181 | Hellen | **ANKETTLE** | ~1772–1849 | Dingle, Kerry, Ireland | I342 | [page](people/hellen-ankettle.md) |
 | 182 | Christopher | **KNIGHT** | ~1746– | Brickfield, Limerick, Ireland | I380 | [page](people/christopher-knight.md) |
 | 183 | Lacy | **—** | ~1748– | Limerick, County Limerick, Ireland | I381 | [page](people/lacy.md) |
+| 186 | James | **BUCKLEY** | ?–? | ? | I760 | [page](people/james-buckley-i760.md) |
+| 187 | Margaret | **MURPHY** | ?–? | ? | I761 | [page](people/margaret-murphy-i761.md) |
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |
 | 199 | Sarah Ann | **HOLLES** | ~1809– | Bethnal Green, London, England | I599 | [page](people/sarah-ann-holles-i599.md) |
 | 200 | William | **Fensom** | ?–? | ? | I210 | — |
@@ -506,7 +508,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **Brathwaite** | Gen 12 | 2 | 2762 |
 | **Brown** | Gen 9 | 3 | 201 |
 | **BRUESCHWILER** | Gen 10 | 1 | 1281 |
-| **BUCKLEY** | Gen 6 | 1 | 93 |
+| **BUCKLEY** | Gen 7 | 2 | 93 |
 | **BURGESS** | Gen 8 | 4 | 43 |
 | **BURKE** | Gen 11 | 1 | 2883 |
 | **Burke** | Gen 11 | 2 | 1441 |
@@ -589,6 +591,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **Mora** | Gen 6 | 1 | 121 |
 | **MORGAN** | Gen 7 | 6 | 35 |
 | **MORGANS** | Gen 8 | 2 | 268 |
+| **MURPHY** | Gen 7 | 1 | 187 |
 | **Muñoz** | Gen 5 | 1 | 63 |
 | **Nabgten** | Gen 10 | 1 | 1313 |
 | **NERFIN** | Gen 10 | 2 | 651 |

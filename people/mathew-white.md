@@ -15,11 +15,11 @@ children:
 
 # Mathew White
 
-Mathew White was the husband of [Mary Esmonde](mary-esmonde.md) and father of [Matthew Esmond White](matthew-esmond-white.md). The working tree gives only about 1755 and Ireland for his birth—pre–civil-registration territory—so the next documentary step is parish imaging for his 1772 marriage in Ireland.
+Mathew White was the husband of [Mary Esmonde](mary-esmonde.md) and father of [Matthew Esmond White](matthew-esmond-white.md). The working tree gives only about 1755 and Ireland for his birth—pre–civil-registration territory—so the next documentary step is parish imaging for his marriage, for which a licence bond survives in the indexes under 1773.
 
 ## Life
 
-- **1772** — Marriage **Ireland** to [Mary Esmonde](mary-esmonde.md).
+- **1773** — Marriage licence bond, **Ireland**, to [Mary Esmonde](mary-esmonde.md).
 - Death: not filled in the lines inspected; may be absent in the working tree.
 
 ## Family
@@ -29,6 +29,7 @@ Mathew White was the husband of [Mary Esmonde](mary-esmonde.md) and father of [M
 
 ## Evidence
 
+- [Marriage licence bond, 1773](../sources/corpus/1773-licence-bond-white-esmond/reference.md).
 - **Tree id:** **I329** — unions **F158**, **F161**.
 
 ## Open questions

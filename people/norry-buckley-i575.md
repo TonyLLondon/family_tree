@@ -9,6 +9,8 @@ death_place: County Cork, Ireland
 sex: female
 spouses:
   - michael-shea-i574
+father: james-buckley-i760
+mother: margaret-murphy-i761
 children:
   - cornelius-oshea
 ---
@@ -19,6 +21,8 @@ children:
 
 Norry married [Michael Shea](michael-shea-i574.md) on **23 February 1841**.
 
+She is held, unconfirmed, to be the Norry baptised at Iveleary on **9 April 1819**, daughter of [James Buckley](james-buckley-i760.md) and [Margaret Murphy](margaret-murphy-i761.md).
+
 ## Family
 
 - Husband: [Michael Shea](michael-shea-i574.md).
@@ -26,5 +30,6 @@ Norry married [Michael Shea](michael-shea-i574.md) on **23 February 1841**.
 
 ## Evidence
 
+- [Baptism index, Iveleary, 9 April 1819](../sources/corpus/1819-baptism-norry-buckley-iveleary/reference.md): parents of a Norry Buckly; identification unconfirmed.
 - [Marriage index, 23 February 1841](../sources/corpus/1841-marriage-shea-buckley-cork/reference.md).
 - [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.

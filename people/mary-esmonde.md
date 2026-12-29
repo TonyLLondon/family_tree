@@ -21,7 +21,7 @@ Mother of [Matthew Esmond White](matthew-esmond-white.md). **Ballynastra** as bi
 - **~1760** — Born **Ballynastra**.
 - **1824** — Died (place thin in short extract—fill from register or full tree pull).
 
-She married [Mathew White](mathew-white.md) in **1772**, producing at least **Matthew** and a second child **who appears in the working tree but does not yet have a `people/` page exists.
+She married [Mathew White](mathew-white.md) under a licence bond of **1773**, producing at least **Matthew** and a second child **who appears in the working tree but does not yet have a `people/` page exists.
 
 ## Family
 
@@ -30,6 +30,7 @@ She married [Mathew White](mathew-white.md) in **1772**, producing at least **Ma
 
 ## Evidence
 
+- [Marriage licence bond, 1773](../sources/corpus/1773-licence-bond-white-esmond/reference.md).
 - **Tree id:** **I330** — union **F158**.
 
 ## Open questions

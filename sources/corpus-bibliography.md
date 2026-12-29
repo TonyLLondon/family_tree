@@ -409,6 +409,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Gimel marriage register: Dumartheray × Borel, 4 August 1767](corpus/1767-family-register-dumartheray-borel/) — `1767-family-register-dumartheray-borel`
 - [1772-burial-jean-michel-montagnon](corpus/1772-burial-jean-michel-montagnon/) — `1772-burial-jean-michel-montagnon`
 - [Gimel death register: Jaques Dumartheray, 6 May 1773](corpus/1773-death-jaques-dumartheray/) — `1773-death-jaques-dumartheray`
+- [Marriage licence bond index: Mathew White and Mary Esmond, 1773](corpus/1773-licence-bond-white-esmond/) — `1773-licence-bond-white-esmond`
 - [Gimel baptism register: Jeanne Françoise Dumartheray, born 3 March 1775](corpus/1775-baptism-jeanne-francoise-dumartheray/) — `1775-baptism-jeanne-francoise-dumartheray`
 - [Aubonne baptism register: Louis Montagnon, born 11 April 1776](corpus/1776-baptism-louis-montagnon-aubonne/) — `1776-baptism-louis-montagnon-aubonne`
 - [Baptism — Morgan Morgans, Llywel, 27 December 1776](corpus/1776-baptism-morgan-morgans-llywel/) — `1776-baptism-morgan-morgans-llywel`
@@ -421,6 +422,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Baptism — Thomas Morgan, Llywel, 15 February 1794](corpus/1794-baptism-thomas-morgan-llywel/) — `1794-baptism-thomas-morgan-llywel`
 - [Baptism — William Morgan, Llywel, 15 September 1795](corpus/1795-baptism-william-morgan-llywel/) — `1795-baptism-william-morgan-llywel`
 - [Baptism index: James Coolbear, Essex, 28 September 1798](corpus/1798-baptism-james-coolbear-essex/) — `1798-baptism-james-coolbear-essex`
+- [Wills and administrations index: Christopher Knight of Brickfield, 1799 and 1814](corpus/1799-1814-probate-christopher-knight-brickfield/) — `1799-1814-probate-christopher-knight-brickfield`
 - [1803-burial-hans-conrad-haag-hüttwilen](corpus/1803-burial-hans-conrad-haag-hüttwilen/) — `1803-burial-hans-conrad-haag-hüttwilen`
 - [Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805](corpus/1805-baptism-jeanne-benigne-montagnon/) — `1805-baptism-jeanne-benigne-montagnon`
 - [Aubonne marriage, 17 May 1805 — Louis Montagnon and Jeanne Françoise Dumartheray](corpus/1805-marriage-montagnon-dumartheray-aubonne/) — `1805-marriage-montagnon-dumartheray-aubonne`
@@ -434,6 +436,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Christening — John Griffiths, Llywel, 4 February 1816](corpus/1816-christening-john-griffiths-llywel/) — `1816-christening-john-griffiths-llywel`
 - [1817-burial-jean-louis-montagnon](corpus/1817-burial-jean-louis-montagnon/) — `1817-burial-jean-louis-montagnon`
 - [Gimel death register: Jeanne Elisabeth Borel, 15 January 1817](corpus/1817-death-jeanne-elisabeth-borel/) — `1817-death-jeanne-elisabeth-borel`
+- [Baptism index: Norry Buckly, Iveleary, 9 April 1819](corpus/1819-baptism-norry-buckley-iveleary/) — `1819-baptism-norry-buckley-iveleary`
 - [Marriage index: James Coolbear and Elizabeth Rand, 16 May 1822](corpus/1822-marriage-coolbear-rand-essex/) — `1822-marriage-coolbear-rand-essex`
 - [Marriage of Thomas Morgan and Charlotte Davies, 5 July 1823, Aberystruth](corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/) — `1823-marriage-thomas-morgan-charlotte-davies-aberystruth`
 - [Parish Baptism — Keziah Morgan, 4 Jul 1824, Aberystruth](corpus/1824-baptism-keziah-morgan-aberystruth/) — `1824-baptism-keziah-morgan-aberystruth`

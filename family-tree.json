@@ -6177,7 +6177,7 @@
     "I575": {
       "id": "I575",
       "displayName": "Norry BUCKLEY",
-      "birthUnionId": null,
+      "birthUnionId": "F277",
       "spouseUnionIds": [
         "F209"
       ],
@@ -6186,7 +6186,8 @@
       "birthPlace": "County Cork, Ireland",
       "deathPlace": "County Cork, Ireland",
       "personPage": "people/norry-buckley-i575.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I58": {
       "id": "I58",
@@ -8447,6 +8448,34 @@
       "alsoKnownAs": [
         "Cristine Michod"
       ]
+    },
+    "I760": {
+      "id": "I760",
+      "displayName": "James BUCKLEY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F277"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "deathPlace": null,
+      "personPage": "people/james-buckley-i760.md",
+      "sex": "M"
+    },
+    "I761": {
+      "id": "I761",
+      "displayName": "Margaret MURPHY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F277"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "birthPlace": null,
+      "deathPlace": null,
+      "personPage": "people/margaret-murphy-i761.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -9200,7 +9229,7 @@
         "I343",
         "I327"
       ],
-      "marriageDate": "1772"
+      "marriageDate": "1773"
     },
     "F159": {
       "id": "F159",
@@ -11546,6 +11575,17 @@
       "childIds": [
         "I756"
       ]
+    },
+    "F277": {
+      "id": "F277",
+      "partnerIds": [
+        "I760",
+        "I761"
+      ],
+      "childIds": [
+        "I575"
+      ],
+      "marriageDate": null
     }
   },
   "graph": {

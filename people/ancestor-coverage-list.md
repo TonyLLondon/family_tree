@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 341
+**Total distinct people on this walk:** 343
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -148,7 +148,7 @@
 | `I651` | Marianne MARTIN | `people/marianne-martin-i651.md` | yes |
 | `I327` | Matthew WHITE | `people/matthew-esmond-white.md` | yes |
 | `I574` | Michael SHEA | `people/michael-shea-i574.md` | yes |
-| `I575` | Norry BUCKLEY | `people/norry-buckley-i575.md` | yes |
+| `I575` | Norry BUCKLEY 🔗⚠ | `people/norry-buckley-i575.md` | yes |
 | `I694` | Pabla Cardenas | `people/pabla-cardenas.md` | yes |
 | `I695` | Pablo González | `people/pablo-gonzalez-1798.md` | yes |
 | `I23` | Pietro ADDOBBATI | `people/pietro-paolo-addobbati.md` | yes |
@@ -193,6 +193,7 @@
 | `I144` | Hans Ulrich STUMP | `people/hans-ulrich-stump.md` | yes |
 | `I342` | Hellen ANKETTLE | `people/hellen-ankettle.md` | yes |
 | `I81` | Henry BURGESS | `people/henry-burgess.md` | yes |
+| `I760` | James BUCKLEY | `people/james-buckley-i760.md` | yes |
 | `I109` | James COOLBEAR | `people/james-coolbear-i109.md` | yes |
 | `I598` | James GLASSCOCK | `people/james-glasscock-i598.md` | yes |
 | `I740` | Jean-Baptiste BOTTIN | `people/jean-baptiste-bottin-nice.md` | yes |
@@ -203,6 +204,7 @@
 | `I622` | Louis MONTAGNON | `people/louis-montagnon.md` | yes |
 | `I655` | Margaret DAVIES | `people/margaret-griffiths-mother.md` | yes |
 | `I180` | Margaret MAINWARING | `people/margaret-mainwaring-i180.md` | yes |
+| `I761` | Margaret MURPHY | `people/margaret-murphy-i761.md` | yes |
 | `I303` | Maria BUSSE | `people/maria-elisabeth-busse.md` | yes |
 | `I388` | Maria SCHINKOUZ | `people/maria-schinkouz.md` | yes |
 | `I390` | Maria ZUAJETTO | `people/maria-zuajetto.md` | yes |
@@ -396,7 +398,7 @@
 | `I95` | Elizabeth MACKERETH | `people/elizabeth-mackereth.md` | yes |
 | `I169` | Hans RUTISHAUSER | `people/hans-rutishauser.md` | yes |
 | `I34` | Ivanes Baptista ADDOBBATI | `people/d-ivanes-baptista-addobbati.md` | yes |
-| `I684` | Jacob STUMP (c. 1606) | `people/jacob-stump-1606.md` | yes |
+| `I684` | Jacob STUMP (c. 1606) 🔗⚠ | `people/jacob-stump-1606.md` | yes |
 | `I371` | John Roche | `people/john-roche.md` | yes |
 | `I374` | Nicholas Stackpole | `people/nicholas-stackpole.md` | yes |
 | `I375` | Phillis Fox | `people/phillis-fox.md` | yes |
@@ -442,7 +444,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **333** / **341**
+- Person files that exist today: **335** / **343**
 - Missing articles: **8**
 
 ---

@@ -1,0 +1,23 @@
+# Baptism index: Norry Buckly, Iveleary, 9 April 1819
+
+## Summary
+
+**Norry Buckly** was baptised on **9 April 1819** in the Roman Catholic parish of **Iveleary (Inchigeelagh)**, County Cork. The entry names her parents as **Jas Buckly** and **Margt Murphy**.
+
+This is the **typed index entry**. The register page has not been seen.
+
+| Field | Value |
+|---|---|
+| Collection | Ireland, Catholic Parish Registers, 1740-1900 |
+| Record ID | X336-2DM7 |
+| Image | 3:1:3Q9M-CSR6-9457-4 |
+
+## Identification (unconfirmed)
+
+Norry Buckley married Michael Shea in 1841 and their children were baptised at Iveleary from 1846. This is the only Iveleary baptism of a Norry Buckley seen in searches on 29 December 2026. No record yet states that the two are the same woman. A Norry Buckley was baptised at Caheragh on the same day to other parents.
+
+## Related
+
+- [Norry Buckley](../../../people/norry-buckley-i575.md)
+- [James Buckley](../../../people/james-buckley-i760.md)
+- [Margaret Murphy](../../../people/margaret-murphy-i761.md)
