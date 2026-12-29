@@ -31,7 +31,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
 | 7 | 5×great | 128 | 61 | 48% | 44 | 57 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
-| 9 | 7×great | 512 | 47 | 9% | 24 | 45 |
+| 9 | 7×great | 512 | 49 | 10% | 24 | 47 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
 | 11 | 9×great | 2048 | 20 | 1% | 10 | 20 |
 | 12 | 10×great | 4096 | 14 | 0% | 7 | 14 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 348 ancestor slots across 17 generations.** (344 unique individuals.)
+**Total: 350 ancestor slots across 17 generations.** (346 unique individuals.)
 
 ---
 
@@ -321,7 +321,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 480 | Juan | **Perez** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **Vásquez** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
 
-### Generation 9 (47 of 512 known)
+### Generation 9 (49 of 512 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -362,6 +362,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 668 | Georg | **BUSSE** | 1727–1757 | Tallinn | I308 | [page](people/georg-busse.md) |
 | 669 | Margaretha | **BISCHANZ** | ?–? | Estonia | I309 | [page](people/margaretha-elisabeth-bischanz.md) |
 | 671 | Anna | **Christina** | 1730– | Tallinn, Estonia | I311 | [page](people/anna-christina.md) |
+| 688 | John | **BURGESS** | ?–? | ? | I764 | [page](people/john-burgess-i764.md) |
+| 689 | Hannah | **—** | ?–? | ? | I765 | [page](people/hannah-burgess-i765.md) |
 | 690 | Joseph | **AIREY** | 1701–1777 | England | I88 | [page](people/joseph-airey.md) |
 | 691 | Sarah | **GRAVE** | 1704–1774 | England | I89 | [page](people/sarah-grave.md) |
 | 694 | William | **ROMLEY** | ?–? | ? | I762 | [page](people/william-romley-i762.md) |
@@ -393,7 +395,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1336 | George | **BUSSE** | ?–? | ? | I680 | [page](people/george-busse-elder.md) |
 | 1337 | Anna Margaretha | **BOHM** | ?–? | ? | I681 | [page](people/anna-margaretha-bohm.md) |
 | 1338 | Hinrich | **BISCHANZ** | ?–? | ? | I310 | [page](people/hinrich-bischanz.md) |
-| 1380 | Joseph | **AYREY** | 1675– | ? | I190 | [page](people/joseph-ayrey.md) |
+| 1380 | Joseph 🔗⚠ | **AYREY** | 1675– | ? | I190 | [page](people/joseph-ayrey.md) |
 | 1381 | Ann | **Braithwaite** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
 | 1382 | Joseph | **GRAVE** | 1671–1722 | ? | I90 | [page](people/joseph-grave.md) |
 | 1383 | Sarah | **BECKE** | 1679–1709 | ? | I91 | [page](people/sarah-becke.md) |
@@ -487,7 +489,7 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Surname | Deepest gen | Slots | Earliest slot |
 |---------|-------------|-------|---------------|
-| **(no surname)** | Gen 13 | 12 | 95 |
+| **(no surname)** | Gen 13 | 13 | 95 |
 | **A MARTIN** | Gen 4 | 1 | 27 |
 | **ADDOBBATI** | Gen 16 | 13 | 19 |
 | **AIREY** | Gen 9 | 2 | 345 |
@@ -512,7 +514,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **Brown** | Gen 9 | 3 | 201 |
 | **BRUESCHWILER** | Gen 10 | 1 | 1281 |
 | **BUCKLEY** | Gen 7 | 2 | 93 |
-| **BURGESS** | Gen 8 | 4 | 43 |
+| **BURGESS** | Gen 9 | 5 | 43 |
 | **BURKE** | Gen 11 | 1 | 2883 |
 | **Burke** | Gen 11 | 2 | 1441 |
 | **BURTON** | Gen 6 | 1 | 97 |
@@ -678,6 +680,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1280 | Caspar Stump (I686) | Published as son of Augustin I153; 1628 Augustin identity remains held | Sulgen baptisms and household reconstruction |
 | 1296–1297 | Jean François × Jeane Marechal | Link to their son Jean Pierre unconfirmed | Same as above |
 | 2560 | Augustin Stump (I153) | Published as son of Jacob I684; 1606 Jacob identity remains held | Sulgen baptism and burial correlation |
+| 1380 | Joseph Ayrey (I190) | An older Joseph Ayrey was active from 1684 | Register pages for the 1692 and 1698 marriages |
 | 100 | David Fensom (I202) | No record names his parents | Baptism or marriage naming the parent |
 | 101 | Georgiana Grindlay (I203) | No record names her parents | Baptism or marriage naming the parent |
 | 201 | Ann Brown (I211) | No record names her parents | Baptism or marriage naming the parent |

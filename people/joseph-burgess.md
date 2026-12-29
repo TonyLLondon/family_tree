@@ -7,6 +7,8 @@ born_place: Leicester, Leicestershire
 died: 1807-03-26
 death_place: Leicester, Leicestershire
 sex: male
+father: john-burgess-i764
+mother: hannah-burgess-i765
 occupation: Farmer and Frasier
 spouses:
   - sarah-airey
@@ -29,12 +31,13 @@ The Quaker marriage record at Kendal names his father as **John Burgess**, confi
 
 ## Family
 
-- Parents: **John Burgess**; **Hannah** (maiden name not yet recovered).
+- Parents: [John Burgess](john-burgess-i764.md); [Hannah](hannah-burgess-i765.md) (maiden name unknown).
 - Wife: [Sarah Airey](sarah-airey.md).
 - Children: [Henry Burgess](henry-burgess.md).
 
 ## Evidence
 
+- [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md).
 - **Quaker birth (1735):** TNA RG6/1567, Leicester Monthly Meeting — *Joseph*, son of *John* and *Hannah* Burgess, born 14 Nov 1735. Image: `TNA/RG6/1567/0/0024`. FMP `TNA/RG6/BAP/1695863`.
 - **Quaker marriage (1769):** TNA RG6/134, Kendal Monthly Meeting — Joseph Burgess (father: John Burgess) m. Sarah Airey, 6 Feb 1769. Image: `TNA/RG6/0134/0/0031`. FMP `TNA/RG6/MAR/11654/1`. Two further register copies: TNA RG6/1543 (FMP `TNA/RG6/MAR/57359/1`) and TNA RG6/1246 (FMP `TNA/RG6/MAR/41543/1`).
 - **Quaker burial (1807):** TNA RG6/729, Leicester Monthly Meeting — Joseph Burgess, age 71, died 26 Mar 1807, buried 29 Mar 1807. Father: John. Image: `TNA/RG6/0729/0/0028`. FMP `TNA/RG6/BUR/733382`. Also in the Quarterly Meeting digest: TNA RG6/1140 (FMP `TNA/RG6/BUR/812288`).

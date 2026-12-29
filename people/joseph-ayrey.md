@@ -28,4 +28,5 @@ children:
 
 ## Open questions
 
+- **Which Joseph (parents unconfirmed)** — a Joseph Ayrey was having children at Grayrigg from 1684, so the man born in 1675 may not be the husband of Ann Braithwaite. The index lists marriages in 1692 and 1698 for both names.
 - Replace estimate with burial or probate when imaged.

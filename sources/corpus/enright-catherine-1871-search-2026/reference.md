@@ -83,7 +83,7 @@ Header: "Marriage solemnized at the Roman Catholic Chapel of **Monkstown** in th
 
 ## Conflicts and open questions (not resolved here)
 
-- **Cornelius O'Shea's father.** The 1892 marriage names **Michael O'Shea**, "Tradesman & Trader", of Monkstown. The vault's [Cornelius O'Shea](../../../people/cornelius-oshea.md) page links him to **Michael Shea** (1811–1881) of Inchigeelagh, from the 1856 baptism. This may be a different man, or the same man with a different name and occupation. Both are kept visible. Not resolved.
+- **Cornelius O'Shea's father.** The 1892 marriage names **Michael O'Shea**, "Tradesman & Trader" (no residence given for him). The vault's [Cornelius O'Shea](../../../people/cornelius-oshea.md) page links him to **Michael Shea** (1811–1881) of Inchigeelagh, from the 1856 baptism. This may be a different man, or the same man with a different name and occupation. Both are kept visible. Not resolved.
 - **Denis Enright.** The tree record [I120](../../../people/enright.md) has no given name. The 1892 marriage gives **Denis**. Catherine's mother [I121](../../../people/catherine.md) has no maiden surname. The 1892 register does not supply one.
 - **Ellen Enright.** The witness "Ellie Enright" fits the 1901 census daughter Ellen (aged 33). No birth record for Ellen has been searched.
 

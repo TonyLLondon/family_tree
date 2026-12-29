@@ -1357,7 +1357,8 @@
       "birthDate": "1675",
       "deathDate": null,
       "personPage": "people/joseph-ayrey.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I191": {
       "id": "I191",
@@ -6576,7 +6577,7 @@
     "I86": {
       "id": "I86",
       "displayName": "Joseph BURGESS",
-      "birthUnionId": null,
+      "birthUnionId": "F280",
       "spouseUnionIds": [
         "F41"
       ],
@@ -8511,6 +8512,30 @@
       "deathDate": null,
       "personPage": "people/john-beck-i763.md",
       "sex": "M"
+    },
+    "I764": {
+      "id": "I764",
+      "displayName": "John BURGESS",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F280"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "personPage": "people/john-burgess-i764.md",
+      "sex": "M"
+    },
+    "I765": {
+      "id": "I765",
+      "displayName": "Hannah",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F280"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "personPage": "people/hannah-burgess-i765.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -11639,6 +11664,17 @@
       ],
       "childIds": [
         "I91"
+      ],
+      "marriageDate": null
+    },
+    "F280": {
+      "id": "F280",
+      "partnerIds": [
+        "I764",
+        "I765"
+      ],
+      "childIds": [
+        "I86"
       ],
       "marriageDate": null
     }

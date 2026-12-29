@@ -39,13 +39,13 @@ The **[List of Teachers Employed by the Commissioners of National Education on 3
 
 Cornelius was the son of **Michael Shea** (1811–1881) and **Norry Buckley** (1821–1893), and grew up in Inchigeelagh among a large family: brothers Daniel (1842–1903), Patrick (b. 1843), Timothy (b. 1846), Thomas (b. 1849), and Jeremiah (b. 1863); sisters Mary (b. 1850), Joanna — known as Hannah — (1853–1930), and Catherine (b. 1859).
 
-He married [Catherine Enright](catherine-enright.md) on **2 June 1892** at **Monkstown, Carrigaline**, County Cork. The witnesses were **Edmond Fitzpatrick** and **Ellie Enright**, Catherine's sister. The [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md) gives Cornelius's father as **Michael O'Shea**, tradesman and trader, of Monkstown. Mary's birth certificate names the informant as **Catherine Enright** (her mark), described as "Grandmother, Present at Birth, Castle Terrace, Monkstown" — indicating that Catherine's mother was living with or very near the couple when the first child arrived.
+He married [Catherine Enright](catherine-enright.md) on **2 June 1892** at **Monkstown, Carrigaline**, County Cork. The witnesses were **Edmond Fitzpatrick** and **Ellie Enright**, Catherine's sister. The [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md) gives Cornelius's father as **Michael O'Shea**, tradesman and trader. Mary's birth certificate names the informant as **Catherine Enright** (her mark), described as "Grandmother, Present at Birth, Castle Terrace, Monkstown" — indicating that Catherine's mother was living with or very near the couple when the first child arrived.
 
 The surviving portrait shows Cornelius in later life: an older man with a long grey beard, wearing a flat cap and a heavy double-breasted overcoat, standing on stone steps in front of a Gothic arched doorway — possibly a church.
 
 By the **1911 census** Cornelius was living as a **lodger** at **4 James Street, Cork City** — separate from the family household in Monkstown — suggesting he may have taken work or lodging in the city after leaving teaching.
 
-Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork City — a home for the aged poor run by the order. His death record describes him as "Married, Teacher, aged 66 years — late of Inchigeela, Co. Cork." He was buried at **St. Joseph's Cemetery, Cork City**.
+Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork City — a home for the aged poor run by the order. The [death register](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md) records him as a married teacher of **Inchigeela, Co. Cork**, aged 66. He was buried at **St. Joseph's Cemetery, Cork City**.
 
 ![The Little Sisters of the Poor home, Cork](../media/context/cork-little-sisters/little-sisters-of-the-poor-cork-postcard.png)
 
@@ -61,6 +61,7 @@ Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork C
 
 ## Evidence
 
+- [Death register, Cork, 1929](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md): places him at Inchigeela.
 - [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): parents Michael Shea and Norry Buckley.
 - [Cornelius O'Shea.jpg](../media/docs/Cornelius%20O%27Shea.jpg) — portrait photograph (later life).
 - [Monkstown National School, c. 1900](../media/docs/Monkstown%20National%20School%20c1900%20including%20May%20O%27Shea.jpg) — school group outside the parish church; handwritten caption identifies daughter May as "third from left at back." This is the school Cornelius taught at as National Teacher.

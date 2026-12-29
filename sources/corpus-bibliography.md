@@ -62,6 +62,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Iran Press Archive (IRDC) — Eshtomp (Stump) search, 20 hits, 1303–1357](corpus/irdc-eshtomp-press-search-2026/) — `irdc-eshtomp-press-search-2026`
 - [IRDC Persia hub name sweep (Dec 2025)](corpus/irdc-persia-hub-sweep-2025/) — `irdc-persia-hub-sweep-2025`
 - [Kāveh (new series, year 2, no. 6, 8 June 1921) — Schindler / Burgess](corpus/kaveh-1921-ns-y2-no6-schindler/) — `kaveh-1921-ns-y2-no6-schindler`
+- [Friends' register index: Ayrey, Braithwaite, Airey, Burgess and Grave, Westmorland and Leicester](corpus/kendal-friends-ayrey-braithwaite-index/) — `kendal-friends-ayrey-braithwaite-index`
 - [Khazeni Tribes Empire Iran Test](corpus/khazeni-tribes-empire-iran-test/) — `khazeni-tribes-empire-iran-test`
 - [مطبوعات دولتی ایران در عصر قاجار (Kianfar, Payām-e Baharestān 1388)](corpus/kianfar-1388-matbuat-dowlaty-qajar/) — `kianfar-1388-matbuat-dowlaty-qajar`
 - [Lady Mary Sheil, Glimpses of Life and Manners in Persia (1856), Ch. 13 — newspaper passage](corpus/lady-sheil-glimpses-persia-ch13/) — `lady-sheil-glimpses-persia-ch13`
@@ -561,6 +562,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1921 Census — Coolbear household, Southend-on-Sea, Essex](corpus/1921-census-coolbear-southend/) — `1921-census-coolbear-southend`
 - [1921 Census of England & Wales — Evans household, 4 Bratton Street, Islington (schedule 243)](corpus/1921-census-evans-islington/) — `1921-census-evans-islington`
 - [Holloway Press, 18 September 1926 — Archibald Percy Coolbear, Queensland Road, Holloway, stolen railings](corpus/1926-holloway-press-coolbear-stolen-railings/) — `1926-holloway-press-coolbear-stolen-railings`
+- [Death register: Cornelius O'Shea, Cork, 12 June 1929](corpus/1929-death-cornelius-oshea-cork/) — `1929-death-cornelius-oshea-cork`
 - [Carmel (C.M.) — Mr. Samuel Lewis resigns financial secretary](corpus/1940-aberdare-leader-carmel-samuel-lewis-resigns/) — `1940-aberdare-leader-carmel-samuel-lewis-resigns`
 - [Caedraw School's New Head / Other Posts — Merthyr Express, 21 February 1948](corpus/1948-merthyr-express-david-lewis-quakers-yard/) — `1948-merthyr-express-david-lewis-quakers-yard`
 - [Y.P. Societies Open New Session — Carmel (Trecynon) tea](corpus/1949-aberdare-leader-carmel-trecynon-yps-tea/) — `1949-aberdare-leader-carmel-trecynon-yps-tea`
