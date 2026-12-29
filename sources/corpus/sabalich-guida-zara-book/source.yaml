@@ -1,0 +1,14 @@
+id: sabalich-guida-zara-book
+title: Sabalich, Guida archeologica di Zara (1897), complete book
+remote:
+  webpage_url: https://archive.org/details/sabalichguidaarcheologicadizara
+fetches:
+- kind: pdf
+  at: '2026-12-29T13:44:46Z'
+  sha256: 716bfc0c283934dfe7fdba352d6504ab2ae29743e1e61130bddba34401e457b6
+  bytes: 13003600
+  media_reference: media/publications/sabalich-guida-archeologica-di-zara-1897.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/sabalich-guida-archeologica-di-zara-1897.pdf
+  reference: reference.md

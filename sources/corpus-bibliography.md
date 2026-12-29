@@ -194,6 +194,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Quaderni del CRS Rovigno n. 24 (2013) — Zara industry incl. Antonio Zerauschek](corpus/quaderni-crs-rovigno-24-zerauschek-zara-industry/) — `quaderni-crs-rovigno-24-zerauschek-zara-industry`
 - [Retrozadar — Povijest kavana u Zadru](corpus/retrozadar-povijest-kavana-u-zadru/) — `retrozadar-povijest-kavana-u-zadru`
 - [Guida archeologica di Zara — Addobbati family entry (pp. 503–509)](corpus/sabalich-guida-zara/) — `sabalich-guida-zara`
+- [Sabalich, Guida archeologica di Zara (1897), complete book](corpus/sabalich-guida-zara-book/) — `sabalich-guida-zara-book`
 - [Zara (1920-43) — Collezione di pacchetti di sigarette prodotti in Italia ed ex colonie italiane](corpus/sigaretteitaliane-zara-1920-43/) — `sigaretteitaliane-zara-1920-43`
 - [Slobodna Dalmacija — Povijest kavana u Zadru (2. dio) — curl snapshot](corpus/slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror/) — `slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror`
 - [Società Dalmata di Storia Patria — Per l'Italia (includes 1909 protest list with Pietro Pio Addobbati, Ufficiale postale superiore)](corpus/societa-dalmata-storia-patria-2017/) — `societa-dalmata-storia-patria-2017`
@@ -233,6 +234,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1901 Census of Ireland — William Xavier White household, 2 Harpurs Lane, Maryborough](corpus/1901-census-william-xavier-white-household-maryborough/) — `1901-census-william-xavier-white-household-maryborough`
 - [1911 Census of Ireland — Celsus White household, 27 Denny Street, Tralee](corpus/1911-census-celsus-white-household-denny-street-tralee/) — `1911-census-celsus-white-household-denny-street-tralee`
 - [1911 Census of Ireland — Cornelius O'Shea, lodger, 4 James Street, Cork City](corpus/1911-census-cornelius-oshea-lodger-james-street-cork/) — `1911-census-cornelius-oshea-lodger-james-street-cork`
+- [Burke, A Genealogical and Heraldic History of the Commoners of Great Britain and Ireland, vol. 1 (1836): Roche of Limerick](corpus/burke-commoners-vol1-1836-roche-of-limerick/) — `burke-commoners-vol1-1836-roche-of-limerick`
 - [Catherine Enright 1911](corpus/catherine-enright-1911-30da5b22af/) — `catherine-enright-1911-30da5b22af`
 - [Genealogical report: Catherine Mary Roche (1841–1937) parentage](corpus/catherine-mary-roche-parentage-genealogical-report/) — `catherine-mary-roche-parentage-genealogical-report`
 - [census for whites in 1911 in ireland](corpus/census-for-whites-in-1911-in-ireland-20007ea92c/) — `census-for-whites-in-1911-in-ireland-20007ea92c`
