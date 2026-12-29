@@ -20,4 +20,5 @@ children:
 
 ## Evidence
 
+- [Swarthmoor burials](../sources/corpus/1681-quaker-burials-brathwaite-swarthmoor/transcription.md): context for William Brathwaite, her husband.
 - **Marriage (1634):** Hawkshead, Lancashire — *William Braithwaite* m. *Sibell Mackreth*, 6 Nov 1634. FMP `R_855432099`.

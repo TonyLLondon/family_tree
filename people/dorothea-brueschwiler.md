@@ -20,6 +20,7 @@ children:
 
 ## Evidence
 
+- [Baptism of Hans Conrad Stump, 1697](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md).
 - **Son's baptism record:** Hans Conrad Stump, 30 May 1697, Sulgen, parents "Caspar Stump" & "Dorothea Brueschwiler" · FamilySearch (record in Switzerland, Baptisms, 1491–1940)
 
 ## Research Notes

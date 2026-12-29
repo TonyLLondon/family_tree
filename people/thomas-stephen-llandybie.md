@@ -19,6 +19,7 @@ William went on to farm at nearby Llanarthne, where his daughter [Rachel](rachel
 
 ## Evidence
 
+- [Baptism of William Stephen, 1790](../sources/corpus/1790-baptism-william-stephen-llandybie/transcription.md).
 - **Baptism of William Stephen, 9 May 1790, Llandybie** — father Thomas Stephen.
 - **Tree id:** **I615** — union **F221**.
 

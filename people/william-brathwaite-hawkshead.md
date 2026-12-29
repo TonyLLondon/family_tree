@@ -12,7 +12,7 @@ children:
 
 # William Brathwaite (of Hawkshead)
 
-**William Brathwaite** (baptised 2 October 1614, Hawkshead – died 25 October 1689, Swarthmoor) married **Sibell Mackreth** on **6 November 1634** at Hawkshead. He was a first-generation Quaker of the Swarthmoor Monthly Meeting and father of [George Brathwaite](george-brathwaite.md).
+**William Brathwaite** (baptised 2 October 1614, Hawkshead – buried 20 April 1689, Swarthmoor) married **Sibell Mackreth** on **6 November 1634** at Hawkshead. He was a first-generation Quaker of the Swarthmoor Monthly Meeting and father of [George Brathwaite](george-brathwaite.md).
 
 ## Life
 
@@ -21,7 +21,7 @@ children:
 - **26 Apr 1635** — Son *George* (Geo.) baptised at Hawkshead. This child evidently died in infancy.
 - **7 May 1637** — Son [George](george-brathwaite.md) baptised at Hawkshead. The reuse of the name confirms the earlier child's death.
 - Became a Quaker. His son George's family appears consistently in the Swarthmoor Monthly Meeting registers from 1663 onward, and William himself was buried in the Quaker burial ground.
-- **Buried** at **Swarthmoor** Quaker burial ground — two Quaker burial records for a William Brathwaite at Swarthmoor: **20 Apr 1688** (TNA RG6/1085) and **25 Oct 1689** (TNA RG6/1250). These are either two separate register copies of the same event with transcription variation, or (less likely) a father and son. The 1689 record gives the exact death date as 25 Oct 1689; if this is the same William who married in 1634, he would have been roughly 80 years old.
+- **20 Apr 1689** — Buried at **Swarthmoor** Quaker burial ground. The register entry names him as *William Brathwaite* and gives the twentieth day of the second month, which was April in the Quaker calendar of the time. He was about 74.
 
 ## Family
 
@@ -38,8 +38,8 @@ children:
 - **Marriage (1634):** Hawkshead, Lancashire — *William Braithwaite* m. *Sibell Mackreth*, 6 Nov 1634. FMP `R_855432099`, `FS/CUMBRIA/3154704/MAR/0447470/1`.
 - **Son George (1635):** Hawkshead — *Geo.* son of *Willm. Braithwait*, bap. 26 Apr 1635. FMP `R_946012370`.
 - **Son George (1637):** Hawkshead — *George* son of *Willm. Braithwait*, bap. 7 May 1637. FMP `R_946012373`.
-- **Quaker burial (1688):** TNA RG6/1085, Swarthmoor — *William Brathwaite*, bur. 20 Apr 1688. FMP `TNA/RG6/BUR/794591`.
-- **Quaker burial (1689):** TNA RG6/1250, Swarthmoor — *Willm Brathwaite*, death 25 Oct 1689. FMP `TNA/RG6/BUR/832321`.
+- **Quaker burial (1689):** TNA RG6/1085, p. 49, buried 20 April 1689: [transcription](../sources/corpus/1681-quaker-burials-brathwaite-swarthmoor/transcription.md) · [register page](../media/docs/1687-quaker-burials-george-william-brathwaite-benson-rg6-1085.png). Findmypast indexes this entry as 1688 (`TNA/RG6/BUR/794591`) and also lists 25 October 1689 from RG6/1250 (`TNA/RG6/BUR/832321`); that second page has not been seen.
+- **Marriage of son George:** names William of Hawkshead as George's father: [Swarthmoor Quaker marriage, 1 July 1666](../sources/corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/transcription.md) · [register page](../media/docs/1666-quaker-marriage-george-brathwaite-agnes-benson-swarthmoor-rg6-1085.png).
 
 ## Ancestry (unproven)
 

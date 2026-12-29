@@ -19,6 +19,7 @@ children:
 
 ## Evidence
 
+- [Baptism of David Lewis, 1794](../sources/corpus/1794-baptism-david-lewis-briton-ferry/transcription.md): names her as mother.
 - **Baptism of David Lewis, 7 Jan 1794, Briton Ferry** — mother Catherine Rees.
 - **Tree id:** **I612** — union **F219**.
 

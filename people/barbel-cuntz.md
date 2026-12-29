@@ -20,6 +20,7 @@ children:
 
 ## Evidence
 
+- [Baptism of Augustin Stump, 1628](../sources/corpus/augustin-stump-baptism-1628/reference.md).
 - **Son's baptism record:** Augustin Stump, 22 Dec 1628, Sulgen, parents "Jacob Stump" & "Barbel Cuntz" · FamilySearch FV8P-MBN
 
 ## Research Notes

@@ -430,7 +430,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 4864 | Ivanes Baptista | **ADDOBBATI** | 1630– | ? | I34 | [page](people/d-ivanes-baptista-addobbati.md) |
-| 5120 | Jacob | **STUMP** | 1606–~1654 | Sulgen, Thurgau, Switzerland | I684 | [page](people/jacob-stump-1606.md) |
+| 5120 | Jacob 🔗⚠ | **STUMP** | 1606–~1654 | Sulgen, Thurgau, Switzerland | I684 | [page](people/jacob-stump-1606.md) |
 | 5121 | Barbel | **CUNTZ** | ?–? | ? | I685 | [page](people/barbel-cuntz.md) |
 | 5122 | Hans | **RUTISHAUSER** | ?–? | ? | I169 | [page](people/hans-rutishauser.md) |
 | 5123 | Wybrata | **ROCKENBASS** | ?–? | ? | I170 | [page](people/wybrata-rockenbass.md) |

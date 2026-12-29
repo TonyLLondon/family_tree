@@ -46,6 +46,8 @@ children:
 
 ## Evidence
 
+- [Swarthmoor Quaker marriage, 1 July 1666](../sources/corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/transcription.md) · [register page](../media/docs/1666-quaker-marriage-george-brathwaite-agnes-benson-swarthmoor-rg6-1085.png).
+- [Swarthmoor burials](../sources/corpus/1681-quaker-burials-brathwaite-swarthmoor/transcription.md): George buried 1681, and his son Edward 1684.
 - **Parish baptism (1637):** Hawkshead, Lancashire — *George* son of *Willm. Braithwait*, baptised 7 May 1637. FamilySearch batch P00596-1. FMP `R_946012373`.
 - **Earlier baptism (1635):** Hawkshead — *Geo.* son of *Willm. Braithwait*, baptised 26 Apr 1635. Same father; child died in infancy. FMP `R_946012370`.
 - **Quaker marriage (1666):** TNA RG6/1085 p. 29, Swarthmoor Monthly Meeting — *George Brathwaite son of William Brathwaite of Hawkshead* m. *Agnes Benson daughter of Barnard Benson*, 1 Jul 1666. Original register image photographed and transcribed. Image: `TNA/RG6/1085/0/0041`. FMP `TNA/RG6/MAR/33382/1`.

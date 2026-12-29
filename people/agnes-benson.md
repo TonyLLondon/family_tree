@@ -43,6 +43,8 @@ The Benson and Brathwaite families were closely connected: in 1664, George's sis
 
 ## Evidence
 
+- [Swarthmoor Quaker marriage, 1 July 1666](../sources/corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/transcription.md) · [register page](../media/docs/1666-quaker-marriage-george-brathwaite-agnes-benson-swarthmoor-rg6-1085.png): names her father, Barnard Benson.
+- [Swarthmoor burial of Agnes Brathwaite, 1694](../sources/corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/transcription.md).
 - **Quaker marriage (1666):** TNA RG6/1085, p. 29, Swarthmoor — George Brathwaite son of William Brathwaite of Hawkshead m. **Agnes Benson daughter of Barnard Benson**, 1 Jul 1666. Original register image photographed. FMP `TNA/RG6/MAR/33382/1`.
 - **Second marriage on same page (1664):** Barnard Benson son of Francis Benson (Westmorland) m. [?] Brathwaite "second daughter of William Brathwaite" of Hawkshead — "married in the house of George Brathwaite" on [?] day of the 11th month 1664. Shows the two families were intermarrying.
 - **Children's Quaker births:** All at Swarthmoor Monthly Meeting (TNA RG6/1085), naming father George, mother Agnes. See [George Brathwaite](george-brathwaite.md) for full citations.

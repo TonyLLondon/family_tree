@@ -7058,7 +7058,7 @@
         "F222"
       ],
       "birthDate": "1614-10-02",
-      "deathDate": "1689-10-25",
+      "deathDate": "1689-04",
       "birthPlace": "Hawkshead, Lancashire, England",
       "deathPlace": "Swarthmoor, Lancashire, England",
       "personPage": "people/william-brathwaite-hawkshead.md",
@@ -7644,6 +7644,7 @@
       "id": "I684",
       "displayName": "Jacob STUMP (c. 1606)",
       "birthUnionId": "F246",
+      "birthLinkStatus": "unconfirmed",
       "spouseUnionIds": [
         "F247"
       ],

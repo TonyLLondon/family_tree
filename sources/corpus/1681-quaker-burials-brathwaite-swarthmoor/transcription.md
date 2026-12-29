@@ -66,4 +66,4 @@ Another of Agnes's siblings.
 
 **Image:** `TNA/RG6/1250/0/0108` (p. 103, burials 1690–1691)
 
-This page from the Swarthmoor Monthly Meeting's second register copy covers 1690–1691 burials. The William Brathwaite burial (recorded as 25 Oct 1689 in FMP) may appear on the preceding page of this register. Visible entries include Thomas Rawlinson, Robert Pennington (Hawkshead), Rowland Parke (Skelwith), Robert Green (Grasmere), Mary Pennington, Margarett daughter of Edward Bawrey/Awrey, Charles Satterthwaite.
+This page from the Swarthmoor Monthly Meeting's second register copy covers 1690–1691 burials. Findmypast lists a William Brathwaite entry of 25 Oct 1689 from this register; it is not on this page. Visible entries include Thomas Rawlinson, Robert Pennington (Hawkshead), Rowland Parke (Skelwith), Robert Green (Grasmere), Mary Pennington, Margarett daughter of Edward Bawrey/Awrey, Charles Satterthwaite.

@@ -22,6 +22,8 @@ William's wife was [Catherine Rees](catherine-rees-briton-ferry.md). Their grand
 
 ## Evidence
 
+- [Baptism of David Lewis, 1794](../sources/corpus/1794-baptism-david-lewis-briton-ferry/transcription.md).
+- [Earlier marriage to Mary David, 1780](../sources/corpus/1780-marriage-william-lewis-mary-david-briton-ferry/transcription.md).
 - **Baptism of David Lewis, 7 Jan 1794, Briton Ferry** — father William Lewis.
 - **Tree id:** **I611** — union **F219**.
 

@@ -83,6 +83,7 @@ With **Cathrin Bommeli:**
 
 ## Evidence
 
+- [Baptism of Jacob Stump, 1606](../sources/corpus/jacob-stump-baptism-1606/reference.md): a second Jacob was baptised the same autumn to other parents.
 **Primary Sources:**
 - **Son Jacob's baptism:** 23 Oct 1606, Sulgen, parents "Hanssen Stump" & "Annae Rued" · FamilySearch FV8P-D8C
 - **Daughter Elisabeth's marriage:** 2 Nov 1630, Sulgen, bride's father "Hans Stumpen" · FamilySearch 68VB-LZPG (record not yet saved to the vault)
