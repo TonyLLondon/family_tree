@@ -28,6 +28,9 @@ mother: barbel-cuntz
 
 ## Evidence
 
+- **Baptism, Sulgen, 22 Dec 1628:** [Augustin Stump baptism, 1628](../sources/corpus/augustin-stump-baptism-1628/reference.md) — a Swiss baptism transcription already in the vault (drawn from earlier FamilySearch work; no new request made). It names Augustin Stump, son of Jacob Stump and Barbel Cuntz. Name, parents and parish match this page. The date does not: this page gives birth 28 Apr 1639 at Buchackern. The tree dates are not changed here.
+- **Children:** [Caspar Stump baptism, Sulgen, 1662](../sources/corpus/caspar-stump-baptism-1662/reference.md) — names Augustin Stump as father and Barbel Rutershausser as mother, see [Barbara Rutershauer](barbara-rutershauer.md).
+- **Conflict:** the corpus summary gives Augustin's life as 1628–1713; this page gives death 27 Feb 1679. Unresolved.
 - **Tree id:** **I153** — unions **F77**, **F82**; FamilySearch **MVRD-DHW**.
 
 ## Open questions

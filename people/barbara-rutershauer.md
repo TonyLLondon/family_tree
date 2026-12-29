@@ -23,6 +23,8 @@ children:
 
 ## Evidence
 
+- **Caspar Stump baptism, Sulgen, 1662:** [Caspar Stump baptism, 1662](../sources/corpus/caspar-stump-baptism-1662/reference.md) — names the mother as Barbel Rutershausser, wife of Augustin Stump. Barbel is a diminutive of Barbara, so this supports the marriage, though the spelling differs from the tree's Barbara.
+- **Not proven:** her birth, her death, and her parents Hans Rutishauser and Wybrata Rockenbass. No corpus record in the repo names them.
 - **Tree id:** **I154** — unions **F77**, **F85**; FamilySearch **K27S-W2Z**.
 
 ## Open questions

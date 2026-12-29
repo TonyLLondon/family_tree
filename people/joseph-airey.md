@@ -25,6 +25,8 @@ children:
 
 ## Evidence
 
+- **Friends' register index (name lines only):** [Ayrey and Braithwaite index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) — a Joseph Airey marriage at Grayrigg in 1731 (RG6/1384). Three later Kendal marriage lines name a Joseph Airey as father of Ann (1760), Sarah (1769) and Thomas (1773). The Sarah line matches [Sarah Airey](sarah-airey.md) and her 1769 marriage to Joseph Burgess, which the index accepts.
+- **Not proven:** the 10 Apr 1701 birth (no birth line for him appears in the index), and his parentage by Joseph Ayrey and Ann Braithwaite, which rests on the surname. The index also shows Kendal Airey children from 1784 to 1794 under a later Joseph Airey; they are not his.
 - **Tree id:** **I88** — unions **F42** (with Sarah Grave), **F96** (parents); FamilySearch **LHDT-5PG**.
 
 ## Open questions

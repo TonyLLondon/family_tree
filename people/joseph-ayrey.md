@@ -24,6 +24,8 @@ children:
 
 ## Evidence
 
+- **Friends' register index (name lines only):** [Ayrey and Braithwaite index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) — a Joseph Ayrey married Ann Braithwaite in 1692 (RG6/1246). A Joseph Ayrey, born 1675, is listed as son of Richard Ayray with mother Mary Ayray (RG6/1246). The index does not accept the 1675 birth as this Joseph, since a Joseph Ayrey was having children at Grayrigg from 1684.
+- **Not proven:** the 1675 birth date (no primary birth record in the repo), his parentage, and whether the 1692 husband of Ann Braithwaite is the man born in 1675.
 - **Tree id:** **I190** — unions **F96**, **F97**; FamilySearch **9HNC-9GQ**. (Death field in file is a **WFT** software bracket—not a sourced date.)
 
 ## Open questions
