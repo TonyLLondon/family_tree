@@ -44,6 +44,19 @@ Use `t3_thread_launch` with a clear title and a `clientRequestId`. Use `create_t
 
 The prompt must stand alone: the task, the files to read, what may be edited, and what to return.
 
+## Briefing a worker
+
+The first round of broad briefs (a whole country or a long list per thread) left most of each list untouched. Brief narrowly.
+
+- **Three or four people per thread**, one family line, each given by tree id and name.
+- State what is already known, where to look, and what counts as done.
+- Require an outcome for **every named person**: found (with the record), or not found (with where it was searched).
+- Give each file to one thread only. Say which threads are running beside it.
+- **One FamilySearch thread at a time**, and one thread per paced archive (DAVEL, bmdregisters).
+- Say what a refusal is: HTTP 403 or 429, a block page, a CAPTCHA or a terms notice. A 404, 410 or 5xx is an error: note it and move to the next source.
+- Keep tree changes with the creator: a worker proposes parent links and vitals in its report and does not edit `family-tree.json` or commit.
+- Warn that the checkout may hold other threads' uncommitted changes.
+
 ## Waiting
 
 Set `notifyOnCompletion: true` on `t3_thread_launch`, then end the turn. The app wakes the creating thread once, when the child's first run ends. Never `sleep` or poll for a thread.
@@ -55,7 +68,7 @@ The option exists only at launch, so use `t3_thread_launch` rather than `create_
 A new thread shares this checkout and inherits your permissions. Threads may write, including several at once: the vault is mostly prose and data, not code, so there is no need to make a thread read-only.
 
 - Make targeted edits to the file as it is now. In shared files such as `family-tree.json` and `sources/acquisition/queue.yaml`, never write back a copy read earlier.
-- Commit only the files you changed, by name. `git add -A` picks up other threads' work in progress.
+- Commit only the files you changed, by name. `git add -A` picks up other threads' work in progress. Before committing a file, read its diff: it may carry another thread's edits.
 - Keep downloads and scratch files out of the repository.
 - Commit and push rules still apply.
 
