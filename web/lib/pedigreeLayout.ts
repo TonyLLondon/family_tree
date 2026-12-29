@@ -1,9 +1,9 @@
 import type { FamilyTree, Person } from "@/lib/genealogy";
 import { getChildren, getParents, getSiblings, getSpouses } from "@/lib/genealogy";
 
-const CARD_W = 200;
-/** Avatar row + spacer + 2×2 toolbar; foreignObject uses flex spacer so rows never overlap. */
-const CARD_H = 162;
+const CARD_W = 136;
+/** Portrait over name, years and birthplace. */
+const CARD_H = 172;
 const ROW_GAP = 64;
 const H_GAP = 14;
 /** Horizontal gap between unrelated clusters (different couples / sibling groups). */
@@ -258,77 +258,6 @@ export function buildPedigreeScene(
   const ox = (viewW - bw) / 2 - minX + pad;
   const oy = pad - minY;
   return { ...layout, ox, oy, visible };
-}
-
-/** Card centre in the coordinate system inside `#pedigree-zoom-root` (before d3 translate/scale). */
-export function pedigreeCardCenterInZoomRoot(
-  scene: PedigreeScene,
-  personId: string,
-): { x: number; y: number } | null {
-  const node = scene.nodes.find((n) => n.id === personId);
-  if (!node) return null;
-  return { x: scene.ox + node.x + CARD_W / 2, y: scene.oy + node.y + CARD_H / 2 };
-}
-
-/**
- * Apply `next` branch/dismiss state while keeping scale `k` and adjusting `x`/`y` so `anchorId`’s card centre
- * stays fixed in SVG viewBox space (d3: x_screen = x_world * k + tx). If the anchor vanishes, uses focus.
- */
-export function anchoredPedigreePan(
-  tree: FamilyTree,
-  current: PedigreeUrlState,
-  next: PedigreeUrlState,
-  anchorId: string,
-  viewW: number,
-  viewH: number,
-  pad: number,
-): PedigreeUrlState {
-  const k = current.k;
-  const tx0 = current.x;
-  const ty0 = current.y;
-
-  const scene0 = buildPedigreeScene(tree, current, viewW, viewH, pad);
-  const w0 = pedigreeCardCenterInZoomRoot(scene0, anchorId);
-  if (!w0) {
-    return { ...next, k, x: tx0, y: ty0 };
-  }
-  const sx = w0.x * k + tx0;
-  const sy = w0.y * k + ty0;
-
-  const scene1 = buildPedigreeScene(tree, next, viewW, viewH, pad);
-  let w1 = pedigreeCardCenterInZoomRoot(scene1, anchorId);
-  if (!w1) w1 = pedigreeCardCenterInZoomRoot(scene1, next.focus);
-  if (!w1) {
-    return { ...next, k, x: tx0, y: ty0 };
-  }
-  return {
-    ...next,
-    k,
-    x: sx - w1.x * k,
-    y: sy - w1.y * k,
-  };
-}
-
-/**
- * Pan/zoom only: centre this person’s card in the viewport. Does not change `focus` or branch toggles.
- * Uses the same world space as d3 (`#pedigree-zoom-root` content).
- */
-export function recenterPedigreeCameraOnPerson(
-  tree: FamilyTree,
-  state: PedigreeUrlState,
-  personId: string,
-  viewW: number,
-  viewH: number,
-  pad: number,
-): PedigreeUrlState {
-  const next = clonePedigreeUrlState(state);
-  const scene = buildPedigreeScene(tree, next, viewW, viewH, pad);
-  const c = pedigreeCardCenterInZoomRoot(scene, personId);
-  if (!c) return next;
-  const k = next.k;
-  next.x = viewW / 2 - c.x * k;
-  next.y = viewH / 2 - c.y * k;
-  return next;
 }
 
 /** Constraint relaxation for pedigree rows (ancestors negative, ego 0, descendants positive). */

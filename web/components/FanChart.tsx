@@ -6,6 +6,7 @@ import {
   useCallback,
   useRef,
   useState,
+  useSyncExternalStore,
   useEffect,
   useLayoutEffect,
   type ReactNode,
@@ -85,6 +86,15 @@ const ROOT_R = 90;
 const ROOT_GAP = 36;
 /** Initial ancestor rings shown (parents = 1); capped by data depth. */
 const DEFAULT_FAN_DISPLAY_GENERATIONS = 7;
+/** A narrow screen starts with fewer rings so the names are large enough to read. */
+const PHONE_FAN_DISPLAY_GENERATIONS = 4;
+const PHONE_QUERY = "(max-width: 639px)";
+
+function watchPhone(onChange: () => void) {
+  const query = window.matchMedia(PHONE_QUERY);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
 
 const BAND_SCALE = 1.07;
 const DRAG_THRESHOLD_PX = 5;
@@ -553,26 +563,20 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
   }, [router]);
 
   const cap = Math.max(0, maxAvailableGenerations);
-  const [displayGenerations, setDisplayGenerations] = useState(() => {
-    const top = Math.max(1, cap || 1);
-    return Math.min(DEFAULT_FAN_DISPLAY_GENERATIONS, top);
-  });
-
-  // Clamp to the available depth when `cap` changes — adjust during render
-  // (vs. an effect) so the chart never paints an out-of-range generation count.
-  const [seenCap, setSeenCap] = useState(cap);
-  if (cap !== seenCap) {
-    setSeenCap(cap);
-    const top = Math.max(1, cap || 1);
-    setDisplayGenerations((prev) => Math.min(Math.max(1, prev), top));
-  }
+  const phone = useSyncExternalStore(
+    watchPhone,
+    () => window.matchMedia(PHONE_QUERY).matches,
+    () => false,
+  );
+  const fallback = phone ? PHONE_FAN_DISPLAY_GENERATIONS : DEFAULT_FAN_DISPLAY_GENERATIONS;
+  const top = Math.max(1, cap || 1);
+  /** Null until the reader presses − or +, so the screen size decides. */
+  const [chosen, setChosen] = useState<number | null>(null);
+  const displayGenerations = Math.min(Math.max(1, chosen ?? fallback), top);
 
   const stepGenerations = useCallback((delta: -1 | 1) => {
-    setDisplayGenerations((g) => {
-      const top = Math.max(1, cap || 1);
-      return Math.min(Math.max(1, g + delta), top);
-    });
-  }, [cap]);
+    setChosen((g) => Math.min(Math.max(1, (g ?? Math.min(fallback, top)) + delta), top));
+  }, [fallback, top]);
 
   /* ── Layout computation (pure, deterministic) ──── */
 
@@ -699,8 +703,14 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
         <svg
           ref={svgRef}
           viewBox={`${viewX} 0 ${viewW} ${chartH}`}
-          className="w-full select-none"
-          style={{ height: "min(88vh, 1680px)", cursor: "grab", touchAction: "none", backgroundColor: "#fafafa" }}
+          className="h-[min(88vh,var(--fan-phone-height))] w-full select-none sm:h-[min(88vh,1680px)]"
+          style={{
+            // A phone box hugs the fan, leaving room above and below for the overlaid controls.
+            ["--fan-phone-height" as string]: `calc((100vw - 18px) * ${(chartH / viewW).toFixed(3)} + 130px)`,
+            cursor: "grab",
+            touchAction: "none",
+            backgroundColor: "#fafafa",
+          }}
           id="fan-chart-svg"
         >
           <g id="chart-content">

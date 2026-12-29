@@ -587,7 +587,7 @@ export function resolveSource(slug: string): ResolvedSource | null {
       );
       for (const pagesSub of ["pages", "pages-jpeg", "pages-png"]) {
         if (!subdirs.includes(pagesSub)) continue;
-        const pagesDir = path.join(dir, pagesSub);
+        const pagesDir = path.join(/*turbopackIgnore: true*/ dir, pagesSub);
         try {
           const pageFiles = fs
             .readdirSync(pagesDir)

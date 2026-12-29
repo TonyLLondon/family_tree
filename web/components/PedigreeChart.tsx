@@ -1,56 +1,21 @@
 "use client";
 
 /**
- * Pedigree chart — behaviours requested for this view (see also `web/lib/pedigreeLayout.ts`):
- *
- * - Close (×): remove that person from the chart (URL `dismissed`), not only clear their expansion toggles;
- *   if they are the focus, only collapse descendant-side expansions from that card (cannot remove focus).
- * - Parent / children / siblings / spouse toggles and ×: do not change `focus` in the URL (unlike “Focus here”
- *   and “Line ↓”, which intentionally move focus).
- * - On those control clicks (toggles, ×): avoid a jarring jump — adjust pan (`x`/`y`) so the clicked card’s
- *   centre stays in the same screen position while `k` is unchanged (anchored camera).
- * - “Focus here” and “Line ↓”: set a new focus with a clean branch state (default ancestor depth, no side
- *   branches, cleared dismissed), keep scale, and anchor pan to the target card so the view stays stable.
- * - Pan/zoom (`k`, `x`, `y`) live in the URL for back/forward; any query change reapplies the transform so
- *   layout/framing (`ox`/`oy`) changes cannot desync the camera from the URL.
- * - Reset (zoom controls): reset `k`/`x`/`y` in the URL, clear `dismissed`, apply identity transform immediately.
+ * Pedigree view. Wide screens get a pan/zoom canvas: each card is a single button that opens a
+ * side panel with labelled actions, and the camera refits after every change. Narrow screens get
+ * `PedigreePhone`. Which branches are open lives in the URL, so back/forward and links work.
  */
 
 import * as d3 from "d3";
-import {
-  useCallback,
-  useEffect,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useSyncExternalStore,
-  type CSSProperties,
-} from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import type { FamilyTree } from "@/lib/genealogy";
+import type { FamilyTree, Person } from "@/lib/genealogy";
+import { getChildren, getParents, getSiblings, getSpouses, personSlugFromPage } from "@/lib/genealogy";
 import {
-  collectDirectAncestorIds,
-  getChildren,
-  getParents,
-  lineageChildTowardFocus,
-  personSlugFromPage,
-  getSiblings,
-  getSpouses,
-} from "@/lib/genealogy";
-import type { PhotoInfo } from "@/lib/photos";
-import { faceCropStyle } from "@/lib/faceCrop";
-import {
-  chartFillFromBirthPlace,
-  chartNameFillForSegmentFill,
-  chartYearsFillForSegmentFill,
-} from "@/lib/birthPlaceChartColors";
-import {
-  anchoredPedigreePan,
   buildPedigreeScene,
   clonePedigreeUrlState,
   defaultParentsExpansionForFocus,
-  recenterPedigreeCameraOnPerson,
   serializePedigreeSearchParams,
   parsePedigreeSearchParams,
   yearRange,
@@ -61,14 +26,17 @@ import {
   visibleParentsOfChild,
   type PedigreeUrlState,
 } from "@/lib/pedigreeLayout";
+import { Avatar, PersonSearch, cardColors, isUnconfirmed, shortPlace, type PhotoMap } from "@/components/PedigreeParts";
+import { PedigreePhone } from "@/components/PedigreePhone";
 
-const VIEW_W = 1600;
-const VIEW_H = 960;
 const PAD = 80;
-const DRAG_THRESHOLD_PX = 5;
-const ZOOM_URL_DEBOUNCE_MS = 150;
-
-const cloneUrlState = clonePedigreeUrlState;
+const PANEL_W = 300;
+/** Room above a card for its "+ parents" tab. */
+const TAB_H = 30;
+/** Automatic fits never shrink cards past this; bigger trees scroll instead. */
+const MIN_AUTO_SCALE = 0.55;
+const MAX_AUTO_SCALE = 1.15;
+const MAX_GENERATIONS = 6;
 
 /**
  * Toggle a branch control; when turning **on**, clear `dismissed` for people that expansion would reveal
@@ -153,52 +121,6 @@ function pedigreeStateForNewFocus(tree: FamilyTree, current: PedigreeUrlState, n
   };
 }
 
-/** First name next to the line-descent icon; title / aria-label carry full wording. */
-function lineChildButtonLabel(child: { displayName?: string; id: string }): string {
-  const first = child.displayName?.trim().split(/\s+/)[0] ?? "";
-  if (!first) return "Line";
-  return first.length > 10 ? `${first.slice(0, 9)}…` : first;
-}
-
-function PedigreeZoomControls({
-  onZoomIn,
-  onZoomOut,
-  onResetUrl,
-}: {
-  onZoomIn: () => void;
-  onZoomOut: () => void;
-  onResetUrl: () => void;
-}) {
-  return (
-    <div className="absolute right-3 top-3 z-10 flex items-center gap-1 rounded-lg border border-zinc-300 bg-white/95 px-1 py-0.5 shadow-sm backdrop-blur">
-      <button
-        type="button"
-        className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded text-base font-bold text-zinc-700 hover:bg-zinc-100 active:bg-zinc-200"
-        aria-label="Zoom out"
-        onClick={onZoomOut}
-      >
-        −
-      </button>
-      <button
-        type="button"
-        className="flex min-h-[44px] items-center justify-center rounded px-2 text-[11px] font-semibold text-zinc-500 hover:bg-zinc-100 active:bg-zinc-200"
-        aria-label="Reset zoom and pan"
-        onClick={onResetUrl}
-      >
-        Reset
-      </button>
-      <button
-        type="button"
-        className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded text-base font-bold text-zinc-700 hover:bg-zinc-100 active:bg-zinc-200"
-        aria-label="Zoom in"
-        onClick={onZoomIn}
-      >
-        +
-      </button>
-    </div>
-  );
-}
-
 function spousePath(x1: number, y1: number, x2: number, y2: number): string {
   const ay = y1 + CARD_H / 2;
   const by = y2 + CARD_H / 2;
@@ -210,775 +132,669 @@ function spousePath(x1: number, y1: number, x2: number, y2: number): string {
 
 type NodeBox = { x: number; y: number };
 
-function parentChildPathSingle(parent: NodeBox, child: NodeBox): string {
+const LANES = 4;
+
+function parentChildPathSingle(parent: NodeBox, child: NodeBox, lane: number): string {
   const midX = parent.x + CARD_W / 2;
   const y1 = parent.y + CARD_H;
   const y2 = child.y;
-  const ym = (y1 + y2) / 2;
+  const ym = laneY(y1, y2, lane);
   const cx = child.x + CARD_W / 2;
   return `M ${midX} ${y1} L ${midX} ${ym} L ${cx} ${ym} L ${cx} ${y2}`;
 }
 
+/** Neighbouring families turn at different heights so their lines can be told apart. */
+function laneY(from: number, to: number, lane: number): number {
+  return from + 8 + (lane % LANES) * ((to - from - 16) / (LANES - 1));
+}
+
 /** Classic pedigree fork: marriage bar between parents, single drop to child. */
-function parentChildPathFork(left: NodeBox, right: NodeBox, child: NodeBox): string {
+function parentChildPathFork(left: NodeBox, right: NodeBox, child: NodeBox, lane: number): string {
   const barY = left.y + CARD_H + 14;
   const lx = left.x + CARD_W / 2;
   const rx = right.x + CARD_W / 2;
   const cx = child.x + CARD_W / 2;
-  const ym = (barY + child.y) / 2;
+  const ym = laneY(barY, child.y, lane);
   return [
     `M ${lx} ${left.y + CARD_H} L ${lx} ${barY} L ${rx} ${barY} L ${rx} ${right.y + CARD_H}`,
     `M ${(lx + rx) / 2} ${barY} L ${(lx + rx) / 2} ${ym} L ${cx} ${ym} L ${cx} ${child.y}`,
   ].join(" ");
 }
 
-const NEUTRAL_CARD_BG = "#e5e7eb";
 
-/**
- * Card toolbar “icons” as plain text glyphs. Inside SVG foreignObject, iOS WebKit often paints
- * neither nested `<svg>` nor `<img src="data:…">`; Unicode in a `<span>` uses the same path as
- * body text (which does render). Colours match toolbar idle / on / close / line styles.
- */
-const GLYPH_TOOLBAR_IDLE = "#27272a";
-const GLYPH_TOOLBAR_ON = "#0c4a6e";
-const GLYPH_CLOSE = "#52525b";
-const GLYPH_LINE_CHILD = "#064e3b";
+/** Ancestor generations currently open above the focus. */
+function openGenerations(tree: FamilyTree, state: PedigreeUrlState): number {
+  let layer = [state.focus];
+  let depth = 0;
+  while (depth < 32) {
+    const next = layer
+      .filter((id) => state.parents.has(id))
+      .flatMap((id) => getParents(tree, id).filter((p): p is Person => Boolean(p)).map((p) => p.id));
+    if (next.length === 0) break;
+    layer = next;
+    depth += 1;
+  }
+  return depth;
+}
 
-function PedigreeGlyph({
-  color,
+const barButton =
+  "flex h-11 min-w-11 items-center justify-center rounded-lg border border-zinc-300 bg-white px-3 text-sm font-semibold text-zinc-700 hover:bg-zinc-50 disabled:opacity-35";
+const action =
+  "flex min-h-11 w-full items-center justify-between gap-2 rounded-lg border border-zinc-200 bg-white px-3 text-left text-sm font-medium text-zinc-800 hover:border-sky-300 hover:bg-sky-50";
+
+/** Small round control in a card corner. */
+function CardButton({
+  id,
+  x,
+  label,
+  on = false,
+  onPress,
   children,
-  sizePx = 16,
 }: {
-  color: string;
-  children: string;
-  sizePx?: number;
+  id: string;
+  x: number;
+  label: string;
+  on?: boolean;
+  onPress: () => void;
+  children: React.ReactNode;
 }) {
-  const ch = String(children).trim();
   return (
-    <span
-      aria-hidden
-      style={{
-        display: "flex",
-        boxSizing: "border-box",
-        alignItems: "center",
-        justifyContent: "center",
-        width: sizePx,
-        height: sizePx,
-        overflow: "hidden",
-        color,
-        fontSize: sizePx,
-        fontWeight: 700,
-        lineHeight: 1,
-        fontFamily: 'system-ui, -apple-system, "Segoe UI", sans-serif',
-        userSelect: "none",
-        WebkitUserSelect: "none",
-        pointerEvents: "none",
+    <g
+      data-person={id}
+      role="button"
+      tabIndex={0}
+      aria-label={label}
+      aria-pressed={on}
+      className="cursor-pointer outline-none [&:focus-visible>circle]:stroke-sky-600"
+      transform={`translate(${x},17)`}
+      onClick={onPress}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          onPress();
+        }
       }}
     >
-      {ch}
-    </span>
+      <title>{label}</title>
+      <circle r={13} fill={on ? "#0369a1" : "#fff"} stroke="#71717a" />
+      {children}
+    </g>
   );
 }
 
-function IconParents({ active }: { active: boolean }) {
-  return <PedigreeGlyph color={active ? GLYPH_TOOLBAR_ON : GLYPH_TOOLBAR_IDLE}>↑</PedigreeGlyph>;
-}
-
-function IconChildren({ active }: { active: boolean }) {
-  return <PedigreeGlyph color={active ? GLYPH_TOOLBAR_ON : GLYPH_TOOLBAR_IDLE}>↓</PedigreeGlyph>;
-}
-
-function IconSiblings({ active }: { active: boolean }) {
-  return <PedigreeGlyph color={active ? GLYPH_TOOLBAR_ON : GLYPH_TOOLBAR_IDLE}>‖</PedigreeGlyph>;
-}
-
-function IconSpouse({ active }: { active: boolean }) {
-  return <PedigreeGlyph color={active ? GLYPH_TOOLBAR_ON : GLYPH_TOOLBAR_IDLE}>♥</PedigreeGlyph>;
-}
-
-function IconLineDown() {
-  return <PedigreeGlyph color={GLYPH_LINE_CHILD}>↳</PedigreeGlyph>;
-}
-
-function IconFocus() {
-  return <PedigreeGlyph color={GLYPH_TOOLBAR_IDLE}>◎</PedigreeGlyph>;
-}
-
-function IconCloseCard() {
-  return <PedigreeGlyph color={GLYPH_CLOSE} sizePx={18}>×</PedigreeGlyph>;
-}
-
-/** Fixed square icon toggles (card width ~200px → four 32px chips fit in one row). */
-const toolbarSq =
-  "inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md border text-zinc-800 shadow-none transition select-none";
-/** Wider row for line + focus */
-const toolbarWide =
-  "inline-flex h-8 min-h-8 min-w-0 flex-1 items-center justify-center gap-1 rounded-md border px-1.5 text-[9px] font-medium leading-none shadow-none transition select-none";
-const toolbarBtnIdle =
-  "border-zinc-200/90 bg-white/95 hover:border-zinc-300 hover:bg-white";
-const toolbarBtnOn = "border-sky-500 bg-sky-50 text-sky-900 shadow-sm";
-/** Descend one generation on the direct line (distinct from “Children” expand-all). */
-const toolbarLineChildBtn =
-  "border-emerald-200/95 bg-emerald-50/95 text-emerald-950 hover:border-emerald-400 hover:bg-emerald-50";
-const closeCardBtn =
-  "flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-zinc-300/90 bg-white/95 text-zinc-600 shadow-sm hover:border-red-300 hover:bg-red-50 hover:text-red-800";
-
-/** Match fan chart: focal + zoom via background (reliable inside SVG foreignObject). */
-function pedigreeAvatarBgStyle(src: string, focal: [number, number], zoom: number): CSSProperties {
-  return { width: "100%", height: "100%", ...faceCropStyle(src, focal, zoom) };
-}
-
-function PedigreeChartLoaded({
+function PersonPanel({
   tree,
   photoInfos,
+  id,
+  state,
+  visible,
+  onToggle,
+  onFocus,
+  onRemove,
+  onClose,
 }: {
   tree: FamilyTree;
-  photoInfos: Record<string, PhotoInfo | null>;
+  photoInfos: PhotoMap;
+  id: string;
+  state: PedigreeUrlState;
+  visible: Set<string>;
+  onToggle: (key: "parents" | "children" | "siblings" | "spouses", id: string) => void;
+  onFocus: (id: string) => void;
+  onRemove: (id: string) => void;
+  onClose: () => void;
 }) {
-  const searchParams = useSearchParams();
-  const paramStr = searchParams.toString();
-  const router = useRouter();
-  const pathname = usePathname();
+  const person = tree.people[id]!;
+  const slug = personSlugFromPage(person.personPage);
+  const c = cardColors(person);
 
-  const urlState = useMemo(() => parsePedigreeSearchParams(new URLSearchParams(paramStr), tree), [paramStr, tree]);
-
-  const urlStateRef = useRef(urlState);
-  useEffect(() => {
-    urlStateRef.current = urlState;
-  }, [urlState]);
-
-  /** Birth-parent chain upward from current focus (includes focus); excludes siblings, descendants, in-laws. */
-  const directAncestorIds = useMemo(
-    () => collectDirectAncestorIds(tree, urlState.focus),
-    [tree, urlState.focus],
-  );
-
-  /** One pipeline for render and for `anchoredPedigreePan` in the layout module (no duplicated math). */
-  const scene = useMemo(() => buildPedigreeScene(tree, urlState, VIEW_W, VIEW_H, PAD), [tree, urlState]);
-  const { nodes: layoutNodes, edges: layoutEdges, ox: contentOx, oy: contentOy, visible: visibleIdsSet } = scene;
-
-  /**
-   * Monotonic counter: incremented every time *we* programmatically set the d3 transform.
-   * The zoom "end" handler reads this to know "this transform came from code, don't write it back to the URL".
-   */
-  const programmaticSetRef = useRef(0);
-  const pendingProgrammaticRef = useRef(0);
-  /** Timer for debounced zoom→URL writes so dragging doesn't spam history. */
-  const zoomTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  const navigateUrl = useCallback(
-    (next: PedigreeUrlState, mode: "push" | "replace" = "push") => {
-      const q = serializePedigreeSearchParams(next);
-      const href = q ? `${pathname}?${q}` : pathname;
-      if (mode === "replace") router.replace(href);
-      else router.push(href);
-    },
-    [pathname, router],
-  );
-
-  const navigateUrlRef = useRef(navigateUrl);
-  useEffect(() => {
-    navigateUrlRef.current = navigateUrl;
-  }, [navigateUrl]);
-
-  /** Push a toggle / focus change (adds history entry). */
-  const pushUrl = useCallback(
-    (next: PedigreeUrlState) => navigateUrl(next, "push"),
-    [navigateUrl],
-  );
-
-  const pushUrlRef = useRef(pushUrl);
-  useEffect(() => {
-    pushUrlRef.current = pushUrl;
-  }, [pushUrl]);
-
-  const onResetUrl = useCallback(() => {
-    const next = cloneUrlState(urlStateRef.current);
-    next.k = 1;
-    next.x = 0;
-    next.y = 0;
-    next.dismissed = new Set();
-    pushUrl(next);
-  }, [pushUrl]);
-
-  const svgRef = useRef<SVGSVGElement>(null);
-  const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
-  const routerRef = useRef(router);
-  useEffect(() => {
-    routerRef.current = router;
-  }, [router]);
-
-  /** Write k/x/y to URL via replaceState (no React re-render — matches FanChart behaviour). */
-  const writeZoomToUrl = useCallback((k: number, x: number, y: number) => {
-    urlStateRef.current = { ...urlStateRef.current, k, x, y };
-    const url = new URL(window.location.href);
-    const nearK = Math.abs(k - 1) < 0.0005;
-    const nearO = Math.abs(x) < 0.02 && Math.abs(y) < 0.02;
-    if (nearK && nearO) {
-      url.searchParams.delete("k");
-      url.searchParams.delete("x");
-      url.searchParams.delete("y");
-    } else {
-      url.searchParams.set("k", k.toFixed(3));
-      url.searchParams.set("x", x.toFixed(2));
-      url.searchParams.set("y", y.toFixed(2));
-    }
-    window.history.replaceState(null, "", url.toString());
-  }, []);
-
-  /** Apply a d3 transform programmatically without it echoing back as a URL write. */
-  const applyTransformSilently = useCallback(
-    (t: d3.ZoomTransform, animated = false) => {
-      const svgEl = svgRef.current;
-      const zoom = zoomRef.current;
-      if (!svgEl || !zoom) return;
-      programmaticSetRef.current += 1;
-      pendingProgrammaticRef.current += 1;
-      const sel = d3.select(svgEl);
-      if (animated) {
-        sel.transition().duration(300).call(zoom.transform, t)
-          .on("end", () => { pendingProgrammaticRef.current = Math.max(0, pendingProgrammaticRef.current - 1); });
-      } else {
-        sel.call(zoom.transform, t);
-        requestAnimationFrame(() => {
-          pendingProgrammaticRef.current = Math.max(0, pendingProgrammaticRef.current - 1);
-        });
-      }
-    },
-    [],
-  );
-
-  useEffect(() => {
-    const svgEl = svgRef.current;
-    if (!svgEl) return;
-    const svg = d3.select(svgEl);
-    const g = svg.select<SVGGElement>("g#pedigree-zoom-root");
-
-    let lastProgrammaticSet = programmaticSetRef.current;
-
-    const zoom = d3
-      .zoom<SVGSVGElement, unknown>()
-      .scaleExtent([0.22, 14])
-      .filter((event) => {
-        if (event.type === "wheel") return true;
-        if (event.button !== 0 && event.button !== undefined) return false;
-        const t = event.target as Element | null;
-        if (t?.closest?.("[data-no-pan]")) return false;
-        return true;
-      })
-      .on("start", () => {
-        svgEl.style.cursor = "grabbing";
-      })
-      .on("zoom", (event) => {
-        g.attr("transform", event.transform.toString());
-        if (zoomTimerRef.current) clearTimeout(zoomTimerRef.current);
-        zoomTimerRef.current = setTimeout(() => {
-          zoomTimerRef.current = null;
-          const { k, x, y } = event.transform;
-          writeZoomToUrl(k, x, y);
-        }, ZOOM_URL_DEBOUNCE_MS);
-      })
-      .on("end", (event) => {
-        svgEl.style.cursor = "grab";
-
-        const wasProgrammatic =
-          programmaticSetRef.current !== lastProgrammaticSet ||
-          pendingProgrammaticRef.current > 0;
-        lastProgrammaticSet = programmaticSetRef.current;
-        if (wasProgrammatic) return;
-
-        const { k, x, y } = event.transform;
-        writeZoomToUrl(k, x, y);
-      });
-
-    zoomRef.current = zoom;
-    svg.call(zoom);
-    svg.on("dblclick.zoom", null);
-
-    let downTarget: Element | null = null;
-    let downPos = { x: 0, y: 0 };
-
-    function onPointerDown(e: PointerEvent) {
-      downTarget = e.target as Element;
-      downPos = { x: e.clientX, y: e.clientY };
-    }
-
-    function onPointerUp(e: PointerEvent) {
-      if (!downTarget) return;
-      const dx = e.clientX - downPos.x;
-      const dy = e.clientY - downPos.y;
-      if (dx * dx + dy * dy < DRAG_THRESHOLD_PX * DRAG_THRESHOLD_PX) {
-        const el = downTarget.closest?.("[data-href]");
-        if (el) {
-          const href = el.getAttribute("data-href");
-          if (href) routerRef.current.push(href);
-        }
-      }
-      downTarget = null;
-    }
-
-    svgEl.addEventListener("pointerdown", onPointerDown);
-    svgEl.addEventListener("pointerup", onPointerUp);
-
-    return () => {
-      svg.on(".zoom", null);
-      svgEl.removeEventListener("pointerdown", onPointerDown);
-      svgEl.removeEventListener("pointerup", onPointerUp);
-      if (zoomTimerRef.current) clearTimeout(zoomTimerRef.current);
-      zoomRef.current = null;
-    };
-  }, [writeZoomToUrl]);
-
-  /**
-   * Sync d3 transform from URL state whenever the URL changes.
-   * Uses the monotonic counter to avoid the "URL change → transform set → zoom end → URL write" loop.
-   */
-  useLayoutEffect(() => {
-    const s = urlStateRef.current;
-    const t = d3.zoomIdentity.translate(s.x, s.y).scale(s.k);
-    applyTransformSilently(t);
-  }, [paramStr, applyTransformSilently]);
-
-  const onZoomIn = useCallback(() => {
-    const svgEl = svgRef.current;
-    const zoom = zoomRef.current;
-    if (!svgEl || !zoom) return;
-    const cur = d3.zoomTransform(svgEl);
-    const next = cur.scale(1.5);
-    applyTransformSilently(d3.zoomIdentity.translate(next.x, next.y).scale(next.k), true);
-    writeZoomToUrl(next.k, next.x, next.y);
-  }, [applyTransformSilently, writeZoomToUrl]);
-
-  const onZoomOut = useCallback(() => {
-    const svgEl = svgRef.current;
-    const zoom = zoomRef.current;
-    if (!svgEl || !zoom) return;
-    const cur = d3.zoomTransform(svgEl);
-    const next = cur.scale(1 / 1.5);
-    applyTransformSilently(d3.zoomIdentity.translate(next.x, next.y).scale(next.k), true);
-    writeZoomToUrl(next.k, next.x, next.y);
-  }, [applyTransformSilently, writeZoomToUrl]);
-
-  const nodeMap = useMemo(() => new Map(layoutNodes.map((n) => [n.id, n])), [layoutNodes]);
+  /* Offer a relation only when pressing it would change what is on screen. */
+  const relations = (
+    [
+      ["parents", "parents", getParents(tree, id).filter((p): p is Person => Boolean(p))],
+      ["spouses", "partner", getSpouses(tree, id)],
+      ["children", "children", getChildren(tree, id)],
+      ["siblings", "brothers and sisters", getSiblings(tree, id)],
+    ] as const
+  ).flatMap(([key, label, people]) => {
+    if (people.length === 0) return [];
+    const allShown = people.every((p) => visible.has(p.id));
+    const open = state[key].has(id) && allShown;
+    if (allShown && !state[key].has(id)) return [];
+    return [{ key, text: `${open ? "Hide" : "Show"} ${label}`, count: people.length }];
+  });
 
   return (
-    <div className="relative w-full">
-      <PedigreeZoomControls onZoomIn={onZoomIn} onZoomOut={onZoomOut} onResetUrl={onResetUrl} />
-
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1">
-        <div>
-          <h1 className="font-serif text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl">Pedigree tree</h1>
-          <p className="max-w-2xl text-xs text-zinc-500 sm:text-sm">
-            Opens with {DEFAULT_PEDIGREE_ANCESTOR_GENERATIONS} ancestor generations above the focus when the URL omits{" "}
-            <span className="font-mono text-zinc-600">parents</span>. Icons on each card toggle parents, children,
-            siblings, and spouses; pan and zoom are stored in the URL so the back button restores your view.
-          </p>
-        </div>
-        <a
-          href="/chart"
-          className="shrink-0 rounded-md border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-600 transition hover:border-sky-200 hover:text-sky-800"
+    <aside
+      aria-label={person.displayName}
+      className="absolute bottom-3 right-3 top-3 z-20 flex flex-col overflow-y-auto rounded-xl border border-zinc-200 bg-white shadow-xl"
+      style={{ width: PANEL_W }}
+    >
+      <div className="relative flex flex-col items-center px-4 pb-3 pt-4 text-center" style={{ background: c.bg }}>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close"
+          className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-lg text-zinc-700"
         >
+          ×
+        </button>
+        <Avatar person={person} photo={photoInfos[id]} size={104} />
+        <h2 className="mt-2 font-serif text-lg font-bold leading-tight" style={{ color: c.name }}>
+          {person.displayName}
+        </h2>
+        <p className="mt-1 text-xs" style={{ color: c.muted }}>
+          {yearRange(person) || "Dates unknown"}
+        </p>
+        {person.birthPlace ? (
+          <p className="mt-0.5 text-xs" style={{ color: c.muted }}>
+            Born in {person.birthPlace}
+          </p>
+        ) : null}
+        {isUnconfirmed(person) ? (
+          <p className="mt-1 text-xs font-semibold" style={{ color: c.muted }}>
+            Parent link unconfirmed
+          </p>
+        ) : null}
+      </div>
+      <div className="flex flex-col gap-2 p-3">
+        {slug ? (
+          <Link
+            href={`/people/${slug}`}
+            className="flex min-h-11 items-center justify-center rounded-lg bg-sky-700 px-3 text-sm font-semibold text-white hover:bg-sky-800"
+          >
+            Read their story
+          </Link>
+        ) : null}
+        {relations.map((r) => (
+          <button key={r.key} type="button" className={action} onClick={() => onToggle(r.key, id)}>
+            <span>{r.text}</span>
+            <span className="text-xs text-zinc-400">{r.count}</span>
+          </button>
+        ))}
+        {id !== state.focus ? (
+          <>
+            <button type="button" className={action} onClick={() => onFocus(id)}>
+              Centre the tree on them
+            </button>
+            <button type="button" className={action} onClick={() => onRemove(id)}>
+              Remove from view
+            </button>
+          </>
+        ) : null}
+      </div>
+    </aside>
+  );
+}
+
+function PedigreeCanvas({
+  tree,
+  photoInfos,
+  state,
+  push,
+  onFocus,
+}: {
+  tree: FamilyTree;
+  photoInfos: PhotoMap;
+  state: PedigreeUrlState;
+  push: (next: PedigreeUrlState) => void;
+  onFocus: (id: string) => void;
+}) {
+  const [selected, setSelected] = useState<string | null>(null);
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  const boxRef = useRef<HTMLDivElement>(null);
+  const svgRef = useRef<SVGSVGElement>(null);
+  const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
+  /** The person the last action was about: kept in view when the tree is too big to show whole. */
+  const anchorRef = useRef<string | null>(null);
+  const fittedRef = useRef(false);
+
+  const scene = useMemo(
+    () => buildPedigreeScene(tree, state, size?.w ?? 1200, size?.h ?? 800, PAD),
+    [tree, state, size],
+  );
+  const { nodes, edges, ox, oy, visible, bounds } = scene;
+  const nodeMap = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
+  const panelId = selected && visible.has(selected) ? selected : null;
+
+  useEffect(() => {
+    const box = boxRef.current;
+    if (!box) return;
+    const observer = new ResizeObserver(([entry]) => {
+      const { width, height } = entry!.contentRect;
+      setSize({ w: width, h: height });
+    });
+    observer.observe(box);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const svg = d3.select(svgRef.current!);
+    const zoom = d3
+      .zoom<SVGSVGElement, unknown>()
+      .scaleExtent([0.15, 4])
+      .clickDistance(6)
+      .on("zoom", (event) => {
+        svg.select("g#pedigree-zoom-root").attr("transform", event.transform.toString());
+      });
+    zoomRef.current = zoom;
+    svg.call(zoom).on("dblclick.zoom", null);
+    return () => {
+      svg.on(".zoom", null);
+    };
+  }, []);
+
+  /* Read at fit time so that opening or closing the panel alone never moves the tree. */
+  const panelRef = useRef(false);
+  useEffect(() => {
+    panelRef.current = panelId !== null;
+  }, [panelId]);
+
+  const fit = useCallback(
+    (wholeTree: boolean) => {
+      const zoom = zoomRef.current;
+      if (!zoom || !size) return;
+      const viewW = size.w - (panelRef.current ? PANEL_W + 12 : 0);
+      /* Keep the bottom cards clear of the hint line, which shows when no panel is open. */
+      const viewH = size.h - (panelRef.current ? 0 : 24);
+      const left = ox + bounds.minX;
+      const right = ox + bounds.maxX;
+      const top = oy + bounds.minY - TAB_H;
+      const bottom = oy + bounds.maxY;
+      const all = Math.min(MAX_AUTO_SCALE, (viewW - 32) / (right - left), (viewH - 32) / (bottom - top));
+      const k = wholeTree ? all : Math.max(MIN_AUTO_SCALE, all);
+      const anchor = nodeMap.get(anchorRef.current ?? "") ?? nodeMap.get(state.focus);
+      /* Centre when it fits; otherwise follow the anchor without scrolling past the tree's edge. */
+      const place = (lo: number, hi: number, view: number, at: number, share: number) =>
+        (hi - lo) * k <= view - 24
+          ? view / 2 - ((lo + hi) / 2) * k
+          : Math.min(16 - lo * k, Math.max(view - 16 - hi * k, view * share - at * k));
+      const tx = place(left, right, viewW, ox + (anchor?.x ?? 0) + CARD_W / 2, 0.5);
+      const ty = place(top, bottom, viewH, oy + (anchor?.y ?? 0) + CARD_H / 2, 0.6);
+      const target = d3.zoomIdentity.translate(tx, ty).scale(k);
+      const svg = d3.select(svgRef.current!);
+      if (fittedRef.current) svg.transition().duration(350).call(zoom.transform, target);
+      else svg.call(zoom.transform, target);
+      fittedRef.current = true;
+    },
+    [size, ox, oy, bounds, nodeMap, state.focus],
+  );
+
+  useEffect(() => {
+    fit(false);
+  }, [fit]);
+
+  const zoomBy = (factor: number) => {
+    if (zoomRef.current) d3.select(svgRef.current!).transition().duration(200).call(zoomRef.current.scaleBy, factor);
+  };
+
+  const toggle = (key: "parents" | "children" | "siblings" | "spouses", id: string) => {
+    anchorRef.current = id;
+    const set = state[key];
+    const relatives =
+      key === "parents"
+        ? getParents(tree, id).filter((p): p is Person => Boolean(p))
+        : key === "children"
+          ? getChildren(tree, id)
+          : key === "siblings"
+            ? getSiblings(tree, id)
+            : getSpouses(tree, id);
+    /* Already open but some were removed by hand: bring them back instead of closing. */
+    if (set.has(id) && !relatives.every((p) => visible.has(p.id))) {
+      const next = clonePedigreeUrlState(state);
+      for (const p of relatives) next.dismissed.delete(p.id);
+      push(next);
+      return;
+    }
+    push(applyExpansionToggle(tree, state, key, id));
+  };
+
+  const generations = openGenerations(tree, state);
+  const setGenerations = (n: number) => {
+    anchorRef.current = null;
+    const next = clonePedigreeUrlState(state);
+    next.parents = defaultParentsExpansionForFocus(tree, state.focus, n);
+    next.dismissed = new Set();
+    push(next);
+  };
+
+  const remove = (id: string) => {
+    anchorRef.current = null;
+    if (selected === id) setSelected(null);
+    push(closeCard(tree, state, id));
+  };
+
+  const focusOn = (id: string) => {
+    anchorRef.current = null;
+    onFocus(id);
+  };
+
+  return (
+    <div className="flex min-h-0 flex-1 flex-col">
+      <h1 className="sr-only">Pedigree tree</h1>
+      <div className="flex flex-wrap items-center gap-2 px-3 py-2">
+        <PersonSearch
+          tree={tree}
+          onPick={(id) => {
+            setSelected(id);
+            focusOn(id);
+          }}
+        />
+        {state.focus !== DEFAULT_PEDIGREE_FOCUS ? (
+          <button type="button" className={barButton} onClick={() => focusOn(DEFAULT_PEDIGREE_FOCUS)}>
+            Start over
+          </button>
+        ) : null}
+        <div className="ml-auto flex items-center gap-1">
+          <span className="mr-1 text-xs font-medium text-zinc-500">Generations</span>
+          <button
+            type="button"
+            className={barButton}
+            aria-label="Show fewer generations"
+            disabled={generations <= 1}
+            onClick={() => setGenerations(generations - 1)}
+          >
+            −
+          </button>
+          <span className="w-5 text-center text-sm font-semibold tabular-nums text-zinc-800">{generations}</span>
+          <button
+            type="button"
+            className={barButton}
+            aria-label="Show more generations"
+            disabled={generations >= MAX_GENERATIONS}
+            onClick={() => setGenerations(generations + 1)}
+          >
+            +
+          </button>
+        </div>
+        <div className="flex items-center gap-1">
+          <button type="button" className={barButton} aria-label="Zoom out" onClick={() => zoomBy(1 / 1.4)}>
+            −
+          </button>
+          <button type="button" className={barButton} onClick={() => fit(true)}>
+            Fit
+          </button>
+          <button type="button" className={barButton} aria-label="Zoom in" onClick={() => zoomBy(1.4)}>
+            +
+          </button>
+        </div>
+        <Link href="/chart" className={barButton}>
           Fan chart
-        </a>
+        </Link>
       </div>
 
-      <div
-        className="overflow-hidden rounded-lg border border-zinc-200 bg-zinc-50/80"
-        style={{ maxHeight: "min(88vh, 1680px)" }}
-      >
+      <div ref={boxRef} className="relative min-h-0 flex-1 overflow-hidden border-t border-zinc-200 bg-zinc-50">
         <svg
           ref={svgRef}
-          viewBox={`0 0 ${VIEW_W} ${VIEW_H}`}
-          className="w-full touch-none select-none"
-          style={{ height: "min(88vh, 1680px)", cursor: "grab", backgroundColor: "#fafafa" }}
+          className="absolute inset-0 h-full w-full cursor-grab touch-none select-none active:cursor-grabbing"
           aria-label="Pedigree family tree"
+          onClick={(e) => {
+            if (!(e.target as Element).closest("[data-person]")) setSelected(null);
+          }}
         >
-          <defs>
-            <filter id="pedigree-card-shadow" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="1" stdDeviation="1.2" floodOpacity="0.08" />
-            </filter>
-          </defs>
           <g id="pedigree-zoom-root">
-            <g transform={`translate(${contentOx},${contentOy})`}>
-              <g className="pedigree-edges">
-                {layoutEdges.map((e, i) => {
-                  const a = nodeMap.get(e.from);
-                  const b = nodeMap.get(e.to);
-                  if (!a || !b) return null;
-                  return (
-                    <path
-                      key={`sp-${e.from}-${e.to}-${i}`}
-                      d={spousePath(a.x, a.y, b.x, b.y)}
-                      fill="none"
-                      stroke="#71717a"
-                      strokeWidth={1.5}
-                    />
-                  );
-                })}
-                {layoutNodes.map((child) => {
-                  const ps = visibleParentsOfChild(tree, visibleIdsSet, child.id);
-                  if (ps.length === 0) return null;
-                  const boxes = ps
-                    .map((p) => nodeMap.get(p.id))
-                    .filter((b): b is NonNullable<typeof b> => Boolean(b));
-                  if (boxes.length === 0) return null;
-                  if (boxes.length === 1) {
-                    return (
-                      <path
-                        key={`pc-${child.id}`}
-                        d={parentChildPathSingle(boxes[0]!, child)}
-                        fill="none"
-                        stroke="#71717a"
-                        strokeWidth={1.5}
-                      />
-                    );
-                  }
-                  const [left, right] = boxes[0]!.x <= boxes[1]!.x ? [boxes[0]!, boxes[1]!] : [boxes[1]!, boxes[0]!];
-                  return (
-                    <path
-                      key={`pc-${child.id}`}
-                      d={parentChildPathFork(left, right, child)}
-                      fill="none"
-                      stroke="#71717a"
-                      strokeWidth={1.5}
-                    />
-                  );
-                })}
-              </g>
-
-              {layoutNodes.map((n) => {
-                const p = n.person;
-                const slug = personSlugFromPage(p.personPage);
-                const href = slug ? `/people/${slug}` : null;
-                const photo = photoInfos[n.id];
-                const yrs = yearRange(p);
-                const [f, m] = getParents(tree, n.id);
-                const hasParents = Boolean(f || m);
-                const kids = getChildren(tree, n.id);
-                const sibs = getSiblings(tree, n.id);
-                const sps = getSpouses(tree, n.id);
-                const showParentsBtn = hasParents;
-                const showChildrenBtn = kids.length > 0;
-                const showSiblingsBtn = sibs.length > 0;
-                const showSpousesBtn = sps.length > 0;
-                const isFocus = n.id === urlState.focus;
-                const showFocusHere = !isFocus && directAncestorIds.has(n.id);
-                const lineChildRaw = lineageChildTowardFocus(
-                  tree,
-                  n.id,
-                  urlState.focus,
-                  DEFAULT_PEDIGREE_FOCUS,
+            <g transform={`translate(${ox},${oy})`}>
+              {edges.map((e) => {
+                const a = nodeMap.get(e.from);
+                const b = nodeMap.get(e.to);
+                if (!a || !b) return null;
+                return (
+                  <path
+                    key={`sp-${e.from}-${e.to}`}
+                    d={spousePath(a.x, a.y, b.x, b.y)}
+                    fill="none"
+                    stroke="#a1a1aa"
+                    strokeWidth={2}
+                  />
                 );
-                const lineChild =
-                  lineChildRaw && lineChildRaw.id !== urlState.focus ? lineChildRaw : null;
-
-                const toggle = (key: "parents" | "children" | "siblings" | "spouses") => {
-                  const cur = urlStateRef.current;
-                  const raw = applyExpansionToggle(tree, cur, key, n.id);
-                  pushUrlRef.current(anchoredPedigreePan(tree, cur, raw, n.id, VIEW_W, VIEW_H, PAD));
-                };
-
-                const setFocusHere = () => {
-                  const cur = urlStateRef.current;
-                  const next = pedigreeStateForNewFocus(tree, cur, n.id);
-                  pushUrlRef.current(anchoredPedigreePan(tree, cur, next, n.id, VIEW_W, VIEW_H, PAD));
-                };
-
-                const display = p.displayName ?? n.id;
-                const rawPlace = (p.birthPlace ?? "").trim();
-                const isHypothesis =
-                  p.birthLinkStatus === "unconfirmed" ||
-                  (typeof p.role === "string" &&
-                    /hypothesis|unconfirmed|pending/i.test(p.role));
-                const cardBg = rawPlace ? chartFillFromBirthPlace(p.birthPlace) : NEUTRAL_CARD_BG;
-                const nameFg = chartNameFillForSegmentFill(cardBg);
-                const mutedFg = chartYearsFillForSegmentFill(cardBg);
-
+              })}
+              {nodes.map((child) => {
+                const boxes = visibleParentsOfChild(tree, visible, child.id)
+                  .map((p) => nodeMap.get(p.id))
+                  .filter((b): b is NonNullable<typeof b> => Boolean(b))
+                  .sort((a, b) => a.x - b.x);
+                if (boxes.length === 0) return null;
+                /* Position among the cards in this row that also have parents on screen. */
+                const lane = nodes.filter(
+                  (o) => o.y === child.y && o.x < child.x && visibleParentsOfChild(tree, visible, o.id).length > 0,
+                ).length;
+                return (
+                  <path
+                    key={`pc-${child.id}`}
+                    d={
+                      boxes.length === 1
+                        ? parentChildPathSingle(boxes[0]!, child, lane)
+                        : parentChildPathFork(boxes[0]!, boxes[1]!, child, lane)
+                    }
+                    fill="none"
+                    stroke="#a1a1aa"
+                    strokeWidth={2}
+                  />
+                );
+              })}
+              {nodes.map((n) => {
+                const p = n.person;
+                const c = cardColors(p);
+                const parents = getParents(tree, n.id).filter((x): x is Person => Boolean(x));
+                const hiddenParents = parents.some((x) => !visible.has(x.id));
+                const siblings = getSiblings(tree, n.id);
+                const siblingsShown = siblings.every((x) => visible.has(x.id));
+                const siblingsOpen = state.siblings.has(n.id) && siblingsShown;
+                const kids = getChildren(tree, n.id);
+                const hiddenKids = kids.filter((x) => !visible.has(x.id)).length;
+                const kidsOpen = state.children.has(n.id) && hiddenKids === 0;
+                const kidsText = kidsOpen
+                  ? "− children"
+                  : hiddenKids < kids.length
+                    ? `+ ${hiddenKids} more`
+                    : hiddenKids === 1
+                      ? "+ 1 child"
+                      : `+ ${hiddenKids} children`;
+                const name = p.displayName ?? n.id;
+                const unconfirmed = isUnconfirmed(p);
+                const isSelected = panelId === n.id;
+                const isFocus = n.id === state.focus;
+                const open = () => setSelected(n.id);
                 return (
                   <g key={n.id} transform={`translate(${n.x},${n.y})`}>
-                    <rect
-                      x={0}
-                      y={0}
-                      width={CARD_W}
-                      height={CARD_H}
-                      rx={12}
-                      fill={cardBg}
-                      stroke={
-                        isFocus ? "#0ea5e9" : isHypothesis ? "#d97706" : "rgba(0,0,0,0.12)"
-                      }
-                      strokeWidth={isFocus ? 2.5 : isHypothesis ? 2 : 1}
-                      strokeDasharray={isHypothesis && !isFocus ? "6 4" : undefined}
-                      filter="url(#pedigree-card-shadow)"
-                    />
-                    <foreignObject x={0} y={0} width={CARD_W} height={CARD_H}>
-                      {/* WebKit bug 23113: any HTML descendant of a foreignObject that gets its own
-                          RenderLayer (position:relative/absolute, isolation, opacity, contain, transform,
-                          backdrop-filter) is painted relative to the SVG root (top-left) instead of this
-                          box on iOS. Keep this subtree free of layer-inducing properties so cards render
-                          in place on iOS WebKit. */}
-                      <div
-                        data-no-pan=""
-                        style={{
-                          display: "flex",
-                          flexDirection: "column",
-                          pointerEvents: "all",
-                          height: CARD_H,
-                          width: CARD_W,
-                          padding: "10px 8px 6px 8px",
-                          boxSizing: "border-box",
-                          overflow: "hidden",
-                          borderRadius: 12,
-                        }}
-                        onPointerDown={(e) => e.stopPropagation()}
-                      >
-                        <div style={{ display: "flex", flexShrink: 0, flexDirection: "row", alignItems: "flex-start", gap: 8 }}>
-                          {photo ? (
-                            <div
-                              style={{
-                                width: 48,
-                                height: 48,
-                                flexShrink: 0,
-                                borderRadius: "50%",
-                                overflow: "hidden",
-                                boxShadow: "0 4px 6px -1px rgba(0,0,0,.1)",
-                              }}
-                            >
-                              <div
-                                style={pedigreeAvatarBgStyle(photo.url, photo.focal ?? [0.5, 0.5], photo.zoom ?? 1)}
-                              />
-                            </div>
-                          ) : null}
-                          <div className={`min-w-0 flex-1 ${photo ? "self-center" : "self-start"}`}>
-                            {href ? (
-                              <Link
-                                href={href}
-                                className="block truncate text-left text-[13px] font-semibold leading-snug decoration-transparent hover:underline"
-                                style={{ color: nameFg }}
-                                title={display}
-                                onPointerDown={(e) => e.stopPropagation()}
-                              >
-                                {truncateName(display, photo ? 24 : 32)}
-                              </Link>
-                            ) : (
-                              <span
-                                className="block truncate text-[13px] font-semibold leading-snug"
-                                style={{ color: nameFg }}
-                                title={display}
-                              >
-                                {truncateName(display, photo ? 24 : 32)}
-                              </span>
-                            )}
-                            <p className="mt-1 text-[11px] leading-snug" style={{ color: mutedFg }}>
-                              {yrs || "—"}
-                            </p>
-                            {rawPlace ? (
-                              <p
-                                className="mt-1.5 line-clamp-2 text-[11px] font-medium leading-snug"
-                                style={{ color: mutedFg }}
-                                title={rawPlace}
-                              >
-                                {rawPlace}
-                              </p>
-                            ) : null}
-                          </div>
-                          <button
-                            type="button"
-                            className={closeCardBtn}
-                            title="Remove this person from the chart and collapse their child, sibling, and spouse expansions (focus card: collapse only)"
-                            aria-label="Remove card from chart"
-                            style={{ alignSelf: "flex-start" }}
-                            onClick={() => {
-                              const cur = urlStateRef.current;
-                              pushUrlRef.current(
-                                anchoredPedigreePan(tree, cur, closeCard(tree, cur, n.id), cur.focus, VIEW_W, VIEW_H, PAD),
-                              );
+                    <g
+                      data-person={n.id}
+                      role="button"
+                      tabIndex={0}
+                      aria-label={`${p.displayName ?? n.id} ${yearRange(p)}`}
+                      className="cursor-pointer outline-none [&:focus-visible>rect]:stroke-sky-600"
+                      onClick={open}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          open();
+                        }
+                      }}
+                    >
+                      <rect
+                        width={CARD_W}
+                        height={CARD_H}
+                        rx={14}
+                        fill={c.bg}
+                        stroke={isSelected || isFocus ? "#0284c7" : unconfirmed ? "#d97706" : "rgba(0,0,0,0.12)"}
+                        strokeWidth={isSelected ? 4 : isFocus ? 3 : unconfirmed ? 2 : 1}
+                        strokeDasharray={unconfirmed && !isSelected && !isFocus ? "6 4" : undefined}
+                      />
+                      {/* WebKit bug 23113: nothing in here may create its own layer (no position,
+                          transform, opacity), or iOS paints it at the SVG origin. */}
+                      <foreignObject width={CARD_W} height={CARD_H} style={{ pointerEvents: "none" }}>
+                        <div
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            alignItems: "center",
+                            boxSizing: "border-box",
+                            height: CARD_H,
+                            padding: "10px 6px 6px",
+                            textAlign: "center",
+                            lineHeight: 1.2,
+                          }}
+                        >
+                          <Avatar person={p} photo={photoInfos[n.id]} size={76} />
+                          <div
+                            style={{
+                              marginTop: 6,
+                              color: c.name,
+                              fontSize: 15,
+                              fontWeight: 650,
+                              display: "-webkit-box",
+                              WebkitLineClamp: 2,
+                              WebkitBoxOrient: "vertical",
+                              overflow: "hidden",
                             }}
                           >
-                            <IconCloseCard />
-                          </button>
+                            {p.displayName ?? n.id}
+                          </div>
+                          <div style={{ marginTop: 3, color: c.muted, fontSize: 13 }}>{yearRange(p)}</div>
+                          <div
+                            style={{
+                              color: c.muted,
+                              fontSize: 12,
+                              maxWidth: "100%",
+                              whiteSpace: "nowrap",
+                              overflow: "hidden",
+                              textOverflow: "ellipsis",
+                            }}
+                          >
+                            {shortPlace(p)}
+                          </div>
                         </div>
-                        <div aria-hidden="true" style={{ flex: 1, minHeight: 0, minWidth: 0 }} />
-                        <div className="flex w-full shrink-0 flex-col gap-1">
-                          {showParentsBtn || showChildrenBtn || showSiblingsBtn || showSpousesBtn ? (
-                            <div className="flex w-full shrink-0 flex-wrap justify-center gap-1">
-                              {[
-                                showParentsBtn ? (
-                                  <button
-                                    key="tb-parents"
-                                    type="button"
-                                    className={`${toolbarSq} ${urlState.parents.has(n.id) ? toolbarBtnOn : toolbarBtnIdle}`}
-                                    title="Show or hide birth parents on the chart"
-                                    aria-label="Toggle parents on chart"
-                                    onClick={() => toggle("parents")}
-                                  >
-                                    <IconParents active={urlState.parents.has(n.id)} />
-                                  </button>
-                                ) : null,
-                                showChildrenBtn ? (
-                                  <button
-                                    key="tb-children"
-                                    type="button"
-                                    className={`${toolbarSq} ${urlState.children.has(n.id) ? toolbarBtnOn : toolbarBtnIdle}`}
-                                    title="Show or hide all children on the chart"
-                                    aria-label="Toggle children on chart"
-                                    onClick={() => toggle("children")}
-                                  >
-                                    <IconChildren active={urlState.children.has(n.id)} />
-                                  </button>
-                                ) : null,
-                                showSiblingsBtn ? (
-                                  <button
-                                    key="tb-siblings"
-                                    type="button"
-                                    className={`${toolbarSq} ${urlState.siblings.has(n.id) ? toolbarBtnOn : toolbarBtnIdle}`}
-                                    title="Show or hide siblings (same parents)"
-                                    aria-label="Toggle siblings on chart"
-                                    onClick={() => toggle("siblings")}
-                                  >
-                                    <IconSiblings active={urlState.siblings.has(n.id)} />
-                                  </button>
-                                ) : null,
-                                showSpousesBtn ? (
-                                  <button
-                                    key="tb-spouses"
-                                    type="button"
-                                    className={`${toolbarSq} ${urlState.spouses.has(n.id) ? toolbarBtnOn : toolbarBtnIdle}`}
-                                    title="Show or hide spouse(s) on the chart"
-                                    aria-label="Toggle spouses on chart"
-                                    onClick={() => toggle("spouses")}
-                                  >
-                                    <IconSpouse active={urlState.spouses.has(n.id)} />
-                                  </button>
-                                ) : null,
-                              ].filter(Boolean)}
-                            </div>
-                          ) : null}
-                          {lineChild || showFocusHere ? (
-                            <div className="flex w-full shrink-0 justify-center gap-1">
-                              {[
-                                lineChild ? (
-                                  <button
-                                    key="tb-line"
-                                    type="button"
-                                    className={`${toolbarWide} min-w-0 flex-1 truncate ${toolbarLineChildBtn}`}
-                                    title={`Show or centre the direct-line child; chart focus (${urlState.focus}) stays the same.`}
-                                    aria-label={`Reveal or centre direct-line child ${lineChild.displayName ?? lineChild.id}`}
-                                    onClick={() => {
-                                      const cur = urlStateRef.current;
-                                      const parentId = n.id;
-                                      if (!cur.children.has(parentId)) {
-                                        const next = clonePedigreeUrlState(cur);
-                                        next.children.add(parentId);
-                                        next.dismissed.delete(lineChild.id);
-                                        pushUrlRef.current(
-                                          anchoredPedigreePan(tree, cur, next, lineChild.id, VIEW_W, VIEW_H, PAD),
-                                        );
-                                      } else {
-                                        const cleared = clonePedigreeUrlState(cur);
-                                        const hadDismissedChild = cleared.dismissed.delete(lineChild.id);
-                                        if (hadDismissedChild) {
-                                          pushUrlRef.current(
-                                            anchoredPedigreePan(
-                                              tree,
-                                              cur,
-                                              cleared,
-                                              lineChild.id,
-                                              VIEW_W,
-                                              VIEW_H,
-                                              PAD,
-                                            ),
-                                          );
-                                        } else {
-                                          pushUrlRef.current(
-                                            recenterPedigreeCameraOnPerson(
-                                              tree,
-                                              cur,
-                                              lineChild.id,
-                                              VIEW_W,
-                                              VIEW_H,
-                                              PAD,
-                                            ),
-                                          );
-                                        }
-                                      }
-                                    }}
-                                  >
-                                    <IconLineDown />
-                                    <span className="min-w-0 truncate">{lineChildButtonLabel(lineChild)}</span>
-                                  </button>
-                                ) : null,
-                                showFocusHere ? (
-                                  <button
-                                    key="tb-focus"
-                                    type="button"
-                                    className={
-                                      lineChild
-                                        ? `${toolbarSq} ${toolbarBtnIdle}`
-                                        : `${toolbarWide} flex-1 ${toolbarBtnIdle}`
-                                    }
-                                    title="Set this person as chart focus"
-                                    aria-label="Set chart focus here"
-                                    onClick={() => setFocusHere()}
-                                  >
-                                    <IconFocus />
-                                  </button>
-                                ) : null,
-                              ].filter(Boolean)}
-                            </div>
-                          ) : null}
-                        </div>
-                      </div>
-                    </foreignObject>
+                      </foreignObject>
+                    </g>
+                    {/* As in the panel: offered only when pressing it changes what is on screen. */}
+                    {siblings.length > 0 && (siblingsOpen || !siblingsShown) ? (
+                      <CardButton
+                        id={n.id}
+                        x={17}
+                        on={siblingsOpen}
+                        label={`${siblingsOpen ? "Hide" : "Show"} brothers and sisters of ${name}`}
+                        onPress={() => toggle("siblings", n.id)}
+                      >
+                        <g fill={siblingsOpen ? "#fff" : "#0369a1"}>
+                          <circle cx={-3.5} cy={-3} r={2.8} />
+                          <circle cx={4} cy={-2} r={2.4} />
+                          <path d="M -8.5 6 a 5 5.5 0 0 1 10 0 Z M 1.5 6 a 4 4.5 0 0 1 7 -2.5 l 0 2.5 Z" />
+                        </g>
+                      </CardButton>
+                    ) : null}
+                    {!isFocus ? (
+                      <CardButton id={n.id} x={CARD_W - 17} label={`Remove ${name} from view`} onPress={() => remove(n.id)}>
+                        <path d="M -4.5 -4.5 L 4.5 4.5 M 4.5 -4.5 L -4.5 4.5" stroke="#3f3f46" strokeWidth={2} />
+                      </CardButton>
+                    ) : null}
+                    {hiddenParents ? (
+                      <g
+                        data-person={n.id}
+                        role="button"
+                        tabIndex={0}
+                        aria-label={`Show parents of ${p.displayName ?? n.id}`}
+                        className="cursor-pointer outline-none [&:focus-visible>rect]:stroke-sky-600"
+                        transform={`translate(${CARD_W / 2 - 48},${-TAB_H + 3})`}
+                        onClick={() => {
+                          anchorRef.current = n.id;
+                          const next = clonePedigreeUrlState(state);
+                          next.parents.add(n.id);
+                          for (const x of parents) next.dismissed.delete(x.id);
+                          push(next);
+                        }}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter") (e.currentTarget as SVGGElement).dispatchEvent(new MouseEvent("click", { bubbles: true }));
+                        }}
+                      >
+                        <rect width={96} height={24} rx={12} fill="#fff" stroke="#a1a1aa" />
+                        <text x={48} y={16.5} textAnchor="middle" fontSize={13} fontWeight={600} fill="#0369a1">
+                          + parents
+                        </text>
+                      </g>
+                    ) : null}
+                    {hiddenKids > 0 || kidsOpen ? (
+                      <g
+                        data-person={n.id}
+                        role="button"
+                        tabIndex={0}
+                        aria-label={`${kidsOpen ? "Hide" : "Show"} children of ${name}`}
+                        aria-pressed={kidsOpen}
+                        className="cursor-pointer outline-none [&:focus-visible>rect]:stroke-sky-600"
+                        transform={`translate(${CARD_W / 2 - 52},${CARD_H - 3})`}
+                        onClick={() => toggle("children", n.id)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            toggle("children", n.id);
+                          }
+                        }}
+                      >
+                        <rect width={104} height={24} rx={12} fill={kidsOpen ? "#0369a1" : "#fff"} stroke="#a1a1aa" />
+                        <text x={52} y={16.5} textAnchor="middle" fontSize={13} fontWeight={600} fill={kidsOpen ? "#fff" : "#0369a1"}>
+                          {kidsText}
+                        </text>
+                      </g>
+                    ) : null}
                   </g>
                 );
               })}
             </g>
           </g>
         </svg>
+        {panelId ? (
+          <PersonPanel
+            tree={tree}
+            photoInfos={photoInfos}
+            id={panelId}
+            state={state}
+            visible={visible}
+            onToggle={toggle}
+            onFocus={focusOn}
+            onRemove={remove}
+            onClose={() => setSelected(null)}
+          />
+        ) : (
+          <p className="pointer-events-none absolute bottom-2 left-3 text-xs text-zinc-400">
+            Click a person for their story and relatives. Drag to move, scroll to zoom.
+          </p>
+        )}
       </div>
-
-      <p className="mt-3 text-center text-xs text-zinc-400">
-        Chart focus: <span className="font-mono text-zinc-500">{urlState.focus}</span> ·{" "}
-        <strong className="font-medium text-zinc-500">Line ↓</strong> reveals/centres the direct-line child (focus id unchanged) ·
-        rings = spouse ·{" "}
-        <strong className="font-medium text-zinc-500">×</strong> removes that card (ego stays put) ·
-        Card fill = fan-chart colours ·{" "}
-        <span className="font-mono">?parents=</span> empty = focus only · URL stores branches and{" "}
-        <span className="font-mono">k</span>/<span className="font-mono">x</span>/<span className="font-mono">y</span>
-      </p>
     </div>
   );
 }
 
-/** URL + SVG foreignObject: render only after mount so SSR/hydration match and `useSearchParams` is stable. */
-export function PedigreeChart(props: { tree: FamilyTree; photoInfos: Record<string, PhotoInfo | null> }) {
+const PHONE_QUERY = "(max-width: 639px)";
+
+function subscribePhone(onChange: () => void) {
+  const mq = window.matchMedia(PHONE_QUERY);
+  mq.addEventListener("change", onChange);
+  return () => mq.removeEventListener("change", onChange);
+}
+
+function PedigreeChartLoaded({ tree, photoInfos }: { tree: FamilyTree; photoInfos: PhotoMap }) {
+  const paramStr = useSearchParams().toString();
+  const router = useRouter();
+  const pathname = usePathname();
+  const phone = useSyncExternalStore(subscribePhone, () => window.matchMedia(PHONE_QUERY).matches, () => false);
+  const state = useMemo(() => parsePedigreeSearchParams(new URLSearchParams(paramStr), tree), [paramStr, tree]);
+
+  const push = useCallback(
+    (next: PedigreeUrlState) =>
+      router.push(`${pathname}?${serializePedigreeSearchParams({ ...next, k: 1, x: 0, y: 0 })}`, { scroll: false }),
+    [pathname, router],
+  );
+  const onFocus = useCallback((id: string) => push(pedigreeStateForNewFocus(tree, state, id)), [push, tree, state]);
+
+  if (phone) return <PedigreePhone tree={tree} photoInfos={photoInfos} focus={state.focus} onFocus={onFocus} />;
+  return <PedigreeCanvas tree={tree} photoInfos={photoInfos} state={state} push={push} onFocus={onFocus} />;
+}
+
+/** Depends on the URL and the screen width, so render only after mount. */
+export function PedigreeChart(props: { tree: FamilyTree; photoInfos: PhotoMap }) {
   const mounted = useSyncExternalStore(
     () => () => {},
     () => true,
     () => false,
   );
-  if (!mounted) {
-    return (
-      <div className="relative w-full">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1">
-          <div>
-            <h1 className="font-serif text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl">Pedigree tree</h1>
-            <p className="max-w-2xl text-xs text-zinc-500 sm:text-sm">Loading chart…</p>
-          </div>
-        </div>
-        <div
-          className="overflow-hidden rounded-lg border border-zinc-200 bg-zinc-100"
-          style={{ maxHeight: "min(88vh, 1680px)", minHeight: "min(88vh, 1680px)" }}
-          aria-busy
-        />
-      </div>
-    );
-  }
+  if (!mounted) return <div className="flex-1 bg-zinc-50" aria-busy />;
   return <PedigreeChartLoaded {...props} />;
-}
-
-function truncateName(s: string, max: number): string {
-  const t = s.trim();
-  if (t.length <= max) return t;
-  return `${t.slice(0, Math.max(1, max - 1))}…`;
 }

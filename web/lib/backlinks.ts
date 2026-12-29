@@ -86,6 +86,17 @@ function scanDir(
     const href = `${routePrefix}/${encodeURIComponent(slug)}`;
     const backlink: Backlink = { title, href, kind };
 
+    const timeline = path.join(dir, `${slug}.timeline.json`);
+    // Timeline events cite sources as `/sources/<slug>`.
+    const cited = fs.existsSync(timeline)
+      ? new Set(
+          Array.from(
+            fs.readFileSync(timeline, "utf8").matchAll(/"\/sources\/([^/"#]+)/g),
+            (m) => m[1]!,
+          ),
+        )
+      : new Set<string>();
+
     const linkPattern = /\[[^\]]*\]\(([^)]+)\)/g;
     let match: RegExpExecArray | null;
     const seen = new Set<string>();
@@ -109,7 +120,35 @@ function scanDir(
         map.set(`card:${cardSlug}`, arr);
       }
     }
+
+    for (const s of cited) {
+      // A one-part source route can be a citation card or a corpus bundle.
+      for (const key of [`corpus:${s}`, `card:${s}`]) {
+        if (seen.has(key)) continue;
+        const arr = map.get(key) ?? [];
+        arr.push(backlink);
+        map.set(key, arr);
+      }
+    }
   }
+}
+
+/** People the bundle's own notes link to. */
+function peopleNamedIn(corpusSlug: string): Backlink[] {
+  const notes = repoPath("sources", "corpus", corpusSlug, "reference.md");
+  if (!fs.existsSync(notes)) return [];
+  const out: Backlink[] = [];
+  for (const m of fs.readFileSync(notes, "utf8").matchAll(/\]\((?:\.\.\/)+people\/([^)#\s]+)\.md/g)) {
+    const slug = m[1]!;
+    const page = repoPath("people", `${slug}.md`);
+    if (!fs.existsSync(page)) continue;
+    out.push({
+      title: firstH1(fs.readFileSync(page, "utf8")) ?? titleFromSlug(slug),
+      href: `/people/${encodeURIComponent(slug)}`,
+      kind: "people",
+    });
+  }
+  return out;
 }
 
 function buildBacklinkMap(): BacklinkMap {
@@ -150,6 +189,7 @@ export function getSourceBacklinks(
   }
   for (const cs of corpusSlugs) {
     for (const bl of cached.get(`corpus:${cs}`) ?? []) add(bl);
+    for (const bl of peopleNamedIn(cs)) add(bl);
   }
   out.sort((a, b) => a.title.localeCompare(b.title));
   return out;

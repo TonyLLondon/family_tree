@@ -11,13 +11,15 @@ export default function TopicsHubPage() {
     .sort((a, b) => a.localeCompare(b));
 
   const items: BrowseItem[] = slugs.map((slug) => {
-    const { title, blurb, heroImage } = readTopicCard(slug);
+    const { title, blurb, heroImage, heroFocal, credit } = readTopicCard(slug);
     return {
       id: slug,
       title,
       subtitle: blurb || undefined,
       href: `/topics/${encodeURIComponent(slug)}`,
       heroImage: heroImage ? photoPublicPath(heroImage) : undefined,
+      heroFocal,
+      credit,
     };
   });
 

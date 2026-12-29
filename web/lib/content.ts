@@ -27,6 +27,7 @@ const NON_BIOGRAPHICAL_PEOPLE_SLUGS = new Set([
 export function getPeopleSlugs(): string[] {
   const dir = repoPath("people");
   return listMdFiles(dir)
+    .filter((f) => !NON_BIOGRAPHICAL_PEOPLE_SLUGS.has(path.basename(f, ".md")))
     .filter((f) => {
       const raw = fs.readFileSync(f, "utf8");
       const { data } = matter(raw);
@@ -35,9 +36,8 @@ export function getPeopleSlugs(): string[] {
     .map((f) => path.basename(f, ".md"));
 }
 
-/** Person files under `people/*.md` minus planning stubs (for site stats). */
 export function countBiographicalPersonPages(): number {
-  return getPeopleSlugs().filter((s) => !NON_BIOGRAPHICAL_PEOPLE_SLUGS.has(s)).length;
+  return getPeopleSlugs().length;
 }
 
 export function getStorySlugs(): string[] {

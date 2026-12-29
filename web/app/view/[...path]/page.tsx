@@ -215,7 +215,7 @@ function MarkdownView({
       <main
         id="main-content"
         tabIndex={-1}
-        className="mx-auto min-w-0 max-w-6xl flex-1 px-4 py-8 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
+        className="mx-auto w-full min-w-0 max-w-6xl flex-1 px-4 py-8 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
       >
         <FileHeader filePath={filePath} rawUrl={rawUrl} />
         {hasFrontmatter && <FrontmatterTable data={data} />}
@@ -243,7 +243,7 @@ function YamlView({
       <main
         id="main-content"
         tabIndex={-1}
-        className="mx-auto min-w-0 max-w-6xl flex-1 px-4 py-8 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
+        className="mx-auto w-full min-w-0 max-w-6xl flex-1 px-4 py-8 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
       >
         <FileHeader filePath={filePath} rawUrl={rawUrl} />
         <div className="overflow-x-auto rounded-lg border border-zinc-200 bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900">

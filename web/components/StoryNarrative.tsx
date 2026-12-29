@@ -439,7 +439,7 @@ export function StoryNarrative({
         {/* text panel */}
         <div
           ref={textRef}
-          className="flex-1 overflow-y-auto overscroll-contain border-t border-white/4 md:border-t-0 md:border-l md:border-white/6 pb-16 md:pb-0"
+          className="story-dark flex-1 overflow-y-auto overscroll-contain border-t border-white/4 md:border-t-0 md:border-l md:border-white/6 pb-16 md:pb-0"
           style={{ WebkitOverflowScrolling: "touch" }}
         >
           {sec ? (

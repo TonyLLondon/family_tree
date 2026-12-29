@@ -121,7 +121,7 @@ export function FamilyMap({ data }: { data: MapData }) {
   );
 
   return (
-    <div className="relative flex flex-1 flex-col">
+    <div className="relative flex min-h-0 flex-1 flex-col">
       {/* Filter bar */}
       <div className="flex flex-wrap items-center gap-3 border-b border-zinc-200/80 bg-white px-4 py-2 text-sm">
         <span className="font-medium text-zinc-700">Show:</span>
@@ -153,14 +153,13 @@ export function FamilyMap({ data }: { data: MapData }) {
         </button>
       </div>
 
-      <div className="relative flex flex-1">
+      <div className="relative flex min-h-0 flex-1 overflow-hidden">
         {/* Map */}
-        <div className="flex-1">
+        <div className="relative min-h-0 flex-1">
           <MapContainer
             center={INITIAL_CENTER}
             zoom={INITIAL_ZOOM}
-            className="h-full w-full"
-            style={{ minHeight: "calc(100dvh - 110px)" }}
+            className="absolute inset-0 bg-[#aad3df]!"
             scrollWheelZoom
             zoomControl
           >
@@ -288,7 +287,7 @@ function PopupContent({
                     </span>
                   ) : p.date ? (
                     <span className="ml-1 text-zinc-400">
-                      ({p.date.slice(0, 4)})
+                      ({p.date.match(/\d{4}/)?.[0] ?? p.date})
                     </span>
                   ) : null}
                 </li>

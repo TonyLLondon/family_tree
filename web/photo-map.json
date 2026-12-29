@@ -18,7 +18,7 @@
   "I54":   { "src": "media/images/portraits/simeone-gilberto-addobbati-uniform.jpg", "focal": [0.46, 0.18], "zoom": 3.1 },
   "I27":   { "src": "media/images/portraits/vittoria-carobbi.jpg", "focal": [0.47, 0.26], "zoom": 3.2 },
   "I28":   { "src": "media/images/portraits/lily-cushen-studio-portrait-c1910s.jpg", "focal": [0.42, 0.31], "zoom": 3.2 },
-  "I52":   { "src": "media/docs/Young man black shirt arms crossed purple studio portrait.jpg", "focal": [0.45, 0.25] },
+  "I52":   null,
   "I75":   { "src": "media/images/portraits/pietro-addobbati-golden-spur-1769.jpg", "focal": [0.25, 0.36], "zoom": 2.7 },
   "I76":   { "src": "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg", "focal": [0.27, 0.49], "zoom": 3.4 },
   "I77":   { "src": "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg", "focal": [0.77, 0.26], "zoom": 3.5 },

@@ -35,6 +35,9 @@ export function extractFirstHeading(markdownBody: string): string | null {
 export function sanitizeCardSnippet(s: string): string {
   return s
     .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/!\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g, " ")
+    .replace(/\[((?:[^\[\]]|\[[^\]]*\])*)\]\((?:[^()]|\([^()]*\))*\)/g, "$1")
+    .replace(/<(https?:[^>]+)>/g, "$1")
     .replace(/\*\*([^*]+)\*\*/g, "$1")
     .replace(/\*([^*]+)\*/g, "$1")
     .replace(/`[^`]+`/g, "")
@@ -58,7 +61,7 @@ export function extractBlurb(markdownBody: string, maxLen = 220): string {
     if (/^[-*_]{3,}$/.test(t)) continue;
     if (/^<!--/.test(t) || /-->$/.test(t)) continue;
     buf.push(t);
-    if (buf.join(" ").length >= maxLen) break;
+    if (sanitizeCardSnippet(buf.join(" ")).length >= maxLen) break;
   }
   let s = sanitizeCardSnippet(buf.join(" "));
   if (s.length > maxLen) s = s.slice(0, maxLen - 1).trimEnd() + "…";
@@ -108,20 +111,37 @@ export function extractFirstImage(markdownBody: string): string | null {
   return linkImg ? linkImg[1] : null;
 }
 
-export function readTopicCard(slug: string): { title: string; blurb: string; heroImage: string | null } {
+/**
+ * An article's relative picture link as a repo path, or null if it leaves the repo.
+ * Plain string work: `path.resolve` on a runtime value makes the build trace the whole project.
+ */
+function repoRelative(folder: string, link: string): string | null {
+  const rel = path.posix.normalize(`${folder}/${decodeURIComponent(link)}`);
+  return rel.startsWith("..") ? null : rel;
+}
+
+export function readTopicCard(slug: string): {
+  title: string;
+  blurb: string;
+  heroImage: string | null;
+  heroFocal?: [number, number];
+  credit?: string;
+} {
   const abs = repoPath("topics", `${slug}.md`);
   if (!fs.existsSync(abs)) return { title: titleFromSlug(slug), blurb: "", heroImage: null };
   const parsed = readMd(abs);
   const h1 = extractFirstHeading(parsed.content);
   const rawImg = extractFirstImage(parsed.content);
-  let heroImage: string | null = null;
-  if (rawImg) {
-    const decoded = decodeURIComponent(rawImg);
-    heroImage = path.resolve(path.dirname(abs), decoded);
-    const rel = path.relative(repoPath(), heroImage);
-    heroImage = rel.startsWith("..") ? null : rel;
-  }
-  return { title: h1 ?? titleFromSlug(slug), blurb: extractBlurb(parsed.content), heroImage };
+  const heroImage = rawImg ? repoRelative("topics", rawImg) : null;
+  // A card picture chosen in frontmatter wins over the first picture in the article.
+  const { card_image, card_focal, card_credit } = parsed.data;
+  return {
+    title: h1 ?? titleFromSlug(slug),
+    blurb: extractBlurb(parsed.content),
+    heroImage: typeof card_image === "string" ? card_image : heroImage,
+    heroFocal: Array.isArray(card_focal) ? (card_focal as [number, number]) : undefined,
+    credit: typeof card_credit === "string" ? card_credit : undefined,
+  };
 }
 
 export function readStoryCard(slug: string): { title: string; blurb: string; heroImage: string | null } {
@@ -130,13 +150,7 @@ export function readStoryCard(slug: string): { title: string; blurb: string; her
   const parsed = readMd(abs);
   const h1 = extractFirstHeading(parsed.content);
   const rawImg = extractFirstImage(parsed.content);
-  let heroImage: string | null = null;
-  if (rawImg) {
-    const decoded = decodeURIComponent(rawImg);
-    heroImage = path.resolve(path.dirname(abs), decoded);
-    const rel = path.relative(repoPath(), heroImage);
-    heroImage = rel.startsWith("..") ? null : rel;
-  }
+  const heroImage = rawImg ? repoRelative("stories", rawImg) : null;
   return { title: h1 ?? titleFromSlug(slug), blurb: extractBlurb(parsed.content), heroImage };
 }
 
@@ -145,7 +159,7 @@ export function readCorpusCard(slug: string): { title: string; blurb: string } {
   if (!fs.existsSync(base)) return { title: titleFromSlug(slug), blurb: "" };
   const candidates = ["reference.md", "README.md", "extracted.web.md", "extracted.pdf.md"];
   for (const name of candidates) {
-    const p = path.join(base, name);
+    const p = path.join(/*turbopackIgnore: true*/ base, name);
     if (fs.existsSync(p)) {
       const parsed = readMd(p);
       const h1 = extractFirstHeading(parsed.content);
@@ -169,7 +183,7 @@ export function readResearchOrManualCard(
   segments: string[]
 ): { title: string; blurb: string } {
   if (segments.length === 0) return { title: kind === "research" ? "Research" : "Manual", blurb: "" };
-  const abs = path.join(repoPath(kind), ...segments) + ".md";
+  const abs = path.join(/*turbopackIgnore: true*/ repoPath(kind), ...segments) + ".md";
   if (!fs.existsSync(abs)) {
     return { title: titleFromSlug(segments[segments.length - 1] ?? ""), blurb: segments.join(" / ") };
   }

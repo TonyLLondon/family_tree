@@ -11,6 +11,8 @@ export type BrowseItem = {
   meta?: string;
   heroImage?: string | null;
   heroFocal?: [number, number];
+  /** Attribution shown on the card picture when its licence asks for one. */
+  credit?: string;
   /** When set, enables chip row; items are filtered by exact match on this key. */
   filterKey?: string;
 };
@@ -161,7 +163,7 @@ export function BrowseGrid({
       {filterChips.length > 0 ? (
         <div className="mb-6 rounded-xl border border-zinc-200/80 bg-zinc-50/80 px-3 py-3 sm:px-4">
           <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">{filterTitle}</p>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] *:shrink-0 *:whitespace-nowrap sm:flex-wrap sm:overflow-visible">
             <button
               type="button"
               onClick={() => setActiveFilter(null)}
@@ -198,7 +200,7 @@ export function BrowseGrid({
         <>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((it) => (
-              <li key={it.id}>
+              <li key={it.id} className="min-w-0 wrap-anywhere">
                 {it.heroImage ? (
                   <Link
                     href={it.href}
@@ -223,6 +225,7 @@ export function BrowseGrid({
                       {it.subtitle && (
                         <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-white/75">{it.subtitle}</p>
                       )}
+                      {it.credit && <p className="mt-1 text-[10px] text-white/60">{it.credit}</p>}
                     </div>
                   </Link>
                 ) : (
@@ -239,7 +242,7 @@ export function BrowseGrid({
                       </span>
                     </span>
                     {it.meta ? <p className="mt-1 text-xs font-medium uppercase tracking-wide text-zinc-400">{it.meta}</p> : null}
-                    {it.subtitle ? <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-zinc-600">{it.subtitle}</p> : null}
+                    {it.subtitle ? <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-600">{it.subtitle}</p> : null}
                   </Link>
                 )}
               </li>

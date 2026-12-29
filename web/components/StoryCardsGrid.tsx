@@ -72,7 +72,7 @@ export function StoryCardsGrid({ cards }: { cards: StoryCardData[] }) {
                     style={card.heroFocal ? { objectPosition: `${Math.round(card.heroFocal[0] * 100)}% ${Math.round(card.heroFocal[1] * 100)}%` } : undefined}
                     draggable={false}
                   />
-                  <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-black/10" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/60 to-black/10" />
                   <div className="relative z-10 p-6 md:p-8">
                     {card.era && (
                       <span className="mb-2 inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">

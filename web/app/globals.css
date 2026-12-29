@@ -108,3 +108,24 @@ h1, h2, h3 {
     font-size: max(16px, 1em);
   }
 }
+
+/* Story text panel is dark: the article's own prose colours are for white pages. */
+.story-dark {
+  color-scheme: dark;
+}
+.story-dark .prose {
+  --tw-prose-body: #a8a29e;
+  --tw-prose-headings: #f5f5f4;
+  --tw-prose-bold: #e7e5e4;
+  --tw-prose-bullets: #78716c;
+  --tw-prose-counters: #a8a29e;
+  --tw-prose-quotes: #d6d3d1;
+  --tw-prose-captions: #a8a29e;
+  --tw-prose-code: #e7e5e4;
+  --tw-prose-hr: #44403c;
+  --tw-prose-th-borders: #57534e;
+  --tw-prose-td-borders: #44403c;
+}
+.story-dark .prose a {
+  color: #fcd34d;
+}

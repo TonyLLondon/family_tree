@@ -81,6 +81,8 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
     source.corpusSlugs,
   );
 
+  const shownImages = source.facsimiles.map((f) => f.src);
+
   const kindRaw =
     source.cardFrontmatter?.kind ??
     source.cardFrontmatter?.source_type ??
@@ -154,6 +156,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
               <MarkdownContent
                 content={stripFirstH1(source.cardContent)}
                 filePath={source.cardFilePath}
+                shownImages={shownImages}
               />
             </div>
           </section>
@@ -173,6 +176,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
         {source.original && (
           <BodySection
             body={source.original}
+            shownImages={shownImages}
             heading="Transcription"
             tone="primary"
           />
@@ -182,6 +186,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
         {source.translation && (
           <BodySection
             body={source.translation}
+            shownImages={shownImages}
             heading="Translation"
             tone="primary"
           />
@@ -191,6 +196,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
         {source.reference && (
           <BodySection
             body={source.reference}
+            shownImages={shownImages}
             heading="What this record shows"
             tone="secondary"
           />
@@ -200,6 +206,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
         {source.extract && (
           <BodySection
             body={source.extract}
+            shownImages={shownImages}
             heading={source.extract.label}
             tone="secondary"
             ingestNotice
@@ -257,7 +264,8 @@ function FacsimileGallery({ facsimiles }: { facsimiles: FacsimileImage[] }) {
                 loading="lazy"
               />
             </a>
-            {f.alt && (
+            {/* A bare file name is no caption. */}
+            {/\s/.test(f.alt) && (
               <figcaption className="mt-1.5 text-xs text-zinc-500">
                 {f.alt}
               </figcaption>
@@ -383,7 +391,9 @@ function BodySection({
   tone,
   collapsible = false,
   ingestNotice = false,
+  shownImages,
 }: {
+  shownImages: string[];
   body: SourceBodyContent;
   heading: string;
   tone: "primary" | "secondary";
@@ -407,6 +417,7 @@ function BodySection({
         <MarkdownContent
           content={stripFirstH1(body.content)}
           filePath={body.filePath}
+          shownImages={shownImages}
         />
       </div>
     </>
@@ -463,7 +474,7 @@ const KIND_LABELS: Record<string, string> = {
 function BacklinksSection({ backlinks }: { backlinks: Backlink[] }) {
   return (
     <section className="mb-10">
-      <h2 className="mb-4 text-lg font-bold text-zinc-900">Referenced by</h2>
+      <h2 className="mb-4 text-lg font-bold text-zinc-900">Related pages</h2>
       <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {backlinks.map((bl) => (
           <Link

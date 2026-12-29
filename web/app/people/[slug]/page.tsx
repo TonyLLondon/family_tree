@@ -2,9 +2,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarkdownContent } from "@/components/MarkdownContent";
 import { ClickableImage } from "@/components/ClickableImage";
+import { JumpNav, type JumpLink } from "@/components/JumpNav";
+import { headingId } from "@/lib/headingId";
 import { PageShell } from "@/components/PageShell";
 import { PersonTimeline } from "@/components/PersonTimeline";
 import { getPeopleSlugs, readMarkdownFile } from "@/lib/content";
+import { stripInlineMarkdown } from "@/lib/browse";
+import { formatDate } from "@/lib/dates";
+import { yearRange } from "@/lib/pedigreeLayout";
 import { repoPath } from "@/lib/paths";
 import { loadPersonTimeline } from "@/lib/personTimeline";
 import { photoInfoForPerson } from "@/lib/photos";
@@ -18,24 +23,9 @@ export function generateStaticParams() {
   return getPeopleSlugs().map((slug) => ({ slug }));
 }
 
-function yearFromTreeDate(d: string | undefined): string | null {
-  if (!d) return null;
-  const m = d.match(/^(\d{4})/);
-  return m ? m[1] : null;
-}
-
-function personYearLabel(person: Person): string | null {
-  const b = yearFromTreeDate(person.birthDate);
-  const d = yearFromTreeDate(person.deathDate);
-  if (b && d) return `${b}–${d}`;
-  if (b) return `b. ${b}`;
-  if (d) return `d. ${d}`;
-  return null;
-}
-
 function PersonLink({ person }: { person: Person }) {
   const slug = personSlugFromPage(person.personPage);
-  const years = personYearLabel(person);
+  const years = yearRange(person);
   const inner = (
     <>
       {person.displayName}
@@ -86,17 +76,17 @@ function mergeVitals(person: Person | undefined, fm: Vitals): Vitals {
 function VitalsLine({ vitals }: { vitals: Vitals }) {
   const parts: string[] = [];
   if (vitals.birthDate) {
-    let s = `b. ${vitals.birthDate}`;
+    let s = `Born ${formatDate(vitals.birthDate)}`;
     if (vitals.birthPlace) s += `, ${vitals.birthPlace}`;
     parts.push(s);
   }
   if (vitals.deathDate) {
-    let s = `d. ${vitals.deathDate}`;
+    let s = `Died ${formatDate(vitals.deathDate)}`;
     if (vitals.deathPlace) s += `, ${vitals.deathPlace}`;
     parts.push(s);
   }
   if (vitals.burialPlace) {
-    parts.push(`bur. ${vitals.burialPlace}`);
+    parts.push(`Buried ${vitals.burialPlace}`);
   }
   if (parts.length === 0) return null;
   return <p className="text-sm text-zinc-500">{parts.join(" · ")}</p>;
@@ -104,6 +94,61 @@ function VitalsLine({ vitals }: { vitals: Vitals }) {
 
 function stripLeadingH1(md: string): string {
   return md.replace(/^\s*#\s+.+\n+/, "");
+}
+
+/** Spellings shown before the rest are folded away. */
+const NAMES_SHOWN = 2;
+
+function AlsoKnownAs({ names }: { names: string[] }) {
+  const plain = names.map(stripInlineMarkdown);
+  const rest = plain.slice(NAMES_SHOWN);
+  return (
+    <div className="mt-1 text-sm text-zinc-500">
+      <p>Also known as {plain.slice(0, NAMES_SHOWN).join(" · ")}</p>
+      {rest.length > 0 ? (
+        <details>
+          <summary className="cursor-pointer py-1 text-sky-700">
+            {rest.length} more {rest.length === 1 ? "name" : "names"}
+          </summary>
+          <ul className="list-disc space-y-0.5 pl-5">
+            {rest.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+    </div>
+  );
+}
+
+/** Sections that are working notes rather than the life story, folded into one panel. */
+const FOLDED = /^## (Open questions|Source acquisition)\b.*\n/i;
+const FOLDED_LABEL = "What we don't know yet";
+
+/** The article, split into what reads in order and what goes in the closing panel. */
+function articleSections(md: string): { story: string; notes: string } {
+  let story = "";
+  let notes = "";
+  for (const text of md.split(/^(?=## )/m)) {
+    const heading = text.match(FOLDED);
+    if (!heading) story += text;
+    else {
+      const sub = /acquisition/i.test(heading[1]) ? "### Where else to look\n" : "";
+      notes += `${sub}${text.replace(FOLDED, "")}\n\n`;
+    }
+  }
+  return { story, notes };
+}
+
+function jumpLinks(md: string, hasTimeline: boolean): JumpLink[] {
+  const { story, notes } = articleSections(md);
+  const links = [...story.matchAll(/^## +(.+?)\s*$/gm)].map(([, raw]) => {
+    const text = stripInlineMarkdown(raw);
+    return { id: headingId(text), label: text.replace(/\s*\([^)]*\)$/, "") };
+  });
+  if (hasTimeline) links.unshift({ id: "timeline", label: "Timeline" });
+  if (notes) links.push({ id: "open-questions", label: FOLDED_LABEL });
+  return links;
 }
 
 function FamilyLinks({
@@ -168,6 +213,8 @@ export default async function PersonPage({ params }: Props) {
   const vitals = mergeVitals(person, vitalsFromFrontmatter(parsed.data));
   const articleContent = stripLeadingH1(parsed.content);
   const timeline = loadPersonTimeline(slug);
+  const links = jumpLinks(articleContent, Boolean(timeline));
+  const { story, notes } = articleSections(articleContent);
 
   return (
     <PageShell title={title} hideHeader>
@@ -213,17 +260,22 @@ export default async function PersonPage({ params }: Props) {
                   {subtitle}
                 </p>
               )}
-              {aka && aka.length > 0 && (
-                <p className="mt-0.5 text-sm italic text-zinc-400">
-                  {aka.join(" · ")}
-                </p>
-              )}
+              {aka && aka.length > 0 && <AlsoKnownAs names={aka} />}
               {role && (
                 <p className="mt-1 text-sm font-medium text-zinc-500">{role}</p>
               )}
             </div>
 
             <VitalsLine vitals={vitals} />
+
+            {treeId && tree.people[treeId] ? (
+              <Link
+                href={`/chart/pedigree?focus=${encodeURIComponent(treeId)}`}
+                className="flex min-h-11 items-center self-start rounded-lg border border-zinc-300 px-3 text-sm font-semibold text-sky-700 hover:border-sky-300 hover:bg-sky-50"
+              >
+                Show in the family tree
+              </Link>
+            ) : null}
 
             {hasFamily && (
               <div className="flex flex-col gap-2 border-t border-zinc-100 pt-3">
@@ -244,11 +296,21 @@ export default async function PersonPage({ params }: Props) {
         </div>
       </section>
 
+      {links.length >= 3 ? <JumpNav links={links} /> : null}
+
       {timeline ? <PersonTimeline timeline={timeline} /> : null}
 
       {/* Article body */}
       <article className="mx-auto min-w-0 max-w-prose">
-        <MarkdownContent content={articleContent} filePath={parsed.filePath} />
+        <MarkdownContent content={story} filePath={parsed.filePath} />
+        {notes ? (
+          <details id="open-questions" className="scroll-mt-20 my-8 rounded-xl border border-zinc-200 bg-zinc-50/60 px-4">
+            <summary className="cursor-pointer py-3 font-semibold text-zinc-800">{FOLDED_LABEL}</summary>
+            <div className="pb-4">
+              <MarkdownContent content={notes} filePath={parsed.filePath} />
+            </div>
+          </details>
+        ) : null}
       </article>
     </PageShell>
   );
