@@ -15,7 +15,7 @@ children:
 
 Christopher Knight was the husband of [Lacy](lacy.md) and father of [Eliza Knight](eliza-knight.md). He was born about 1746 at Brickfield, Limerick, Ireland. A **Christopher Knight** of Brickfield appears in the index of Irish wills and administrations under **1799** and again under **1814**.
 
-He may be the **Sir Christopher Knight** of Brickfield and Ballyvodane who [left no surviving sons](../sources/corpus/landed-estates-knight-brickfield/reference.md), son of James Knight of Newtown and Elizabeth Gubbins. No record yet confirms this. [Deeds](../sources/corpus/deeds-index-knight-brickfield/reference.md) show Sir Christopher marrying in 1765 and leaving land to a grandchild by 1816, which makes him old to be the father of a woman who married in 1832. He may belong one generation further back.
+He may be the **Sir Christopher Knight** of Brickfield and Ballyvodane who [left no surviving sons](../sources/corpus/landed-estates-knight-brickfield/reference.md), son of James Knight of Newtown and Elizabeth Gubbins. No record yet confirms this. [Deeds](../sources/corpus/deeds-index-knight-brickfield/reference.md) show that Sir Christopher had died by December 1815, leaving land to a grandchild, Dorcas Sanders, who was then about to marry. That makes him likelier to be the grandfather than the father of a woman who married in 1832.
 
 ## Family
 

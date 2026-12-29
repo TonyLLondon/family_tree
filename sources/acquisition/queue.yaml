@@ -823,4 +823,35 @@ items:
     access:
       repository: tna
       site: The National Archives (RG 6/1384, RG 6/1246); bmdregisters.co.uk
-      practical: Free index read with scripts/bmdregisters_search.py; full details and page images cost 5 credits each. Also needed: Joseph Ayrey x Ann Braithwaite, 1692 (RG 6/1246) and 1698 (RG 6/1384)
+      practical: "Free index read with scripts/bmdregisters_search.py; full details and page images cost 5 credits each. Also needed: Joseph Ayrey x Ann Braithwaite, 1692 (RG 6/1246) and 1698 (RG 6/1384)"
+
+  # —— Knight of Brickfield / Registry of Deeds memorial images ——
+  - id: deeds-memorial-480737-settlement-1816-sanders-knight
+    title: Registry of Deeds memorial 480737 (main index 569969) — settlement 23 Dec 1815, registered 30 Apr 1816; Dorcas Sanders, grandfather Sir Christopher Knight
+    status: open
+    priority: P2
+    corpus_slug: deeds-index-knight-brickfield
+    access:
+      repository: nli
+      site: Registry of Deeds, Dublin (memorial image linked from the Registry of Deeds Index Project page; the image itself is on FamilySearch)
+      practical: The volunteer abstract is read. The image was not requested, because it is reached through FamilySearch, which was barred for this read. Needed to confirm the mother of Dorcas Sanders.
+
+  - id: deeds-memorial-538949-assignment-1824-carleton-knight
+    title: Registry of Deeds memorial 538949 (main index 593534) — assignment 3 Oct 1824, registered 7 Dec 1824; Sir Christopher Knight, Gurrane
+    status: open
+    priority: P3
+    corpus_slug: deeds-index-knight-brickfield
+    access:
+      repository: nli
+      site: Registry of Deeds, Dublin (memorial image linked from the Registry of Deeds Index Project page; the image itself is on FamilySearch)
+      practical: The volunteer abstract is read. The image was not requested, because it is reached through FamilySearch. Confirms the Gurrane lines and whether the woman assigning her share is a Knight.
+
+  - id: deeds-memorial-158012-marriage-settlement-1765-norcott-knight
+    title: Registry of Deeds memorial 158012 (main index 362403) — marriage settlement 7 Oct 1765, registered 10 Dec 1765; Norcott × Mary Knight, trustee Christopher Knight of Newtown
+    status: open
+    priority: P2
+    corpus_slug: deeds-index-knight-brickfield
+    access:
+      repository: nli
+      site: Registry of Deeds, Dublin (memorial image linked from the Registry of Deeds Index Project page; the image itself is on FamilySearch)
+      practical: The volunteer abstract is read. The image was not requested, because it is reached through FamilySearch. Needed for the relationship between James Knight (d. by 1765) and Christopher Knight of Newtown.
