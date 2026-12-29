@@ -5,8 +5,6 @@ treeId: I685
 sex: female
 spouses:
   - jacob-stump-1606
-children:
-  - augustin-stumpf
 ---
 
 # Barbel Cuntz

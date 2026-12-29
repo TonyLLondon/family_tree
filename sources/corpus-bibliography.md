@@ -238,6 +238,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [census for whites in 1911 in ireland](corpus/census-for-whites-in-1911-in-ireland-20007ea92c/) — `census-for-whites-in-1911-in-ireland-20007ea92c`
 - [donnelly-roches-lords-fermoy-1936](corpus/donnelly-roches-lords-fermoy-1936/) — `donnelly-roches-lords-fermoy-1936`
 - [Edward Spencer England, Select Marriages, 1538–1973 - AncestryLibrary.com](corpus/edward-spencer-england-select-marriages-15381973-05808ceb11/) — `edward-spencer-england-select-marriages-15381973-05808ceb11`
+- [Catherine Enright: birth and parents search, with the 1892 Monkstown marriage register](corpus/enright-catherine-1871-search-2026/) — `enright-catherine-1871-search-2026`
 - [The History of Limerick, Ecclesiastical, Civil, and Military](corpus/ferrar-history-limerick-1787/) — `ferrar-history-limerick-1787`
 - [Ireland Census 1901](corpus/ireland-census-1901-34e603dc32/) — `ireland-census-1901-34e603dc32`
 - [irishpapermoney-thomas-roche-limerick-bank](corpus/irishpapermoney-thomas-roche-limerick-bank/) — `irishpapermoney-thomas-roche-limerick-bank`
@@ -334,6 +335,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [RA.EE Fotis: Eugen Erbe portrait record (viewer page)](corpus/raee-fotis-eugen-erbe-portrait-record/) — `raee-fotis-eugen-erbe-portrait-record`
 - [Estonian National Archives (Saaga) — Erbe / Eylandt archival references](corpus/saaga-eaa-erbe-eylandt-archival-refs/) — `saaga-eaa-erbe-eylandt-archival-refs`
 - [Shahr.ir, 1 Tir 1400: Mahmoudieh and Dr Eshtomp (Stump)](corpus/shahr-1400-mahmoudieh-eshtomp/) — `shahr-1400-mahmoudieh-eshtomp`
+- [Augustin Stump of Buchackern: Sulgen records, 1640 to 1713](corpus/sulgen-augustin-stump-1640-1713/) — `sulgen-augustin-stump-1640-1713`
 - [Thomas Erbe: DGB Erbe surname index (transcript)](corpus/thomas-erbe-deutsches-geschlechterbuch-erbe-index/) — `thomas-erbe-deutsches-geschlechterbuch-erbe-index`
 - [Törne genealogy card — Stump, Sturm, Sturtz, Stürzver (EAA.4918.1.1863)](corpus/toerne-stump-genealogy-card-eaa-4918-1-1863/) — `toerne-stump-genealogy-card-eaa-4918-1-1863`
 - [Wikidata entity Q12362430 (Eugen Edmund Eduard Erbe)](corpus/wikidata-eugen-erbe-q12362430/) — `wikidata-eugen-erbe-q12362430`

@@ -1,5 +1,7 @@
 # The STUMP Family and the 1629 Swiss Plague Epidemic
 
+> **Correction (29 December 2026):** the direct line now runs through [Caspar Stumpp](../people/caspar-stumpp.md) and [Anna Schuemperli](../people/anna-schuemperli.md) to their son [Augustin](../people/augustin-stumpf.md), christened in 1640 ([records](../sources/corpus/sulgen-augustin-stump-1640-1713/reference.md)). Passages below that trace it through Jacob Stump and the 1628 Augustin are superseded.
+
 **The Great Mortality of 1629** nearly wiped out the STUMP family in **Sulgen**, **Thurgau**, **Switzerland**. Five family members died in just four months during a devastating plague epidemic that swept across Europe as part of the **Thirty Years' War** (1618-1648). The survival of **Jacob Stump** and his young son **Augustin** through this crisis ensured the continuation of our documented STUMP lineage for over 400 years.
 
 ## The 1628-1630 European Plague Epidemic

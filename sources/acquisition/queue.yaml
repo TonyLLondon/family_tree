@@ -855,3 +855,24 @@ items:
       repository: nli
       site: Registry of Deeds, Dublin (memorial image linked from the Registry of Deeds Index Project page; the image itself is on FamilySearch)
       practical: The volunteer abstract is read. The image was not requested, because it is reached through FamilySearch. Needed for the relationship between James Knight (d. by 1765) and Christopher Knight of Newtown.
+
+  - id: sulgen-image-68vt-n5pw
+    title: "Sulgen register page: burial of Augustin Stump, 1713"
+    status: open
+    priority: P3
+    corpus_slug: sulgen-augustin-stump-1640-1713
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Record 68VT-N5PW, image 3:1:3QS7-89LV-NP86; FamilySearch Centre or affiliate library only"
+
+
+  - id: sulgen-image-68vt-np5l
+    title: "Sulgen register page: burial of Augustin Stump, 1679"
+    status: open
+    priority: P3
+    corpus_slug: sulgen-augustin-stump-1640-1713
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Record 68VT-NP5L, image 3:1:3QS7-89LV-NPDN; FamilySearch Centre or affiliate library only"

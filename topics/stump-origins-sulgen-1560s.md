@@ -1,5 +1,7 @@
 # The STUMP Origins in Sulgen: Multiple Families Established 1560s-1590s
 
+> **Correction (29 December 2026):** the direct line now runs through [Caspar Stumpp](../people/caspar-stumpp.md) and [Anna Schuemperli](../people/anna-schuemperli.md) to their son [Augustin](../people/augustin-stumpf.md), christened in 1640 ([records](../sources/corpus/sulgen-augustin-stump-1640-1713/reference.md)). Passages below that trace it through Jacob Stump and the 1628 Augustin are superseded.
+
 The **STUMP surname** first appeared in **Sulgen**, **Thurgau**, **Switzerland** during the **1560s-1580s** when multiple patriarchs established families that would continue for over 280 years. This coordinated establishment of STUMP families during the late Renaissance period created one of the most extensively documented Swiss genealogies, spanning from the **1560s through the 1800s** with continuous parish records.
 
 ## The Founding Generation (c. 1560s)
