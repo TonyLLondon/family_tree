@@ -1,0 +1,64 @@
+---
+slug: agent-threads
+status: approved
+---
+
+# Agent threads
+
+How an AI thread creates and controls other threads for this repository.
+
+## When
+
+Create a top-level thread only when the user asks for threads. "Subagent" or "delegate" means a child task.
+
+## Model
+
+Default to Claude Ultra Haiku (provider instance `claudeAgent_ultra`, model `claude-haiku-5-5`) unless the user names another.
+
+## Group
+
+All threads for this repository belong to the **Family Tree** group (id `44a53e38-1cda-4a84-8aad-5cd26c37d07e`, name `Family Tree`).
+
+A new thread joins its creator's group. A creator outside Family Tree puts its new threads in another group.
+
+1. Before creating any thread, check that your own thread is in Family Tree. If it is not, move it there.
+2. After creating, list the threads and confirm their group.
+3. To move a thread from another group, `ungroup` it, then `group` it (`t3_thread_group`).
+4. Subagents are not grouped automatically. Group each one explicitly.
+
+## Create
+
+Use `t3_thread_launch` with a clear title and a `clientRequestId`. Use `create_threads` for batches.
+
+The prompt must stand alone: the task, the files to read, what may be edited, and what to return.
+
+## Safety
+
+A new thread shares this checkout and inherits your permissions. Say "read-only" unless the thread is meant to write. Never have two threads editing the same files. Commit and push rules still apply.
+
+## Control
+
+| Need | Tool |
+|------|------|
+| Wait for a run | `t3_thread_wait` with the `runId`; one call lasts at most 45 seconds |
+| Read results | `t3_thread_read` |
+| Get structured data back | `outputSchema` on `t3_thread_send` |
+| Add a later turn | `t3_thread_send`, mode `queue`; list, edit or cancel it with `t3_queue` |
+| Correct the running turn | mode `steer` (a running shell command moves to the background and keeps running) |
+| Replace the running turn | mode `restart` |
+| Stop | `t3_thread_interrupt` for a thread, `task_cancel` for a subagent |
+| Rename, change effort | `t3_thread_update`, `t3_thread_configure` |
+
+Agents have no control over iOS notifications for a thread.
+
+## Check the work
+
+The creating thread verifies what a Haiku thread returns against the files or records before using it. Never change a parent link or a vital on a child's word alone.
+
+## Finish
+
+Settle finished threads. Do not archive or delete them unless asked.
+
+## Untested
+
+Separate worktrees, answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
