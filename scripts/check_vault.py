@@ -88,6 +88,10 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
     direct = direct_line(people, unions)
     direct_pages = {people[i]["personPage"] for i in direct if people[i].get("personPage")}
 
+    # Living people need no record: born 1930 or later with no death date.
+    living = {p.get("personPage") for p in people.values()
+              if (year(p.get("birthDate")) or 0) >= 1930 and not p.get("deathDate")}
+
     for uid, union in unions.items():
         for key, back in (("partnerIds", "spouseUnionIds"), ("childIds", "birthUnionId")):
             for pid in union.get(key, []):
@@ -134,7 +138,7 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
                 add("page-header", name, f"treeId {data['treeId']} is not in the tree")
         elif name in direct_pages:
             add("page-header", name, "no header")
-        if name in direct_pages and not re.search(r"\]\([^)]*(corpus/|sources/|media/)", text):
+        if name in direct_pages and name not in living and not re.search(r"\]\([^)]*(corpus/|sources/|media/)", text):
             add("page-unsourced", name)
 
     markdown = {p for d in ("people", "sources", "stories", "topics") for p in (root / d).rglob("*.md")}

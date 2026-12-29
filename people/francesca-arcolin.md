@@ -22,6 +22,7 @@ Francesca Arcolin was the wife of [Marco Robustella](marco-robustella.md) and mo
 
 ## Evidence
 
+- [Marriage register: Boara and Robustella, Zadar, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md)
 - **Tree id:** **I339** — unions **F63**, **F159**.
 ## Open questions
 

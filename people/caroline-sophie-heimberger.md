@@ -33,6 +33,7 @@ The **Geni** narrative lists the same five major children as Johann Georg’s bl
 
 ## Evidence
 
+- [Estonian church books: Eylandt, Busse and Erbe](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): names her as mother in a child's baptism
 - **Tree id:** **I301** — union **F141**.
 - MyHeritage URL in **`@S43@`**.
 
