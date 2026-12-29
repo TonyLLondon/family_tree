@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 350
+**Total distinct people on this walk:** 352
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -326,6 +326,7 @@
 | `I88` | Joseph AIREY | `people/joseph-airey.md` | yes |
 | `I128` | Marco ROBUSTELLA | `people/marco-robustella.md` | yes |
 | `I309` | Margaretha BISCHANZ | `people/margaretha-elisabeth-bischanz.md` | yes |
+| `I768` | Margherita CANOVA | `people/margherita-canova.md` | yes |
 | `I125` | Margherita LANFRANCHI | `people/margherita-lanfranchi.md` | yes |
 | `I745` | Margreth MOCKH | `people/margreth-mockh.md` | yes |
 | `I603` | Mary THOMPSON | `people/mary-thompson-i603.md` | yes |
@@ -352,6 +353,7 @@
 | `I687` | Dorothea BRUESCHWILER | `people/dorothea-brueschwiler.md` | yes |
 | `I643` | Françoise MESTRAL | `people/francoise-mestral.md` | yes |
 | `I680` | George BUSSE | `people/george-busse-elder.md` | yes |
+| `I769` | Giovanni Maria CANOVA | `people/giovanni-maria-canova.md` | yes |
 | `I320` | Hanns ERBE | `people/hanns-erbe.md` | yes |
 | `I310` | Hinrich BISCHANZ | `people/hinrich-bischanz.md` | yes |
 | `I642` | Humbert NERFIN | `people/humbert-nerfin.md` | yes |
@@ -451,7 +453,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **346** / **350**
+- Person files that exist today: **348** / **352**
 - Missing articles: **4**
 
 ---

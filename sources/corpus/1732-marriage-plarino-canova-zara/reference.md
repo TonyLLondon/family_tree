@@ -39,7 +39,7 @@ The parish-register **church wedding** was on 19 October 1732. A separate **nota
 ## People
 
 - [Pietro Plarinò](../../../people/pietro-plarino.md) — groom (d. before 1766)
-- **Margherita Canova** — bride (daughter of the late Giovanni Maria Canova)
+- [Margherita Canova](../../../people/margherita-canova.md) — bride (daughter of the late Giovanni Maria Canova)
 - [Maddelena Plarino](../../../people/maddelena-plarino.md) — daughter (b. 1736)
 
 ## Genealogical position

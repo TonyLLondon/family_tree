@@ -35,7 +35,7 @@ Baptism entry in the **Duomo di Zara** (Sv. Stošija / St. Anastasia, the Metrop
 
 - [Maddelena Plarino](../../../people/maddelena-plarino.md) — child (b. 1736, d. before 1811)
 - [Pietro Plarinò](../../../people/pietro-plarino.md) — father
-- **Margherita Canova** — mother (daughter of the late Giovanni Maria Canova)
+- [Margherita Canova](../../../people/margherita-canova.md) — mother (daughter of the late Giovanni Maria Canova)
 
 ## Genealogical position
 

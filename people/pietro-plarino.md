@@ -13,24 +13,20 @@ children:
 
 # Pietro Plarino
 
-Pietro Plarino was the husband of **Margherita Canova** (daughter of the late **Giovanni Maria Canova**) and father of [Maddelena Plarino](maddelena-plarino.md). He died before 1766: the 1766 marriage register describes the bride as "Maddalena figlia del Sig.r Pietro Plarinò" (no *quondam*, but his absence as a living parent implies he was dead). The surname appears as **Plarinò** (with accent) in both the 1732 and 1766 registers, and as **Pilarino** in the 1730 Daniele Addobbati marriage (where a Pietro Pilarino served as witness—possibly the same man).
+Pietro Plarino married [Margherita Canova](margherita-canova.md) at Zara on 19 October 1732. The registers spell his name Plarinò, and one entry from 1730 gives it as Pilarino. Margherita was the daughter of the late Giovanni Maria Canova, who had also stood as godfather to [Margherita Lanfranchi](margherita-lanfranchi.md). The ceremony took place in the couple's own home. The three customary banns were dispensed by Archbishop Vincenzo Zmajević, and the priest was Don Pietro Cortese. The witnesses were Domenico Bonaielli and Giovanni Battista Romani.
 
-## Life
+On 22 November 1730, a Pietro Pilarino witnessed the wedding of [Daniele Addobbati](d-daniele-addobbati.md) and Margherita Lanfranchi. If that was the same man, the two families were connected before either marriage, and again when Luigi Addobbati married [Maddalena Plarino](maddelena-plarino.md) in 1766.
 
-- **19 Oct 1732** — Marriage **Zara** to **Margherita Canova**, daughter of the late Giovanni Maria Canova. Officiated by **Don Pietro Cortese**, with dispensation from the three customary banns by Archbishop **Vincenzo Zmajević** (by written authorization). Ceremony performed in the couple's home ("in Casa di loro habitatione"). Witnesses: **Domenico Bonaielli** and **Giovanni Battista Romani**.
-- **22 Nov 1730** — A **Pietro Pilarino** served as witness at the marriage of [D. Daniele Addobbati](d-daniele-addobbati.md) and [Margherita Lanfranchi](margherita-lanfranchi.md). If this is the same man, the Pilarino/Plarinò–Addobbati connection predates both marriages and was a multi-generational social bond (the families intermarried in 1766 when Luigi married Maddalena).
-- **BEF 1766** — Died. The 1766 register does not describe him as living.
+He died before 1766. The register of Maddalena's wedding that year calls her the daughter of Pietro Plarinò and does not describe him as living.
 
-## Family
+Margherita's brother Alberto Canone died before 4 July 1769. His daughters, the "Canona sisters", appointed a procurator after his death, which means a legal agent to act for them. The surname Canova appears in the records in more than one form, so the Canona and Canova families may be the same family under two spellings.
 
-- Wife: **Margherita Canova**, daughter of the late **Giovanni Maria Canova**. The surname "Canova" connects to two other records: (1) Giovanni Maria Canova served as godfather at the 1715/16 baptism of [Margherita Lanfranchi](margherita-lanfranchi.md) (where the surname was misread as "Canovia"); (2) the DAZD inventory listed Luigi Addobbati's wife's surname as "Canona" — a conflation of the Plarinò and Canova surnames from this intermarriage. Margherita Canova had a brother **Alberto Canone** (d. before 4 Jul 1769), whose daughters (the "Canona sisters") appointed a procurator after his death (DAZD sig. 49).
-- Children: [Maddelena Plarino](maddelena-plarino.md) (b. 1736), **Maria Domenica Plarinò** (b. 1734).
+Pietro and Margherita had two daughters. Maria Domenica was baptised at Zara in 1734, and Maddalena was born in 1736.
 
 ## Evidence
 
-- **Tree id:** **I129** — union **F64**; **@S12@**.
-- **Marriage register of daughter Maddalena, p. 163, 4 Apr 1766:** "figlia del Sig.r Pietro Plarinò" — [reference](../sources/corpus/1766-marriage-addobbati-plarino-zara/reference.md).
-- **Marriage register, 19 Oct 1732:** "il S.r Pietro Plarinò con la S.ra Margherita figlia del q.m Gio Maria Canova" — [reference](../sources/corpus/1732-marriage-plarino-canova-zara/reference.md).
-- **Older child's baptism, Zara, 1734:** [media/collections/zerauschek/Zerauschek (1)/Birth Maria Domenica Plarinò Zara 1734.jpg](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Maria%20Domenica%20Plarin%C3%B2%20Zara%201734.jpg) — untranscribed; Maria Domenica, older sister of Maddalena.
-- **DAZD sig. 45 (14 Feb 1732):** Marriage contract of Pietro Plarino × Margherita Canona — the **oldest document** in the Addobbati family fonds. Independent confirmation of the 1732 marriage and the Canona/Canova surname — [sources/dazd-addobbati-family-fonds/](../sources/corpus/dazd-addobbati-family-fonds/).
-- **DAZD sig. 47 (29 Feb 1747):** Will of **Pietro Plavino** (= Plarinò) — described as maternal grandfather of Pietro and Vincenzo Addobbati. Preserved at DAZD, 6 leaves bound.
+- Marriage at Zara, 19 October 1732: [reference](../sources/corpus/1732-marriage-plarino-canova-zara/reference.md)
+- Marriage of Maddalena Plarino and Luigi Addobbati, 4 April 1766: [reference](../sources/corpus/1766-marriage-addobbati-plarino-zara/reference.md)
+- Baptism of Maria Domenica Plarinò, Zara, 1734, not yet transcribed: [image](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Maria%20Domenica%20Plarin%C3%B2%20Zara%201734.jpg)
+- Marriage contract of 1732, the oldest item in the DAZD Addobbati papers: [fonds](../sources/corpus/dazd-addobbati-family-fonds/)
+- Witness at the 1730 wedding of Daniele Addobbati and Margherita Lanfranchi: [reference](../sources/corpus/1730-marriage-addobbati-lanfranchi-zara/reference.md)

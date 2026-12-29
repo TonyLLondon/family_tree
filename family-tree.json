@@ -8573,6 +8573,27 @@
       ],
       "personPage": "people/philip-glascock-i767.md",
       "sex": "M"
+    },
+    "I768": {
+      "id": "I768",
+      "displayName": "Margherita CANOVA",
+      "birthUnionId": "F283",
+      "spouseUnionIds": [
+        "F64"
+      ],
+      "personPage": "people/margherita-canova.md",
+      "sex": "F"
+    },
+    "I769": {
+      "id": "I769",
+      "displayName": "Giovanni Maria CANOVA",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F283"
+      ],
+      "deathDate": "BEF 1732",
+      "personPage": "people/giovanni-maria-canova.md",
+      "sex": "M"
     }
   },
   "unions": {
@@ -10563,7 +10584,8 @@
     "F64": {
       "id": "F64",
       "partnerIds": [
-        "I129"
+        "I129",
+        "I768"
       ],
       "childIds": [
         "I124"
@@ -11731,6 +11753,15 @@
       ],
       "childIds": [
         "I604"
+      ]
+    },
+    "F283": {
+      "id": "F283",
+      "partnerIds": [
+        "I769"
+      ],
+      "childIds": [
+        "I768"
       ]
     }
   },

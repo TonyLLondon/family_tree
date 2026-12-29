@@ -31,8 +31,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
 | 7 | 5×great | 128 | 61 | 48% | 45 | 59 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 52 |
-| 9 | 7×great | 512 | 49 | 10% | 24 | 47 |
-| 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
+| 9 | 7×great | 512 | 50 | 10% | 24 | 48 |
+| 10 | 8×great | 1024 | 27 | 3% | 18 | 27 |
 | 11 | 9×great | 2048 | 21 | 1% | 10 | 21 |
 | 12 | 10×great | 4096 | 14 | 0% | 8 | 14 |
 | 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
@@ -40,7 +40,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 353 ancestor slots across 17 generations.** (349 unique individuals.)
+**Total: 355 ancestor slots across 17 generations.** (351 unique individuals.)
 
 ---
 
@@ -321,7 +321,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 480 | Juan | **PEREZ** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **VÁSQUEZ** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
 
-### Generation 9 (49 of 512 known)
+### Generation 9 (50 of 512 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -332,6 +332,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 608 | Daniele | **ADDOBBATI** | 1702– | Zara, Dalmatia | I31 | [page](people/d-daniele-addobbati.md) |
 | 609 | Margherita | **LANFRANCHI** | 1715–1749 | Zara, Dalmatia | I125 | [page](people/margherita-lanfranchi.md) |
 | 610 | Pietro | **PLARINO** | ?–1766 | Zara, Dalmatia | I129 | [page](people/pietro-plarino.md) |
+| 611 | Margherita | **CANOVA** | ?–? | ? | I768 | [page](people/margherita-canova.md) |
 | 612 | Antonio | **COLTELLI** | ?–1777 | Zara, Dalmatia | I130 | [page](people/antonio-coltelli.md) |
 | 614 | Giacomo | **SANDRI** | ?–1777 | Zara, Dalmatia | I131 | [page](people/giacomo-sandri.md) |
 | 624 | Giuseppe | **BOARA** | ?–? | Zara, Dalmatia | I127 | [page](people/giuseppe-boara.md) |
@@ -375,11 +376,12 @@ From here only known ancestors are listed. Empty slots omitted.
 | 804 | William | **BROWN** | ?–? | ? | I227 | — |
 | 805 | Ann | **—** | ?–? | ? | I228 | — |
 
-### Generation 10 (26 of 1024 known)
+### Generation 10 (27 of 1024 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 1216 | Ioanes | **ADDOBBATI** | 1676– | ? | I32 | [page](people/d-ioanes-addobbati.md) |
+| 1222 | Giovanni Maria | **CANOVA** | ?–1732 | ? | I769 | [page](people/giovanni-maria-canova.md) |
 | 1254 | Pasquale | **ARCOLIN** | ?–1740 | ? | I340 | [page](people/pasquale-arcolin.md) |
 | 1280 | Caspar 🔗⚠ | **STUMP** | 1662–1729 | Sulgen, Thurgau, Switzerland | I686 | [page](people/caspar-stump-1662.md) |
 | 1281 | Dorothea | **BRUESCHWILER** | ?–? | ? | I687 | [page](people/dorothea-brueschwiler.md) |
@@ -526,6 +528,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BUSSE** | Gen 10 | 4 | 167 |
 | **BYRNE** | Gen 6 | 1 | 89 |
 | **CANCINO** | Gen 5 | 1 | 57 |
+| **CANOVA** | Gen 10 | 2 | 611 |
 | **CARDENAS** | Gen 6 | 1 | 117 |
 | **CARDINAUX** | Gen 9 | 1 | 655 |
 | **CAROBBI** | Gen 8 | 3 | 79 |
