@@ -71,4 +71,4 @@ Settle finished threads. Do not archive or delete them unless asked.
 
 ## Untested
 
-The `notifyOnCompletion` wake-up, answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
+Answering a child's pending question, approval-required mode and scheduled runs have not been tried. Test before relying on them, and propose an update to this policy.
