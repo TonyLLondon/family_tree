@@ -26,6 +26,14 @@ She had died before 1811. In the entry for her son Vincenzo's marriage that year
 
 Her parents' family papers are kept in the Dalmatian archive, where the inventory calls her Maddalena Canona. That name takes her mother's surname, Canova, rather than her father's.
 
+## The family house
+
+An 1897 guide to Zara records a "house of the Plavinò, then of the Addobbati" at civic number 18, the second on the left in the Calle del Paradiso, today's Ulica Federica Grisogona. The two names follow Maddalena's own path from her father's family into her husband's. No record found so far says that she lived in this house, or that her wedding in "the bride's house" took place there.
+
+![The Calle del Paradiso on the 1911 Baedeker plan of Zara, with the approximate place of the house circled](../media/context/zara-town-plan/baedeker-1911-zara-plavino-house.jpg)
+
+The likely site today is the yellow house numbered 3, judged by its place in the row ([Zara](../topics/zara-italy-dalmatia.md); [Sabalich's guide](../sources/corpus/sabalich-guida-zara-book/reference.md)).
+
 ## Family
 
 Her husband was Luigi Anzolo Alloisio Addobbati. Her father, Pietro Plarinò, was styled Don in her baptism. Her mother was [Margherita Canova](margherita-canova.md). Her older sister was Maria Domenica Plarinò, born in 1734. Her children were [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md), [Dr. Pietro Addobbati](dr-pietro-addobbati.md) and a daughter, Margarita, named in the family inventory.

@@ -21,6 +21,8 @@ He died before 1766. The register of Maddalena's wedding that year calls her the
 
 Margherita's brother Alberto Canone died before 4 July 1769. His daughters, the "Canona sisters", appointed a procurator after his death, which means a legal agent to act for them. The surname Canova appears in the records in more than one form, so the Canona and Canova families may be the same family under two spellings.
 
+An 1897 guide records a house of the family in the Calle del Paradiso, later the house of the Addobbati; it is described on the page of his daughter [Maddalena](maddelena-plarino.md). No record found so far says whether Pietro lived there.
+
 Pietro and Margherita had two daughters. Maria Domenica was baptised at Zara in 1734, and Maddalena was born in 1736.
 
 ## Evidence

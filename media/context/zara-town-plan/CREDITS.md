@@ -7,3 +7,5 @@
 **Licence:** the book was published in 1911 and is in the public domain in the United States and the United Kingdom. Use the Internet Archive scan credit.
 
 `baedeker-1911-zara-calle-del-paradiso.jpg`: a second crop of the same 1911 plan (Internet Archive item `austriahungarywi00karl`), public domain.
+
+`baedeker-1911-zara-plavino-house.jpg`: the same crop with a red circle added by this vault, marking the approximate place of the house of the Plavinò and Addobbati described by Sabalich.

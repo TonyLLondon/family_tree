@@ -32,6 +32,14 @@ Over the next century the family accumulated markers of civic standing: **Dr. Pe
 
 The Addobbati were *cittadini*, not patricians — a distinction that mattered. In Zadar they sat below the *Libro d'Oro* families; in Nin they held noble status. When the Habsburgs adjudicated Dalmatian nobility in 1817, they recognised Zadar's patriciate but rejected Nin's communal council, leaving the Addobbati caught between two registers.
 
+### The house in Calle del Paradiso
+
+An 1897 guide to the city records a "house of the Plavinò, then of the Addobbati", civic number 18, the second house on the left in the Calle del Paradiso. The lane is today's Ulica Federica Grisogona, a narrow paved street running from Ulica Jurja Barakovića, a few steps from the old town hall square. The Plarinò, as the parish registers also spell the name, passed into the Addobbati when [Maddalena Plarino](../people/maddelena-plarino.md) married [Luigi Addobbati](../people/luigi-anzolo-alloisio-addobbati.md) in 1766.
+
+![The Calle del Paradiso on the 1911 Baedeker plan of Zara, with the approximate place of the house circled](../media/context/zara-town-plan/baedeker-1911-zara-plavino-house.jpg)
+
+The second front on that side today is a yellow house with the number 3. It is the likely site, judged by its place in the row; the city was heavily bombed in 1943–44, and the age of the present building has not been checked. No record found so far says which members of the family lived there. Sources: [Sabalich's guide](../sources/corpus/sabalich-guida-zara-book/reference.md) and the [1911 Baedeker plan](../sources/corpus/baedeker-1911-austria-hungary/reference.md).
+
 ---
 
 ## The Zerauscheks — interwar Zara
