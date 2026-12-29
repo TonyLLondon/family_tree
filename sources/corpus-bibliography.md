@@ -236,6 +236,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Catherine Enright 1911](corpus/catherine-enright-1911-30da5b22af/) — `catherine-enright-1911-30da5b22af`
 - [Genealogical report: Catherine Mary Roche (1841–1937) parentage](corpus/catherine-mary-roche-parentage-genealogical-report/) — `catherine-mary-roche-parentage-genealogical-report`
 - [census for whites in 1911 in ireland](corpus/census-for-whites-in-1911-in-ireland-20007ea92c/) — `census-for-whites-in-1911-in-ireland-20007ea92c`
+- [Registry of Deeds Index Project: Gubbins and Lysaught name sets (Limerick)](corpus/deeds-index-name-sets-limerick-gubbins-lysaught/) — `deeds-index-name-sets-limerick-gubbins-lysaught`
 - [donnelly-roches-lords-fermoy-1936](corpus/donnelly-roches-lords-fermoy-1936/) — `donnelly-roches-lords-fermoy-1936`
 - [Edward Spencer England, Select Marriages, 1538–1973 - AncestryLibrary.com](corpus/edward-spencer-england-select-marriages-15381973-05808ceb11/) — `edward-spencer-england-select-marriages-15381973-05808ceb11`
 - [Catherine Enright: birth and parents search, with the 1892 Monkstown marriage register](corpus/enright-catherine-1871-search-2026/) — `enright-catherine-1871-search-2026`
