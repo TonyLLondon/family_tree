@@ -653,6 +653,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [kbt-founder-lady-brunner-oxford-mail](corpus/kbt-founder-lady-brunner-oxford-mail/) — `kbt-founder-lady-brunner-oxford-mail`
 - [keep-britain-tidy-history](corpus/keep-britain-tidy-history/) — `keep-britain-tidy-history`
 - [keep-britain-tidy-wikipedia](corpus/keep-britain-tidy-wikipedia/) — `keep-britain-tidy-wikipedia`
+- [Friends' register index: Beck and Grave, Kendal Monthly Meeting](corpus/kendal-friends-beck-grave-index/) — `kendal-friends-beck-grave-index`
 - [Naturalisation certificate of George Knecht, 1864](corpus/knecht-george-naturalisation-1864/) — `knecht-george-naturalisation-1864`
 - [Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)](corpus/korf-vospominanie-o-persii-1834-1835-rgo/) — `korf-vospominanie-o-persii-1834-1835-rgo`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`

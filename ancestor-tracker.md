@@ -33,14 +33,14 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 8 | 6×great | 256 | 52 | 20% | 33 | 50 |
 | 9 | 7×great | 512 | 47 | 9% | 24 | 45 |
 | 10 | 8×great | 1024 | 26 | 3% | 17 | 26 |
-| 11 | 9×great | 2048 | 19 | 1% | 10 | 19 |
+| 11 | 9×great | 2048 | 20 | 1% | 10 | 20 |
 | 12 | 10×great | 4096 | 14 | 0% | 7 | 14 |
 | 13 | 11×great | 8192 | 9 | 0% | 4 | 9 |
 | 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 347 ancestor slots across 17 generations.** (343 unique individuals.)
+**Total: 348 ancestor slots across 17 generations.** (344 unique individuals.)
 
 ---
 
@@ -404,7 +404,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1584 | Abraham | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Wife of Abraham | **GLASCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (19 of 2048 known)
+### Generation 11 (20 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -421,6 +421,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2763 | Agnes | **Benson** | ?–1694 | Longriggs, Lancashire, England | I618 | [page](people/agnes-benson.md) |
 | 2764 | Thomas | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
 | 2765 | Jane | **—** | ?–? | ? | I133 | [page](people/jane.md) |
+| 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
 | 2880 | Robert | **Roche** | ~1631–~1690 | Castletown-Roche, County Cork, Ireland | I369 | [page](people/robert-roche.md) |
 | 2881 | Juliana | **O'Moore** | ~1636–~1689 | Ballina, County Kildare, Ireland | I370 | [page](people/juliana-omoore.md) |
 | 2882 | Thomas | **Burke** | ?–? | ? | I378 | [page](people/thomas-lysagt-burke.md) |
@@ -496,6 +497,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **AYRAY** | Gen 11 | 1 | 2760 |
 | **AYREY** | Gen 10 | 1 | 1380 |
 | **BAUDOUIN** | Gen 6 | 1 | 85 |
+| **BECK** | Gen 11 | 1 | 2766 |
 | **BECKE** | Gen 10 | 1 | 1383 |
 | **Benson** | Gen 11 | 1 | 2763 |
 | **BILICIC** | Gen 8 | 1 | 318 |

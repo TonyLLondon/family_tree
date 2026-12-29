@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 344
+**Total distinct people on this walk:** 345
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -381,6 +381,7 @@
 | `I372` | James Stackpole | `people/james-stackpole.md` | yes |
 | `I133` | Jane | `people/jane.md` | yes |
 | `I648` | Jean MONTAGNON | `people/jean-montagnon.md` | yes |
+| `I763` | John BECK | `people/john-beck-i763.md` | yes |
 | `I370` | Juliana O'Moore | `people/juliana-omoore.md` | yes |
 | `I193` | Mary WHITEHEAD | `people/mary-whitehead.md` | yes |
 | `I192` | Richard AYRAY | `people/richard-ayray.md` | yes |
@@ -445,7 +446,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **336** / **344**
+- Person files that exist today: **337** / **345**
 - Missing articles: **8**
 
 ---

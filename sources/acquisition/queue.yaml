@@ -816,11 +816,11 @@ items:
       practical: Record 4MTY-B33Z, image 3:1:3QS7-L964-6H2; FamilySearch Centre or affiliate library only
 
   - id: kendal-friends-registers-rg6
-    title: Kendal Monthly Meeting Friends' registers — Beck and Grave births, marriages, burials, 1670-1710
+    title: Grayrigg and Kendal Friends' register pages — Beck x Garnett 1673, Sarah Beck birth 1679, Grave x Beck 1698
     status: open
     priority: P2
-    corpus_slug: 1682-burial-sarah-beck-kendal
+    corpus_slug: kendal-friends-beck-grave-index
     access:
       repository: tna
-      site: The National Archives (RG 6); Cumbria Archives, Kendal
-      practical: Needed for Sarah Becke's parents. RG 6/1543 (Kendal, 1617-1776) and RG 6/1384 (Grayrigg, 1650-1827, beside Docker); not digitised on Discovery; no free transcription found
+      site: The National Archives (RG 6/1384, RG 6/1246); bmdregisters.co.uk
+      practical: Free index read with scripts/bmdregisters_search.py; full details and page images cost 5 credits each

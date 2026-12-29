@@ -6650,7 +6650,7 @@
     "I91": {
       "id": "I91",
       "displayName": "Sarah BECKE",
-      "birthUnionId": null,
+      "birthUnionId": "F279",
       "spouseUnionIds": [
         "F43"
       ],
@@ -8491,6 +8491,18 @@
       "birthPlace": null,
       "deathPlace": null,
       "personPage": "people/william-romley-i762.md",
+      "sex": "M"
+    },
+    "I763": {
+      "id": "I763",
+      "displayName": "John BECK",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F279"
+      ],
+      "birthDate": null,
+      "deathDate": null,
+      "personPage": "people/john-beck-i763.md",
       "sex": "M"
     }
   },
@@ -11610,6 +11622,16 @@
       ],
       "childIds": [
         "I288"
+      ],
+      "marriageDate": null
+    },
+    "F279": {
+      "id": "F279",
+      "partnerIds": [
+        "I763"
+      ],
+      "childIds": [
+        "I91"
       ],
       "marriageDate": null
     }

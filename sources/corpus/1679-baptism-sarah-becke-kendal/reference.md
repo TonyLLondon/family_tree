@@ -10,4 +10,4 @@ A [Sarah Beck, daughter of Edward Beck, was buried at Kendal in 1682](../1682-bu
 
 ## Open gaps
 
-- A Quaker birth or marriage entry naming Sarah Becke's parents.
+- None for Sarah Becke: the [Friends' register index](../kendal-friends-beck-grave-index/reference.md) names John Beck as her father.

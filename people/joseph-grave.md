@@ -15,7 +15,7 @@ children:
 
 # Joseph Grave
 
-**Joseph Grave** was born **1671** and died **November 1722**. With [Sarah Becke](sarah-becke.md) he fathered [Sarah Grave](sarah-grave.md). His parents were [Thomas Grave](thomas-grave.md) and [Jane](jane.md), married **1657**.
+**Joseph Grave** was born **1671** and died **November 1722**. He married [Sarah Becke](sarah-becke.md) at **Grayrigg** in **1698**, among the Quakers; after her death in 1709 he married again in 1710. With her he fathered [Sarah Grave](sarah-grave.md). His parents were [Thomas Grave](thomas-grave.md) and [Jane](jane.md), married **1657**.
 
 ## Family
 
@@ -25,6 +25,7 @@ children:
 
 ## Evidence
 
+- [Friends' register index](../sources/corpus/kendal-friends-beck-grave-index/reference.md).
 - **Tree id:** **I90** — unions **F43** (with Sarah Becke), **F44** (parents).
 
 ## Open questions
