@@ -390,8 +390,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1336 | George | **BUSSE** | ?–? | ? | I680 | [page](people/george-busse-elder.md) |
 | 1337 | Anna Margaretha | **BOHM** | ?–? | ? | I681 | [page](people/anna-margaretha-bohm.md) |
 | 1338 | Hinrich | **BISCHANZ** | ?–? | ? | I310 | [page](people/hinrich-bischanz.md) |
-| 1380 | Joseph | **AYREY** | 1675–1686 | ? | I190 | [page](people/joseph-ayrey.md) |
-| 1381 | Ann | **Braithwaite** | 1663–1686 | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
+| 1380 | Joseph | **AYREY** | 1675– | ? | I190 | [page](people/joseph-ayrey.md) |
+| 1381 | Ann | **Braithwaite** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
 | 1382 | Joseph | **GRAVE** | 1671–1722 | ? | I90 | [page](people/joseph-grave.md) |
 | 1383 | Sarah | **BECKE** | 1679–1709 | ? | I91 | [page](people/sarah-becke.md) |
 | 1440 | Stephen | **Roche** | ~1660–1688 | Castletown-Roche, County Cork, Ireland | I367 | [page](people/stephen-omoore-roche.md) |
