@@ -19,4 +19,4 @@ Margaretha Näter married [Hanss Jacob Jung](hanss-jacob-jung-i770.md) on 16 Feb
 
 ## Open questions
 
-- Her baptism and parents have not been found.
+- Her baptism and parents. A Margreth Nater, daughter of Jacob Nater and Magdalena Bruelmann, was christened at Amriswil on 7 October 1677, but nothing shows she is the same woman.

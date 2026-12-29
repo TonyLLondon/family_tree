@@ -21,6 +21,8 @@ Johann Andreas Schultz was the husband of [Anna Magdalena](anna-magdalena.md) an
 ## Evidence
 
 - **Tree id:** **I318** — union **F151**.
+
 ## Open questions
 
+- No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
 - **Ohrdruf Schultz** guild or church book — tie to **Johanna**’s **1749** baptism.

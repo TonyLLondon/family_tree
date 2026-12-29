@@ -896,6 +896,26 @@ items:
       repository: familysearch
       site: FamilySearch Centre
 
+  - id: fs-lenord-brown-baptism-1753-register-image
+    title: "St Mary Luton baptism, 11 Nov 1753, Lenord (Lenard) Brown: register image (parents Wm and Ann Brown)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Image restricted to FamilySearch Centres and affiliate libraries (record QPMH-H34Z, image 3:1:3Q9M-CSHW-RFHV). Not retried."
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Bedfordshire Parish Registers. Needed to confirm the parish and the parents. Corpus: sources/corpus/fs-qpmh-h34z-lenard-brown-baptism-luton-1753/reference.md."
+
+  - id: fs-james-glasscock-baptism-1795-register-image
+    title: "Middlesex baptism, 4 Jan 1795, James Glasscock: register image (parish, and mother Sarah)"
+    status: blocked
+    priority: P2
+    blocked_reason: "Image restricted to FamilySearch Centres and affiliate libraries (record ZGX4-Y1PZ, image 3:1:3Q9M-CSF7-9V5X). Not retried."
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+      practical: "Middlesex Parish Registers. Needed to confirm Stepney and the mother's surname. Corpus: sources/corpus/fs-zgx4-y1pz-james-glasscock-baptism-1795/reference.md."
+
   - id: ravvivati-zara-orazione-poesie-grimani-1757
     title: "Orazione e poesie degli Accademici Ravvivati di Zara … per Francesco Grimani Proveditor generale in Dalmazia e Albania (Venice, 1757; 100 pp. 4to) — Francesco Addobbati 'lo Smarrito' sonnet"
     status: open
@@ -1083,14 +1103,47 @@ items:
       practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
 
   - id: sulgen-bartli-jung-burial-1631-image
-    title: "Sulgen register — burial of Bartli Jung, 10 November 1631, and marriage of Barttli Jung and Barbel Schmidhusser (c. 1624)"
+    title: "Sulgen Reformed register film DGS 4104443 — marriages 1623-1635 (Barttli Jung × Barbel Schmidhusser), baptisms 1590-1609, burial of Bartli Jung 1631"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/sulgen-reformed-register-film-4104443/reference.md
+    notes: "Catalogue 53343, film 958109. The marriage entry c. 1624 may name both fathers. Burial image ARK 3:1:3QS7-89LV-NGL6."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Images restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: andwil-maria-keller-baptism-1697-image
+    title: "Andwil register — baptism of Maria Keller, 28 November 1697"
     status: open
     priority: P3
-    legacy_ref: sources/corpus/barttli-jung-barbel-schmidhusser-parents-search/reference.md
-    notes: "Burial image ARK 3:1:3QS7-89LV-NGL6 may give age or relationship; a marriage entry about 1624 (none indexed) may name both fathers."
+    legacy_ref: sources/corpus/sulgen-hans-caspar-kellers-1672-1699/reference.md
+    notes: "Settles whether this is the 1 December 1696 child or a younger Maria. Image ARK 3:1:3Q9M-C39V-KFVD."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: langrickenbach-elsbeth-ruterschuser-christening-1628-image
+    title: "Langrickenbach register — christening of Elsbeth Ruterschuser, 16 January 1628"
+    status: open
+    priority: P2
+    legacy_ref: sources/corpus/langrickenbach-elsbeth-ruterschuser-christening-1628/reference.md
+    notes: "Indexed record FVFG-V91 names parents Wendelin Ruterschuser and Adelheit Klarer. The image may name the godparents or the father's trade. Image ARK 3:1:3QS7-8936-PNV7."
     access:
       repository: familysearch-center
       site: any FamilySearch Center or affiliate library
       practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
 
   # —— Zara town plan (Calle del Paradiso / Calle dell'Ospitale) ——
+
+  - id: parral-juan-de-la-cruz-perez-marriage-1878-image
+    title: "Parish marriage of Juan de la Cruz Pérez and María Santos Urrutia, 8 December 1878"
+    status: open
+    priority: P3
+    legacy_ref: sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md
+    notes: "Names Valentín Pérez and Rosario González; may give ages or home parish. Image ARK 3:1:3Q9M-CS79-292H-8."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."

@@ -52,6 +52,7 @@ The first round of broad briefs (a whole country or a long list per thread) left
 - State what is already known, where to look, and what counts as done.
 - Require an outcome for **every named person**: found (with the record), or not found (with where it was searched).
 - Give each file to one thread only. Say which threads are running beside it.
+- A log of searches that found nothing goes in `research/`, never in `sources/corpus/`; so do our own old tree exports, catalogue listings and records that were not read: a corpus link makes the checker count the page as sourced.
 - **One FamilySearch thread at a time**, and one thread per paced archive (DAVEL, bmdregisters).
 - Say what a refusal is: HTTP 403 or 429, a block page, a CAPTCHA or a terms notice. A 404, 410 or 5xx is an error: note it and move to the next source.
 - Keep tree changes with the creator: a worker proposes parent links and vitals in its report and does not edit `family-tree.json` or commit.

@@ -22,8 +22,9 @@ Francesca Arcolin was the wife of [Marco Robustella](marco-robustella.md) and mo
 
 ## Evidence
 
-- [Marriage register: Boara and Robustella, Zadar, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md)
+- [Daughter's marriage, Zadar, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md): names Maria Teresa's father, Marco Robustella, and no mother. That Francesca was her mother comes from the working tree, and no record of it has been read.
 - **Tree id:** **I339** — unions **F63**, **F159**.
 ## Open questions
 
+- No record read so far names Pasquale Arcolin as her father; the link rests on the old family tree.
 - **Birth** — not in the slice; Zara **Arcolin** family group.

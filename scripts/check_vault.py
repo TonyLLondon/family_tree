@@ -25,6 +25,7 @@ CHECKS = {
     # code: (level, description)
     "tree-link": ("error", "Tree: person and union references disagree"),
     "tree-date": ("error", "Tree: impossible ages or dates"),
+    "tree-date-rough": ("gap", "Tree: odd ages that rest on an estimated year"),
     "page-missing": ("gap", "Direct ancestor with no person page"),
     "birthplace-missing": ("gap", "Direct ancestor with no birthplace in the tree"),
     "birthplace-unmapped": ("gap", "Birthplace the fan chart cannot colour"),
@@ -48,6 +49,12 @@ CHECKS = {
 def year(value) -> int | None:
     m = re.search(r"\b(1\d{3}|20\d\d)\b", str(value or ""))
     return int(m[1]) if m else None
+
+
+def date_code(*persons) -> str:
+    """An age problem involving an estimated year ("~1830") is a gap, not an error."""
+    rough = any(str(p.get(k) or "").startswith("~") for p in persons for k in ("birthDate", "deathDate"))
+    return "tree-date-rough" if rough else "tree-date"
 
 
 def direct_line(people, unions) -> set[str]:
@@ -136,7 +143,7 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
         name = person.get("displayName", pid)
         born, died = year(person.get("birthDate")), year(person.get("deathDate"))
         if born and died and not 0 <= died - born <= 105:
-            add("tree-date", subject, f"{name}: lived {born}-{died}")
+            add(date_code(person), subject, f"{name}: lived {born}-{died}")
         union = unions.get(person.get("birthUnionId") or "")
         if person.get("birthUnionId") and (not union or pid not in union["childIds"]):
             add("tree-link", pid, f"birthUnionId {person['birthUnionId']} does not list this child")
@@ -147,9 +154,9 @@ def check(root: Path) -> tuple[list[tuple[str, str, str]], set[str]]:
             mother = parent.get("sex") == "F"
             pborn, pdied = year(parent.get("birthDate")), year(parent.get("deathDate"))
             if pborn and not 15 <= born - pborn <= (50 if mother else 75):
-                add("tree-date", subject, f"{name} (b. {born}): {parent['displayName']} was {born - pborn}")
+                add(date_code(person, parent), subject, f"{name} (b. {born}): {parent['displayName']} was {born - pborn}")
             if pdied and born > pdied + (0 if mother else 1):
-                add("tree-date", subject, f"{name} born {born}, after {parent['displayName']} died {pdied}")
+                add(date_code(person, parent), subject, f"{name} born {born}, after {parent['displayName']} died {pdied}")
         if pid in direct and not (person.get("personPage") and (root / person["personPage"]).is_file()):
             add("page-missing", pid, name)
         place = (person.get("birthPlace") or "").strip()

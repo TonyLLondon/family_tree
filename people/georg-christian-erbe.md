@@ -35,5 +35,6 @@ Georg Christian Erbe was the husband of [Catharia Dorothea Korber](catharia-doro
 
 ## Open questions
 
+- The link to Hanns Erbe and Catharina Elisabeth Nabgten rests on the old family tree: no record read so far names them as parents.
 - **Korber** marriage date and parish — the working-tree excerpt for this household carries no marriage block.
 - **Death** — Ohrdruf / Gotha register to close **1714**–**1746** (Sigmund’s birth) window.

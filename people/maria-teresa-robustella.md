@@ -34,8 +34,9 @@ Maria Teresa Robustella was the wife of [Simeone Guiseppe Boara](simeone-guisepp
 ## Evidence
 
 - **Tree id:** **I126** — unions **F56**, **F63**; **@S12@**; FamilySearch **GW1S-KT3**.
-- **Marriage register, Zara, 29 Oct 1763:** [reference](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md) — her marriage to Simeone Guiseppe Boara (F56).
+- **Marriage register, Zara, 29 Oct 1763:** [reference](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md) — her marriage to Simeone Guiseppe Boara (F56), naming her father. It names no mother; the link to Francesca Arcolin comes from the working tree.
 
 ## Open questions
 
+- Her father is named in the 1763 marriage entry. That Francesca Arcolin was her mother rests on the old family tree.
 - **Robustella** siblings — sibling list under her parents’ household not expanded in this vault yet.

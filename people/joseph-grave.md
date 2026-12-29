@@ -30,4 +30,5 @@ children:
 
 ## Open questions
 
+- No record read so far names Joseph as the child of Thomas and Jane Grave; the link rests on the old family tree.
 - **November 1722** — parish burial register image.

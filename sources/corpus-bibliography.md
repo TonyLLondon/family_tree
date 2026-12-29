@@ -239,6 +239,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1901 Census of Ireland — William Xavier White household, 2 Harpurs Lane, Maryborough](corpus/1901-census-william-xavier-white-household-maryborough/) — `1901-census-william-xavier-white-household-maryborough`
 - [1911 Census of Ireland — Celsus White household, 27 Denny Street, Tralee](corpus/1911-census-celsus-white-household-denny-street-tralee/) — `1911-census-celsus-white-household-denny-street-tralee`
 - [1911 Census of Ireland — Cornelius O'Shea, lodger, 4 James Street, Cork City](corpus/1911-census-cornelius-oshea-lodger-james-street-cork/) — `1911-census-cornelius-oshea-lodger-james-street-cork`
+- [Alexander O'Moore, father of Juliana O'Moore: Burke 1833 and Burke's Landed Gentry 1912](corpus/alexander-omoore-juliana-roche-burke-1833-1912/) — `alexander-omoore-juliana-roche-burke-1833-1912`
 - [Burke, A Genealogical and Heraldic History of the Commoners of Great Britain and Ireland, vol. 1 (1836): Roche of Limerick](corpus/burke-commoners-vol1-1836-roche-of-limerick/) — `burke-commoners-vol1-1836-roche-of-limerick`
 - [Burke's Landed Gentry of Ireland (1899, 1912) and O'Hart: Roche, Stacpoole and Creagh passages](corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/) — `burke-landed-gentry-ireland-roche-stacpoole-creagh`
 - [Catherine Enright 1911](corpus/catherine-enright-1911-30da5b22af/) — `catherine-enright-1911-30da5b22af`
@@ -253,6 +254,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Ireland Census 1901](corpus/ireland-census-1901-34e603dc32/) — `ireland-census-1901-34e603dc32`
 - [irishpapermoney-thomas-roche-limerick-bank](corpus/irishpapermoney-thomas-roche-limerick-bank/) — `irishpapermoney-thomas-roche-limerick-bank`
 - [James Roche — biographical excerpt (manual PDF)](corpus/james-roche-manual-excerpt/) — `james-roche-manual-excerpt`
+- [John Ankettle, father of Hellen Ankettle: Burke 1833 and Burke's Landed Gentry 1912](corpus/john-ankettle-hellen-roche-burke-1833-1912/) — `john-ankettle-hellen-roche-burke-1833-1912`
 - [lewis-topographical-castletown-roche-1837](corpus/lewis-topographical-castletown-roche-1837/) — `lewis-topographical-castletown-roche-1837`
 - [Limerick Chronicle 250th anniversary Docklands 1962 Roche retailer roots Sharon Slater](corpus/limerick-chronicle-250th-anniversary-docklands-1-150c89458e/) — `limerick-chronicle-250th-anniversary-docklands-1-150c89458e`
 - [limerick-chronicle-roche-merchant-family](corpus/limerick-chronicle-roche-merchant-family/) — `limerick-chronicle-roche-merchant-family`
@@ -396,6 +398,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 ## Other
 
 - [Marriage index: Robert Mackereth and Margrett Shaw, 26 January 1585](corpus/1585-marriage-mackereth-shaw-kendal/) — `1585-marriage-mackereth-shaw-kendal`
+- [Aubonne baptism of Barthélemi Cusin, 28 July 1639](corpus/1639-baptism-barthelemi-cusin-aubonne/) — `1639-baptism-barthelemi-cusin-aubonne`
 - [Quaker Birth Register: Ann Brathwaite, Swarthmoor, 1663](corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/) — `1663-quaker-birth-ann-brathwaite-swarthmoor`
 - [Quaker Marriage Register: George Brathwaite & Agnes Benson, Swarthmoor, 1666](corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/) — `1666-quaker-marriage-brathwaite-benson-swarthmoor`
 - [1667-baptism-francois-montagnon](corpus/1667-baptism-francois-montagnon/) — `1667-baptism-francois-montagnon`
@@ -405,6 +408,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Quaker Burial Register: George Brathwaite (1681), Edward (1684), William (1689), and Benson burials, Swarthmoor](corpus/1681-quaker-burials-brathwaite-swarthmoor/) — `1681-quaker-burials-brathwaite-swarthmoor`
 - [Burial index: Sarah Beck, Kendal, 19 February 1682](corpus/1682-burial-sarah-beck-kendal/) — `1682-burial-sarah-beck-kendal`
 - [Family register — Antoine Chenevard × Françoise Mestral, 4 March 1688, Céligny](corpus/1688-family-register-chenevard-mestral-celigny/) — `1688-family-register-chenevard-mestral-celigny`
+- [Aubonne baptism of Jeanne Isabeth Cusin, 23 August 1694](corpus/1694-baptism-jeanne-isabeth-cusin-aubonne/) — `1694-baptism-jeanne-isabeth-cusin-aubonne`
 - [Quaker Burial Register: Agnes Brathwaite (wife of George), Swarthmoor, 1694](corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/) — `1694-quaker-burial-agnes-brathwaite-swarthmoor`
 - [1720-marriage-register-chenevard-nerfin-celigny](corpus/1720-marriage-register-chenevard-nerfin-celigny/) — `1720-marriage-register-chenevard-nerfin-celigny`
 - [Grancy baptism register: Anne Marie Charlotte Dumont, 7 April 1726](corpus/1726-baptism-charlotte-dumont-grancy/) — `1726-baptism-charlotte-dumont-grancy`
@@ -648,8 +652,10 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [fs-q241-8dl9-bruno-cerpa-death-1894](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/) — `fs-q241-8dl9-bruno-cerpa-death-1894`
 - [fs-q241-cyqs-ignacio-cerpa-death-1885](corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/) — `fs-q241-cyqs-ignacio-cerpa-death-1885`
 - [Pedro González Parra (1875–1900), Ñuble civil death registration (FamilySearch index)](corpus/fs-q2s2-bbpf-pedro-gonzalez-parra-1875/) — `fs-q2s2-bbpf-pedro-gonzalez-parra-1875`
+- [Lenard Brown baptism, 11 November 1753, Luton (FamilySearch index)](corpus/fs-qpmh-h34z-lenard-brown-baptism-luton-1753/) — `fs-qpmh-h34z-lenard-brown-baptism-luton-1753`
 - [FamilySearch Family Tree — Pérez / Cerpa, Maule, Chile](corpus/fs-tree-perez-cerpa-chile/) — `fs-tree-perez-cerpa-chile`
 - [Rachel Stephen christening, 9 October 1825, Llanarthney (FamilySearch index)](corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/) — `fs-x1rf-9yk-rachel-stephen-christening-1825`
+- [James Glasscock baptism, 4 January 1795 (FamilySearch index)](corpus/fs-zgx4-y1pz-james-glasscock-baptism-1795/) — `fs-zgx4-y1pz-james-glasscock-baptism-1795`
 - [gap-chile-mujeres-estadio-nacional-2018](corpus/gap-chile-mujeres-estadio-nacional-2018/) — `gap-chile-mujeres-estadio-nacional-2018`
 - [gbopera-2009-telefoni-e-rose-sirmione-callas](corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/) — `gbopera-2009-telefoni-e-rose-sirmione-callas`
 - [Geogen: 1783 Georgian nobility list](corpus/geogen-1783-nobility-list/) — `geogen-1783-nobility-list`
@@ -659,6 +665,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Geogen: Saginashvili in Kakheti](corpus/geogen-saginashvili-kakheti/) — `geogen-saginashvili-kakheti`
 - [Ordine della Milizia Aurata o dello Speron d'Oro — Wikipedia compilation (2009)](corpus/golden-spur-order-wikipedia-2009/) — `golden-spur-order-wikipedia-2009`
 - [Search log: Grave and Mackereth, free Quaker index and printed sources, 29 December 2026](corpus/grave-mackereth-free-index-search-2026/) — `grave-mackereth-free-index-search-2026`
+- [Marriage of Hans Caspar Keller and Elsbeth Rüegger, 1 February 1685](corpus/hans-caspar-keller-elsbeth-ruegger-marriage-1685/) — `hans-caspar-keller-elsbeth-ruegger-marriage-1685`
 - [Baptism of Hans Jacob Jung, Sulgen, 6 February 1703](corpus/hans-jacob-jung-baptism-1703/) — `hans-jacob-jung-baptism-1703`
 - [Hans Jacob Jung and Engel Ruterschuser: marriage 1683, children, burial 1695](corpus/hans-jacob-jung-engel-ruterschuser-1683/) — `hans-jacob-jung-engel-ruterschuser-1683`
 - [Marriage of Hanss Jacob Jung and Margaretha Näter, 16 February 1696](corpus/hans-jacob-jung-margaretha-nater-marriage-1696/) — `hans-jacob-jung-margaretha-nater-marriage-1696`
@@ -686,18 +693,22 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [johannes-mockh-baptism-1661](corpus/johannes-mockh-baptism-1661/) — `johannes-mockh-baptism-1661`
 - [johanns-jung-baptism-1631](corpus/johanns-jung-baptism-1631/) — `johanns-jung-baptism-1631`
 - [jose-callapan-manuela-millacoyan-baptism-1797](corpus/jose-callapan-manuela-millacoyan-baptism-1797/) — `jose-callapan-manuela-millacoyan-baptism-1797`
+- [Civil death of Juan de la Cruz Pérez González, Chillán, 1896](corpus/juan-de-la-cruz-perez-gonzalez-death-1896/) — `juan-de-la-cruz-perez-gonzalez-death-1896`
 - [juan-gonzalez-cardenas-death-1898](corpus/juan-gonzalez-cardenas-death-1898/) — `juan-gonzalez-cardenas-death-1898`
+- [Burials of Hs Jacob Jung and Maria Keller, Sulgen, March 1772](corpus/jung-keller-burials-1772-sulgen/) — `jung-keller-burials-1772-sulgen`
 - [kbt-david-j-lewis-env-conservation-1978](corpus/kbt-david-j-lewis-env-conservation-1978/) — `kbt-david-j-lewis-env-conservation-1978`
 - [kbt-findthatcharity-company-record](corpus/kbt-findthatcharity-company-record/) — `kbt-findthatcharity-company-record`
 - [kbt-founder-lady-brunner-oxford-mail](corpus/kbt-founder-lady-brunner-oxford-mail/) — `kbt-founder-lady-brunner-oxford-mail`
 - [keep-britain-tidy-history](corpus/keep-britain-tidy-history/) — `keep-britain-tidy-history`
 - [keep-britain-tidy-wikipedia](corpus/keep-britain-tidy-wikipedia/) — `keep-britain-tidy-wikipedia`
 - [Friends' register index: Beck and Grave, Kendal Monthly Meeting](corpus/kendal-friends-beck-grave-index/) — `kendal-friends-beck-grave-index`
+- [White and Byrne gravestone, Holy Cross graveyard, Killeshin (transcription)](corpus/killeshin-holy-cross-white-byrne-gravestone/) — `killeshin-holy-cross-white-byrne-gravestone`
 - [Naturalisation certificate of George Knecht, 1864](corpus/knecht-george-naturalisation-1864/) — `knecht-george-naturalisation-1864`
 - [Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)](corpus/korf-vospominanie-o-persii-1834-1835-rgo/) — `korf-vospominanie-o-persii-1834-1835-rgo`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`
 - [L'Adige — Lewis lace collection sold to Provincia di Trento (Dec 2006, two articles)](corpus/ladige-2006-lewis-lace-collection-trento/) — `ladige-2006-lewis-lace-collection-trento`
 - [Landed Estates database: Knight of Brickfield (archived copy)](corpus/landed-estates-knight-brickfield/) — `landed-estates-knight-brickfield`
+- [Christening of Elsbeth Ruterschuser, Langrickenbach, 16 January 1628](corpus/langrickenbach-elsbeth-ruterschuser-christening-1628/) — `langrickenbach-elsbeth-ruterschuser-christening-1628`
 - [Linares (city) catalog 96018 — digitized civil register coverage (Dec 2026)](corpus/linares-fs-register-coverage-2026/) — `linares-fs-register-coverage-2026`
 - [Linares San Ambrosio parish catalog 17546 — FS coverage (Dec 2026)](corpus/linares-parish-fs-coverage-2026/) — `linares-parish-fs-coverage-2026`
 - [loc-authority-keep-britain-tidy-group](corpus/loc-authority-keep-britain-tidy-group/) — `loc-authority-keep-britain-tidy-group`
@@ -743,6 +754,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Soraida del Carmen Escobar — Linares baptism 1886](corpus/soraida-escobar-baptism-1886-linares/) — `soraida-escobar-baptism-1886-linares`
 - [Register of Marriages — St David's Church, Islington, 1912 (pages 6–7, entry 13)](corpus/st-davids-islington-marriage-1912/) — `st-davids-islington-marriage-1912`
 - [Everett S. Stackpole, History and Genealogy of the Stackpole Family](corpus/stackpole-history-genealogy-everett-stackpole/) — `stackpole-history-genealogy-everett-stackpole`
+- [The men named Hans Caspar Keller at Sulgen, 1672-1699](corpus/sulgen-hans-caspar-kellers-1672-1699/) — `sulgen-hans-caspar-kellers-1672-1699`
+- [Sulgen Reformed church book 1590-1875: what the early film holds](corpus/sulgen-reformed-register-film-4104443/) — `sulgen-reformed-register-film-4104443`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)](corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/) — `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 2 (New Julfa, 1881)](corpus/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2/) — `ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2`
 - [theodoro-escobar-baptism-1786](corpus/theodoro-escobar-baptism-1786/) — `theodoro-escobar-baptism-1786`
@@ -770,6 +783,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Wikipedia: Set Khan Astvatsatourian](corpus/wikipedia-set-khan-astvatsatourian/) — `wikipedia-set-khan-astvatsatourian`
 - [wikipedia-viscount-fermoy](corpus/wikipedia-viscount-fermoy/) — `wikipedia-viscount-fermoy`
 - [Yerbas Buenas civil catalog 36669 — FS coverage (Dec 2026)](corpus/yerbas-buenas-fs-coverage-2026/) — `yerbas-buenas-fs-coverage-2026`
+- [Marriage of Zacharias Haag and Barbara Ruterschausser, 17 April 1692](corpus/zacharias-haag-barbara-ruterschausser-marriage-1692/) — `zacharias-haag-barbara-ruterschausser-marriage-1692`
 - [Calypso — cigarette packet collector database (zigsam.at)](corpus/zigsam-at-calypso-cigarette-packs/) — `zigsam-at-calypso-cigarette-packs`
 - [Nikoloz Baratashvili anniversary volume (Zugdidi, 2018/2023)](corpus/zssu-2018-nikoloz-baratashvili/) — `zssu-2018-nikoloz-baratashvili`
 

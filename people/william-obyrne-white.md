@@ -96,5 +96,6 @@ Additional newspaper mentions not yet in corpus: *Homeward Mail* 12 Dec 1870 (mi
 
 ## Open questions
 
+- Matthew White is named as his father in the records. That Catherine Byrne was his mother rests on the old family tree.
 - **Campaign medals:** **Afghanistan 1878–80 unlikely.** The 2nd Bn/1st Foot was **detained at Jubbulpore** as garrison, not listed among frontier actions ([Royal Scots records](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md)). The remaining check is a named **medal roll** or **service file** (TNA WO 100 / India Office), if a sale or probate inventory surfaces.
 - Whether **"Esmond"** on Matthew's name is the same **Esmonde** line as [Mary Esmonde](mary-esmonde.md) (Matthew's mother).

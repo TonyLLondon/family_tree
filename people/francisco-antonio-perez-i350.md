@@ -16,10 +16,11 @@ children:
 
 Francisco Antonio Pérez Avejares was born in 1882, according to FamilySearch's collaborative family record (tree person GW1Q-H7J), though a baptism at Parral in 1879 may be the same man. He married [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md), and they were the parents of [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md), [María Estela Pérez Escobar](maria-perez-escobar-i382.md), Jorge Antonio Pérez Escobar (born 1918) and María Lucinda Pérez Escobar (born 1919). When Laurencia was born in 1912, he was 30. The display name in the family-tree data is Francisco PEREZ, and the earlier form lacked the second surname Avejares, which FamilySearch supplies.
 
-The family records place him as the son of Valentin Pérez and Rosario González (family-tree identifier F252). Rosario, born about 1830, would have been about 52 in 1882, which counts against that parentage. A civil marriage between him and Zoraida Escobar has not been found: indexed Chilean civil marriages for 1909 to 1913 show no match for the couple in the Maule districts searched.
+The family records place him as the son of Valentin Pérez and Rosario González (family-tree identifier F252). Valentín and Rosario had a son, Juan de la Cruz, born about 1863 ([death entry](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md)). No record yet names Francisco as their child, and a birth in 1882 would come late for both of them. A civil marriage between him and Zoraida Escobar has not been found: indexed Chilean civil marriages for 1909 to 1913 show no match for the couple in the Maule districts searched.
 
 ## Open questions
 
+- Who were his parents? The second surname Avejares would normally be his mother's, which does not fit Rosario González. Searches of the Chilean civil and parish indexes have found no marriage or death record for him that names parents.
 - Is the 1879 Parral baptism of a Francisco Antonio Pérez, whose father is named as Manuel Jesús, the same man? The answer decides whether he was born in 1882 or 1879, and whether the parents named in the family records are right. It should be settled from the parish image or the civil record before the family-tree data changes.
 - Where and when did he marry Zoraida Escobar? The full 1912 Parral register is not available to browse on FamilySearch. Laurencia's 1912 entry is in the index at Libro 1, inscription 532.
 - Person pages for Jorge Antonio (born 1918) and María Lucinda (born 1919) should follow once their tree identifiers exist.

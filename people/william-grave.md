@@ -32,4 +32,5 @@ children:
 
 ## Open questions
 
+- The link to John Grave and Jennett rests on the old family tree: no record read so far names them as parents.
 - **Hugill** manor court fragments for **Grave** freeholders.

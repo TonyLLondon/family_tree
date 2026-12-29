@@ -29,4 +29,5 @@ children:
 
 ## Open questions
 
+- The link to Hans Rutishauser and Wybrata Rockenbass rests on the old family tree: no record read so far names them as parents.
 - **Rutershauer** vs **Rüetschauer** dialect spellings.

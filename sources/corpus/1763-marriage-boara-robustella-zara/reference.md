@@ -18,9 +18,9 @@ Marriage of [Simeone Guiseppe Boara](../../../people/simeone-guiseppe-boara.md) 
 | **Groom’s father** | Giuseppe Boara, of Venice |
 | **Bride’s father** | Marco Robustella, of Naples |
 | **Witnesses** | Michelangelo Papadopoli, Domenico Danelon |
-| **Bride** | Maria Teresa Robustella — born **4 Sep 1743 Zara**; daughter of Marco Robustella and Francesca Arcolin |
+| **Bride** | Maria Teresa Robustella — daughter of Marco Robustella (her mother is not named) |
 
-Read from the scan on 29 December 2026: [transcription](transcription.md) · [English translation](translation.en.md). The entry names neither mother.
+Read from the scan on 29 December 2026: [transcription](transcription.md) · [English translation](translation.en.md). The entry names neither mother. The working tree separately gives the bride's birth as 4 September 1743 at Zara and her mother as Francesca Arcolin; neither rests on this register.
 
 ## Cross-confirmation
 
@@ -32,7 +32,7 @@ Read from the scan on 29 December 2026: [transcription](transcription.md) · [En
 - [Simeone Guiseppe Boara](../../../people/simeone-guiseppe-boara.md) — groom
 - [Maria Teresa Robustella](../../../people/maria-teresa-robustella.md) — bride (b. 4 Sep 1743, d. before 1819)
 - [Marco Robustella](../../../people/marco-robustella.md) — bride’s father
-- [Francesca Arcolin](../../../people/francesca-arcolin.md) — bride’s mother
+- [Francesca Arcolin](../../../people/francesca-arcolin.md) — bride’s mother according to the working tree; not named in this entry
 
 ## Genealogical position
 

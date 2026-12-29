@@ -2,7 +2,7 @@
 
 Source: ACV Eb 8/5, folio 64 (register page 1737). Transcribed from the scan; abbreviations expanded in square brackets only where unambiguous.
 
-> Jean françois Louis, fils posthume de Pierre Montagnon, et de Jeane Elizabeth Cusin sa femme; a esté baptisé le 25e May 1737. Présenté par Messrs Estienne Louis Charbonnier et Jean Jaques Descombar, tant en leur nom, que de Mr le ministre Curin et de sa Dame.
+> Jean françois Louis, fils posthume de Pierre Montagnon, et de Jeane Elizabeth Cuzin sa femme; a esté baptisé le 25e May 1737. Présenté par Messrs Estienne Louis Charbonnier et Jean Jaques Descombaz, tant en leur nom, que de Mr le ministre Cuzin et de sa Dame.
 
 Notes on the reading:
 

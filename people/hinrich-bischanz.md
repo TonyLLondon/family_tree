@@ -21,4 +21,5 @@ children:
 
 ## Open questions
 
+- No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
 - Spouse—**F146** has no wife line in this working-tree row.

@@ -34,5 +34,6 @@ Mathew White was the husband of [Mary Esmonde](mary-esmonde.md) and father of [M
 
 ## Open questions
 
+- The link to Lawrence White and Jane Lee rests on the old family tree: no record read so far names them as parents.
 - Sibling Lawrence Esmonde White (tree child id I343) — page when sourced.
 - Whether spelling **Mathew** vs **Matthew** reflects **church book Latin** vs **English civil** habit.

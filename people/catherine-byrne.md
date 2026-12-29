@@ -2,9 +2,9 @@
 name: Catherine Byrne
 treeId: I328
 gedcom: "@I328@"
-born: 1801
+born: ~1805
 birth_place: County Wicklow, Ireland
-died: 1856
+died: 1856-04-25
 death_place: County Carlow, Ireland
 sex: female
 spouses:
@@ -19,8 +19,10 @@ Mother of [William O'Byrne White](william-obyrne-white.md). She connects the **W
 
 ## Life
 
-- **1801** — Born **County Wicklow**.
-- **1856** — Died **County Carlow** (year only in the working-tree block used here).
+- **About 1805** — Born, probably in **County Wicklow**. Her gravestone gives her age as 51 at death; an earlier family tree gave the year as 1801.
+- **25 April 1856** — Died. She is buried in the graveyard of Holy Cross Church, Killeshin, County Laois, just over the county boundary from Carlow town.
+
+![Holy Cross Church and graveyard, Killeshin, County Laois](../media/context/killeshin/holy-cross-church-graveyard-killeshin-co-laois.png)
 
 Her husband [Matthew Esmond White](matthew-esmond-white.md) died **1866** in Carlow; William’s **~1844** birth in **Carlow Town** fits the hypothesis that the couple had **settled in Carlow** well before her death.
 
@@ -33,8 +35,9 @@ Her husband [Matthew Esmond White](matthew-esmond-white.md) died **1866** in Car
 
 **Tree id:**
 - **treeId** **I328** — union **F157**.
+- [Gravestone at Holy Cross, Killeshin (transcription)](../sources/corpus/killeshin-holy-cross-white-byrne-gravestone/reference.md): names her as born Byrne and wife of Dr Mathew Esmonde White.
 
 ## Open questions
 
 - **Byrne** townland of origin (Wicklow civil parishes are dense—need tithe or Griffith’s link).
-- Church burial **1856** entry paired with Matthew’s **1866** civil death to confirm same graveyard.
+- A photograph of the gravestone, and a burial entry for 1856.

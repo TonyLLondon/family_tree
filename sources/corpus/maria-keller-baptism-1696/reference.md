@@ -13,7 +13,7 @@ Indexed entry from the Swiss church records (collection 4138674), record 68VP-43
 
 ## Identification
 
-The father's name agrees with the [1724 marriage](../hans-jacob-jung-maria-keller-marriage-1724/reference.md). Children of Hans Jacob Jung and Maria Keller were baptised up to August 1745, when this Maria was 48. That is late but possible. A younger sister of the same name has not been looked for in the burial register.
+The father's name agrees with the [1724 marriage](../hans-jacob-jung-maria-keller-marriage-1724/reference.md). Children of Hans Jacob Jung and Maria Keller were baptised up to August 1745, when this Maria was 48. That is late but possible. Her [burial in 1772](../jung-keller-burials-1772-sulgen/reference.md), born about 1697, fits this age. A baptism of a Maria to the same parents is also indexed at Andwil on [28 November 1697](../sulgen-hans-caspar-kellers-1672-1699/reference.md).
 
 ## Related
 

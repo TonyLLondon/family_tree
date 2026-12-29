@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "meta": {
-    "personCount": 733,
-    "unionCount": 275,
-    "edgeCount": 994,
+    "personCount": 745,
+    "unionCount": 284,
+    "edgeCount": 1000,
     "canonical": true,
     "note": "Sole authoritative structured tree for this repository and web app. Sync: .venv/bin/python scripts/sync_family_tree_json.py",
     "coverage": {
@@ -232,7 +232,8 @@
       ],
       "birthPlace": "Zara, Dalmatia",
       "personPage": "people/giovanna-grabar.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I113": {
       "id": "I113",
@@ -385,7 +386,8 @@
       ],
       "birthPlace": "Zara, Dalmatia",
       "personPage": "people/perina-sandri.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I124": {
       "id": "I124",
@@ -430,7 +432,8 @@
       "birthPlace": "Zara, Dalmatia",
       "deathPlace": "before 1819",
       "personPage": "people/maria-teresa-robustella.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I127": {
       "id": "I127",
@@ -548,7 +551,8 @@
       "deathPlace": "Tralee, County Kerry, Ireland",
       "personPage": "people/william-obyrne-white.md",
       "role": "Military surgeon",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I136": {
       "id": "I136",
@@ -803,7 +807,9 @@
       "birthPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/hans-jacob-jung.md",
       "sex": "M",
-      "birthDate": "1703-02-06"
+      "birthDate": "1703-02-06",
+      "deathDate": "1772",
+      "deathPlace": "Sulgen, Thurgau, Switzerland"
     },
     "I151": {
       "id": "I151",
@@ -852,7 +858,8 @@
         "F77"
       ],
       "personPage": "people/barbara-rutershauer.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I155": {
       "id": "I155",
@@ -1048,7 +1055,8 @@
         "F85"
       ],
       "personPage": "people/hans-rutishauser.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I17": {
       "id": "I17",
@@ -2867,7 +2875,8 @@
       ],
       "personPage": "people/johann-georg-sigismund-erbe.md",
       "role": "Shulinspektor in Parnu; Tit. Rath.",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I301": {
       "id": "I301",
@@ -3005,7 +3014,8 @@
         "Bischantz (Geni)"
       ],
       "personPage": "people/margaretha-elisabeth-bischanz.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I31": {
       "id": "I31",
@@ -3078,7 +3088,8 @@
       "birthDate": "1746-11-07",
       "birthPlace": "Ohrdruf, Gotha, Germany",
       "personPage": "people/sigmund-johann-bartholomaus-erbe.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I315": {
       "id": "I315",
@@ -3091,7 +3102,8 @@
       "deathDate": "1803-08-28",
       "birthPlace": "Ohrdruf, Germany",
       "personPage": "people/johanna-magdalena-schultz.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I316": {
       "id": "I316",
@@ -3103,7 +3115,8 @@
       "birthDate": "1714-10-28",
       "birthPlace": "Ohrdruf, Germany",
       "personPage": "people/georg-christian-erbe.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I317": {
       "id": "I317",
@@ -3159,7 +3172,8 @@
       "birthDate": "1680",
       "birthPlace": "Schweinau",
       "personPage": "people/hanns-erbe.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I321": {
       "id": "I321",
@@ -3260,7 +3274,8 @@
       "birthPlace": "Wexford, County Wexford, Ireland",
       "deathPlace": "Carlow, Carlow, County Carlow, Ireland",
       "personPage": "people/matthew-esmond-white.md",
-      "sex": "M"
+      "sex": "M",
+      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland"
     },
     "I328": {
       "id": "I328",
@@ -3269,12 +3284,13 @@
       "spouseUnionIds": [
         "F157"
       ],
-      "birthDate": "1801",
-      "deathDate": "1856",
+      "birthDate": "~1805",
+      "deathDate": "1856-04-25",
       "birthPlace": "County Wicklow, Ireland",
       "deathPlace": "County Carlow, Ireland",
       "personPage": "people/catherine-byrne.md",
-      "sex": "F"
+      "sex": "F",
+      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland"
     },
     "I329": {
       "id": "I329",
@@ -3286,7 +3302,8 @@
       "birthDate": "1755",
       "birthPlace": "Ireland",
       "personPage": "people/mathew-white.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I33": {
       "id": "I33",
@@ -3406,7 +3423,8 @@
       ],
       "birthPlace": "Zara, Dalmatia",
       "personPage": "people/francesca-arcolin.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I34": {
       "id": "I34",
@@ -6304,7 +6322,8 @@
       "birthPlace": "Cattaro, Dalmatia, Austria",
       "deathPlace": "Zara, Dalmatia",
       "personPage": "people/marianna-billicich.md",
-      "sex": "F"
+      "sex": "F",
+      "birthLinkStatus": "unconfirmed"
     },
     "I65": {
       "id": "I65",
@@ -6669,7 +6688,8 @@
       "birthDate": "1671",
       "deathDate": "1722-11",
       "personPage": "people/joseph-grave.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I91": {
       "id": "I91",
@@ -6712,7 +6732,8 @@
       "birthPlace": "Kendal, Westmorland, England",
       "deathPlace": "Hugill, Westmorland",
       "personPage": "people/william-grave.md",
-      "sex": "M"
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
     },
     "I94": {
       "id": "I94",
@@ -7247,7 +7268,9 @@
       "birthPlace": "Sulgen, Thurgau, Switzerland",
       "personPage": "people/maria-keller.md",
       "sex": "F",
-      "birthDate": "1696-12-01"
+      "birthDate": "1696-12-01",
+      "deathDate": "1772",
+      "deathPlace": "Sulgen, Thurgau, Switzerland"
     },
     "I633": {
       "id": "I633",
@@ -7314,11 +7337,11 @@
     "I638": {
       "id": "I638",
       "displayName": "Jeane Elizabeth CUSIN",
-      "birthUnionId": null,
+      "birthUnionId": "F289",
       "spouseUnionIds": [
         "F231"
       ],
-      "birthDate": "1685",
+      "birthDate": "~1694",
       "deathDate": "1753-12-04",
       "deathPlace": "Aubonne, Vaud, Switzerland",
       "alsoKnownAs": [
@@ -7326,7 +7349,9 @@
         "Jeane Elizabeth Cuzin"
       ],
       "personPage": "people/jeane-elizabeth-cusin.md",
-      "sex": "F"
+      "sex": "F",
+      "birthPlace": "Aubonne, Vaud, Switzerland",
+      "birthLinkStatus": "unconfirmed"
     },
     "I639": {
       "id": "I639",
@@ -8637,7 +8662,7 @@
     "I773": {
       "id": "I773",
       "displayName": "Elsbeth RÜEGGER",
-      "birthUnionId": null,
+      "birthUnionId": "F288",
       "spouseUnionIds": [
         "F285"
       ],
@@ -8686,6 +8711,40 @@
       ],
       "personPage": "people/barbel-schmidhusser.md",
       "sex": "F"
+    },
+    "I778": {
+      "id": "I778",
+      "displayName": "Johannes RÜEGGER",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F288"
+      ],
+      "personPage": "people/johannes-ruegger.md",
+      "sex": "M"
+    },
+    "I779": {
+      "id": "I779",
+      "displayName": "Barthélemi CUSIN",
+      "birthUnionId": "F290",
+      "spouseUnionIds": [
+        "F289"
+      ],
+      "birthDate": "~1639",
+      "birthPlace": "Aubonne, Vaud, Switzerland",
+      "personPage": "people/barthelemy-cusin.md",
+      "sex": "M",
+      "birthLinkStatus": "unconfirmed"
+    },
+    "I780": {
+      "id": "I780",
+      "displayName": "Claude CUSIN",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F290"
+      ],
+      "birthPlace": "Aubonne, Vaud, Switzerland",
+      "personPage": "people/claude-cusin.md",
+      "sex": "M"
     }
   },
   "unions": {
@@ -11876,7 +11935,7 @@
       "childIds": [
         "I632"
       ],
-      "marriageDate": null
+      "marriageDate": "1 FEB 1685"
     },
     "F286": {
       "id": "F286",
@@ -11897,6 +11956,36 @@
       ],
       "childIds": [
         "I774"
+      ],
+      "marriageDate": null
+    },
+    "F288": {
+      "id": "F288",
+      "partnerIds": [
+        "I778"
+      ],
+      "childIds": [
+        "I773"
+      ],
+      "marriageDate": null
+    },
+    "F289": {
+      "id": "F289",
+      "partnerIds": [
+        "I779"
+      ],
+      "childIds": [
+        "I638"
+      ],
+      "marriageDate": null
+    },
+    "F290": {
+      "id": "F290",
+      "partnerIds": [
+        "I780"
+      ],
+      "childIds": [
+        "I779"
       ],
       "marriageDate": null
     }
@@ -17184,7 +17273,7 @@
         "id": "F285",
         "kind": "union",
         "label": "",
-        "marriageDate": null
+        "marriageDate": "1 FEB 1685"
       },
       {
         "id": "F286",
@@ -17217,6 +17306,39 @@
         "id": "I777",
         "kind": "person",
         "label": "Barbel SCHMIDHUSSER"
+      },
+      {
+        "id": "I778",
+        "kind": "person",
+        "label": "Johannes RÜEGGER"
+      },
+      {
+        "id": "F288",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I779",
+        "kind": "person",
+        "label": "Barthélemi CUSIN"
+      },
+      {
+        "id": "I780",
+        "kind": "person",
+        "label": "Claude CUSIN"
+      },
+      {
+        "id": "F289",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F290",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       }
     ],
     "edges": [
@@ -22189,6 +22311,36 @@
         "from": "I777",
         "to": "F287",
         "kind": "spouse"
+      },
+      {
+        "from": "I778",
+        "to": "F288",
+        "kind": "spouse"
+      },
+      {
+        "from": "F288",
+        "to": "I773",
+        "kind": "descent"
+      },
+      {
+        "from": "I779",
+        "to": "F289",
+        "kind": "spouse"
+      },
+      {
+        "from": "I780",
+        "to": "F290",
+        "kind": "spouse"
+      },
+      {
+        "from": "F289",
+        "to": "I638",
+        "kind": "descent"
+      },
+      {
+        "from": "F290",
+        "to": "I779",
+        "kind": "descent"
       }
     ]
   }

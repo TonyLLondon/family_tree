@@ -24,8 +24,10 @@ The place of her death is not yet recorded.
 
 ## Evidence
 
-- Family details from working records only; no parish entry is cited yet
+- Family details from working records only; no parish entry is cited yet.
 
 ## Open questions
 
+- The link to Johann Andreas Schultz and Anna Magdalena rests on the old family tree: no record read so far names them as parents.
+- No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
 - Did Johanna have brothers or sisters in her birth family? A fuller family record would show any.

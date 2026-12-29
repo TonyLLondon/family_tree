@@ -33,5 +33,6 @@ Her name appears in multiple baptism records of children with Georg Busse, spell
 
 ## Open questions
 
+- No record read so far names Hinrich Bischanz as her father; the link rests on the old family tree.
 - **Rippel** first marriage — Tallinn church records may have a marriage entry for Johann Wilhelm Rippel and Margaretha Elisabeth Bischanz in the 1730s–early 1740s.
 - Whether she survived Georg's 1757 death and what became of the household.

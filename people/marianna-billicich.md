@@ -31,4 +31,5 @@ Marianna Billicich was the wife of [Casimiro Carobbi](casimiro-carobbi.md) and m
 - **Tree id:** **I64** — unions **F31**, **F33**; FamilySearch **L22T-T73**.
 ## Open questions
 
+- No record read so far names Jakov Bilicic as her father; the link rests on the old family tree.
 - **Billicich / Bilicic** spelling — same family, clerical variants.

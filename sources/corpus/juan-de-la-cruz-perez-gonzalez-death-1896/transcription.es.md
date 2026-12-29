@@ -1,0 +1,3 @@
+# Civil death of Juan de la Cruz Pérez González, Chillán, 1896 (transcription)
+
+> **583.** Marzo trece de mil ochocientos noventa i seis. Nombre: Pérez González Juan de la Cruz. Sexo: hombre. Nacionalidad: chileno. Edad: treinta i tres años. Profesión: carpintero. Estado: casado con María Urrutia. Domicilio: Chillán. Padre: Valentín Pérez. Madre: Rosario González. Fecha: marzo doce de mil ochocientos noventa i seis, a las una de la tarde. Lugar: en el Hospital. Causas: tisis. Cementerio Municipal. Compareciente: David Guajardo, cincuenta i seis años, empleado, en el hospital. Comprobó la defunción con certificado N.º 102 del médico Zúñiga.

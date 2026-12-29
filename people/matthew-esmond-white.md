@@ -21,6 +21,10 @@ children:
 
 His wife [Catherine Byrne](catherine-byrne.md) died in **1856** in **Carlow**; Matthew survived her by ten years.
 
+He is buried with Catherine at Holy Cross Church, Killeshin, County Laois.
+
+![Holy Cross Church and graveyard, Killeshin, County Laois](../media/context/killeshin/holy-cross-church-graveyard-killeshin-co-laois.png)
+
 ## Family
 
 - Parents: [Mathew White](mathew-white.md); [Mary Esmonde](mary-esmonde.md) (union **F158**, marriage **1772**, Ireland in the import).
@@ -29,6 +33,7 @@ His wife [Catherine Byrne](catherine-byrne.md) died in **1856** in **Carlow**; M
 
 ## Evidence
 
+- [Gravestone at Holy Cross, Killeshin (transcription)](../sources/corpus/killeshin-holy-cross-white-byrne-gravestone/reference.md): died 26 June 1866 aged 64.
 - [Marriage of William O'Byrne White — Wexford Independent, 13 March 1869](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md)
 - **Tree id:** **I327** — unions **F157** (with Catherine), **F158** (parents); source pointers **@S40@** on vitals in the working tree.
 

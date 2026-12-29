@@ -20,6 +20,7 @@ The informant at his death was **Ramona Perez**, age 43, a laundress (labandera)
 
 ## Children
 
+- **Juan de la Cruz Pérez González**, carpenter, born about 1863, died in Chillán in 1896. His [death entry](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md) names Valentín and Rosario as his parents.
 - **Francisco Pérez** (I350): link **unconfirmed**. A 1879 Parral baptism of a Francisco Antonio names a different father, Manuel Jesús, and it is not yet shown whether that is the same man. See [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md).
 
 ## Evidence

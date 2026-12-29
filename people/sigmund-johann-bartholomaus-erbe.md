@@ -34,5 +34,6 @@ Great-grandfather of [Olga Caroline Erbe](olga-caroline-erbe.md). The working tr
 
 ## Open questions
 
+- The link to Georg Christian Erbe and Catharia Dorothea Korber rests on the old family tree: no record read so far names them as parents.
 - **Parish book** for birth (Ohrdruf / Gotha area cluster is likely given wife’s Ohrdruf birth).
 - Complete **death** and **marriage** lines from the working tree or from microfilm.

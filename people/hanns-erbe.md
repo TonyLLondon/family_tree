@@ -34,4 +34,5 @@ Hanns Erbe was the husband of [Catharina Elisabeth Nabgten](catharina-elisabeth-
 
 ## Open questions
 
+- No record names his father, who stands in the tree only as a placeholder.
 - **Schweinau church** — Lutheran vs Catholic book for **1680** baptism.

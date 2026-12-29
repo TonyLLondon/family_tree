@@ -21,6 +21,7 @@ children:
 ## Evidence
 
 - **Tree id:** **I172** — union **F86**.
+- **Christening of a daughter, Langrickenbach, 1628:** [Elsbeth Ruterschuser christening, 16 January 1628](../sources/corpus/langrickenbach-elsbeth-ruterschuser-christening-1628/reference.md). The index names her as Adelheit Klarer, wife of Wendelin Ruterschuser.
 
 ## Open questions
 

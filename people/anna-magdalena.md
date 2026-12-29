@@ -21,6 +21,8 @@ Anna Magdalena was the wife of [Johann Andreas Schultz](johann-andreas-schultz.m
 ## Evidence
 
 - **Tree id:** **I319** — union **F151**.
+
 ## Open questions
 
+- No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
 - **Maiden name** — if **Magdalena** is not surname, recover from **Johanna**’s baptism **father + mother** line in Ohrdruf register.

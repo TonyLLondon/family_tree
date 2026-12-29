@@ -31,4 +31,5 @@ Perina Sandri was the wife of [Pietro Paolo Coltelli](pietro-paolo-coltelli.md) 
 - **Tree id:** **I123** — unions **F61**, **F66**; FamilySearch **GWF6-LGY**.
 ## Open questions
 
+- No record read so far names Giacomo Sandri as her father; the link rests on the old family tree.
 - **Sandri** mother — birth-family record in the working tree lacks a mother line; recover from parish.

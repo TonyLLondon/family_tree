@@ -29,4 +29,5 @@ children:
 
 ## Open questions
 
+- The link to Antonio Grabar and Antonia Polettit rests on the old family tree: no record read so far names them as parents.
 - Birth year — **Zara** baptism index under **Grabar**.

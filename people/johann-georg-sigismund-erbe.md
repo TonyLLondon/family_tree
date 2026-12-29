@@ -30,6 +30,7 @@ Their children include Carl Wilhelm Sigimund Erbe (spelled that way in the 1808 
 
 ## Open questions
 
+- The link to Sigmund Erbe and Johanna Magdalena Schultz rests on the old family tree: no record read so far names them as parents.
 - Does an appointment file survive for his post as school inspector in Pernau? Such files are often held in Latvian or related Baltic archives.
 - Where was he baptised? No indexed record for Georg Erbe in Gotha around 1771 has been found. German Lutheran records for the area may be unindexed or under other spellings.
 - Is Heimberger her maiden name? The surname comes only from the 1808 baptism of their son, and no marriage record gives her full name.

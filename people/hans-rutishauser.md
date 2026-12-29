@@ -27,4 +27,6 @@ Hans Rutishauser was the husband of [Wybrata Rockenbass](wybrata-rockenbass.md) 
 
 ## Open questions
 
+- The link to Wendel Rutishauser and Adelheit Claarer rests on the old family tree: no record read so far names them as parents.
+- No record naming him has been found. A possible 1692 marriage of his daughter is set out in the [search notes](../research/rutishauser-search-notes-2026.md).
 - **Rutishauser** farm boundaries in **Thurgau** Urbaria.
