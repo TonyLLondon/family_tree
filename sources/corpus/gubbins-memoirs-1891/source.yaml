@@ -1,0 +1,13 @@
+id: gubbins-memoirs-1891
+title: G. G. Gubbins, Memoirs of the Gubbins' Family (Limerick, 1891)
+remote:
+  webpage_url: https://books.google.co.uk/books?id=avOsyBX3V4wC
+fetches:
+- kind: pdf
+  at: '2026-12-29T13:00:02Z'
+  sha256: 4c657b1be6b534beb79eca5dd3fc53c15087c16a7f4a14cdb15723d243bc84ab
+  bytes: 3612080
+  media_reference: media/publications/gubbins-memoirs-of-the-gubbins-family-1891.pdf
+files:
+  pdf_markdown: extracted.pdf.md
+  media_reference: media/publications/gubbins-memoirs-of-the-gubbins-family-1891.pdf

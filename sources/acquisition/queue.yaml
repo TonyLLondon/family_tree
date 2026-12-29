@@ -876,13 +876,3 @@ items:
       repository: familysearch
       site: FamilySearch Centre
       practical: "Record 68VT-NP5L, image 3:1:3QS7-89LV-NPDN; FamilySearch Centre or affiliate library only"
-
-  - id: gubbins-memoirs-1891
-    title: "G. G. Gubbins, Memoirs of the Gubbins Family (Limerick, 1891)"
-    status: open
-    priority: P2
-    corpus_slug: deeds-index-knight-brickfield
-    access:
-      repository: google_books
-      site: Google Books (id avOsyBX3V4wC, scanned from Oxford); Limerick Local Studies holds a printed copy
-      practical: "No Internet Archive copy. Google Books offers a free PDF, but on 29 December 2026 the download met a Google robot check, so it was not fetched."

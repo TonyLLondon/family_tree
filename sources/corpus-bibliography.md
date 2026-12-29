@@ -240,6 +240,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Edward Spencer England, Select Marriages, 1538–1973 - AncestryLibrary.com](corpus/edward-spencer-england-select-marriages-15381973-05808ceb11/) — `edward-spencer-england-select-marriages-15381973-05808ceb11`
 - [Catherine Enright: birth and parents search, with the 1892 Monkstown marriage register](corpus/enright-catherine-1871-search-2026/) — `enright-catherine-1871-search-2026`
 - [The History of Limerick, Ecclesiastical, Civil, and Military](corpus/ferrar-history-limerick-1787/) — `ferrar-history-limerick-1787`
+- [G. G. Gubbins, Memoirs of the Gubbins' Family (Limerick, 1891)](corpus/gubbins-memoirs-1891/) — `gubbins-memoirs-1891`
 - [Ireland Census 1901](corpus/ireland-census-1901-34e603dc32/) — `ireland-census-1901-34e603dc32`
 - [irishpapermoney-thomas-roche-limerick-bank](corpus/irishpapermoney-thomas-roche-limerick-bank/) — `irishpapermoney-thomas-roche-limerick-bank`
 - [James Roche — biographical excerpt (manual PDF)](corpus/james-roche-manual-excerpt/) — `james-roche-manual-excerpt`

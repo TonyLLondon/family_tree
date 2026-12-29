@@ -60,7 +60,7 @@ Eliza married in 1832 and her daughter was born in 1841. The 1765 settlement doe
 
 ## Secondary sources checked (29 December 2026)
 
-- Landed Estates database search summaries (landedestates.ie, already in the [landed-estates bundle](../landed-estates-knight-brickfield/reference.md)) give James Knight of Newtown as eldest son of Christopher Knight of Ballynoe (d. 1728) and as husband of Elizabeth Gubbins of Maidstown; and Robert Stevelly Sanders as marrying an Elizabeth Knight in 1790. These are secondary database summaries and cite Rev. G. G. Gubbins, *Memoirs of the Gubbins Family* (Limerick, 1891), which has not been read. They are consistent with the memorials but do not prove them.
+- Landed Estates database search summaries (landedestates.ie, already in the [landed-estates bundle](../landed-estates-knight-brickfield/reference.md)) give James Knight of Newtown as eldest son of Christopher Knight of Ballynoe (d. 1728) and as husband of Elizabeth Gubbins of Maidstown; and Robert Stevelly Sanders as marrying an Elizabeth Knight in 1790. These are secondary database summaries and cite Rev. G. G. Gubbins, *Memoirs of the Gubbins Family* (Limerick, 1891), since [read](../gubbins-memoirs-1891/reference.md): it gives the marriage and no son. They are consistent with the memorials but do not prove them.
 - Internet Archive metadata searches (Brickfield / Knight / Limerick, Stevelly Sanders, Waggett Knight, Gubbins Maidstown) returned no relevant items.
 - A web search for Burke's Landed Gentry of Ireland entries on the Knight family returned no hit.
 
@@ -73,6 +73,6 @@ Eliza married in 1832 and her daughter was born in 1841. The 1765 settlement doe
 ## Open gaps
 
 - Identify the mother of Dorcas Sanders (1816 memorial 569969). If she is a Knight daughter of Sir Christopher, that names Sir Christopher's daughter; the memorial's own text does not.
-- The relationship between James Knight (d. by 1765) and Christopher Knight of Newtown (1765, P3). The memorial shows a daughter Mary, not a son. Gubbins *Memoirs* (1891) is the likely source for the marriage to Elizabeth Gubbins.
+- The relationship between James Knight (d. by 1765) and Christopher Knight of Newtown (1765, P3). The memorial shows a daughter Mary, not a son. The [Gubbins memoir](../gubbins-memoirs-1891/reference.md) (1891), now read, confirms the Gubbins marriage and names no son.
 - Memorial images for 569969, 538949 and 158012 (linked to FamilySearch). Queued in [sources/acquisition/queue.yaml](../../acquisition/queue.yaml).
 - Index lines under ROCHE for William Roche's settlements.

@@ -24,6 +24,7 @@ He may be the **Sir Christopher Knight** of Brickfield and Ballyvodane who [left
 
 ## Evidence
 
+- [Gubbins family memoir, 1891](../sources/corpus/gubbins-memoirs-1891/reference.md): names James Knight's marriage to a Gubbins daughter, and no son of theirs.
 - [Landed Estates: Knight of Brickfield](../sources/corpus/landed-estates-knight-brickfield/reference.md) (compiled account; identification unconfirmed).
 - [Burke's 1912](../sources/corpus/roche-of-granagh-blg-1912-forgotten-victorians/reference.md) names him as father of Catherine and Eliza, co-heirs, who married two Roche brothers.
 - [Registry of Deeds index](../sources/corpus/deeds-index-knight-brickfield/reference.md).
