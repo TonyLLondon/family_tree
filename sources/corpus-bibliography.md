@@ -612,6 +612,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Chilean GONZÁLEZ Family Line Extension: Ana González to José González (1740s-present)](corpus/chile-gonzalez-lineage-extension-2026/) — `chile-gonzalez-lineage-extension-2026`
 - [chile-perez-line-extension-2026](corpus/chile-perez-line-extension-2026/) — `chile-perez-line-extension-2026`
 - [Chanco — Santiago Cerpa × Emperatriz Garrido cluster (I348 parent lead)](corpus/chile-santiago-cerpa-chanco-2026/) — `chile-santiago-cerpa-chanco-2026`
+- [Search for the wife of Philip Stacpole (Christian or Jane Creagh): printed sources read and not reached](corpus/creagh-stacpoole-wife-search-2026-12-29/) — `creagh-stacpoole-wife-search-2026-12-29`
 - [Registry of Deeds Index Project: Christopher Knight](corpus/deeds-index-knight-brickfield/) — `deeds-index-knight-brickfield`
 - [dumartheray-borel-maternal-extension-2026](corpus/dumartheray-borel-maternal-extension-2026/) — `dumartheray-borel-maternal-extension-2026`
 - [Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili) excerpt](corpus/dumin-1998-georgian-princes-saginov/) — `dumin-1998-georgian-princes-saginov`
