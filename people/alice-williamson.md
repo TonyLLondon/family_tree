@@ -13,7 +13,7 @@ children:
 
 # Alice Williamson
 
-**Alice Williamson** was born about **1514** at **Millbeck**, **Cumberland**. She married [Robert Braithwait](robert-braithwait.md) and was mother of [Thomas Braithwait, of Worcop](thomas-braithwait-of-worcop.md). The working tree flags death **Y** without date.
+Alice Williamson was born about 1514 at Millbeck in Cumberland. She married [Robert Braithwait](robert-braithwait.md) and was the mother of [Thomas Braithwait, of Worcop](thomas-braithwait-of-worcop.md). Her date of death is not known.
 
 ## Family
 
@@ -26,4 +26,4 @@ children:
 
 ## Open questions
 
-- **Williamson** in **Millbeck** and the **Cumberland** / **Westmorland** edge.
+- No record of her birth, marriage or death has been read. Which Williamson family of Millbeck did she come from?

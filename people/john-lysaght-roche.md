@@ -3,7 +3,7 @@ name: John Lysaght Roche
 treeId: I363
 gedcom: "@I363@"
 born: 1688
-birth_place: Limerick City, County Limerick, barony of Connello Lower, Munster (Rathkeale) Ireland
+birth_place: County Limerick, Ireland
 died: 1760-01-18
 death_place: Limerick, Munster, Ireland
 sex: male

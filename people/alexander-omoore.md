@@ -9,7 +9,7 @@ children:
 
 # Alexander O'Moore
 
-**Alexander O'Moore** was father of [Juliana O'Moore](juliana-omoore.md). No birth or death in the working-tree excerpt; no wife on the parental union there.
+Alexander O'Moore, of Ballina in County Kildare, was the father of [Juliana O'Moore](juliana-omoore.md), who married Robert Roche. He is known only from Burke's account of the Roche family, which gives no dates for him and does not name his wife.
 
 ## Family
 
@@ -23,4 +23,4 @@ children:
 
 ## Open questions
 
-- Spouse when **F179** gains a wife line.
+- Who was his wife, and when did he live?

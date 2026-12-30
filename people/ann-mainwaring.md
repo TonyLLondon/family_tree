@@ -9,6 +9,8 @@ death_place: Merthyr Tydfil, Glamorganshire, Wales
 sex: female
 spouses:
   - thomas-cushen
+children:
+  - david-cushen
 ---
 
 # Ann Mainwaring (1826–1875)

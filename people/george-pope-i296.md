@@ -17,9 +17,9 @@ children:
 
 # George Pope (~1825–1887)
 
-**George Pope**, **master shoemaker** of **Cranbrook, Kent**, married **Sarah Ann Quaife**; their daughter **[Minnie Flora Pope](minnie-pope-i293.md)** married **[David William Fensom](david-william-fensom-i292.md)** in Islington in 1886 — tying this Kent line into **[Annie Fensom](annie-fensom-i291.md)** and the Holborn **Evans** descent.
+George Pope was a master shoemaker of Cranbrook, Kent. He married [Sarah Ann Quaife](sarah-ann-quaife-i297.md). Their daughter [Minnie Flora Pope](minnie-pope-i293.md) married [David William Fensom](david-william-fensom-i292.md) in Islington in 1886, and was the mother of [Annie Fensom](annie-fensom-i291.md).
 
-Vitality dates follow the structured tree (death **25 May 1887**). Detailed census narrative lives on **[Minnie](minnie-pope-i293.md)**.
+He died on 25 May 1887. The census returns for the household are described on [Minnie’s page](minnie-pope-i293.md).
 
 ## Family
 

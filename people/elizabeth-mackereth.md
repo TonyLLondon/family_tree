@@ -17,7 +17,7 @@ children:
 
 # Elizabeth Mackereth
 
-Elizabeth Mackereth was the wife of [William Grave](william-grave.md) and mother of [Thomas Grave](thomas-grave.md). She was born in November 1584 at Kendal, Westmorland, and died there in July 1670. The working tree places her as daughter of Robert Mackereth and Margaret Shaw, who married at Kendal on 26 January 1585; dedicated person pages for those parents are not yet in this vault.
+Elizabeth Mackereth was the wife of [William Grave](william-grave.md) and mother of [Thomas Grave](thomas-grave.md). She was born in November 1584 at Kendal, Westmorland, and died there in July 1670. Her parents were [Robert Mackereth](robert-mackereth.md) and [Margaret Shaw](margaret-shaw.md), who married at Kendal on 26 January 1585.
 
 ## Family
 
@@ -31,5 +31,4 @@ Elizabeth Mackereth was the wife of [William Grave](william-grave.md) and mother
 
 ## Open questions
 
-- Siblings of Elizabeth under the same parental household—if any—can be copied from the working tree when sibling pages are added.
 - Her birth in November 1584 falls before the parents' marriage on 26 January 1585, which the tree gives as her parents' wedding (see the [1585 marriage index](../sources/corpus/1585-marriage-mackereth-shaw-kendal/reference.md)). Either the birth month or the marriage date needs checking against the register images.

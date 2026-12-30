@@ -1,7 +1,7 @@
 ---
 treeId: "I723"
 display_name: "Carlos Cerpa"
-birth_date: "1720"
+born: "~1720"
 birth_place: "Chile"
 ---
 

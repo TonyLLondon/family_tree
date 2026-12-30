@@ -13,12 +13,12 @@ children:
 
 # Hans Rutishauser
 
-Hans Rutishauser was the husband of [Wybrata Rockenbass](wybrata-rockenbass.md) and father of [Barbara Rutershauer](barbara-rutershauer.md). The working tree carries no birth or death events for him. His parents were [Wendel Rutishauser](wendel-rutishauser.md) and [Adelheit Claarer](adelheit-claarer.md).
+Hans Rutishauser was the husband of [Wybrata Rockenbass](wybrata-rockenbass.md) and the father of [Barbara Rutershauer](barbara-rutershauer.md). His birth and death are not known. The family tree gives his parents as [Wendel Rutishauser](wendel-rutishauser.md) and [Adelheit Claarer](adelheit-claarer.md), a link that remains unconfirmed.
 
 ## Family
 
 - Wife: [Wybrata Rockenbass](wybrata-rockenbass.md).
-- Parents: [Wendel Rutishauser](wendel-rutishauser.md); [Adelheit Claarer](adelheit-claarer.md).
+- Parents (unconfirmed): [Wendel Rutishauser](wendel-rutishauser.md); [Adelheit Claarer](adelheit-claarer.md).
 - Children include [Barbara Rutershauer](barbara-rutershauer.md).
 
 ## Evidence
@@ -29,4 +29,4 @@ Hans Rutishauser was the husband of [Wybrata Rockenbass](wybrata-rockenbass.md) 
 
 - The link to Wendel Rutishauser and Adelheit Claarer rests on the old family tree: no record read so far names them as parents.
 - No record naming him has been found. A possible 1692 marriage of his daughter is set out in the [search notes](../research/rutishauser-search-notes-2026.md).
-- **Rutishauser** farm boundaries in **Thurgau** Urbaria.
+- Do the Thurgau land registers mention his farm?

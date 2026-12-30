@@ -12,10 +12,13 @@ REFUSALS = ("Too Many Requests", "Access denied", "Zugriff verweigert")
 
 
 def fleet(tool, **args):
-    out = subprocess.run(
+    run = subprocess.run(
         ["mcpbundles", "local", "call", "browser-fleet", tool, json.dumps(args)],
-        capture_output=True, text=True, timeout=180, check=True,
-    ).stdout
+        capture_output=True, text=True, timeout=180,
+    )
+    if run.returncode:
+        raise SystemExit(f"{tool} failed: {(run.stderr or run.stdout).strip()[-600:]}")
+    out = run.stdout
     result = json.loads(json.loads(out)["content_text"])
     if not result.get("ok"):
         raise SystemExit(f"{tool} failed: {result}")
@@ -43,6 +46,16 @@ class Browser:
     def wait(self, seconds: float) -> None:
         fleet("fleet_wait", lease_token=self.lease, time_sec=seconds)
 
+    def focus(self) -> None:
+        """Bring the leased Chrome window to the front (helps some CF interstitials)."""
+        try:
+            fleet("fleet_focus", lease_token=self.lease)
+        except SystemExit:
+            pass
+
+    def set_cookies(self, cookies: list[dict]) -> dict:
+        return fleet("fleet_set_cookies", lease_token=self.lease, cookies=cookies)
+
     def resize(self, width: int, height: int) -> None:
         fleet(
             "fleet_resize",
@@ -68,10 +81,44 @@ class Browser:
         os.makedirs(os.path.dirname(self.stamp), exist_ok=True)
         open(self.stamp, "w").close()
 
-    def read(self, url, function, tries=15):
-        """Open url and return `function`'s value once it is non-empty."""
+    def navigate(
+        self,
+        url: str,
+        *,
+        settle: bool = True,
+        wait_until: str = "load",
+        settle_timeout_sec: float = 90,
+        anticf_host: str = "",
+        raise_on_settle_fail: bool = True,
+    ) -> None:
+        """Open ``url``; optionally wait out Cloudflare and solve CAPTCHAs."""
         self.pace()
-        fleet("fleet_navigate", lease_token=self.lease, url=url, wait_until="load")
+        fleet(
+            "fleet_navigate",
+            lease_token=self.lease,
+            url=url,
+            wait_until=wait_until,
+        )
+        if settle:
+            from fleet_challenges import settle_page
+
+            outcome = settle_page(
+                self.lease,
+                timeout_sec=settle_timeout_sec,
+                anticf_host=anticf_host.strip(),
+            )
+            if not outcome.get("ok") and raise_on_settle_fail:
+                snippet = self.evaluate(
+                    "() => document.title + ' | ' + (document.body.innerText||'').slice(0, 280)"
+                )
+                if any(x in snippet for x in ("blocked", "Just a moment", "Verifying")):
+                    raise SystemExit(
+                        f"Page challenge not cleared after settle: {snippet}\n{outcome}"
+                    )
+
+    def read(self, url, function, tries=15, *, settle: bool = True):
+        """Open url and return `function`'s value once it is non-empty."""
+        self.navigate(url, settle=settle)
         for _ in range(tries):
             time.sleep(2)
             value = self.evaluate(function)

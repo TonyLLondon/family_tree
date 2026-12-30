@@ -14,6 +14,7 @@ spouses:
   - david-john-lewis
 children:
   - ivor-anthony-samuel-lewis
+  - peter-martin-lewis
 portrait: "media/docs/nonna-smiling.png"
 ---
 

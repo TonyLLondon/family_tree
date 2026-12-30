@@ -1,7 +1,12 @@
 ---
 treeId: "I720"
 display_name: "Juan Mendez"
-birth_date: "1750"
+born: "1750"
+birth_place: Chile
+spouses:
+  - nieves-castillo
+children:
+  - rosario-mendez
 ---
 
 # Juan Mendez

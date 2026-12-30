@@ -19,7 +19,7 @@ Barthélemi Cusin was baptised at Aubonne on 28 July 1639, the son of [Claude Cu
 
 ## Open questions
 
-- That the child of 1639 is the father of 1694 is probable: the register's index knows no other Barthélemi Cusin.
+- That the child of 1639 is the father of 1694 is probable but unconfirmed: the register's index knows no other Barthélemi Cusin.
 - The [marriage of 1685](../sources/corpus/1685-marriage-barthelemi-cuzin-pernette-meytraux/reference.md) is known from an index; the parish is not given.
 
 ## Evidence

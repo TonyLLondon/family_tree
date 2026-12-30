@@ -3,6 +3,7 @@ name: Edward Ridsdale
 treeId: I287
 gedcom: "@I287@"
 born: 1735
+birth_place: Yorkshire, England
 sex: male
 spouses:
   - elizabeth-romley

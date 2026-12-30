@@ -2,6 +2,7 @@
 name: Jaques Dumartheray
 treeId: I635
 born: "ABT 1719"
+birth_place: Vaud, Switzerland
 died: 1773-05-06
 death_place: Essertines-sur-Rolle, Vaud, Switzerland
 sex: male

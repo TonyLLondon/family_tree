@@ -5,6 +5,8 @@ birth_place: Llandybie, Carmarthenshire, Wales
 sex: male
 children:
   - william-stephen-llandybie
+spouses:
+  - jane-stephen-i616
 ---
 
 # Thomas Stephen

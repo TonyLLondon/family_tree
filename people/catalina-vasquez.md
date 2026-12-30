@@ -1,6 +1,11 @@
 ---
 treeId: "I707"
 display_name: "Catalina Vásquez"
+birth_place: Chile
+spouses:
+  - juan-perez-1690s
+children:
+  - simon-perez-1763
 ---
 
 # Catalina Vásquez

@@ -2,6 +2,7 @@
 name: William Martin
 treeId: I231
 gedcom: "@I231@"
+birth_place: London, England
 sex: male
 spouses: []
 children:

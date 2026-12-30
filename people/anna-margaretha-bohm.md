@@ -21,7 +21,7 @@ Her son [Georg Busse](georg-busse.md) (b. 1727) married Margaretha Elisabeth Bis
 
 ## Evidence
 
-- **treeId** **I681**.
+- Tree id: I681.
 - **Named as mother in children's baptism records:** [Estonia Church Books — Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md).
 
 ## Open questions

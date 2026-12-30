@@ -4,11 +4,12 @@
     scripts/nli_registers.py parishes Carlow
     scripts/nli_registers.py parish 0697
     scripts/nli_registers.py pages vtls000634425 --event Marriages --from 1825 --to 1837
-    scripts/nli_registers.py capture vtls000634426 --page 83 -o page.png
+    scripts/nli_registers.py capture vtls000634426 --page 83 -o page.jpg
 
 Profile ``family-tree``. One register **page** at a time, **10 s** apart across runs
-(policies/automated-source-access.md). Capture uses a tall viewport, 2-up spread,
-zoom-to-fit, optional scroll stitch, then crops to the register pane (no site chrome).
+(policies/automated-source-access.md). Capture reads the viewer at full zoom, a
+pane at a time, and joins the views into the whole page. It saves nothing if a tile is
+missing or the viewer names another page. (The site's download is only 1024 px wide.)
 """
 from __future__ import annotations
 
@@ -27,8 +28,6 @@ BASE = "https://registers.nli.ie"
 NLI_PACE_SEC = 8.0
 NLI_STAMP = os.path.expanduser("~/.cache/family_tree/nli_registers_last_page")
 NLI_BLOCK_STATE = os.path.expanduser("~/.cache/family_tree/nli_registers_block_state.json")
-VIEWPORT_W, VIEWPORT_H = 1440, 3200
-MIN_CAPTURE_BYTES = 180_000
 
 COOKIES_JS = """() => {
   const b = [...document.querySelectorAll('button')].find(x => /Accept all/i.test(x.textContent));
@@ -97,159 +96,74 @@ PAGE_MAP_JS = """(eventName, yearFrom, yearTo) => {
   return rows.join('\\n');
 }"""
 
-REGISTER_SCROLLER_JS = """() => {
-  const candidates = [
-    document.querySelector('.BRbookview .BRscrollingLayer'),
-    document.querySelector('.BRscrollingLayer'),
-    document.querySelector('.BRbookview'),
-    document.querySelector('.BRpagecontainer'),
-    document.getElementById('pageview'),
-  ].filter(Boolean);
-  let best = null;
-  let bestExcess = 0;
-  for (const el of candidates) {
-    const ex = el.scrollHeight - el.clientHeight;
-    if (ex > bestExcess && el.clientHeight > 120 && el.clientHeight < 2000) {
-      bestExcess = ex;
-      best = el;
+ZOOM_IN_JS = """(i) => {
+  if (br.mode !== br.constMode1up) { br.switchMode(br.constMode1up); return false; }
+  const before = br.zoomLevel;
+  if (before >= br.getPageMaxZoom(i)) return true;
+  br.zoom1up('in', [0, 0]);
+  return br.zoomLevel === before;
+}"""
+
+# Page size and position inside the viewer's scrolling pane. Hides what floats over the pane.
+MEASURE_JS = """(i) => {
+  const pane = document.getElementById('BRcontainer');
+  pane.style.setProperty('overflow', 'hidden', 'important');
+  let top = 50;
+  for (let k = 0; k < i; k++) top += parseInt(br._getPageHeight(k)) + 10;
+  pane.scrollTop = top;
+  br.drawLeafs();
+  const box = pane.getBoundingClientRect();
+  for (const e of document.querySelectorAll('body *')) {
+    if (e.contains(pane) || pane.contains(e)) continue;
+    const r = e.getBoundingClientRect();
+    const over = r.width && r.height && r.left < box.right && r.right > box.left
+      && r.top < box.bottom && r.bottom > box.top;
+    if (over) e.style.setProperty('visibility', 'hidden', 'important');
+  }
+  return {top, left: document.getElementById('pagediv' + i).offsetLeft,
+    w: parseInt(br._getPageWidth(i)), h: parseInt(br._getPageHeight(i)),
+    paneW: pane.clientWidth, paneH: pane.clientHeight};
+}"""
+
+LABEL_JS = """() => [...document.querySelectorAll('div,span,p')].map(e => (e.textContent || '').trim())
+  .map(t => (t.match(/^Page \\d+; .*?\\d{4}( to .*?\\d{4})?/) || [])[0]).find(Boolean) || ''"""
+
+SCROLL_JS = """(top, left) => {
+  const pane = document.getElementById('BRcontainer');
+  pane.scrollTop = top; pane.scrollLeft = left;
+  br.drawLeafs();
+  return true;
+}"""
+
+# Ask again for tiles that failed to load.
+RETRY_TILES_JS = """() => {
+  for (const t of document.querySelectorAll('div[id^=imgDiv_] img')) {
+    if (t.complete && !t.naturalWidth) t.parentElement.remove();
+  }
+  br.drawLeafs();
+  return true;
+}"""
+
+# Where the page sits on screen, once every tile of it inside the pane has been painted.
+VIEW_JS = """(i) => {
+  const pane = document.getElementById('BRcontainer').getBoundingClientRect();
+  const page = document.getElementById('pagediv' + i);
+  if (!page) return {ok: false, why: 'page not drawn'};
+  const p = page.getBoundingClientRect(), suffix = '_' + String(i + 1).padStart(3, '0') + '.jp2';
+  const x0 = Math.max(p.left, pane.left), y0 = Math.max(p.top, pane.top);
+  const x1 = Math.min(p.right, pane.right), y1 = Math.min(p.bottom, pane.bottom);
+  const across = Math.ceil(p.width / 256);
+  let want = 0, have = 0; const missing = [];
+  for (let r = Math.floor((y0 - p.top) / 256); r * 256 < y1 - p.top; r++)
+    for (let c = Math.floor((x0 - p.left) / 256); c * 256 < x1 - p.left; c++) {
+      want++;
+      const t = document.querySelector(`#imgDiv_${i}_${r * across + c} img`);
+      if (t && t.complete && t.naturalWidth && t.src.includes(suffix)
+        && getComputedStyle(t).display !== 'none' && getComputedStyle(t).opacity === '1') have++;
+      else missing.push([r, c, t ? `${t.complete}/${t.naturalWidth}/${t.src.split('&').pop()}` : 'absent'].join(' '));
     }
-  }
-  return best;
-}"""
-
-FIND_SCROLL_JS = """() => {
-  const best = (""" + REGISTER_SCROLLER_JS + """)();
-  if (!best) return null;
-  return {
-    scrollHeight: best.scrollHeight,
-    clientHeight: best.clientHeight,
-    className: (best.className || '').toString().slice(0, 80),
-  };
-}"""
-
-PREP_PAGE_JS = """(pageOneBased) => {
-  [...document.querySelectorAll('button,a,span')].forEach(e => {
-    const t = (e.textContent||'').trim();
-    if (/^(Close|Finished|×)$/i.test(t)) e.click();
-  });
-  br.switchMode(br.constMode1up);
-  br.jumpToIndex(pageOneBased - 1);
-  for (let w = 0; w < 20 && br.index !== pageOneBased - 1; w++) {
-    br.jumpToIndex(pageOneBased - 1);
-  }
-  for (let i = 0; i < 2; i++) {
-    const c = [...document.querySelectorAll('a,button,span')].find(e => /Increase Contrast/i.test(e.textContent||''));
-    if (c) c.click();
-  }
-  const screen = document.querySelector('.BRscreen') || document.querySelector('.BRbookview');
-  const zoomOut = () => [...document.querySelectorAll('a,button,span')].find(e => /Zoom out/i.test(e.textContent||''));
-  for (let i = 0; i < 30; i++) {
-    const img = screen?.querySelector('img');
-    if (screen && img && img.getBoundingClientRect().height <= screen.clientHeight - 12) break;
-    const z = zoomOut();
-    if (!z) break;
-    z.click();
-  }
-  const best = (""" + REGISTER_SCROLLER_JS + """)();
-  if (best) best.scrollTop = 0;
-  const label = (document.querySelector('.BRpageinfo, .pagediv')?.innerText || '').trim();
-  return {
-    index: br.index + 1,
-    wanted: pageOneBased,
-    scrollHeight: best?.scrollHeight || 0,
-    clientHeight: best?.clientHeight || 0,
-    label
-  };
-}"""
-
-SET_SCROLL_JS = """(top) => {
-  const best = (""" + REGISTER_SCROLLER_JS + """)();
-  if (!best) return null;
-  best.scrollTop = top;
-  return { scrollTop: best.scrollTop, scrollHeight: best.scrollHeight, clientHeight: best.clientHeight };
-}"""
-
-PAGE_READY_JS = """(pageOneBased) => {
-  if (!(window.br && br.numLeafs)) return false;
-  const pv = document.getElementById('pageview') || document.querySelector('.BRpagecontainer');
-  const img = pv && pv.querySelector('img, canvas');
-  const hasTile = img && ((img.naturalWidth || img.width || 0) > 80);
-  return hasTile && br.index === pageOneBased - 1;
-}"""
-
-CROP_BOUNDS_JS = """() => {
-  const pv = document.querySelector('.BRbookview .BRscreen')
-    || document.querySelector('.BRbookview')
-    || document.querySelector('.BRpagecontainer')
-    || document.getElementById('pageview');
-  if (!pv) return null;
-  const r = pv.getBoundingClientRect();
-  if (r.height < 200 || r.width < 200) return null;
-  const footer = document.querySelector('footer, #footer, .site-footer');
-  const footerTop = footer ? footer.getBoundingClientRect().top : window.innerHeight;
-  const h = Math.min(r.height, Math.max(200, footerTop - r.top - 8));
-  const dpr = window.devicePixelRatio || 1;
-  return { x: Math.max(0, r.left), y: Math.max(0, r.top), w: r.width, h, dpr };
-}"""
-
-PAGE_LABEL_JS = """() => {
-  const el = document.querySelector('.BRpageinfo, .pagediv, [class*="pageinfo"]');
-  return el ? el.innerText.trim() : '';
-}"""
-
-PREP_ENTRY_JS = """(pageOneBased, scrollPos) => {
-  [...document.querySelectorAll('button,a,span')].forEach(e => {
-    const t = (e.textContent||'').trim();
-    if (/^(Close|Finished|×)$/i.test(t)) e.click();
-  });
-  br.switchMode(br.constMode1up);
-  br.jumpToIndex(pageOneBased - 1);
-  for (let w = 0; w < 20 && br.index !== pageOneBased - 1; w++) {
-    br.jumpToIndex(pageOneBased - 1);
-  }
-  try {
-    if (br.getIdealZoom && br.zoom) br.zoom(br.getIdealZoom('height'));
-  } catch (e) {}
-  for (let i = 0; i < 2; i++) {
-    const c = [...document.querySelectorAll('a,button,span')].find(e => /Increase Contrast/i.test(e.textContent||''));
-    if (c) c.click();
-  }
-  const targets = [
-    document.querySelector('.BRbookview .BRscrollingLayer'),
-    document.querySelector('.BRscrollingLayer'),
-    document.querySelector('.BRbookview'),
-    document.querySelector('#br-content'),
-  ].filter(Boolean);
-  const layer = targets[0] || targets[1];
-  if (layer && scrollPos === 'bottom') {
-    layer.scrollTop = Math.max(0, layer.scrollHeight - layer.clientHeight);
-    for (let i = 0; i < 48; i++) {
-      layer.dispatchEvent(new WheelEvent('wheel', { deltaY: 1400, bubbles: true }));
-      layer.scrollTop = Math.max(layer.scrollTop, layer.scrollHeight - layer.clientHeight);
-    }
-    layer.scrollTop = Math.min(layer.scrollTop + 900, layer.scrollHeight);
-  } else if (layer) {
-    layer.scrollTop = 0;
-  }
-  document.querySelectorAll('footer, #footer, .site-footer').forEach(el => {
-    el.style.setProperty('display', 'none', 'important');
-  });
-  const zoomIn = () => [...document.querySelectorAll('a,button,span')].find(e => /Zoom in/i.test(e.textContent||''));
-  const zoomClicks = scrollPos === 'bottom' ? 4 : 2;
-  for (let i = 0; i < zoomClicks; i++) {
-    const z = zoomIn();
-    if (!z) break;
-    z.click();
-  }
-  const label = (document.querySelector('.BRpageinfo, .pagediv')?.innerText || '').trim();
-  return {
-    index: br.index + 1,
-    wanted: pageOneBased,
-    label,
-    scrollTop: layer?.scrollTop || 0,
-    scrollHeight: layer?.scrollHeight || 0,
-    clientHeight: layer?.clientHeight || 0,
-  };
+  return {ok: want > 0 && want === have, why: `${have}/${want} tiles; ${missing} of ${p.width}x${p.height}`, x0, y0, x1, y1,
+    px: x0 - p.left, py: y0 - p.top, viewW: innerWidth};
 }"""
 
 
@@ -327,50 +241,6 @@ def nli_check_block(browser: Browser) -> None:
         nli_handle_block(kind)
 
 
-def _fallback_crop_chrome(path: str, *, entry: bool = False) -> None:
-    """Drop site header/footer when BookReader bounds were not returned."""
-    try:
-        from PIL import Image
-    except ImportError:
-        return
-    with Image.open(path) as im:
-        w, h = im.size
-        if entry:
-            im = im.crop((int(w * 0.02), int(h * 0.05), int(w * 0.98), int(h * 0.68)))
-        else:
-            im = im.crop((int(w * 0.02), int(h * 0.12), int(w * 0.98), int(h * 0.82)))
-        im.save(path)
-
-
-def _crop_to_bounds(path: str, bounds: dict | None) -> None:
-    if not bounds or bounds.get("w", 0) < 50:
-        _fallback_crop_chrome(path, entry=False)
-        return
-    try:
-        from PIL import Image
-    except ImportError:
-        return
-    dpr = float(bounds.get("dpr") or 1)
-    x = int(bounds["x"] * dpr)
-    y = int(bounds["y"] * dpr)
-    w = int(bounds["w"] * dpr)
-    h = int(bounds["h"] * dpr)
-    with Image.open(path) as im:
-        im = im.crop((x, y, min(x + w, im.width), min(y + h, im.height)))
-        im.save(path)
-
-
-def _stitch_vertical(top_path: str, bottom_path: str, dest: str) -> None:
-    from PIL import Image
-
-    with Image.open(top_path) as a, Image.open(bottom_path) as b:
-        w = max(a.width, b.width)
-        out = Image.new("RGB", (w, a.height + b.height))
-        out.paste(a, (0, 0))
-        out.paste(b, (0, a.height))
-        out.save(dest)
-
-
 def parishes(args, browser: Browser) -> None:
     nli_pace()
     browser.pace()
@@ -390,22 +260,24 @@ def parish(args, browser: Browser) -> None:
     nli_clear_block_on_success()
 
 
+def call(browser: Browser, function: str, *args):
+    return browser.evaluate(f"() => ({function})({', '.join(json.dumps(a) for a in args)})")
+
+
 def open_register(browser: Browser, vtls_id: str) -> None:
+    """Load a register volume in the viewer."""
     nli_pace()
     browser.pace()
-    browser.evaluate(COOKIES_JS)
-    url = f"{BASE}/registers/{vtls_id}?locale=en#page/1/mode/1up"
-    browser.evaluate(f"() => {{ location.assign({json.dumps(url)}); return location.href; }}")
-    time.sleep(6)
-    for _ in range(15):
-        if browser.evaluate("() => !!(window.br && br.numLeafs)"):
-            browser.resize(VIEWPORT_W, VIEWPORT_H)
-            browser.wait(2)
-            nli_check_block(browser)
-            return
-        time.sleep(2)
+    call(browser, "(u) => { location.assign(u); return true; }", f"{BASE}/registers/{vtls_id}?locale=en")
+    for _ in range(18):
+        browser.wait(2)
+        if call(browser, "(v) => location.pathname.includes(v) && !!(window.br && br.numLeafs)", vtls_id):
+            break
+    else:
+        nli_check_block(browser)
+        raise SystemExit(f"The register viewer did not open for {vtls_id}")
     nli_check_block(browser)
-    raise SystemExit(f"BookReader did not initialise for {vtls_id}")
+    browser.evaluate(COOKIES_JS)
 
 
 def page_map(browser: Browser, event: str, year_from: int, year_to: int) -> list[dict]:
@@ -454,133 +326,68 @@ def ocr_png(path: str) -> str:
         os.unlink(tmp_path)
 
 
-def capture_page(
-    browser: Browser, page: int, dest: str, scroll: str = "spread"
-) -> dict:
-    """Capture register PNG; scroll=bottom for foot-of-folio entries."""
-    os.makedirs(os.path.dirname(os.path.abspath(dest)), exist_ok=True)
-    metrics: dict = {}
+def capture_page(browser: Browser, page: int, dest: str) -> tuple[str, str]:
+    """Save one whole register page at full zoom, joined from pane-sized views."""
+    from PIL import Image
+
+    nli_pace()
+    index = page - 1
+    browser.resize(1440, 1000)
+    for _ in range(12):
+        if call(browser, ZOOM_IN_JS, index):
+            break
+        browser.wait(0.5)
+    m = call(browser, MEASURE_JS, index)
+    sheet = Image.new("L", (m["w"], m["h"]))
+    covered = Image.new("1", sheet.size)
     label = ""
-    sh = ch = 0
-    img_h = view_h = 0.0
-    entry_mode = scroll in ("bottom", "top")
-    for attempt in range(3):
-        nli_pace()
-        if entry_mode:
-            pos = "bottom" if scroll == "bottom" else "top"
-            metrics = browser.evaluate(
-                f"() => {{ const fn = {PREP_ENTRY_JS}; return fn({page}, {json.dumps(pos)}); }}"
-            ) or {}
-        else:
-            metrics = browser.evaluate(
-                f"() => {{ const fn = {PREP_PAGE_JS}; return fn({page}); }}"
-            ) or {}
-        label = (metrics.get("label") or "").strip()
-        for _ in range(30):
-            browser.wait(1.0)
-            ready = browser.evaluate(
-                f"() => {{ const fn = {PAGE_READY_JS}; return fn({page}); }}"
-            )
-            if ready and browser.evaluate(f"() => br.index === {page - 1}"):
-                break
-        if not label:
-            label = browser.evaluate(f"() => {{ const fn = {PAGE_LABEL_JS}; return fn(); }}") or ""
-        scroll = browser.evaluate(f"() => {{ const fn = {FIND_SCROLL_JS}; return fn(); }}") or {}
-        sh = int(scroll.get("scrollHeight") or metrics.get("scrollHeight") or 0)
-        ch = int(scroll.get("clientHeight") or metrics.get("clientHeight") or 0)
-        overflow = browser.evaluate("""() => {
-          const screen = document.querySelector('.BRscreen') || document.querySelector('.BRbookview');
-          const img = screen?.querySelector('img');
-          if (!screen || !img) return { imgH: 0, viewH: 0 };
-          return { imgH: img.getBoundingClientRect().height, viewH: screen.clientHeight };
-        }""") or {}
-        img_h = float(overflow.get("imgH") or 0)
-        view_h = float(overflow.get("viewH") or 0)
-        needs_stitch = not entry_mode and ch > 0 and sh > ch + 30
-        bounds = browser.evaluate(f"() => {{ const fn = {CROP_BOUNDS_JS}; return fn(); }}")
-
-        if needs_stitch:
-            with tempfile.TemporaryDirectory() as td:
-                top = os.path.join(td, "top.png")
-                bot = os.path.join(td, "bot.png")
-                browser.screenshot(top)
-                _crop_to_bounds(top, bounds)
-                max_top = max(0, sh - ch)
-                browser.evaluate(f"() => {{ const fn = {SET_SCROLL_JS}; return fn({max_top}); }}")
-                browser.wait(1.5)
-                browser.screenshot(bot)
-                _crop_to_bounds(bot, bounds)
-                _stitch_vertical(top, bot, dest)
-        else:
-            browser.screenshot(dest)
-            _crop_to_bounds(dest, bounds)
-            if entry_mode or not bounds:
-                _fallback_crop_chrome(dest, entry=entry_mode)
-
-        size = os.path.getsize(dest)
-        dark = browser.evaluate("""() => {
-          const img = document.querySelector('.BRbookview img, .BRscreen img, #pageview img');
-          return !(img && (img.naturalWidth || img.width || 0) > 80);
-        }""")
-        if size >= MIN_CAPTURE_BYTES and not dark:
-            nli_clear_block_on_success()
-            return {
-                "label": label,
-                "index": metrics.get("index"),
-                "wanted": metrics.get("wanted"),
-                "scrollHeight": sh,
-                "clientHeight": ch,
-                "bytes": size,
-                "imgH": int(img_h),
-                "viewH": int(view_h),
-            }
-        browser.pace()
-
-    size = os.path.getsize(dest) if os.path.isfile(dest) else 0
-    if size < MIN_CAPTURE_BYTES:
-        print(f"Warning: small or blank capture ({size} bytes) — {dest}", flush=True)
-    return {
-        "label": label,
-        "index": metrics.get("index"),
-        "wanted": metrics.get("wanted"),
-        "scrollHeight": sh,
-        "clientHeight": ch,
-        "bytes": size,
-        "imgH": int(img_h),
-        "viewH": int(view_h),
-    }
+    with tempfile.TemporaryDirectory() as folder:
+        shot_path = os.path.join(folder, "view.png")
+        for down in range(0, m["h"], m["paneH"]):
+            for along in range(0, m["w"], m["paneW"]):
+                call(browser, SCROLL_JS, m["top"] + down, m["left"] + along)
+                for attempt in range(30):
+                    browser.wait(0.7)
+                    if attempt in (10, 20):
+                        browser.evaluate(RETRY_TILES_JS)
+                    v = call(browser, VIEW_JS, index)
+                    if v["ok"]:
+                        break
+                else:
+                    nli_check_block(browser)
+                    raise SystemExit(f"Page {page} did not load in full ({v['why']}); nothing saved")
+                if down <= m["h"] // 2 < down + m["paneH"]:
+                    label = browser.evaluate(LABEL_JS)
+                with Image.open(browser.screenshot(shot_path)) as shot:
+                    d = shot.width / v["viewW"]  # devicePixelRatio reports 1 on 2x shots
+                    piece = shot.crop([round(v[k] * d) for k in ("x0", "y0", "x1", "y1")]).convert("L")
+                piece = piece.resize((round(v["x1"] - v["x0"]), round(v["y1"] - v["y0"])))
+                at = (round(v["px"]), round(v["py"]))
+                sheet.paste(piece, at)
+                covered.paste(1, (*at, at[0] + piece.width, at[1] + piece.height))
+    if covered.getextrema()[0] == 0:
+        raise SystemExit(f"Page {page} has gaps between views; nothing saved")
+    if not label.startswith(f"Page {page};"):
+        raise SystemExit(f"The viewer names this {label!r}, not page {page}; nothing saved")
+    os.makedirs(os.path.dirname(os.path.abspath(dest)), exist_ok=True)
+    sheet.save(dest, quality=90)
+    nli_clear_block_on_success()
+    return label, f"{sheet.width}x{sheet.height}"
 
 
 def run_pages(args, browser: Browser) -> None:
     open_register(browser, args.vtls_id)
     rows = page_map(browser, args.event, args.year_from, args.year_to)
-    for row in rows:
-        print(f"{row['year']}\t{','.join(str(p) for p in row['pages'])}")
+    dates = browser.evaluate("() => pagesMetadata")
+    for page in unique_pages(rows):
+        print(f"{page}\t{dates.get(str(page)) or ''}")
 
 
 def run_capture(args, browser: Browser) -> None:
     open_register(browser, args.vtls_id)
-    scroll = getattr(args, "scroll", "spread")
-    info = capture_page(browser, args.page, args.output, scroll=scroll)
-    print(args.output)
-    print(
-        f"index={info.get('index')} wanted={info.get('wanted')} "
-        f"label={info.get('label', '')!r} bytes={info.get('bytes')} "
-        f"scroll={info.get('scrollHeight')}/{info.get('clientHeight')} "
-        f"imgH={info.get('imgH')} viewH={info.get('viewH')}",
-        flush=True,
-    )
-    if info.get("index") and info.get("wanted") and info["index"] != info["wanted"]:
-        print(
-            f"Warning: BookReader index {info['index']} != requested page {info['wanted']}",
-            flush=True,
-        )
-    if info.get("imgH") and info.get("viewH") and info["imgH"] > info["viewH"] + 20:
-        print(
-            "Warning: register image still taller than viewer after zoom-out. "
-            "Do not transcribe; adjust zoom or scroller.",
-            flush=True,
-        )
+    for page in args.page:
+        dest = args.output.replace("{page}", f"{page:03d}")
+        print(dest, *capture_page(browser, page, dest), sep="\t", flush=True)
 
 
 def run_scan(args, browser: Browser) -> None:
@@ -595,7 +402,7 @@ def run_scan(args, browser: Browser) -> None:
     cache_dir = os.path.expanduser("~/.cache/family_tree/nli_scan")
     os.makedirs(cache_dir, exist_ok=True)
     for page in pages:
-        path = os.path.join(cache_dir, f"{args.vtls_id}_p{page:03d}.png")
+        path = os.path.join(cache_dir, f"{args.vtls_id}_p{page:03d}.jpg")
         capture_page(browser, page, path)
         text = ocr_png(path)
         if any(p.search(text) for p in patterns):
@@ -623,23 +430,17 @@ def main() -> None:
     p2.add_argument("id")
     p2.set_defaults(func=parish)
 
-    p3 = sub.add_parser("pages", help="List register pages per year (BookReader filter metadata)")
+    p3 = sub.add_parser("pages", help="List the register pages covering some years, with each page's dates")
     p3.add_argument("vtls_id")
     p3.add_argument("--event", required=True, help="Marriages or Baptisms")
     p3.add_argument("--from", dest="year_from", type=int, required=True)
     p3.add_argument("--to", dest="year_to", type=int, required=True)
     p3.set_defaults(func=run_pages)
 
-    p4 = sub.add_parser("capture", help="Screenshot one register spread (fitted + crop)")
+    p4 = sub.add_parser("capture", help="Save whole register pages at full resolution")
     p4.add_argument("vtls_id")
-    p4.add_argument("--page", type=int, required=True)
-    p4.add_argument("-o", "--output", required=True)
-    p4.add_argument(
-        "--scroll",
-        choices=("spread", "top", "bottom"),
-        default="spread",
-        help="spread=fit whole folio; bottom/top=entry crop for foot/head of page",
-    )
+    p4.add_argument("--page", type=int, nargs="+", required=True)
+    p4.add_argument("-o", "--output", required=True, help="JPEG path; {page} is the page number")
     p4.set_defaults(func=run_capture)
 
     p5 = sub.add_parser("scan", help="OCR named folios only (not whole volumes)")
@@ -652,6 +453,8 @@ def main() -> None:
     p5.set_defaults(func=run_scan)
 
     args = parser.parse_args()
+    if args.command == "capture" and len(args.page) > 1 and "{page}" not in args.output:
+        parser.error("several pages need {page} in the output path")
     with Browser("nli_registers", profile="family-tree") as browser:
         args.func(args, browser)
 

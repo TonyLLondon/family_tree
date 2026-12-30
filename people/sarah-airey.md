@@ -3,6 +3,7 @@ name: Sarah Airey
 treeId: I87
 gedcom: "@I87@"
 born: 1741-02-22
+birth_place: Kendal, Westmorland, England
 born_place: Kendal, Westmorland
 died: 1828
 sex: female

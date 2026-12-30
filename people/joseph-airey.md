@@ -3,6 +3,7 @@ name: Joseph Airey
 treeId: I88
 gedcom: "@I88@"
 born: 1701-04-10
+birth_place: England
 died: 1777-08-31
 sex: male
 father: joseph-ayrey

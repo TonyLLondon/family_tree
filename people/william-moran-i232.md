@@ -2,6 +2,7 @@
 name: William Moran
 treeId: I232
 gedcom: "@I232@"
+birth_place: London, England
 sex: male
 spouses: []
 children:

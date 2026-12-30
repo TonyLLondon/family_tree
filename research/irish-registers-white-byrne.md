@@ -6,8 +6,8 @@ Working memo (29 December 2026). Fold stable conclusions into `people/*.md` and 
 
 | Need | Why |
 |------|-----|
-| Marriage Matthew/Mathew White and Catherine Byrne | Before September 1837 (first child baptism); may name her parents' parish |
-| Carlow RC baptism images for William (1843) and siblings | Confirm Frederick/Frances five-month gap; primary wording for parents |
+| Marriage Matthew/Mathew White and Catherine Byrne | Done: Wexford, 20 September 1832 |
+| Carlow RC baptism images for William (1843) and siblings | Done: see the register results below |
 | Catherine Byrne origin (Wicklow) | Marriage or baptism may name a Byrne home parish |
 
 ## Tools added
@@ -51,25 +51,30 @@ William (29 Sep 1843) and siblings 1837–1840 sit in **04193/04** or the tail o
 
 Viewer example: `https://registers.nli.ie/registers/vtls000634425?locale=en#page/1/mode/1up`
 
-Image tiles use `iserver.nli.ie/.../iipsrv.fcgi` and reject direct off-site download. **`nli_registers.py capture`** (29 Dec 2026 pass 2): **10 s** inter-page pace, block/CAPTCHA handling, tall viewport, zoom-to-fit on `.BRscreen`, optional scroll-stitch only when a BookReader scroller is found, register crop (or chrome-stripping fallback). **Do not file** or transcribe until CLI shows `imgH` ≤ `viewH` (no “still taller than viewer” warning) and the target entry is visible in the PNG.
+## Read on the register pages (30 December 2026)
 
-### Harvest (29 December 2026)
+| Entry | Result |
+|---|---|
+| William White, baptised 29 September 1843, Carlow | **Found.** No. 281, 04193/04 page 84, entered late. [Transcription](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptism-william-1843.md) |
+| Cornelius Shea, baptised 19 September 1856, Iveleary | **Found.** Last entry, 04795/02 page 54. [Transcription](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md) |
+| Five other White children, Carlow, 1837–1845 | **All found**, in 04193/04 pages 33, 42, 56, 69 and 100. Frederick is June 1845, five years after the index date, and a second Mary Anne (1842) is new. [Transcriptions](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptisms-white-children-1837-1845.md) |
+| Marriage of Mathew Esmond White and Catherine Byrne | **Found at Wexford**, 20 September 1832, 04254/02 page 24. [Entry](../sources/corpus/1832-marriage-white-byrne-wexford/reference.md). Not at Carlow (October 1831 to October 1837) or Wicklow parish (September 1832) |
 
-| Item | Result |
-|------|--------|
-| William baptism, 29 Sep 1843 | Folio **83**, `vtls000634426`: captured only down to about 24 September; entry not yet read |
-| Marriage 1835–1837 folios (filter pages 29–34) | PNGs in [1843-baptism-william-white-carlow](../sources/corpus/1843-baptism-william-white-carlow/). Captures show the upper part of each page only, so none of these folios is fully searched |
-| OCR scan marriages | No Tesseract hits; vision read required |
+Readings filed earlier the same day (a marriage on 22 February 1837, "Arthur White of Pollerton", "Honora Leary") came from badly cropped images and were wrong.
 
-**Iveleary (Shea)** — parish **0062**, baptisms **04795/02** `vtls000634160`. Cornelius Shea 19 Sep 1856: entry below the edge of the folio **54** capture; see [1856-baptism-cornelius-shea-iveleary](../sources/corpus/1856-baptism-cornelius-shea-iveleary/).
+`nli_registers.py capture` now saves the whole page at the viewer's full zoom. The earlier crops missed because the browser's screenshots are twice the size the page reports. The site's own download is only 1024 pixels wide.
 
-## FamilySearch CLI spot-check
+**Other local crops:** 33 more screenshots from the old method were found, 9 in `manual/` and 24 in the script's cache. Each showed the website with a sliver of the page, or nothing. They are superseded by the whole pages and were moved to the Trash.
 
-Narrow marriage query (Matthew White, spouse Byrne, Carlow, 1833 ±2) returned hundreds of unrelated hits; facet did not isolate an Ireland RC marriage row. Index-only use remains sufficient until a browser UI search with marriage record-type filter is run on profile `familysearch`.
+**How the marriage was found:** the FamilySearch index had it with no place shown (6PYF-8BQC). The raw record names the parish and the image number, and image 24 was viewer page 24 at the NLI. `fs_search.py detail` now prints both. The two numbers can differ by a page or two in other volumes.
+
+**Wicklow parish marriages (06482/03):** the viewer's date labels are wrong by several years. Pages 48 to 50 hold 1831 to 1833, in two interleaved lists by the parish priest and the curate.
+
+**Matthew's career:** [civil death registration](../sources/corpus/1866-death-matthew-esmond-white-carlow/reference.md) and [asylum minutes](../sources/corpus/carlow-lunatic-asylum-dr-white-1836-1866/reference.md).
 
 ## Open gaps
 
-1. **William White baptism (29 Sep 1843)** — recapture folio 83 with fixed `capture` (whole spread); transcribe only from the PNG.
-2. **Marriage White × Byrne** — recapture and read Carlow **04193/05** folios (1835–1837 and earlier tail); prior captures were truncated at the viewport top.
-3. **Cornelius Shea baptism (19 Sep 1856)** — recapture Iveleary **04795/02** folio **54** foot (entry below prior crop).
-4. **Wicklow Byrne** — NLI parish browse when a parish hypothesis exists (direct-ancestor marriage only).
+1. **Matthew's father: answered** 30 December 2026. [Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md) names him as eldest son of Lawrence Esmonde White of Scarnagh and Jane Plunkett, and Lawrence as only son of Matthew White and Mary Esmonde. The marriage date and two children's birth dates agree with the registers. The Trinity admission entry is now only a cross-check. Still open: Lawrence's death (February 1844 or 1845), and original records for the Whites before 1773, the Plunketts of Portmarnock and the Byrnes of Killoughter.
+2. **"Ballynallench": answered.** It is Ballynahinch, near Killoughter; Foster's *Peerage* of 1882 calls Matthew "of Scarnagh and Ballynahinch".
+3. **Shea and Buckley marriage, 1841:** the parish register is not yet identified; the FamilySearch image is on the acquisition queue.
+4. **Esmonde line:** added 30 December 2026 from Mary Esmonde back to Walter Esmonde of Johnstown, from [published pedigrees](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md). Wanted: an original record for any link, first the 1767 administration of James Esmonde and the 1645 funeral certificate of Lord Esmonde. Lord Esmonde's parents are disputed. The FitzGeralds of Dromana are not yet traced.

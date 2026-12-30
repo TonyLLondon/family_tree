@@ -452,6 +452,23 @@ items:
       repository: tna
       site: Kew
 
+  - id: white-matthew-alumni-dublinenses-admission
+    title: "Alumni Dublinenses: Matthew White, admitted about 1819-1825 (father's name wanted)"
+    status: open
+    legacy_ref: research/irish-registers-white-byrne.md
+    access:
+      repository: ulster-historical-foundation
+      site: Members-only records 27215 and 27216; Archive.org alumnidublinense0002trin is lending-only
+    notes: "Cross-check only. Father answered by Burke's Landed Gentry 1850; see sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md."
+
+  - id: white-laurence-esmond-exchequer-bill-1833
+    title: "Court of Exchequer bill book, 1833: Laurence Esmond White (FamilySearch 6BSS-LHFD, image 3:1:3QS7-L9L4-FCK8)"
+    status: open
+    legacy_ref: research/irish-registers-white-byrne.md
+    access:
+      repository: familysearch-center
+      site: FamilySearch Center or affiliate library
+
   # —— Zara / Adriatic ——
   - id: boara-dazd-sv-sime-parish-registers
     title: DAZD — Sv. Šime parish registers (Boara / Carobbi)
@@ -815,27 +832,6 @@ items:
       practical: Record 4VCL-P2W2, image 3:1:3QS7-9964-6F42; FamilySearch Centre or affiliate library only
 
   # —— Ireland ——
-  - id: 1843-baptism-william-white-carlow-image
-    title: "Carlow Catholic parish register: baptism of William White, 29 September 1843"
-    status: open
-    priority: P3
-    notes: "Entry crop filed; 29 Sept William line read as Arthur/Mary Pollerton — need line matching index (Mathew White/Cath Byrne) or FS image ARK."
-    corpus_slug: 1843-baptism-william-white-carlow
-    access:
-      repository: nli
-      site: Dublin
-      practical: scripts/nli_registers.py capture vtls000634426
-  - id: shea-iveleary-baptism-1856-nli-register
-    title: Cornelius Shea — Iveleary (Inchigeelagh) baptism register page, 19 September 1856
-    status: open
-    priority: P3
-    notes: "Folio 54 entry crop filed; 19 Sept Cornelius read as Mich. Leary/Mary Buckley vs index Shea/Norry Buckley — resolve identification."
-    corpus_slug: 1856-baptism-cornelius-shea-iveleary
-    access:
-      repository: nli
-      site: Dublin
-      practical: scripts/nli_registers.py capture vtls000634160
-
   - id: shea-buckley-marriage-1841-fsc
     title: Shea × Buckley — marriage register image, County Cork, 23 February 1841
     status: open
@@ -1282,3 +1278,140 @@ items:
       repository: familysearch-center
       site: any FamilySearch Center or affiliate library
       practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  # —— Newspaper notices filed from search-index text; page scan not held ——
+  - id: 1758-dublin-journal-john-roche-oil-mills-clare-image
+    title: "Page image: Dublin Journal — John Roche of Limerick, Oil Mills near Sixmilebridge, Clare"
+    status: partial
+    priority: P3
+    corpus_slug: 1758-dublin-journal-john-roche-oil-mills-clare
+    notes: "Text filed from the newspaper search index; no page scan held. The advertisement was not found on the held page media/docs/1758-dublin-journal-plantation-news-west-indies.png."
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1792-dublin-evening-post-catholic-petition-roche-image
+    title: "Page image: Dublin Evening Post — Catholic Petition, Stephen and Philip Roche John"
+    status: partial
+    priority: P3
+    corpus_slug: 1792-dublin-evening-post-catholic-petition-roche
+    notes: "Text filed from the newspaper search index; no page scan held."
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1869-wexford-independent-obyrne-white-marriage-bombay-image
+    title: "Page image: Wexford Independent, 13 March 1869 — Marriage of Wm. O'Byrne White at Bombay"
+    status: partial
+    priority: P3
+    corpus_slug: 1869-wexford-independent-obyrne-white-marriage-bombay
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0000843/18690313/029"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1912-chelmsford-chronicle-coolbear-sweep-at-meters-image
+    title: "Page image: Chelmsford Chronicle, 10 May 1912 — Archibald Percy Coolbear, chimney sweep, charged at Southend"
+    status: partial
+    priority: P3
+    corpus_slug: 1912-chelmsford-chronicle-coolbear-sweep-at-meters
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0000322/19120510/058"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1912-merthyr-express-cushen-dowlais-fatal-accident-image
+    title: "Page image: Fatal accident at Dowlais Works — Cushen"
+    status: partial
+    priority: P3
+    corpus_slug: 1912-merthyr-express-cushen-dowlais-fatal-accident
+    notes: "Held page image is too small to read; a larger scan is needed."
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1915-lincolnshire-free-press-coolbear-enlistment-image
+    title: "Page image: Lincolnshire Free Press, 5 January 1915 — Archibald Percy Coolbear (Long Sutton), Essex Regiment enlistment"
+    status: partial
+    priority: P3
+    corpus_slug: 1915-lincolnshire-free-press-coolbear-enlistment
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0001122/19150105/086"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1926-holloway-press-coolbear-stolen-railings-image
+    title: "Page image: Holloway Press, 18 September 1926 — Archibald Percy Coolbear, Queensland Road, Holloway, stolen railings"
+    status: partial
+    priority: P3
+    corpus_slug: 1926-holloway-press-coolbear-stolen-railings
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0004603/19260918/045"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1931-irish-independent-obyrne-white-obituary-image
+    title: "Page image: Irish Independent, 4 April 1931 — Obituary of Dr. W. O'Byrne White, Tralee"
+    status: partial
+    priority: P3
+    corpus_slug: 1931-irish-independent-obyrne-white-obituary
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0005940/19310404/458"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: 1932-irish-independent-obyrne-white-probate-image
+    title: "Page image: Irish Independent, 6 August 1932 — Probate of Col. Wm. O'Byrne White, £6,042"
+    status: partial
+    priority: P3
+    corpus_slug: 1932-irish-independent-obyrne-white-probate
+    notes: "Text filed from the newspaper search index; no page scan held. https://www.findmypast.co.uk/search-newspapers/article/BL/0005940/19320806/098"
+    access:
+      repository: fmp
+      site: Findmypast
+
+  - id: jahan-e-pezeshki-najm-abadi-stump-account
+    title: "Jahan-e Pezeshki, c. 1340-1343 (1961-1965): Mahmoud Najm-Abadi's account of Dr Stump"
+    status: open
+    priority: P2
+    notes: "Sayyah (April 1965) cites the account without title or date; it may have been a private note. Iran Press Archive shows only newspaper contents lists for the monthly. See research/etienne-stump-new-york-hire-2026.md."
+
+  - id: yazdi-seyri-dar-tarikh-dandanpezeshki
+    title: "Yazdi, Seyri dar tarikh-e dandanpezeshki-ye Iran: pages on Dr Stump"
+    status: open
+    priority: P3
+    notes: "Known from a 2021 article by Dr Saeed Mirsaeedi, which says the book reprints a 1301 (1922-23) article by Stump. No online copy found on 30 December 2026."
+
+  - id: iran-e-now-1909-09-22-no-25-stump-advertisement
+    title: "Iran-e Now, year 1, no. 25 (6 Ramadan 1327 / 22 September 1909): Dr Stump's advertisement"
+    status: partial
+    priority: P2
+    notes: "Masthead crop and Dandane's quotation held; page not held. Library of Congress microfilm (lccn 2006204519) and University of Chicago microfilm hold the run. See research/irdc-iran-e-now-1909-stump-ad-search.md."
+
+  - id: bar-e2200-etienne-stump-tehran-registration
+    title: "Swiss Federal Archives E2200.141-02#1000/195#164*: Stump Etienne, Tehran registration file (1936-1946)"
+    status: open
+    priority: P1
+    corpus_slug: bar-etienne-stump-dossiers
+    notes: "Ordered by the user on 30 December 2026 (registered login); portal gave about 10 days for digitisation. Catalogue shows 'Review necessary'. Scans not yet held."
+
+  - id: bar-j279-etienne-stump-secrusse-files
+    title: "Swiss Federal Archives J2.79#1971/143#5196* and #8062*: Secrusse dossier 5417 and deposit 2008, Etienne Stump"
+    status: open
+    priority: P1
+    corpus_slug: bar-etienne-stump-dossiers
+    notes: "Without restriction. In the user's BAR basket since 30 December 2026; order once the Tehran file order allows (one at a time)."
+
+  - id: burke-irish-family-records-1976-stacpoole
+    title: "Burke's Irish Family Records (1976), Stacpoole, pp. 357-358, and Brasier-Creagh"
+    status: open
+    priority: P2
+    corpus_slug: archer-family-stacpoole-pedigree
+    notes: "To see whether it names Bartholomew's third son and the father of James of Ballymulcashel. The Peerage abstracts p. 357 without naming either. No online copy found on 30 December 2026."
+
+  - id: stacpoole-owners-of-a-name-1991
+    title: "John Massy Stacpoole, Stacpoole: The Owners of a Name (1991)"
+    status: open
+    priority: P2
+    corpus_slug: archer-family-stacpoole-pedigree
+    notes: "Cited by the Archer pedigree, and a possible source for Nicholas Stackpole as son of Bartholomew. Internet Archive title search on 30 December 2026 found nothing."

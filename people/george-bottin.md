@@ -3,6 +3,7 @@ name: George Bottin
 treeId: I403
 gedcom: "@I403@"
 born: 1895
+birth_place: Tehran, Iran
 sex: male
 role: Son of Julien Bottin & Fanny Burgess
 father: julien-bottin

@@ -4,6 +4,8 @@ treeId: I176
 gedcom: "@I176@"
 born: 1854
 birth_place: Dowlais, Merthyr Tydfil, Glamorganshire, Wales
+died: ABT FEB 1925
+death_place: Merthyr Tydfil, Glamorganshire, Wales
 sex: female
 spouses:
   - david-cushen

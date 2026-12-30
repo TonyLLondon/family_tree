@@ -1,8 +1,8 @@
-# Dental faculty magazine 1345/02/01 — colleague memoir (pages 18–21)
+# Ramin 1345/02/01 — colleague memoir reprinted (pages 18–21)
 
 **Record:** `01M5F4ZCC075NKNNQJ0KNPMEVX`  
 **Issue:** 1345/02/01 ≈ **April 1966**  
-**Pages:** record 20–23 = magazine **18–21** (“رامین سال هفتم” column)
+**Pages:** record 20–23 = magazine **18–21** (*Ramin*, year seven; marked “quoted from the Dental journal”)
 
 Overlap with [1344 biography](../irdc-etienne-stump-dental-magazine-1344/reference.md); **no portrait** in this issue. **Unique:** Milcharski feud, Stepanian profile, **1310** examining-board invitation and **Eshtomp’s refusal**.
 

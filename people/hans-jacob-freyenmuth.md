@@ -1,6 +1,7 @@
 ---
 name: Hans Jacob Freyenmuth
 treeId: I633
+birth_place: Wigoltingen, Thurgau, Switzerland
 sex: male
 spouses:
   - anna-margaretha-keller

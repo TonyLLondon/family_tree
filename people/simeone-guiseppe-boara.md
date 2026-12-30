@@ -2,6 +2,7 @@
 name: Simeone Guiseppe Boara
 treeId: I113
 gedcom: "@I113@"
+birth_place: Zara, Dalmatia
 sex: male
 father: giuseppe-boara
 spouses:

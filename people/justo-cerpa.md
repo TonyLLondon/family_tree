@@ -1,6 +1,12 @@
 ---
 treeId: I691
 display_name: "Justo Cerpa"
+born: 1775
+birth_place: Chile
+spouses:
+  - rosario-mendez
+children:
+  - fabian-cerpa-1808
 ---
 
 # Justo Cerpa

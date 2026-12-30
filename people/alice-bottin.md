@@ -5,6 +5,7 @@ gedcom: "@I332@"
 also_known_as:
   - Alice Bottin
 born: 1889
+birth_place: Tehran, Iran
 sex: female
 role: Daughter of Julien Bottin & Fanny Burgess; married Ladislas Majewski
 father: julien-bottin

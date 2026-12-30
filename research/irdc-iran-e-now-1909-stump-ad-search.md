@@ -42,3 +42,30 @@ The newspaper page with the Stump advertisement is still unheld.
 
 - Keep IRDC for 1921–1979 page images now that login works.
 - The full 1909 run, including a full page of no. 25, remains outside IRDC and outside Harvard’s clippings: Library of Congress microfilm, OPARS, or the Kajemag 455-issue archive.
+
+## Second search, 30 December 2026
+
+The [masthead crop](../media/docs/dandane/elan-dandanpezeshki-irane-no-780x470.jpg) reads no. 25, year one, Wednesday 6 Ramadan 1327, which is 22 September 1909. It agrees with the date in the vault. The crop does not include the advertisement, so its wording still rests on Dandane’s quotation.
+
+| Place | Result |
+|-------|--------|
+| Internet Archive (title searches, Persian and Latin) | No run of the paper. |
+| Wikimedia Commons, `Category:Iran-e Now` | Two page images; neither is the advertisement issue by file name (one unlabelled 1909–1910 page, one page of no. 54). |
+| Persian Wikisource | One letter from no. 54. |
+| University of Chicago popular-press list | Microfilm, 1909–1911. |
+| Library of Congress item page | HTTP 403. |
+| Bonn university digital collections (`digitale-sammlungen.ulb.uni-bonn.de`, *Translatio* periodicals) | A “Verifying your browser” check answered the request; not searched. |
+
+Encyclopaedia Iranica, as quoted by a web search, places complete sets at the Public Library in Tehran and scattered issues in Shiraz and Chicago.
+
+**Bonn, searched with the vault browser later the same day:** the *Translatio* list of 27 Persian periodicals has no *Iran-e Now*, and searches for the title in Persian and Latin script found no copy. It does hold Tehran papers of the period, unread: [*Habl al-Matin*](https://digitale-sammlungen.ulb.uni-bonn.de/ulbbnioa/periodical/titleinfo/7053733) (Tehran daily, 1907–1908), [*Majles*](https://digitale-sammlungen.ulb.uni-bonn.de/ulbbnioa/periodical/titleinfo/7272883) (from 1906–1907), *Tarbiyat*, *Sur-e Esrafil*, *Ruh al-Qodos* and *Ruznameh-ye Melli*. Any of them may carry dentists’ advertisements.
+
+## Habl al-Matin, 1907–1908 (read 30 December 2026)
+
+All 1,154 imaged pages (29 April 1907 – 16 April 1908) read by text recognition: no Stump notice or mention. Dr Stepanian and Dr Grigorian advertised. See the [corpus bundle](../sources/corpus/1907-habl-al-matin-tehran-dentist-notices/reference.md). Bonn also holds *Majles*, *Tarbiyat*, *Sur-e Esrafil*, *Ruh al-Qodos* and *Ruznameh-ye Melli*, not yet read.
+
+## Majles, 1906–1907 (read 30 December 2026)
+
+All 893 imaged pages of the 222 issues held by [Bonn](https://digitale-sammlungen.ulb.uni-bonn.de/ulbbnioa/periodical/titleinfo/7272883), 12 November 1906 to 7 December 1907, were read by text recognition (Tesseract, Persian) and searched for دندان (tooth) and the spellings of Stump's name. Faint pages were sharpened and read again. **No notice from or mention of Étienne Stump was found.** The one dentist's notice matched is Dr Grigorian's, a Paris-trained dentist opposite the Post Office on Lalezar Avenue (no. 213, page 4, 23 November 1907). The other tooth-word matches are ordinary text or misread words. Text recognition can miss words, so this is a strong negative and not a page-by-page reading by eye.
+
+Bonn also holds *Tarbiyat*, *Sur-e Esrafil*, *Ruh al-Qodos* and *Ruznameh-ye Melli*, not read.

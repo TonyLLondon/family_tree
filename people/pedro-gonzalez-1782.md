@@ -1,8 +1,13 @@
 ---
 treeId: "I697"
 display_name: "Pedro González"
-birth_date: "1782"
-death_date: "1842"
+born: "1782"
+birth_place: Chile
+died: "1842"
+spouses:
+  - prudencia-arancibia-i696
+children:
+  - pablo-gonzalez-1798
 ---
 
 # Pedro González

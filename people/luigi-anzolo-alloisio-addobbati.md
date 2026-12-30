@@ -4,8 +4,7 @@ treeId: I30
 gedcom: "@I30@"
 born: 1744-10-01
 birth_place: Zara, Dalmatia
-died: 1811
-death_place: before 1811
+died: BEF 1811
 sex: male
 father: d-daniele-addobbati
 mother: margherita-lanfranchi

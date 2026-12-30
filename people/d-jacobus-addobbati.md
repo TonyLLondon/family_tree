@@ -13,7 +13,7 @@ children:
 
 **D. Jacobus Addobbati** combines two honorable early-modern labels in one short line from Sabalich: *notajo* and *creato cittadino*, notary and enfranchised citizen, dated 1610 in the Bergamo testimonial of 1745. The juxtaposition hints at the social physics of north Italian towns—ink, property, belonging—long before any Addobbati swore an oath in Zara.
 
-He appears here as father of Ivanes Baptista; the working tree used for the vault does not name a spouse.
+He was the father of Ivanes Baptista. The name of his wife has not been found.
 
 ## Family
 

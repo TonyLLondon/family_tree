@@ -4,7 +4,7 @@
 
 **Provenance named in the text:** **Houtum-Schindler**’s memorandum on early Iranian printing (dated **1330** on the Islamic calendar in this reprint) → **Seyyed Hasan Taqizadeh** → ***Kaveh*** newspaper, no. 6, new series → this ***Yadgar*** essay.
 
-**Use with care:** The **Mohammad Shah** boycott, **Master Ellis**, **three princes at night**, and **warehouse (انبار)** episode on **p12** continue *after* the Schindler quotation. The full ***Kāveh*** no. 6 issue (1921) prints Schindler only through **Tehran shop/warehouse**, **Ghaffari**, death, and **Bottin** — **not** the p12 drama ([*Kāveh* bundle](../kaveh-1921-ns-y2-no6-schindler/reference.md) · [warehouse map](translation-edward-burgess-warehouse-evidence.en.md)).
+**Use with care:** The **Mohammad Shah** boycott, **Sir Henry Ellis**, **three princes at night**, and **warehouse (انبار)** episode on **p12** continue *after* the Schindler quotation. The full ***Kāveh*** no. 6 issue (1921) prints Schindler only through **Tehran shop/warehouse**, **Ghaffari**, death, and **Bottin** — **not** the p12 drama ([*Kāveh* bundle](../kaveh-1921-ns-y2-no6-schindler/reference.md) · [warehouse map](translation-edward-burgess-warehouse-evidence.en.md)).
 
 ---
 
@@ -14,7 +14,7 @@ The editor has little on Mirza Sadeq the calligrapher, but “in summary the cir
 
 **Edward Burgess** was one of the many masters and craftsmen **Abbas Mirza** as crown prince **requested from Europe, especially England, and employed**. Around **1240** (and probably a little earlier) he came to **Tabriz**, apparently working at the Tabriz print shop. After Abbas Mirza died (**1249**), the Tabriz typography press was suspended. **Berjis Sahib**, who had also gone into trade with Abbas Mirza’s encouragement, came to Tehran after **Fath-Ali Shah** died (**1250**), opened a shop and warehouse, sold European—especially English—goods, and travelled between Tehran and Tabriz for business.
 
-From notes, in the early years of **Naser al-Din Shah**, about **1261**, they addressed **Berjis Sahib** as **motarjem** (“translator”). Shortly afterward he worked on the newspaper alongside **Mirza Abu al-Hasan Ghaffari** and others. **Berjis Sahib died a few years later.**
+From notes, in the early years of **Naser al-Din Shah**, about **1266**, they addressed **Berjis Sahib** as **motarjem** (“translator”). Shortly afterward he worked on the newspaper alongside **Mirza Abu al-Hasan Ghaffari** and others. **Berjis Sahib died a few years later.**
 
 Schindler told Taqizadeh that after the deaths of Abbas Mirza and Fath-Ali Shah, Burgess stayed in trade through the reign of **Mohammad Shah**…
 
@@ -22,7 +22,7 @@ Schindler told Taqizadeh that after the deaths of Abbas Mirza and Fath-Ali Shah,
 
 ## Page 12 — Mohammad Shah and the warehouse
 
-… his occupation in Tehran and Tabriz remained the same. When **Master Ellis** and a British mission came to congratulate Mohammad Shah on his accession, they reached Tabriz in **Ramadan 1251**; Burgess was busy trading there and joined those who went to receive the British envoy.
+… his occupation in Tehran and Tabriz remained the same. When **Sir Henry Ellis** and a British mission came to congratulate Mohammad Shah on his accession, they reached Tabriz in **Ramadan 1251**; Burgess was busy trading there and joined those who went to receive the British envoy.
 
 In **Shaʿban 1251** Mohammad Shah, promoting domestic goods, ordered courtiers and princes **not to buy any of Burgess’s merchandise**—though Burgess had paid customs duly on import. The shah said whoever bought the forbidden goods… For someone counted among Abbas Mirza’s circle and encouraged in commerce, this was hard to bear.
 
@@ -54,6 +54,6 @@ The essay then returns to sample paragraphs from Mirza Sadeq’s translation.
 
 ## Notes for use
 
-- **1261 / مترجم / Ghaffari / death “a few years later”** — Iranian press-history dating; square against your Qajar chronology but worth keeping as the **Kaveh/Schindler/Taqizadeh** tradition.
+- **1266 / مترجم / Ghaffari / death “a few years later”** — Iranian press-history dating; square against your Qajar chronology but worth keeping as the **Kaveh/Schindler/Taqizadeh** tradition.
 - **Abbas Mirza** here is **patron and importer**, not jailer. Court pressure on Burgess in the warehouse story is **Mohammad Shah**, years after Abbas Mirza’s death.
 - **“Invited from England”** is *not* how this article phrases the Amir-era gazette; that phrasing appears in Masʿudi 1337 (separate file in this bundle).

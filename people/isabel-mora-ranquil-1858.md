@@ -4,7 +4,7 @@ display_name: "Isabel Mora"
 born: "~1858"
 died: "1888-10-16"
 birth_place: "Chile"
-death_place: "Ránquil (Agua buena), Ñuble, Chile"
+death_place: Ránquil (Agua Buena), Ñuble, Chile
 sex: "F"
 ---
 

@@ -14,6 +14,7 @@ also_known_as:
 born: 1790 (Yaghoubian 2014, n. 5)
 birth_place: Tbilisi, Georgia
 died: 1864/1865 or 1867, Tabriz (Uffindell vol. 2 from NYPL Burgess Papers vs Yaghoubian 2014 n. 10; buried Surb Astvatsatsin)
+death_place: Tabriz, Iran
 sex: male
 ethnicity: Georgian-born; integrated into Armenian community in Iran
 role: Sartip (Brigadier General); commander of Qajar forces in Shiraz and Isfahan under Fath Ali Shah

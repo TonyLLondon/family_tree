@@ -1,6 +1,6 @@
 ---
 source: irdc-etienne-stump-dental-magazine-1345
-publication: "مجله دانشکده دندانپزشکی"
+publication: "رامین (نقل از مجله دندان‌پزشکی)"
 series: "رامین سال هفتم"
 issue_date_sh: "1345/02/01"
 pages: "18–21"

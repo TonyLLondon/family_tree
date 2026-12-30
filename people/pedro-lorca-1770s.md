@@ -1,7 +1,8 @@
 ---
 treeId: "I722"
 display_name: "Pedro Lorca"
-birth_date: "1770"
+born: "~1770"
+birth_place: Chile
 ---
 
 # Pedro Lorca

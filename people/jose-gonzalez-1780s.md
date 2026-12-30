@@ -1,6 +1,9 @@
 ---
 treeId: I699
 display_name: "José González"
+birth_place: Chile
+children:
+  - pedro-gonzalez-1782
 ---
 
 # José González

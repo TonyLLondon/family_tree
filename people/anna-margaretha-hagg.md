@@ -2,6 +2,7 @@
 name: Anna Margaretha Hagg
 treeId: I145
 gedcom: "@I145@"
+birth_place: Thurgau, Switzerland
 sex: female
 father: hans-conrad-haag
 mother: margaretha-freyenmuth

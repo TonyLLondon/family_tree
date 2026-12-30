@@ -17,7 +17,7 @@ children:
 
 # Norry Buckley (1821–1893)
 
-**Norry Buckley** of **County Cork** is the working-tree mother of **[Cornelius O’Shea](cornelius-oshea.md)**.
+Norry Buckley, of County Cork, was the mother of [Cornelius O’Shea](cornelius-oshea.md).
 
 Norry married [Michael Shea](michael-shea-i574.md) on **23 February 1841**.
 
@@ -33,4 +33,4 @@ She is accepted as the Norry baptised at Iveleary on **9 April 1819**, daughter 
 - [Death registration index, Macroom, 1893](../sources/corpus/1893-death-registration-norah-shea-macroom/reference.md): born about 1821.
 - [Baptism index, Iveleary, 9 April 1819](../sources/corpus/1819-baptism-norry-buckley-iveleary/reference.md): parents of a Norry Buckly, accepted as her baptism.
 - [Marriage index, 23 February 1841](../sources/corpus/1841-marriage-shea-buckley-cork/reference.md).
-- [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.
+- [Baptism register, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md): names them as parents of Cornelius.

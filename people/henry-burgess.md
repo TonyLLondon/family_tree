@@ -3,6 +3,7 @@ name: Henry Burgess
 treeId: I81
 gedcom: "@I81@"
 born: 1780-07-07
+birth_place: Hinckley, Leicestershire, England
 born_place: Hinckley, Leicestershire
 died: 1863
 death_place: City of London

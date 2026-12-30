@@ -5,9 +5,9 @@ gedcom: "@I505@"
 also_known_as:
   - Eugen Edmund Eduard Erbe
 born: 1847-11-05
-birth_place: Reval (Tallinn), Harjumaa
+birth_place: Tallinn (Reval), Harju County, Estonia
 died: 1908-01-22
-death_place: Reval (Tallinn), Harjumaa
+death_place: Tallinn (Reval), Harju County, Estonia
 sex: male
 role: Jurist; Tallinna linnanõunik ja aselinnapea (city councilor and deputy mayor, Reval/Tallinn)
 father: hermann-eberhard-erbe

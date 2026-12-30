@@ -18,14 +18,13 @@ siblings:
 
 # James Moran
 
-Son of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md) — **F116**.
+James Moran, born in 1877, was a son of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md). His later life is not known.
 
 ## Evidence
 
-- **Tree id:** — child of household **F116** ([William Moran](william-moran-i235.md) × [Hannah Walton](hannah-walton-i234.md)); **treeId** **I237** matches YAML.
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
+- Tree id: I237, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions
 
-- None beyond standard BMD/census for **1877** St Neots.
+- His birth at St Neots in 1877 and his later life, from the civil registers and census.

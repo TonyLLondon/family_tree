@@ -2,8 +2,8 @@
 name: Pietro Plarino
 treeId: I129
 gedcom: "@I129@"
-died: 1766
-death_place: before 1766
+birth_place: Zara, Dalmatia
+died: BEF 1766
 sex: male
 spouses:
   - margherita-canova

@@ -3,6 +3,7 @@ name: René Bottin
 treeId: I402
 gedcom: "@I402@"
 born: 1892
+birth_place: Tehran, Iran
 sex: male
 role: Son of Julien Bottin & Fanny Burgess
 father: julien-bottin

@@ -13,6 +13,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Morpeth Herald, 21 March 1857 — Russia and the Trade with Persia: the Burgess trade route via Trebizond](corpus/1857-morpeth-herald-russia-trade-persia-burgess/) — `1857-morpeth-herald-russia-trade-persia-burgess`
 - [Globe, 13 October 1875 — The Shah of Persia's Physician: Queen grants licence to William Cormick](corpus/1875-globe-william-cormick-shah-physician/) — `1875-globe-william-cormick-shah-physician`
 - [1901 Census — Bottin household, Blomfield Road, Hammersmith, London](corpus/1901-census-bottin-household-hammersmith/) — `1901-census-bottin-household-hammersmith`
+- [Habl al-Matin (Tehran daily), 1907 — dentists' notices](corpus/1907-habl-al-matin-tehran-dentist-notices/) — `1907-habl-al-matin-tehran-dentist-notices`
 - [Marriage — Alice Jeanne Olga Bottin & Ladislas Majewski, 12 September 1914, Liège](corpus/1914-marriage-alice-bottin-liege/) — `1914-marriage-alice-bottin-liege`
 - [Indicateur vaudois 1921 — Stumpf-Bottin, Henriette](corpus/1921-indicateur-vaudois-stumpf-bottin/) — `1921-indicateur-vaudois-stumpf-bottin`
 - [Indicateur vaudois 1922 — Stumpf-Bottin, Henriette](corpus/1922-indicateur-vaudois-stumpf-bottin/) — `1922-indicateur-vaudois-stumpf-bottin`
@@ -240,6 +241,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1911 Census of Ireland — Celsus White household, 27 Denny Street, Tralee](corpus/1911-census-celsus-white-household-denny-street-tralee/) — `1911-census-celsus-white-household-denny-street-tralee`
 - [1911 Census of Ireland — Cornelius O'Shea, lodger, 4 James Street, Cork City](corpus/1911-census-cornelius-oshea-lodger-james-street-cork/) — `1911-census-cornelius-oshea-lodger-james-street-cork`
 - [Alexander O'Moore, father of Juliana O'Moore: Burke 1833 and Burke's Landed Gentry 1912](corpus/alexander-omoore-juliana-roche-burke-1833-1912/) — `alexander-omoore-juliana-roche-burke-1833-1912`
+- [archer-family-stacpoole-pedigree](corpus/archer-family-stacpoole-pedigree/) — `archer-family-stacpoole-pedigree`
 - [Burke, A Genealogical and Heraldic History of the Commoners of Great Britain and Ireland, vol. 1 (1836): Roche of Limerick](corpus/burke-commoners-vol1-1836-roche-of-limerick/) — `burke-commoners-vol1-1836-roche-of-limerick`
 - [Burke's Landed Gentry of Ireland (1899, 1912) and O'Hart: Roche, Stacpoole and Creagh passages](corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/) — `burke-landed-gentry-ireland-roche-stacpoole-creagh`
 - [Catherine Enright 1911](corpus/catherine-enright-1911-30da5b22af/) — `catherine-enright-1911-30da5b22af`
@@ -305,9 +307,12 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Journal de Morges, 17 March 1911 — legacy of Mlle Stump](corpus/1911-journal-morges-louise-stump-legacy/) — `1911-journal-morges-louise-stump-legacy`
 - [Journal de Morges, November 1911 — birth of Théodore-Roger Stump](corpus/1911-journal-morges-theodore-stump-birth/) — `1911-journal-morges-theodore-stump-birth`
 - [Journal de Morges, February 1920 — birth of Jacques-Armand Stump](corpus/1920-journal-morges-jacques-stump-birth/) — `1920-journal-morges-jacques-stump-birth`
+- [Journal de Genève, 6 July 1930 — École des Beaux-Arts prize list, figure drawing](corpus/1930-journal-geneve-beaux-arts-henriette-robert-stump/) — `1930-journal-geneve-beaux-arts-henriette-robert-stump`
+- [Journal de Genève, 7 November 1951 — death notice of Dr Etienne Stump](corpus/1951-journal-geneve-etienne-stump-death-notice/) — `1951-journal-geneve-etienne-stump-death-notice`
 - [James E. Baum, Hunting the Wild Ass (The Atlantic, August 1931) — Swiss doctor Stump](corpus/atlantic-1931-baum-stump-wild-ass/) — `atlantic-1931-baum-stump-wild-ass`
 - [augustin-stump-baptism-1628](corpus/augustin-stump-baptism-1628/) — `augustin-stump-baptism-1628`
 - [AustriaWiki: Eugen Edmund Erbe](corpus/austria-wiki-eugen-edmund-erbe/) — `austria-wiki-eugen-edmund-erbe`
+- [Swiss Federal Archives — catalogue entries for Etienne Stump dossiers](corpus/bar-etienne-stump-dossiers/) — `bar-etienne-stump-dossiers`
 - [BBLD: Erbe, Eugen Edmund Eduard (1847-1908)](corpus/bbld-erbe-eugen-edmund-eduard-gnd1173663347/) — `bbld-erbe-eugen-edmund-eduard-gnd1173663347`
 - [BBLD: Erbe, Eugen Karl Eberhard (1897-1965)](corpus/bbld-erbe-eugen-karl-eberhard-gnd1213595010/) — `bbld-erbe-eugen-karl-eberhard-gnd1213595010`
 - [BBLD: Erbe, Hermann Eberhard (1814-1872)](corpus/bbld-erbe-hermann-eberhard-gnd1203190484/) — `bbld-erbe-hermann-eberhard-gnd1203190484`
@@ -341,9 +346,10 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [hans-konrad-stump-marriage-anna-jung-1766](corpus/hans-konrad-stump-marriage-anna-jung-1766/) — `hans-konrad-stump-marriage-anna-jung-1766`
 - [HVTG — Kirchgemeinden und Pfarrbücher Thurgau](corpus/hvtg-kirchgemeinden-pfarrbuecher-thurgau/) — `hvtg-kirchgemeinden-pfarrbuecher-thurgau`
 - [Majalleh-ye Daneshkadeh-ye Dandanpezeshki 1344/02/01 — 'Tarikhcheh-ye Dandanpezeshki', pages 279–282 (biography of Dr Étienne Stump)](corpus/irdc-etienne-stump-dental-magazine-1344/) — `irdc-etienne-stump-dental-magazine-1344`
-- [Majalleh-ye Daneshkadeh-ye Dandanpezeshki 1345/02/01 — colleague memoir pp. 18–21](corpus/irdc-etienne-stump-dental-magazine-1345/) — `irdc-etienne-stump-dental-magazine-1345`
+- [Ramin, year seven, 1345/02/01 — colleague memoir pp. 18–21](corpus/irdc-etienne-stump-dental-magazine-1345/) — `irdc-etienne-stump-dental-magazine-1345`
 - [jacob-stump-baptism-1606](corpus/jacob-stump-baptism-1606/) — `jacob-stump-baptism-1606`
 - [jacob-stumpp-christening-1594](corpus/jacob-stumpp-christening-1594/) — `jacob-stumpp-christening-1594`
+- [Journal de Genève (Le Temps archives) — index hits « Stump », August 1909](corpus/letemps-jdg-1909-stump-articles/) — `letemps-jdg-1909-stump-articles`
 - [Petition Swiss Political Department Bern Russian Holy Synod church supplies WWI typed scan](corpus/petition-swiss-political-department-bern-russian-ee8fdb0857/) — `petition-swiss-political-department-bern-russian-ee8fdb0857`
 - [RA.EE Fotis: Eugen Erbe portrait record (viewer page)](corpus/raee-fotis-eugen-erbe-portrait-record/) — `raee-fotis-eugen-erbe-portrait-record`
 - [Estonian National Archives (Saaga) — Erbe / Eylandt archival references](corpus/saaga-eaa-erbe-eylandt-archival-refs/) — `saaga-eaa-erbe-eylandt-archival-refs`
@@ -476,6 +482,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Gimel civil death register: Gabriel Nicolas Dumartheray, 9 March 1828](corpus/1828-death-gabriel-nicolas-dumartheray/) — `1828-death-gabriel-nicolas-dumartheray`
 - [Non-Conformist Baptisms — Thomas Griffiths (1830) and Thomas Griffith (1828), Saron Independent, Llywell, Breconshire](corpus/1830-baptism-thomas-griffiths-saron-llywell/) — `1830-baptism-thomas-griffiths-saron-llywell`
 - [Marriage — William Morgan × Sarah Watkins, Llanfair-ar-y-bryn, 24 October 1831](corpus/1831-marriage-william-morgan-sarah-watkins/) — `1831-marriage-william-morgan-sarah-watkins`
+- [Wexford RC marriage: Mathew Esmond White and Catherine Byrne, 20 September 1832](corpus/1832-marriage-white-byrne-wexford/) — `1832-marriage-white-byrne-wexford`
 - [Aubonne civil death register: Louis Montagnon, 4 October 1833](corpus/1833-death-louis-montagnon/) — `1833-death-louis-montagnon`
 - [Marriage of Lewis Lewis and Mary Ann Prichard, Briton Ferry, 28 June 1834](corpus/1834-marriage-lewis-lewis-prichard-briton-ferry/) — `1834-marriage-lewis-lewis-prichard-briton-ferry`
 - [Peter Martin baptism, Bexley, 23 Feb 1840](corpus/1840-bexley-baptism-peter-martin/) — `1840-bexley-baptism-peter-martin`
@@ -488,9 +495,12 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1841 Census — Pope household, Cranbrook, Kent](corpus/1841-census-pope-cranbrook/) — `1841-census-pope-cranbrook`
 - [1841 Census — Thomas Morgan household, Nantyglo, Aberystruth](corpus/1841-census-thomas-morgan-household-nantyglo-ho107-742/) — `1841-census-thomas-morgan-household-nantyglo-ho107-742`
 - [Marriage index: Michl Shea and Norry Buckley, 23 February 1841](corpus/1841-marriage-shea-buckley-cork/) — `1841-marriage-shea-buckley-cork`
-- [Carlow Catholic baptism index: William White, 29 September 1843, and siblings](corpus/1843-baptism-william-white-carlow/) — `1843-baptism-william-white-carlow`
+- [Valuation Office book: Mathew Esmonde White, 19 Chapel Lane, Carlow, 1841](corpus/1841-valuation-white-chapel-lane-carlow/) — `1841-valuation-white-chapel-lane-carlow`
+- [Carlow Catholic baptism index: William White, 29 September 1843, and siblings, 1837-1845](corpus/1843-baptism-william-white-carlow/) — `1843-baptism-william-white-carlow`
 - [Essex marriage index: George Coobear and Ann Gridley, 7 July 1844](corpus/1844-marriage-coolbear-gridley/) — `1844-marriage-coolbear-gridley`
+- [Will index entries: Laurence E. White, Upper Gloucester Street, Dublin, proved 1846](corpus/1844-will-laurence-esmonde-white-dublin/) — `1844-will-laurence-esmonde-white-dublin`
 - [Burial of Mary Lewis, Aberavon, 10 July 1849](corpus/1849-burial-mary-lewis-aberavon/) — `1849-burial-mary-lewis-aberavon`
+- [White of Scarnagh in Burke's Landed Gentry, 1850, with later pedigrees](corpus/1850-burke-landed-gentry-white-of-scarnagh/) — `1850-burke-landed-gentry-white-of-scarnagh`
 - [1851 Census — Alfred Evans household, Windsor Street, Islington](corpus/1851-census-alfred-evans-household-islington/) — `1851-census-alfred-evans-household-islington`
 - [1851 Census — Coolbear household, Butt Lane, St Peter, Maldon, Essex](corpus/1851-census-coolbear-maldon/) — `1851-census-coolbear-maldon`
 - [1851 census index: William and Ann Fensom with David, Harpenden](corpus/1851-census-fensom-harpenden/) — `1851-census-fensom-harpenden`
@@ -520,6 +530,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Burial — Thomas Morgan, Aberystruth, 26 December 1862](corpus/1862-burial-thomas-morgan-aberystruth/) — `1862-burial-thomas-morgan-aberystruth`
 - [St Luke's Tiptree Heath baptisms: Alma, Martha and Oran Newcomb, 8 July 1863](corpus/1863-baptism-alma-newcomb-tiptree-heath/) — `1863-baptism-alma-newcomb-tiptree-heath`
 - [Burial — Margaret Griffiths, St Fagan's, Aberdare, 2 December 1863](corpus/1863-burial-margaret-griffiths-aberdare/) — `1863-burial-margaret-griffiths-aberdare`
+- [Civil death registration: Matthew Esmond White, Carlow Lunatic Asylum, 26 June 1866](corpus/1866-death-matthew-esmond-white-carlow/) — `1866-death-matthew-esmond-white-carlow`
 - [1871 Census of England & Wales — Aberavon (Lewis Lewis household, schedule 460)](corpus/1871-census-aberavon-lewis-lewis/) — `1871-census-aberavon-lewis-lewis`
 - [1871 Census — Alfred Evans household, Paradise Place, Islington](corpus/1871-census-alfred-evans-household-islington/) — `1871-census-alfred-evans-household-islington`
 - [1871 Census — George G Coolbear, lodger, Star inn, St Peter, Maldon](corpus/1871-census-coolbear-maldon/) — `1871-census-coolbear-maldon`
@@ -630,6 +641,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`
 - [Somers Town neighbourhood planning meeting minutes — Helia Evans (Ossulston TRA), 5 Mar 2012](corpus/camdencen-somerstown-neighbourhood-planning-2012-03-05/) — `camdencen-somerstown-neighbourhood-planning-2012-03-05`
+- [Dr Matthew Esmonde White at Carlow District Lunatic Asylum, 1836-1866](corpus/carlow-lunatic-asylum-dr-white-1836-1866/) — `carlow-lunatic-asylum-dr-white-1836-1866`
 - [Cartilla del Retornado Nº 3 — Nómina de Personas con Prohibición de Ingreso](corpus/cartilla-retornado-prohibicion-ingreso-1985/) — `cartilla-retornado-prohibicion-ingreso-1985`
 - [Estad(i)o Nacional de Chile: más de 400 mujeres detenidas](corpus/cctt-mujeres-estadio-nacional-2018/) — `cctt-mujeres-estadio-nacional-2018`
 - [Freemasonry and fraternalism in the Middle East](corpus/cemoti-intro19-footnote-url/) — `cemoti-intro19-footnote-url`
@@ -653,6 +665,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Abolhassan Ebtehaj — Khaterat ( خاطرات ابوالحسن ابتهاج )](corpus/ebtehaj-khatirat-abolhassan/) — `ebtehaj-khatirat-abolhassan`
 - [Carl Engel, Descriptive Catalogue of the Musical Instruments in the South Kensington Museum (1874)](corpus/engel-south-kensington-musical-instruments-1874/) — `engel-south-kensington-musical-instruments-1874`
 - [تحلیل گفتمانی اصلاحات امیرکبیر در متون منتخب روزنامه وقایع اتفاقیه](corpus/ensani-2014-discourse-amir-kabir-vaqaye/) — `ensani-2014-discourse-amir-kabir-vaqaye`
+- [Esmonde of Ballynastragh: Cokayne, DNB and Burke (The Peerage)](corpus/esmonde-of-ballynastragh-pedigrees/) — `esmonde-of-ballynastragh-pedigrees`
 - [Nómina de Exonerados Políticos — Montos Pagados Julio 2010](corpus/exonerados-politicos-transparencia-2010/) — `exonerados-politicos-transparencia-2010`
 - [fa-wikipedia-vaqaye-ettefaqiye](corpus/fa-wikipedia-vaqaye-ettefaqiye/) — `fa-wikipedia-vaqaye-ettefaqiye`
 - [fabian-cerpa-death-1888](corpus/fabian-cerpa-death-1888/) — `fabian-cerpa-death-1888`
@@ -697,7 +710,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Baptism of Hans Jacob Jung, Sulgen, 24 January 1660](corpus/hanss-jacob-jung-baptism-1660/) — `hanss-jacob-jung-baptism-1660`
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
-- [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–148](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
+- [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–151](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
 - [Huerta del Maule (Linares) catalog 36356 — FS civil coverage (Dec 2026)](corpus/huerta-del-maule-fs-coverage-2026/) — `huerta-del-maule-fs-coverage-2026`
 - [Huerta del Maule parish catalog 52158 — FS coverage (Dec 2026)](corpus/huerta-parish-fs-coverage-2026/) — `huerta-parish-fs-coverage-2026`
 - [Hungaricana — Kriegs-Marine / Schematismus 1909, pp. 169–172 (Landwehr brigade excerpt)](corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/) — `hungaricana-kriegsmarine-schematismus-1909-pp169-172`
@@ -707,7 +720,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [IRDC — Eshtomp heirship (حصر وراثت) notices, Esfand 1330–Ordibehesht 1331](corpus/irdc-eshtomp-estate-notices-1330-1331/) — `irdc-eshtomp-estate-notices-1330-1331`
 - [IRDC — Monsieur Varne memoir (1357) and Eshtomp boundary context](corpus/irdc-eshtomp-monsieur-varne-memoir-1357/) — `irdc-eshtomp-monsieur-varne-memoir-1357`
 - [IRDC — Eshtomp press notices 1303–1353](corpus/irdc-eshtomp-press-notices-1303-1353/) — `irdc-eshtomp-press-notices-1303-1353`
-- [IRDC — WWI arrest of Dr Eshtomp (1915 retrospectives)](corpus/irdc-eshtomp-wwi-arrest-1915-1351/) — `irdc-eshtomp-wwi-arrest-1915-1351`
+- [IRDC — WWI arrest of Dr Eshtomp (retrospectives)](corpus/irdc-eshtomp-wwi-arrest-1915-1351/) — `irdc-eshtomp-wwi-arrest-1915-1351`
 - [irishpapermoney-crisis-of-1820](corpus/irishpapermoney-crisis-of-1820/) — `irishpapermoney-crisis-of-1820`
 - [jean-gabriel-dumartheray-baptism-1753](corpus/jean-gabriel-dumartheray-baptism-1753/) — `jean-gabriel-dumartheray-baptism-1753`
 - [jean-jacques-dumartherey-baptism-1643](corpus/jean-jacques-dumartherey-baptism-1643/) — `jean-jacques-dumartherey-baptism-1643`
@@ -762,6 +775,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Parral DGS 4702604 — matrimonio vs nacimientos index map (2026)](corpus/parral-matrimonio-index-dgs-map-2026/) — `parral-matrimonio-index-dgs-map-2026`
 - [Parral San José parish catalog 34263 — FS coverage (Dec 2026)](corpus/parral-parish-fs-coverage-2026/) — `parral-parish-fs-coverage-2026`
 - [تاریخچه و معرفی روزنامه ی وقایع اتفاقیه (Shamshad Amiri Khorasani, Parsian Dezh 1391)](corpus/parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye/) — `parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye`
+- [White of Scarnagh: The Peerage (Burke 2003) and Geni](corpus/peerage-geni-white-of-scarnagh/) — `peerage-geni-white-of-scarnagh`
 - [Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals](corpus/petrosyants-2015-1100-armenian-generals/) — `petrosyants-2015-1100-armenian-generals`
 - [IOR/L/PS/5/451 ff. 53r–60v — Daood Khan and the Nestorians of Oroomiah (June 1847)](corpus/qdl-ior-l-ps-5-451-daood-khan-1847/) — `qdl-ior-l-ps-5-451-daood-khan-1847`
 - [Light in Lands of Darkness — Nestorian / Dawood Khan excerpt (Robert Young)](corpus/robert-young-light-lands-darkness-nestorian-1848/) — `robert-young-light-lands-darkness-nestorian-1848`

@@ -3,9 +3,9 @@ name: Carl Gustav Eylandt
 treeId: I304
 gedcom: "@I304@"
 born: 1743-09-25
-birth_place: Haggers (Hageri), Harrien, Ostseeprovinz Estland, Russia
+birth_place: Hageri (Haggers), Harju County, Estonia
 died: 1826-03-31
-death_place: Viljandi (Fellin), Viljandimaa, Estonia
+death_place: Viljandi (Fellin), Viljandi County, Estonia
 sex: male
 father: caspar-martin-i-eylandt
 mother: hedwig-helene-busch

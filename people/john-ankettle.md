@@ -2,6 +2,7 @@
 name: John Ankettle
 treeId: I361
 gedcom: "@I361@"
+birth_place: County Limerick, Ireland
 sex: male
 children:
   - hellen-ankettle
@@ -9,7 +10,7 @@ children:
 
 # John Ankettle
 
-**John Ankettle** was father of [Hellen Ankettle](hellen-ankettle.md). The working tree marks death **Y** without birth or date; no wife is named on the parental union in the working tree.
+John Ankettle was the father of [Hellen Ankettle](hellen-ankettle.md), who married Thomas Roche of Limerick. An index of Irish marriages places him at Dingle, County Kerry. His dates and the name of his wife are not known.
 
 ## Family
 
@@ -24,4 +25,4 @@ children:
 
 ## Open questions
 
-- **Ankettle** / **Anketell** Protestant registers **Limerick** and **Clare**.
+- Do the registers of Limerick, Kerry or Clare record the family, as Ankettle or Anketell?

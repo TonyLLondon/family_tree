@@ -2,7 +2,7 @@
 name: Margaret Davies
 treeId: I655
 born: ~1787
-birth_place: Cayo (Cynwyl Gaeo), Carmarthenshire, Wales
+birth_place: Caio (Cynwyl Gaeo), Carmarthenshire, Wales
 sex: female
 spouses:
   - david-griffiths-llywel

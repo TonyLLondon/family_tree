@@ -4,6 +4,7 @@ treeId: I26
 gedcom: "@I26@"
 born: 1859-02-14
 birth_place: Pago, Zara, Dalmatia, Austria
+died: 1923
 sex: female
 father: giovanni-erenda
 mother: giuseppina-magassich

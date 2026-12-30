@@ -1,6 +1,7 @@
 ---
 treeId: "I705"
 display_name: "María Antonia Herrera"
+birth_place: Chile
 ---
 
 # María Antonia Herrera

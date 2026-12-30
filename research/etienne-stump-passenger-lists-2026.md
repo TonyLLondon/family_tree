@@ -37,7 +37,7 @@ The direct index volumes for 1902–1904 were not read. These lists record overs
 
 FamilySearch record searches for **Stump** and **Stumpf**, given **Etienne**, with place **England**, and an immigration-category search for Stump born 1876–1884 in or through England. No Etienne Stump in 1903–1904 among the results read. Searches with place **Iran** returned **0**.
 
-The official UK passenger series held at Kew (BT26 incoming, BT27 outgoing) generally omit voyages to and from European ports. A journey from New York to Cherbourg, the route Hedayat's party took in March 1904, would not appear in them.
+The official UK passenger series held at Kew (BT26 incoming, BT27 outgoing) generally omit voyages to and from European ports. A journey from New York to Cherbourg, the route Hedayat's party took early in 1904, would not appear in them.
 
 ## Follow-on searches
 
@@ -57,3 +57,13 @@ His [letter of 21 August 1902](../sources/corpus/1902-dental-digest-etienne-stum
 | Wildcard surnames; other first-name and birthplace combinations | Refused by FamilySearch |
 
 FamilySearch answered the later queries with HTTP 429 and a notice that programmatic access of this kind is not permitted. FamilySearch querying stopped there. The Hamburg indirect index and arrivals at other ports remain unsearched.
+
+## Return to America, April 1903 – January 1904 (searched 30 December 2026)
+
+A New York hire in late January 1904 needs Étienne back in the United States. Three FamilySearch searches limited to the immigration category, birth year 1880:
+
+| Query | Result (first results read) |
+|-------|-----------------------------|
+| Given Marc, surname Stump (88) | No match to Étienne |
+| Surname Stump, born Russia (57) | No match |
+| Surname Stump, born Switzerland (28) | No match |

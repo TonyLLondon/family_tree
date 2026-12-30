@@ -1,0 +1,19 @@
+id: 1907-habl-al-matin-tehran-dentist-notices
+title: "Habl al-Matin (Tehran daily), 1907 — dentists' notices"
+remote:
+  webpage_url: https://digitale-sammlungen.ulb.uni-bonn.de/ulbbnioa/periodical/titleinfo/7053733
+fetches:
+- kind: image
+  url: https://digitale-sammlungen.ulb.uni-bonn.de/download/webcache/0/7050562
+  at: '2026-12-30T00:00:00Z'
+  sha256: 98a8bd9e2c3b101583f7cef9c4784ce5d252d2795ca9237abc58f94d53b90270
+  bytes: 3519649
+- kind: image
+  url: https://digitale-sammlungen.ulb.uni-bonn.de/download/webcache/0/7050376
+  at: '2026-12-30T00:00:00Z'
+  sha256: b42b3fca237693bde0ccfd1e9b1a9b378ee4a757fdfb36991ed04c0f842a5c93
+  bytes: 2910032
+files:
+  reference: reference.md
+  transcription: transcription.fa.md
+  translation: translation.en.md

@@ -1,6 +1,11 @@
 ---
 treeId: "I703"
 display_name: "Pascuala Villanueva"
+birth_place: Chile
+spouses:
+  - simon-perez-1763
+children:
+  - ignacio-perez-1806
 ---
 
 # Pascuala Villanueva

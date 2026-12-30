@@ -2,6 +2,7 @@
 name: Dr. Pietro Addobbati
 treeId: I75
 born: 1769
+died: 1832-11-04
 death: 1832-11-04
 death_place: Zara, Dalmatia
 sex: male

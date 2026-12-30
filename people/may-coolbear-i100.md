@@ -3,6 +3,7 @@ name: May Coolbear
 treeId: I100
 gedcom: "@I100@"
 born: 1916-01-25
+birth_place: Southend-on-Sea, Essex, England
 sex: female
 father: archibald-percy-coolbear
 mother: rosina-a-martin-i104

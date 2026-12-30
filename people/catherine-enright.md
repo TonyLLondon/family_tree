@@ -3,6 +3,7 @@ name: Catherine Enright
 treeId: I119
 gedcom: "@I119@"
 born: "~1871"
+birth_place: County Cork, Ireland
 died: 1956
 sex: female
 father: enright

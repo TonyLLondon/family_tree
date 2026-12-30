@@ -63,7 +63,7 @@ Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork C
 ## Evidence
 
 - [Death register, Cork, 1929](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md): places him at Inchigeela.
-- [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): parents Michael Shea and Norry Buckley.
+- [Baptism register, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md): son of Michael Shea and Norry Buckley of Inchigeela.
 - [Cornelius O'Shea.jpg](../media/docs/Cornelius%20O%27Shea.jpg) — portrait photograph (later life).
 - [Monkstown National School, c. 1900](../media/docs/Monkstown%20National%20School%20c1900%20including%20May%20O%27Shea.jpg) — school group outside the parish church; handwritten caption identifies daughter May as "third from left at back." This is the school Cornelius taught at as National Teacher.
 - [Mary's birth certificate](../media/docs/Ireland%20birth%20certificate%20Mary%20O%27Shea%201893-02-19%20Monkstown%20parents%20Cornelius%20O%27Shea%20Catherine%20Enright%20copy%201967.jpg) — civil registration naming **Cornelius O'Shea, National Teacher, Castle Terrace, Monkstown** and **Catherine O'Shea, formerly Enright**; informant Catherine Enright (grandmother); copy certified 12 April 1967.
@@ -77,4 +77,3 @@ Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork C
 - **1901 Irish census** — Cornelius is **absent** from the [grandmother's household (Form B 7)](../sources/corpus/1901-census-enright-oshea-household-monkstown-cork/transcription.md), where his wife Catherine and daughters Mary and Madeline appear under Catherine Enright Sr as head. His own 1901 return has not been located — he may appear on a separate schedule in the Monkstown / Passage West area, or may already be lodging elsewhere.
 - **1911 Irish census** — Cornelius is **absent** from the [Monkstown household (Form B 34)](../sources/corpus/catherine-enright-1911-30da5b22af/transcription.md). His own return: [lodger at 4 James Street, Cork City](../sources/corpus/1911-census-cornelius-oshea-lodger-james-street-cork/transcription.md) — a common lodging house run by Robert John Rice with 20 male lodgers. Cornelius, age 52, records his occupation as **School Master**, marital status **Married**, 19 years, 3 children born, 3 living (matching Catherine's return exactly). He speaks **Irish and English**.
 - **Why absent from the 1905 Teachers' Census?** — He lived until 1929, so this was retirement or a change of profession rather than death. By 1911 he was lodging in Cork City.
-- Link **S13** source note in the working tree to a PDF in `media/docs/`.

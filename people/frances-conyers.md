@@ -15,7 +15,7 @@ children:
 
 # Frances Conyers
 
-Frances Conyers was the wife of [Henry Lawson, of Nesham Abbey](henry-lawson-of-nesham-abbey.md) and mother of [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md). She was born in 1532 at Layton, Durham, and is given as dying in 1580 at Bath, Somerset—a Geni-style migration that needs confirmation in registers. The short working-tree excerpt does not carry a family-of-origin block; a Geni scrape names Cuthbert Conyers and Mary Laton as her parents (no vault pages yet).
+Frances Conyers was the wife of [Henry Lawson, of Nesham Abbey](henry-lawson-of-nesham-abbey.md) and mother of [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md). She was born in 1532 at Layton, Durham, and is given as dying in 1580 at Bath, Somerset. Both dates come from a shared online tree, which names her parents as Cuthbert Conyers and Mary Laton. No record of them has been read.
 
 ## Family
 
@@ -24,8 +24,8 @@ Frances Conyers was the wife of [Henry Lawson, of Nesham Abbey](henry-lawson-of-
 
 ## Evidence
 
-- **Tree id:** **I530** — union **F200**; **Geni** **SOUR** in the working tree import.
+- Tree id: I530, union F200. The dates come from a shared tree on Geni.
 
 ## Open questions
 
-- **Bath** death vs **Durham** life—burial register proof.
+- Did she die at Bath, so far from Durham? A burial entry is needed.

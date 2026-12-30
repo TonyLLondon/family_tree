@@ -1,8 +1,13 @@
 ---
 treeId: "I704"
 display_name: "Simon Perez"
-birth_date: "1763"
-death_date: "1845"
+born: "1763"
+birth_place: Chile
+died: "1845"
+spouses:
+  - pascuala-villanueva
+children:
+  - ignacio-perez-1806
 ---
 
 # Simon Perez

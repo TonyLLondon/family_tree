@@ -11,7 +11,7 @@ children:
 
 # Jane Stephen
 
-**Jane Stephen** is the working-tree wife of **[Thomas Stephen](thomas-stephen-llandybie.md)** of **Llandybie**; their son **[William Stephen](william-stephen-llandybie.md)** (bapt. 1790) was father of **[Rachel Stephen](rachel-james.md)** — tying this line into **[Lewis Lewis](lewis-lewis.md)** and the Aberavon **Lewis** descent to **[Tony Lewis](anthony-robert-lewis.md)**.
+Jane was the wife of [Thomas Stephen](thomas-stephen-llandybie.md) of Llandybie in Carmarthenshire. Their son [William Stephen](william-stephen-llandybie.md), baptised in 1790, was the father of [Rachel Stephen](rachel-james.md), who married [Lewis Lewis](lewis-lewis.md) of Aberavon. Her maiden name is not known.
 
 ## Family
 

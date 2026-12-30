@@ -1,21 +1,22 @@
-# NLI register — Carlow baptisms, folio 83 (late September 1843)
+# Carlow baptism register: William White, No. 281, September 1843
 
-**Source:** microfilm **04193 / 04** (NLI `vtls000634426`), label **Aug. 1843 – Oct. 1843**.  
-**Capture:** [nli-04193-04-page-083-entry.png](nli-04193-04-page-083-entry.png) (lower part of folio, scrolled + cropped).
+**Source:** National Library of Ireland, microfilm 04193 / 04 (`vtls000634426`), viewer page 84, October to November 1843.
 
-## Entries visible on capture (partial)
+![The entry](nli-04193-04-page-084-william-white-entry.jpg)
 
-Two strips of the same spread appear on the capture after scrolling. Legible lines include:
+[Whole page 84](nli-04193-04-page-084.jpg) · [Whole page 83](nli-04193-04-page-083.jpg)
 
-| Index # (margin) | Date (as read) | Child | Parents (as read) | Residence (as read) |
-|----------------|----------------|-------|-------------------|---------------------|
-| 285 | 29 Sept | William | Arthur [surname unclear] & Mary [surname unclear] | Pollerton |
-| (right page) | 22 Sept | William | [parents not read on capture] | — |
-| (right page) | 27 Sept | William | [parents not read on capture] | — |
-| (right page) | 29 Sept | Jane | [parents not read on capture] | — |
+| Column | Entry |
+|---|---|
+| Date | omitted Sept 29 |
+| No. | 281 |
+| Child | William |
+| Parents | Mathew E White / Cath^e^ Byrne |
+| Sponsors | Rev^d^ Miles Murphy / Caroline White |
+| Residence | Chapel Lane |
 
-Other September dates (e.g. 20th, 24th) and names appear on the spread; **Mathew / Matthew White** and **Catherine / Cath Byrne** are **not** read clearly on any line in this capture.
+## Notes
 
-## Comparison with FamilySearch index (6N1D-FNH3)
-
-Index: **William**, 29 September 1843, parents **Mathew White** and **Cathe Byrne**. The **29 September** line that is clearly legible here is **William**, child of **Arthur** and **Mary** at **Pollerton**, not Matthew White and Catherine Byrne. Linking the index to a specific register line **remains open** until a line naming White and Byrne on this folio is captured and read.
+- The priest missed the baptism at its proper date and entered it among those of October, between No. 280 (6 October) and No. 282. On page 83, between No. 276 (26 September) and No. 277 (29 September), he added "See No 281".
+- The second digit of the day is loosely formed and could be a 7. FamilySearch indexes it as 29 (record 6N1D-FNH3). The cross-reference on page 83 fits either day.
+- The residence is cramped against the binding. "Chapel Lane" is the reading; the same street is written more clearly in the marriage register, for example on 9 August 1836.

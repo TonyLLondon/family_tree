@@ -9,7 +9,7 @@ children:
 
 # Daniel Kaeg
 
-**Daniel Kaeg** was father of [Anna Barbel Kaegi](anna-barbel-kaegi.md). The working tree names no wife on that parental union and marks death **Y** without date or place.
+Daniel Kaeg was the father of [Anna Barbel Kaegi](anna-barbel-kaegi.md). His dates and the name of his wife are not known.
 
 ## Family
 
@@ -21,4 +21,4 @@ children:
 
 ## Open questions
 
-- **Kaeg** / **Kaegi** in **Sulgen** registers before **1728**.
+- Does he appear in the Sulgen registers before 1728, as Kaeg or Kaegi?

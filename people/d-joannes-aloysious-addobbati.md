@@ -13,7 +13,7 @@ children:
 
 **D. Joannes Aloysious Addobbati** is the sixteenth-century notary who, in Sabalich’s digest of the 1745 Bergamo genealogical testimonial, receives his brevet in 1511. The Latinized *Aloysius* ties him to the same onomastic world as the “Alloisio” that will surface in Zara baptisms three centuries later—names travelling like heirlooms even when careers diverge.
 
-His documented child in this vault is [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md); a wife is not named in the working tree that built this slice of the tree.
+His son was [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md). The name of his wife has not been found.
 
 ## Family
 

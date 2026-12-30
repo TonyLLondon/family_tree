@@ -9,6 +9,7 @@ sex: female
 display_name: Margaret MAINWARING
 spouses:
   - evan-mainwaring-i179
+  - evan-mainwaring
 children:
   - ann-mainwaring
 ---

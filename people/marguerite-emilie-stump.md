@@ -6,6 +6,8 @@ also_known_as:
   - Margarite Emilie Stump
 born: 1872-11-29
 birth_place: Tallinn, Estonia
+died: 1910
+death_place: Latvia
 sex: female
 father: marc-francois-stump
 mother: olga-caroline-erbe
@@ -21,7 +23,7 @@ On 11 August 1902 she married [Cuno Alfred von Frey](cuno-von-frey.md) in the Ta
 
 In April 1903 the *Journal d'Yverdon* notice of her father's death named "M. et Mme Trey-Stump, à Wolmar". Wolmar is the German name of Valmiera. The printed form of the surname is Trey.
 
-She was alive in 1910. The obituary of Louise Stump that year lists mourners including "Kuno Frey and wife in Libaži" (Limbazi, Latvia). The family tree gives 1910 as her death year, but that is almost certainly the last year she is known to have been alive. No cause or place of death appears in any source.
+She was alive in 1910. The obituary of Louise Stump in the Tallinn newspapers that year, as reported by the [Estonian Biographical Center](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md), lists mourners including "Kuno Frey and wife in Libaži" (Limbazi, Latvia). The family tree gives 1910 as her death year, but that is almost certainly the last year she is known to have been alive. No cause or place of death appears in any source.
 
 ## Family
 

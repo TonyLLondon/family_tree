@@ -4,6 +4,7 @@ treeId: I18
 gedcom: "@I18@"
 born: 1940-08-28
 birth_place: Holborn, London, England
+died: 2024
 sex: male
 father: joseph-evans-i99
 mother: may-coolbear-i100

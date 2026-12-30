@@ -30,7 +30,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `platform-sessions` | [policies/platform-sessions.md](policies/platform-sessions.md) | Hub: `projects/platform_sessions/` + shims `scripts/*_session_*`; links per-provider session policies. |
 | `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | FS bearer harvest; **which tool**: CLI for catalog/`fetch`, **browser-fleet** for indexed record search when `records` WAF-blocks; image rules. |
 | `bl-catalogue-session-harvest` | [policies/bl-catalogue-session-harvest.md](policies/bl-catalogue-session-harvest.md) | Refresh `bl_search.py` Primo JWT via `.env` + browser-fleet profile `bl-catalogue`. |
-| `irdc-session-harvest` | [policies/irdc-session-harvest.md](policies/irdc-session-harvest.md) | Sign in to IRDC via `.env` + browser-fleet profile `family-tree`; harvest search, OCR, and page images. |
+| `irdc-session-harvest` | [policies/irdc-session-harvest.md](policies/irdc-session-harvest.md) | Sign in to IRDC via `.env` + browser-fleet profile `irdc`; harvest search, OCR, and page images. |
 | `source-acquisition` | [policies/source-acquisition.md](policies/source-acquisition.md) | Private research vault: pursue and ingest sources; do not skip work on copyright/paywall labels alone. |
 | `browser-fleet-vault` | [policies/browser-fleet-vault.md](policies/browser-fleet-vault.md) | Vault browser = `mcpbundles local call browser-fleet …`; not T3 `preview_*`. |
 | `incremental-local-commits` | [policies/incremental-local-commits.md](policies/incremental-local-commits.md) | When user says commit as you go: local batches, no push/deploy prompts. |
@@ -128,11 +128,25 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `bl_search.py` — British Library catalogue (Primo `primaws`); `make bl-check` or `eval "$(scripts/bl_session_env.sh)"`. Shelf/site: `search "…" --local-first --skip-delivery N` — [policies/bl-catalogue-session-harvest.md](policies/bl-catalogue-session-harvest.md).
 - `irdc_search.py` — Iran Press Archive (`archive.irdc.ir`); `make irdc-check` or `scripts/irdc_search.py login --check`. Credentials: `.env` `IRDC_USERNAME` / `IRDC_PASSWORD`. Policy: [irdc-session-harvest.md](policies/irdc-session-harvest.md). Playbook: [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md).
 - `davel.py` — Archives cantonales vaudoises (`davel-vd.ch`): Vaud parish and civil registers. `harvest` the browser-check cookie, then `search`, `volume`, `download` (into `~/.cache/family_tree/davel/`), `pages` (thumbnail sheets or full pages, run with `.venv/bin/python`) and `get URL -o FILE`. Aubonne is `eb-8-*`. Limits: [automated-source-access.md](policies/automated-source-access.md).
+- `noorlib.py` — save named page images from a Noor Digital Library book (`pages BOOK_ID N… -o DIR`) through browser-fleet, 10 s apart. Limits: [automated-source-access.md](policies/automated-source-access.md).
 - `bmdregisters_search.py` — free name index of TNA non-parochial registers (RG 4–8, including Quakers) at bmdregisters.co.uk; no login; one page per run, 10 s apart. Never requests paid details or images. Searching a parent's name lists children as `[Father: …]`.
 - `thurgau.py` — Thurgau archive portal (`archivportal.tg.ch`, which replaced `query-staatsarchiv.tg.ch`): `search` the catalogue and read a `record` through browser-fleet (`fleet_browser.py`).
 - `scriptorium_search.py` — BCU Lausanne Scriptorium (`scriptorium.ch`) full-text search, highlight crops, and page stitch. No login. Playbook: [`projects/scriptorium/`](projects/scriptorium/AGENTS.md).
 - `irish_genealogy.py` — [IrishGenealogy.ie](https://www.irishgenealogy.ie) civil/church index search (`search`), record `view`, civil register `pdf` download; paced GET. Church index gaps vary by parish.
-- `nli_registers.py` — NLI Catholic parish registers (`registers.nli.ie`): `parishes`, `parish`, `pages`, `capture`, `scan` via browser-fleet profile `family-tree` (not curl; plain HTTP user agents blocked). **10 s** between pages across runs; block/CAPTCHA handling per [automated-source-access.md](policies/automated-source-access.md). `capture` fits the 2-up spread (tall viewport, zoom, scroll stitch, register crop). Direct-ancestor folios only.
+- `nli_registers.py` — NLI Catholic parish registers (`registers.nli.ie`): `parishes`, `parish`, `pages`, `capture`, `scan` via browser-fleet profile `family-tree` (not curl; plain HTTP user agents blocked). **10 s** between pages across runs; block/CAPTCHA handling per [automated-source-access.md](policies/automated-source-access.md). `capture ID --page N… -o "p{page}.jpg"` saves each whole page at full zoom (about 4,000 px) and refuses if anything is missing. Direct-ancestor folios only.
+- `dodis_search.py` — Dodis (`dodis.ch`): `search`, `doc` via browser-fleet.
+- `digar_search.py` / `enewspaper_search.py` — Veridian newspapers (`dea.digar.ee`, `e-newspaperarchives.ch`): `search`, `pdf`; shared `_veridian.py`. **e-newspaper often blocked** (no `cf_clearance`) — optional; use Le Temps / Scriptorium instead ([research/e-newspaper-cloudflare.md](research/e-newspaper-cloudflare.md)).
+- `qdl_search.py` — Qatar Digital Library: `search`, `archive` via browser-fleet.
+- `gallica_search.py` — Gallica (BnF): `search`, `ark` via browser-fleet.
+- `bonn_ulb.py` — ULB Bonn: `search` (`/search/quick`), `periodicals` (topic 3080607); profile `bonn-ulb`.
+- `bar_search.py` — Swiss Federal Archives (`www.recherche.bar.admin.ch/recherche/`): `search`, `unit`; profile `bar`.
+- `ais_ra_search.py` — Estonian AIS (`ais.ra.ee`): `units`, `view`, `family` via paced GET.
+- `letemps_search.py` — *Le Temps* archives: `search`, `harvest` (IIIF page); profile `letemps`.
+- `dazd_search.py` — DAZD Zadar (`dazd.hr`, `vodic.dazd.hr`): `registers`, `fond`, `pregled`.
+- `arhinet_search.py` — ARHiNET / HAIS (`arhinet.arhiv.hr`): `search`, `record`, `hais` via browser-fleet.
+- `zurich_archives.py` — Zürich State Archives search: `search`, `detail` via browser-fleet.
+- `bbld_search.py` — BBLD Baltic biographies (`bbld.de`): `gnd` via browser-fleet.
+- `fleet_challenges.py` — Cloudflare settle + CapSolver Turnstile/reCAPTCHA; used by `fleet_browser.Browser.navigate()` / `read(settle=True)`.
 
 **Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (corpus `reference.md` links), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
 
@@ -177,7 +191,7 @@ From the **repository root** (not `web/`):
 The `/files/[...path]` API route uses `fs.readFileSync` at runtime, which works for local dev but not on Vercel's serverless functions (files aren't on the function's filesystem). Instead:
 
 1. `web/scripts/copy-static-files.mjs` runs before `next build` (via the `build` script in `package.json`).
-2. It copies `../media/`, `../sources/corpus/`, and repo-root `family-tree.json` into `web/public/files/` (same paths as `/files/…` on the site).
+2. It copies `../media/`, `../sources/corpus/`, and repo-root `family-tree.json` into `web/public/files/` (same paths as `/files/…` on the site). On macOS it clones the files, so a local build takes no extra disk space for them.
 3. Next.js serves `public/files/` as static CDN assets — requests to `/files/media/…`, `/files/sources/corpus/…`, and `/files/family-tree.json` are served from the edge without invoking a serverless function.
 4. Edge `web/proxy.ts`: `.md`/`.yaml` under `/files/` rewrite to `/view/…` (unless `?raw`). `/view/` pages are **pre-rendered at build time** via `generateStaticParams` (SSG) — the build reads from the full repo, so local dev and production serve identical rendered HTML with no serverless function.
 5. `web/public/files/` is gitignored (build artifact, regenerated each deploy).
@@ -254,7 +268,7 @@ The project works **generation by generation, parent by parent**, pushing each d
 
 **Method:** For each person on the frontier (the deepest known ancestor in a line), search for their baptism/birth record — which names their parents — then catalog the record in `sources/corpus/`, add the parents to `family-tree.json`, create `people/*.md` pages, and update the tracker. Repeat.
 
-**Evidence standards:** Every parent-child link should be supported by at least one primary record (baptism, burial, marriage, or family register). Where the link rests on circumstantial evidence only (e.g. sole bearer of a surname in a parish, consistent birth spacing, naming patterns), it is marked 🔗⚠ in the tracker and flagged as "unconfirmed" in the person page. The [sources/wishlist/](sources/wishlist/) captures what would be needed to resolve each gap.
+**Evidence standards:** Every parent-child link should be supported by at least one primary record (baptism, burial, marriage, or family register) or a printed family history such as Burke or Cokayne ([published-confidence](policies/published-confidence.md)). Where the link rests on circumstantial evidence only (e.g. sole bearer of a surname in a parish, consistent birth spacing, naming patterns), it is marked 🔗⚠ in the tracker and flagged as "unconfirmed" in the person page. The [sources/wishlist/](sources/wishlist/) captures what would be needed to resolve each gap.
 
 **Scope:** direct ancestors only, with their timelines and key events ([direct-ancestor-focus](policies/direct-ancestor-focus.md)).
 

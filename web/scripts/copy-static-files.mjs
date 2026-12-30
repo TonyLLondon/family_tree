@@ -5,8 +5,13 @@
  * Run automatically before `next build` via the package.json build script.
  * During local dev the /files/[...path] API route reads from the filesystem
  * directly, so this step is only required for production builds.
+ *
+ * On macOS the files are cloned (`cp -c`, APFS copy-on-write), so a local build
+ * needs no second copy of the media on disk. Node's COPYFILE_FICLONE does not
+ * clone there.
  */
 
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -33,7 +38,11 @@ function copyDir(src, dst) {
     return;
   }
   fs.mkdirSync(dst, { recursive: true });
-  fs.cpSync(src, dst, { recursive: true });
+  if (process.platform === "darwin") {
+    execFileSync("/bin/cp", ["-Rc", `${src}/.`, dst]);
+  } else {
+    fs.cpSync(src, dst, { recursive: true });
+  }
 }
 
 console.log("copy-static-files: cleaning public/files/ …");

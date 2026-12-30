@@ -1842,5 +1842,62 @@
     "lng": -0.3549311,
     "cc": "gb",
     "nation": "England"
+  },
+  "Adamstown, County Wexford, Ireland": {
+    "lat": 52.3933762,
+    "lng": -6.7187176,
+    "cc": "ie"
+  },
+  "Geneva, Switzerland": {
+    "lat": 46.2017559,
+    "lng": 6.1466014,
+    "cc": "ch"
+  },
+  "Hageri (Haggers), Harju County, Estonia": {
+    "lat": 59.1598653,
+    "lng": 24.6555173,
+    "cc": "ee"
+  },
+  "Riga, Latvia": {
+    "lat": 56.9493977,
+    "lng": 24.1051846,
+    "cc": "lv"
+  },
+  "Kirbla (Kirrefer), Lääne County, Estonia": {
+    "lat": 58.7833,
+    "lng": 23.75,
+    "cc": "ee"
+  },
+  "Nice (Saint-Barthélemy), Alpes-Maritimes, France": {
+    "lat": 43.7009358,
+    "lng": 7.2683912,
+    "cc": "fr"
+  },
+  "Tallinn (Reval), Harju County, Estonia": {
+    "lat": 59.437242,
+    "lng": 24.7572693,
+    "cc": "ee"
+  },
+  "Lihula (Leal), Lääne County, Estonia": {
+    "lat": 58.6846,
+    "lng": 23.8324,
+    "cc": "ee"
+  },
+  "Caio (Cynwyl Gaeo), Carmarthenshire, Wales": {
+    "lat": 52.0417208,
+    "lng": -3.9321304,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Llywel (Trecastle), Breconshire, Wales": {
+    "lat": 51.9575999,
+    "lng": -3.6464031,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Sindol, Carniola (Kranjska), Austria": {
+    "lat": 46.0500268,
+    "lng": 14.5069289,
+    "cc": "si"
   }
 }

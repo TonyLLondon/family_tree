@@ -4,6 +4,7 @@ treeId: I116
 gedcom: "@I116@"
 born: 1825-02-01
 birth_place: Zara, Dalmatia
+died: BEF 1878
 sex: female
 father: antonio-guerino
 mother: maria-zuajetto

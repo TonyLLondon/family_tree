@@ -8,9 +8,10 @@ also_known_as:
   - Tamara Khanum (Armen Saginian 2022 memoir — same person; memoir errs on parentage)
   - تامار (Persian Wikipedia form of her given name)
 born: 1832
+birth_place: Tabrīz, Iran
 born_note: Chart in vault gives c. 1830 Persia; JSON uses 1832
 died: 1899-05-21
-death_place: London, UK (family tree chart; precise day from structured tree)
+death_place: London, UK
 sex: female
 ethnicity: Armenian
 role: Youngest Saginian sister; married into Qajar court medicine (Dr. Cormick Jr., born Tabriz)

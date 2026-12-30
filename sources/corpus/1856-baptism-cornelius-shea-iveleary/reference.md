@@ -1,15 +1,16 @@
-# Baptism index: Cornelius Shea, Iveleary, 19 September 1856
+# Baptism: Cornelius Shea, Iveleary, 19 September 1856
 
 ## Summary
 
 **Cornelius Shea** was baptised on **19 September 1856** in the Roman Catholic parish of **Iveleary (Inchigeelagh)**, County Cork. The entry names his parents as **Michl Shea** and **Norry Buckley**.
 
-**Register (partial):** folio **54** entry crop — [transcription-nli-baptism-1856.md](transcription-nli-baptism-1856.md), [nli-04795-02-page-054-entry.png](nli-04795-02-page-054-entry.png). **19 Sept** line read as **Cornelius**, parents **Mich. Leary & Mary Buckley**; index has **Michl Shea & Norry Buckley**.
+**Register:** read on the page and in agreement with the index. The family lived at **Inchigeela**, and the sponsors were Timothy Buckley and Mary [Walsh?]. [Transcription and image](transcription-nli-baptism-1856.md).
 
 | Field | Value |
 |---|---|
 | Collection | Ireland, Catholic Parish Registers, 1740-1900 |
 | Record ID | X33V-CBJL |
+| Image ARK (centre-gated) | 3:1:3Q9M-CSR6-94VR-Y |
 
 ## NLI volume map (Iveleary / Inchigeelagh, parish 0062)
 
@@ -19,11 +20,7 @@
 | 04795 / 01 | vtls000634159 | Marriages | 1816 – 9 May 1880 |
 | 04795 / 02 | vtls000634160 | Baptisms | 3 Sep 1843 – 30 Dec 1880 |
 
-Event filter for **1856** baptisms on **04795 / 02**: viewer folios **53–55**. Cornelius (19 Sep 1856) should be at the foot of folio **54**.
-
-## Open gaps
-
-- Decide whether X33V-CBJL is the **19 Sept** **Leary** line, a **Shea** line below the crop, or another folio; misread **Shea** as **Leary** must be ruled in or out with a sharper image or civil follow-up.
+Cornelius is the last entry on viewer page 54 of 04795 / 02.
 
 ## Related
 

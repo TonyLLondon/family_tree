@@ -4,9 +4,9 @@
 
 ---
 
-… Senator Abbas Masʿudi said: In the early reign of Naser al-Din Shah, by the order of the late **Amir Kabir**, a newspaper called ***Vaqayeʿ-e ettefaqiye*** began in Tehran. Its manager was **Haji Mirza Jabbar**, titled **Nazem al-Moham**, who had also been Iranian consul in Baghdad for a time. The first issue appeared on **Friday, 5 Rabiʿ al-Thani 1267** in Tehran, and **to administer this newspaper an English adviser named Edward Burgess was invited from England.**
+… Senator Abbas Masʿudi said: In the early reign of Naser al-Din Shah, by the order of the late **Amir Kabir**, a newspaper called ***Vaqayeʿ-e ettefaqiye*** began in Tehran. Its manager was **Haji Mirza Jabbar**, titled **Nazem al-Maham**, who had also been Iranian consul in Baghdad for a time. The first issue appeared on **Friday, 5 Rabiʿ al-Thani 1267** in Tehran, and **to administer this newspaper an English adviser named Edward Burgess was invited from England.**
 
-In **1277**, when Prince ʿAli Naqi Mirza **Eʿtessad** was minister of sciences and publications, another paper, ***Ruzname-ye dowlat ʿaliye-ye Iran***, began under **Mirza Abu al-Qasem Ghaffari**, titled **Badiʿ al-Molk**…
+In **1277**, when Prince ʿAli Naqi Mirza **Eʿtezad al-Saltaneh** was minister of sciences and publications, another paper, ***Ruzname-ye dowlat ʿaliye-ye Iran***, began under **Mirza Abu al-Qasem Ghaffari**, titled **Saniʿ al-Molk**…
 
 ---
 

@@ -14,7 +14,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 3→… | **Evans maternal** | Evans, Cerpa, Pérez, González, Escobar, Fensom, Coolbear, Knecht, Glasscock, Pope, Martin, Webb, Willoughby | London / Chile / Kent | 6+ (Chilean great-grandparents; several parent links 🔗⚠) |
 | 4→… | **Lewis pat. → Zerauschek** | Zerauschek, Addobbati, Boara, Carobbi, Guerino, Coltelli, Arcolin, Herenda | Dalmatia / Venice | **16** (Pietro Addobbati, 1495) |
 | 5→… | **Lewis pat. → Stump** | Stump, Montagnon, Chenevard, Haag, Jung, Erbe, Eylandt, Burgess, Saginian | Switzerland / Thurgau / Estonia / Iran | 13 (Hanssen Stump, ~1580) |
-| 5→… | **Lewis pat. → White/Roche** | White, Roche, O'Shea, Enright, Knight, Esmonde, Ankettle, Burke, Stackpole, O'Moore | Ireland / India | 12 (John Roche, 1600) |
+| 5→… | **Lewis pat. → White/Roche** | White, Roche, O'Shea, Enright, Knight, Esmonde, Brownrigg, Plunkett, Byrne, Ankettle, Burke, Stackpole, O'Moore | Ireland / India | 14 (Walter Esmonde of Johnstown, disputed) |
 | 5→… | **Lewis pat. → Burgess/Grave** | Burgess, Ridsdale, Grave, Mackereth, Ayray, Brathwaite | England (Westmorland / Lancashire) | 14 (Robert Mackereth) |
 | 5→… | **Lewis pat. → Bottin** | Bottin, Baudouin | France | 6 |
 
@@ -29,18 +29,18 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
-| 7 | 5×great | 128 | 61 | 48% | 46 | 61 |
-| 8 | 6×great | 256 | 52 | 20% | 33 | 52 |
-| 9 | 7×great | 512 | 50 | 10% | 24 | 50 |
-| 10 | 8×great | 1024 | 33 | 3% | 20 | 33 |
-| 11 | 9×great | 2048 | 26 | 1% | 12 | 26 |
-| 12 | 10×great | 4096 | 18 | 0% | 8 | 18 |
-| 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
-| 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
+| 7 | 5×great | 128 | 63 | 49% | 46 | 63 |
+| 8 | 6×great | 256 | 54 | 21% | 33 | 54 |
+| 9 | 7×great | 512 | 56 | 11% | 28 | 56 |
+| 10 | 8×great | 1024 | 41 | 4% | 22 | 41 |
+| 11 | 9×great | 2048 | 33 | 2% | 16 | 33 |
+| 12 | 10×great | 4096 | 22 | 1% | 12 | 22 |
+| 13 | 11×great | 8192 | 17 | 0% | 6 | 17 |
+| 14 | 12×great | 16384 | 6 | 0% | 2 | 6 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 370 ancestor slots across 17 generations.** (366 unique individuals.)
+**Total: 409 ancestor slots across 17 generations.** (405 unique individuals.)
 
 ---
 
@@ -114,7 +114,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 39 | Ottilia | **BOARA** | 1865–1937 | Zara, Dalmatia | — | I21 | [page](people/ottilia-anna-vincenza-boara.md) |
 | 40 | Markus | **STUMP** | 1834–1903 | Erlen, Thurgau, Switzerland | — | I140 | [page](people/marc-francois-stump.md) |
 | 41 | Olga | **ERBE** | 1844–1894 | St. Petersburg, Russia | — | I141 | [page](people/olga-caroline-erbe.md) |
-| 42 | Julien | **BOTTIN** | 1853– | Nice, Saint-Barthélemy | — | I77 | [page](people/julien-bottin.md) |
+| 42 | Julien | **BOTTIN** | 1853– | Nice (Saint-Barthélemy), Alpes-Maritimes, France | — | I77 | [page](people/julien-bottin.md) |
 | 43 | Fanny | **BURGESS** | 1854–1938 | Tehran, Iran | — | I78 | [page](people/fanny-burgess.md) |
 | 44 | William | **WHITE** | 1843–1931 | Carlow Town, County Carlow, Ireland | — | I135 | [page](people/william-obyrne-white.md) |
 | 45 | Katie | **ROCHE** | 1841–1937 | Dublin, Ireland | — | I136 | [page](people/catherine-mary-roche.md) |
@@ -143,13 +143,13 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 |---|------|---------|-------|----------|--------|-----|------|
 | 64 | Lewis | **LEWIS** | 1813–1872 | Briton Ferry, Glamorganshire, Wales | — | I427 | [page](people/lewis-lewis.md) |
 | 65 | Rachel | **STEPHEN** | 1825– | Llanarthne, Carmarthenshire, Wales | — | I428 | [page](people/rachel-james.md) |
-| 66 | Thomas | **GRIFFITHS** | 1830– | Llywel | — | I422 | [page](people/thomas-griffiths.md) |
+| 66 | Thomas | **GRIFFITHS** | 1830– | Llywel (Trecastle), Breconshire, Wales | — | I422 | [page](people/thomas-griffiths.md) |
 | 67 | Anne | **MORGAN** | 1829– | Llanfair, Carmarthenshire, Wales | — | I423 | [page](people/anne-morgan.md) |
 | 68 | Thomas | **CUSHEN** | 1821–1889 | Cork, County Cork, Ireland | — | I177 | [page](people/thomas-cushen.md) |
 | 69 | Ann | **MAINWARING** | 1826–1875 | Swansea, Glamorganshire, Wales | — | I178 | [page](people/ann-mainwaring.md) |
 | 70 | Keziah | **MORGAN** | 1824– | Nantyglo, Aberystruth, Monmouthshire, Wales | — | I413 | [page](people/keziah-morgan.md) |
 | 71 | Jane | **MORGAN** | ~1828– | Dowlais, Glamorgan, Wales | — | I414 | [page](people/jane-morgan-dowlais.md) |
-| 72 | Giuseppe | **ZERAUSCHEK** | 1807–1878 | Sindol, Carniola | — | I115 | [page](people/giuseppe-zerauschek.md) |
+| 72 | Giuseppe | **ZERAUSCHEK** | 1807–1878 | Sindol, Carniola (Kranjska), Austria | — | I115 | [page](people/giuseppe-zerauschek.md) |
 | 73 | Antonia | **GUERINO** | 1825–1878 | Zara, Dalmatia | — | I116 | [page](people/antonia-maria-guerino.md) |
 | 74 | Giovanni | **ERENDA** | ?–? | Pago, Zara, Dalmatia, Austria | — | I391 | [page](people/giovanni-erenda.md) |
 | 75 | Giuseppina | **MAGASSICH** | ?–? | Zara, Dalmatia | — | I392 | [page](people/giuseppina-magassich.md) |
@@ -161,11 +161,11 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 81 | Jeanne Bénigne | **MONTAGNON** | 1805–~1889 | Vaud, Switzerland | — | I143 | [page](people/jeanne-benigne-montagnon.md) |
 | 82 | Hermann | **ERBE** | 1814–1872 | Rakvere Linn, Estonia | — | I298 | [page](people/hermann-eberhard-erbe.md) |
 | 83 | Emilie | **EYLANDT** | 1812–1872 | Tallinn, Estonia | — | I299 | [page](people/emilie-ida-eylandt.md) |
-| 84 | Charles | **BOTTIN** | 1829– | Nice, Saint-Barthélemy | — | I138 | [page](people/charles-bottin.md) |
+| 84 | Charles | **BOTTIN** | 1829– | Nice (Saint-Barthélemy), Alpes-Maritimes, France | — | I138 | [page](people/charles-bottin.md) |
 | 85 | Josephine | **BAUDOUIN** | ?–? | France | — | I139 | [page](people/josephine-baudouin.md) |
 | 86 | Edward | **BURGESS** | 1810–1855 | England | — | I79 | [page](people/edward-burgess.md) |
 | 87 | Anna | **SAGINIAN** | ~1830–1892 | Tabrīz, Iran | — | I80 | [page](people/anna-saginian.md) |
-| 88 | Matthew | **WHITE** | 1802–1866 | Wexford, County Wexford, Ireland | — | I327 | [page](people/matthew-esmond-white.md) |
+| 88 | Matthew | **WHITE** | 1801–1866 | Wexford, County Wexford, Ireland | — | I327 | [page](people/matthew-esmond-white.md) |
 | 89 | Catherine | **BYRNE** | ~1805–1856 | County Wicklow, Ireland | — | I328 | [page](people/catherine-byrne.md) |
 | 90 | William | **ROCHE** | ~1806–1894 | Limerick, Ireland | — | I137 | [page](people/william-roche.md) |
 | 91 | Eliza | **KNIGHT** | ?–? | Brickfield, Limerick, Ireland | — | I360 | [page](people/eliza-knight.md) |
@@ -191,14 +191,14 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 111 | Charlotte | **WILLOUGHBY** | ~1832– | St Paul's Cray, Kent, England | — | I653 | [page](people/charlotte-willoughby-i653.md) |
 | 116 | Pablo | **GONZÁLEZ** | 1798–1878 | Chile | — | I695 | [page](people/pablo-gonzalez-1798.md) |
 | 117 | Pabla | **CARDENAS** | ?–? | Chile | — | I694 | [page](people/pabla-cardenas.md) |
-| 120 | Ignacio | **PEREZ** | ?–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
+| 120 | Ignacio | **PEREZ** | 1806–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
 | 121 | Isabel | **MORA** | 1787–1877 | Chile | — | I701 | [page](people/isabel-mora.md) |
 
 ## Generations 7– — deep ancestry (known slots only)
 
 From here only known ancestors are listed. Empty slots omitted.
 
-### Generation 7 (61 of 128 known)
+### Generation 7 (63 of 128 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -207,7 +207,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 130 | William | **STEPHEN** | 1790– | Llandybie, Carmarthenshire, Wales | I613 | [page](people/william-stephen-llandybie.md) |
 | 131 | Mary | **STEPHEN** | ?–? | Carmarthenshire, Wales | I614 | [page](people/mary-stephen-i614.md) |
 | 132 | David | **GRIFFITHS** | ~1776–~1857 | Llywel, Brecknockshire, Wales | I654 | [page](people/david-griffiths-llywel.md) |
-| 133 | Margaret | **DAVIES** | ~1787– | Cayo | I655 | [page](people/margaret-griffiths-mother.md) |
+| 133 | Margaret | **DAVIES** | ~1787– | Caio (Cynwyl Gaeo), Carmarthenshire, Wales | I655 | [page](people/margaret-griffiths-mother.md) |
 | 134 | William | **MORGAN** | 1795– | Llywel, Breconshire, Wales | I657 | [page](people/william-morgan-llanfairarybryn.md) |
 | 135 | Sarah | **WATKINS** | ~1806–1887 | Builth, Brecknockshire / Llanddaysaint, Carmarthenshire, Wales | I658 | [page](people/sarah-morgan.md) |
 | 138 | Evan | **MAINWARING** | ~1781–~1848 | Swansea, Glamorganshire, Wales | I179 | [page](people/evan-mainwaring.md) |
@@ -232,19 +232,21 @@ From here only known ancestors are listed. Empty slots omitted.
 | 163 | Jeanne Françoise | **DUMARTHERAY** | 1775– | Essertines-sur-Rolle, Vaud, Switzerland | I623 | [page](people/jeanne-francoise-dumartheray.md) |
 | 164 | Johann 🔗⚠ | **ERBE** | 1771–1841 | Gotha, Thuringen, Germany | I300 | [page](people/johann-georg-sigismund-erbe.md) |
 | 165 | Caroline | **HEIMBERGER** | 1781–1850 | Gotha, Thüringen, Germany | I301 | [page](people/caroline-sophie-heimberger.md) |
-| 166 | Johan | **EYLANDT** | 1774–1831 | Leal | I302 | [page](people/johan-jacob-eylandt.md) |
-| 167 | Maria | **BUSSE** | 1779–1823 | Viljandi | I303 | [page](people/maria-elisabeth-busse.md) |
+| 166 | Johan | **EYLANDT** | 1774–1831 | Lihula (Leal), Lääne County, Estonia | I302 | [page](people/johan-jacob-eylandt.md) |
+| 167 | Maria | **BUSSE** | 1779–1823 | Viljandi (Fellin), Viljandi County, Estonia | I303 | [page](people/maria-elisabeth-busse.md) |
 | 168 | Jean-Baptiste 🔗⚠ | **BOTTIN** | ?–? | Nice, Saint-Barthélemy, France | I740 | [page](people/jean-baptiste-bottin-nice.md) |
 | 169 | Françoise | **GILLI** | ?–? | Nice, Saint-Barthélemy, France | I741 | [page](people/francesca-gilli-bottin-nice.md) |
 | 172 | Henry | **BURGESS** | 1780–1863 | Hinckley, Leicestershire, England | I81 | [page](people/henry-burgess.md) |
 | 173 | Frances | **RIDSDALE** | 1784–1847 | Wakefield, All Saints, Yorkshire, England | I82 | [page](people/frances-ridsdale.md) |
 | 174 | David | **SAGINIAN** | 1790–1864 | Tbilisi, Georgia | I326 | [page](people/daoud-khan-saginian.md) |
-| 176 | Mathew 🔗⚠ | **WHITE** | 1755– | Ireland | I329 | [page](people/mathew-white.md) |
-| 177 | Mary | **ESMONDE** | 1760–1824 | Ballynastra, Ireland | I330 | [page](people/mary-esmonde.md) |
+| 176 | Lawrence | **WHITE** | ~1777–1845 | Wexford, County Wexford, Ireland | I343 | [page](people/lawrence-esmonde-white.md) |
+| 177 | Jane | **PLUNKETT** | ?–1843 | ? | I785 | [page](people/jane-plunkett.md) |
+| 178 | Thomas | **BYRNE** | ?–? | ? | I803 | [page](people/thomas-byrne-of-killoughter.md) |
+| 179 | Margaret | **BYRNE** | ?–? | ? | I804 | [page](people/margaret-byrne-of-killoughter.md) |
 | 180 | Thomas | **ROCHE** | ~1769–1855 | Limerick, Ireland | I341 | [page](people/thomas-roche.md) |
 | 181 | Hellen | **ANKETTLE** | ~1772–1849 | Dingle, Kerry, Ireland | I342 | [page](people/hellen-ankettle.md) |
 | 182 | Christopher | **KNIGHT** | ~1746– | Brickfield, Limerick, Ireland | I380 | [page](people/christopher-knight.md) |
-| 183 | Lacy | **—** | ~1748– | Limerick, County Limerick, Ireland | I381 | [page](people/lacy.md) |
+| 183 | Miss | **LACY** | ~1748– | Limerick, County Limerick, Ireland | I381 | [page](people/lacy.md) |
 | 186 | James | **BUCKLEY** | ?–? | ? | I760 | [page](people/james-buckley-i760.md) |
 | 187 | Margaret | **MURPHY** | ?–? | ? | I761 | [page](people/margaret-murphy-i761.md) |
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |
@@ -264,7 +266,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 240 | Simon | **PEREZ** | 1763–1845 | Chile | I704 | [page](people/simon-perez-1763.md) |
 | 241 | Pascuala | **VILLANUEVA** | ?–? | Chile | I703 | [page](people/pascuala-villanueva.md) |
 
-### Generation 8 (52 of 256 known)
+### Generation 8 (54 of 256 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -296,9 +298,9 @@ From here only known ancestors are listed. Empty slots omitted.
 | 327 | Jeanne Elisabeth | **BOREL** | ~1742–1817 | Cully, Vaud, Switzerland | I627 | [page](people/jeanne-elisabeth-borel.md) |
 | 328 | Sigmund 🔗⚠ | **ERBE** | 1746– | Ohrdruf, Gotha, Germany | I314 | [page](people/sigmund-johann-bartholomaus-erbe.md) |
 | 329 | Johanna 🔗⚠ | **SCHULTZ** | 1749–1803 | Ohrdruf, Germany | I315 | [page](people/johanna-magdalena-schultz.md) |
-| 332 | Carl | **EYLANDT** | 1743–1826 | Haggers | I304 | [page](people/carl-gustav-eylandt.md) |
-| 333 | Margarete | **WIEDAU** | 1744–1819 | Haggers | I305 | [page](people/margarete-elisabeth-wiedau.md) |
-| 334 | Ernst | **BUSSE** | 1748–1803 | Tallinn | I306 | [page](people/ernst-gottlieb-busse.md) |
+| 332 | Carl | **EYLANDT** | 1743–1826 | Hageri (Haggers), Harju County, Estonia | I304 | [page](people/carl-gustav-eylandt.md) |
+| 333 | Margarete | **WIEDAU** | 1744–1819 | Hageri (Haggers), Harju County, Estonia | I305 | [page](people/margarete-elisabeth-wiedau.md) |
+| 334 | Ernst | **BUSSE** | 1748–1803 | Tallinn (Reval), Harju County, Estonia | I306 | [page](people/ernst-gottlieb-busse.md) |
 | 335 | Anna | **SCHITTMAR** | 1757–1790 | Estonia | I307 | [page](people/anna-christina-schittmar.md) |
 | 336 | Joanne Battista | **BOTTIN** | ?–? | Nice, Saint-Barthélemy, France | I742 | [page](people/joanne-baptiste-bottin-pere-nice.md) |
 | 337 | Brigitte | **STOUDO** | ?–? | Nice, Saint-Barthélemy, France | I743 | [page](people/brigitte-stoudo-nice.md) |
@@ -306,14 +308,16 @@ From here only known ancestors are listed. Empty slots omitted.
 | 345 | Sarah | **AIREY** | 1741–1828 | Kendal, Westmorland, England | I87 | [page](people/sarah-airey.md) |
 | 346 | Edward | **RIDSDALE** | 1735– | Yorkshire, England | I287 | [page](people/edward-ridsdale.md) |
 | 347 | Elizabeth 🔗⚠ | **ROMLEY** | ?–? | England | I288 | [page](people/elizabeth-romley.md) |
-| 352 | Lawrence | **WHITE** | ~1732– | Scarnagh Cross Roads, County Wexford, Ireland | I344 | [page](people/lawrence-white.md) |
-| 353 | Jane | **LEE** | ~1735– | Ireland | I345 | [page](people/jane-lee.md) |
+| 352 | Mathew | **WHITE** | 1755–~1791 | Ireland | I329 | [page](people/mathew-white.md) |
+| 353 | Mary | **ESMONDE** | 1757–1824 | Ballynastra, Ireland | I330 | [page](people/mary-esmonde.md) |
+| 354 | Thomas | **PLUNKETT** | ?–? | ? | I805 | [page](people/thomas-plunkett-of-portmarnock.md) |
+| 355 | Christiana | **FITZSIMON** | ?–? | ? | I806 | [page](people/christiana-fitzsimon.md) |
 | 360 | Stephen | **ROCHE** | 1724–1804 | County Limerick, Ireland | I358 | [page](people/stephen-john-roche.md) |
 | 361 | Sarah | **O'BRYEN** | ?–1786 | Moyvanine and Clounties, Limerick, Ireland | I359 | [page](people/sarah-obryen.md) |
 | 362 | John | **ANKETTLE** | ?–? | County Limerick, Ireland | I361 | [page](people/john-ankettle.md) |
 | 396 | John | **GLASSCOCK** | 1773– | Whitechapel, London, England | I600 | [page](people/john-glasscock-i600.md) |
 | 397 | Sarah | **GLASSCOCK** | ?–? | ? | I601 | [page](people/sarah-glasscock-i601.md) |
-| 402 | Lenard 🔗⚠ | **BROWN** | ?–1823 | Luton, Bedfordshire, England | I221 | [page](people/lenard-brown-i221.md) |
+| 402 | Lenard 🔗⚠ | **BROWN** | ~1753–1823 | Luton, Bedfordshire, England | I221 | [page](people/lenard-brown-i221.md) |
 | 403 | Elizabeth | **—** | ?–? | ? | I222 | [page](people/elizabeth-i222.md) |
 | 416 | James | **COOLBEAR** | 1770– | Purleigh, Essex, England, United Kingdom | I188 | [page](people/james-coolbear-i188.md) |
 | 417 | Hannah | **HARRINGTON** | 1774–1836 | Purleigh, Essex, England, United Kingdom | I189 | [page](people/hannah-harrington-i189.md) |
@@ -321,7 +325,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 480 | Juan | **PEREZ** | 1690– | Chile | I706 | [page](people/juan-perez-1690s.md) |
 | 481 | Catalina | **VÁSQUEZ** | ?–? | Chile | I707 | [page](people/catalina-vasquez.md) |
 
-### Generation 9 (50 of 512 known)
+### Generation 9 (56 of 512 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -358,9 +362,9 @@ From here only known ancestors are listed. Empty slots omitted.
 | 657 | Catharia | **KORBER** | ?–? | Germany | I317 | [page](people/catharia-dorothea-korber.md) |
 | 658 | Johann | **SCHULTZ** | ?–? | Ohrdruf, Germany | I318 | [page](people/johann-andreas-schultz.md) |
 | 659 | Anna | **MAGDALENA** | ?–? | Ohrdruf, Germany | I319 | [page](people/anna-magdalena.md) |
-| 664 | Caspar | **EYLANDT** | 1713–1766 | Riga | I312 | [page](people/caspar-martin-i-eylandt.md) |
+| 664 | Caspar | **EYLANDT** | 1713–1766 | Riga, Latvia | I312 | [page](people/caspar-martin-i-eylandt.md) |
 | 665 | Hedwig | **BUSCH** | 1705– | Haiba'scher Krug, Haggers, Livland, Estonia | I313 | [page](people/hedwig-helene-busch.md) |
-| 668 | Georg | **BUSSE** | 1727–1757 | Tallinn | I308 | [page](people/georg-busse.md) |
+| 668 | Georg | **BUSSE** | 1727–1757 | Tallinn (Reval), Harju County, Estonia | I308 | [page](people/georg-busse.md) |
 | 669 | Margaretha 🔗⚠ | **BISCHANZ** | ?–? | Estonia | I309 | [page](people/margaretha-elisabeth-bischanz.md) |
 | 671 | Anna | **Christina** | 1730– | Tallinn, Estonia | I311 | [page](people/anna-christina.md) |
 | 688 | John | **BURGESS** | ?–? | ? | I764 | [page](people/john-burgess-i764.md) |
@@ -368,7 +372,13 @@ From here only known ancestors are listed. Empty slots omitted.
 | 690 | Joseph | **AIREY** | 1701–1777 | England | I88 | [page](people/joseph-airey.md) |
 | 691 | Sarah | **GRAVE** | 1704–1774 | England | I89 | [page](people/sarah-grave.md) |
 | 694 | William | **ROMLEY** | ?–? | ? | I762 | [page](people/william-romley-i762.md) |
-| 720 | John | **ROCHE** | 1688–1760 | Limerick City, County Limerick, barony of Connello Lower, Munster | I363 | [page](people/john-lysaght-roche.md) |
+| 704 | Lawrence | **WHITE** | ~1732– | Scarnagh Cross Roads, County Wexford, Ireland | I344 | [page](people/lawrence-white.md) |
+| 705 | Jane | **LEE** | ~1735– | Ireland | I345 | [page](people/jane-lee.md) |
+| 706 | James | **ESMONDE** | 1701–1766 | ? | I786 | [page](people/james-esmonde-7th-baronet.md) |
+| 707 | Ellice | **WHITE** | ?–? | ? | I787 | [page](people/ellice-white-of-pembrokestown.md) |
+| 708 | Luke | **PLUNKETT** | ?–1755 | ? | I809 | [page](people/luke-plunkett-of-portmarnock-1755.md) |
+| 709 | Frances | **CADDELL** | ?–? | ? | I810 | [page](people/frances-caddell.md) |
+| 720 | John | **ROCHE** | 1688–1760 | County Limerick, Ireland | I363 | [page](people/john-lysaght-roche.md) |
 | 721 | Anna | **STACKPOLE** | 1689–1760 | Mount Cashel, Clare, Ireland | I364 | [page](people/anna-stackpole.md) |
 | 722 | John | **O'BRYEN** | ?–? | Moyvanine and Clounties, County Limerick, Ireland | I362 | [page](people/john-obryen.md) |
 | 792 | Abraham 🔗⚠ | **GLASSCOCK** | ~1735– | Bishop's Stortford, Hertfordshire, England | I602 | [page](people/abraham-glasscock-i602.md) |
@@ -376,7 +386,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 804 | William | **BROWN** | ?–? | ? | I227 | [page](people/william-brown-i227.md) |
 | 805 | Ann | **—** | ?–? | ? | I228 | [page](people/ann-i228.md) |
 
-### Generation 10 (33 of 1024 known)
+### Generation 10 (41 of 1024 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -407,14 +417,22 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1381 | Ann | **BRAITHWAITE** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
 | 1382 | Joseph 🔗⚠ | **GRAVE** | 1671–1722 | Westmorland, England | I90 | [page](people/joseph-grave.md) |
 | 1383 | Sarah | **BECKE** | 1679–1709 | Grayrigg, Westmorland, England | I91 | [page](people/sarah-becke.md) |
+| 1408 | William | **WHITE** | ?–? | ? | I807 | [page](people/william-white-of-scarnagh.md) |
+| 1409 | Margaret | **KAVANAGH** | ?–? | ? | I808 | [page](people/margaret-kavanagh.md) |
+| 1412 | Laurence | **ESMONDE** | ?–? | ? | I790 | [page](people/laurence-esmonde-of-ballynastragh.md) |
+| 1413 | Elizabeth | **BROWNRIGG** | ?–1713 | ? | I791 | [page](people/elizabeth-brownrigg.md) |
+| 1414 | Thomas | **WHITE** | ?–? | ? | I788 | [page](people/thomas-white-of-pembrokestown.md) |
+| 1415 | Catharine | **DUIGNAN** | ?–? | ? | I789 | [page](people/catharine-duignan.md) |
+| 1416 | Thomas | **PLUNKETT** | ?–1728 | ? | I811 | [page](people/thomas-plunkett-of-portmarnock-1728.md) |
+| 1417 | Katherine | **KENNEDY** | ?–? | ? | I812 | [page](people/katherine-kennedy.md) |
 | 1440 | Stephen | **ROCHE** | ~1660–1688 | Castletown-Roche, County Cork, Ireland | I367 | [page](people/stephen-omoore-roche.md) |
 | 1441 | Anastasia | **BURKE** | 1665– | Limerick, County Limerick, Ireland | I368 | [page](people/anastasia-lysagt-burke.md) |
-| 1442 | Philip 🔗⚠ | **STACKPOLE** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
+| 1442 | Philip | **STACKPOLE** | ~1646–1715 | Ireland | I365 | [page](people/philip-of-limerick-stackpole.md) |
 | 1443 | Jane | **CREAGH** | 1658–1717 | Clare, Ireland | I366 | [page](people/christian-jane-creagh.md) |
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (26 of 2048 known)
+### Generation 11 (33 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -437,15 +455,22 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2764 | Thomas 🔗⚠ | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
 | 2765 | Jane | **—** | ?–? | ? | I133 | [page](people/jane.md) |
 | 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
+| 2816 | John | **WHITE** | ?–1685 | ? | I821 | [page](people/john-white-of-ballyellis.md) |
+| 2824 | James | **ESMONDE** | ?–? | ? | I794 | [page](people/james-esmonde-of-ballynastragh.md) |
+| 2825 | Barbara | **VINCENT** | ?–? | ? | I795 | [page](people/barbara-vincent.md) |
+| 2826 | Henry | **BROWNRIGG** | ?–1723 | ? | I792 | [page](people/henry-brownrigg-of-wingfield.md) |
+| 2827 | Joan | **SYMES** | ?–1740 | ? | I793 | [page](people/joan-symes.md) |
+| 2832 | Luke | **PLUNKETT** | ?–1682 | ? | I813 | [page](people/luke-plunkett-of-portmarnock-1683.md) |
+| 2833 | Josiah | **ST LAWRENCE** | ?–? | ? | I814 | [page](people/josiah-st-lawrence.md) |
 | 2880 | Robert | **ROCHE** | ~1631–~1690 | Castletown-Roche, County Cork, Ireland | I369 | [page](people/robert-roche.md) |
 | 2881 | Juliana | **O'MOORE** | ~1636–~1689 | Ballina, County Kildare, Ireland | I370 | [page](people/juliana-omoore.md) |
 | 2882 | Thomas | **LYSAGHT** | ?–? | ? | I378 | [page](people/thomas-lysagt-burke.md) |
 | 2883 | BURKE | **BURKE** | ?–? | ? | I377 | [page](people/burke.md) |
 | 2884 | James | **STACKPOLE** | 1622– | ? | I372 | [page](people/james-stackpole.md) |
-| 2885 | Christian 🔗⚠ | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
+| 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
-### Generation 12 (18 of 4096 known)
+### Generation 12 (22 of 4096 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -462,13 +487,17 @@ From here only known ancestors are listed. Empty slots omitted.
 | 5525 | Sibell | **MACKRETH** | ?–? | ? | I620 | [page](people/sibell-mackreth.md) |
 | 5528 | William 🔗⚠ | **GRAVE** | 1587–1641 | Kendal, Westmorland, England | I93 | [page](people/william-grave.md) |
 | 5529 | Elizabeth | **MACKERETH** | 1584–1670 | Kendal, Westmorland, England | I95 | [page](people/elizabeth-mackereth.md) |
+| 5648 | Thomas | **ESMONDE** | ?–1664 | ? | I796 | [page](people/thomas-esmonde-1st-baronet.md) |
+| 5649 | Ellice | **FITZGERALD** | ?–1644 | ? | I797 | [page](people/ellice-fitzgerald.md) |
+| 5664 | William | **PLUNKETT** | ?–1662 | ? | I815 | [page](people/william-plunkett-of-portmarnock.md) |
+| 5665 | Anne | **DUFFE** | ?–1666 | ? | I816 | [page](people/anne-duffe.md) |
 | 5760 | John | **ROCHE** | ~1600– | Castletown-Roche, County Cork, Ireland | I371 | [page](people/john-roche.md) |
 | 5762 | Alexander | **O'MOORE** | ?–? | ? | I379 | [page](people/alexander-omoore.md) |
-| 5768 | Nicholas | **STACKPOLE** | ?–1622 | ? | I374 | [page](people/nicholas-stackpole.md) |
+| 5768 | Nicholas | **STACKPOLE** | ?–1623 | ? | I374 | [page](people/nicholas-stackpole.md) |
 | 5769 | Phillis | **FOX** | ?–? | ? | I375 | [page](people/phillis-fox.md) |
 | 5770 | Denis | **MACMAHON** | ?–? | ? | I376 | [page](people/denis-macmahon.md) |
 
-### Generation 13 (11 of 8192 known)
+### Generation 13 (17 of 8192 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -483,13 +512,23 @@ From here only known ancestors are listed. Empty slots omitted.
 | 11057 | Jennett | **—** | ?–? | ? | I134 | [page](people/jennett.md) |
 | 11058 | Robert | **MACKERETH** | 1559–1611 | Kendal, Westmorland, England | I96 | [page](people/robert-mackereth.md) |
 | 11059 | Margaret | **SHAW** | ?–? | ? | I97 | [page](people/margaret-shaw.md) |
+| 11296 | Laurence | **ESMONDE** | ~1570–1645 | Adamstown, County Wexford, Ireland | I799 | [page](people/laurence-esmonde-lord-esmonde.md) |
+| 11297 | Unknown | **O'FLAHERTY** | ?–? | ? | I800 | [page](people/oflaherty-mother-of-thomas-esmonde.md) |
+| 11298 | John | **FITZGERALD** | ?–? | ? | I798 | [page](people/john-fitzgerald-of-dromana.md) |
+| 11328 | Luke | **PLUNKETT** | ?–1636 | ? | I817 | [page](people/luke-plunkett-of-portmarnock-1636.md) |
+| 11329 | Ellinor | **PANTING** | ?–? | ? | I818 | [page](people/ellinor-panting.md) |
+| 11536 | Bartholomew | **STACKPOLE** | ?–? | ? | I823 | [page](people/bartholomew-stackpole.md) |
 
-### Generation 14 (2 of 16384 known)
+### Generation 14 (6 of 16384 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 19456 | Ioanes Baptista | **ADDOBBATI** | 1559– | ? | I36 | [page](people/d-joanes-baptista-addobbati.md) |
 | 22116 | Robert | **MACKERETH** | ?–? | ? | I98 | [page](people/robert-mackereth-2.md) |
+| 22592 | Walter | **ESMONDE** | ?–? | ? | I801 | [page](people/walter-esmonde-of-johnstown.md) |
+| 22593 | Margaret | **FURLONG** | ?–? | ? | I802 | [page](people/margaret-furlong.md) |
+| 22656 | Henry | **PLUNKETT** | ?–1568 | ? | I819 | [page](people/henry-plunkett-mayor-of-dublin.md) |
+| 22657 | Elizabeth | **DILLON** | ?–? | ? | I820 | [page](people/elizabeth-dillon.md) |
 
 ### Generation 15 (1 of 32768 known)
 
@@ -509,7 +548,7 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Surname | Deepest gen | Slots | Earliest slot |
 |---------|-------------|-------|---------------|
-| **(no surname)** | Gen 13 | 13 | 95 |
+| **(no surname)** | Gen 13 | 12 | 95 |
 | **A MARTIN** | Gen 4 | 1 | 27 |
 | **ADDOBBATI** | Gen 16 | 13 | 19 |
 | **AIREY** | Gen 9 | 2 | 345 |
@@ -533,6 +572,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BRAITHWAITE** | Gen 10 | 1 | 1381 |
 | **BRATHWAITE** | Gen 12 | 2 | 2762 |
 | **BROWN** | Gen 9 | 3 | 201 |
+| **BROWNRIGG** | Gen 11 | 2 | 1413 |
 | **BRUESCHWILER** | Gen 10 | 1 | 1281 |
 | **BRUEWSCHWYLER** | Gen 13 | 1 | 10241 |
 | **BUCKLEY** | Gen 7 | 2 | 93 |
@@ -541,7 +581,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BURTON** | Gen 6 | 1 | 97 |
 | **BUSCH** | Gen 9 | 1 | 665 |
 | **BUSSE** | Gen 10 | 4 | 167 |
-| **BYRNE** | Gen 6 | 1 | 89 |
+| **BYRNE** | Gen 7 | 3 | 89 |
+| **CADDELL** | Gen 9 | 1 | 709 |
 | **CANCINO** | Gen 5 | 1 | 57 |
 | **CANOVA** | Gen 10 | 2 | 611 |
 | **CARDENAS** | Gen 6 | 1 | 117 |
@@ -561,6 +602,9 @@ From here only known ancestors are listed. Empty slots omitted.
 | **CUSHEN** | Gen 6 | 3 | 17 |
 | **CUSIN** | Gen 11 | 3 | 649 |
 | **DAVIES** | Gen 7 | 3 | 129 |
+| **DILLON** | Gen 14 | 1 | 22657 |
+| **DUFFE** | Gen 12 | 1 | 5665 |
+| **DUIGNAN** | Gen 10 | 1 | 1415 |
 | **DUMARTHERAY** | Gen 9 | 3 | 163 |
 | **DUMONT** | Gen 10 | 2 | 653 |
 | **ENRIGHT** | Gen 6 | 2 | 47 |
@@ -568,12 +612,15 @@ From here only known ancestors are listed. Empty slots omitted.
 | **ERBIG** | Gen 9 | 1 | 645 |
 | **ERENDA** | Gen 6 | 1 | 74 |
 | **ESCOBAR** | Gen 5 | 2 | 31 |
-| **ESMONDE** | Gen 7 | 1 | 177 |
+| **ESMONDE** | Gen 14 | 7 | 353 |
 | **EVANS** | Gen 6 | 6 | 3 |
 | **EYLANDT** | Gen 9 | 4 | 83 |
 | **FENSOM** | Gen 7 | 4 | 25 |
+| **FITZGERALD** | Gen 13 | 2 | 5649 |
+| **FITZSIMON** | Gen 8 | 1 | 355 |
 | **FOX** | Gen 12 | 1 | 5769 |
 | **FREYENMUTH** | Gen 9 | 2 | 323 |
+| **FURLONG** | Gen 14 | 1 | 22593 |
 | **GILLI** | Gen 7 | 1 | 169 |
 | **GLASCOCK** | Gen 11 | 2 | 1584 |
 | **GLASSCOCK** | Gen 9 | 5 | 99 |
@@ -594,12 +641,15 @@ From here only known ancestors are listed. Empty slots omitted.
 | **HERENDA** | Gen 5 | 1 | 37 |
 | **HOLLES** | Gen 7 | 1 | 199 |
 | **JUNG** | Gen 12 | 5 | 321 |
+| **KAVANAGH** | Gen 10 | 1 | 1409 |
 | **KELLER** | Gen 10 | 3 | 643 |
+| **KENNEDY** | Gen 10 | 1 | 1417 |
 | **KNECHT** | Gen 6 | 2 | 49 |
 | **KNIGHT** | Gen 7 | 2 | 91 |
 | **KORBER** | Gen 9 | 1 | 657 |
+| **LACY** | Gen 7 | 1 | 183 |
 | **LANFRANCHI** | Gen 9 | 1 | 609 |
-| **LEE** | Gen 8 | 1 | 353 |
+| **LEE** | Gen 9 | 1 | 705 |
 | **LEWIS** | Gen 8 | 9 | 1 |
 | **LYSAGHT** | Gen 11 | 1 | 2882 |
 | **MACKERETH** | Gen 14 | 3 | 5529 |
@@ -625,12 +675,15 @@ From here only known ancestors are listed. Empty slots omitted.
 | **NEWCOMB** | Gen 7 | 4 | 53 |
 | **NÄTER** | Gen 10 | 1 | 1285 |
 | **O'BRYEN** | Gen 9 | 2 | 361 |
+| **O'FLAHERTY** | Gen 13 | 1 | 11297 |
 | **O'MOORE** | Gen 12 | 2 | 2881 |
 | **O'SHEA** | Gen 5 | 2 | 23 |
+| **PANTING** | Gen 13 | 1 | 11329 |
 | **PARRA** | Gen 5 | 1 | 59 |
 | **PEREZ** | Gen 8 | 5 | 30 |
 | **PEREZ ESCOBAR** | Gen 3 | 1 | 15 |
 | **PLARINO** | Gen 9 | 2 | 305 |
+| **PLUNKETT** | Gen 14 | 8 | 177 |
 | **POLETTIT** | Gen 8 | 1 | 315 |
 | **POPE** | Gen 7 | 4 | 51 |
 | **QUAIFE** | Gen 6 | 1 | 103 |
@@ -658,20 +711,23 @@ From here only known ancestors are listed. Empty slots omitted.
 | **SHAW** | Gen 13 | 1 | 11059 |
 | **SHEA** | Gen 6 | 1 | 92 |
 | **SOUTH** | Gen 6 | 1 | 107 |
-| **STACKPOLE** | Gen 12 | 4 | 721 |
+| **ST LAWRENCE** | Gen 11 | 1 | 2833 |
+| **STACKPOLE** | Gen 13 | 5 | 721 |
 | **STEPHEN** | Gen 8 | 5 | 65 |
 | **STOUDO** | Gen 8 | 1 | 337 |
 | **STRAUB** | Gen 9 | 1 | 641 |
 | **STUMP** | Gen 13 | 11 | 5 |
 | **STUMPF** | Gen 11 | 1 | 2560 |
+| **SYMES** | Gen 11 | 1 | 2827 |
 | **TALBOT** | Gen 7 | 1 | 203 |
 | **THOMPSON** | Gen 9 | 1 | 793 |
 | **VILLANUEVA** | Gen 7 | 1 | 241 |
+| **VINCENT** | Gen 11 | 1 | 2825 |
 | **VÁSQUEZ** | Gen 8 | 1 | 481 |
 | **WATKINS** | Gen 7 | 1 | 135 |
 | **WEBB** | Gen 6 | 2 | 55 |
 | **WEBER** | Gen 13 | 1 | 10243 |
-| **WHITE** | Gen 8 | 6 | 11 |
+| **WHITE** | Gen 11 | 11 | 11 |
 | **WHITEHEAD** | Gen 11 | 1 | 2761 |
 | **WIEDAU** | Gen 8 | 1 | 333 |
 | **WILLOUGHBY** | Gen 6 | 1 | 111 |

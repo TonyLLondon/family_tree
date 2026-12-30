@@ -15,7 +15,7 @@ children:
 
 # Hannah Harrington (1774–1836)
 
-**Hannah Harrington** died **11 December 1836** at **Purleigh, Essex**. In the working tree she is wife of **[James Coolbear](james-coolbear-i188.md)** and mother of **[James Coolbear](james-coolbear-i109.md)**.
+Hannah Harrington, born in 1774, was the wife of [James Coolbear](james-coolbear-i188.md) and the mother of [James Coolbear](james-coolbear-i109.md). She died on 11 December 1836 at Purleigh, Essex.
 
 ## Evidence
 

@@ -17,7 +17,7 @@ George Coolbear was a journeyman carpenter from Hazeleigh, Essex, born about 182
 
 In the 1841 census George, then a teenager, and Ann were in Bicknacre, Danbury. By 1851 the family was in Butt Lane, Maldon, with young George Gridley and his siblings.
 
-His parents are given as [James Coolbear](james-coolbear-i109.md) and [Elizabeth Rand](elizabeth-rand-i110.md), who married in 1822. No record read so far names George as their son.
+His parents are given as [James Coolbear](james-coolbear-i109.md) and [Elizabeth Rand](elizabeth-rand-i110.md), who married in 1822. The link is unconfirmed: no record read so far names George as their son.
 
 ## Open questions
 

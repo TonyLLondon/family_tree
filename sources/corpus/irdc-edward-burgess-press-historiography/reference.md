@@ -52,7 +52,7 @@ These are **20th-century Iranian articles about press history**, not Edward’s 
 ## What this layer adds (headlines)
 
 - **400 tumans** annual salary under Abbas Mirza’s press administration (*Sherf* 1334).
-- **1261** (~1844) title **مترجم**; then newspaper work with **Mirza Abu al-Hasan Ghaffari**; **“چند سال دیگر فوت شد”** (*Yadgar* 1324, via Schindler/Kaveh).
+- **1266** (~1850) title **مترجم**; then newspaper work with **Mirza Abu al-Hasan Ghaffari**; **“چند سال دیگر فوت شد”** (*Yadgar* 1324, via Schindler/Kaveh).
 - **Death in Tabriz** between **1270 and 1277** (Qajar), per *Yadgar* p14 (Eastwick visited grave).
 - **Mohammad Shah** customs boycott and princes buying from his warehouse at night (*Yadgar* p12). **Evidence map** (primary vs IRDC, Korff/Schindler gaps): [translation-edward-burgess-warehouse-evidence.en.md](translation-edward-burgess-warehouse-evidence.en.md). Dec 2025 IRDC queries `انبار برجیس` / `دکان برجیس` / `شبانه برجیس` → **no** new Qajar hits (`projects/irdc_harvest/runner/out/warehouse-*.json`).
 - **Lady Sheil** on the confidential second gazette for shah and prime minister (*Yadgar* p13).

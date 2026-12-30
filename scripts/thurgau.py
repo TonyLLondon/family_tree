@@ -55,7 +55,7 @@ def main():
     two.add_argument("id")
     two.set_defaults(func=record)
     args = parser.parse_args()
-    with Browser("thurgau") as browser:
+    with Browser("thurgau", profile="thurgau") as browser:
         args.func(args, browser)
 
 

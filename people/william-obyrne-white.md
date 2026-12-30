@@ -26,7 +26,7 @@ The O'Byrne string in his given name stack usually signals Leinster Catholic gen
 
 ### Origins and parents
 
-He was baptised at Carlow on [29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md), the son of [Matthew Esmond White](matthew-esmond-white.md), a doctor born in Wexford, and [Catherine Byrne](catherine-byrne.md), born in Wicklow. His brothers Mathew Laurence and Frederick and his sisters Mary Anne and Frances were baptised there between 1837 and 1840.
+He was baptised at Carlow on [29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md), the son of [Matthew Esmond White](matthew-esmond-white.md), physician to the Carlow Lunatic Asylum, and [Catherine Byrne](catherine-byrne.md), born in Wicklow. The family lived in Chapel Lane, and his sponsors were the Rev. Miles Murphy and Caroline White. [Five brothers and sisters](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptisms-white-children-1837-1845.md) were also baptised there: Mathew Laurence in 1837, Mary Anne Jane in 1838, Frances in 1840, a second Mary Anne in 1842 and Frederick John in 1845.
 
 ### Army career
 
@@ -72,7 +72,7 @@ His parents were [Matthew Esmond White](matthew-esmond-white.md) and [Catherine 
 
 ## Evidence
 
-- [Carlow baptism, 29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md) (index entry): William, son of Mathew White and Catherine Byrne.
+- [Carlow baptism, 29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md) ([register entry](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptism-william-1843.md)): William, son of Mathew E White and Catherine Byrne, Chapel Lane.
 - [William O’Byrne White — regimental & India postings memo](../sources/william-obyrne-white-regimental-india-primary-sources-memo.md) — PDF and extract: [ingest text](../sources/corpus/william-obyrne-white-regimental-india-primary-sources-memo/extracted.pdf.md); pairs with [irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md).
 - London Gazette, 15 March 1870, issue 23598, p. 1738 — regimental appointment to 1st Foot: [sources/london-gazette-1870-white-1st-foot.md](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md) · [full record](../sources/corpus/london-gazette-1870-white-1st-foot/) · [scan](../media/docs/London%20Gazette%2015%20Mar%201870%20William%20O%27Byrne%20White%201st%20Foot.pdf)
 - [Army List — surgeon lieutenant-colonels](../sources/army-list-amd-surgeon-lt-colonels.md) · [scan](../media/docs/Army%20List%20non-effective%20surgeon%20lieutenant-colonels%20page%202056-7%20Adye-Curran%20to%20White.jpg)

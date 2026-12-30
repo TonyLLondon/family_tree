@@ -11,12 +11,12 @@ children:
 
 Denis MacMahon of Clonagh in County Clare is named in printed pedigrees as the father of [Christian MacMahon](christian-macmahon.md). Burke's *Commoners* of 1836 calls Christian the mother of Philip Stacpole and the daughter of Denis, "of one of the most ancient families of Clare". No birth or death date for Denis has been found, and neither printed source names his wife.
 
-Sarah Atkinson's 1879 life of Mary Aikenhead repeats Burke's wording, so it carries the same tradition. Everett Stackpole reported that a pedigree registered at Dublin gives a different account of Christian's parentage, but that pedigree has not been seen. A MacMahon family of Clonagh is also recorded in the early eighteenth century in Carl Engel's 1874 South Kensington catalogue, though nothing links Denis to it.
+Sarah Atkinson's 1879 life of Mary Aikenhead repeats Burke's wording, so it carries the same tradition. Everett Stackpole reported that a pedigree registered at Dublin does not agree with Burke about Philip's parents, but he did not say whom it names, and he added that the correctness of the Dublin pedigrees is doubted. Burke's account is followed here as the likelier. A MacMahon family of Clonagh is also recorded in the early eighteenth century in Carl Engel's 1874 South Kensington catalogue, though nothing links Denis to it.
 
 ## Open questions
 
 - Who was Denis's wife, and did they have other children?
-- Does the Dublin pedigree name a different father for Christian?
+- Whom does the Dublin pedigree name as Philip's parents?
 
 ## Evidence
 

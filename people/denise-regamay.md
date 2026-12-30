@@ -3,11 +3,14 @@ name: Denise Regamay
 treeId: I782
 sex: female
 born: ~1626
+birth_place: Lausanne, Vaud, Switzerland
 birthplace: Lausanne, Vaud, Switzerland
 father: bernardin-regamey
 mother: jehanne-coppet
 children:
   - jean-francois-montagnon-1666 # unconfirmed
+spouses:
+  - jean-montagnon
 ---
 
 # Denise Regamay

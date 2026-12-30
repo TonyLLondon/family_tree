@@ -2,6 +2,7 @@
 name: Antoine Chenevard
 treeId: I641
 born: "1657"
+birth_place: Céligny, Geneva, Switzerland
 death_place: Céligny, Geneva, Switzerland
 died: 1733-07-24
 sex: male

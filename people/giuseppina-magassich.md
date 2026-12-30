@@ -2,6 +2,7 @@
 name: Giuseppina Magassich
 treeId: I392
 gedcom: "@I392@"
+birth_place: Zara, Dalmatia
 sex: female
 spouses:
   - giovanni-erenda

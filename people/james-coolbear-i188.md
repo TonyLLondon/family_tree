@@ -13,9 +13,8 @@ children:
 
 # James Coolbear (1770–?)
 
-**James Coolbear** of **Purleigh, Essex** appears in the working tree as husband of **Hannah Harrington** and father of **[James Coolbear](james-coolbear-i109.md)** (1797–).
+James Coolbear, of Purleigh in Essex, was born in 1770. He was the husband of [Hannah Harrington](hannah-harrington-i189.md) and the father of [James Coolbear](james-coolbear-i109.md), born in 1797.
 
-**Note:** Legacy export holds a second **James** record (**I109**) as the next generation; resolve duplicate James rows against parish evidence when possible.
 
 ## Family
 

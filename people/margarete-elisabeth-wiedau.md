@@ -3,7 +3,7 @@ name: Margarete Elisabeth Wiedau
 treeId: I305
 gedcom: "@I305@"
 born: 1744
-birth_place: Haggers (Hageri), Harrien, Ostseeprovinz Estland, Russia
+birth_place: Hageri (Haggers), Harju County, Estonia
 died: 1819
 death_place: Kirrefer, Livland, Estonia
 sex: female

@@ -26,7 +26,7 @@ In 1851, aged 6, he was living with his parents and siblings at Butt Lane, St Pe
 
 By 1881 he was living at Fambridge Road, All Saints, Maldon, working as a bill poster and hawker, an itinerant tradesman pasting advertisements and selling goods. Alma assisted in the trade.
 
-In September 1877 he rescued two children (Charles and his 14-year-old sister Rowe) from drowning near Beeleigh locks, despite his poor eyesight. The *Essex Newsman* reported the rescue and suggested he deserved "something more substantial than the honour of merely saving life." Two weeks later George wrote a letter to the editor defending his role after the elder child contested his account. He offered to produce "seven or eight witnesses."
+In September 1877 he rescued two children, five-year-old Charles Brewster and his 14-year-old sister, from drowning near the Beeleigh butts, despite his poor eyesight. The *Essex Newsman* reported the rescue and suggested he deserved "something more substantial than the honour of so good a deed." Two weeks later George wrote a letter to the editor defending his role after the elder child contested his account. He offered to produce "seven or eight witnesses."
 
 In July 1883 he discovered a fire at a cottage in Church-walk near the Bell Inn, Silver-street. Described as a "fruit hawker," he entered the building, raised the alarm, and helped extinguish the flames with buckets of water before Superintendent Smith arrived with a hand pump. Children left home alone had set light to shavings.
 
@@ -48,7 +48,7 @@ Note on marriage and children: the marriage is dated 1879. The 1871 census recor
 
 ## British Newspaper Archive
 
-On 1 September 1877 the *Essex Newsman* reported "Gallant Rescue from Drowning": George Coolbear rescued two children from drowning near Beeleigh locks, despite his poor eyesight. [Transcription](../sources/corpus/1877-essex-newsman-coolbear-drowning-rescue/transcription.md) · [image](../media/docs/1877-essex-newsman-george-coolbear-drowning-rescue.png).
+On 1 September 1877 the *Essex Newsman* reported "Gallant Rescue from Drowning": George Coolbear rescued two children from drowning near the Beeleigh butts, despite his poor eyesight. [Transcription](../sources/corpus/1877-essex-newsman-coolbear-drowning-rescue/transcription.md) · [image](../media/docs/1877-essex-newsman-george-coolbear-drowning-rescue.png).
 
 On 15 September 1877 the same paper printed "A Contradiction": George Coolbear's letter to the editor defending his role in the rescue, and offering seven or eight witnesses. [Transcription](../sources/corpus/1877-essex-newsman-coolbear-contradiction-letter/transcription.md) · [image](../media/docs/1877-essex-newsman-george-coolbear-contradiction-letter.png).
 

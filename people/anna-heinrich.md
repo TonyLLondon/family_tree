@@ -11,7 +11,7 @@ spouses:
 
 # Anna Heinrich
 
-**Anna Heinrich** married [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md). Birth and death details are not in the working-tree excerpt. Parents: [Johannes Heinrich](johannes-heinrich.md) and [Anna Duenner](anna-duenner.md).
+Anna Heinrich was the daughter of [Johannes Heinrich](johannes-heinrich.md) and [Anna Duenner](anna-duenner.md). She married [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md) at Sulgen on 4 December 1701. Her birth and death are not known.
 
 ## Family
 
@@ -24,4 +24,4 @@ spouses:
 
 ## Open questions
 
-- **Heinrich** holding in **Heldswil** / **Sulgen** land books.
+- When was she born, and did her family hold land at Heldswil or Sulgen?

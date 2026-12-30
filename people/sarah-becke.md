@@ -3,6 +3,7 @@ name: Sarah Becke
 treeId: I91
 gedcom: "@I91@"
 born: 1679-06-14
+birth_place: Grayrigg, Westmorland, England
 died: 1709-05-07
 sex: female
 father: john-beck-i763

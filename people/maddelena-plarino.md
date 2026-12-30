@@ -4,8 +4,7 @@ treeId: I124
 gedcom: "@I124@"
 born: 1736
 birth_place: Zara, Dalmatia
-died: 1811
-death_place: before 1811
+died: BEF 1811
 sex: female
 spouses:
   - luigi-anzolo-alloisio-addobbati

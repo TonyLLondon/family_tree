@@ -1,6 +1,6 @@
 # IRDC — Fisherabad boundaries & Mahmoudieh letters (1304–1329)
 
-Land-registration notices naming **Dr Eshtomp’s garden/mansion** (city compound, west of Monsieur Varne) and **Ettelaʿat-e mahaneh** letters on **Mahmoudieh** purchase and subdivision (Ordibehesht 1329).
+Land-registration notices naming **Dr Eshtomp’s garden/mansion** (city compound, west of Monsieur Varne) and **Ettelaʿat-e mahaneh** reader's letter by **Shokouh Khavarian** of Evin on the **Mahmoudieh** purchase and subdivision (Ordibehesht 1329).
 
 | SH date | Paper | Record | Topic |
 |---------|-------|--------|--------|

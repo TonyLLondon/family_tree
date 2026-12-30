@@ -4,36 +4,33 @@ treeId: I329
 gedcom: "@I329@"
 born: 1755 (approx.)
 birth_place: Ireland
+died: ABT 3 DEC 1791
 sex: male
 father: lawrence-white
 mother: jane-lee
 spouses:
   - mary-esmonde
 children:
-  - matthew-esmond-white
+  - lawrence-esmonde-white
 ---
 
 # Mathew White
 
-Mathew White was the husband of [Mary Esmonde](mary-esmonde.md) and father of [Matthew Esmond White](matthew-esmond-white.md). The working tree gives only about 1755 and Ireland for his birth—pre–civil-registration territory—so the next documentary step is parish imaging for his marriage, for which a licence bond survives in the indexes under 1773.
-
-## Life
-
-- **1773** — Marriage licence bond, **Ireland**, to [Mary Esmonde](mary-esmonde.md).
-- Death: not filled in the lines inspected; may be absent in the working tree.
+**Mathew White** lived at Scarnagh, in north County Wexford. He took out a licence to marry [Mary Esmonde](mary-esmonde.md), daughter of Sir James Esmonde, 7th Baronet, on 12 March 1773. He died about 3 December 1791, and Mary took out a licence to marry John Nash in August 1794.
 
 ## Family
 
+- Parents: [Lawrence White](lawrence-white.md) and [Jane Lee](jane-lee.md).
 - Wife: [Mary Esmonde](mary-esmonde.md).
-- Children: [Matthew Esmond White](matthew-esmond-white.md) and another child named in the same working-tree household (see Open questions).
+- Son: [Lawrence Esmonde White](lawrence-esmonde-white.md), and through him [Dr Matthew Esmond White](matthew-esmond-white.md) of Carlow.
 
 ## Evidence
 
-- [Marriage licence bond, 1773](../sources/corpus/1773-licence-bond-white-esmond/reference.md).
+- [Marriage licence bond index, 1773](../sources/corpus/1773-licence-bond-white-esmond/reference.md): Mathew White and Mary Esmond; also Mary White and John Nash, 1794.
+- [Published pedigrees of White of Scarnagh](../sources/corpus/peerage-geni-white-of-scarnagh/reference.md): licence dates, residence and death.
+- [Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md): second son of Lawrence White of Scarnagh; husband of Mary, sister of Sir Thomas Esmonde.
 - **Tree id:** **I329** — unions **F158**, **F161**.
 
 ## Open questions
 
-- The link to Lawrence White and Jane Lee rests on the old family tree: no record read so far names them as parents.
-- Sibling Lawrence Esmonde White (tree child id I343) — page when sourced.
-- Whether spelling **Mathew** vs **Matthew** reflects **church book Latin** vs **English civil** habit.
+- The link to Lawrence White and Jane rests on the pedigree printed in 1850. No original record of it has been read.

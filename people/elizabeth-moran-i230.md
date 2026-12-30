@@ -12,9 +12,9 @@ spouses:
 
 # Elizabeth Moran
 
-Elizabeth Moran was the wife of [Thomas Martin](thomas-martin-i229.md) and mother of [Rosina A Martin](rosina-a-martin-i104.md). She was born in 1871 at Islington, London. She married Thomas on 25 May 1890. Her father in the working tree is [William Moran](william-moran-i232.md); no second parent is named there.
+Elizabeth Moran was the wife of [Thomas Martin](thomas-martin-i229.md) and mother of [Rosina A Martin](rosina-a-martin-i104.md). She was born in 1871 at Islington, London. She married Thomas on 25 May 1890. Her father was [William Moran](william-moran-i232.md). Her mother’s name is not known.
 
-Another **Elizabeth Moran**—[Elizabeth Moran (Holloway, 1871)](elizabeth-moran-i233.md) (`I233`)—should be treated as a distinct individual until sources prove identity.
+Another **Elizabeth Moran**—[Elizabeth Moran (Holloway, 1871)](elizabeth-moran-i233.md), was the daughter of a different William Moran.
 
 ## Evidence
 
@@ -23,4 +23,4 @@ Another **Elizabeth Moran**—[Elizabeth Moran (Holloway, 1871)](elizabeth-moran
 
 ## Open questions
 
-- Birth register / baptism for **1871** Islington; rule in or out overlap with **`I233`**.
+- Birth register / baptism for **1871** Islington, which would name her mother.

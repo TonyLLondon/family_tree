@@ -6,6 +6,10 @@ died: "1892-09-05"
 birth_place: "Chile"
 death_place: "Quirihue, Ñuble, Chile"
 sex: "M"
+spouses:
+  - rosario-gonzalez-valentin-wife
+children:
+  - francisco-antonio-perez-i350
 ---
 
 # Valentín Pérez (~1817–1892)

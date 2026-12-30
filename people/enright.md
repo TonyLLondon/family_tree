@@ -2,6 +2,7 @@
 name: Denis Enright
 treeId: I120
 gedcom: "@I120@"
+birth_place: Ireland
 sex: male
 spouses:
   - catherine

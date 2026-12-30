@@ -139,7 +139,7 @@ As scheduled, at three o’clock in the afternoon on **7 Shahrivar**, competitio
 - Sartip Hadi Khan  
 - Sarhang Reza Qoli Khan  
 - **Dr Eshtomp** (OCR: اشتوپ)  
-- **Warren Campf** (OCR: Siò / Warren Campf)  
+- **Wahrenkampf** (printed واهرنکامپف)  
 - Sirdi Khan (sportsman)  
 - Abolfazl Khan Madani  
 
@@ -162,7 +162,7 @@ Event results (distance, underwater, scientific, lifesaving) are garbled in OCR;
 - Naser al-Dowleh Ali Khan  
 - Abd al-Reza Khan  
 - **Dr Eshtomp** (vowelized **اشتِمپ** in OCR)  
-- **Warren Campf**  
+- **Wahrenkampf**  
 
 Programme includes 100-metre speed swimming (out-and-back) and a list of swimmers (Prolik, Miroff, Musa Khan, Rafaʿi, Safavi, Haj Morteza Giahi, Esfandiar Kowdarz, etc.). Further tables on pages 10–11 of the issue.
 
@@ -196,7 +196,7 @@ Contest: running — football — jumping
 - Abd al-Reza Khan  
 - Jenab Mr Nayyer al-Molk  
 - **Mr Dr Stump**  
-- **Mr Warren Campf**
+- **Mr Wahrenkampf**
 
 **Judges for the football match**
 
@@ -223,7 +223,7 @@ Entrants for the 100-metre race:
 
 Page 12 ends with that list of runners. The rest of the programme is on pages 13 and 14.
 
-The printed spelling here is **استمپ**. Stump and Warren Campf are the same pair already named as swimming judges in no. 37.
+The printed spelling here is **استمپ**. Stump and Wahrenkampf are the same pair already named as swimming judges in no. 37.
 
 **Scan:** [media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg](../../../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg)
 

@@ -36,7 +36,22 @@ mcpbundles local call browser-fleet fleet_evaluate \
 mcpbundles local call browser-fleet fleet_release '{"lease_token":"<token>"}'
 ```
 
-Also: `fleet_snapshot`, `fleet_click`, `fleet_status`, …
+Also: `fleet_snapshot`, `fleet_click`, `fleet_status`, **`fleet_solve_captcha`** (CapSolver reCAPTCHA v2), `fleet_wait`, …
+
+### CAPTCHA / Cloudflare (archive scripts)
+
+Vault scripts use [`scripts/fleet_challenges.py`](../scripts/fleet_challenges.py) after `fleet_navigate`:
+
+| Layer | Tool | When |
+|-------|------|------|
+| Cloudflare interstitial | Poll until “Just a moment” / “Verifying” text clears | Headed Chrome; **dedicated profile** keeps `cf_clearance` cookies between runs |
+| Turnstile widget | CapSolver `AntiTurnstileTaskProxyLess` + token inject | `CAPSOLVER_API_KEY` or `BROWSER_FLEET_CAPSOLVER_API_KEY` (same as browser-fleet) |
+| Managed challenge (no widget, e.g. e-newspaper) | CapSolver `AntiCloudflareTask` → `fleet_set_cookies` (`cf_clearance`) | Also **`CAPSOLVER_CLOUDFLARE_PROXY`** (sticky); see `fleet_challenges.py` + [e-newspaper-cloudflare.md](e-newspaper-cloudflare.md) |
+| reCAPTCHA v2 | `mcpbundles local call browser-fleet fleet_solve_captcha` | Site exposes `data-sitekey` / anchor iframe |
+
+`Browser.navigate()` / `Browser.read(..., settle=True)` in [`scripts/fleet_browser.py`](../scripts/fleet_browser.py) calls `settle_page()` by default.
+
+**Hard IP blocks** (e.g. Gallica “you have been blocked” with no widget) still stop the run; use a **per-site profile** (`gallica`, `enewspaper`, `bar`, …) and pace—not curl bypass.
 
 **Wrapper (when HTTP 9477 is reachable — often same embedded backend):**
 

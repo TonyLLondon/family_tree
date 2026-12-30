@@ -1,8 +1,13 @@
 ---
 treeId: "I702"
 display_name: "Ignacio Perez"
-birth_date: "1806"
-death_date: "1856"
+born: "1806"
+birth_place: Chile
+died: "1856"
+spouses:
+  - isabel-mora
+children:
+  - valentin-perez-1827
 ---
 
 # Ignacio Perez

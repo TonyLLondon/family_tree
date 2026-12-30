@@ -4,6 +4,8 @@ treeId: I222
 sex: female
 spouses:
   - lenard-brown-i221
+children:
+  - ann-brown-i211
 ---
 
 # Elizabeth

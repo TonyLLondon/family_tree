@@ -10,6 +10,8 @@ father: pedro-gonzalez-1782
 mother: prudencia-arancibia-i696
 children:
   - juan-gonzalez-cardenas-1838
+spouses:
+  - pabla-cardenas
 ---
 
 # Pablo González

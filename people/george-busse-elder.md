@@ -21,7 +21,7 @@ His son Georg became a tailor in Tallinn and married Margaretha Elisabeth Bischa
 
 ## Evidence
 
-- **treeId** **I680**.
+- Tree id: I680.
 - **Named as father in children's baptism records:** [Estonia Church Books — Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md).
 
 ## Open questions

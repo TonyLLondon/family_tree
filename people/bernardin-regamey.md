@@ -4,6 +4,8 @@ treeId: I783
 sex: male
 children:
   - denise-regamay
+spouses:
+  - jehanne-coppet
 ---
 
 # Bernardin Regamey

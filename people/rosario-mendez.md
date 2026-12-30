@@ -1,6 +1,11 @@
 ---
 treeId: "I692"
 display_name: "Rosario Mendez"
+birth_place: Chile
+spouses:
+  - justo-cerpa
+children:
+  - fabian-cerpa-1808
 ---
 
 # Rosario Mendez

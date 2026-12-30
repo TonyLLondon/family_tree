@@ -3,9 +3,9 @@ name: Caspar Martin I. Eylandt
 treeId: I312
 gedcom: "@I312@"
 born: 1713
-birth_place: Riga (l.Riga), Livland, Russia
+birth_place: Riga, Latvia
 died: 1766-11-20
-death_place: Kirrefer (e. Kirbla), Wiek, Ostseeprovinz Estland, Russia
+death_place: Kirbla (Kirrefer), Lääne County, Estonia
 sex: male
 spouses:
   - hedwig-helene-busch

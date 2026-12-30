@@ -1,6 +1,7 @@
 ---
 name: Anna Barbara Erbig
 treeId: I629
+birth_place: Thurgau, Switzerland
 sex: female
 spouses:
   - johann-conrad-haag

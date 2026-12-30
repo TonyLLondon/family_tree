@@ -1,6 +1,11 @@
 ---
 treeId: "I721"
 display_name: "Nieves Castillo"
+birth_place: Chile
+spouses:
+  - juan-mendez-1750s
+children:
+  - rosario-mendez
 ---
 
 # Nieves Castillo

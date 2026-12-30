@@ -5,8 +5,7 @@ gedcom: "@I115@"
 born: 1807-11-11
 birth_place: Sindol, Carniola (Kranjska), Austria
 sex: male
-died: 1878
-death_place: before 1878
+died: BEF 1878
 father: biagio-zerauschek
 mother: maria-schinkouz
 spouses:

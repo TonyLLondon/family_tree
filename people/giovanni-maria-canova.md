@@ -1,6 +1,7 @@
 ---
 name: Giovanni Maria Canova
 treeId: I769
+died: BEF 1732
 sex: male
 children:
   - margherita-canova

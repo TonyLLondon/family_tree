@@ -126,11 +126,11 @@
     },
     {
       "id": "new-york-hire",
-      "date": "1904-02-22",
-      "dateLabel": "22 February–3 March 1904",
+      "date": "1904-01-29",
+      "dateLabel": "Late January 1904",
       "place": "New York",
       "title": "Hired as Atabak’s dentist",
-      "summary": "Mohsen Sayyah, citing Mahmoud Najm-Abadi, wrote that Atabak hired Dr Eshtomp in New York as his personal dentist while travelling in America with Mokhber al-Saltaneh Hedayat. The held America-chapter pages put the party in Honolulu on 16 January, in San Francisco on 5 Dhu al-Qaʿda, on the rails from 24 January, and in New York for a night before a missed morning sailing. Those pages do not name a dentist.",
+      "summary": "Mohsen Sayyah, citing Mahmoud Najm-Abadi, wrote that Atabak hired Dr Eshtomp in New York as his personal dentist while travelling in America with Mokhber al-Saltaneh Hedayat. The held America-chapter pages put the party in Honolulu on 16 January, in San Francisco on 5 Dhu al-Qaʿda, on the rails from 24 January, and arriving in New York at night, about the end of January, and sailing for Europe the next day; Hedayat says their New York tour was only the drive from hotel to port. Those pages do not name a dentist.",
       "status": "reported",
       "href": "/sources/corpus/hedayat-safarnameh-makkeh-1904-america-chapter/translation-america-chapter.en.md",
       "hrefLabel": "Hedayat America chapter"
@@ -192,14 +192,14 @@
     },
     {
       "id": "arrest-1915",
-      "date": "1915-08-11",
-      "dateLabel": "11 August 1915",
+      "date": "1916-02-10",
+      "dateLabel": "February 1916",
       "place": "Vardavard, Karaj–Tehran road",
       "title": "Detained by Russian forces",
       "summary": "Russian patrols seized Stump with the Ottoman ambassador and the Austrian military attaché. He was sent toward Qazvin and soon released.",
       "status": "reported",
       "href": "/sources/irdc-eshtomp-wwi-arrest-1915-1351",
-      "hrefLabel": "1915 arrest transcripts"
+      "hrefLabel": "Arrest transcripts"
     },
     {
       "id": "ebtehaj",
@@ -240,7 +240,7 @@
       "dateLabel": "10 February 1920",
       "place": "Morges, Switzerland",
       "title": "Son Jacques born",
-      "summary": "Jacques Arnaud Stump was born in Morges on 10 February 1920.",
+      "summary": "Jacques Armand Stump was born in Morges on 10 February 1920.",
       "status": "confirmed",
       "href": "/sources/1920-journal-morges-jacques-stump-birth",
       "hrefLabel": "Civil-register column"
@@ -262,7 +262,7 @@
       "dateLabel": "18 October 1924",
       "place": "Jamshidabad, Tehran",
       "title": "Named as a swimming-meet judge",
-      "summary": "Pahlavi no. 37 listed Dr Eshtomp and Warren Campf among the judges for the Officers’ Sports Club swimming contest at Jamshidabad.",
+      "summary": "Pahlavi no. 37 listed Dr Eshtomp and Wahrenkampf among the judges for the Officers’ Sports Club swimming contest at Jamshidabad.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Pahlavi swimming notice"
@@ -284,7 +284,7 @@
       "dateLabel": "5 November 1924",
       "place": "Mashq parade ground, Tehran",
       "title": "Named as a running and jumping judge",
-      "summary": "Pahlavi no. 39 continued the same officers’ meet and listed Mr Dr Stump and Mr Warren Campf among the judges for the running and jumping contests. Pages 15 and 16 carry the rest of the 400 metres and the high jump. No. 40 lists Dr Stump again among the judges for the 800 metres, wrestling, cycling, fencing, and boxing. Nos. 44 and 46 print meet photographs. In spring 1304, nos. 47 and 48 print further winner photographs, including the 110-metre hurdles and the autumn cycling race.",
+      "summary": "Pahlavi no. 39 continued the same officers’ meet and listed Mr Dr Stump and Mr Wahrenkampf among the judges for the running and jumping contests. Pages 15 and 16 carry the rest of the 400 metres and the high jump. No. 40 lists Dr Stump again among the judges for the 800 metres, wrestling, cycling, fencing, and boxing. Nos. 44 and 46 print meet photographs. In spring 1304, nos. 47 and 48 print further winner photographs, including the 110-metre hurdles and the autumn cycling race.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Pahlavi athletics notice"
@@ -306,7 +306,7 @@
       "dateLabel": "17 October 1925",
       "place": "Jamshidiyeh, Tehran",
       "title": "Named as a swimming judge again",
-      "summary": "Shafaq-e Sorkh no. 391 listed Dr Eshtomp and Warren Campf among the judges for the Jamshidiyeh swimming meet.",
+      "summary": "Shafaq-e Sorkh no. 391 listed Dr Eshtomp and Wahrenkampf among the judges for the Jamshidiyeh swimming meet.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Shafaq-e Sorkh swimming notice"
@@ -460,7 +460,7 @@
       "dateLabel": "1 November 1951",
       "place": "Tehran",
       "title": "Dies",
-      "summary": "The grave marker in the Tehran Protestant Cemetery gives 1880–1951. Later Iranian notices settle the estate the following spring.",
+      "summary": "Aged 71. The service is held at the Protestant church in Tehran and the family announces the death in Geneva on 7 November. Iranian notices settle the estate the following spring.",
       "status": "confirmed",
       "href": "/people/etienne-stump",
       "hrefLabel": "Person page"

@@ -2,6 +2,7 @@
 name: Catharia Dorothea Korber
 treeId: I317
 gedcom: "@I317@"
+birth_place: Germany
 sex: female
 spouses:
   - georg-christian-erbe

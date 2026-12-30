@@ -5,7 +5,9 @@ gedcom: "@I78@"
 also_known_as:
   - Fanny Burgess Bottin
 born: 1854-06-09
+birth_place: Tehran, Iran
 died: 1938-11-06
+death_place: Tehran, Iran
 sex: female
 burial: Tehran Protestant Cemetery
 role: Daughter of Anna + Edward; married Julien Bottin

@@ -14,25 +14,25 @@ children:
 
 # Hanns Erbe
 
-Hanns Erbe was the husband of [Catharina Elisabeth Nabgten](catharina-elisabeth-nabgten.md) and father of [Georg Christian Erbe](georg-christian-erbe.md). He was born about 1680 at Schweinau, the suburb and parish cluster now part of Nürnberg, Middle Franconia. FamilySearch **GW13-BPP** appears in the working tree.
+Hanns Erbe was born about 1680 at Schweinau, now part of Nuremberg in Middle Franconia. He was the husband of [Catharina Elisabeth Nabgten](catharina-elisabeth-nabgten.md) and the father of [Georg Christian Erbe](georg-christian-erbe.md). His dates come from the family tree and are unconfirmed.
 
 ## Life
 
-- **~1680** — Born **Schweinau** (working tree only).
-- **Death** — flagged without date or place in the tree excerpt used here.
+- **About 1680** — Born at Schweinau.
+- His date of death is not known.
 
 ## Family
 
 - Wife: [Catharina Elisabeth Nabgten](catharina-elisabeth-nabgten.md).
-- Father: [Vater Erbe](vater-erbe.md).
+- Father (unconfirmed): [known only as Erbe](vater-erbe.md).
 - Children include [Georg Christian Erbe](georg-christian-erbe.md).
 
 ## Evidence
 
 - **Tree id:** **I320** — unions **F152**, **F153**.
-- **Web (Mar 2026):** no tertiary biography hit for **Hanns Erbe** + **Schweinau ~1680**; [erbe-baltic-german-web-references.md](../sources/erbe-baltic-german-web-references.md) § *Thuringian / Franconian Erbe line*.
+- Searches of Baltic German biographies found nothing on him: [web references](../sources/erbe-baltic-german-web-references.md).
 
 ## Open questions
 
-- No record names his father, who stands in the tree only as a placeholder.
-- **Schweinau church** — Lutheran vs Catholic book for **1680** baptism.
+- No record names his father.
+- Which church book for Schweinau covers a baptism about 1680?

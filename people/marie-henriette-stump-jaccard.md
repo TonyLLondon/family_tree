@@ -22,7 +22,7 @@ children:
 
 They had three daughters, [Elisabeth](elisabeth-jaccard.md), [Jeanne](jeanne-jaccard.md) and [Marguerite](marguerite-jaccard.md). Louis-Émile died in May 1876, less than five years after the wedding, and Marie stayed on in Yverdon; by 1890 she was letting a floor at rue des Remparts 6. Marguerite died in 1889, aged 15. Jeanne died in 1895 at the age of 23 after a long illness, and the notice placed her mother beside the Stump families of Reval, Yverdon and Morges.
 
-Marie died at Yverdon on 5 April 1908, aged 66, after a short illness. Her death notice called her mother, sister, aunt and relative, and listed Étienne in Tehran among the mourners.
+Marie died at Yverdon on 5 April 1908, aged 66, after a short illness. Her death notice called her mother, sister, aunt and relative, and listed Étienne in Tehran among the mourners. The notice gave the address 15 rue du Lac and announced her burial at Yverdon for Tuesday 7 April at four o'clock.
 
 ![Journal d'Yverdon, 7 April 1908 — death of Marie Jaccard-Stump](../sources/corpus/1908-journal-yverdon-jaccard-stump-death-notice/images/notice.png)
 

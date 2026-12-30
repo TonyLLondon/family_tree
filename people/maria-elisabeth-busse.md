@@ -3,9 +3,9 @@ name: Maria Elisabeth Busse
 treeId: I303
 gedcom: "@I303@"
 born: 1779-03
-birth_place: Viljandi (Fellin), Viljandimaa, Estonia
+birth_place: Viljandi (Fellin), Viljandi County, Estonia
 died: 1823-02-23
-death_place: Reval (Tallinn), Harrien, Ostseeprovinz Estland, Russia
+death_place: Tallinn (Reval), Harju County, Estonia
 sex: female
 father: ernst-gottlieb-busse
 mother: anna-christina-schittmar

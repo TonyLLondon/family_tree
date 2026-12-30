@@ -1,5 +1,5 @@
 id: hedayat-safarnameh-makkeh-1904-america-chapter
-title: "Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–148"
+title: "Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–151"
 author: Mehdi-Qoli Hedayat, Mokhber al-Saltaneh
 type: travelogue
 via: Noor Digital Library
@@ -11,14 +11,19 @@ files:
     - images/printed-p140.png
     - images/printed-p141.png
     - images/printed-p142.png
+    - images/printed-p143.png
     - images/printed-p144.png
+    - images/printed-p145.png
     - images/printed-p146.png
     - images/printed-p147.png
     - images/printed-p148.png
+    - images/printed-p149.png
+    - images/printed-p150.png
+    - images/printed-p151.png
   transcription: transcription-america-chapter.fa.md
   translation: translation-america-chapter.en.md
   reference: reference.md
 people:
   - etienne-stump
 notes:
-  - Printed pp. 143 and 145 were not harvested on this pass; Noorlib then required login to open further pages.
+  - Printed pp. 143, 145 and 149–151 added 30 December 2026 with scripts/noorlib.py (no login).

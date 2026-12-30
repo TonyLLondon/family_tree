@@ -3,6 +3,7 @@ name: Anna Christina Schittmar
 treeId: I307
 gedcom: "@I307@"
 born: 1757
+birth_place: Estonia
 died: 1790
 death_place: Viljandi County, Estonia
 sex: female

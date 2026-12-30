@@ -6,9 +6,9 @@ also_known_as:
   - Johann Jakob Eylandt
   - Jacob Eyland
 born: 1774-02-11
-birth_place: Leal (Lihula), Wiek, Ostseeprovinz Estland, Russia
+birth_place: Lihula (Leal), Lääne County, Estonia
 died: 1831-08-07
-death_place: Reval (Tallinn), Harrien, Ostseeprovinz Estland, Russia
+death_place: Tallinn (Reval), Harju County, Estonia
 sex: male
 role: Schneidermeister (tailor master)
 father: carl-gustav-eylandt

@@ -17,6 +17,7 @@ spouses:
   - fulvia-ottilia-antonia-zerauschek
 children:
   - ivor-anthony-samuel-lewis
+  - peter-martin-lewis
 portrait: "media/docs/david-lewis-military-portrait.png"
 ---
 

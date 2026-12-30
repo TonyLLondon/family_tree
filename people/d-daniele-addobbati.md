@@ -3,6 +3,7 @@ name: D. Daniele Addobbati
 treeId: I31
 gedcom: "@I31@"
 born: 1702
+birth_place: Zara, Dalmatia
 sex: male
 father: d-ioanes-addobbati
 spouses:

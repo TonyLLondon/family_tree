@@ -5,6 +5,7 @@ gedcom: "@I79@"
 also_known_as:
   - Berjīs Ṣāḥeb (برجیس صاحب)
 born: 1810
+birth_place: England
 died: 1855-06-18
 death_place: Tabriz, Iran
 burial_place: Armenian cemetery outside the walls of Tabriz (later Shoghakat Church precinct)

@@ -3,6 +3,7 @@ name: Anna Christina
 treeId: I311
 gedcom: "@I311@"
 born: 1730
+birth_place: Tallinn, Estonia
 sex: female
 children:
   - anna-christina-schittmar

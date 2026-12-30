@@ -12,7 +12,7 @@ children:
 
 # Antonia Polettit
 
-**Antonia Polettit** was born at **Brescia** (year not in slice). The working tree spells the surname **POLETTIT**—**Poletti** / **Polettić** variants are likely in manuscripts. She married [Antonio Grabar](antonio-grabar.md) and was mother of [Giovanna Grabar](giovanna-grabar.md).
+Antonia Polettit was born at Brescia, in a year not yet known. She married [Antonio Grabar](antonio-grabar.md) and was the mother of [Giovanna Grabar](giovanna-grabar.md). Registers may spell her surname Poletti or Polettić.
 
 ## Family
 
@@ -25,5 +25,5 @@ children:
 
 ## Open questions
 
-- Marriage date—**F57** has no **MARR** block in the tree excerpt used here.
-- No record naming Antonia Polettit is held in the vault, and no Brescia register is held. The Giovanna Grabar records do not name her. Still needed: the Zara 1819 marriage or a baptism of Giovanna Grabar, which would name her mother. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).
+- When and where did she marry?
+- No record naming Antonia Polettit has been found, and no Brescia register has been read. The records of Giovanna Grabar read so far do not name her. The 1819 Zara marriage or a baptism of Giovanna Grabar would name her mother. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).

@@ -24,20 +24,19 @@ children:
 - **14 June 1781** — Born **Gotha**, **Thüringen**.
 - **29 August 1850** — Died **Riga** (Vidzeme). Riga was the **administrative and mercantile capital** of Baltic Livonia; dying there while the husband’s career centered on **Pärnu** may indicate retirement, widowhood in a daughter’s household, or medical travel.
 
-The **Geni** narrative lists the same five major children as Johann Georg’s block (Karl Wilhelm, Mathilde Ulrike Petersenn, Carl Ferdinand, Hermann Eberhard, Alexander Georg). Treat the working tree’s child list as a checklist, then parish books for birth order and godparents.
+A shared online tree lists five children who grew up: Karl Wilhelm, Mathilde Ulrike (later Petersenn), Carl Ferdinand, Hermann Eberhard and Alexander Georg.
 
 ## Family
 
 - Husband: [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md).
-- Children: [Hermann Eberhard Erbe](hermann-eberhard-erbe.md); further siblings in the working tree.
+- Children: [Hermann Eberhard Erbe](hermann-eberhard-erbe.md); his brothers and sister are named above.
 
 ## Evidence
 
 - [Estonian church books: Eylandt, Busse and Erbe](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): names her as mother in a child's baptism
 - **Tree id:** **I301** — union **F141**.
-- MyHeritage URL in **`@S43@`**.
 
 ## Open questions
 
-- **Heimberger** parents and parish in Gotha (not yet extracted in this vault).
-- Burial location in Riga (St. Peter’s, Great Cemetery, etc.) once register images are filed.
+- **Heimberger** parents and parish in Gotha.
+- Burial location in Riga (St. Peter’s, Great Cemetery, etc.).

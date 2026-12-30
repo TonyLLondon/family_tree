@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "title": "The Doctor's Pedigree",
+    "subtitle": "Whites, Esmondes and Plunketts: how one printed page joined a Carlow doctor to a governor, a rebel and a mayor of Dublin",
+    "era": "1546 – 1866"
+  },
+  "scrollyStepCount": 8,
+  "steps": [
+    {
+      "era": "To 1685",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/carnew-church.jpg",
+        "alt": "The church at Carnew, County Wicklow, with its square tower",
+        "caption": "Carnew, County Wicklow. John White of Ballyellis was buried in Carnew church in 1685"
+      }
+    },
+    {
+      "era": "1570 – 1645",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/duncannon-fort.jpg",
+        "alt": "The walls of Duncannon Fort above the rocks and the estuary",
+        "caption": "Duncannon Fort, County Wexford, which Lord Esmonde governed from 1606"
+      }
+    },
+    {
+      "era": "1600 – 1664",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/clonegal.jpg",
+        "alt": "A cyclist on the main street of Clonegal",
+        "caption": "Clonegal, on the Carlow and Wexford border, seat of the first Esmonde baronets"
+      }
+    },
+    {
+      "era": "1700 – 1773",
+      "media": {
+        "src": "sources/corpus/1773-licence-bond-white-esmond/prerogative-marriage-licence-bonds-index-white.jpg",
+        "alt": "Handwritten index page of marriage licence bonds under the name White",
+        "caption": "The index of marriage licence bonds: Mathew White and Mary Esmond, 1773"
+      }
+    },
+    {
+      "era": "1791 – 1798",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/clonegal-1798-monument.jpg",
+        "alt": "Stone memorial in Irish and English to the men of Clonegal parish who died in 1798",
+        "caption": "The memorial at Clonegal to those who died in 1798"
+      }
+    },
+    {
+      "era": "1546 – 1849",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/plunkett-of-portmarnock-arms-1912.jpg",
+        "alt": "The Plunkett of Portmarnock coat of arms beside the start of the family's entry in Burke",
+        "caption": "The arms of Plunkett of Portmarnock, from Burke, 1912"
+      }
+    },
+    {
+      "era": "1801 – 1866",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/carlow-courthouse.jpg",
+        "alt": "Carlow courthouse with its columned front",
+        "caption": "Carlow courthouse. Matthew was a magistrate for the county"
+      }
+    },
+    {
+      "era": "1850",
+      "media": {
+        "src": "sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/white-of-scarnagh-part-2.jpg",
+        "alt": "The printed lineage of White of Scarnagh in Burke's Landed Gentry, 1850",
+        "caption": "Burke's Landed Gentry, 1850: the page that names Matthew's parents"
+      }
+    }
+  ]
+}

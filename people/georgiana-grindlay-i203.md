@@ -15,15 +15,15 @@ children:
 
 # Georgiana Talbot Grindlay
 
-Georgiana Talbot Grindlay was born on 14 June 1835 in Middlesex. She is recorded as the daughter of William Grindley (I204) and his wife (I208), although no record read so far names her parents.
+Georgiana Talbot Grindlay was born on 14 June 1835 in Middlesex. The family tree gives her as the daughter of William Grindley and Elizabeth Talbot. The link is unconfirmed, since no record read so far names her parents.
 
-On 18 June 1861 she married [David Fensom](david-fensom-i202.md), and they settled in Islington. Their children were [Georgina Elizabeth](georgina-fensom-i205.md) (about 1862), [David William](david-william-fensom-i292.md) (October 1864), Annie (about 1870), Ellen (I207, about 1875) and Fanny (I209, about 1877).
+On 18 June 1861 she married [David Fensom](david-fensom-i202.md), and they settled in Islington. Their children were [Georgina Elizabeth](georgina-fensom-i205.md) (about 1862), [David William](david-william-fensom-i292.md) (October 1864), Annie (about 1870), Ellen (about 1875) and Fanny (about 1877).
 
 The 1881 census found the family at 8 Milton Place, Lower Holloway. Georgiana, then 45, was there with her husband David, a house decorator aged 46, and all five children. By 1901 the couple were at 13 Eden Grove, Islington, where David, aged 65, was a general labourer, and Georgiana was recorded as 65. She died in 1921 in Edmonton, Middlesex.
 
 ## Family
 
-Her husband, [David Fensom](david-fensom-i202.md) (I202), was born about 1836 in Luton. Her parents are taken to be [William Grindley](william-grindley-i204.md) (I204) and [Elizabeth Talbot](elizabeth-talbot-i208.md) (I208).
+Her husband, [David Fensom](david-fensom-i202.md), was born about 1836 in Luton. Parents (unconfirmed): [William Grindley](william-grindley-i204.md) and [Elizabeth Talbot](elizabeth-talbot-i208.md).
 
 ## Open questions
 

@@ -9,6 +9,8 @@ father: george-pope-i296
 mother: sarah-ann-quaife-i297
 spouses:
   - david-william-fensom-i292
+children:
+  - annie-fensom-i291
 ---
 
 # Minnie Flora Pope (1865–?)

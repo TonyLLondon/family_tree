@@ -13,7 +13,7 @@ children:
 
 # Anne Sandys
 
-**Anne Sandys** was born about **1488** at **Esthwaite**, **Lancashire**. She married [Richard Braithwait](richard-braithwait.md) and was mother of [Robert Braithwait](robert-braithwait.md). The working tree flags a death **Y** without year.
+Anne Sandys was born about 1488 at Esthwaite in Lancashire. She married [Richard Braithwait](richard-braithwait.md) and was the mother of [Robert Braithwait](robert-braithwait.md). Her date of death is not known.
 
 ## Family
 
@@ -26,4 +26,4 @@ children:
 
 ## Open questions
 
-- **Sandys** of **Esthwaite** vs **Westmorland** visitation pedigrees.
+- Where does she fit in the published pedigrees of the Sandys family of Esthwaite?

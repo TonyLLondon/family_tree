@@ -11,7 +11,7 @@ children:
 
 # Anna Epper
 
-**Anna Epper** married [Andreas Heinrich](andreas-heinrich.md) and was mother of [Aenderli Heinrich](aenderli-heinrich.md). No birth or death in the working-tree excerpt.
+Anna Epper married [Andreas Heinrich](andreas-heinrich.md) and was the mother of [Aenderli Heinrich](aenderli-heinrich.md). Her birth and death are not known.
 
 ## Family
 
@@ -24,4 +24,4 @@ children:
 
 ## Open questions
 
-- **Epper** as farm name vs patronymic.
+- No record naming her has been read.

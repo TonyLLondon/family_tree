@@ -18,14 +18,13 @@ siblings:
 
 # Emma Moran
 
-Daughter of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md) — **F116**.
+Emma Moran was a daughter of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md). Her dates are not known.
 
 ## Evidence
 
-- **Tree id:** — child of household **F116** ([William Moran](william-moran-i235.md) × [Hannah Walton](hannah-walton-i234.md)); **treeId** **I238** matches YAML.
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
+- Tree id: I238, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions
 
-- None beyond standard BMD/census for **1881** Holloway.
+- Her birth and later life, starting with the 1881 census for Holloway.

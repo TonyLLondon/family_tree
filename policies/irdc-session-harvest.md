@@ -23,10 +23,10 @@ Never commit `.env`, lease files, cookie headers, or chat logs that contain cred
 
 ## Browser (required for login)
 
-Use **browser-fleet** with named Chrome profile **`family-tree`**. Call tools via **MCPBundles local MCP** (`mcpbundles local call browser-fleet …`), not Cursor preview tools. Port **9477** is optional and often down in embedded mode; the harvest script uses MCP, not HTTP `:9477`.
+Use **browser-fleet** with named Chrome profile **`irdc`** (its own, so it can run beside NLI and other browser jobs). Call tools via **MCPBundles local MCP** (`mcpbundles local call browser-fleet …`), not Cursor preview tools. Port **9477** is optional and often down in embedded mode; the harvest script uses MCP, not HTTP `:9477`.
 
 1. **`fleet_doctor`**
-2. **`scripts/irdc_search.py login --check`** — acquire profile `family-tree`, open `https://archive.irdc.ir/en/login` if `/api/bff/auth/user` is 401, fill `input[name=login]` and `input[name=password]`, click **Sign in**, then verify `auth/user`.
+2. **`scripts/irdc_search.py login --check`** — acquire profile `irdc`, open `https://archive.irdc.ir/en/login` if `/api/bff/auth/user` is 401, fill `input[name=login]` and `input[name=password]`, click **Sign in**, then verify `auth/user`.
 3. Run `search`, `record`, or `batch-priority`. Each API call is relayed through the leased tab with `credentials: "include"`.
 4. **`fleet_release`** when the harvest pass ends.
 
@@ -40,7 +40,7 @@ Use **browser-fleet** with named Chrome profile **`family-tree`**. Call tools vi
 .venv/bin/python scripts/irdc_search.py record --id <recordId>
 ```
 
-If login fails, confirm `.env` keys, then retry. Complete any headed challenge in the `family-tree` Chrome window if IRDC shows one.
+If login fails, confirm `.env` keys, then retry. Complete any headed challenge in the `irdc` Chrome window if IRDC shows one.
 
 ## Rate limits
 

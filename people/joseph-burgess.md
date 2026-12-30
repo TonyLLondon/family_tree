@@ -3,6 +3,7 @@ name: Joseph Burgess
 treeId: I86
 gedcom: "@I86@"
 born: 1735-11-14
+birth_place: Leicester, Leicestershire, England
 born_place: Leicester, Leicestershire
 died: 1807-03-26
 death_place: Leicester, Leicestershire

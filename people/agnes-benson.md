@@ -1,6 +1,9 @@
 ---
 name: Agnes Benson
 treeId: I618
+birth_place: Longriggs, Lancashire, England
+died: 1694-07-05
+death_place: Swarthmoor, Lancashire, England
 born_place: Longriggs, Lancashire, England
 sex: female
 spouses:

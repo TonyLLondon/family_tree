@@ -14,6 +14,8 @@ also_known_as:
   - Susanne Chanevaz
 died: 1786-01-18
 death_place: Aubonne, Vaud, Switzerland
+children:
+  - louis-montagnon
 ---
 
 # Jaqueline Suzanne Chenevard

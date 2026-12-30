@@ -1,37 +1,41 @@
-# Baptisms of the White and Byrne children, Carlow, 1837–1843
+# Baptisms of the White and Byrne children, Carlow, 1837–1845
 
-FamilySearch index (Ireland, Catholic Parish Registers, 1740–1900), plus **NLI register folios** for Carlow RC parish **0697** (browser-fleet screenshots). FamilySearch film images remain centre-restricted at home.
+FamilySearch index (Ireland, Catholic Parish Registers, 1740–1900), with the register pages held by the National Library of Ireland (Carlow parish 0697).
 
-| Child | Baptised at Carlow | Father as indexed | Mother as indexed | Record |
-|---|---|---|---|---|
-| Mathew Laurence | 29 September 1837 | Mathew Esmond White | Cath Byrne | 6N1D-4L4S |
-| Mary Anne Jane | 12 December 1838 | Maathew Edmond White | Catherine Byrne | 6JHG-TQ1Y |
-| Frederick John | 24 June 1840 | Mathew E. White | Catherine Byrne | 6N2D-Y6LM |
-| Frances Victor | 25 November 1840 | Mathew E White | Catherine Byrne | 6JWG-J1VX |
-| **William** | **29 September 1843** | Mathew White | Cathe Byrne | 6N1D-FNH3 |
+| Child | Baptised at Carlow | Register | FamilySearch record |
+|---|---|---|---|
+| Mathew Laurence | 29 September 1837 | Page 33, No. 162 | 6N1D-4L4S |
+| Mary Anne Jane | 12 December 1838 | Page 42, No. 214 | 6JHG-TQ1Y |
+| Frances Victorina or Victoria | 25 November 1840 | Page 56, No. 124 | 6JWG-J1VX |
+| Mary Anne | 12 May 1842 | Page 69, No. 110 | 6NVY-PB6Z |
+| **William** | **29 September 1843** | Page 84, No. 281 | 6N1D-FNH3 |
+| Frederick John | 24 June 1845 | Page 100, unnumbered | 6N2D-Y6LM (indexed as 1840) |
 
-William's entry: image 3:1:3Q9M-CSR6-9HB4-3. **Register read (partial):** [transcription-nli-baptism-william-1843.md](transcription-nli-baptism-william-1843.md) from [nli-04193-04-page-083-entry.png](nli-04193-04-page-083-entry.png). A legible **29 Sept** **William** line names parents **Arthur** & **Mary** at Pollerton, not Matthew White and Catherine Byrne on this crop — index link still open.
+All six entries were read on the register pages on 30 December 2026.
 
-## NLI register (images via browser)
+## The register
 
-Carlow RC parish id **0697**. Catholic register microfilm **04193**:
+**William:** entered late among the October baptisms and marked "omitted Sept 29". Parents Mathew E White and Cath^e^ Byrne; sponsors Rev. Miles Murphy and Caroline White; residence Chapel Lane. [Transcription and image](transcription-nli-baptism-william-1843.md).
+
+**The other five children:** [transcriptions and images](transcription-nli-baptisms-white-children-1837-1845.md).
+
+**The parents' marriage:** found at [Wexford, 20 September 1832](../1832-marriage-white-byrne-wexford/reference.md). It is not in the Carlow register between October 1831 and October 1837. [Search of those pages](transcription-nli-marriages-carlow-1831-1837.md). IrishGenealogy.ie's church marriage index has no entry for Matthew White, Carlow, 1825 to 1840.
 
 | Volume | NLI id | Register | Dates |
 |--------|--------|----------|--------|
 | 04193 / 04 | vtls000634426 | Baptisms | 22 Aug 1834 – 29 Jun 1845 |
 | 04193 / 05 | vtls000634425 | Marriages | 1 Jan 1820 – 17 Jun 1845 |
 
-William (1843) and the indexed siblings fall in **04193/04**. Parents' marriage, if at Carlow, should be in **04193/05**. Harvest via [`scripts/nli_registers.py`](../../../scripts/nli_registers.py) (`parish 0697`, `capture vtls000634426 --page N`). NLI tiles are viewer-only (`iserver.nli.ie`); fleet screenshots are the local evidence copy.
-
-### Parents’ marriage (04193 / 05)
-
-Marriage volume **vtls000634425**: the NLI event filter places 1835 to 1837 on viewer folios 29 to 34. The captures show only the upper part of each page, so these folios have **not** been fully searched for Mathew White and Catherine Byrne. The IrishGenealogy.ie church marriage index returned no hit for Matthew White, Carlow, 1825 to 1840.
+In the baptism volume, 1837 is on viewer pages 26 to 35, 1838 on 35 to 42, 1839 on 42 to 50 and 1840 on 50 to 57. Pages are saved with [`scripts/nli_registers.py`](../../../scripts/nli_registers.py).
 
 ## What it shows
 
-- William was born by 29 September 1843, the son of Mathew White and Catherine Byrne.
+- William was born by 29 September 1843, the son of Mathew E White and Catherine Byrne.
+- The family's address is Chapel Lane, Carlow, in every entry from 1837 to 1843.
 - Frances matches the Fannie who died in 1864 aged 24 on the [family gravestone](../killeshin-holy-cross-white-byrne-gravestone/reference.md).
-- Frederick and Frances are indexed five months apart, so one date or entry needs checking against the register.
+- Sponsors include Anne Esmond, Laurence E. White junior and Henry F. Redmond. The first two fit the Esmonde connection in the tree, but no entry states a relationship.
+- Two sons on the gravestone are outside this list: Esmonde Thomas, born about 1834 or 1835, and Henry Redmond, born about November 1846, after this volume ends.
+- An 1869 [marriage notice](../1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md) calls William the third son. That fits Esmonde Thomas, Mathew Laurence, then William, with Frederick younger.
 
 ## People
 

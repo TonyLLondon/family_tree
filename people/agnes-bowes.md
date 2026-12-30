@@ -14,7 +14,7 @@ children:
 
 # Agnes Bowes
 
-**Agnes Bowes** was born about **1548** at **Sockburn**, **Yorkshire**. She married [John Conyers, of Sockburne](john-conyers.md) **1564** at **Sockburn** and was mother of [Jane Conyers](jane-conyers.md). She died **12 February 1597**. **NOTE** blocks in the working tree point at web trees—secondary only.
+Agnes Bowes was born about 1548 at Sockburn. She married [John Conyers, of Sockburne](john-conyers.md) there in 1564 and was the mother of [Jane Conyers](jane-conyers.md). She died on 12 February 1597. These dates come from shared online family trees, and no record of them has been read.
 
 ## Family
 
@@ -23,8 +23,8 @@ children:
 
 ## Evidence
 
-- **Tree id:** **I478** — union **F194**; FamilySearch **GWXK-SP3**; **Geni** in **SOUR**.
+- Tree id: I478, union F194. The dates come from shared trees on FamilySearch (GWXK-SP3) and Geni.
 
 ## Open questions
 
-- **Bowes** of **Barnard Castle** vs this **Sockburn** line—wills or parish proof.
+- Did she belong to the Bowes family of Barnard Castle? A will or parish record is needed.

@@ -2,6 +2,9 @@
 name: William Brathwaite (of Hawkshead)
 treeId: I619
 born: 1614-10-02
+birth_place: Hawkshead, Lancashire, England
+died: 1689-04
+death_place: Swarthmoor, Lancashire, England
 born_place: Hawkshead, Lancashire, England
 sex: male
 spouses:

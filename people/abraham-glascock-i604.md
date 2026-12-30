@@ -18,7 +18,7 @@ children:
 
 # Abraham Glascock (~1703–~1738)
 
-**Abraham Glascock** (early-18th-century spelling) married in **1733** at **Bishop’s Stortford**; the structured tree makes him father of **[Abraham Glasscock](abraham-glasscock-i602.md)** (bapt. 1735), who in turn married **Mary Thompson** and fathered **[John Glasscock](john-glasscock-i600.md)**.
+**Abraham Glascock** (early-18th-century spelling) married in **1733** at **Bishop’s Stortford**. He was the father of **[Abraham Glasscock](abraham-glasscock-i602.md)** (bapt. 1735), who in turn married **Mary Thompson** and fathered **[John Glasscock](john-glasscock-i600.md)**.
 
 ## Family
 

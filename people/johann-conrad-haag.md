@@ -1,6 +1,7 @@
 ---
 name: Johann Conrad Haag
 treeId: I628
+birth_place: Hüttwilen, Thurgau, Switzerland
 sex: male
 spouses:
   - anna-barbara-erbig

@@ -7,6 +7,8 @@ birth_place: County Wicklow, Ireland
 died: 1856-04-25
 death_place: County Carlow, Ireland
 sex: female
+father: thomas-byrne-of-killoughter
+mother: margaret-byrne-of-killoughter
 spouses:
   - matthew-esmond-white
 children:
@@ -15,7 +17,7 @@ children:
 
 # Catherine Byrne
 
-Mother of [William O'Byrne White](william-obyrne-white.md). She connects the **White** surname to **County Wicklow** on her birth side and **County Carlow** on her death side—geographically tight **Leinster** movement typical of small-farmer and professional families before the **Famine** and post-Famine decades.
+Mother of [William O'Byrne White](william-obyrne-white.md). She was the second daughter and co-heir of [Thomas Byrne](thomas-byrne-of-killoughter.md) of Killoughter House, County Wicklow, and his wife [Margaret](margaret-byrne-of-killoughter.md), who had inherited the house from an uncle.
 
 ## Life
 
@@ -24,21 +26,26 @@ Mother of [William O'Byrne White](william-obyrne-white.md). She connects the **W
 
 ![Holy Cross Church and graveyard, Killeshin, County Laois](../media/context/killeshin/holy-cross-church-graveyard-killeshin-co-laois.png)
 
-She and [Matthew Esmond White](matthew-esmond-white.md) had children baptised at Carlow from 1837 to 1843, among them [William](william-obyrne-white.md) on 29 September 1843. Matthew died at Carlow in **1866**.
+She married [Matthew Esmond White](matthew-esmond-white.md) at [Wexford on 20 September 1832](../sources/corpus/1832-marriage-white-byrne-wexford/reference.md). They had six children baptised at Carlow between 1837 and 1845, among them [William](william-obyrne-white.md) on 29 September 1843. The family lived in Chapel Lane. Two more sons are named on the family gravestone: Esmonde Thomas, born about 1834 or 1835, and Henry Redmond, who died in August 1847 aged nine months. Matthew was physician to the Carlow Lunatic Asylum, and from 1848 its manager. He died there in **1866**.
 
 ## Family
 
+- Parents: [Thomas Byrne](thomas-byrne-of-killoughter.md) and [Margaret](margaret-byrne-of-killoughter.md).
 - Husband: [Matthew Esmond White](matthew-esmond-white.md).
 - Son: [William O'Byrne White](william-obyrne-white.md).
 
 ## Evidence
 
-- [Carlow baptisms, 1837–1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md): mother of five children, including William.
+- [Marriage at Wexford, 20 September 1832](../sources/corpus/1832-marriage-white-byrne-wexford/reference.md): Mathew Esmond White to Cathe Byrne.
+- [Carlow baptisms, 1837–1845](../sources/corpus/1843-baptism-william-white-carlow/reference.md): mother of six children baptised there ([the other five entries](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptisms-white-children-1837-1845.md)). William's [register entry](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptism-william-1843.md) names her and gives the family's address as Chapel Lane.
+
+- [Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md): her father, in the entries for both White of Scarnagh and Redmond of Killoughter.
+
 **Tree id:**
-- **treeId** **I328** — union **F157**.
+- I328, union F157.
 - [Gravestone at Holy Cross, Killeshin (transcription)](../sources/corpus/killeshin-holy-cross-white-byrne-gravestone/reference.md): names her as born Byrne and wife of Dr Mathew Esmonde White.
 
 ## Open questions
 
-- **Byrne** townland of origin (Wicklow civil parishes are dense—need tithe or Griffith’s link).
+- Her baptism, probably in the Wicklow area about 1805.
 - A photograph of the gravestone, and a burial entry for 1856.

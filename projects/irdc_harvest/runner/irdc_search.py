@@ -40,7 +40,7 @@ COOKIE_FILE = RUNNER_DIR / ".irdc_cookies"
 IRDC_ORIGIN = "https://archive.irdc.ir"
 IRDC_LOGIN_URL = IRDC_ORIGIN + "/en/login"
 FLEET_DEFAULT = "http://127.0.0.1:9477"
-FLEET_PROFILE = "family-tree"
+FLEET_PROFILE = "irdc"
 FLEET_OWNER = "family-tree-irdc"
 MCP_FLEET = ("mcpbundles", "local", "call", "browser-fleet")
 
@@ -101,7 +101,7 @@ OTHER_HIT_RECORD_IDS = [
 ]
 
 FLEET_CHROME_COOKIES = (
-    Path.home() / ".browser-fleet/profiles/named/family-tree/Default/Cookies"
+    Path.home() / ".browser-fleet/profiles/named/irdc/Default/Cookies"
 )
 
 PRIORITY_RECORD_IDS = [
@@ -330,7 +330,7 @@ class IrdcClient:
                 raise RuntimeError(
                     f"{path} → HTTP 429 person_check_required. "
                     "Open https://archive.irdc.ir/en/panel/account/person-check "
-                    "in the family-tree fleet profile, answer the six-digit picture, then retry."
+                    "in the irdc fleet profile, answer the six-digit picture, then retry."
                 )
             if status == 429 and attempt < 4:
                 wait = 8 * (attempt + 1)
@@ -465,11 +465,9 @@ def record_already_harvested(out_root: Path, expected_pages: int) -> bool:
     return images_ok >= len(saved)
 
 
-def search_params(q: str, page: int, per_page: int) -> str:
-    return (
-        f"/api/bff/search?q={quote(q)}&page={page}&per_page={per_page}"
-        "&sort=relevance&direction=desc"
-    )
+def search_params(q: str, page: int, per_page: int, *, oldest_first: bool = False) -> str:
+    order = "sort=date&direction=asc" if oldest_first else "sort=relevance&direction=desc"
+    return f"/api/bff/search?q={quote(q)}&page={page}&per_page={per_page}&{order}"
 
 
 def run_search(client: IrdcClient, args: argparse.Namespace) -> None:
@@ -480,7 +478,7 @@ def run_search(client: IrdcClient, args: argparse.Namespace) -> None:
     last_page = page
 
     while True:
-        path = search_params(q, page, per_page)
+        path = search_params(q, page, per_page, oldest_first=args.oldest_first)
         payload = client.get_json(path)
         pages.append({"page": page, "payload": payload})
         meta = payload.get("meta") or {}
@@ -954,7 +952,7 @@ def run_token_fleet(args: argparse.Namespace) -> None:
             textwrap.dedent(
                 """\
                 ERROR: Pass --lease, set IRDC_LEASE, or run:
-                  fm-browser-fleet.sh acquire --owner family-tree-etienne --profile family-tree
+                  fm-browser-fleet.sh acquire --owner family-tree-etienne --profile irdc
                 and save lease_token to runner/.irdc_lease"""
             ),
             file=sys.stderr,
@@ -970,7 +968,7 @@ def run_token_fleet(args: argparse.Namespace) -> None:
     status = probe.get("status")
     if status != 200:
         print(
-            f"ERROR: /api/bff/auth/user → {status}. Log into archive.irdc.ir in fleet profile family-tree.",
+            f"ERROR: /api/bff/auth/user → {status}. Log into archive.irdc.ir in fleet profile irdc.",
             file=sys.stderr,
         )
         sys.exit(1)
@@ -1037,7 +1035,7 @@ def run_token_mint(args: argparse.Namespace) -> None:
 
     if probe.get("status") != 200:
         print(
-            "ERROR: not logged into archive.irdc.ir in profile family-tree.",
+            "ERROR: not logged into archive.irdc.ir in profile irdc.",
             file=sys.stderr,
         )
         raise SystemExit(1)
@@ -1155,6 +1153,7 @@ def build_parser() -> argparse.ArgumentParser:
     sr.add_argument("-q", "--q", default=DEFAULT_QUERY)
     sr.add_argument("--page", type=int, default=1)
     sr.add_argument("--per-page", type=int, default=20)
+    sr.add_argument("--oldest-first", action="store_true", help="Sort by issue date, earliest first")
     sr.add_argument("--all-pages", action="store_true")
     sr.add_argument("-o", "--output")
     sr.set_defaults(func=lambda a: None)

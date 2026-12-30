@@ -4,8 +4,7 @@ treeId: I126
 gedcom: "@I126@"
 born: 1743-09-04
 birth_place: Zara, Dalmatia
-died: 1819
-death_place: before 1819
+died: BEF 1819
 sex: female
 father: marco-robustella
 mother: francesca-arcolin

@@ -27,7 +27,7 @@ Only in ***Yadgar* 1324 p12** in the vault (not in *Kāveh* no. 6):
 
 | Claim (AH) | Content |
 |------------|---------|
-| **Ramadan 1251** | **Master Ellis** mission; Burgess trading in **Tabriz**, met the envoy |
+| **Ramadan 1251** | **Sir Henry Ellis** mission; Burgess trading in **Tabriz**, met the envoy |
 | **Shaʿban 1251** | Mohammad Shah, promoting domestic goods, forbade courtiers/princes from buying **مال‌التجاره‌های برجیس**; customs said paid |
 | (undated) | **Three princes** came **at night** to **Burgess’s warehouse** and bought anyway; Burgess before the shah, gift, **Ellis** urged no complaint; shah reversed tone and ordered courtiers to buy the forbidden goods |
 | (attribution) | Baron **Korf** (Russian traveller-painter), early Mohammad Shah reign: Burgess importing English goods, trading in **Tabriz** |

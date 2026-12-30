@@ -2,6 +2,7 @@
 name: Marco Robustella
 treeId: I128
 gedcom: "@I128@"
+birth_place: Zara, Dalmatia
 sex: male
 spouses:
   - francesca-arcolin

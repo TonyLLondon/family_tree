@@ -2,4 +2,4 @@
 
 ![Notice](images/notice.png)
 
-> Le 10 : Stump, Théodore-Roger, fils de Etienne-Marc, médecin-dendiste, de Reval (Russie), domicilié à Téhéran (Perse), et de Henriette-Louise-Fernande, née Bottin.
+> Le 10 : Stump, Théodore-Roger, fils de Etienne-Marc, médecin-dendiste, de Reval (Russie), domicillé à Téhéran (Perse), et de Henriette-Louise-Fernande, née Bottin.

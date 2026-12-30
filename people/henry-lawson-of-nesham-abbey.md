@@ -15,7 +15,7 @@ children:
 
 # Henry Lawson, of Nesham Abbey
 
-Henry Lawson, of Nesham Abbey, was the husband of [Frances Conyers](frances-conyers.md) and father of [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md) among other children named in the same working-tree household. The working-tree excerpt used here does not fill in his own parents; Geni text cites further Lawson ascents not yet mirrored to `people/`.
+Henry Lawson, of Nesham Abbey in County Durham, was the husband of [Frances Conyers](frances-conyers.md) and the father of [James Lawson](james-lawson-of-nesham-abbey.md), among other children. His parents are not recorded here.
 
 ## Family
 
@@ -24,8 +24,8 @@ Henry Lawson, of Nesham Abbey, was the husband of [Frances Conyers](frances-cony
 
 ## Evidence
 
-- **Tree id:** **I529** — union **F200**; **Geni** **SOUR** in the working tree import.
+- Tree id: I529, union F200. The family comes from a shared tree on Geni.
 
 ## Open questions
 
-- Parents for Henry—recover on a full pass through his individual block in the working tree.
+- Who were his parents? Published pedigrees of the Lawson family should name them.

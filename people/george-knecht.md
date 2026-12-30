@@ -5,7 +5,7 @@ also_known_as:
   - Johann George Knecht
   - George Theodore Knecht (probate listing)
 born: ABT 1815
-birth_place: Wasserlos, Alzenau, Unterfranken, Bavaria, Germany (per 1864 naturalisation); Hesse-Nassau per later census
+birth_place: Wasserlos, Alzenau, Unterfranken, Bavaria, Germany
 died: 1898-09-28
 death_place: Paddington, London, England
 sex: male

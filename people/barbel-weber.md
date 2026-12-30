@@ -11,7 +11,7 @@ children:
 
 # Barbel Weber
 
-**Barbel Weber** married [Zacharias Schuemperli](zacharias-schuemperli.md) and was mother of [Anna Schuemperli](anna-schuemperli.md). The working-tree excerpt used here has no birth or death for her.
+Barbel Weber married [Zacharias Schuemperli](zacharias-schuemperli.md) and was the mother of [Anna Schuemperli](anna-schuemperli.md), baptised at Sulgen in 1608. Her birth and death are not known.
 
 ## Family
 
@@ -27,4 +27,4 @@ children:
 
 ## Open questions
 
-- **Weber** as occupational surname density in **Sulgen** parish.
+- Which Weber family of the Sulgen parish did she come from?

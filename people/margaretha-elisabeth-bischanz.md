@@ -2,6 +2,7 @@
 name: Margaretha Elisabeth Bischanz
 treeId: I309
 gedcom: "@I309@"
+birth_place: Estonia
 also_known_as:
   - Bischantz (Geni)
 sex: female

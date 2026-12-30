@@ -3,7 +3,9 @@ name: Anna Saginian
 treeId: I80
 gedcom: "@I80@"
 born: ~1830 (approximate from narrative)
+birth_place: Tabrīz, Iran
 died: 8 January 1892, Tehran (Wright 1998)
+death_place: Tehran, Iran
 ignore_gedcom_death: true
 born_alt: 1815 (import — conflicts with narrative ~1830)
 sex: female

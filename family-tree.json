@@ -200,6 +200,12 @@
       "deathDate": "1997",
       "birthPlace": "Tehran, Iran",
       "deathPlace": "Lausanne, Switzerland",
+      "residences": [
+        {
+          "place": "Geneva, Switzerland",
+          "period": "1930"
+        }
+      ],
       "personPage": "people/robert-marc-murard-stump.md",
       "role": "Le Rosey — art and tennis teacher; artist",
       "sex": "M"
@@ -270,9 +276,8 @@
         "F58"
       ],
       "birthDate": "1807-11-11",
-      "deathDate": "1878",
-      "birthPlace": "Sindol, Carniola",
-      "deathPlace": "before 1878",
+      "deathDate": "BEF 1878",
+      "birthPlace": "Sindol, Carniola (Kranjska), Austria",
       "alsoKnownAs": [
         "Biagio ZERAUSCHEK"
       ],
@@ -287,9 +292,8 @@
         "F58"
       ],
       "birthDate": "1825-02-01",
-      "deathDate": "1878",
+      "deathDate": "BEF 1878",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1878",
       "personPage": "people/antonia-maria-guerino.md",
       "sex": "F"
     },
@@ -412,9 +416,8 @@
         "F15"
       ],
       "birthDate": "1736",
-      "deathDate": "1811",
+      "deathDate": "BEF 1811",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1811",
       "personPage": "people/maddelena-plarino.md",
       "sex": "F"
     },
@@ -443,9 +446,8 @@
         "F56"
       ],
       "birthDate": "1743-09-04",
-      "deathDate": "1819",
+      "deathDate": "BEF 1819",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1819",
       "personPage": "people/maria-teresa-robustella.md",
       "sex": "F",
       "birthLinkStatus": "unconfirmed"
@@ -479,9 +481,8 @@
       "spouseUnionIds": [
         "F64"
       ],
-      "deathDate": "1766",
+      "deathDate": "BEF 1766",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1766",
       "personPage": "people/pietro-plarino.md",
       "sex": "M"
     },
@@ -505,9 +506,8 @@
       "spouseUnionIds": [
         "F65"
       ],
-      "deathDate": "1777",
+      "deathDate": "BEF 1777",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1777",
       "personPage": "people/antonio-coltelli.md",
       "sex": "M"
     },
@@ -518,9 +518,8 @@
       "spouseUnionIds": [
         "F66"
       ],
-      "deathDate": "1777",
+      "deathDate": "BEF 1777",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1777",
       "personPage": "people/giacomo-sandri.md",
       "sex": "M"
     },
@@ -617,7 +616,7 @@
         "F69"
       ],
       "birthDate": "1829-05-06",
-      "birthPlace": "Nice, Saint-Barthélemy",
+      "birthPlace": "Nice (Saint-Barthélemy), Alpes-Maritimes, France",
       "personPage": "people/charles-bottin.md",
       "role": "Carolus b. 1829 S. Bartolomeo; Carlo falegname on Julien 1853 act",
       "sex": "M"
@@ -1873,7 +1872,8 @@
       "sex": "M",
       "birthLinkStatus": "unconfirmed",
       "birthPlace": "Luton, Bedfordshire, England",
-      "personPage": "people/lenard-brown-i221.md"
+      "personPage": "people/lenard-brown-i221.md",
+      "birthDate": "ABT 1753"
     },
     "I222": {
       "id": "I222",
@@ -2950,9 +2950,8 @@
         "F15"
       ],
       "birthDate": "1744-10-01",
-      "deathDate": "1811",
+      "deathDate": "BEF 1811",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1811",
       "personPage": "people/luigi-anzolo-alloisio-addobbati.md",
       "sex": "M"
     },
@@ -3001,8 +3000,8 @@
       ],
       "birthDate": "1774-02-11",
       "deathDate": "1831-08-07",
-      "birthPlace": "Leal",
-      "deathPlace": "Reval",
+      "birthPlace": "Lihula (Leal), Lääne County, Estonia",
+      "deathPlace": "Tallinn (Reval), Harju County, Estonia",
       "alsoKnownAs": [
         "Johann Jakob Eylandt",
         "Jacob Eyland"
@@ -3020,8 +3019,8 @@
       ],
       "birthDate": "1779-03",
       "deathDate": "1823-02-23",
-      "birthPlace": "Viljandi",
-      "deathPlace": "Reval",
+      "birthPlace": "Viljandi (Fellin), Viljandi County, Estonia",
+      "deathPlace": "Tallinn (Reval), Harju County, Estonia",
       "personPage": "people/maria-elisabeth-busse.md",
       "sex": "F"
     },
@@ -3034,8 +3033,8 @@
       ],
       "birthDate": "1743-09-25",
       "deathDate": "1826-03-31",
-      "birthPlace": "Haggers",
-      "deathPlace": "Viljandi",
+      "birthPlace": "Hageri (Haggers), Harju County, Estonia",
+      "deathPlace": "Viljandi (Fellin), Viljandi County, Estonia",
       "personPage": "people/carl-gustav-eylandt.md",
       "sex": "M"
     },
@@ -3048,7 +3047,7 @@
       ],
       "birthDate": "1744",
       "deathDate": "1819",
-      "birthPlace": "Haggers",
+      "birthPlace": "Hageri (Haggers), Harju County, Estonia",
       "deathPlace": "Kirrefer, Livland, Estonia",
       "personPage": "people/margarete-elisabeth-wiedau.md",
       "sex": "F"
@@ -3063,8 +3062,8 @@
       ],
       "birthDate": "1748-05-08",
       "deathDate": "1803-03",
-      "birthPlace": "Tallinn",
-      "deathPlace": "Viljandi",
+      "birthPlace": "Tallinn (Reval), Harju County, Estonia",
+      "deathPlace": "Viljandi (Fellin), Viljandi County, Estonia",
       "personPage": "people/ernst-gottlieb-busse.md",
       "sex": "M"
     },
@@ -3091,8 +3090,8 @@
       ],
       "birthDate": "1727-10-23",
       "deathDate": "1757-03-19",
-      "birthPlace": "Tallinn",
-      "deathPlace": "Tallinn",
+      "birthPlace": "Tallinn (Reval), Harju County, Estonia",
+      "deathPlace": "Tallinn (Reval), Harju County, Estonia",
       "alsoKnownAs": [
         "Jürgen Busse (Geni)"
       ],
@@ -3158,8 +3157,8 @@
       ],
       "birthDate": "1713",
       "deathDate": "1766-11-20",
-      "birthPlace": "Riga",
-      "deathPlace": "Kirrefer",
+      "birthPlace": "Riga, Latvia",
+      "deathPlace": "Kirbla (Kirrefer), Lääne County, Estonia",
       "personPage": "people/caspar-martin-i-eylandt.md",
       "sex": "M"
     },
@@ -3343,7 +3342,7 @@
       "birthDate": "1790",
       "deathDate": "1864/1865 or 1867, Tabriz",
       "birthPlace": "Tbilisi, Georgia",
-      "deathPlace": "Tabriz, Iran (buried Surb Astvatsatsin)",
+      "deathPlace": "Tabriz, Iran",
       "era": "Qajar",
       "alsoKnownAs": [
         "Mayor Khan",
@@ -3367,27 +3366,35 @@
           "place": "Isfahan, Iran",
           "period": "c. 1834"
         }
-      ]
+      ],
+      "burialPlace": "Surb Astvatsatsin, Tabriz, Iran"
     },
     "I327": {
       "id": "I327",
       "displayName": "Matthew WHITE",
-      "birthUnionId": "F158",
+      "birthUnionId": "F292",
       "spouseUnionIds": [
         "F157"
       ],
-      "birthDate": "1802",
+      "birthDate": "1801-08-05",
       "deathDate": "1866-06-26",
       "birthPlace": "Wexford, County Wexford, Ireland",
       "deathPlace": "Carlow, Carlow, County Carlow, Ireland",
       "personPage": "people/matthew-esmond-white.md",
       "sex": "M",
-      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland"
+      "role": "Physician; Resident Superintendent of Carlow Lunatic Asylum",
+      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland",
+      "residences": [
+        {
+          "place": "Carlow Town, County Carlow, Ireland",
+          "period": "1836–1866"
+        }
+      ]
     },
     "I328": {
       "id": "I328",
       "displayName": "Catherine BYRNE",
-      "birthUnionId": null,
+      "birthUnionId": "F302",
       "spouseUnionIds": [
         "F157"
       ],
@@ -3397,7 +3404,13 @@
       "deathPlace": "County Carlow, Ireland",
       "personPage": "people/catherine-byrne.md",
       "sex": "F",
-      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland"
+      "burialPlace": "Holy Cross Church graveyard, Killeshin, County Laois, Ireland",
+      "residences": [
+        {
+          "place": "Carlow Town, County Carlow, Ireland",
+          "period": "1837–1856"
+        }
+      ]
     },
     "I329": {
       "id": "I329",
@@ -3410,7 +3423,7 @@
       "birthPlace": "Ireland",
       "personPage": "people/mathew-white.md",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "deathDate": "ABT 3 DEC 1791"
     },
     "I33": {
       "id": "I33",
@@ -3426,11 +3439,11 @@
     "I330": {
       "id": "I330",
       "displayName": "Mary ESMONDE",
-      "birthUnionId": null,
+      "birthUnionId": "F293",
       "spouseUnionIds": [
         "F158"
       ],
-      "birthDate": "1760",
+      "birthDate": "BEF 1757",
       "deathDate": "1824",
       "birthPlace": "Ballynastra, Ireland",
       "personPage": "people/mary-esmonde.md",
@@ -3588,17 +3601,20 @@
       "id": "I343",
       "displayName": "Lawrence WHITE",
       "birthUnionId": "F158",
-      "spouseUnionIds": [],
+      "spouseUnionIds": [
+        "F292"
+      ],
       "birthDate": "ABT 1777",
       "deathDate": "FEB 1845",
       "birthPlace": "Wexford, County Wexford, Ireland",
       "deathPlace": "Ireland",
-      "sex": "M"
+      "sex": "M",
+      "personPage": "people/lawrence-esmonde-white.md"
     },
     "I344": {
       "id": "I344",
       "displayName": "Lawrence WHITE",
-      "birthUnionId": null,
+      "birthUnionId": "F304",
       "spouseUnionIds": [
         "F161"
       ],
@@ -3798,11 +3814,7 @@
       "displayName": "Jane CONYERS",
       "birthUnionId": "F194",
       "spouseUnionIds": [
-        "F166",
-        "F195",
-        "F196",
-        "F197",
-        "F198"
+        "F166"
       ],
       "birthDate": "1570",
       "birthPlace": "Sockburn, Durham, England",
@@ -3894,7 +3906,7 @@
       ],
       "birthDate": "1688",
       "deathDate": "1760-01-18",
-      "birthPlace": "Limerick City, County Limerick, barony of Connello Lower, Munster",
+      "birthPlace": "County Limerick, Ireland",
       "deathPlace": "Limerick, Munster, Ireland",
       "personPage": "people/john-lysaght-roche.md",
       "role": "Merchant prince, Limerick; West Indies trader",
@@ -3921,7 +3933,6 @@
       "id": "I365",
       "displayName": "Philip STACKPOLE",
       "birthUnionId": "F175",
-      "birthLinkStatus": "unconfirmed",
       "spouseUnionIds": [
         "F171"
       ],
@@ -4052,17 +4063,16 @@
         "F175"
       ],
       "personPage": "people/christian-macmahon.md",
-      "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "sex": "F"
     },
     "I374": {
       "id": "I374",
       "displayName": "Nicholas STACKPOLE",
-      "birthUnionId": null,
+      "birthUnionId": "F313",
       "spouseUnionIds": [
         "F176"
       ],
-      "deathDate": "1622",
+      "deathDate": "JAN 1623",
       "personPage": "people/nicholas-stackpole.md",
       "sex": "M",
       "residences": [
@@ -4159,7 +4169,7 @@
     },
     "I381": {
       "id": "I381",
-      "displayName": "Lacy",
+      "displayName": "Miss LACY",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F180"
@@ -4256,9 +4266,8 @@
       "spouseUnionIds": [
         "F182"
       ],
-      "deathDate": "1850",
+      "deathDate": "BEF 1850",
       "birthPlace": "Zara, Dalmatia",
-      "deathPlace": "before 1850",
       "personPage": "people/biagio-zerauschek.md",
       "sex": "M"
     },
@@ -4707,7 +4716,7 @@
         "F188"
       ],
       "birthDate": "1830-06-16",
-      "birthPlace": "Llywel",
+      "birthPlace": "Llywel (Trecastle), Breconshire, Wales",
       "personPage": "people/thomas-griffiths.md",
       "sex": "M"
     },
@@ -5373,55 +5382,17 @@
     },
     "I484": {
       "id": "I484",
-      "displayName": "Sir. John",
+      "displayName": "John CONYERS",
       "birthUnionId": "F194",
       "spouseUnionIds": [],
       "birthDate": "1570",
       "deathDate": "1634-06-30",
       "birthPlace": "Sockburn, Durham, England",
       "deathPlace": "East Riding, Yorkshire, England",
-      "sex": "M"
-    },
-    "I485": {
-      "id": "I485",
-      "displayName": "James LAWSON",
-      "birthUnionId": "F195",
-      "spouseUnionIds": [],
-      "deathDate": "1628-02-16",
-      "deathPlace": "North Yorkshire, England, United Kingdom",
-      "sex": "M"
-    },
-    "I486": {
-      "id": "I486",
-      "displayName": "Unknown",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F195"
-      ],
-      "sex": "M"
-    },
-    "I487": {
-      "id": "I487",
-      "displayName": "Ann LAWSON",
-      "birthUnionId": "F196",
-      "spouseUnionIds": [],
-      "sex": "F"
-    },
-    "I488": {
-      "id": "I488",
-      "displayName": "Unknown",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F196"
-      ],
-      "sex": "M"
-    },
-    "I489": {
-      "id": "I489",
-      "displayName": "George LAWSON",
-      "birthUnionId": "F197",
-      "spouseUnionIds": [],
-      "sex": "M"
+      "sex": "M",
+      "alsoKnownAs": [
+        "Sir John Conyers"
+      ]
     },
     "I49": {
       "id": "I49",
@@ -5434,32 +5405,6 @@
       "deathDate": "2003-05-04",
       "birthPlace": "Palermo, Palermo, Sicily, Italy",
       "deathPlace": "Florence, Italy",
-      "sex": "M"
-    },
-    "I490": {
-      "id": "I490",
-      "displayName": "Unknown",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F197"
-      ],
-      "sex": "M"
-    },
-    "I491": {
-      "id": "I491",
-      "displayName": "Ralph LAWSON",
-      "birthUnionId": "F198",
-      "spouseUnionIds": [],
-      "deathDate": "1620",
-      "sex": "M"
-    },
-    "I492": {
-      "id": "I492",
-      "displayName": "Unknown",
-      "birthUnionId": null,
-      "spouseUnionIds": [
-        "F198"
-      ],
       "sex": "M"
     },
     "I493": {
@@ -5621,8 +5566,8 @@
       "spouseUnionIds": [],
       "birthDate": "1847-11-05",
       "deathDate": "1908-01-22",
-      "birthPlace": "Reval",
-      "deathPlace": "Reval",
+      "birthPlace": "Tallinn (Reval), Harju County, Estonia",
+      "deathPlace": "Tallinn (Reval), Harju County, Estonia",
       "alsoKnownAs": [
         "Eugen Edmund Eduard Erbe"
       ],
@@ -5970,17 +5915,6 @@
       "spouseUnionIds": [],
       "birthDate": "1575",
       "deathDate": "1576",
-      "sex": "M"
-    },
-    "I538": {
-      "id": "I538",
-      "displayName": "James Unknown",
-      "birthUnionId": "F200",
-      "spouseUnionIds": [],
-      "birthDate": "JUL 1575",
-      "deathDate": "1631-10-20",
-      "birthPlace": "Neesham, Durham, England, United Kingdom",
-      "deathPlace": "England, United Kingdom",
       "sex": "M"
     },
     "I539": {
@@ -6475,9 +6409,8 @@
       "spouseUnionIds": [
         "F32"
       ],
-      "deathDate": "1822",
+      "deathDate": "BEF 1822",
       "birthPlace": "Croatia",
-      "deathPlace": "before 1822",
       "personPage": "people/giovanni-battista-carobbi.md",
       "sex": "M"
     },
@@ -6601,6 +6534,12 @@
       "alsoKnownAs": [
         "Henriette Louise Bottin"
       ],
+      "residences": [
+        {
+          "place": "Geneva, Switzerland",
+          "period": "1930"
+        }
+      ],
       "personPage": "people/henriette-bottin.md",
       "role": "Daughter of Fanny + Julien; married Étienne Stump",
       "sex": "F"
@@ -6613,7 +6552,7 @@
         "F38"
       ],
       "birthDate": "1853-06-29",
-      "birthPlace": "Nice, Saint-Barthélemy",
+      "birthPlace": "Nice (Saint-Barthélemy), Alpes-Maritimes, France",
       "era": "Late Qajar – early 20th c.",
       "personPage": "people/julien-bottin.md",
       "role": "Engineer; Ministry of War",
@@ -7840,7 +7779,7 @@
         "F241"
       ],
       "birthDate": "~1787",
-      "birthPlace": "Cayo",
+      "birthPlace": "Caio (Cynwyl Gaeo), Carmarthenshire, Wales",
       "alsoKnownAs": [
         "Margaret GRIFFITHS"
       ],
@@ -8259,7 +8198,8 @@
       "deathDate": "1856",
       "birthPlace": "Chile",
       "personPage": "people/ignacio-perez-1806.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "1806"
     },
     "I703": {
       "id": "I703",
@@ -8426,10 +8366,8 @@
       "id": "I722",
       "displayName": "Pedro LORCA",
       "birthUnionId": null,
-      "spouseUnionIds": [
-        "F264"
-      ],
-      "birthDate": "1770",
+      "spouseUnionIds": [],
+      "birthDate": "~1770",
       "birthPlace": "Chile",
       "personPage": "people/pedro-lorca-1770s.md",
       "sex": "M"
@@ -8438,12 +8376,11 @@
       "id": "I723",
       "displayName": "Carlos CERPA",
       "birthUnionId": null,
-      "spouseUnionIds": [
-        "F264"
-      ],
+      "spouseUnionIds": [],
       "birthPlace": "Chile",
       "personPage": "people/carlos-cerpa-1720s.md",
-      "sex": "F"
+      "sex": "M",
+      "birthDate": "~1720"
     },
     "I730": {
       "id": "I730",
@@ -8489,13 +8426,13 @@
     },
     "I733": {
       "id": "I733",
-      "displayName": "Isabel Mora (civil persona Q2SG-D46H)",
+      "displayName": "Isabel MORA",
       "birthUnionId": null,
       "spouseUnionIds": [],
       "birthDate": "~1858",
       "deathDate": "1888-10-16",
       "birthPlace": "Chile",
-      "deathPlace": "Ránquil",
+      "deathPlace": "Ránquil (Agua Buena), Ñuble, Chile",
       "alsoKnownAs": [
         "Isabel Mora Flores (handwriting on civil film — see corpus)"
       ],
@@ -9206,6 +9143,411 @@
       ],
       "personPage": "people/jehanne-coppet.md",
       "sex": "F"
+    },
+    "I785": {
+      "id": "I785",
+      "displayName": "Jane PLUNKETT",
+      "birthUnionId": "F303",
+      "spouseUnionIds": [
+        "F292"
+      ],
+      "personPage": "people/jane-plunkett.md",
+      "sex": "F",
+      "deathDate": "MAR 1843"
+    },
+    "I786": {
+      "id": "I786",
+      "displayName": "James ESMONDE",
+      "birthUnionId": "F295",
+      "spouseUnionIds": [
+        "F293"
+      ],
+      "birthDate": "23 APR 1701",
+      "deathDate": "BET 1766 AND 1767",
+      "role": "7th Baronet Esmonde; officer in the French service",
+      "personPage": "people/james-esmonde-7th-baronet.md",
+      "sex": "M"
+    },
+    "I787": {
+      "id": "I787",
+      "displayName": "Ellice WHITE",
+      "birthUnionId": "F294",
+      "spouseUnionIds": [
+        "F293"
+      ],
+      "personPage": "people/ellice-white-of-pembrokestown.md",
+      "sex": "F"
+    },
+    "I788": {
+      "id": "I788",
+      "displayName": "Thomas WHITE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F294"
+      ],
+      "personPage": "people/thomas-white-of-pembrokestown.md",
+      "sex": "M"
+    },
+    "I789": {
+      "id": "I789",
+      "displayName": "Catharine DUIGNAN",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F294"
+      ],
+      "personPage": "people/catharine-duignan.md",
+      "sex": "F"
+    },
+    "I790": {
+      "id": "I790",
+      "displayName": "Laurence ESMONDE",
+      "birthUnionId": "F297",
+      "spouseUnionIds": [
+        "F295"
+      ],
+      "personPage": "people/laurence-esmonde-of-ballynastragh.md",
+      "sex": "M"
+    },
+    "I791": {
+      "id": "I791",
+      "displayName": "Elizabeth BROWNRIGG",
+      "birthUnionId": "F296",
+      "spouseUnionIds": [
+        "F295"
+      ],
+      "deathDate": "7 AUG 1713",
+      "personPage": "people/elizabeth-brownrigg.md",
+      "sex": "F"
+    },
+    "I792": {
+      "id": "I792",
+      "displayName": "Henry BROWNRIGG",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F296"
+      ],
+      "deathDate": "1723",
+      "personPage": "people/henry-brownrigg-of-wingfield.md",
+      "sex": "M"
+    },
+    "I793": {
+      "id": "I793",
+      "displayName": "Joan SYMES",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F296"
+      ],
+      "deathDate": "1740",
+      "personPage": "people/joan-symes.md",
+      "sex": "F"
+    },
+    "I794": {
+      "id": "I794",
+      "displayName": "James ESMONDE",
+      "birthUnionId": "F298",
+      "spouseUnionIds": [
+        "F297"
+      ],
+      "personPage": "people/james-esmonde-of-ballynastragh.md",
+      "sex": "M"
+    },
+    "I795": {
+      "id": "I795",
+      "displayName": "Barbara VINCENT",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F297"
+      ],
+      "personPage": "people/barbara-vincent.md",
+      "sex": "F"
+    },
+    "I796": {
+      "id": "I796",
+      "displayName": "Thomas ESMONDE",
+      "birthUnionId": "F300",
+      "spouseUnionIds": [
+        "F298"
+      ],
+      "deathDate": "AFT 1664",
+      "role": "1st Baronet Esmonde; Royalist general of horse",
+      "personPage": "people/thomas-esmonde-1st-baronet.md",
+      "sex": "M"
+    },
+    "I797": {
+      "id": "I797",
+      "displayName": "Ellice FITZGERALD",
+      "birthUnionId": "F299",
+      "spouseUnionIds": [
+        "F298"
+      ],
+      "deathDate": "16 JAN 1644",
+      "personPage": "people/ellice-fitzgerald.md",
+      "sex": "F"
+    },
+    "I798": {
+      "id": "I798",
+      "displayName": "John FITZGERALD",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F299"
+      ],
+      "personPage": "people/john-fitzgerald-of-dromana.md",
+      "sex": "M"
+    },
+    "I799": {
+      "id": "I799",
+      "displayName": "Laurence ESMONDE",
+      "birthUnionId": "F301",
+      "spouseUnionIds": [
+        "F300"
+      ],
+      "birthDate": "ABT 1570",
+      "deathDate": "1645",
+      "deathPlace": "Adamstown, County Wexford, Ireland",
+      "role": "Lord Esmonde, Baron of Limbrick; governor of Duncannon Fort",
+      "personPage": "people/laurence-esmonde-lord-esmonde.md",
+      "sex": "M"
+    },
+    "I800": {
+      "id": "I800",
+      "displayName": "Unknown O'FLAHERTY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F300"
+      ],
+      "personPage": "people/oflaherty-mother-of-thomas-esmonde.md",
+      "sex": "F"
+    },
+    "I801": {
+      "id": "I801",
+      "displayName": "Walter ESMONDE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F301"
+      ],
+      "personPage": "people/walter-esmonde-of-johnstown.md",
+      "sex": "M"
+    },
+    "I802": {
+      "id": "I802",
+      "displayName": "Margaret FURLONG",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F301"
+      ],
+      "personPage": "people/margaret-furlong.md",
+      "sex": "F"
+    },
+    "I803": {
+      "id": "I803",
+      "displayName": "Thomas BYRNE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F302"
+      ],
+      "personPage": "people/thomas-byrne-of-killoughter.md",
+      "sex": "M"
+    },
+    "I804": {
+      "id": "I804",
+      "displayName": "Margaret BYRNE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F302"
+      ],
+      "personPage": "people/margaret-byrne-of-killoughter.md",
+      "sex": "F"
+    },
+    "I805": {
+      "id": "I805",
+      "displayName": "Thomas PLUNKETT",
+      "birthUnionId": "F305",
+      "spouseUnionIds": [
+        "F303"
+      ],
+      "personPage": "people/thomas-plunkett-of-portmarnock.md",
+      "sex": "M"
+    },
+    "I806": {
+      "id": "I806",
+      "displayName": "Christiana FITZSIMON",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F303"
+      ],
+      "personPage": "people/christiana-fitzsimon.md",
+      "sex": "F"
+    },
+    "I807": {
+      "id": "I807",
+      "displayName": "William WHITE",
+      "birthUnionId": "F311",
+      "spouseUnionIds": [
+        "F304"
+      ],
+      "personPage": "people/william-white-of-scarnagh.md",
+      "sex": "M"
+    },
+    "I808": {
+      "id": "I808",
+      "displayName": "Margaret KAVANAGH",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F304"
+      ],
+      "personPage": "people/margaret-kavanagh.md",
+      "sex": "F"
+    },
+    "I809": {
+      "id": "I809",
+      "displayName": "Luke PLUNKETT",
+      "birthUnionId": "F306",
+      "spouseUnionIds": [
+        "F305"
+      ],
+      "deathDate": "APR 1755",
+      "personPage": "people/luke-plunkett-of-portmarnock-1755.md",
+      "sex": "M"
+    },
+    "I810": {
+      "id": "I810",
+      "displayName": "Frances CADDELL",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F305"
+      ],
+      "personPage": "people/frances-caddell.md",
+      "sex": "F"
+    },
+    "I811": {
+      "id": "I811",
+      "displayName": "Thomas PLUNKETT",
+      "birthUnionId": "F307",
+      "spouseUnionIds": [
+        "F306"
+      ],
+      "deathDate": "1728",
+      "personPage": "people/thomas-plunkett-of-portmarnock-1728.md",
+      "sex": "M"
+    },
+    "I812": {
+      "id": "I812",
+      "displayName": "Katherine KENNEDY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F306"
+      ],
+      "personPage": "people/katherine-kennedy.md",
+      "sex": "F"
+    },
+    "I813": {
+      "id": "I813",
+      "displayName": "Luke PLUNKETT",
+      "birthUnionId": "F308",
+      "spouseUnionIds": [
+        "F307"
+      ],
+      "deathDate": "BET 1682 AND 1683",
+      "personPage": "people/luke-plunkett-of-portmarnock-1683.md",
+      "sex": "M"
+    },
+    "I814": {
+      "id": "I814",
+      "displayName": "Josiah ST LAWRENCE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F307"
+      ],
+      "personPage": "people/josiah-st-lawrence.md",
+      "sex": "F"
+    },
+    "I815": {
+      "id": "I815",
+      "displayName": "William PLUNKETT",
+      "birthUnionId": "F309",
+      "spouseUnionIds": [
+        "F308"
+      ],
+      "deathDate": "2 DEC 1662",
+      "personPage": "people/william-plunkett-of-portmarnock.md",
+      "sex": "M"
+    },
+    "I816": {
+      "id": "I816",
+      "displayName": "Anne DUFFE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F308"
+      ],
+      "deathDate": "27 AUG 1666",
+      "personPage": "people/anne-duffe.md",
+      "sex": "F"
+    },
+    "I817": {
+      "id": "I817",
+      "displayName": "Luke PLUNKETT",
+      "birthUnionId": "F310",
+      "spouseUnionIds": [
+        "F309"
+      ],
+      "deathDate": "1636",
+      "role": "Dublin merchant",
+      "personPage": "people/luke-plunkett-of-portmarnock-1636.md",
+      "sex": "M"
+    },
+    "I818": {
+      "id": "I818",
+      "displayName": "Ellinor PANTING",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F309"
+      ],
+      "personPage": "people/ellinor-panting.md",
+      "sex": "F"
+    },
+    "I819": {
+      "id": "I819",
+      "displayName": "Henry PLUNKETT",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F310"
+      ],
+      "deathDate": "AFT 1568",
+      "role": "Mayor of Dublin, 1546",
+      "personPage": "people/henry-plunkett-mayor-of-dublin.md",
+      "sex": "M"
+    },
+    "I820": {
+      "id": "I820",
+      "displayName": "Elizabeth DILLON",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F310"
+      ],
+      "personPage": "people/elizabeth-dillon.md",
+      "sex": "F"
+    },
+    "I821": {
+      "id": "I821",
+      "displayName": "John WHITE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F311"
+      ],
+      "deathDate": "DEC 1685",
+      "personPage": "people/john-white-of-ballyellis.md",
+      "sex": "M"
+    },
+    "I823": {
+      "id": "I823",
+      "displayName": "Bartholomew STACKPOLE",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F313"
+      ],
+      "personPage": "people/bartholomew-stackpole.md",
+      "role": "Merchant and bailiff of Limerick, 1596",
+      "sex": "M"
     }
   },
   "unions": {
@@ -9947,7 +10289,8 @@
       "childIds": [
         "I135"
       ],
-      "marriageDate": null
+      "marriageDate": "20 SEP 1832",
+      "marriagePlace": "Wexford, County Wexford, Ireland"
     },
     "F158": {
       "id": "F158",
@@ -9956,10 +10299,9 @@
         "I330"
       ],
       "childIds": [
-        "I343",
-        "I327"
+        "I343"
       ],
-      "marriageDate": "1773"
+      "marriageDate": "12 MAR 1773"
     },
     "F159": {
       "id": "F159",
@@ -10416,50 +10758,6 @@
       ],
       "marriageDate": null
     },
-    "F195": {
-      "id": "F195",
-      "partnerIds": [
-        "I486",
-        "I357"
-      ],
-      "childIds": [
-        "I485"
-      ],
-      "marriageDate": null
-    },
-    "F196": {
-      "id": "F196",
-      "partnerIds": [
-        "I488",
-        "I357"
-      ],
-      "childIds": [
-        "I487"
-      ],
-      "marriageDate": null
-    },
-    "F197": {
-      "id": "F197",
-      "partnerIds": [
-        "I490",
-        "I357"
-      ],
-      "childIds": [
-        "I489"
-      ],
-      "marriageDate": null
-    },
-    "F198": {
-      "id": "F198",
-      "partnerIds": [
-        "I492",
-        "I357"
-      ],
-      "childIds": [
-        "I491"
-      ],
-      "marriageDate": null
-    },
     "F199": {
       "id": "F199",
       "partnerIds": [
@@ -10512,7 +10810,6 @@
         "I536",
         "I356",
         "I537",
-        "I538",
         "I539",
         "I540",
         "I545"
@@ -10750,7 +11047,7 @@
         "I463",
         "I471"
       ],
-      "marriageDate": "24 SEP 1849"
+      "marriageDate": null
     },
     "F3": {
       "id": "F3",
@@ -12181,15 +12478,6 @@
       ],
       "marriageDate": null
     },
-    "F264": {
-      "id": "F264",
-      "partnerIds": [
-        "I722",
-        "I723"
-      ],
-      "childIds": [],
-      "marriageDate": null
-    },
     "F266": {
       "id": "F266",
       "partnerIds": [
@@ -12462,6 +12750,234 @@
       "childIds": [
         "I782"
       ]
+    },
+    "F292": {
+      "id": "F292",
+      "partnerIds": [
+        "I343",
+        "I785"
+      ],
+      "childIds": [
+        "I327"
+      ],
+      "marriageDate": "JUL 1800"
+    },
+    "F293": {
+      "id": "F293",
+      "partnerIds": [
+        "I786",
+        "I787"
+      ],
+      "childIds": [
+        "I330"
+      ],
+      "marriageDate": null
+    },
+    "F294": {
+      "id": "F294",
+      "partnerIds": [
+        "I788",
+        "I789"
+      ],
+      "childIds": [
+        "I787"
+      ],
+      "marriageDate": null
+    },
+    "F295": {
+      "id": "F295",
+      "partnerIds": [
+        "I790",
+        "I791"
+      ],
+      "childIds": [
+        "I786"
+      ],
+      "marriageDate": "10 MAY 1700"
+    },
+    "F296": {
+      "id": "F296",
+      "partnerIds": [
+        "I792",
+        "I793"
+      ],
+      "childIds": [
+        "I791"
+      ],
+      "marriageDate": null
+    },
+    "F297": {
+      "id": "F297",
+      "partnerIds": [
+        "I794",
+        "I795"
+      ],
+      "childIds": [
+        "I790"
+      ],
+      "marriageDate": null
+    },
+    "F298": {
+      "id": "F298",
+      "partnerIds": [
+        "I796",
+        "I797"
+      ],
+      "childIds": [
+        "I794"
+      ],
+      "marriageDate": "ABT 1629"
+    },
+    "F299": {
+      "id": "F299",
+      "partnerIds": [
+        "I798"
+      ],
+      "childIds": [
+        "I797"
+      ],
+      "marriageDate": null
+    },
+    "F300": {
+      "id": "F300",
+      "partnerIds": [
+        "I799",
+        "I800"
+      ],
+      "childIds": [
+        "I796"
+      ],
+      "marriageDate": null
+    },
+    "F301": {
+      "id": "F301",
+      "partnerIds": [
+        "I801",
+        "I802"
+      ],
+      "childIds": [
+        "I799"
+      ],
+      "marriageDate": null
+    },
+    "F302": {
+      "id": "F302",
+      "partnerIds": [
+        "I803",
+        "I804"
+      ],
+      "childIds": [
+        "I328"
+      ],
+      "marriageDate": null
+    },
+    "F303": {
+      "id": "F303",
+      "partnerIds": [
+        "I805",
+        "I806"
+      ],
+      "childIds": [
+        "I785"
+      ],
+      "marriageDate": null
+    },
+    "F304": {
+      "id": "F304",
+      "partnerIds": [
+        "I807",
+        "I808"
+      ],
+      "childIds": [
+        "I344"
+      ],
+      "marriageDate": null
+    },
+    "F305": {
+      "id": "F305",
+      "partnerIds": [
+        "I809",
+        "I810"
+      ],
+      "childIds": [
+        "I805"
+      ],
+      "marriageDate": null
+    },
+    "F306": {
+      "id": "F306",
+      "partnerIds": [
+        "I811",
+        "I812"
+      ],
+      "childIds": [
+        "I809"
+      ],
+      "marriageDate": null
+    },
+    "F307": {
+      "id": "F307",
+      "partnerIds": [
+        "I813",
+        "I814"
+      ],
+      "childIds": [
+        "I811"
+      ],
+      "marriageDate": null
+    },
+    "F308": {
+      "id": "F308",
+      "partnerIds": [
+        "I815",
+        "I816"
+      ],
+      "childIds": [
+        "I813"
+      ],
+      "marriageDate": null
+    },
+    "F309": {
+      "id": "F309",
+      "partnerIds": [
+        "I817",
+        "I818"
+      ],
+      "childIds": [
+        "I815"
+      ],
+      "marriageDate": null
+    },
+    "F310": {
+      "id": "F310",
+      "partnerIds": [
+        "I819",
+        "I820"
+      ],
+      "childIds": [
+        "I817"
+      ],
+      "marriageDate": null
+    },
+    "F311": {
+      "id": "F311",
+      "partnerIds": [
+        "I821"
+      ],
+      "childIds": [
+        "I807"
+      ],
+      "marriageDate": null
+    },
+    "F313": {
+      "id": "F313",
+      "partnerIds": [
+        "I823"
+      ],
+      "childIds": [
+        "I374"
+      ],
+      "marriageDate": null
     }
   },
   "graph": {
@@ -14099,7 +14615,7 @@
       {
         "id": "I381",
         "kind": "person",
-        "label": "Lacy"
+        "label": "Miss LACY"
       },
       {
         "id": "I382",
@@ -14674,52 +15190,12 @@
       {
         "id": "I484",
         "kind": "person",
-        "label": "Sir. John"
-      },
-      {
-        "id": "I485",
-        "kind": "person",
-        "label": "James Lawson"
-      },
-      {
-        "id": "I486",
-        "kind": "person",
-        "label": "Unknown"
-      },
-      {
-        "id": "I487",
-        "kind": "person",
-        "label": "Ann Lawson"
-      },
-      {
-        "id": "I488",
-        "kind": "person",
-        "label": "Unknown"
-      },
-      {
-        "id": "I489",
-        "kind": "person",
-        "label": "George Lawson"
+        "label": "John CONYERS"
       },
       {
         "id": "I49",
         "kind": "person",
         "label": "Carlo Enrico RIVOLTA"
-      },
-      {
-        "id": "I490",
-        "kind": "person",
-        "label": "Unknown"
-      },
-      {
-        "id": "I491",
-        "kind": "person",
-        "label": "Ralph Lawson"
-      },
-      {
-        "id": "I492",
-        "kind": "person",
-        "label": "Unknown"
       },
       {
         "id": "I493",
@@ -14970,11 +15446,6 @@
         "id": "I537",
         "kind": "person",
         "label": "Thomas Lawson"
-      },
-      {
-        "id": "I538",
-        "kind": "person",
-        "label": "James Unknown"
       },
       {
         "id": "I539",
@@ -15872,11 +16343,6 @@
         "label": "Pedro González"
       },
       {
-        "id": "I698",
-        "kind": "person",
-        "label": "Prudencia [unknown surname]"
-      },
-      {
         "id": "I699",
         "kind": "person",
         "label": "José González"
@@ -15959,7 +16425,7 @@
       {
         "id": "I733",
         "kind": "person",
-        "label": "Isabel Mora (Ránquil)"
+        "label": "Isabel MORA"
       },
       {
         "id": "I734",
@@ -16416,14 +16882,14 @@
       {
         "id": "F157",
         "kind": "union",
-        "label": "",
-        "marriageDate": null
+        "label": "20 SEP 1832",
+        "marriageDate": "20 SEP 1832"
       },
       {
         "id": "F158",
         "kind": "union",
-        "label": "1772",
-        "marriageDate": "1772"
+        "label": "12 MAR 1773",
+        "marriageDate": "12 MAR 1773"
       },
       {
         "id": "F159",
@@ -16660,30 +17126,6 @@
         "marriageDate": null
       },
       {
-        "id": "F195",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "F196",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "F197",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "F198",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
         "id": "F199",
         "kind": "union",
         "label": "5 JUN 1869",
@@ -16758,8 +17200,8 @@
       {
         "id": "F209",
         "kind": "union",
-        "label": "",
-        "marriageDate": null
+        "label": "23 FEB 1841",
+        "marriageDate": "23 FEB 1841"
       },
       {
         "id": "F210",
@@ -16830,8 +17272,8 @@
       {
         "id": "F29",
         "kind": "union",
-        "label": "24 SEP 1849",
-        "marriageDate": "24 SEP 1849"
+        "label": "",
+        "marriageDate": null
       },
       {
         "id": "F3",
@@ -17394,8 +17836,8 @@
       {
         "id": "F230",
         "kind": "union",
-        "label": "",
-        "marriageDate": null
+        "label": "26 JAN 1735",
+        "marriageDate": "26 JAN 1735"
       },
       {
         "id": "F231",
@@ -17560,12 +18002,6 @@
         "marriageDate": null
       },
       {
-        "id": "F258",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
         "id": "F259",
         "kind": "union",
         "label": "",
@@ -17591,12 +18027,6 @@
       },
       {
         "id": "F263",
-        "kind": "union",
-        "label": "",
-        "marriageDate": null
-      },
-      {
-        "id": "F264",
         "kind": "union",
         "label": "",
         "marriageDate": null
@@ -17836,6 +18266,414 @@
       },
       {
         "id": "F291",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I785",
+        "kind": "person",
+        "label": "Jane Maria Teresa PLUNKETT"
+      },
+      {
+        "id": "F292",
+        "kind": "union",
+        "label": "",
+        "marriageDate": "JUL 1800"
+      },
+      {
+        "id": "I786",
+        "kind": "person",
+        "label": "James ESMONDE"
+      },
+      {
+        "id": "I787",
+        "kind": "person",
+        "label": "Ellice WHITE"
+      },
+      {
+        "id": "I788",
+        "kind": "person",
+        "label": "Thomas WHITE"
+      },
+      {
+        "id": "I789",
+        "kind": "person",
+        "label": "Catharine DUIGNAN"
+      },
+      {
+        "id": "I790",
+        "kind": "person",
+        "label": "Laurence ESMONDE"
+      },
+      {
+        "id": "I791",
+        "kind": "person",
+        "label": "Elizabeth BROWNRIGG"
+      },
+      {
+        "id": "I792",
+        "kind": "person",
+        "label": "Henry BROWNRIGG"
+      },
+      {
+        "id": "I793",
+        "kind": "person",
+        "label": "Joan SYMES"
+      },
+      {
+        "id": "I794",
+        "kind": "person",
+        "label": "James ESMONDE"
+      },
+      {
+        "id": "I795",
+        "kind": "person",
+        "label": "Barbara VINCENT"
+      },
+      {
+        "id": "I796",
+        "kind": "person",
+        "label": "Thomas ESMONDE"
+      },
+      {
+        "id": "I797",
+        "kind": "person",
+        "label": "Ellice FITZGERALD"
+      },
+      {
+        "id": "I798",
+        "kind": "person",
+        "label": "John FITZGERALD"
+      },
+      {
+        "id": "I799",
+        "kind": "person",
+        "label": "Laurence ESMONDE"
+      },
+      {
+        "id": "I800",
+        "kind": "person",
+        "label": "Unknown O'FLAHERTY"
+      },
+      {
+        "id": "I801",
+        "kind": "person",
+        "label": "Walter ESMONDE"
+      },
+      {
+        "id": "I802",
+        "kind": "person",
+        "label": "Margaret FURLONG"
+      },
+      {
+        "id": "F293",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F294",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F295",
+        "kind": "union",
+        "label": "",
+        "marriageDate": "10 MAY 1700"
+      },
+      {
+        "id": "F296",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F297",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F298",
+        "kind": "union",
+        "label": "",
+        "marriageDate": "ABT 1629"
+      },
+      {
+        "id": "F299",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F300",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F301",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I803",
+        "kind": "person",
+        "label": "Thomas BYRNE"
+      },
+      {
+        "id": "I804",
+        "kind": "person",
+        "label": "Margaret BYRNE"
+      },
+      {
+        "id": "I805",
+        "kind": "person",
+        "label": "Thomas PLUNKETT"
+      },
+      {
+        "id": "I806",
+        "kind": "person",
+        "label": "Christiana FITZSIMON"
+      },
+      {
+        "id": "I807",
+        "kind": "person",
+        "label": "William WHITE"
+      },
+      {
+        "id": "I808",
+        "kind": "person",
+        "label": "Margaret KAVANAGH"
+      },
+      {
+        "id": "I809",
+        "kind": "person",
+        "label": "Luke PLUNKETT"
+      },
+      {
+        "id": "I810",
+        "kind": "person",
+        "label": "Frances CADDELL"
+      },
+      {
+        "id": "I811",
+        "kind": "person",
+        "label": "Thomas PLUNKETT"
+      },
+      {
+        "id": "I812",
+        "kind": "person",
+        "label": "Katherine KENNEDY"
+      },
+      {
+        "id": "I813",
+        "kind": "person",
+        "label": "Luke PLUNKETT"
+      },
+      {
+        "id": "I814",
+        "kind": "person",
+        "label": "Josiah ST LAWRENCE"
+      },
+      {
+        "id": "I815",
+        "kind": "person",
+        "label": "William PLUNKETT"
+      },
+      {
+        "id": "I816",
+        "kind": "person",
+        "label": "Anne DUFFE"
+      },
+      {
+        "id": "I817",
+        "kind": "person",
+        "label": "Luke PLUNKETT"
+      },
+      {
+        "id": "I818",
+        "kind": "person",
+        "label": "Ellinor PANTING"
+      },
+      {
+        "id": "I819",
+        "kind": "person",
+        "label": "Henry PLUNKETT"
+      },
+      {
+        "id": "I820",
+        "kind": "person",
+        "label": "Elizabeth DILLON"
+      },
+      {
+        "id": "I821",
+        "kind": "person",
+        "label": "John WHITE"
+      },
+      {
+        "id": "F302",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F303",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F304",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F305",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F306",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F307",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F308",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F309",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F310",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F311",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I760",
+        "kind": "person",
+        "label": "James BUCKLEY"
+      },
+      {
+        "id": "I761",
+        "kind": "person",
+        "label": "Margaret MURPHY"
+      },
+      {
+        "id": "I762",
+        "kind": "person",
+        "label": "William ROMLEY"
+      },
+      {
+        "id": "I763",
+        "kind": "person",
+        "label": "John BECK"
+      },
+      {
+        "id": "I764",
+        "kind": "person",
+        "label": "John BURGESS"
+      },
+      {
+        "id": "I765",
+        "kind": "person",
+        "label": "Hannah"
+      },
+      {
+        "id": "I766",
+        "kind": "person",
+        "label": "Helena BRUEWSCHWYLER"
+      },
+      {
+        "id": "I767",
+        "kind": "person",
+        "label": "Philip GLASCOCK"
+      },
+      {
+        "id": "I768",
+        "kind": "person",
+        "label": "Margherita CANOVA"
+      },
+      {
+        "id": "I769",
+        "kind": "person",
+        "label": "Giovanni Maria CANOVA"
+      },
+      {
+        "id": "F277",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F278",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F279",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F280",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F281",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F282",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F283",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "I823",
+        "kind": "person",
+        "label": "Bartholomew STACKPOLE"
+      },
+      {
+        "id": "F313",
         "kind": "union",
         "label": "",
         "marriageDate": null
@@ -19128,7 +19966,7 @@
         "kind": "descent"
       },
       {
-        "from": "F158",
+        "from": "F292",
         "to": "I327",
         "kind": "descent"
       },
@@ -19848,66 +20686,6 @@
         "kind": "descent"
       },
       {
-        "from": "I486",
-        "to": "F195",
-        "kind": "spouse"
-      },
-      {
-        "from": "I357",
-        "to": "F195",
-        "kind": "spouse"
-      },
-      {
-        "from": "F195",
-        "to": "I485",
-        "kind": "descent"
-      },
-      {
-        "from": "I488",
-        "to": "F196",
-        "kind": "spouse"
-      },
-      {
-        "from": "I357",
-        "to": "F196",
-        "kind": "spouse"
-      },
-      {
-        "from": "F196",
-        "to": "I487",
-        "kind": "descent"
-      },
-      {
-        "from": "I490",
-        "to": "F197",
-        "kind": "spouse"
-      },
-      {
-        "from": "I357",
-        "to": "F197",
-        "kind": "spouse"
-      },
-      {
-        "from": "F197",
-        "to": "I489",
-        "kind": "descent"
-      },
-      {
-        "from": "I492",
-        "to": "F198",
-        "kind": "spouse"
-      },
-      {
-        "from": "I357",
-        "to": "F198",
-        "kind": "spouse"
-      },
-      {
-        "from": "F198",
-        "to": "I491",
-        "kind": "descent"
-      },
-      {
         "from": "I493",
         "to": "F199",
         "kind": "spouse"
@@ -20020,11 +20798,6 @@
       {
         "from": "F200",
         "to": "I537",
-        "kind": "descent"
-      },
-      {
-        "from": "F200",
-        "to": "I538",
         "kind": "descent"
       },
       {
@@ -21443,11 +22216,6 @@
         "kind": "spouse"
       },
       {
-        "from": "F83",
-        "to": "I163",
-        "kind": "descent"
-      },
-      {
         "from": "I167",
         "to": "F84",
         "kind": "spouse"
@@ -22313,11 +23081,6 @@
         "kind": "spouse"
       },
       {
-        "from": "F247",
-        "to": "I153",
-        "kind": "descent"
-      },
-      {
         "from": "I686",
         "to": "F248",
         "kind": "spouse"
@@ -22463,27 +23226,7 @@
         "kind": "descent"
       },
       {
-        "from": "I697",
-        "to": "F258",
-        "kind": "spouse"
-      },
-      {
-        "from": "I698",
-        "to": "F258",
-        "kind": "spouse"
-      },
-      {
-        "from": "F258",
-        "to": "I695",
-        "kind": "descent"
-      },
-      {
         "from": "I699",
-        "to": "F259",
-        "kind": "spouse"
-      },
-      {
-        "from": "I720",
         "to": "F259",
         "kind": "spouse"
       },
@@ -22551,16 +23294,6 @@
         "from": "F263",
         "to": "I692",
         "kind": "descent"
-      },
-      {
-        "from": "I722",
-        "to": "F264",
-        "kind": "spouse"
-      },
-      {
-        "from": "I723",
-        "to": "F264",
-        "kind": "spouse"
       },
       {
         "from": "I702",
@@ -22865,6 +23598,396 @@
       {
         "from": "F291",
         "to": "I782",
+        "kind": "descent"
+      },
+      {
+        "from": "I343",
+        "to": "F292",
+        "kind": "spouse"
+      },
+      {
+        "from": "I785",
+        "to": "F292",
+        "kind": "spouse"
+      },
+      {
+        "from": "F293",
+        "to": "I330",
+        "kind": "descent"
+      },
+      {
+        "from": "I786",
+        "to": "F293",
+        "kind": "spouse"
+      },
+      {
+        "from": "I787",
+        "to": "F293",
+        "kind": "spouse"
+      },
+      {
+        "from": "F294",
+        "to": "I787",
+        "kind": "descent"
+      },
+      {
+        "from": "I788",
+        "to": "F294",
+        "kind": "spouse"
+      },
+      {
+        "from": "I789",
+        "to": "F294",
+        "kind": "spouse"
+      },
+      {
+        "from": "F295",
+        "to": "I786",
+        "kind": "descent"
+      },
+      {
+        "from": "I790",
+        "to": "F295",
+        "kind": "spouse"
+      },
+      {
+        "from": "I791",
+        "to": "F295",
+        "kind": "spouse"
+      },
+      {
+        "from": "F296",
+        "to": "I791",
+        "kind": "descent"
+      },
+      {
+        "from": "I792",
+        "to": "F296",
+        "kind": "spouse"
+      },
+      {
+        "from": "I793",
+        "to": "F296",
+        "kind": "spouse"
+      },
+      {
+        "from": "F297",
+        "to": "I790",
+        "kind": "descent"
+      },
+      {
+        "from": "I794",
+        "to": "F297",
+        "kind": "spouse"
+      },
+      {
+        "from": "I795",
+        "to": "F297",
+        "kind": "spouse"
+      },
+      {
+        "from": "F298",
+        "to": "I794",
+        "kind": "descent"
+      },
+      {
+        "from": "I796",
+        "to": "F298",
+        "kind": "spouse"
+      },
+      {
+        "from": "I797",
+        "to": "F298",
+        "kind": "spouse"
+      },
+      {
+        "from": "F299",
+        "to": "I797",
+        "kind": "descent"
+      },
+      {
+        "from": "I798",
+        "to": "F299",
+        "kind": "spouse"
+      },
+      {
+        "from": "F300",
+        "to": "I796",
+        "kind": "descent"
+      },
+      {
+        "from": "I799",
+        "to": "F300",
+        "kind": "spouse"
+      },
+      {
+        "from": "I800",
+        "to": "F300",
+        "kind": "spouse"
+      },
+      {
+        "from": "F301",
+        "to": "I799",
+        "kind": "descent"
+      },
+      {
+        "from": "I801",
+        "to": "F301",
+        "kind": "spouse"
+      },
+      {
+        "from": "I802",
+        "to": "F301",
+        "kind": "spouse"
+      },
+      {
+        "from": "F302",
+        "to": "I328",
+        "kind": "descent"
+      },
+      {
+        "from": "I803",
+        "to": "F302",
+        "kind": "spouse"
+      },
+      {
+        "from": "I804",
+        "to": "F302",
+        "kind": "spouse"
+      },
+      {
+        "from": "F303",
+        "to": "I785",
+        "kind": "descent"
+      },
+      {
+        "from": "I805",
+        "to": "F303",
+        "kind": "spouse"
+      },
+      {
+        "from": "I806",
+        "to": "F303",
+        "kind": "spouse"
+      },
+      {
+        "from": "F304",
+        "to": "I344",
+        "kind": "descent"
+      },
+      {
+        "from": "I807",
+        "to": "F304",
+        "kind": "spouse"
+      },
+      {
+        "from": "I808",
+        "to": "F304",
+        "kind": "spouse"
+      },
+      {
+        "from": "F305",
+        "to": "I805",
+        "kind": "descent"
+      },
+      {
+        "from": "I809",
+        "to": "F305",
+        "kind": "spouse"
+      },
+      {
+        "from": "I810",
+        "to": "F305",
+        "kind": "spouse"
+      },
+      {
+        "from": "F306",
+        "to": "I809",
+        "kind": "descent"
+      },
+      {
+        "from": "I811",
+        "to": "F306",
+        "kind": "spouse"
+      },
+      {
+        "from": "I812",
+        "to": "F306",
+        "kind": "spouse"
+      },
+      {
+        "from": "F307",
+        "to": "I811",
+        "kind": "descent"
+      },
+      {
+        "from": "I813",
+        "to": "F307",
+        "kind": "spouse"
+      },
+      {
+        "from": "I814",
+        "to": "F307",
+        "kind": "spouse"
+      },
+      {
+        "from": "F308",
+        "to": "I813",
+        "kind": "descent"
+      },
+      {
+        "from": "I815",
+        "to": "F308",
+        "kind": "spouse"
+      },
+      {
+        "from": "I816",
+        "to": "F308",
+        "kind": "spouse"
+      },
+      {
+        "from": "F309",
+        "to": "I815",
+        "kind": "descent"
+      },
+      {
+        "from": "I817",
+        "to": "F309",
+        "kind": "spouse"
+      },
+      {
+        "from": "I818",
+        "to": "F309",
+        "kind": "spouse"
+      },
+      {
+        "from": "F310",
+        "to": "I817",
+        "kind": "descent"
+      },
+      {
+        "from": "I819",
+        "to": "F310",
+        "kind": "spouse"
+      },
+      {
+        "from": "I820",
+        "to": "F310",
+        "kind": "spouse"
+      },
+      {
+        "from": "F311",
+        "to": "I807",
+        "kind": "descent"
+      },
+      {
+        "from": "I821",
+        "to": "F311",
+        "kind": "spouse"
+      },
+      {
+        "from": "I768",
+        "to": "F64",
+        "kind": "spouse"
+      },
+      {
+        "from": "F82",
+        "to": "I153",
+        "kind": "descent"
+      },
+      {
+        "from": "I760",
+        "to": "F277",
+        "kind": "spouse"
+      },
+      {
+        "from": "I761",
+        "to": "F277",
+        "kind": "spouse"
+      },
+      {
+        "from": "F277",
+        "to": "I575",
+        "kind": "descent"
+      },
+      {
+        "from": "I762",
+        "to": "F278",
+        "kind": "spouse"
+      },
+      {
+        "from": "F278",
+        "to": "I288",
+        "kind": "descent"
+      },
+      {
+        "from": "I763",
+        "to": "F279",
+        "kind": "spouse"
+      },
+      {
+        "from": "F279",
+        "to": "I91",
+        "kind": "descent"
+      },
+      {
+        "from": "I764",
+        "to": "F280",
+        "kind": "spouse"
+      },
+      {
+        "from": "I765",
+        "to": "F280",
+        "kind": "spouse"
+      },
+      {
+        "from": "F280",
+        "to": "I86",
+        "kind": "descent"
+      },
+      {
+        "from": "I165",
+        "to": "F281",
+        "kind": "spouse"
+      },
+      {
+        "from": "I766",
+        "to": "F281",
+        "kind": "spouse"
+      },
+      {
+        "from": "F281",
+        "to": "I163",
+        "kind": "descent"
+      },
+      {
+        "from": "I767",
+        "to": "F282",
+        "kind": "spouse"
+      },
+      {
+        "from": "F282",
+        "to": "I604",
+        "kind": "descent"
+      },
+      {
+        "from": "I769",
+        "to": "F283",
+        "kind": "spouse"
+      },
+      {
+        "from": "F283",
+        "to": "I768",
+        "kind": "descent"
+      },
+      {
+        "from": "I823",
+        "to": "F313",
+        "kind": "spouse"
+      },
+      {
+        "from": "F313",
+        "to": "I374",
         "kind": "descent"
       }
     ]

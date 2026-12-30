@@ -16,14 +16,13 @@ siblings:
 
 # Arthur Moran
 
-Son of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md) — **F116**. Vitals not in the tree excerpt used here.
+Arthur Moran was a son of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md). His dates are not known.
 
 ## Evidence
 
-- **Tree id:** — child of household **F116** ([William Moran](william-moran-i235.md) × [Hannah Walton](hannah-walton-i234.md)); **treeId** **I239** matches YAML.
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
+- Tree id: I239, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions
 
-- Vitals from census or BMD.
+- His birth and death, from a census or the civil registers.

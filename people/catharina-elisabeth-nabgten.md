@@ -12,12 +12,12 @@ children:
 
 # Catharina Elisabeth Nabgten
 
-Catharina Elisabeth Nabgten was the wife of [Hanns Erbe](hanns-erbe.md) and mother of [Georg Christian Erbe](georg-christian-erbe.md). The working tree gives her birth about 1684. **Nabgten** follows the spelling in that import (possible **Nachten** / **Nabicht** copy error—confirm in the marriage record).
+Catharina Elisabeth Nabgten was the wife of [Hanns Erbe](hanns-erbe.md) and the mother of [Georg Christian Erbe](georg-christian-erbe.md). A family tree gives her birth as about 1684. Her surname may be a miscopying of Nachten or Nabicht.
 
 ## Life
 
-- **~1684** — Born (year only in the working tree).
-- **Death** — flagged without detail in the tree excerpt used here.
+- **About 1684** — Born.
+- Her date of death is not known.
 
 ## Family
 
@@ -29,4 +29,4 @@ Catharina Elisabeth Nabgten was the wife of [Hanns Erbe](hanns-erbe.md) and moth
 - **Tree id:** **I321** — union **F152**.
 ## Open questions
 
-- **Surname orthography** — primary **Erbe–Nabgten** marriage image.
+- How was her surname written? The record of her marriage would settle it.

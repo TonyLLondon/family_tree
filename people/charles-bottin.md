@@ -4,7 +4,7 @@ treeId: I138
 gedcom: "@I138@"
 sex: male
 born: 1829-05-06
-birth_place: Nice, Saint-Barthélemy (S. Bartolomeo), France
+birth_place: Nice (Saint-Barthélemy), Alpes-Maritimes, France
 occupation: Carpenter (falegname)
 father: jean-baptiste-bottin-nice
 mother: francesca-gilli-bottin-nice

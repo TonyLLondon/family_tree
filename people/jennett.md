@@ -11,7 +11,7 @@ children:
 
 # Jennett (surname unknown)
 
-**Jennett**—forename only in the working tree—married [John Grave](john-grave.md) and was mother of [William Grave](william-grave.md). No birth or death in that tree excerpt.
+Jennett, whose surname is not known, married [John Grave](john-grave.md) and was the mother of [William Grave](william-grave.md). Her birth and death are not known.
 
 ## Family
 
@@ -25,4 +25,4 @@ children:
 
 ## Open questions
 
-- **Jennett** vs **Janet** / **Genet** in **Westmorland** indexes.
+- What was her surname? Indexes may spell her forename Janet or Genet.

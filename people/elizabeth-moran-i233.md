@@ -18,14 +18,13 @@ siblings:
 
 # Elizabeth Moran (Holloway, 1871)
 
-Daughter of [William Moran](william-moran-i235.md) (`I235`) and [Hannah Walton](hannah-walton-i234.md) — **F116**. [Elizabeth Moran](elizabeth-moran-i230.md) (`I230`, b. **1871** **Islington**, **F115**, mother of [Rosina A Martin](rosina-a-martin-i104.md)) shares forename, year, and broad London band — parent names on each certificate show they are not the same person.
+Elizabeth Moran, born in 1871 at Holloway, was the daughter of [William Moran](william-moran-i235.md) and [Hannah Walton](hannah-walton-i234.md). Another [Elizabeth Moran](elizabeth-moran-i230.md), born in the same year at Islington, was the daughter of a different William Moran and married Thomas Martin.
 
 ## Evidence
 
-- **Tree id:** — **treeId** **I233**, household **F116**.
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
+- Tree id: I233, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions
 
-- Birth register **1871** Holloway; explicit rule-out vs **`I230`** using parent names on the certificate.
+- The 1871 birth certificate for Holloway, whose parents’ names would separate her from the other Elizabeth Moran beyond doubt.

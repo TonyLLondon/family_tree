@@ -1,0 +1,8 @@
+id: bar-etienne-stump-dossiers
+title: "Swiss Federal Archives — catalogue entries for Etienne Stump dossiers"
+remote:
+  webpage_url: https://www.recherche.bar.admin.ch/recherche/
+fetches:
+- kind: web
+  at: '2026-12-30T00:00:00Z'
+  remote_url: https://www.recherche.bar.admin.ch/recherche/link/en/archive/unit/14706247

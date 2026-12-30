@@ -12,7 +12,7 @@ children:
 
 # Anastasia Castellanich
 
-**Anastasia Castellanich** married [Giuseppe Rovaro Brizzi](giuseppe-rovaro-brizzi.md) **25 August 1821** at **Zara** and was mother of [Geralda Rovero Brizzi](geralda-rovero-brizzi.md). Born and living in Zara, **Calle S. Michele** no. **590**. Occupation: **Cucitrice** (seamstress) — recorded in both the 1825 birth register and the 1845 marriage register. Surname appears as **Castalanich** (1825 birth register), **Castellanovich** (1845 marriage register), and **Castellanich** in the working tree.
+**Anastasia Castellanich** married [Giuseppe Rovaro Brizzi](giuseppe-rovaro-brizzi.md) **25 August 1821** at **Zara** and was mother of [Geralda Rovero Brizzi](geralda-rovero-brizzi.md). She was born in Zara and lived there at Calle S. Michele no. 590. Both the 1825 birth register and the 1845 marriage register call her a *cucitrice*, a seamstress. The first spells her surname Castalanich and the second Castellanovich.
 
 ## Family
 

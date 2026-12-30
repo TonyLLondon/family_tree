@@ -12,6 +12,8 @@ mother: brigitte-stoudo-nice
 children:
   - charles-bottin
 research_status: unconfirmed_parent
+spouses:
+  - francesca-gilli-bottin-nice
 ---
 
 # Jean-Baptiste Bottin

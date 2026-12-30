@@ -4,6 +4,7 @@ treeId: I198
 gedcom: "@I198@"
 born: ABT 1544
 birth_place: Haulston, Westmorland, England
+death_place: Burneshead, Westmorland, England
 sex: female
 father: robert-bindlosse
 spouses:
@@ -18,7 +19,7 @@ Dorothy Bindlose was the daughter of [Robert Bindloss of Haulston](robert-bindlo
 
 She was born around 1544 at Haulston, which the family tree spells "Hailston". The same place is given as Haulston in the Dictionary of National Biography, which describes her as "daughter of Robert Bindloss of Haulston, Westmoreland".
 
-The family tree also gives her christening at Worton, Kendal, on 1 September 1564, and a death around 1624 in Westmorland. No source held in the vault yet confirms either.
+The family tree also gives her christening at Worton, Kendal, on 1 September 1564, and a death around 1624 in Westmorland. No record read so far confirms either.
 
 Richard's book *The Golden Fleece* (1611) is dedicated in part to "his uncle, Robert Bindlosse". That would make this Robert Dorothy's brother or nephew.
 

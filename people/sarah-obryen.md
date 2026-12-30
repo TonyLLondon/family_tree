@@ -11,6 +11,7 @@ spouses:
   - stephen-john-roche
 children:
   - thomas-roche
+  - james-roche
 ---
 
 # Sarah O'Bryen

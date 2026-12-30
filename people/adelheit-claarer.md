@@ -11,7 +11,7 @@ children:
 
 # Adelheit Claarer
 
-**Adelheit Claarer** married [Wendel Rutishauser](wendel-rutishauser.md) and was mother of [Hans Rutishauser](hans-rutishauser.md). No birth or death in the MyHeritage slice used here.
+Adelheit Claarer married [Wendel Rutishauser](wendel-rutishauser.md) and was the mother of [Hans Rutishauser](hans-rutishauser.md). The only record found that names her is the christening of a daughter at Langrickenbach in 1628. Her birth and death are not known.
 
 ## Family
 
@@ -25,4 +25,4 @@ children:
 
 ## Open questions
 
-- **Claarer** vs **Klarer** dialect spellings in registers.
+- When and where was she born? Registers may spell her surname Claarer or Klarer.

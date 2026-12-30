@@ -14,7 +14,7 @@ spouses:
 
 Cuno Alfred von Frey was the husband of [Marguerite Emilie Stump](marguerite-emilie-stump.md). He was a Baltic nobleman living in Latvia. The "von" prefix marks membership of the Baltic German (*Deutschbalten*) minor nobility.
 
-The couple married on 11 August 1902 in the Dome congregation at Tallinn, when he was living in Valmiera, Latvia. In 1910 the Louise Stump obituary listed "Kuno Frey and wife in Libaži", which is Limbazi in Latvia. No children are recorded.
+The couple married on 11 August 1902 in the Dome congregation at Tallinn, when he was living in Valmiera, Latvia. In 1910 the Tallinn newspaper obituary of Louise Stump, as reported by the Estonian Biographical Center, listed "Kuno Frey and wife in Libaži", which is Limbazi in Latvia. No children are recorded.
 
 His birth and death dates and places are unknown, and the von Frey family's Baltic German lineage has not yet been researched.
 

@@ -1,9 +1,12 @@
 ---
 name: Gabriel Borel
 treeId: I636
+birth_place: Vaud, Switzerland
 sex: male
 children:
   - jeanne-elisabeth-borel
+spouses:
+  - jeanne-marguerite-cardinaux
 ---
 
 # Gabriel Borel

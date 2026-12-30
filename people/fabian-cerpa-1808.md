@@ -1,6 +1,11 @@
 ---
 treeId: "I689"
 display_name: "Fabián Cerpa"
+born: 1808
+birth_place: Chile
+died: 1888
+spouses:
+  - engracia-fernandez
 ---
 
 # Fabián Cerpa

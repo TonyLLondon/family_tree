@@ -20,7 +20,7 @@ Family and friends knew her as Kitty. She was born in Richmond in mid-December 1
 
 In August 1974 she married [Ivor Anthony Samuel Lewis](ivor-anthony-samuel-lewis.md) in Hove, Sussex. An outdoor portrait—white jacket, gold geometry at the throat—became the face the ancestor chart remembers.
 
-Her son [Anthony Robert Lewis](anthony-robert-lewis.md) continues the Lewis branch documented in the tree.
+Her son [Anthony Robert Lewis](anthony-robert-lewis.md) continues the Lewis branch.
 
 ## Family
 
@@ -31,8 +31,8 @@ Parents: [Robert Marc Murard Stump](robert-marc-murard-stump.md); [Maureen Cathe
 - [Outdoor portrait (chart / site)](../media/docs/Smiling%20woman%20white%20jacket%20gold%20geometric%20necklace%20outdoor%20bright.jpg).
 - [White and Stump families, Geneva, c. 1953](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg) — Kitty as a young child in the front row between Susan and Roland. Source: Charlie Ginnane photocopy via Barbara Cantwell.
 **Tree id:**
-- **treeId** **I3** — household with Ivor and Anthony: topology in the working tree ([structured tree data](../family-tree.json)).
+- I3.
 
 ## Open questions
 
-- Optional: civil birth index or certificate image for December 1949 Surrey Northern under `media/docs/`.
+- The civil birth index entry or certificate for December 1949, Surrey Northern.

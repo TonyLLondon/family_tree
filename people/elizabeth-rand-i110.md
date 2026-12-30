@@ -13,9 +13,9 @@ children:
 
 # Elizabeth Rand (1797–?)
 
-**Elizabeth Rand** is recorded in the working tree as wife of **[James Coolbear](james-coolbear-i109.md)** and mother of **[George Coolbear](george-coolbear-i107.md)**.
+Elizabeth Rand, born in 1797, was the wife of [James Coolbear](james-coolbear-i109.md) and the mother of [George Coolbear](george-coolbear-i107.md). The couple appear in an Essex marriage index on 16 May 1822.
 
-Vitals and places are thin in the structured tree; expand from parish registers when linked to a specific baptism or marriage.
+Her baptism and burial have not been found.
 
 ## Evidence
 

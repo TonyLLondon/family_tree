@@ -18,9 +18,9 @@ From the right-hand column of this index page, among the alphabetical names:
 
 Neighbouring entries in the same column:
 
-Sten, John 193  
+Stenson, John 163  
 Stokes () 731  
-Stevens (S) Roger 371–355–341–431  
+Stevens (Sir) Roger 355–371–372–434–526–527–740–754–779–780–788  
 Stevenson, Adlai 510–532
 
 ## Reading

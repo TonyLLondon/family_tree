@@ -13,7 +13,7 @@ children:
 
 # Johannes Heinrich
 
-Johannes Heinrich was the husband of [Anna Duenner](anna-duenner.md) and father of [Anna Heinrich](anna-heinrich.md). The working tree carries no birth or death events for him. His parents were [Aenderli Heinrich](aenderli-heinrich.md) and [Anna Lachenauer](anna-lauchenauer.md), recorded as marrying about 1642 at Sulgen.
+Johannes Heinrich was the husband of [Anna Duenner](anna-duenner.md) and father of [Anna Heinrich](anna-heinrich.md). His birth and death are not known. His parents were [Aenderli Heinrich](aenderli-heinrich.md) and [Anna Lachenauer](anna-lauchenauer.md), recorded as marrying about 1642 at Sulgen.
 
 ## Family
 
@@ -27,4 +27,4 @@ Johannes Heinrich was the husband of [Anna Duenner](anna-duenner.md) and father 
 
 ## Open questions
 
-- **Heldswil** household structure in **Thurgau** Steuer rolls.
+- Do the Thurgau tax rolls list his household at Heldswil?

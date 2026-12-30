@@ -4,6 +4,8 @@ treeId: I648
 sex: male
 children:
   - jean-francois-montagnon-1666 # unconfirmed
+spouses:
+  - denise-regamay
 ---
 
 # Jean Montagnon

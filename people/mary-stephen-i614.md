@@ -5,6 +5,7 @@ sex: female
 birth_place: Carmarthenshire, Wales
 spouses:
   - william-stephen-i613
+  - william-stephen-llandybie
 children:
   - rachel-james
 ---

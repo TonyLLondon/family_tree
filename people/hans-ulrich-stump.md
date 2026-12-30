@@ -28,7 +28,7 @@ Hans Ulrich Stump was christened on 25 October 1767 at Riedt bei Erlen, Thurgau,
 - Wife: [Anna Margaretha Hagg](anna-margaretha-hagg.md).
 - Child: [Hans Jacob Stump](hans-jacob-stump-1800.md), born 1800.
 
-Other children of the same parents, his siblings, appear in the working tree but are not yet recorded on this page.
+He had two younger brothers, Hans Conrad, baptised in 1769, and Hans Jacob, baptised in 1770.
 
 ## Open questions
 

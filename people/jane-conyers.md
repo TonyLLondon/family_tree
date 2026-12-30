@@ -4,6 +4,7 @@ treeId: I357
 gedcom: "@I357@"
 born: 1570
 birth_place: Sockburn, Durham, England
+death_place: England, United Kingdom
 sex: female
 father: john-conyers
 mother: agnes-bowes
@@ -15,7 +16,7 @@ children:
 
 # Jane Conyers
 
-Jane Conyers was the wife of [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md) and mother of [Lady Frances Lawson](lady-frances-lawson.md). She was born in 1570 at Sockburn, Durham. The working tree lists several additional spousal-family rows that look like duplicate unions from imports; this page follows the Neesham household shared with [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md) for the strict ancestor line. Her parents were [John Conyers, of Sockburne](john-conyers.md) and [Agnes Bowes](agnes-bowes.md).
+Jane Conyers was born in 1570 at Sockburn in County Durham, the daughter of [John Conyers, of Sockburne](john-conyers.md) and [Agnes Bowes](agnes-bowes.md). She married [James Lawson, of Nesham Abbey](james-lawson-of-nesham-abbey.md) at Neesham on 8 January 1593. Their children were [Frances](lady-frances-lawson.md), Ralph, James, George and Ann.
 
 ## Family
 
@@ -25,8 +26,8 @@ Jane Conyers was the wife of [James Lawson, of Nesham Abbey](james-lawson-of-nes
 
 ## Evidence
 
-- **Tree id:** **I357** — unions **F166**, **F194**; **Geni** **SOUR** in the working tree import.
+- Tree id: I357, unions F166 and F194. The dates come from a shared tree on Geni.
 
 ## Open questions
 
-- Reconcile the extra spousal-family rows in the working tree; long **NOTE** blocks are secondary scrapes only.
+- No record of her baptism, marriage or burial has been read.

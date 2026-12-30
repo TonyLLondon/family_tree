@@ -4,6 +4,10 @@ display_name: "Isabel Mora"
 born: "1787"
 died: "1877-03-25"
 birth_place: "Chile"
+spouses:
+  - ignacio-perez-1806
+children:
+  - valentin-perez-1827
 ---
 
 # Isabel Mora (Valentin’s mother)

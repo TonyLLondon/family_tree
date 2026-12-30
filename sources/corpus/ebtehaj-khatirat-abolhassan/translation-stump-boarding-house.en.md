@@ -12,7 +12,7 @@ person: etienne-stump
 
 ![Printed p. 7 — Ebtehaj names Dr Stump](images/printed-p7-stump.png)
 
-[…] had come to Tehran, wore a coat and tie, and had become Europeanised. Abdol-Azim Khan Qarib, who was from Gazarkan, taught me French and Persian grammar, and at that same time had written and printed his well-known book on Persian grammar. In this same period I took violin lessons from Taqi Khan Aʿlam al-Saltaneh, a very handsome and tasteful man.
+[…] had come to Tehran, wore a stiff collar and tie, and had become Europeanised. Abdol-Azim Khan Qarib, who was from Garakan, taught me French and Persian grammar, and at that same time had written and printed his well-known book on Persian grammar. In this same period I took violin lessons from Taqi Khan Aʿlam al-Saltaneh, a very handsome and tasteful man.
 
 My life in the house of those two American ladies was compact and clean. I had come to know the people who came and went there, and I spent hours in their company and conversation. Among them I can name the late Motiʿ al-Dowleh Hejazi, Dr Hakim Arastu, Dr ʿAllam-ʿAli Davachi (who had the largest pharmacy in Tehran), and the Swiss **Dr “Stump”**, who had come to Iran as **Ahmad Shah’s dentist**. I saw these people not only in the house where I boarded, but sometimes went to their homes as well. In Dr Stump’s house our talk mostly turned on the scientific questions of the day.
 

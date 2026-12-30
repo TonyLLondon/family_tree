@@ -4,6 +4,7 @@ treeId: I2
 gedcom: "@I2@"
 born: 1951-12-04
 birth_place: Florence, Italy
+died: 2024-04-21
 death_place: Bolsena, Italy
 sex: male
 father: david-john-lewis

@@ -1,0 +1,14 @@
+id: archer-family-stacpoole-pedigree
+remote:
+  webpage_url: https://www.archerfamily.org.uk/family/stacpoole
+fetches:
+- kind: web
+  at: '2026-12-30T18:55:56Z'
+  remote_url: https://www.archerfamily.org.uk/family/stacpoole
+  sha256: a0c02d58c9980870929ffa80aacf8f5a25ccbc0b1136c08f88e28e9a0257b847
+  bytes: 81661
+  http_etag: W/"7b5a25d50819bef29b01f8356ac153ed-ssl"
+files:
+  reference: reference.md
+  html_mirror: mirror.html
+  web_markdown: extracted.web.md

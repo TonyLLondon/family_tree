@@ -1,6 +1,9 @@
 ---
 treeId: "I690"
 display_name: "Engracia Fernandez"
+birth_place: Chile
+spouses:
+  - fabian-cerpa-1808
 ---
 
 # Engracia Fernandez

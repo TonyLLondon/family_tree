@@ -2,35 +2,31 @@
 title: "Hedayat travelogue — America chapter, printed pp. 140–148"
 source_file: images/printed-p140.png
 language: en
-printed_page: "140–148"
+printed_page: "140–149"
 person: etienne-stump
 chapter: Setting out for America
 ---
 
-# Setting out for America (pp. 140–148)
+# Setting out for America (pp. 140–149)
 
 ![Printed p. 140](images/printed-p140.png)
 
 ## Itinerary on the held pages
 
-Hedayat ends a Japan chapter and opens **حرکت به آمریکا**. San Francisco is the destination. They expect **twenty-two days** on the Pacific. The ship is large and clean, a sister of the *Siberia*.
+Hedayat opens **حرکت به آمریکا** (“Setting out for America”): the world is no place to stop; Tehran is far from Yokohama, and San Francisco is the goal. They expect **twenty-two days** on the Pacific. The ship is large and clean, a sister of the *Siberia*. It has two private apartments: **Taft** has taken one and Atabak the other (p. 140).
 
-On the third day at sea the captain sounds a fire alarm as a drill. Atabak plays chess. Hedayat plays a setar. They pass burning sugar-cane fields at night.
+On the third day the captain sounds a fire alarm as a drill (p. 141). Atabak plays chess. Hedayat has a setar with him. They pass burning sugar-cane fields at night and reach Honolulu in the Sandwich Islands on **Saturday 16 January**, having lost a day at the 180th meridian (p. 142).
 
-They reach the Sandwich Islands / Honolulu on **Saturday 16 January**. Crossing the 180th meridian has dropped a day from the calendar. They stay at the bank hotel. A fellow passenger is Taft, lately a judge in the Philippines.
+The military governor and a band see Taft to the ship. Hedayat describes him as tall, strong and cheerful, travelling to America with his wife and child, and often walking the deck with a friend who had been a judge in the Philippines. In the government of the Philippines Taft had drawn a salary of seventeen thousand dollars and was known for his ability; he has been called to the War Department and is thought likely to reach the presidency (p. 144).
 
-They expect San Francisco on **Saturday 5 Dhu al-Qaʿda**. After Honolulu they have been ten days at sea, with seven still to run. They reach the Golden Gate at dawn. A special boat meets them. After the formalities they go to a hotel.
+They expect San Francisco on **Saturday 5 Dhu al-Qaʿda** (23 January 1904), with ten days at sea before Honolulu and seven after it. A special boat meets them, and Mofakham al-Dowleh has come from Washington to receive them. They stay two days and choose the northern railway, by way of Chicago and Niagara (p. 146).
 
-They stay two days in San Francisco. Two railways run east: a southern line and a northern line through Chicago and Niagara. Atabak chooses the northern line.
+They leave San Francisco on **24 January** and have only five more days to spend in America. At Chicago their hotel is three hotels made into one (p. 147). A theatre fire there three nights earlier had killed three hundred people. They travel on by night to Buffalo and Niagara, stay at the Imperial Hotel, and catch a nine o'clock train to New York (p. 148).
 
-They leave San Francisco on **24 January**. Hedayat writes that they have only five more days in America. They reach Chicago at night and go to a hotel. A theatre fire three nights earlier has killed three hundred people.
-
-They leave Chicago the same night, drawn by Niagara. The weather is bitter; they see little but snow. They reach Buffalo, then Niagara, and stay at the Imperial Hotel. Winter ice and snow spoil the view from above.
-
-They must leave at nine for New York. In New York they arrive at night and must sail for Europe the next morning if they are to reach the Hajj season. They miss the ship by **fifteen minutes**.
+In New York Hedayat remarks on the Waldorf. They arrive at night and must sail for Europe the next morning to be in time for the Hajj. They are **fifteen minutes** late for the ship, which has already left the quay and anchored (p. 148). The news of the delay is in the newspapers within hours, but the ship had not finished its work, so they were not the cause of its waiting. “Our tour of New York was just the drive from the hotel to the port.” The Atlantic crossing takes eight days; on the evening of **6 February** they pass Plymouth and reach Cherbourg at eight, where Yamin al-Saltaneh, Qavam al-Saltaneh, Abdollah Mirza and Hasan-Ali Khan meet them. On the morning of the 7th they are in Paris (p. 149).
 
 ## Reading
 
-The held pages give the American itinerary. They do **not** name a dentist, Stump, or a hire.
+The held pages do **not** name a dentist, Stump, or a hire. The eight-day crossing puts their departure from New York at about **29 or 30 January 1904**. Pages 149–151 carry the party on to Paris, Alexandria, Cairo and Suez and name no dentist joining them.
 
-Pages **143** and **145** are still missing. Some Persian lines above are hard to read on the Noorlib GIFs; the English follows the readable itinerary and leaves the damaged anecdotes untranslated until those pages and a cleaner reading are in the bundle.
+The Persian transcription gives selected passages from pp. 140–149. Pages 143 (Honolulu sights) and 145 (boarding at Honolulu) are held as images.

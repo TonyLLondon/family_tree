@@ -11,10 +11,10 @@ The third Iranian gazette, ***Vaqayeʿ-e ettefaqiye*** (first issue **5 Rabiʿ a
 
 Then the **Bottin** lines (same block):
 
-> From the **Armenian wife** he had a **daughter**, and **that daughter became the wife of Monsieur Bottin**; **they are in Tehran at this time (1330)**. **Monsieur Bottin is an employee of the Iranian government and has a post in the qurkhāne (royal stables guard)** — [quoted from Schindler’s **1332** Persian letter to the author].
+> From the **Armenian wife** he had a **daughter**, and **that daughter became the wife of Monsieur Bottin**; **she is apparently in Tehran at this time (1330)**. **Monsieur Bottin is an employee of the Iranian government and has a post in the *qurkhāne* (the arsenal)** — [quoted from Schindler’s **1332** Persian letter to the author].
 
 ***Montazam-e Naseri***, events of **1270**: “Berjis Sahib, gazette overseer and translator of the diwan.”
 
 ---
 
-**Genealogy:** Aligns with [Fanny Burgess](../../../people/fanny-burgess.md) × [Julien Bottin](../../../people/julien-bottin.md) in the vault; **secondary** Iranian press memory — compare qurkhāne wording to Julien’s later **War Ministry / arsenal** contract.
+**Genealogy:** Aligns with [Fanny Burgess](../../../people/fanny-burgess.md) × [Julien Bottin](../../../people/julien-bottin.md) in the vault; **secondary** Iranian press memory — compare the arsenal wording with Julien’s later **War Ministry / arsenal** contract.

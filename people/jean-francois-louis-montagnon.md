@@ -13,6 +13,8 @@ spouses:
 also_known_as:
   - Jean Louis Montagnon
   - J Louis Montagnon
+children:
+  - louis-montagnon
 ---
 
 # Jean François Louis Montagnon

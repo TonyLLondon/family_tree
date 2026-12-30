@@ -15,7 +15,7 @@ mcpbundles local call browser-fleet fleet_doctor
 .venv/bin/python scripts/irdc_search.py login --check
 ```
 
-`login` / `check` / `search` acquire the **`family-tree`** profile, sign in from `.env` when `/api/bff/auth/user` is 401, and relay later calls through that tab.
+`login` / `check` / `search` acquire the **`irdc`** profile, sign in from `.env` when `/api/bff/auth/user` is 401, and relay later calls through that tab.
 
 **Do not use automated cookie decryption** (`pycookiecheat` / `browser_cookie3`) on the fleet profile: macOS will nag for Keychain “Chrome Safe Storage” access, and newer Chrome often still yields an empty `ravi_token`.
 

@@ -2,6 +2,7 @@
 name: Giuseppe Boara
 treeId: I127
 gedcom: "@I127@"
+birth_place: Zara, Dalmatia
 sex: male
 children:
   - simeone-guiseppe-boara

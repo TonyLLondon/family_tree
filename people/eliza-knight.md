@@ -15,7 +15,7 @@ children:
 
 # Eliza Knight
 
-Eliza Knight was the wife of [William Roche](william-roche.md) and mother of [Catherine Mary Roche](catherine-mary-roche.md). She was born at Brickfield, Limerick, and died in County Limerick; the working tree used here leaves day, month, and year fields empty for those events. She married William on 1 March 1832 at St Andrew’s, Westland Row, Dublin.
+Eliza Knight was the wife of [William Roche](william-roche.md) and mother of [Catherine Mary Roche](catherine-mary-roche.md). She was born at Brickfield, Limerick, and died in County Limerick, on dates not yet known. She married William on 1 March 1832 at St Andrew’s, Westland Row, Dublin.
 
 ## Life
 
@@ -23,7 +23,7 @@ Eliza Knight was the wife of [William Roche](william-roche.md) and mother of [Ca
 
 ## Family
 
-- Parents: [Christopher Knight](christopher-knight.md); [Lacy](lacy.md).
+- Parents: [Christopher Knight](christopher-knight.md); [Miss Lacy](lacy.md).
 - Husband: [William Roche](william-roche.md).
 - Daughter: [Catherine Mary Roche](catherine-mary-roche.md).
 
@@ -34,4 +34,4 @@ Eliza Knight was the wife of [William Roche](william-roche.md) and mother of [Ca
 - [O'Brien Roche offline captures](../sources/corpus/obrien-roche-url-offline-captures/).
 ## Open questions
 
-- **Full civil dates** for birth and death from Irish GRO.
+- When was she born, and when did she die?

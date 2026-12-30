@@ -35,7 +35,7 @@ The estate notices sit after the cemetery date **1 November 1951** (10 Aban 1330
 
 | Bundle | Content |
 |--------|---------|
-| [irdc-etienne-stump-dental-magazine-1344](../irdc-etienne-stump-dental-magazine-1344/) | 1965 memoir pp. 575–578; **only IRDC portrait**; F.I.C.D. diploma 1924 |
+| [irdc-etienne-stump-dental-magazine-1344](../irdc-etienne-stump-dental-magazine-1344/) | 1965 memoir pp. 575–578; **only IRDC portrait**; F.I.C.D. diploma 1929 |
 | [irdc-etienne-stump-dental-magazine-1345](../irdc-etienne-stump-dental-magazine-1345/) | 1966 faculty memoir pp. 20–23; Milcharski, Stepanian, board 1310 |
 | [irdc-eshtomp-estate-notices-1330-1331](../irdc-eshtomp-estate-notices-1330-1331/) | Heirship cluster incl. **1331/01/21** Rasmi; Irene Margaret Doré Eshtomp; ID 17150 |
 | [irdc-eshtomp-boundaries-mahmoudieh-1304-1329](../irdc-eshtomp-boundaries-mahmoudieh-1304-1329/) | Fisherabad boundaries + Mahmoudieh letters 1329 |

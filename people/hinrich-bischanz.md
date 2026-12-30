@@ -9,7 +9,7 @@ children:
 
 # Hinrich Bischanz
 
-**Hinrich Bischanz** was father of [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md). The working tree gives a single name line; **Geni** sometimes spells the line **Bischantz**—orthography drifts **Bischanz** / **Bischantz**.
+Hinrich Bischanz, also spelt Bischantz, was the father of [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md). His dates are not known.
 
 ## Family
 
@@ -22,4 +22,4 @@ children:
 ## Open questions
 
 - No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
-- Spouse—**F146** has no wife line in this working-tree row.
+- Who was his wife?

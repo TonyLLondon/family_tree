@@ -15,7 +15,7 @@ children:
 
 # Michael Shea (1811–1881)
 
-**Michael Shea** of **County Cork** is the working-tree father of **[Cornelius O’Shea](cornelius-oshea.md)** (1856–1929), National Teacher at Monkstown — linking the Cork line to **[Mary O’Shea](mary-oshea.md)** and **Molly White** in the Stump branch.
+Michael Shea, of County Cork, was the father of [Cornelius O’Shea](cornelius-oshea.md) (1856–1929), National Teacher at Monkstown, and the grandfather of [Mary O’Shea](mary-oshea.md).
 
 Michael married [Norry Buckley](norry-buckley-i575.md) on **23 February 1841**.
 
@@ -27,4 +27,4 @@ Michael married [Norry Buckley](norry-buckley-i575.md) on **23 February 1841**.
 ## Evidence
 
 - [Marriage index, 23 February 1841](../sources/corpus/1841-marriage-shea-buckley-cork/reference.md).
-- [Baptism index, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/reference.md): names them as parents of Cornelius.
+- [Baptism register, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md): names them as parents of Cornelius.

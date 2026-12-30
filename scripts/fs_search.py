@@ -77,7 +77,7 @@ CATALOG_ITEM_URL = "https://www.familysearch.org/service/search/catalog/item"
 CHILE_CIVIL_COLLECTION = "1630787"
 
 # Paste fssessionid from DevTools Authorization, or fleet profile cookie fssessionid=…
-FS_BEARER_TOKEN = "p0-NMi1jqB5Yr2.rD7r6aB8tvj"
+FS_BEARER_TOKEN = "p0-8b~FaOWIQC9.NhyozG9dPut"
 
 _BROWSER_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -782,6 +782,23 @@ def _find_image_ark(data: dict) -> str | None:
     return None
 
 
+def _labelled_fields(node: object) -> dict[str, str]:
+    """Every labelled field value in a record; the first non-empty one wins."""
+    found: dict[str, str] = {}
+    if isinstance(node, dict):
+        if node.get("labelId") and node.get("text"):
+            found[node["labelId"]] = node["text"]
+        children = list(node.values())
+    elif isinstance(node, list):
+        children = node
+    else:
+        return found
+    for child in children:
+        for key, value in _labelled_fields(child).items():
+            found.setdefault(key, value)
+    return found
+
+
 def _format_detail(data: dict, person_id: str) -> str:
     persons = data.get("persons", [])
     relationships = data.get("relationships", [])
@@ -828,6 +845,12 @@ def _format_detail(data: dict, person_id: str) -> str:
         lines.append(f"    {'Collection ID':25s}  {coll['collection_id']}")
     if image_ark:
         lines.append(f"    {'Image ARK':25s}  {image_ark}")
+    # The place and image number are often only in the raw fields.
+    labels = {"EVENT_DATE_ORIG": "Indexed date", "EVENT_PLACE": "Indexed place", "FS_IMAGE_NBR": "Image number"}
+    raw = _labelled_fields(data)
+    for key, label in labels.items():
+        if raw.get(key):
+            lines.append(f"    {label:25s}  {raw[key]}")
 
     citations = []
     for sd in source_descs:

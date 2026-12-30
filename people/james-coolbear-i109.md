@@ -13,13 +13,13 @@ children:
 
 # James Coolbear (1797–?)
 
-**James Coolbear** was born on **28 July 1797** and baptised in **Essex** on **28 September 1798**, as the son of James and Hannah Coolbear. In the working tree he is the father of **[George Coolbear](george-coolbear-i107.md)** (~1823, Hazeleigh carpenter) by **[Elizabeth Rand](elizabeth-rand-i110.md)**.
+James Coolbear was born on 28 July 1797 and baptised in Essex on 28 September 1798, the son of James and Hannah Coolbear. He married [Elizabeth Rand](elizabeth-rand-i110.md) in 1822. The family tree gives [George Coolbear](george-coolbear-i107.md), a carpenter of Hazeleigh born about 1823, as their son.
 
 ## Family
 
 - Wife: [Elizabeth Rand](elizabeth-rand-i110.md).
 - Son: [George Coolbear](george-coolbear-i107.md).
-- Parents (working tree): [James Coolbear](james-coolbear-i188.md) and [Hannah Harrington](hannah-harrington-i189.md).
+- Parents: [James Coolbear](james-coolbear-i188.md) and [Hannah Harrington](hannah-harrington-i189.md).
 
 ## Evidence
 

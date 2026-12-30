@@ -1,0 +1,5 @@
+# Journal de Genève, 6 juillet 1930, p. 5 — Le Palmarès, École des Beaux-Arts (extrait)
+
+> Read from the [page image](images/jdg-1930-07-06-p5.jpg) ([crop](images/cours-de-figure.png)).
+
+*Cours de figure* (prof. : MM. Hainard et Vernay). — *1re division :* Mlles Françoise Buttner, Marie-Louise Leclerc, Janino Pedroli, Marguerite Pugin, Olga Weick, MM. Anatole Beilin, Frédéric Blaser, Jean Guerry, Mlles Arminé Papazian, Deniso Richard, Inès Chatelain, Antoinette Martin, Juliane Preis, MM. Jean Bosonnet, Jacques Forget, Charles Lenoir, Jean Rambaldi, Arthur Blaser, Richard Cassani, Ferdinand Desjacques, Arnold Feuz, Charles Rauss, Paul Cullaz, Pierre Junod, Charles Nonnenmann, Ahmed-Ibrahim Saïd, **Robert Stump**, Mlles Raymonde Colombo, Suzanne Zwahlen, MM. Alfred Cassani, Xavier Fiala, René Laissue, Pascal Lanier, William Monnet, Georges Pougnier, Mlle Philis Vaucher, MM. Raoul Bovy-Lysberg, Etienne Fiorina. — Hors concours : M. Adrien Grosray, **Mme Henriette Stump**, MM. Max Schalks, Alfred Viollier.

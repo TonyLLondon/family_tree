@@ -43,5 +43,5 @@ James died at Bethnal Green in the second quarter of 1863, aged about 69. The de
 ## Open questions
 
 - Baptism: the register image is restricted to FamilySearch Centres.
-- No record of either marriage is held in the vault.
+- No record of either marriage has been read.
 - The death entry has not been checked against the image.

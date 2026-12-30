@@ -2,6 +2,11 @@
 treeId: I732
 display_name: Rosario Gonzalez
 born: "~1830"
+birth_place: Chile
+spouses:
+  - valentin-perez-1827
+children:
+  - francisco-antonio-perez-i350
 ---
 
 # Rosario González

@@ -43,6 +43,8 @@ After the arrest, the Spanish minister in Iran, Jorge Dromero de Somonte, with t
 
 Before long the Russians moved **Asim Bey** and **Dr Eshtomp** northward. On this journey **Baron Toebe** of the Russian embassy accompanied the Ottoman ambassador with orders to ensure every personal and military courtesy until the Russian frontier. Asim Bey waited several days until his wife arrived; they then sailed together to Maku.
 
+*[The page image is too small to read, so this follows the archive OCR. "Maku", an inland town, is most likely a misreading of Baku, and the wait was probably at Anzali.]*
+
 ---
 
 # Part 4 — 1915 diary; *Gowhar* 1357/03/01 (01M5F5VMQWB5MFB37AH96QBSHF)
@@ -53,9 +55,11 @@ Before long the Russians moved **Asim Bey** and **Dr Eshtomp** northward. On thi
 
 The diarist notes that, on Litten’s account, Iran learned almost nothing of the war except what the Allies (Russia, Britain, France) chose to publish, and the court and cabinet had no real contact with the outside world — hence resistance to allowing German officials halted in western Iran direct postal or telegraphic links with Tehran.
 
-*[Bridge paragraph on the Karaj arrests, as printed on this spread before the dated entries:]*
+### Wednesday 29 Ramadan 1333 AH = 19 Mordad 1294 SH = 11 August 1915
 
-Between Karaj and Tehran they were seized, bound, and handed to **General Baratov**; Russian troops ignored Iran’s protest. They expelled the Ottoman ambassador and the Austrian military attaché — the former sent toward Ottoman territory via Sweden, the latter to an officers’ camp in Russia.
+Mr Kaminski, Russian trade ministry representative in Tehran, had told Sardar Kabir, brother of Mohammad Vali Khan (Khal'at-buri), the commander-in-chief, that Russian soldiers at Qazvin intended to arrest Mr Kardorff [Walter Karl von Kardorff], the German chargé d’affaires, who had gone hunting at Damavand. The German minister was informed in secret and at once warned the chargé, who left Damavand before Russian troops arrived and escaped capture.
+
+Months later the same thing happened to the Ottoman ambassador: Russian soldiers arrested him together with the Austrian military attaché and **Dr Eshtomp** (e-sht-o-m-p), dentist to the Imperial court, at the village of **Vardavard**, on the road between Karaj and Tehran, and delivered them to General Baratov's headquarters; Russian troops disregarded Iran’s protest and expelled the Ottoman ambassador and the Austrian military attaché from Iran, sending the first toward Ottoman territory by way of Sweden and the second to a camp for interned officers in Russia.
 
 ### Friday 1 Shawwal 1333 AH = 21 Mordad 1294 SH = 13 August 1915
 
@@ -68,14 +72,6 @@ British forces took Bushehr, disarmed the gendarmerie, and seized government off
 ### Tuesday 5 Shawwal 1333 AH = 25 Mordad 1294 SH = 17 August 1915
 
 In the afternoon Mostowfi al-Mamalek presented his new cabinet at Saltanatabad Palace as follows.
-
-### Wednesday 29 Ramadan 1333 AH = 19 Mordad 1294 SH = 11 August 1915
-
-Mr Kaminski, Russian trade ministry representative in Tehran, had told Sardar Kabir, brother of Mohammad Vali Khan (Khal'at-buri), the commander-in-chief, that Russian soldiers at Qazvin intended to arrest Mr Kardorff [Walter Karl von Kardorff], the German minister, who had gone hunting at Damavand. The German minister was informed in secret; the German chargé warned Kardorff, who left Damavand before Russian troops arrived and escaped capture.
-
-Months later the same thing happened to the Ottoman ambassador: Russian soldiers arrested him together with the Austrian military attaché and **Dr Eshtomp** (e-sht-o-m-p), dentist to the Imperial court, at the village of **Vardavard**, bound them between Karaj and Tehran, and delivered them to General Baratov; Russian troops disregarded Iran’s protest and expelled the Ottoman ambassador and the Austrian attaché from Iran.
-
-*[In print, Mostowfi’s ministerial list interrupts this day-entry; order normalised here.]*
 
 Mostowfi al-Mamalek — prime minister and interior; Mohammad Vali Khan Sepahbod — war; Pardis Ala al-Saltaneh — justice; Vosuq al-Dowleh — finance; Mohtashem al-Saltaneh — foreign affairs; Mostashar al-Dowleh — post and telegraph; Hakim al-Molk — education and endowments; Shahab al-Dowleh — public works and commerce.
 

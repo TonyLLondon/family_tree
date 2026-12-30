@@ -8,7 +8,7 @@
 
 ## Evidence for the link
 
-- **Baptism X33V-CBJL** (FamilySearch, Catholic Parish Registers 1740–1900; index only, register not seen): Cornelius Shea, baptised 19 September 1856, Iveleary, parents Michl Shea and Norry Buckley.
+- **Baptism X33V-CBJL** (FamilySearch, Catholic Parish Registers 1740–1900; index, since confirmed on the [register page](transcription-nli-baptism-1856.md)): Cornelius Shea, baptised 19 September 1856, Iveleary, parents Michl Shea and Norry Buckley.
 - **Father's name.** The 1892 marriage (civil index **cima-2417615**; register entry No. 9) gives the groom's father as **Michael O'Shea**. "Michael" matches Michl Shea.
 - **Birthplace and speech.** The 1911 census lodger return (4 James Street, Cork) gives "Where born: Cork" and "Irish & English". Irish-speaking Inchigeelagh would fit that, but it does not prove it.
 - **Surname form.** O'Shea in 1892, 1893, 1911 and 1929 against Shea in 1856 is normal variation for this family, so it is neutral.
@@ -43,14 +43,14 @@
 
 ## What would settle it
 
-1. The register entry for 19 September 1856, with parents, townland and sponsors (not yet captured; see [transcription-nli-baptism-1856.md](transcription-nli-baptism-1856.md)).
+1. **Done, 30 December 2026.** The [register page](transcription-nli-baptism-1856.md) confirms the indexed baptism: Cornelius, son of Michl Shea and Norry Buckley, Inchigeela.
 2. A civil death record for Cornelius O'Shea, 1929, with age and parents (irishgenealogy.ie civil death index; not yet searched).
 3. A 1901 census return for Cornelius in Monkstown / Carrigaline (census.nationalarchives.ie; not yet searched).
 4. Birth or baptism of Cornelius O'Shea with a Michael and a mother matching the 1892 family, checked against the Donaghmore (6P8H-CSWQ) and Mitchelstown (QL3W-VD4Q) entries.
 
 ## What was not read
 
-- **Register pages.** No Iveleary, Donaghmore, Dromtarriff or Mitchelstown register image was opened. All FamilySearch baptism and birth results are index entries.
+- **Register pages.** At the time of this check no Iveleary, Donaghmore, Dromtarriff or Mitchelstown register image was opened. All FamilySearch baptism and birth results are index entries.
 - **irishgenealogy.ie civil records.** Not searched. A guessed query path returned 404 and the query form was not confirmed.
 - **registers.nli.ie.** Not accessed (refused at the vault's last attempt, per policy).
 - **Census images** (1901 Monkstown, 1911 James Street) were not re-read; the transcriptions in the vault were used.

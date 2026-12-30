@@ -2,6 +2,7 @@
 name: Anna Barbel Kaegi
 treeId: I149
 gedcom: "@I149@"
+birth_place: Thurgau, Switzerland
 sex: female
 father: daniel-kaeg
 spouses:
@@ -10,7 +11,7 @@ spouses:
 
 # Anna Barbel Kaegi
 
-**Anna Barbel Kaegi** is recorded in the working tree as a wife of [Hans Conrad Stump](hans-conrad-stump-1697.md). The MyHeritage extract used here has source placeholders but no birth, death, or baptism lines for her. The 1730 Sulgen baptism of [Hs. Konrad Stump](hs-konrad-stump.md) names [Elssbeth Straub](elssbeth-straub.md) as mother.
+Anna Barbel Kaegi, the daughter of [Daniel Kaeg](daniel-kaeg.md), is given in family trees as a wife of [Hans Conrad Stump](hans-conrad-stump-1697.md), with a marriage in 1728. No record of her birth, marriage or death has been read. When Hans Conrad’s son [Hs. Konrad Stump](hs-konrad-stump.md) was baptised at Sulgen in 1730, the register named the mother as [Elssbeth Straub](elssbeth-straub.md).
 
 ## Family
 
@@ -24,6 +25,6 @@ spouses:
 
 ## Open questions
 
-- **Kaegi** / **Sulgen** parish vitals around a recorded 1728 marriage.
-- Mother on **Daniel Kaeg**’s union in the working tree—unnamed there.
+- Is there a Sulgen marriage entry for 1728, and what became of her before 1730?
+- Who was her mother?
 - Which Sulgen baptism, if any, names Anna Barbel Kaegi as mother.

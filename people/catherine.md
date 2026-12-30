@@ -3,6 +3,7 @@ name: Catherine (maiden name unknown)
 treeId: I121
 gedcom: "@I121@"
 born: ABT 1832
+birth_place: Ireland
 sex: female
 spouses:
   - enright
@@ -12,7 +13,7 @@ children:
 
 # Catherine (maiden name unknown)
 
-Catherine—maiden surname unknown—was the wife of [Enright](enright.md) and mother of [Catherine Enright](catherine-enright.md). The working tree gives only her forename **Catherine** with no surname line. She was born about 1832. In 1893, "Catherine Enright, Grandmother" was present at the birth of her granddaughter [Mary O'Shea](mary-oshea.md) in Castle Terrace, Monkstown, and signed with her mark. The 1901 census finds her there as head of the household: a widow of 69, born in County Cork, speaking Irish and English, with her daughters Ellen and Catherine and two granddaughters. In 1911, aged 79, she was living in her daughter Catherine's household at Monkstown.
+Catherine, whose maiden name is not known, was the wife of [Enright](enright.md) and mother of [Catherine Enright](catherine-enright.md). She was born about 1832. In 1893, "Catherine Enright, Grandmother" was present at the birth of her granddaughter [Mary O'Shea](mary-oshea.md) in Castle Terrace, Monkstown, and signed with her mark. The 1901 census finds her there as head of the household: a widow of 69, born in County Cork, speaking Irish and English, with her daughters Ellen and Catherine and two granddaughters. In 1911, aged 79, she was living in her daughter Catherine's household at Monkstown.
 
 ## Family
 
@@ -27,4 +28,4 @@ Catherine—maiden surname unknown—was the wife of [Enright](enright.md) and m
 - **Tree id:** **I121** — union **F60**.
 ## Open questions
 
-- **Maiden surname** — marriage register **Catherine Enright**’s maternal line.
+- What was her maiden name? The marriage record or the birth record of her daughter Catherine may give it.

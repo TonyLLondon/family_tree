@@ -1,0 +1,8 @@
+id: carlow-lunatic-asylum-dr-white-1836-1866
+title: "Dr Matthew Esmonde White at Carlow District Lunatic Asylum, 1836-1866"
+via: "Delany Archive catalogue SDH; Hansard"
+remote:
+  webpage_url: https://api.parliament.uk/historic-hansard/commons/1866/jul/02/question
+files:
+  reference: reference.md
+  hansard-1866-07-02.html: hansard-1866-07-02.html

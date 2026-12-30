@@ -3,9 +3,8 @@ name: Julien Bottin
 treeId: I77
 gedcom: "@I77@"
 born: 1853-06-29
-birth_place: Nice, Saint-Barthélemy (S. Bartolomeo), Alpes-Maritimes, France
+birth_place: Nice (Saint-Barthélemy), Alpes-Maritimes, France
 baptism_date: 1853-07-01
-died: unknown
 sex: male
 nationality: French
 role: Engineer; Ministry of War (Persia); arsenal / military manufactures

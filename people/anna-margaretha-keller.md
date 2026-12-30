@@ -1,6 +1,7 @@
 ---
 name: Anna Margaretha Keller
 treeId: I634
+birth_place: Thurgau, Switzerland
 sex: female
 spouses:
   - hans-jacob-freyenmuth

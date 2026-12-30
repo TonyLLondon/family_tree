@@ -3,6 +3,7 @@ name: Edward Bottin
 treeId: I331
 gedcom: "@I331@"
 born: 1891
+birth_place: Tehran, Iran
 sex: male
 role: Son of Julien Bottin & Fanny Burgess
 father: julien-bottin

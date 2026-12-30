@@ -14,12 +14,12 @@ children:
 
 # Giovanna Grabar
 
-**Giovanna Grabar** was born in **Zara** (year not in working-tree excerpt). She married [Giovanni Battista Boara](giovanni-battista-boara.md) and was mother of [Simeone Vincenzo Boara](simeone-vincenzo-boara.md). Parents: [Antonio Grabar](antonio-grabar.md) and [Antonia Polettit](antonia-polettit.md).
+Giovanna Grabar was born in Zara, in a year not yet known. She married [Giovanni Battista Boara](giovanni-battista-boara.md) and was the mother of [Simeone Vincenzo Boara](simeone-vincenzo-boara.md). The family tree gives her parents as [Antonio Grabar](antonio-grabar.md) and [Antonia Polettit](antonia-polettit.md), a link that remains unconfirmed.
 
 ## Family
 
 - Husband: [Giovanni Battista Boara](giovanni-battista-boara.md).
-- Parents: [Antonio Grabar](antonio-grabar.md); [Antonia Polettit](antonia-polettit.md).
+- Parents (unconfirmed): [Antonio Grabar](antonio-grabar.md); [Antonia Polettit](antonia-polettit.md).
 - Children: [Simeone Vincenzo Boara](simeone-vincenzo-boara.md).
 
 ## Evidence
@@ -30,4 +30,4 @@ children:
 ## Open questions
 
 - The link to Antonio Grabar and Antonia Polettit rests on the old family tree: no record read so far names them as parents.
-- Birth year — **Zara** baptism index under **Grabar**.
+- When was she born? The Zara baptisms under Grabar would show it.

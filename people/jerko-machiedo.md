@@ -16,7 +16,7 @@ siblings:
 
 # Dr. Jerko Machiedo
 
-Physician from **Hvar**, **Croatian Party** deputy in the **Diet of Dalmatia**, **deputy president of the Dalmatian provincial government in Zadar** from **1910**, later **Šibenik** hospital director, returned to Hvar in retirement; significant **WWII** and **post-1945** medical service on Hvar (treating wounded partisans; continued practice). **Paternal uncle** of **[Tatiana Machiedo](tatiana-machiedo.md)** — his brother was **[Juraj-Zorko Machiedo](juraj-zorko-machiedo.md)**.
+Dr Jerko Machiedo was a physician from Hvar and a Croatian Party deputy in the Diet of Dalmatia. From 1910 he was deputy president of the Dalmatian provincial government in Zadar, and he was later director of the hospital at Šibenik. He retired to Hvar, where he treated wounded partisans during the Second World War and went on practising afterwards. He was the paternal uncle of [Tatiana Machiedo](tatiana-machiedo.md): her father was his brother [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md).
 
 Standard overviews: [English Wikipedia](https://en.wikipedia.org/wiki/Jerko_Machiedo); [Croatian Wikipedia](https://hr.wikipedia.org/wiki/Jerko_Machiedo).
 
@@ -28,4 +28,4 @@ Standard overviews: [English Wikipedia](https://en.wikipedia.org/wiki/Jerko_Mach
 ## Evidence
 
 - [kovacic-2014-rod-machiedo-hvar](../sources/kovacic-2014-rod-machiedo-hvar.md) — biographical narrative from print **~238** onward.
-- Wikimedia summaries — convenient chronology; do not substitute for archival citations on *this* vault’s claims.
+- The Wikipedia articles above, for the outline of his career.

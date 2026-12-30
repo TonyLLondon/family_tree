@@ -19,7 +19,7 @@ also_known_as:
 
 # Jeane Elizabeth Cusin
 
-Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barthélemi Cusin](barthelemy-cusin.md), and [Pernette Meytraux](pernette-meytraux.md), baptised at Aubonne as Jeanne Isabeth on 23 August 1694. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) there on 22 June 1724. They lived at Trévelin, where their daughter Jeanne Louise was born in 1729, and she was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). She outlived her husband by sixteen years and was buried at Aubonne on **4 December 1753**, aged about 68.
+Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barthélemi Cusin](barthelemy-cusin.md) and [Pernette Meytraux](pernette-meytraux.md), baptised at Aubonne as Jeanne Isabeth on 23 August 1694. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) there on 22 June 1724. They lived at Trévelin, where their daughter Jeanne Louise was born in 1729, and she was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). She outlived her husband by sixteen years and was buried at Aubonne on **4 December 1753**, aged about 68.
 
 ![Aubonne burial register: Jeane Elizabeth Cuzin, 1753](../sources/corpus/1753-burial-jeane-elizabeth-cusin-aubonne/images/entry.jpg)
 
@@ -27,8 +27,8 @@ Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barth
 
 ## Family
 
-- Father: [Barthélemi Cusin](barthelemy-cusin.md) (probable)
-- Mother: [Pernette Meytraux](pernette-meytraux.md) (probable)
+- Father: [Barthélemi Cusin](barthelemy-cusin.md) (probable, unconfirmed)
+- Mother: [Pernette Meytraux](pernette-meytraux.md) (probable, unconfirmed)
 - Husband: [Jean Pierre Montagnon](jean-pierre-montagnon.md)
 - Son: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
 

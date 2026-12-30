@@ -13,7 +13,7 @@ children:
 
 # John Grave
 
-**John Grave** was born **1560** in **Westmorland**. He married [Jennett](jennett.md) and fathered [William Grave](william-grave.md). The working tree marks a death **Y** without date.
+John Grave was born in Westmorland in 1560. He married [Jennett](jennett.md) and was the father of [William Grave](william-grave.md). His date of death is not known.
 
 ## Family
 
@@ -27,4 +27,4 @@ children:
 
 ## Open questions
 
-- Pre-**1600** **Grave** wills **Carlisle** or **York**.
+- Is there a Grave will before 1600 at Carlisle or York?

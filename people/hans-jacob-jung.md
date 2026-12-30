@@ -5,6 +5,7 @@ gedcom: "@I150@"
 born: 1703-02-06
 died: 1772
 birth_place: Sulgen, Thurgau, Switzerland
+death_place: Sulgen, Thurgau, Switzerland
 sex: male
 father: hanss-jacob-jung-i770
 mother: margaretha-nater

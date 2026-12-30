@@ -1,6 +1,8 @@
 # IRDC — WWI arrest of Dr Eshtomp (press retrospectives)
 
-Full transcripts: **Ahmad Ahrar** (*Ettelaʿat* “History on the Pages of Ettelaʿat”, 1351/05/25) on **Halter**’s lodge, diplomatic notes, Russian press quotes, and Karaj visit; crossword gloss (**1351/05/26**) on northward exile with **Dr Eshtomp**; **Gowhar** diary spread (**11 August 1915**) — **Vardavard**, Baratov, Mostowfi cabinet.
+Full transcripts: **Ahmad Ahrar** (*Ettelaʿat* “History on the Pages of Ettelaʿat”, 1351/05/25) on **Halter**’s lodge, diplomatic notes, Russian press quotes, and Karaj visit; crossword gloss (**1351/05/26**) on northward exile with **Dr Eshtomp**; **Gowhar** diary spread (pp. 246–247) — **Vardavard**, Baratov, Mostowfi cabinet.
+
+**Date of the arrest:** the diary's entry for **11 August 1915** concerns a warning to the German representative, and says the same thing happened to the Ottoman ambassador **some months later**. The Russian press items quoted in *Ettelaʿat* are dated **10 and 12 February**, so the arrest falls in **February 1916**.
 
 | Record | Issue | Page | Scan |
 |--------|-------|------|------|

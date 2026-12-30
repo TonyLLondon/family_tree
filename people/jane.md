@@ -11,7 +11,7 @@ children:
 
 # Jane (surname unknown)
 
-**Jane**—forename only in the MyHeritage extract—married [Thomas Grave](thomas-grave.md) and was mother of [Joseph Grave](joseph-grave.md). That slice carries no birth or death for her.
+Jane, whose surname is not known, married [Thomas Grave](thomas-grave.md) and was the mother of [Joseph Grave](joseph-grave.md). Her birth and death are not known.
 
 ## Family
 
@@ -25,4 +25,4 @@ children:
 
 ## Open questions
 
-- **1657** marriage register **Westmorland** for **Thomas** and **Jane**.
+- Is there a Westmorland register entry for her marriage to Thomas, said to be in 1657?

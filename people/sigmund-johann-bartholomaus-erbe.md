@@ -3,6 +3,7 @@ name: Sigmund Johann Bartholomaus Erbe
 treeId: I314
 gedcom: "@I314@"
 born: 1746-11-07
+birth_place: Ohrdruf, Gotha, Germany
 sex: male
 father: georg-christian-erbe
 mother: catharia-dorothea-korber

@@ -1,0 +1,15 @@
+id: 1951-journal-geneve-etienne-stump-death-notice
+title: "Journal de Genève, 7 November 1951 — death notice of Dr Etienne Stump"
+remote:
+  webpage_url: https://www.letempsarchives.ch/page/JDG_1951_11_07/8/article/6954770/Stump
+fetches:
+- kind: image
+  at: '2026-12-30T00:00:00Z'
+  sha256: f679034722f5822f342a5ff7145770062b4fc6715ebf2284d3bdcb04d8c4ca9e
+  bytes: 1160540
+files:
+  reference: reference.md
+  transcription: transcription.fr.md
+  translation: translation.en.md
+  page: images/jdg-1951-11-07-p8.jpg
+  crop: images/notice.png

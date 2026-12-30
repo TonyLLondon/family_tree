@@ -2,6 +2,7 @@
 name: George Brathwaite
 treeId: I617
 born: 1637-05-07
+birth_place: Hawkshead, Lancashire, England
 born_place: Hawkshead, Lancashire, England
 died: 1681-03-04
 death_place: Swarthmoor, Lancashire, England

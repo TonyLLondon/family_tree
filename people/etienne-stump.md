@@ -27,6 +27,10 @@ spouses:
   - vera-obolensky
 children:
   - robert-marc-murard-stump
+  - theodore-stump
+  - irene-stump
+  - jacques-stump
+  - jean-stump
 migration_to_persia: c. 1904 (Beytoote/Najm-Abadi); in Tehran by Mehr 1297 (cabinet minute); Baum 1931 says almost thirty years; Iranica ~1921 — see open questions
 burial: Tehran Protestant Cemetery
 generation: 4
@@ -79,17 +83,17 @@ From the mid-1920s his second act at [Mahmoudieh](../topics/mahmoudieh-house.md)
 
 Through it all he accumulated land, beer-making interests north of the city, and the ambiguous blessing of wealth: one Majles debate even recycled the tale that only the Shah and Stump owned motor cars in 1912—likely embroidery, but telling.
 
-## Great War detention (1915)
+## Great War detention (1916)
 
 Iran was neutral on paper, but Russian and British influence in Tehran was already heavy. In August 1915 the capital was absorbed in cabinet crises while Allied missions pressured the court. A contemporary diarist complains that Iran learned of the war only through Allied bulletins ([*Gowhar* diary](../sources/corpus/irdc-eshtomp-wwi-arrest-1915-1351/translation.en.md)).
 
-The Ottoman ambassador Asim Bey spent time at Captain Halter’s hunting lodge, the workshop of the Austrian military attaché near Karaj. Dr Eshtomp, named in print as court dentist and often as Austrian though he was Swiss, was in that party, together with a German professor. Russian patrols seized them. The *Gowhar* spread places the arrest at Vardavard, binding between Karaj and Tehran, and delivery to General Baratov, with Iran’s protest ignored. Retrospectives in *Ettelaʿat* (1351) expand the scene: foreign-ministry appeals, Austrian and Ottoman notes, quoted Russian press pieces naming Dr Eshtomp among the hunters, a Karaj visit by the Spanish minister and Baron Toebe, and exile northward toward Maku and Sweden for the ambassador ([full transcripts](../sources/corpus/irdc-eshtomp-wwi-arrest-1915-1351/translation.en.md)).
+The Ottoman ambassador Asim Bey spent time at Captain Halter’s hunting lodge, the workshop of the Austrian military attaché near Karaj. Dr Eshtomp, named in print as court dentist and often as Austrian though he was Swiss, was in that party, together with a German professor. Russian patrols seized them. The *Gowhar* diarist places the arrest at Vardavard, on the Karaj–Tehran road, some months after August 1915, with delivery to General Baratov's headquarters and with Iran’s protest ignored. Retrospectives in *Ettelaʿat* (1351) expand the scene: foreign-ministry appeals, Austrian and Ottoman notes, quoted Russian press pieces naming Dr Eshtomp among the hunters, a Karaj visit by the Spanish minister and Baron Toebe, and the ambassador's removal northward by ship toward Sweden. The Russian items are dated 10 and 12 February, which puts the arrest in February 1916 ([full transcripts](../sources/corpus/irdc-eshtomp-wwi-arrest-1915-1351/translation.en.md)).
 
 Secondary dental histories cite a shorter aftermath: Stump was sent toward Qazvin with other detainees but released soon and back in Tehran. That is consistent with neutral status, though the Iranian record is press and memoir, and no Swiss legation file has yet been found. The episode sits beside his old role as Ahmad Shah’s dentist; it does not appear to have ended his practice or his land dealings.
 
 ## Officers’ sports judges, 1924
 
-*Pahlavi* no. 37 named Dr Eshtomp and Warren Campf among the swimming judges at Jamshidabad. No. 39, page 12, continues the same Officers’ Sports Club meet. After the swimming day, the paper lists the judges for the running and jumping contests on the Mashq parade ground. The printed spelling is آقای دکتر استمپ.
+*Pahlavi* no. 37 named Dr Eshtomp and Wahrenkampf among the swimming judges at Jamshidabad. No. 39, page 12, continues the same Officers’ Sports Club meet. After the swimming day, the paper lists the judges for the running and jumping contests on the Mashq parade ground. The printed spelling is آقای دکتر استمپ.
 
 The judges for the running and jumping contests were:
 
@@ -99,7 +103,7 @@ The judges for the running and jumping contests were:
 - Abd al-Reza Khan
 - Jenab Mr Nayyer al-Molk
 - Mr Dr Stump
-- Mr Warren Campf
+- Mr Wahrenkampf
 
 ![Pahlavi no. 39, page 12 — Officers’ Sports Club results, with Dr Stump among the running and jumping judges](../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg)
 
@@ -157,9 +161,9 @@ The section heading in *Ettelaʿat* pairs this story with ممنوع‌الوک�
 
 ## Portrait in the Iranian press
 
-A logged-in harvest of [archive.irdc.ir](https://archive.irdc.ir/) for اشتمپ turned up dozens of text hits and one photograph of his face in Iranian print: a garden portrait in the dental faculty journal, Ordibehesht 1344 (April 1965), fourteen years after his death: «تصویری از دکتر اشتومپ در باغ شخصی خودش» ([portrait](../media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg); [full page](../media/docs/irdc-etienne-stump-dental-magazine-1344-page-575.jpg)). The same four-page memoir reprints his International College of Dentists fellowship certificate, E. M. Stump, Tehran, 8 November 1924 ([diploma facsimile](../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg)). An unnamed colleague recalls Bagh-e Doctor Eshtomp north of Firdausi Square, the Ala al-Dowleh clinic, hire by Atabak in New York, the Mahmoudieh villa with pool and antiques, death in 1330 at age 83, and Dr Gol at the practice afterward ([Persian transcription](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/transcription.fa.md) · [English](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md)).
+A logged-in harvest of [archive.irdc.ir](https://archive.irdc.ir/) for اشتمپ turned up dozens of text hits and one photograph of his face in Iranian print: a garden portrait in the dental faculty journal, Ordibehesht 1344 (April 1965), fourteen years after his death: «تصویری از دکتر اشتومپ در باغ شخصی خودش» ([portrait](../media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg); [full page](../media/docs/irdc-etienne-stump-dental-magazine-1344-page-575.jpg)). The same four-page memoir reprints his International College of Dentists fellowship certificate, E. M. Stump, Tehran, 8 November 1929 ([diploma facsimile](../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg)). An unnamed colleague recalls Bagh-e Doctor Eshtomp north of Firdausi Square, the Ala al-Dowleh clinic, hire by Atabak in New York, the Mahmoudieh villa with pool and antiques, death in 1330 at age 83, and Dr Gol at the practice afterward ([Persian transcription](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/transcription.fa.md) · [English](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md)).
 
-Other transcribed press items are: [Fisherabad boundaries and Mahmoudieh purchase letters](../sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329.md); [press satire, swimming meets, the 1912 two-car Majles story, Mokhtar litigation, beer fair](../sources/irdc-eshtomp-press-notices-1303-1353.md); [1915 arrest with Asim Bey and Halter](../sources/irdc-eshtomp-wwi-arrest-1915-1351.md); [1966 faculty memoir beside Milcharski and Stepanian](../sources/irdc-etienne-stump-dental-magazine-1345.md); and neighbour context in [Monsieur Varne](../sources/irdc-eshtomp-monsieur-varne-memoir-1357.md). No second caricature or post-mortem likeness has been found ([press index](../sources/irdc-eshtomp-press-search-2026.md)).
+Other transcribed press items are: [Fisherabad boundaries and Mahmoudieh purchase letters](../sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329.md); [press satire, swimming meets, the 1912 two-car Majles story, Mokhtar litigation, beer fair](../sources/irdc-eshtomp-press-notices-1303-1353.md); [arrest with Asim Bey and Halter](../sources/irdc-eshtomp-wwi-arrest-1915-1351.md); [1966 faculty memoir beside Milcharski and Stepanian](../sources/irdc-etienne-stump-dental-magazine-1345.md); and neighbour context in [Monsieur Varne](../sources/irdc-eshtomp-monsieur-varne-memoir-1357.md). No second caricature or post-mortem likeness has been found ([press index](../sources/irdc-eshtomp-press-search-2026.md)).
 
 ## Mahmoudieh guesthouse
 
@@ -177,11 +181,19 @@ Album: [Mahmoudieh house photographs](../media/albums/etienne-house/) (Henderson
 
 ## Death in the Tehran press
 
-The cemetery marker gives 1 November 1951. The press takes up the estate the following spring. Tehran district-court heirship notices, filed on behalf of بانو ایرن مارگریت دوره اشتمپ (Irene Margaret Doré Eshtomp), name the late Dr Eshtomp, civil identity 17150, in *Iran* of 16 Ordibehesht 1331. They state that the attorney’s client is the deceased’s daughter and sole heir, the clearest relationship line in the Iranian press ([transcription](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/transcription.fa.md) · [English](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/translation.en.md) · [page scans](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/reference.md)). Earlier lines in *Asr* and the official gazette use the same agent and Doré form, but give a truncated identity number (1715) and garbled given names (امین / اتین in print). The Doré surname does not match the names used for Vera Obolensky or Irene (“Loulou”) in the Geneva household.
+Étienne died in Tehran on 1 November 1951, aged 71, and the funeral service was held at the city’s Protestant church. The family announced the death in the *Journal de Genève* on 7 November, naming the widow, Robert, Théo, Jacques and Jean Stump, and Dr and Mrs Michel Doret with their daughter ([notice](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/reference.md)). The cemetery marker gives the same date.
+
+![Journal de Genève, 7 November 1951 — death of Dr Etienne Stump](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/images/notice.png)
+
+The press takes up the estate the following spring. Tehran district-court heirship notices, filed on behalf of بانو ایرن مارگریت دوره اشتمپ (Irene Margaret Doré Eshtomp), name the late Dr Eshtomp, civil identity 17150, in *Iran* of 16 Ordibehesht 1331. They state that the attorney’s client is the deceased’s daughter and sole heir, the clearest relationship line in the Iranian press ([transcription](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/transcription.fa.md) · [English](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/translation.en.md) · [page scans](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/reference.md)). Earlier lines in *Asr* and the official gazette use the same agent and Doré form, but give a truncated identity number (1715) and garbled given names (امین / اتین in print). The surname answers to Doret: the 1951 Geneva notice lists Mrs and Dr Michel Doret among the children, which points to Irene (“Loulou”) under her married name.
 
 *Ettelaʿat-e mahaneh* of 1 Ordibehesht 1329 (21 April 1950), while he was still alive, says the Mahmoudieh garden was put up for sale and that Dr Eshtomp, the dentist, bought it. The magazine is telling of a purchase. It does not date the sale to that issue.
 
 Later neighbourhood journalism says he farmed Mahmoudieh, kept pigs, spent 90,000 tomans cleaning the qanats of the qalʿeh, cut the ground into lots of 5,000 square metres and larger for foreigners living in Iran, and that after his death about two hectares went to his wife while the heirs sold the rest, with smaller parcels from the early 1330s ([Shahr, 1 Tir 1400](../sources/shahr-1400-mahmoudieh-eshtomp.md); [Hamshahri, 14 Ordibehesht 1404](../sources/hamshahri-1404-qanat-eshtomp.md)). Both are retellings. The 1404 article also calls Mohammad Shah “Ahmad Shah, father of Naser al-Din Shah.” The wife in the two-hectare sentence is not named.
+
+## Swiss government files
+
+The Swiss Federal Archives catalogue lists three files under his name: a registration file kept by the Swiss mission in Tehran (1936–1946), and two files of the Geneva society that looked after Swiss interests in Russia, one of them a deposit entered as “Etienne Stump, Morges” ([catalogue entries](../sources/corpus/bar-etienne-stump-dossiers/reference.md)). Their contents have yet to be read.
 
 ## Family
 
@@ -205,21 +217,22 @@ Persian and Anglophone secondary works disagree on arrival year and on his age a
 
 - [Baltic Erbe / Stump source cluster](../sources/baltic-erbe-stump-corpus-cluster.md): DIGAR notices, commissioned Tallinn research, Thurgau materials.
 - [Estonian Biographical Center — Stump family Tallinn research (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): Baltic birth, siblings, 1910 “Teheran” newspaper mention.
+- [*Journal de Genève*, 7 November 1951](../sources/1951-journal-geneve-etienne-stump-death-notice.md): family death notice · [page](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/images/jdg-1951-11-07-p8.jpg) · [English](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/translation.en.md).
 - [Yverdon civil death act, 16 April 1903](../sources/1903-yverdon-civil-death-marc-stump.md): Étienne declared Marc’s death and signed the register ([English](../sources/corpus/1903-yverdon-civil-death-marc-stump/translation-marc-stump-death-act.en.md)).
 - [*Journal d'Yverdon*, 18 April 1903](../sources/1903-journal-yverdon-marc-stump-death-notice.md): death notice of Marc Stump; Étienne listed at Yverdon ([English](../sources/corpus/1903-journal-yverdon-marc-stump-death-notice/translation-marc-stump-death-notice.en.md)).
 - [*Le Peuple*, 18 April 1903](../sources/1903-le-peuple-marc-stump-death-list.md): April death list, Marc Stump, 16 April, rue Haldimand 38 ([English](../sources/corpus/1903-le-peuple-marc-stump-death-list/translation-marc-stump-deces.en.md)).
 - [Encyclopaedia Iranica — dentistry](../sources/corpus/iranica-dentistry/reference.md).
 - [Cabinet minute, 3 Mehr 1297 — 1,300 tomans, guardhouse opposite the British Embassy, dental school](../sources/davoudabadi-1297-eshtomp-dental-school.md) · [English](../sources/corpus/davoudabadi-1297-eshtomp-dental-school/translation.en.md).
 - [James E. Baum, “Hunting the Wild Ass,” *The Atlantic*, August 1931](../sources/atlantic-1931-baum-stump-wild-ass.md) · [complete Stump extract](../sources/corpus/atlantic-1931-baum-stump-wild-ass/transcription.md). No separate interview exists. His only quoted speech, in Tehran: “wild asses are smart and wild, and they have remarkable eyesight — better eyesight than gazelles. It’s almost impossible in that level country to get within half a mile of them. And with a half-mile start no horse on earth can overtake them. They know their business, too. They’ll make straight for rocky, broken country where a horse carrying a man cannot compete with them in speed. However, it will be an interesting experiment and no end of sport. I’d like to go with you and I know a good place down in the Kevír.” He then rode with Baum, and after about three weeks returned to his practice. He left a Persian–English word list for the camel man. The article says nothing about property or family.
-- [IRDC — Faculty of Dentistry magazine, 1344/02/01](../sources/irdc-etienne-stump-dental-magazine-1344.md) · [Persian](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/transcription.fa.md) · [English](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md): the only IRDC portrait, Ferdowsi garden and clinic, F.I.C.D. diploma (1924), Atabak hire, Mahmoudieh villa, death 1330 · [portrait](../media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg) · [diploma](../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg).
+- [IRDC — Faculty of Dentistry magazine, 1344/02/01](../sources/irdc-etienne-stump-dental-magazine-1344.md) · [Persian](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/transcription.fa.md) · [English](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md): the only IRDC portrait, Ferdowsi garden and clinic, F.I.C.D. diploma (1929), Atabak hire, Mahmoudieh villa, death 1330 · [portrait](../media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg) · [diploma](../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg).
 - [IRDC — heirship notices, 1330–1331](../sources/irdc-eshtomp-estate-notices-1330-1331.md): Irene Margaret Doré Eshtomp; daughter and sole heir; ID 17150.
-- [IRDC — WWI arrest 1915](../sources/irdc-eshtomp-wwi-arrest-1915-1351.md): Halter lodge, Vardavard, Baratov, *Ettelaʿat* retrospectives, *Gowhar* diary.
+- [IRDC — WWI arrest, February 1916](../sources/irdc-eshtomp-wwi-arrest-1915-1351.md): Halter lodge, Vardavard, Baratov, *Ettelaʿat* retrospectives, *Gowhar* diary.
 - [IRDC — press notices 1303–1353](../sources/irdc-eshtomp-press-notices-1303-1353.md): *Pahlavi* 1303 running and jumping judges ([scan](../media/docs/irdc-eshtomp-sys4m15a-1303-08-14-p012.jpg) · [English](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md) §11)); *Pahlavi* 1304 winner photographs ([no. 47 p. 1](../media/docs/irdc-pahlavi-1304-03-02-n47-p001.jpg) · [English](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md) §§16–17)); *Nahid* 1305 dental joke ([crop](../media/docs/irdc-eshtomp-f09mq75f-1305-07-09-p003-joke.jpg) · [English](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md) §12)); *Eqdam* 1331 Mokhtar/Yani vs Eshtomp; *Ettelaʿat* 1346 Ahmad Shah suit ([gazette search memo](../research/irdc-eshtomp-ahmadshah-suit-1346-gazette-search.md)).
 - [Marriage-register search, December 2026](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md): FamilySearch, IRDC, Swiss Federal Archives, and French consular finding aids; Swiss Tehran *Immatriculation* dossiers for Étienne and Theodore, 1936–1946; no titled dossiers for Henriette or the other children.
 - [IRDC — boundaries & Mahmoudieh 1304–1329](../sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329.md) · [dental magazine 1345](../sources/irdc-etienne-stump-dental-magazine-1345.md) · [Varne memoir](../sources/irdc-eshtomp-monsieur-varne-memoir-1357.md).
 - [Iran Press Archive — اشتمپ index](../sources/irdc-eshtomp-press-search-2026.md) — search table + [vault bundle list](../sources/corpus/irdc-eshtomp-press-search-2026/reference.md).
 - [Shahr.ir, 1 Tir 1400 — Mahmoudieh subdivision](../sources/shahr-1400-mahmoudieh-eshtomp.md) · [Hamshahri, 14 Ordibehesht 1404 — qanats](../sources/hamshahri-1404-qanat-eshtomp.md).
-- [Dandane / Mirsaeedi article](../sources/dandane-mirsaeedi-eshtomp.md), unread (HTTP 418). Overlapping synthesis: [Beytoote translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md). A National Archives file, 297/34821 (1334 AH, Eshtomp and Stepanian), is cited on that chain and has not been read.
+- [Dandane / Mirsaeedi article](../sources/dandane-mirsaeedi-eshtomp.md), a secondary synthesis. Overlapping synthesis: [Beytoote translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md). A National Archives file, 297/34821 (1334 AH, Eshtomp and Stepanian), is cited on that chain and has not been read.
 - [Persian Wikipedia — دندان‌پزشکی](https://fa.wikipedia.org/wiki/%D8%AF%D9%86%D8%AF%D8%A7%D9%86%E2%80%8C%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C): tertiary institutional overview naming اشتومپ with Melczarski, Sayyah, Stepanian.
 - [Mustowfi vol. 1, p. 51 — full record](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) · [legacy Mahdavi email](../sources/mustawfi-mahmoudieh-stump.md) · [HTML export](../media/albums/etienne-house/Mahmoudieh%20-%20Copy.html).
 - [Grave marker scan](../media/docs/Grave%20marker%20Etienne%20Stump%201880-1951%20ICI%20REPOSE.png).
@@ -255,9 +268,8 @@ The treeId is I16, and the household is F6 in the working tree. Older exports so
 
 - Mahmoudieh acquisition year vs Mustowfi’s “at present” (فعلاً): the memoir was composed in the 1940s, and Hamshahri pins the purchase at about 1918 from Amin al-Zarb. *Ettelaʿat-e mahaneh* (1 Ordibehesht 1329) narrates a purchase without dating it to that issue.
 - Arrival: about 1904 (Beytoote / Najm-Abadi). The cabinet minute places him in Tehran as a contracted dentist on 26 September 1918. Baum in August 1931 says he had lived in Persia almost thirty years. *Encyclopaedia Iranica* pairs him with Melczarski at about 1921.
-- بانو ایرن مارگریت دوره اشتمپ: gazette notices now transcribed; relationship daughter and sole heir stated. Reconcile the Doré form with [Irene Stump](irene-stump.md)’s civil name and Geneva records; not [Vera Obolensky](vera-obolensky.md).
+- بانو ایرن مارگریت دوره اشتمپ: daughter and sole heir in the gazette notices. The Doré form fits Mrs Michel Doret of the [1951 death notice](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/reference.md), read as [Irene Stump](irene-stump.md); a marriage record would settle it.
 - The civil identity 17150 on the *Iran* page image has been confirmed; امین vs اتین still varies by paper.
-- Birth: grave marker vs 7 March 1880 parish vs syndicated “age 83 at death” arithmetic.
-- Single reconciled narrative for Beytoote age 83 vs 1880 birth year and marker.
-- The Dandane article by Saeed Mirsaeedi (1 Esfand 1396) returned HTTP 418 on 4 December 2026. National Archives 297/34821 is a call number from that secondary chain, not a file read here.
+- Age at death: the 1951 family notice gives 71, agreeing with the 1880 parish birth; the age of 83 in later Persian accounts stands against it.
+- National Archives 297/34821 is a call number from a secondary chain ([Dandane card](../sources/dandane-mirsaeedi-eshtomp.md)), not a file read here; the National Library catalogue did not answer on 30 December 2026.
 - A Historisches Familienlexikon ancestor report for a Zürich Stumpf line did not load on 4 December 2026. The intake that supplied these sources reports no Iran and no dentistry on that page, so it is not filed as a parent line.

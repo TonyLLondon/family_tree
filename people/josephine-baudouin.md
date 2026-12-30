@@ -2,6 +2,7 @@
 name: Josèphe Baudouin
 treeId: I139
 gedcom: "@I139@"
+birth_place: France
 also_known_as:
   - Josephine Baudouin
   - Josèphe Baudoin

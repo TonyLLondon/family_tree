@@ -26,4 +26,4 @@ children:
 
 ## Open questions
 
-- Marriage date from **Sulgen** parish book (not present in the tree excerpt used here).
+- When did he marry? The Sulgen parish book has not been searched.

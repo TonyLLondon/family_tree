@@ -2,8 +2,8 @@
 name: Biagio Zerauschek
 treeId: I387
 gedcom: "@I387@"
-died: 1850
-death_place: before 1850
+birth_place: Zara, Dalmatia
+died: BEF 1850
 sex: male
 spouses:
   - maria-schinkouz

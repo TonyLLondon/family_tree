@@ -86,15 +86,17 @@ Notice No. 1271 — Head of the Tehran Registry of Documents and Property
 
 ### Page 46
 
-**To the Editor — with slight revision — Esmāʿīl Neshāt**
+**With a slight change…**
+
+**To the Editor**
 
 In the Esfand issue of *Ettelaʿat-e mahaneh*, in an article by Mr F. Jelveh on the Sahebqarānīyeh palace, he writes: “The Mohammadīyeh fortress stood beside the Evīn road, and until a few years ago the half-ruined walls of its rooms still stood, but today nothing remains except its ditches.”
 
 The large Mahmoudīyeh garden that now lies along the Tajrīsh–Evīn road is the same Mohammadīyeh fortress that was Mohammad Shah Qajar’s summer palace; the shah died in this palace. As the old men of Evīn village relate from their fathers, they placed the shah’s body on a litter and carried it to Tehran by way of Evīn and Vanak. It is not known when the name Mohammadīyeh became Mahmoudīyeh. This vast garden, whose ancient plane trees speak of the grandeur of its royal past, still stands with its old mansion.
 
-Until a few years ago its mansion, like other Qajar buildings, lay in ruins. Later, when the Ministry of Finance sold the Mahmoudīyeh garden under the law on sale of state revenues, Mr Dr Eshtomp, the dentist, bought it and, as far as possible, repaired and thoroughly restored the mansion with alterations, improving the interior, rooms, and basements wherever he could; in fact the foundation of the present Mahmoudīyeh garden mansion is the same as it has been for many years. Dr Eshtomp repaired the exterior with Caucasian brick and turned its straw-thatched roof into a pitched roof. The wide lands of this garden have now been divided and sold in plots by the late doctor, and many villas have been built on them; fortunately the mansion, the water pool, and its plane trees still remain.
+Until a few years ago its mansion, like other Qajar buildings, lay in ruins. Later, when the Ministry of Finance sold the Mahmoudīyeh garden under the law on the sale of state lands, Mr Dr Eshtomp, the dentist, bought it and, as far as possible, repaired and thoroughly restored the mansion with alterations, improving the interior, rooms, and basements wherever he could; in fact the foundation of the present Mahmoudīyeh garden mansion is the same as it has been for many years. Dr Eshtomp repaired the exterior with *qazzaqi* brick and replaced its mud-and-straw roof covering with a pitched metal roof. The wide lands of this garden have now been divided and sold in plots by the doctor, and many villas have been built on them; fortunately the mansion, the water pool, and its plane trees still remain.
 
-**To the Editor — That is correct! — Evīn, Shokouh Khāvarīyān**
+**Evīn — Shokouh Khāvarīyān**
 
 ---
 

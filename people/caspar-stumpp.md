@@ -9,6 +9,8 @@ spouses:
   - anna-schuemperli
 father: blaesi-stump
 mother: helena-bruewschwyler
+children:
+  - augustin-stumpf
 ---
 
 # Caspar Stumpp

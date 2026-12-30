@@ -4,6 +4,7 @@ treeId: I25
 gedcom: "@I25@"
 born: 1850-03-15
 birth_place: Zara, Dalmatia
+died: 1899
 sex: male
 father: giuseppe-zerauschek
 mother: antonia-maria-guerino

@@ -3,6 +3,7 @@ name: Francisco Antonio Pérez Avejares
 treeId: I350
 gedcom: "@I350@"
 born: 1882
+birth_place: Chile
 sex: male
 research_status: unconfirmed_parent
 spouses:

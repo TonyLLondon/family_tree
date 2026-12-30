@@ -13,6 +13,7 @@ spouses:
   - pietro-paolo-addobbati
 children:
   - pietro-pio-addobbati
+  - simeone-gilberto-addobbati
 ---
 
 # Geralda Rovero Brizzi
@@ -23,10 +24,10 @@ She was the legitimate daughter of [Giuseppe Rovaro Brizzi](giuseppe-rovaro-briz
 
 On 26 October 1845 she married Pietro Paolo Addobbati at the Collegiate Parish Church in Zara. She was twenty, below the Austrian age of majority of twenty-four, so she needed the consent of the praetor. He granted it on 14 July 1845, two days after her twentieth birthday. The register lists her as *nubile* (unmarried), Catholic and domiciled in the parish.
 
-She died on 10 March 1908. The date is written in the margin of her birth register entry as "† 10/III. 1908". The working tree had previously given only "AFT 1890".
+She died on 10 March 1908. The date is written in the margin of her birth register entry as "† 10/III. 1908".
 
 ## Evidence
 
 - [Birth register, Entry 107, 12 July 1825, Zara](../sources/corpus/1825-birth-geralda-rovaro-brizzi-zara/reference.md) — parents, occupations, marriage date, godparents and the marginal death note.
 - [Parents' marriage register, Zara, 1821](../sources/corpus/1821-marriage-rovaro-brizzi-castellanich-zara/reference.md): marriage of Giuseppe Rovaro Brizzi and Anastasia Castellanich, 25 August 1821 (F26).
-- Tree id I24; unions F12 and F26; the working tree names her as Gerarda Rovero Brizzi (@S12@).
+- Tree id I24; unions F12 and F26.

@@ -1,6 +1,12 @@
 ---
 treeId: "I706"
 display_name: "Juan Perez"
+born: 1690
+birth_place: Chile
+spouses:
+  - catalina-vasquez
+children:
+  - simon-perez-1763
 ---
 
 # Juan Perez

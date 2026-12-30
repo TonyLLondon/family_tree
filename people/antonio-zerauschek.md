@@ -5,7 +5,9 @@ also_known_as:
 treeId: I14
 gedcom: "@I14@"
 born: 1889-06-24
+birth_place: Zara, Dalmatia
 died: 1973-02-28
+death_place: Florence, Italy
 sex: male
 nationality: Italian Kingdom (Zara)
 role: Trader, banker, landowner; cigarettes (Manifattura Zaratina Sigarette); chocolate (Ausonia); hotels and cafés; urban development

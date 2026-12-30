@@ -4,6 +4,7 @@ treeId: I632
 born: 1696-12-01
 died: 1772
 birth_place: Sulgen, Thurgau, Switzerland
+death_place: Sulgen, Thurgau, Switzerland
 sex: female
 father: hanss-caspar-keller
 mother: elsbeth-ruegger

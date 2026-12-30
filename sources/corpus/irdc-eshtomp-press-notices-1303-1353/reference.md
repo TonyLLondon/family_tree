@@ -6,7 +6,7 @@ Satire, Majles cars story, swimming meets, beer fair, Mokhtar litigation, disbar
 |---------|-------|--------|--------|
 | 1303/02/02 | *Pahlavi* | `01M580YX…` p.10 | Horse-racing prize; masthead prints issue **39** |
 | 1303/07/26 | *Pahlavi* | `01M5EVPQM…` p.9 | Swimming judges |
-| 1303/08/14 | *Pahlavi* | `01M4SYS4…` pp.12–16 | Running and jumping judges; Dr Stump and Warren Campf; rest of the meet, including the 400 metres and high jump |
+| 1303/08/14 | *Pahlavi* | `01M4SYS4…` pp.12–16 | Running and jumping judges; Dr Stump and Wahrenkampf; rest of the meet, including the 400 metres and high jump |
 | 1303/09/07 | *Pahlavi* | `01M5F5WR…` pp.13–15, 20 | Issue **40**: Dr Stump again among the judges; 800 metres, wrestling, cycling, fencing, boxing; first winner photograph |
 | 1303/11/20 | *Pahlavi* | `01M5EKD2…` p.20 | Issue **44**: photographs of the meet and of the 400 metres on 1 Aqrab |
 | 1303/12/29 | *Pahlavi* | `01M57YS4…` p.20 | Issue **46**: wrestling winners and a football photograph |
