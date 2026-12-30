@@ -2,7 +2,7 @@
 name: Christopher Knight
 treeId: I380
 gedcom: "@I380@"
-born: ABT 1746
+born: ABT 1775
 birth_place: Brickfield, Limerick, Ireland
 sex: male
 spouses:
@@ -13,7 +13,7 @@ children:
 
 # Christopher Knight
 
-Christopher Knight was the husband of [Lacy](lacy.md) and father of [Eliza Knight](eliza-knight.md). He was born about 1746 at Brickfield, Limerick, Ireland. A **Christopher Knight** of Brickfield appears in the index of Irish wills and administrations under **1799** and again under **1814**.
+Christopher Knight was the husband of [Lacy](lacy.md) and father of [Eliza Knight](eliza-knight.md). He was from Brickfield, Limerick, and was probably born about 1775. No record gives his age. The estimate rests on Eliza, who married in 1832 and still had young children in the 1840s, and on the will of 1792, which names a son Christopher. A **Christopher Knight** of Brickfield appears in the index of Irish wills and administrations under **1799** and again under **1814**.
 
 ## The Brickfield family in 1792
 
@@ -43,5 +43,6 @@ Eliza and her sister Catherine are not among the daughters. The likeliest readin
 
 ## Open questions
 
+- **His birth** — an older version of the tree gave about 1746, which would make him about sixty when Eliza was born. A baptism or an age at death would settle it.
 - **Eliza's father** — proof that he was the Christopher named as a son in 1792.
 - **Brickfield** Limerick deeds and **Knight** freemen rolls.

@@ -13,18 +13,17 @@ mother: lady-frances-lawson
 
 # Richard Braithwaite
 
-Richard Braithwaite was father of [Ann Braithwaite](ann-braithwaite.md). The working tree’s household record for Ann names no wife—her mother is not named there. He was born 19 May 1621 (Cartmel in the name block; christening the same day at Saint Mary, Luton, Bedfordshire—a Geni-style conflict to resolve in registers). He died 14 April 1679 and was buried at Windermere, Westmorland. His parents were [Richard Braithwaite (of Hurworth)](richard-braithwaite-2.md) and [Lady Frances Lawson](lady-frances-lawson.md), who married on 4 May 1617 at Hurworth-on-Tees.
+Richard Braithwaite was a son of the poet [Richard Braithwaite](richard-braithwaite-2.md) and his first wife, [Frances Lawson](lady-frances-lawson.md), who married at Hurworth, near Darlington, on 4 May 1617. The family tree gives his birth as 19 May 1621 at Cartmel in Lancashire, and his death as 14 April 1679, with burial at Windermere in Westmorland. He was one of nine children. No wife or children of his are known.
 
-## Family
-
-- Parents: [Richard Braithwaite (of Hurworth)](richard-braithwaite-2.md); [Lady Frances Lawson](lady-frances-lawson.md).
-- Children include [Ann Braithwaite](ann-braithwaite.md).
+Earlier versions of the tree made him the father of [Ann Braithwaite](ann-braithwaite.md), who married [Joseph Ayrey](joseph-ayrey.md) in 1692. The Quaker register of her birth, at Swarthmoor on 21 September 1663, names her parents as [George Brathwaite](george-brathwaite.md) and Agnes, so she belongs to a different family. No link between George's family and the poet's has been found.
 
 ## Evidence
 
-- **Tree id:** **I194** — unions **F98**, **F99**.
+- [Quaker birth register, Swarthmoor, 1663](../sources/corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md): names George and Agnes as Ann's parents.
+- His parents' marriage and their nine children are in the *Dictionary of National Biography*, cited on [his father's page](richard-braithwaite-2.md).
+- His own dates come from the family tree, and no register entry for them is held.
+- Tree id: I194; parents' union F99.
 
 ## Open questions
 
-- **Cartmel** vs **Luton** christening conflict.
-- Spouse for Ann’s mother in the working tree household that lists Ann as child.
+- Where was he christened? One online version of the tree has him christened at Saint Mary, Luton, in Bedfordshire, on the same day as his birth at Cartmel. The two places are far apart, and the entry may belong to another child of the same name.

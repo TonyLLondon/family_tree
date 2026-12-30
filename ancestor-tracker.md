@@ -245,8 +245,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 179 | Margaret | **BYRNE** | ?–? | ? | I804 | [page](people/margaret-byrne-of-killoughter.md) |
 | 180 | Thomas | **ROCHE** | ~1769–1855 | Limerick, Ireland | I341 | [page](people/thomas-roche.md) |
 | 181 | Hellen | **ANKETTLE** | ~1772–1849 | Dingle, Kerry, Ireland | I342 | [page](people/hellen-ankettle.md) |
-| 182 | Christopher | **KNIGHT** | ~1746– | Brickfield, Limerick, Ireland | I380 | [page](people/christopher-knight.md) |
-| 183 | Miss | **LACY** | ~1748– | Limerick, County Limerick, Ireland | I381 | [page](people/lacy.md) |
+| 182 | Christopher | **KNIGHT** | ~1775– | Brickfield, Limerick, Ireland | I380 | [page](people/christopher-knight.md) |
+| 183 | Miss | **LACY** | ~1780– | Limerick, County Limerick, Ireland | I381 | [page](people/lacy.md) |
 | 186 | James | **BUCKLEY** | ?–? | ? | I760 | [page](people/james-buckley-i760.md) |
 | 187 | Margaret | **MURPHY** | ?–? | ? | I761 | [page](people/margaret-murphy-i761.md) |
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |

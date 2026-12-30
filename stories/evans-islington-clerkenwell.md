@@ -82,13 +82,13 @@ Annie's occupation — **Printers Maker** — connected her to Clerkenwell's oth
 
 ---
 
-## The Martins and the Morans
+## The Martins and the Coolbears
 
-The Evans–Fensom household was not the only Islington family woven into this story. Through [May Coolbear](../people/may-coolbear-i100.md), who married [Joseph Evans (c. 1914)](../people/joseph-evans-i99.md) in about August 1940, the tree picks up another cluster of deep Islington roots.
+One branch of the family came to Islington from outside London. It joins the story through [May Coolbear](../people/may-coolbear-i100.md), who married [Joseph Evans (c. 1914)](../people/joseph-evans-i99.md) in about August 1940.
 
-[Thomas Martin](../people/thomas-martin-i229.md) was born in **1858 in Islington**. [Elizabeth Moran](../people/elizabeth-moran-i230.md) was born in **1871 in Islington**. They married on **25 May 1890**, and their daughter [Rosina A Martin](../people/rosina-a-martin-i104.md) was born on **12 June 1892** — in Islington. Rosina married **[Archibald Percy Coolbear](../people/archibald-percy-coolbear.md)**, the chimney sweep from Maldon who would serve at Gallipoli and become one of the founding generation of the RAF (the full story of his war is told in [Chimney Sweep to the Founding of the RAF](coolbear-essex-gallipoli-raf.md)). Their daughter May, born **March 1916** in Islington, would close the circle by marrying into the Evans family.
+May's mother, [Rosina Martin](../people/rosina-a-martin-i104.md), was born in **1891 at Orpington in Kent**. Her father, [Peter Martin](../people/peter-martin-i596.md), was a master chimney sweep, and her mother was [Clara Webb](../people/clara-webb-i597.md). The 1891 census finds Rosina as an infant at 1 Alpine Cottages with seven brothers, three of the household already working as sweeps. On **28 October 1911** she married [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md), a chimney sweep from Maldon who would serve at Gallipoli and become one of the founding generation of the RAF. The full story of his war is told in [Chimney Sweep to the Founding of the RAF](coolbear-essex-gallipoli-raf.md).
 
-This was how London working-class kinship worked: not migration across continents but accumulation across streets. Thomas Martin and Elizabeth Moran, David William Fensom and Minnie Pope, Edward Spencer and Eliza Thomas — all born, married, and buried within the same few parishes, their children marrying each other's children in churches and registry offices a bus ride apart.
+May was born on **25 January 1916 at Southend**, where the family was still living in 1921. Archibald died in 1928, when she was twelve. By **September 1939** she was a factory hand packer, living with her brothers and sister at 28 Crown Mansions in Lower Holloway. The following summer she married into a family that had been in Clerkenwell and Islington for generations.
 
 ---
 

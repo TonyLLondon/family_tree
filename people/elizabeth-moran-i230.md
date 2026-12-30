@@ -12,15 +12,14 @@ spouses:
 
 # Elizabeth Moran
 
-Elizabeth Moran was the wife of [Thomas Martin](thomas-martin-i229.md) and mother of [Rosina A Martin](rosina-a-martin-i104.md). She was born in 1871 at Islington, London. She married Thomas on 25 May 1890. Her father was [William Moran](william-moran-i232.md). Her mother’s name is not known.
+Elizabeth Moran was born in 1871 at Islington, London, the daughter of [William Moran](william-moran-i232.md). Her mother's name is not known. She married [Thomas Martin](thomas-martin-i229.md) on 25 May 1890. No children of theirs are known.
 
-Another **Elizabeth Moran**—[Elizabeth Moran (Holloway, 1871)](elizabeth-moran-i233.md), was the daughter of a different William Moran.
+An older version of the tree made her the mother of [Rosina Martin](rosina-a-martin-i104.md), who married Archibald Percy Coolbear. The 1891 census shows that Rosina was born at Orpington in Kent, the daughter of [Peter Martin](peter-martin-i596.md) and [Clara Webb](clara-webb-i597.md).
+
+Another [Elizabeth Moran](elizabeth-moran-i233.md), born in the same year at Holloway, was the daughter of a different William Moran.
 
 ## Evidence
 
-- **Tree id:** **I230** — unions **F113**, **F115**.
-- Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
-
-## Open questions
-
-- Birth register / baptism for **1871** Islington, which would name her mother.
+- [1891 census, Orpington](../sources/corpus/1891-census-martin-orpington/reference.md): Rosina as an infant with Peter and Clara Martin.
+- Her birth, father and marriage come from the family tree, and no register entry for them is held.
+- Tree id: I230; marriage F113, parents' union F115.

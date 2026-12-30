@@ -27,9 +27,9 @@ export default function ChartPage() {
         id="main-content"
         tabIndex={-1}
         aria-label="Family tree"
-        className="flex flex-1 flex-col items-center px-2 pb-6 pt-1 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
+        className="flex flex-1 flex-col items-center px-2 pb-3 pt-1 sm:pb-6 outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2"
       >
-        <div className="w-full overflow-x-auto" style={{ maxWidth: 2400 }}>
+        <div className="flex w-full flex-1 flex-col sm:flex-none" style={{ maxWidth: 2400 }}>
           <FanChartClient
             root={root}
             maxAvailableGenerations={fanMaxGeneration}
@@ -38,12 +38,12 @@ export default function ChartPage() {
           />
         </div>
 
-        <p className="mt-4 max-w-xl text-center text-xs text-zinc-400">
+        <p className="mt-2 max-w-xl sm:mt-4 text-center text-xs text-zinc-400">
           Top left: − / + sets how many ancestor generations are drawn (up to the depth in the tree). Click any person to open their page. Portraits appear when a photo is available.{" "}
           <a href="/chart/pedigree" className="text-sky-600 underline decoration-sky-600/40 hover:text-sky-800">
             Pedigree view
           </a>{" "}
-          (expandable branches, URL state).
+          (expandable branches).
         </p>
       </main>
     </div>

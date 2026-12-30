@@ -30,7 +30,7 @@ On 27 June 1639 he married a widow, daughter of Roger Crofts of Kirtlington in Y
 
 ## Family
 
-His parents were Thomas Braithwait of Warcop and Dorothy Bindlose. His first wife was Frances Lawson, who died in 1633 after bearing nine children. [Richard Braithwaite](richard-braithwaite.md), one of those children from the first marriage, is in the ancestor line. His second wife, a widow, bore him one son, Sir Strafford Brathwaite.
+His parents were Thomas Braithwait of Warcop and Dorothy Bindlose. His first wife was Frances Lawson, who died in 1633 after bearing nine children. [Richard Braithwaite](richard-braithwaite.md), one of those children, has a page of his own. His second wife, a widow, bore him one son, Sir Strafford Brathwaite.
 
 ## Evidence
 

@@ -100,6 +100,9 @@ function watchPhone(onChange: () => void) {
 
 const BAND_SCALE = 1.07;
 const DRAG_THRESHOLD_PX = 5;
+const MIN_ZOOM = 0.3;
+/** At full zoom the narrowest wedge on show is at least this wide on screen, so its name can be read. */
+const FULL_ZOOM_WEDGE_PX = 26;
 
 /* ── Layout ──────────────────────────────────────── */
 
@@ -320,11 +323,12 @@ function computeWedgeLabelLayout(input: {
     const length = tangential ? width : depth;
     const across = tangential ? depth : width;
     /* Round down: rounding up would cut letters off a name that was just measured to fit. */
-    const fs = Math.max(8, Math.floor((tangential ? around : outwards) * 2) / 2);
+    const fitted = tangential ? around : outwards;
+    const fs = fitted >= 8 ? Math.floor(fitted * 2) / 2 : Math.max(0.05, Math.floor(fitted * 100) / 100);
     const maxChars = Math.max(3, Math.floor(length / (fs * 0.6) + 0.01));
     lines = lines.map((l) => (twoLines ? truncateChars(l, maxChars) : truncateNameSmart(l, maxChars)));
 
-    const yearFs = Math.max(7, Math.round(fs * 0.8));
+    const yearFs = fs >= 8 ? Math.max(7, Math.round(fs * 0.8)) : stableDim(fs * 0.8);
     const yearsFit = input.years.length * yearFs * 0.55 <= length && across >= (lines.length + 1) * fs * 1.1;
     const years = yearsFit ? input.years : "";
     const midDeg = (midAngle * 180) / Math.PI;
@@ -388,24 +392,53 @@ function computeWedgeLabelLayout(input: {
   };
 }
 
-function readUrlTransform(): d3.ZoomTransform | null {
-  if (typeof window === "undefined") return null;
+/* ── Remembered view ─────────────────────────────── */
+
+const VIEW_PARAMS = ["gen", "k", "x", "y"] as const;
+const VIEW_STORAGE_KEY = "fan-chart-view";
+
+/** The view in the address bar, or the last one used in this tab when the link names none. */
+function readViewParams(): URLSearchParams {
   const params = new URLSearchParams(window.location.search);
-  const k = parseFloat(params.get("k") ?? "");
-  const x = parseFloat(params.get("x") ?? "");
-  const y = parseFloat(params.get("y") ?? "");
-  if (isNaN(k) || isNaN(x) || isNaN(y)) return null;
-  if (k < 0.1 || k > 20) return null;
+  if (VIEW_PARAMS.some((name) => params.has(name))) return params;
+  try {
+    return new URLSearchParams(window.sessionStorage.getItem(VIEW_STORAGE_KEY) ?? "");
+  } catch {
+    return params;
+  }
+}
+
+function readViewGenerations(): number | null {
+  const gen = parseInt(readViewParams().get("gen") ?? "", 10);
+  return gen >= 1 ? gen : null;
+}
+
+function readViewTransform(): d3.ZoomTransform | null {
+  const params = readViewParams();
+  const [k, x, y] = ["k", "x", "y"].map((name) => parseFloat(params.get(name) ?? ""));
+  if (![k, x, y].every(Number.isFinite) || k < MIN_ZOOM) return null;
   return d3.zoomIdentity.translate(x, y).scale(k);
 }
 
-function writeUrlTransform(t: d3.ZoomTransform): void {
+function writeView(generations: number, t: d3.ZoomTransform): void {
   const url = new URL(window.location.href);
-  url.searchParams.set("k", t.k.toFixed(3));
-  url.searchParams.set("x", t.x.toFixed(1));
-  url.searchParams.set("y", t.y.toFixed(1));
+  for (const name of VIEW_PARAMS) url.searchParams.delete(name);
+  const view = new URLSearchParams({ gen: String(generations) });
+  if (t.k !== 1 || t.x !== 0 || t.y !== 0) {
+    view.set("k", t.k.toFixed(3));
+    view.set("x", t.x.toFixed(1));
+    view.set("y", t.y.toFixed(1));
+  }
+  view.forEach((value, name) => url.searchParams.set(name, value));
   window.history.replaceState(null, "", url.toString());
+  try {
+    window.sessionStorage.setItem(VIEW_STORAGE_KEY, view.toString());
+  } catch {
+    // Storage can be blocked; the address bar still holds the view.
+  }
 }
+
+const noSubscription = () => () => {};
 
 /* ── Zoom controls ───────────────────────────────── */
 
@@ -430,7 +463,7 @@ function ZoomControls({
         type="button"
         className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded text-base font-bold text-zinc-700 hover:bg-zinc-100 active:bg-zinc-200"
         aria-label="Zoom out"
-        onClick={() => act((svg, z) => svg.transition().duration(300).call(z.scaleBy, 1 / 1.5))}
+        onClick={() => act((svg, z) => svg.transition().duration(300).call(z.scaleBy, 1 / 2))}
       >
         −
       </button>
@@ -446,7 +479,7 @@ function ZoomControls({
         type="button"
         className="flex min-h-[44px] min-w-[44px] items-center justify-center rounded text-base font-bold text-zinc-700 hover:bg-zinc-100 active:bg-zinc-200"
         aria-label="Zoom in"
-        onClick={() => act((svg, z) => svg.transition().duration(300).call(z.scaleBy, 1.5))}
+        onClick={() => act((svg, z) => svg.transition().duration(300).call(z.scaleBy, 2))}
       >
         +
       </button>
@@ -557,6 +590,8 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
   const svgRef = useRef<SVGSVGElement>(null);
   const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown>>(null);
   const urlTimerRef = useRef<number>(0);
+  /** d3 sets transform on #chart-content, but React re-renders (e.g. generation +/−) reconcile the <g> and drop it — keep a ref and re-apply after paint. */
+  const zoomTransformRef = useRef<d3.ZoomTransform>(d3.zoomIdentity);
 
   const router = useRouter();
   const routerRef = useRef(router);
@@ -572,13 +607,21 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
   );
   const fallback = phone ? PHONE_FAN_DISPLAY_GENERATIONS : DEFAULT_FAN_DISPLAY_GENERATIONS;
   const top = Math.max(1, cap || 1);
-  /** Null until the reader presses − or +, so the screen size decides. */
+  const remembered = useSyncExternalStore(noSubscription, readViewGenerations, () => null);
+  /** Null until the reader presses − or +, so the remembered view or the screen size decides. */
   const [chosen, setChosen] = useState<number | null>(null);
-  const displayGenerations = Math.min(Math.max(1, chosen ?? fallback), top);
+  const displayGenerations = Math.min(Math.max(1, chosen ?? remembered ?? fallback), top);
+  const generationsRef = useRef(displayGenerations);
+  /** Frame in use when − or + was pressed, so the same people can be put back in the middle. */
+  const viewBeforeStepRef = useRef<{ viewW: number; chartH: number; chartCY: number } | null>(null);
 
-  const stepGenerations = useCallback((delta: -1 | 1) => {
-    setChosen((g) => Math.min(Math.max(1, (g ?? Math.min(fallback, top)) + delta), top));
-  }, [fallback, top]);
+  const stepGenerations = (delta: -1 | 1) => {
+    const next = Math.min(Math.max(1, displayGenerations + delta), top);
+    if (next === displayGenerations) return;
+    viewBeforeStepRef.current = { viewW, chartH, chartCY };
+    setChosen(next);
+    writeView(next, zoomTransformRef.current);
+  };
 
   /* ── Layout computation (pure, deterministic) ──── */
 
@@ -629,35 +672,50 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
     return { viewX: CX - w / 2, viewW: w, chartH: h, chartCY: cy };
   }, [segments, mergeRootCenters]);
 
-  const arcGen = useMemo(() => d3.arc<ArcDatum>().padAngle(0.003).cornerRadius(2), []);
-
-  /** d3 sets transform on #chart-content, but React re-renders (e.g. generation +/−) reconcile the <g> and drop it — keep a ref and re-apply after paint. */
-  const zoomTransformRef = useRef<d3.ZoomTransform>(d3.zoomIdentity);
+  const arcGen = useMemo(() => d3.arc<ArcDatum>().padAngle((d) => Math.min(0.003, (d.endAngle - d.startAngle) * 0.06)).cornerRadius(2), []);
 
   /* ── D3-zoom (pan/scale only) ─────────────────── */
 
   useLayoutEffect(() => {
+    generationsRef.current = displayGenerations;
     const svgEl = svgRef.current;
     if (!svgEl) return;
     d3.select(svgEl)
       .select<SVGGElement>("#chart-content")
       .attr("transform", zoomTransformRef.current.toString());
-  }, [displayGenerations, mergeRootCenters]);
+
+    const before = viewBeforeStepRef.current;
+    viewBeforeStepRef.current = null;
+    const t = zoomTransformRef.current;
+    // An unzoomed fan is simply refitted to the box.
+    if (!before || !zoomRef.current || (t.k === 1 && t.x === 0 && t.y === 0)) return;
+    const pxPerUnit = (w: number, h: number) => Math.min(svgEl.clientWidth / w, svgEl.clientHeight / h);
+    const k = (t.k * pxPerUnit(before.viewW, before.chartH)) / pxPerUnit(viewW, chartH);
+    const fanX = (CX - t.x) / t.k - CX;
+    const fanY = (before.chartH / 2 - t.y) / t.k - before.chartCY;
+    const next = d3.zoomIdentity
+      .translate(CX - k * (CX + fanX), chartH / 2 - k * (chartCY + fanY))
+      .scale(k);
+    d3.select(svgEl).call(zoomRef.current.transform, next);
+  }, [displayGenerations, mergeRootCenters, viewW, chartH, chartCY]);
 
   useEffect(() => {
     const svgEl = svgRef.current;
     if (!svgEl) return;
     const svg = d3.select(svgEl);
 
+    /** Opening the chart is not a choice of view, so nothing is saved until the reader moves it. */
+    let opened = false;
     const zoom = d3.zoom<SVGSVGElement, unknown>()
-      .scaleExtent([0.3, 8])
+      .scaleExtent([MIN_ZOOM, Infinity])
       .clickDistance(DRAG_THRESHOLD_PX)
       .on("start", () => { svgEl.style.cursor = "grabbing"; })
       .on("zoom", (event) => {
         zoomTransformRef.current = event.transform;
         svg.select<SVGGElement>("#chart-content").attr("transform", event.transform.toString());
+        if (!opened) return;
         clearTimeout(urlTimerRef.current);
-        urlTimerRef.current = window.setTimeout(() => writeUrlTransform(event.transform), 150);
+        urlTimerRef.current = window.setTimeout(() => writeView(generationsRef.current, event.transform), 150);
       })
       .on("end", () => { svgEl.style.cursor = "grab"; });
 
@@ -665,15 +723,20 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
     svg.call(zoom);
     svg.on("dblclick.zoom", null);
 
-    const initial = readUrlTransform() ?? d3.zoomIdentity;
+    const initial = readViewTransform() ?? d3.zoomIdentity;
     zoomTransformRef.current = initial;
     svg.call(zoom.transform, initial);
+    opened = true;
 
     function onClick(e: MouseEvent) {
       const el = (e.target as Element).closest?.("[data-href]");
       if (el) {
         const href = el.getAttribute("data-href");
-        if (href) routerRef.current.push(href);
+        if (!href) return;
+        // Save now: leaving the page cancels the delayed save.
+        clearTimeout(urlTimerRef.current);
+        writeView(generationsRef.current, zoomTransformRef.current);
+        routerRef.current.push(href);
       }
     }
 
@@ -686,12 +749,28 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
     };
   }, []);
 
+  /* The deeper the tree shown, the further in the reader can go. */
+  useEffect(() => {
+    const svgEl = svgRef.current;
+    if (!svgEl) return;
+    const narrowest = Math.min(...segments.map((s) => (s.endAngle - s.startAngle) * ringRadii(s.generation).inner));
+    const setLimit = () => {
+      const pxPerUnit = Math.min(svgEl.clientWidth / viewW, svgEl.clientHeight / chartH);
+      if (!(pxPerUnit > 0)) return;
+      zoomRef.current?.scaleExtent([MIN_ZOOM, Math.max(8, FULL_ZOOM_WEDGE_PX / (narrowest * pxPerUnit))]);
+    };
+    setLimit();
+    const observer = new ResizeObserver(setLimit);
+    observer.observe(svgEl);
+    return () => observer.disconnect();
+  }, [segments, viewW, chartH]);
+
   /* ── Render ────────────────────────────────────── */
 
   const hoverPeople = new Map<string, HoverPerson>();
 
   return (
-    <div className="relative w-full">
+    <div className="relative flex w-full flex-1 flex-col">
       <GenerationControls
         displayGenerations={displayGenerations}
         maxAvailable={cap}
@@ -699,16 +778,13 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
       />
       <ZoomControls svgRef={svgRef} zoomRef={zoomRef} />
       <div
-        className="rounded-lg border border-zinc-200 bg-zinc-100/40 overflow-hidden"
-        style={{ maxHeight: "min(88vh, 1680px)" }}
+        className="relative min-h-80 flex-1 overflow-hidden rounded-lg border border-zinc-200 bg-zinc-100/40 sm:min-h-0 sm:flex-none"
       >
         <svg
           ref={svgRef}
           viewBox={`${viewX} 0 ${viewW} ${chartH}`}
-          className="h-[min(88vh,var(--fan-phone-height))] w-full select-none sm:h-[min(88vh,1680px)]"
+          className="absolute inset-0 h-full w-full select-none sm:static sm:h-[min(88vh,1680px)]"
           style={{
-            // A phone box hugs the fan, leaving room above and below for the overlaid controls.
-            ["--fan-phone-height" as string]: `calc((100vw - 18px) * ${(chartH / viewW).toFixed(3)} + 130px)`,
             cursor: "grab",
             touchAction: "none",
             backgroundColor: "#fafafa",
@@ -869,7 +945,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                   <g
                     key={`${s.id}-${idx}`}
                     stroke={fill}
-                    strokeWidth={2.5}
+                    strokeWidth={labelLayout.kind === "radial" ? Math.min(2.5, stableDim(labelLayout.fs * 0.3)) : 2.5}
                     strokeLinejoin="round"
                     style={{ paintOrder: "stroke" }}
                   >
@@ -897,7 +973,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                       d={pathD ?? ""}
                       fill={fill}
                       stroke="#d4d4d8"
-                      strokeWidth={0.6}
+                      strokeWidth={Math.min(0.6, stableDim(span * inner * 0.04))}
                       data-id={s.id}
                       data-href={slug ? `/people/${slug}` : undefined}
                       aria-label={tooltip}

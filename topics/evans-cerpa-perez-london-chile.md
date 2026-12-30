@@ -31,11 +31,7 @@ This page is the **working hub** for registers, civil records, and family media 
 | [Joseph Evans (c. 1914)](../people/joseph-evans-i99.md) | `I99` | Alfred & Annie’s son; m. [May Coolbear](../people/may-coolbear-i100.md) **~Aug 1940** (**F49**). |
 | [May Coolbear](../people/may-coolbear-i100.md) | `I100` | Daughter of [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md); m. Joseph **I99** (**F49**). |
 | [Joseph Evans (1940)](../people/joseph-evans-i18.md) | `I18` | b. 28 Aug 1940; spouse Helia (**F9**). |
-| [Rosina A Martin](../people/rosina-a-martin-i104.md) | `I104` | b. 12 Jun 1892 Islington; m. Archibald **Dec 1911** (**F51**); mother of May (**I100**). |
-| [Thomas Martin](../people/thomas-martin-i229.md) | `I229` | b. 1858 Islington; m. Elizabeth **25 May 1890** (**F113**); father of Rosina. |
-| [Elizabeth Moran](../people/elizabeth-moran-i230.md) | `I230` | b. 1871 Islington; mother of Rosina; distinct from [Elizabeth `I233`](../people/elizabeth-moran-i233.md) (Holloway). |
-| [William Martin](../people/william-martin-i231.md) | `I231` | **F114** — Thomas’s father; mother not in JSON. |
-| [William Moran](../people/william-moran-i232.md) | `I232` | **F115** — Elizabeth’s father; mother not in JSON. |
+| [Rosina A Martin](../people/rosina-a-martin-i104.md) | `I104` | b. 1891 Orpington, Kent; daughter of [Peter Martin](../people/peter-martin-i596.md) and [Clara Webb](../people/clara-webb-i597.md); m. Archibald **28 Oct 1911** (**F51**); mother of May (**I100**). |
 | [Jacqueline Caroline Evans](../people/jacqueline-caroline-evans-i5.md) | `I5` | b. 13 Sep 1983 Camden; parents **F9**; m. Anthony Lewis **25 Jun 2012** (**F2**). |
 
 ### London — Coolbear · Martin (Essex → Great War → Islington)
@@ -59,9 +55,11 @@ Files that belong to the **Evans–Spencer** household but were not yet linked f
 
 **Archibald Coolbear** has a dedicated evidence index on [his person page](../people/archibald-percy-coolbear.md) (core dossier + supplementary scans).
 
-### London — Moran · Walton (parallel household, **F116**)
+### London — Martin and Moran families outside the line
 
-Same surnames as Rosina’s Moran line but **different people**: [William Moran (St Neots)](../people/william-moran-i235.md) (`I235`) & [Hannah Walton](../people/hannah-walton-i234.md) — marriage **6 Sep 1868**. Children include [Elizabeth Moran (Holloway)](../people/elizabeth-moran-i233.md) (`I233`, not [Elizabeth `I230`](../people/elizabeth-moran-i230.md)), [William Walton](../people/william-walton-i241.md), [James Moran](../people/james-moran-i237.md), [Emma Moran](../people/emma-moran-i238.md), [Sarah Moran](../people/sarah-moran-i236.md), [Arthur Moran](../people/arthur-moran-i239.md), [Rose Moran](../people/rose-moran-i240.md).
+[Thomas Martin](../people/thomas-martin-i229.md) (`I229`, son of [William Martin](../people/william-martin-i231.md)) and [Elizabeth Moran](../people/elizabeth-moran-i230.md) (`I230`, daughter of [William Moran](../people/william-moran-i232.md)) married on **25 May 1890** (**F113**). An older version of the tree made them Rosina’s parents, but the 1891 census places her in Orpington with Peter Martin and Clara Webb.
+
+A separate Moran household (**F116**) is that of [William Moran (St Neots)](../people/william-moran-i235.md) (`I235`) & [Hannah Walton](../people/hannah-walton-i234.md) — marriage **6 Sep 1868**. Children include [Elizabeth Moran (Holloway)](../people/elizabeth-moran-i233.md) (`I233`, not [Elizabeth `I230`](../people/elizabeth-moran-i230.md)), [William Walton](../people/william-walton-i241.md), [James Moran](../people/james-moran-i237.md), [Emma Moran](../people/emma-moran-i238.md), [Sarah Moran](../people/sarah-moran-i236.md), [Arthur Moran](../people/arthur-moran-i239.md), [Rose Moran](../people/rose-moran-i240.md).
 
 **Civil registration and parish work:** London BMD indices, GRO ordering, and Islington/Holborn Catholic or Anglican registers should tie **I99** and **I100** to the same evidence style as the census and GRO records used to establish the [Dorothea Knecht](../people/dorothea-knecht.md) correction.
 
