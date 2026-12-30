@@ -1,5 +1,7 @@
 # Death and Obituary of George Knecht — Paddington Times, 30 September 1898
 
+> **A different George Knecht.** This is the Paddington family, not that of [George Knecht of Islington](../../../people/george-knecht.md), the ancestor in the tree. See [Two George Knechts](../../../research/two-george-knechts.md). Notes below that connect it with Dorothea or Eliza Glasscock of Bethnal Green predate this finding.
+
 **Source:** Paddington Times, Friday, 30 September 1898. Via British Newspaper Archive / FindMyPast. [Death notice scan](../../media/docs/1898-paddington-times-george-knecht-death-notice.png) · [Obituary scan](../../media/docs/1898-paddington-times-george-knecht-obituary.png).
 
 ## Death notice

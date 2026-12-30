@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 400
+**Total distinct people on this walk:** 454
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -125,7 +125,7 @@
 | `I120` | Denis ENRIGHT | `people/enright.md` | yes |
 | `I79` | Edward BURGESS | `people/edward-burgess.md` | yes |
 | `I360` | Eliza KNIGHT | `people/eliza-knight.md` | yes |
-| `I580` | Eliza Sarah GLASSCOCK | `people/eliza-knecht.md` | yes |
+| `I580` | Eliza Sarah GLASSCOCK 🔗⚠ | `people/eliza-knecht.md` | yes |
 | `I299` | Emilie EYLANDT | `people/emilie-ida-eylandt.md` | yes |
 | `I107` | George COOLBEAR 🔗⚠ | `people/george-coolbear-i107.md` | yes |
 | `I579` | George KNECHT | `people/george-knecht.md` | yes |
@@ -397,6 +397,7 @@
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
+| `I874` | Agnes BRAITHWAITE 🔗⚠ | `people/agnes-braithwaite-of-loanthwaite.md` | yes |
 | `I775` | Anna MARSTETTER | `people/anna-marstetter.md` | yes |
 | `I153` | Augustin STUMPF 🔗⚠ | `people/augustin-stumpf.md` | yes |
 | `I377` | BURKE | `people/burke.md` | yes |
@@ -408,6 +409,7 @@
 | `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
 | `I782` | Denise REGAMAY | `people/denise-regamay.md` | yes |
 | `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
+| `I873` | George BRAITHWAITE | `people/george-braithwaite-of-loanthwaite.md` | yes |
 | `I774` | Hanss JUNG 🔗⚠ | `people/hanss-jung.md` | yes |
 | `I792` | Henry BROWNRIGG | `people/henry-brownrigg-of-wingfield.md` | yes |
 | `I794` | James ESMONDE | `people/james-esmonde-of-ballynastragh.md` | yes |
@@ -445,6 +447,8 @@
 | `I34` | Ivanes Baptista ADDOBBATI | `people/d-ivanes-baptista-addobbati.md` | yes |
 | `I784` | Jehanne COPPET | `people/jehanne-coppet.md` | yes |
 | `I371` | John ROCHE | `people/john-roche.md` | yes |
+| `I876` | Margaret | `people/margaret-wife-of-mathew-braithwaite.md` | yes |
+| `I875` | Mathew BRAITHWAITE 🔗⚠ | `people/mathew-braithwaite-of-loanthwaite.md` | yes |
 | `I374` | Nicholas STACKPOLE | `people/nicholas-stackpole.md` | yes |
 | `I375` | Phillis FOX | `people/phillis-fox.md` | yes |
 | `I796` | Thomas ESMONDE | `people/thomas-esmonde-1st-baronet.md` | yes |
@@ -460,6 +464,8 @@
 | `I168` | Barbel WEBER | `people/barbel-weber.md` | yes |
 | `I823` | Bartholomew STACKPOLE | `people/bartholomew-stackpole.md` | yes |
 | `I165` | Blaesi STUMP | `people/blaesi-stump.md` | yes |
+| `I877` | Bryan BRAITHWAITE | `people/bryan-braithwaite-of-loanthwaite.md` | yes |
+| `I852` | Ellen FITZGIBBON | `people/ellen-fitzgibbon-of-dromana.md` | yes |
 | `I818` | Ellinor PANTING | `people/ellinor-panting.md` | yes |
 | `I766` | Helena BRUEWSCHWYLER | `people/helena-bruewschwyler.md` | yes |
 | `I35` | Jacobus ADDOBBATI | `people/d-jacobus-addobbati.md` | yes |
@@ -479,6 +485,8 @@
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
 | `I820` | Elizabeth DILLON | `people/elizabeth-dillon.md` | yes |
+| `I851` | Ellinor BUTLER | `people/ellinor-butler-of-derryloskan.md` | yes |
+| `I850` | Gerald FITZGERALD | `people/gerald-fitzgerald-of-ballyhenny.md` | yes |
 | `I819` | Henry PLUNKETT | `people/henry-plunkett-mayor-of-dublin.md` | yes |
 | `I36` | Ioanes Baptista ADDOBBATI | `people/d-joanes-baptista-addobbati.md` | yes |
 | `I802` | Margaret FURLONG | `people/margaret-furlong.md` | yes |
@@ -489,19 +497,130 @@
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
+| `I849` | Ellice BUTLER | `people/ellice-butler-of-ormond.md` | yes |
+| `I848` | Gerald FITZGERALD | `people/gerald-fitzgerald-died-1553.md` | yes |
 | `I37` | Joannes Aloysious ADDOBBATI | `people/d-joannes-aloysious-addobbati.md` | yes |
 
 ## Generation 16
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
+| `I847` | Ellen FITZGIBBON | `people/ellen-fitzgibbon-wife-of-john.md` | yes |
+| `I846` | John FITZGERALD | `people/john-fitzgerald-lord-of-decies.md` | yes |
 | `I38` | Pietro ADDOBBATI | `people/pietro-addobbati.md` | yes |
+
+## Generation 17
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I844` | Gerald Mór FITZGERALD | `people/gerald-mor-fitzgerald.md` | yes |
+| `I845` | Margaret BURKE | `people/margaret-burke-of-dromana.md` | yes |
+
+## Generation 18
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I842` | James FITZGERALD | `people/james-fitzgerald-6th-earl-of-desmond.md` | yes |
+| `I843` | Mary de BURGH | `people/mary-de-burgh-countess-of-desmond.md` | yes |
+
+## Generation 19
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I841` | Eleanor BUTLER | `people/eleanor-butler-countess-of-desmond.md` | yes |
+| `I840` | Gerald FitzMaurice FITZGERALD | `people/gerald-fitzgerald-3rd-earl-of-desmond.md` | yes |
+
+## Generation 20
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I839` | Aveline FITZMAURICE | `people/aveline-fitzmaurice.md` | yes |
+| `I854` | Elizabeth DARCY | `people/elizabeth-darcy-countess-of-ormond.md` | yes |
+| `I853` | James BUTLER | `people/james-butler-2nd-earl-of-ormond.md` | yes |
+| `I838` | Maurice FitzThomas FITZGERALD | `people/maurice-fitzgerald-1st-earl-of-desmond.md` | yes |
+
+## Generation 21
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I856` | Eleanor de BOHUN | `people/eleanor-de-bohun-countess-of-ormond.md` | yes |
+| `I855` | James BUTLER | `people/james-butler-1st-earl-of-ormond.md` | yes |
+| `I837` | Margaret de BARRY | `people/margaret-de-barry.md` | yes |
+| `I836` | Thomas FITZMAURICE | `people/thomas-fitzmaurice-2nd-baron-desmond.md` | yes |
+
+## Generation 22
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I858` | Elizabeth PLANTAGENET | `people/elizabeth-of-rhuddlan.md` | yes |
+| `I857` | Humphrey de BOHUN | `people/humphrey-de-bohun-4th-earl-of-hereford.md` | yes |
+| `I835` | Matilda de BARRY | `people/matilda-de-barry.md` | yes |
+| `I834` | Maurice FitzJohn FITZGERALD | `people/maurice-fitzjohn-fitzgerald.md` | yes |
+
+## Generation 23
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I859` | Edward PLANTAGENET | `people/edward-i-of-england.md` | yes |
+| `I860` | Eleanor of CASTILE | `people/eleanor-of-castile.md` | yes |
+| `I832` | John FitzThomas FITZGERALD | `people/john-fitzthomas-fitzgerald.md` | yes |
+| `I833` | Margery FITZANTHONY | `people/margery-fitzanthony.md` | yes |
+
+## Generation 24
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I862` | Eleanor of PROVENCE | `people/eleanor-of-provence.md` | yes |
+| `I831` | Elinor de MARISCO | `people/elinor-de-marisco.md` | yes |
+| `I861` | Henry PLANTAGENET | `people/henry-iii-of-england.md` | yes |
+| `I830` | Thomas FITZMAURICE | `people/thomas-fitzmaurice-of-oconnello.md` | yes |
+
+## Generation 25
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I829` | Alice de MONTGOMERY | `people/alice-de-montgomery.md` | yes |
+| `I864` | Isabella of ANGOULEME | `people/isabella-of-angouleme.md` | yes |
+| `I863` | John PLANTAGENET | `people/john-king-of-england.md` | yes |
+| `I828` | Maurice FITZGERALD | `people/maurice-fitzgerald-of-llanstephan.md` | yes |
+
+## Generation 26
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I866` | Eleanor of AQUITAINE | `people/eleanor-of-aquitaine.md` | yes |
+| `I826` | Gerald de WINDSOR | `people/gerald-de-windsor.md` | yes |
+| `I865` | Henry PLANTAGENET | `people/henry-ii-of-england.md` | yes |
+| `I827` | Nest ferch RHYS | `people/nest-ferch-rhys.md` | yes |
+
+## Generation 27
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I825` | Beatrice | `people/beatrice-wife-of-walter-fitzother.md` | yes |
+| `I867` | Geoffrey PLANTAGENET | `people/geoffrey-plantagenet-count-of-anjou.md` | yes |
+| `I868` | Matilda of NORMANDY | `people/empress-matilda.md` | yes |
+| `I824` | Walter FITZOTHER | `people/walter-fitzother.md` | yes |
+
+## Generation 28
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I869` | Henry of NORMANDY | `people/henry-i-of-england.md` | yes |
+| `I870` | Matilda of SCOTLAND | `people/matilda-of-scotland.md` | yes |
+
+## Generation 29
+
+| JSON | Name | Target `people/` file | Has page? |
+|------|------|----------------------|----------|
+| `I872` | Matilda of FLANDERS | `people/matilda-of-flanders.md` | yes |
+| `I871` | William of NORMANDY | `people/william-the-conqueror.md` | yes |
 
 ---
 
 ## Coverage snapshot
 
-- Person files that exist today: **400** / **400**
+- Person files that exist today: **454** / **454**
 - Missing articles: **0**
 
 ---

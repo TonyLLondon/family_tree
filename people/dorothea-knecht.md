@@ -14,7 +14,7 @@ children:
 
 # Dorothea Knecht
 
-Dorothea was born in the first quarter of 1861 in Islington. The GRO birth index registers her as "Dorodea Knecht". Her father, [George Knecht](george-knecht.md) (full name Johann George Knecht), was a German immigrant from Hesse-Nassau, a gas worker and later a cabinet maker. Her mother, [Eliza Sarah Glasscock](eliza-knecht.md), was born about 1828 at Bethnal Green, the daughter of James Glasscock, a painter, and Sarah Ann Holles. Eliza had been married before. She was widowed young as "Eliza Thorbourn", with a daughter Elizabeth, and she married George in the third quarter of 1856 at Islington. The family lived on Pembroke Street, Upper, in the parish of St Michael Islington, Thornhill ward.
+Dorothea was born in the first quarter of 1861 in Islington. The GRO birth index registers her as "Dorodea Knecht". Her father, [George Knecht](george-knecht.md), was a Bavarian who worked as a stoker at the gas works. Her mother, [Eliza](eliza-knecht.md), was born in Ireland; her maiden name is not known. The family lived on Pembroke Street, Upper, in the parish of St Michael Islington, Thornhill ward.
 
 The 1871 census found ten-year-old Dorothea already at work as an artificial flower maker, one of the sweated trades of Victorian London, glueing silk petals and wiring stems at home or in small workshops. Her older sister Elizabeth (12) did the same work, and her brother Francis Henry (14) was a bookbinder. The younger children, George William, Hannah and baby Louisa Sarah, were still at school or in the cradle.
 
@@ -32,13 +32,9 @@ Hub: [Evans · Cerpa Pérez](../topics/evans-cerpa-perez-london-chile.md).
 
 Her death date and place are not known. They fall between 1939 and about 1945, when she would have been in her 80s.
 
-Her mother's birthplace is now settled. Eliza was baptised at Bethnal Green in 1832, the daughter of James Glasscock, a painter born about 1794 in Stepney, and Sarah Ann Holles, born about 1809 in Bethnal Green. Eliza was previously married to Mr. Thorbourn, who died before 1851.
+Her mother's maiden name is not known. The family was long traced through the Glasscocks of Bethnal Green and Bishop's Stortford, but that rested on a marriage that very probably belongs to another George Knecht, of Paddington. [Eliza's page](eliza-knecht.md) explains the doubt.
 
-Her maternal great-grandparents were John Glasscock, born on 14 February 1773 in Whitechapel, who married first Sarah and secondly Rebecca Haley in 1824, and Sarah. Her maternal great-great-grandparents were Abraham Glasscock, baptised in 1735 at Bishop's Stortford in Hertfordshire, and Mary Thompson, who married him on 17 January 1768 at St Botolph Aldgate. Abraham moved from the Glascock stronghold of Bishop's Stortford, where the family had lived since at least the 1580s, to east London, settling at Whitechapel. Her maternal three times great-grandfather was Abraham Glascock, baptised in 1703 at Bishop's Stortford, who married in 1733 and died about 1738.
-
-A parallel east London branch of Glasscocks, through Robert Glascock, a labourer at Stepney, was in the area from at least 1676, when Richard Glascock, a pattern drawer, is recorded at Mile End. The direct line, however, runs through Bishop's Stortford in Hertfordshire.
-
-The exact birthplace of her father, George Knecht, in Germany is not yet known. Hesse-Nassau narrows the region.
+Her father's home town in Bavaria is not known.
 
 ## Evidence
 

@@ -22,6 +22,8 @@ The family tree gave his birth as 1675. A Joseph Ayray, son of [Richard Ayray](r
 
 The tree also gave Richard Ayray and [Mary Whitehead](mary-whitehead.md) as his parents. They came from the 1675 birth, so the link has been removed. No birth entry for the older Joseph has been found.
 
+The best lead is Thomas Ayrey, a Quaker of the same district who died in 1679, and Emma Ayrey, probably his wife, who was buried in 1694. Joseph named a daughter Emma in 1688, and a Thomas, son of a Joseph Ayrey, was buried in 1697. Family names like these are a clue only, so the tree leaves his parents blank.
+
 ## Evidence
 
 - [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md): the marriages, births and burials above, in TNA RG6/1246 and RG6/1384. The free index gives years and names only. It joins these events by name and place, and the register pages have not been seen.
@@ -29,5 +31,6 @@ The tree also gave Richard Ayray and [Mary Whitehead](mary-whitehead.md) as his 
 
 ## Open questions
 
+- Was he the son of Thomas and Emma Ayrey? A birth or removal certificate naming them would settle it.
 - Do the 1684 and 1692 marriage entries describe the same Joseph, and does either name his father?
-- Did Ann outlive him? A son John was born to a Joseph Ayrey in 1710, when Ann was forty-six or forty-seven.
+- Did Ann outlive him? A son John was born to a Joseph Ayrey in 1710, when Ann was forty-six or forty-seven. He may belong to another Joseph: a John, son of Joseph and Mary Ayrey of Stricklandgate, was christened in Kendal that September.

@@ -1,5 +1,7 @@
 # FamilySearch discoveries for George Knecht family
 
+> **Superseded 30 December 2026.** This memo merges two men and relies on a misread age (39, not 49) and address. See [Two George Knechts](two-george-knechts.md).
+
 **Search date:** 2026-04-11  
 **Tool:** `scripts/fs_search.py`
 

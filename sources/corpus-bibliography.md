@@ -391,6 +391,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [U.S. Silver Star Awarded to Aberdare Major — Aberdare Leader, 2 March 1946](corpus/1946-aberdare-leader-david-lewis-silver-star/) — `1946-aberdare-leader-david-lewis-silver-star`
 - [Home from North Africa](corpus/1951-aberdare-leader-major-david-lewis-home-from-africa/) — `1951-aberdare-leader-major-david-lewis-home-from-africa`
 - [army-medical-department-half-pay-register](corpus/army-medical-department-half-pay-register/) — `army-medical-department-half-pay-register`
+- [Burke, Dormant and Extinct Peerages (1866), pp. 204 and 561](corpus/burke-extinct-peerages-1866-fitzgerald/) — `burke-extinct-peerages-1866-fitzgerald`
 - [fibis-jubbulpore](corpus/fibis-jubbulpore/) — `fibis-jubbulpore`
 - [Great Britain Naval Intelligence - Handbook of Mesopotamia vol. 1](corpus/great-britain-naval-intelligence-handbook-mesopotamia-vol1/) — `great-britain-naval-intelligence-handbook-mesopotamia-vol1`
 - [Major David Lewis Silver Star](corpus/major-david-lewis-silver-star-3cb536e3d7/) — `major-david-lewis-silver-star-3cb536e3d7`
@@ -593,6 +594,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [A Builder's Claim — Paddington Times, 15 May 1903](corpus/1903-paddington-times-knecht-builders-claim/) — `1903-paddington-times-knecht-builders-claim`
 - [A Couple of Deserters — Thomas Cushen and John Keefe](corpus/1906-merthyr-express-thomas-cushen-deserter/) — `1906-merthyr-express-thomas-cushen-deserter`
 - [GRO Death Index — David Cushen, Q3 1907, Merthyr Tydfil](corpus/1907-death-david-cushen-merthyr-tydfil/) — `1907-death-david-cushen-merthyr-tydfil`
+- [Mackenzie, Dromana: the Memoirs of an Irish Family (1907)](corpus/1907-mackenzie-dromana-memoirs/) — `1907-mackenzie-dromana-memoirs`
 - [Journal d'Yverdon, 9 April 1908 — deaths registered in April](corpus/1908-journal-yverdon-deces-april/) — `1908-journal-yverdon-deces-april`
 - [Paddington Times / Kilburn Times / Daily Telegraph, November 1908 — Inquest on Eliza Knecht, gas suffocation at 19 Chichester Road](corpus/1908-paddington-times-eliza-knecht-gas-suffocation/) — `1908-paddington-times-eliza-knecht-gas-suffocation`
 - [1911 Census — Annie Fensom, boarder at 17 North Road, Holloway](corpus/1911-census-annie-fensom-holloway/) — `1911-census-annie-fensom-holloway`
@@ -639,6 +641,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Betham abstract: will of Christopher Henry Knight of Brickfield, 1792, proved 1799](corpus/betham-abstract-knight-christopher-henry-1799/) — `betham-abstract-knight-christopher-henry-1799`
 - [Betham's abstract of the will of Philip Stackpole of Killicornan, Co. Clare, 1715](corpus/betham-abstract-stackpole-philip-1715/) — `betham-abstract-stackpole-philip-1715`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
+- [Printed pedigrees: Butler of Ormond, Bohun and Edward I](corpus/butler-bohun-edward-i-pedigrees/) — `butler-bohun-edward-i-pedigrees`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`
 - [Somers Town neighbourhood planning meeting minutes — Helia Evans (Ossulston TRA), 5 Mar 2012](corpus/camdencen-somerstown-neighbourhood-planning-2012-03-05/) — `camdencen-somerstown-neighbourhood-planning-2012-03-05`
 - [Dr Matthew Esmonde White at Carlow District Lunatic Asylum, 1836-1866](corpus/carlow-lunatic-asylum-dr-white-1836-1866/) — `carlow-lunatic-asylum-dr-white-1836-1866`
@@ -684,6 +687,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Glascock family, Bishop's Stortford, 1703–1738 (FamilySearch index)](corpus/fs-glascock-bishops-stortford-1703-1738/) — `fs-glascock-bishops-stortford-1703-1738`
 - [Abraham Glasscock and Mary Thompson, 1768 marriage; Whitechapel christenings 1768 and baptism 1773 (FamilySearch index)](corpus/fs-glascock-thompson-whitechapel-1768-1773/) — `fs-glascock-thompson-whitechapel-1768-1773`
 - [Morgan Morgans index entries, Breconshire (FamilySearch index), 1776 baptism and 1839 burial](corpus/fs-kcvb-bq7-morgan-morgans-index-1776-1839/) — `fs-kcvb-bq7-morgan-morgans-index-1776-1839`
+- [Two George Knechts: Paddington 1871, Islington and Paddington 1881, deaths 1893-1907 (FamilySearch index)](corpus/fs-knecht-islington-paddington-1871-1907/) — `fs-knecht-islington-paddington-1871-1907`
 - [Luton baptism index: children of Lenard and Elizabeth Brown, 1798-1808](corpus/fs-luton-brown-children-baptisms-1798-1808/) — `fs-luton-brown-children-baptisms-1798-1808`
 - [fs-q241-8dl9-bruno-cerpa-death-1894](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/) — `fs-q241-8dl9-bruno-cerpa-death-1894`
 - [fs-q241-cyqs-ignacio-cerpa-death-1885](corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/) — `fs-q241-cyqs-ignacio-cerpa-death-1885`
@@ -709,6 +713,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Marriage of Hanss Jacob Jung and Maria Keller, 27 April 1724](corpus/hans-jacob-jung-maria-keller-marriage-1724/) — `hans-jacob-jung-maria-keller-marriage-1724`
 - [Baptism of Hans Jacob Jung, Sulgen, 24 January 1660](corpus/hanss-jacob-jung-baptism-1660/) — `hanss-jacob-jung-baptism-1660`
 - [Hardiman, *History of the Town and County of the Town of Galway* (1820)](corpus/hardiman-history-galway-1820/) — `hardiman-history-galway-1820`
+- [Hawkshead parish register and Quaker index extracts: Braithwaite of Loanthwaite, 1650-1694](corpus/hawkshead-loanthwaite-braithwaite-extracts/) — `hawkshead-loanthwaite-braithwaite-extracts`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
 - [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–151](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
 - [Huerta del Maule (Linares) catalog 36356 — FS civil coverage (Dec 2026)](corpus/huerta-del-maule-fs-coverage-2026/) — `huerta-del-maule-fs-coverage-2026`

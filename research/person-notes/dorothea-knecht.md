@@ -1,5 +1,7 @@
 # Research notes: Dorothea Knecht
 
+> **Read with care (30 December 2026).** These notes merge two George Knechts. See [Two George Knechts](../two-george-knechts.md).
+
 Page: [Dorothea Knecht](../../people/dorothea-knecht.md)
 
 Record references, search results and to-do lines moved out of the page during the light edit.

@@ -68,7 +68,14 @@ Eliza (née Glasscock, then Thorbourn, then Knecht) was widowed by 1851 with dau
 
 ## George Knecht — German origins & key English records
 
-Johann George Knecht from Hesse-Nassau (or Bavaria per naturalisation). His exact birthplace in Germany is unknown. The 1891 census (RG 12/2) at 19 Chichester Road, Paddington gives "Germany" only. Church records from Hesse-Nassau (now part of Hesse) would require identifying the specific town.
+Two George Knechts were merged here until 30 December 2026: see [Two George Knechts](../../research/two-george-knechts.md). The ancestor is the Islington gas stoker, born in Bavaria about 1827, died 1893. The naturalisation, probates and 1898 death below belong to the Paddington namesake from Wasserlos.
+
+| Record for the Islington family | Reference | Priority |
+|--------|-----------|----------|
+| Birth of Dorodea Knecht: mother's maiden name | GRO, Islington, first quarter 1861, 1B, 242 | **High** |
+| Marriage of George Knacht, St Giles, fourth quarter 1855 | Findmypast `BMD/M/1855/4/KZ/000020/026` | **High** — bride, father's name |
+| Wasserlos Catholic baptisms 1823–1834 | Pfarrmatrikel 95 (Staatsarchiv Kitzingen per Deutsche Digitale Bibliothek) | Medium — covers both men's births |
+| 1881 census image, Islington | FamilySearch `3:1:3Q9M-CS31-T3KF-M` | Medium — address, occupation, birthplace |
 
 ### Naturalisation papers — **HIGH PRIORITY**
 

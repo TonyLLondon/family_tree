@@ -24,3 +24,4 @@ He married [Barbara Vincent](barbara-vincent.md). Their children included [Laure
 ## Open questions
 
 - His dates. Published pedigrees make him a son of the first wife, Ellice FitzGerald, who died in 1644.
+- Ellice is accepted as his mother on the printed pedigrees. She was around forty or a little over when she married his father in 1629; [the dates are set out here](../research/esmonde-fitzgerald-walter-fitzother.md).

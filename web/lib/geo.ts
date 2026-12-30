@@ -11,7 +11,7 @@ import {
 
 const NON_PLACE_RE = /^(before|after|about)\s/i;
 
-export type LocationType = "birth" | "death" | "burial" | "lived";
+export type LocationType = "birth" | "death" | "burial" | "lived" | "held";
 
 export type MapPerson = {
   id: string;
@@ -124,7 +124,7 @@ export function buildMapData(tree: FamilyTree): MapData {
     }
 
     for (const r of person.residences ?? []) {
-      addToLocationMap(locationMap, placeGeo, r.place, p, "lived", null, r.period);
+      addToLocationMap(locationMap, placeGeo, r.place, p, r.held ? "held" : "lived", null, r.period);
     }
   }
 

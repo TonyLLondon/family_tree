@@ -21,6 +21,7 @@ const LOCATION_TYPE_LABELS: Record<LocationType, string> = {
   death: "Died",
   burial: "Buried",
   lived: "Lived",
+  held: "Held",
 };
 
 const LOCATION_TYPE_ICONS: Record<LocationType, string> = {
@@ -28,6 +29,7 @@ const LOCATION_TYPE_ICONS: Record<LocationType, string> = {
   death: "\u2020",
   burial: "\u26B0",
   lived: "\u2302",
+  held: "\u265C",
 };
 
 function colorById(categories: MapCategory[], id: string): string {
@@ -73,7 +75,7 @@ export function FamilyMap({ data }: { data: MapData }) {
   const allCategoryIds = useMemo(() => new Set(categories.map((c) => c.id)), [categories]);
 
   const [filters, setFilters] = useState<FilterState>({
-    types: new Set<LocationType>(["birth", "death", "burial", "lived"]),
+    types: new Set<LocationType>(["birth", "death", "burial", "lived", "held"]),
     categories: new Set(allCategoryIds),
   });
 
@@ -126,7 +128,7 @@ export function FamilyMap({ data }: { data: MapData }) {
       {/* Filter bar */}
       <div className="flex flex-wrap items-center gap-3 border-b border-zinc-200/80 bg-white px-4 py-2 text-sm">
         <span className="font-medium text-zinc-700">Show:</span>
-        {(["birth", "death", "burial", "lived"] as const).map((t) => (
+        {(["birth", "death", "burial", "lived", "held"] as const).map((t) => (
           <button
             key={t}
             type="button"
@@ -258,7 +260,7 @@ function PopupContent({
       <h4 className="mb-1 text-sm font-bold leading-tight text-zinc-900">
         {loc.place}
       </h4>
-      {(["birth", "death", "burial", "lived"] as const).map((type) => {
+      {(["birth", "death", "burial", "lived", "held"] as const).map((type) => {
         const list = grouped.get(type);
         if (!list?.length) return null;
         return (

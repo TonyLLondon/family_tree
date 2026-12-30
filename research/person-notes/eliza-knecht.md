@@ -1,5 +1,7 @@
 # Research notes: Eliza Sarah Glasscock
 
+> **Read with care (30 December 2026).** These notes merge two George Knechts. See [Two George Knechts](../two-george-knechts.md).
+
 Page: [Eliza Sarah Glasscock](../../people/eliza-knecht.md)
 
 Record references, search logs and identifiers moved from the page, verbatim.

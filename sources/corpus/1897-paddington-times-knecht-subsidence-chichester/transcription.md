@@ -1,5 +1,7 @@
 # Looking Ahead — Paddington Times, 22 October 1897
 
+> **A different George Knecht.** This is the Paddington family, not that of [George Knecht of Islington](../../../people/george-knecht.md), the ancestor in the tree. See [Two George Knechts](../../../research/two-george-knechts.md). Notes below that connect it with Dorothea or Eliza Glasscock of Bethnal Green predate this finding.
+
 **Source:** Paddington Times, 22 October 1897. Via British Newspaper Archive / FindMyPast. [Scan](../../media/docs/1897-paddington-times-knecht-subsidence-chichester-mews.png).
 
 ## Transcription

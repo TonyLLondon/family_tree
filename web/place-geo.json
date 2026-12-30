@@ -1910,5 +1910,160 @@
     "lng": -3.0083697,
     "cc": "gb",
     "nation": "England"
+  },
+  "Bucklebury, Berkshire": {
+    "lat": 51.4341916,
+    "lng": -1.2065998,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Burnham, Buckinghamshire": {
+    "lat": 51.5362073,
+    "lng": -0.6571411,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Compton, Surrey": {
+    "lat": 51.2137384,
+    "lng": -0.6323011,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Hurtmore, Surrey": {
+    "lat": 51.2027165,
+    "lng": -0.6372904,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Kintbury, Berkshire": {
+    "lat": 51.3993129,
+    "lng": -1.4508045,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Peper Harow, Surrey": {
+    "lat": 51.1888456,
+    "lng": -0.6648798,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "West Horsley, Surrey": {
+    "lat": 51.2624416,
+    "lng": -0.4504875,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Winchfield, Hampshire": {
+    "lat": 51.2781327,
+    "lng": -0.8988532,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Wokefield, Berkshire": {
+    "lat": 51.3968405,
+    "lng": -1.0236108,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Woking, Surrey": {
+    "lat": 51.3201891,
+    "lng": -0.5564726,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Chilton, Berkshire": {
+    "lat": 51.5694481,
+    "lng": -1.2953382,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "East Hagbourne, Berkshire": {
+    "lat": 51.5911909,
+    "lng": -1.2331649,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Eton, Buckinghamshire": {
+    "lat": 51.4885381,
+    "lng": -0.6091736,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Hardmead, Buckinghamshire": {
+    "lat": 52.11928,
+    "lng": -0.6342652,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Horton, Buckinghamshire": {
+    "lat": 51.4734303,
+    "lng": -0.5430428,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Kingston upon Thames, Surrey": {
+    "lat": 51.4096275,
+    "lng": -0.3062621,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Stanwell, Middlesex": {
+    "lat": 51.4544049,
+    "lng": -0.4778216,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Wallingford, Berkshire": {
+    "lat": 51.5982886,
+    "lng": -1.1251402,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "West Bedfont, Middlesex": {
+    "lat": 51.4531631,
+    "lng": -0.4628496,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Windsor, Berkshire": {
+    "lat": 51.4800285,
+    "lng": -0.6125716,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "East Bedfont, Middlesex": {
+    "lat": 51.4531236,
+    "lng": -0.430874,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Hatton, Middlesex": {
+    "lat": 51.4531236,
+    "lng": -0.430874,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Loanthwaite, Hawkshead, Lancashire, England": {
+    "lat": 54.3747648,
+    "lng": -2.9987873,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Malshanger, Hampshire": {
+    "lat": 51.2483569,
+    "lng": -1.1809159,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Will Hall, Hampshire": {
+    "lat": 51.1489463,
+    "lng": -0.9928655,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Bavaria, Germany": {
+    "lat": 48.9467562,
+    "lng": 11.4038717,
+    "cc": "de"
   }
 }

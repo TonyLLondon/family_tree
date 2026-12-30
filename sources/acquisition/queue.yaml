@@ -354,6 +354,46 @@ items:
     status: open
     legacy_ref: sources/wishlist/glasscock-knecht-line.md
 
+  - id: dorodea-knecht-birth-1861-mother-maiden-name
+    title: "Birth of Dorodea Knecht, Islington, Q1 1861 (1B, 242) — mother's maiden name"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Decides whether the Glasscock line belongs in the tree. See research/two-george-knechts.md."
+
+  - id: george-knacht-marriage-1855-st-giles
+    title: "Marriage of George Knacht, St Giles, Q4 1855 — bride and father's name"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: fmp
+      site: Findmypast
+      practical: "BMD/M/1855/4/KZ/000020/026"
+
+  - id: 1881-census-knecht-islington-image
+    title: "1881 census image: George Knecht household, Islington (3:1:3Q9M-CS31-T3KF-M)"
+    status: partial
+    priority: P2
+    corpus_slug: fs-knecht-islington-paddington-1871-1907
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+    notes: "Index entry filed; image viewable only at a FamilySearch Centre or affiliate library."
+
+  - id: wasserlos-catholic-baptisms-1823-1834
+    title: "Wasserlos Catholic baptisms 1823-1834 (Pfarrmatrikel 95) — Knecht entries"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: staatsarchiv-kitzingen
+      site: Staatsarchiv Kitzingen
+    notes: "No online scans linked. Paddington namesake came from Wasserlos; tests whether the Islington George did too."
+
   - id: german-baptism-candidate-knecht
     title: German baptism candidate (Knecht hypothesis)
     status: open
@@ -1415,3 +1455,30 @@ items:
     priority: P2
     corpus_slug: archer-family-stacpoole-pedigree
     notes: "Cited by the Archer pedigree, and a possible source for Nicholas Stackpole as son of Bartholomew. Internet Archive title search on 30 December 2026 found nothing."
+
+  - id: swarthmoor-quaker-braithwaite-loanthwaite-images
+    title: "Swarthmoor Quaker registers: George and Agnes Braithwaite, 1657-1698"
+    status: open
+    priority: P2
+    corpus_slug: hawkshead-loanthwaite-braithwaite-extracts
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+    notes: "Images 3:1:3Q9M-C39Q-BZ2V (John, 1657), 3:1:3Q9M-C39Q-BLB5 (Agnes, 1694) and the 1679 and 1698 burials (6F94-ZQYB, 6XJM-VRHV). To read the residences and find George of Loanthwaite's burial."
+
+  - id: grayrigg-quaker-ayrey-register-pages
+    title: "TNA RG6/1246 and RG6/1384: Ayrey entries, Grayrigg, 1679-1698"
+    status: open
+    priority: P2
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    notes: "Marriages of 1684, 1692 and 1698, and burials of Thomas (1679) and Emma (1694). To see whether any entry names Joseph Ayrey's parents."
+
+  - id: braithwaite-george-loanthwaite-will-1698
+    title: "Will of George Brathwaite of Loanthwaite, 1698 (and of George, 1726), Archdeaconry of Richmond, Furness Deanery"
+    status: open
+    priority: P1
+    corpus_slug: hawkshead-loanthwaite-braithwaite-extracts
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+    notes: "FamilySearch catalogue 344961, film DGS 8226792 (Furness, B, 1681-1748); 403 on 30 December 2026. Originals at Lancashire Archives. To see whether it names Ann Ayrey, and who his kin were."

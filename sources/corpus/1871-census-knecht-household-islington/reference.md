@@ -11,5 +11,5 @@ Read from the scan.
 ## Persons
 
 - [George Knecht](../../../people/george-knecht.md)
-- [Eliza Sarah Glasscock](../../../people/eliza-knecht.md)
+- [Eliza Knecht](../../../people/eliza-knecht.md)
 - [Dorothea Knecht](../../../people/dorothea-knecht.md)

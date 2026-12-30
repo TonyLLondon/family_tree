@@ -77,6 +77,7 @@ The allied surnames tell the same story of Hiberno-Norman gentry networks: **Sta
 - [Adam de Rupe](adam-de-rupe.md) — traditional Norman–Welsh root of the Fermoy Roches; castles, fork model, viscount probabilities · [person page](../people/adam-de-rupe.md)
 - [The Bankers of George's Street](../stories/roche-limerick-bankers.md) — scrollytelling story: armed ships, the 1820 crisis, and pineapples in Limerick
 - [The Doctor's Pedigree](../stories/whites-esmondes-plunketts.md) — the Whites of Scarnagh, the family Catherine Mary Roche married into
+- [From the Conqueror to Los Gatos](../stories/william-the-conqueror.md) — the line from William of Normandy through the Butlers, Desmonds and Esmondes to the Whites
 - [The Bank of Thomas and William Roche, Limerick (1801–1825)](bank-of-thomas-and-william-roche.md)
 - [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md)
 - [Lewis / White / Roche / Ireland sources hub](../sources/lewis-white-roche-ireland-corpus-cluster.md)

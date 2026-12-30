@@ -14,8 +14,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 3→… | **Evans maternal** | Evans, Cerpa, Pérez, González, Escobar, Fensom, Coolbear, Knecht, Glasscock, Pope, Martin, Webb, Willoughby | London / Chile / Kent | 6+ (Chilean great-grandparents; several parent links 🔗⚠) |
 | 4→… | **Lewis pat. → Zerauschek** | Zerauschek, Addobbati, Boara, Carobbi, Guerino, Coltelli, Arcolin, Herenda | Dalmatia / Venice | **16** (Pietro Addobbati, 1495) |
 | 5→… | **Lewis pat. → Stump** | Stump, Montagnon, Chenevard, Haag, Jung, Erbe, Eylandt, Burgess, Saginian | Switzerland / Thurgau / Estonia / Iran | 13 (Hanssen Stump, ~1580) |
-| 5→… | **Lewis pat. → White/Roche** | White, Roche, O'Shea, Enright, Knight, Esmonde, Brownrigg, Plunkett, Byrne, Ankettle, Burke, Stackpole, O'Moore | Ireland / India | 14 (Walter Esmonde of Johnstown, disputed) |
-| 5→… | **Lewis pat. → Burgess/Grave** | Burgess, Ridsdale, Grave, Mackereth, Ayray, Brathwaite | England (Westmorland / Lancashire) | 14 (Robert Mackereth) |
+| 5→… | **Lewis pat. → White/Roche** | White, Roche, O'Shea, Enright, Knight, Esmonde, Brownrigg, Plunkett, Byrne, Ankettle, Burke, Stackpole, O'Moore, FitzGerald | Ireland / India | 29 (William the Conqueror, through Edward I; also Walter FitzOther of Domesday) |
+| 5→… | **Lewis pat. → Burgess/Grave** | Burgess, Ridsdale, Grave, Mackereth, Ayrey, Braithwaite | England (Westmorland / Lancashire) | 14 (Robert Mackereth) |
 | 5→… | **Lewis pat. → Bottin** | Bottin, Baudouin | France | 6 |
 
 ## Coverage summary
@@ -33,14 +33,27 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 8 | 6×great | 256 | 54 | 21% | 33 | 54 |
 | 9 | 7×great | 512 | 56 | 11% | 28 | 56 |
 | 10 | 8×great | 1024 | 41 | 4% | 22 | 41 |
-| 11 | 9×great | 2048 | 29 | 1% | 12 | 29 |
-| 12 | 10×great | 4096 | 20 | 0% | 11 | 20 |
-| 13 | 11×great | 8192 | 17 | 0% | 6 | 17 |
-| 14 | 12×great | 16384 | 6 | 0% | 2 | 6 |
-| 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
-| 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
+| 11 | 9×great | 2048 | 31 | 2% | 14 | 31 |
+| 12 | 10×great | 4096 | 22 | 1% | 13 | 22 |
+| 13 | 11×great | 8192 | 19 | 0% | 8 | 19 |
+| 14 | 12×great | 16384 | 8 | 0% | 2 | 8 |
+| 15 | 13×great | 32768 | 3 | 0% | 2 | 3 |
+| 16 | 14×great | 65536 | 3 | 0% | 2 | 3 |
+| 17 | 15×great | 131072 | 2 | 0% | 0 | 2 |
+| 18 | 16×great | 262144 | 2 | 0% | 1 | 2 |
+| 19 | 17×great | 524288 | 2 | 0% | 1 | 2 |
+| 20 | 18×great | 1048576 | 4 | 0% | 2 | 4 |
+| 21 | 19×great | 2097152 | 4 | 0% | 2 | 4 |
+| 22 | 20×great | 4194304 | 4 | 0% | 3 | 4 |
+| 23 | 21×great | 8388608 | 4 | 0% | 2 | 4 |
+| 24 | 22×great | 16777216 | 4 | 0% | 3 | 4 |
+| 25 | 23×great | 33554432 | 4 | 0% | 3 | 4 |
+| 26 | 24×great | 67108864 | 4 | 0% | 2 | 4 |
+| 27 | 25×great | 134217728 | 4 | 0% | 1 | 4 |
+| 28 | 26×great | 268435456 | 2 | 0% | 1 | 2 |
+| 29 | 27×great | 536870912 | 2 | 0% | 1 | 2 |
 
-**Total: 403 ancestor slots across 17 generations.** (399 unique individuals.)
+**Total: 457 ancestor slots across 30 generations.** (453 unique individuals.)
 
 ---
 
@@ -175,8 +188,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 95 | Catherine | **—** | ~1832– | Ireland | — | I121 | [page](people/catherine.md) |
 | 96 | Alfred | **EVANS** | ~1821– | Shoreditch, London, England | — | I434 | [page](people/alfred-evans-i434.md) |
 | 97 | Catherine | **BURTON** | ~1824– | Clapton, Hackney, London, England | — | I608 | [page](people/catherine-burton-evans-i608.md) |
-| 98 | George | **KNECHT** | ~1815–1898 | Wasserlos, Alzenau, Unterfranken, Bavaria, Germany | — | I579 | [page](people/george-knecht.md) |
-| 99 | Eliza Sarah | **GLASSCOCK** | ~1828– | Bethnal Green, London, England | — | I580 | [page](people/eliza-knecht.md) |
+| 98 | George | **KNECHT** | ~1827–1893 | Bavaria, Germany | — | I579 | [page](people/george-knecht.md) |
+| 99 | Eliza Sarah 🔗⚠ | **GLASSCOCK** | ~1828– | Bethnal Green, London, England | — | I580 | [page](people/eliza-knecht.md) |
 | 100 | David | **FENSOM** | ~1836– | Harpenden, Hertfordshire, England | — | I202 | [page](people/david-fensom-i202.md) |
 | 101 | Georgiana 🔗⚠ | **GRINDLAY** | 1835–1921 | Middlesex, England, United Kingdom | — | I203 | [page](people/georgiana-grindlay-i203.md) |
 | 102 | George 🔗⚠ | **POPE** | ~1825–1887 | Cranbrook, Kent, England | — | I296 | [page](people/george-pope-i296.md) |
@@ -414,7 +427,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1337 | Anna Margaretha | **BOHM** | ?–? | ? | I681 | [page](people/anna-margaretha-bohm.md) |
 | 1338 | Hinrich | **BISCHANZ** | ?–? | ? | I310 | [page](people/hinrich-bischanz.md) |
 | 1380 | Joseph | **AYREY** | ~1660– | ? | I190 | [page](people/joseph-ayrey.md) |
-| 1381 | Ann | **BRAITHWAITE** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
+| 1381 | Ann | **BRAITHWAITE** | 1663– | Loanthwaite, Hawkshead, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
 | 1382 | Joseph 🔗⚠ | **GRAVE** | 1671–1722 | Westmorland, England | I90 | [page](people/joseph-grave.md) |
 | 1383 | Sarah | **BECKE** | 1679–1709 | Grayrigg, Westmorland, England | I91 | [page](people/sarah-becke.md) |
 | 1408 | William | **WHITE** | ?–? | ? | I807 | [page](people/william-white-of-scarnagh.md) |
@@ -432,7 +445,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (29 of 2048 known)
+### Generation 11 (31 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -448,6 +461,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2600 | Bernard | **CHENEVARD** | ?–? | Céligny, Geneva, Switzerland | I644 | [page](people/bernard-chenevard.md) |
 | 2602 | Estienne | **MESTRAL** | ?–? | ? | I645 | [page](people/estienne-mestral.md) |
 | 2624 | Vater | **ERBE** | ?–? | ? | I322 | [page](people/vater-erbe.md) |
+| 2762 | George | **BRAITHWAITE** | ?–~1698 | ? | I873 | [page](people/george-braithwaite-of-loanthwaite.md) |
+| 2763 | Agnes 🔗⚠ | **BRAITHWAITE** | ~1622–1694 | Loanthwaite, Hawkshead, Lancashire, England | I874 | [page](people/agnes-braithwaite-of-loanthwaite.md) |
 | 2764 | Thomas 🔗⚠ | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
 | 2765 | Jane | **—** | ?–? | ? | I133 | [page](people/jane.md) |
 | 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
@@ -466,7 +481,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
-### Generation 12 (20 of 4096 known)
+### Generation 12 (22 of 4096 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -479,6 +494,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 5137 | Barbel | **SCHMIDHUSSER** | ?–? | ? | I777 | [page](people/barbel-schmidhusser.md) |
 | 5186 | Bernardin | **REGAMEY** | ?–? | ? | I783 | [page](people/bernardin-regamey.md) |
 | 5187 | Jehanne | **COPPET** | ?–? | ? | I784 | [page](people/jehanne-coppet.md) |
+| 5526 | Mathew 🔗⚠ | **BRAITHWAITE** | ~1582–1657 | Loanthwaite, Hawkshead, Lancashire, England | I875 | [page](people/mathew-braithwaite-of-loanthwaite.md) |
+| 5527 | Margaret | **—** | ?–1657 | Loanthwaite, Hawkshead, Lancashire, England | I876 | [page](people/margaret-wife-of-mathew-braithwaite.md) |
 | 5528 | William 🔗⚠ | **GRAVE** | 1587–1641 | Kendal, Westmorland, England | I93 | [page](people/william-grave.md) |
 | 5529 | Elizabeth | **MACKERETH** | 1584–1670 | Kendal, Westmorland, England | I95 | [page](people/elizabeth-mackereth.md) |
 | 5648 | Thomas | **ESMONDE** | ?–1664 | ? | I796 | [page](people/thomas-esmonde-1st-baronet.md) |
@@ -491,7 +508,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 5769 | Phillis | **FOX** | ?–? | ? | I375 | [page](people/phillis-fox.md) |
 | 5770 | Denis | **MACMAHON** | ?–? | ? | I376 | [page](people/denis-macmahon.md) |
 
-### Generation 13 (17 of 8192 known)
+### Generation 13 (19 of 8192 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -502,18 +519,20 @@ From here only known ancestors are listed. Empty slots omitted.
 | 10243 | Barbel | **WEBER** | ?–? | ? | I168 | [page](people/barbel-weber.md) |
 | 10244 | Wendel | **RUTISHAUSER** | ?–? | ? | I171 | [page](people/wendel-rutishauser.md) |
 | 10245 | Adelheit | **CLAARER** | ?–? | ? | I172 | [page](people/adelheit-claarer.md) |
+| 11052 | Bryan | **BRAITHWAITE** | ?–1613 | Loanthwaite, Hawkshead, Lancashire, England | I877 | [page](people/bryan-braithwaite-of-loanthwaite.md) |
 | 11056 | John | **GRAVE** | 1560– | Westmorland, England | I94 | [page](people/john-grave.md) |
 | 11057 | Jennett | **—** | ?–? | ? | I134 | [page](people/jennett.md) |
 | 11058 | Robert | **MACKERETH** | 1559–1611 | Kendal, Westmorland, England | I96 | [page](people/robert-mackereth.md) |
 | 11059 | Margaret | **SHAW** | ?–? | ? | I97 | [page](people/margaret-shaw.md) |
 | 11296 | Laurence | **ESMONDE** | ~1570–1645 | Adamstown, County Wexford, Ireland | I799 | [page](people/laurence-esmonde-lord-esmonde.md) |
 | 11297 | Unknown | **O'FLAHERTY** | ?–? | ? | I800 | [page](people/oflaherty-mother-of-thomas-esmonde.md) |
-| 11298 | John | **FITZGERALD** | ?–? | ? | I798 | [page](people/john-fitzgerald-of-dromana.md) |
+| 11298 | John | **FITZGERALD** | ?–1620 | ? | I798 | [page](people/john-fitzgerald-of-dromana.md) |
+| 11299 | Ellen | **FITZGIBBON** | ?–? | ? | I852 | [page](people/ellen-fitzgibbon-of-dromana.md) |
 | 11328 | Luke | **PLUNKETT** | ?–1636 | ? | I817 | [page](people/luke-plunkett-of-portmarnock-1636.md) |
 | 11329 | Ellinor | **PANTING** | ?–? | ? | I818 | [page](people/ellinor-panting.md) |
 | 11536 | Bartholomew | **STACKPOLE** | ?–? | ? | I823 | [page](people/bartholomew-stackpole.md) |
 
-### Generation 14 (6 of 16384 known)
+### Generation 14 (8 of 16384 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -521,20 +540,133 @@ From here only known ancestors are listed. Empty slots omitted.
 | 22116 | Robert | **MACKERETH** | ?–? | ? | I98 | [page](people/robert-mackereth-2.md) |
 | 22592 | Walter | **ESMONDE** | ?–? | ? | I801 | [page](people/walter-esmonde-of-johnstown.md) |
 | 22593 | Margaret | **FURLONG** | ?–? | ? | I802 | [page](people/margaret-furlong.md) |
+| 22596 | Gerald | **FITZGERALD** | ?–? | ? | I850 | [page](people/gerald-fitzgerald-of-ballyhenny.md) |
+| 22597 | Ellinor | **BUTLER** | ?–? | ? | I851 | [page](people/ellinor-butler-of-derryloskan.md) |
 | 22656 | Henry | **PLUNKETT** | ?–1568 | ? | I819 | [page](people/henry-plunkett-mayor-of-dublin.md) |
 | 22657 | Elizabeth | **DILLON** | ?–? | ? | I820 | [page](people/elizabeth-dillon.md) |
 
-### Generation 15 (1 of 32768 known)
+### Generation 15 (3 of 32768 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 38912 | Joannes Aloysious | **ADDOBBATI** | 1511– | ? | I37 | [page](people/d-joannes-aloysious-addobbati.md) |
+| 45192 | Gerald | **FITZGERALD** | ?–1553 | ? | I848 | [page](people/gerald-fitzgerald-died-1553.md) |
+| 45193 | Ellice | **BUTLER** | ?–? | ? | I849 | [page](people/ellice-butler-of-ormond.md) |
 
-### Generation 16 (1 of 65536 known)
+### Generation 16 (3 of 65536 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 77824 | Pietro | **ADDOBBATI** | 1495– | ? | I38 | [page](people/pietro-addobbati.md) |
+| 90384 | John | **FITZGERALD** | ?–1533 | ? | I846 | [page](people/john-fitzgerald-lord-of-decies.md) |
+| 90385 | Ellen | **FITZGIBBON** | ?–? | ? | I847 | [page](people/ellen-fitzgibbon-wife-of-john.md) |
+
+### Generation 17 (2 of 131072 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 180768 | Gerald Mór | **FITZGERALD** | ?–? | ? | I844 | [page](people/gerald-mor-fitzgerald.md) |
+| 180769 | Margaret | **BURKE** | ?–? | ? | I845 | [page](people/margaret-burke-of-dromana.md) |
+
+### Generation 18 (2 of 262144 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 361536 | James | **FITZGERALD** | ?–1462 | ? | I842 | [page](people/james-fitzgerald-6th-earl-of-desmond.md) |
+| 361537 | Mary de | **BURGH** | ?–? | ? | I843 | [page](people/mary-de-burgh-countess-of-desmond.md) |
+
+### Generation 19 (2 of 524288 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 723072 | Gerald FitzMaurice | **FITZGERALD** | ?–1398 | ? | I840 | [page](people/gerald-fitzgerald-3rd-earl-of-desmond.md) |
+| 723073 | Eleanor | **BUTLER** | ?–? | ? | I841 | [page](people/eleanor-butler-countess-of-desmond.md) |
+
+### Generation 20 (4 of 1048576 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 1446144 | Maurice FitzThomas | **FITZGERALD** | ?–1356 | ? | I838 | [page](people/maurice-fitzgerald-1st-earl-of-desmond.md) |
+| 1446145 | Aveline | **FITZMAURICE** | ?–? | ? | I839 | [page](people/aveline-fitzmaurice.md) |
+| 1446146 | James | **BUTLER** | ?–1382 | ? | I853 | [page](people/james-butler-2nd-earl-of-ormond.md) |
+| 1446147 | Elizabeth | **DARCY** | ?–? | ? | I854 | [page](people/elizabeth-darcy-countess-of-ormond.md) |
+
+### Generation 21 (4 of 2097152 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 2892288 | Thomas | **FITZMAURICE** | ?–1298 | ? | I836 | [page](people/thomas-fitzmaurice-2nd-baron-desmond.md) |
+| 2892289 | Margaret de | **BARRY** | ?–? | ? | I837 | [page](people/margaret-de-barry.md) |
+| 2892292 | James | **BUTLER** | ?–1338 | ? | I855 | [page](people/james-butler-1st-earl-of-ormond.md) |
+| 2892293 | Eleanor de | **BOHUN** | ?–? | ? | I856 | [page](people/eleanor-de-bohun-countess-of-ormond.md) |
+
+### Generation 22 (4 of 4194304 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 5784576 | Maurice FitzJohn | **FITZGERALD** | ?–1261 | ? | I834 | [page](people/maurice-fitzjohn-fitzgerald.md) |
+| 5784577 | Matilda de | **BARRY** | ?–? | ? | I835 | [page](people/matilda-de-barry.md) |
+| 5784586 | Humphrey de | **BOHUN** | ~1276–1322 | ? | I857 | [page](people/humphrey-de-bohun-4th-earl-of-hereford.md) |
+| 5784587 | Elizabeth | **PLANTAGENET** | 1282–1316 | ? | I858 | [page](people/elizabeth-of-rhuddlan.md) |
+
+### Generation 23 (4 of 8388608 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 11569152 | John FitzThomas | **FITZGERALD** | ?–1261 | ? | I832 | [page](people/john-fitzthomas-fitzgerald.md) |
+| 11569153 | Margery | **FITZANTHONY** | ?–? | ? | I833 | [page](people/margery-fitzanthony.md) |
+| 11569174 | Edward | **PLANTAGENET** | 1239–1307 | ? | I859 | [page](people/edward-i-of-england.md) |
+| 11569175 | Eleanor of | **CASTILE** | ?–? | ? | I860 | [page](people/eleanor-of-castile.md) |
+
+### Generation 24 (4 of 16777216 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 23138304 | Thomas | **FITZMAURICE** | ?–1213 | ? | I830 | [page](people/thomas-fitzmaurice-of-oconnello.md) |
+| 23138305 | Elinor de | **MARISCO** | ?–? | ? | I831 | [page](people/elinor-de-marisco.md) |
+| 23138348 | Henry | **PLANTAGENET** | 1206–1272 | ? | I861 | [page](people/henry-iii-of-england.md) |
+| 23138349 | Eleanor of | **PROVENCE** | ?–1291 | ? | I862 | [page](people/eleanor-of-provence.md) |
+
+### Generation 25 (4 of 33554432 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 46276608 | Maurice | **FITZGERALD** | ?–1176 | ? | I828 | [page](people/maurice-fitzgerald-of-llanstephan.md) |
+| 46276609 | Alice de | **MONTGOMERY** | ?–? | ? | I829 | [page](people/alice-de-montgomery.md) |
+| 46276696 | John | **PLANTAGENET** | 1166–1216 | ? | I863 | [page](people/john-king-of-england.md) |
+| 46276697 | Isabella of | **ANGOULEME** | ?–1246 | ? | I864 | [page](people/isabella-of-angouleme.md) |
+
+### Generation 26 (4 of 67108864 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 92553216 | Gerald de | **WINDSOR** | ?–? | ? | I826 | [page](people/gerald-de-windsor.md) |
+| 92553217 | Nest ferch | **RHYS** | ?–? | ? | I827 | [page](people/nest-ferch-rhys.md) |
+| 92553392 | Henry | **PLANTAGENET** | 1133–1189 | ? | I865 | [page](people/henry-ii-of-england.md) |
+| 92553393 | Eleanor of | **AQUITAINE** | ?–1204 | ? | I866 | [page](people/eleanor-of-aquitaine.md) |
+
+### Generation 27 (4 of 134217728 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 185106432 | Walter | **FITZOTHER** | ?–? | ? | I824 | [page](people/walter-fitzother.md) |
+| 185106433 | Beatrice | **—** | ?–? | ? | I825 | [page](people/beatrice-wife-of-walter-fitzother.md) |
+| 185106784 | Geoffrey | **PLANTAGENET** | ?–? | ? | I867 | [page](people/geoffrey-plantagenet-count-of-anjou.md) |
+| 185106785 | Matilda of | **NORMANDY** | ?–1167 | ? | I868 | [page](people/empress-matilda.md) |
+
+### Generation 28 (2 of 268435456 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 370213570 | Henry of | **NORMANDY** | 1070–1135 | ? | I869 | [page](people/henry-i-of-england.md) |
+| 370213571 | Matilda of | **SCOTLAND** | ?–? | ? | I870 | [page](people/matilda-of-scotland.md) |
+
+### Generation 29 (2 of 536870912 known)
+
+| # | Name | Surname | Dates | Location | ID | Page |
+|---|------|---------|-------|----------|-----|------|
+| 740427140 | William of | **NORMANDY** | ~1028–1087 | ? | I871 | [page](people/william-the-conqueror.md) |
+| 740427141 | Matilda of | **FLANDERS** | ?–? | ? | I872 | [page](people/matilda-of-flanders.md) |
 
 ---
 
@@ -542,14 +674,17 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Surname | Deepest gen | Slots | Earliest slot |
 |---------|-------------|-------|---------------|
-| **(no surname)** | Gen 13 | 12 | 95 |
+| **(no surname)** | Gen 27 | 14 | 95 |
 | **A MARTIN** | Gen 4 | 1 | 27 |
 | **ADDOBBATI** | Gen 16 | 13 | 19 |
 | **AIREY** | Gen 9 | 2 | 345 |
+| **ANGOULEME** | Gen 25 | 1 | 46276697 |
 | **ANKETTLE** | Gen 8 | 2 | 181 |
+| **AQUITAINE** | Gen 26 | 1 | 92553393 |
 | **ARANCIBIA** | Gen 7 | 1 | 233 |
 | **ARCOLIN** | Gen 10 | 2 | 627 |
 | **AYREY** | Gen 10 | 1 | 1380 |
+| **BARRY** | Gen 22 | 2 | 2892289 |
 | **BAUDOUIN** | Gen 6 | 1 | 85 |
 | **BAWCOCK** | Gen 10 | 1 | 1585 |
 | **BECK** | Gen 11 | 1 | 2766 |
@@ -559,19 +694,22 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BISCHANZ** | Gen 10 | 2 | 669 |
 | **BOARA** | Gen 9 | 5 | 39 |
 | **BOHM** | Gen 10 | 1 | 1337 |
+| **BOHUN** | Gen 22 | 2 | 2892293 |
 | **BOREL** | Gen 9 | 2 | 327 |
 | **BOTTIN** | Gen 8 | 5 | 21 |
-| **BRAITHWAITE** | Gen 10 | 1 | 1381 |
+| **BRAITHWAITE** | Gen 13 | 5 | 1381 |
 | **BROWN** | Gen 9 | 3 | 201 |
 | **BROWNRIGG** | Gen 11 | 2 | 1413 |
 | **BRUESCHWILER** | Gen 10 | 1 | 1281 |
 | **BRUEWSCHWYLER** | Gen 13 | 1 | 10241 |
 | **BUCKLEY** | Gen 7 | 2 | 93 |
 | **BURGESS** | Gen 9 | 5 | 43 |
-| **BURKE** | Gen 11 | 2 | 1441 |
+| **BURGH** | Gen 18 | 1 | 361537 |
+| **BURKE** | Gen 17 | 3 | 1441 |
 | **BURTON** | Gen 6 | 1 | 97 |
 | **BUSCH** | Gen 9 | 1 | 665 |
 | **BUSSE** | Gen 10 | 4 | 167 |
+| **BUTLER** | Gen 21 | 5 | 22597 |
 | **BYRNE** | Gen 7 | 3 | 89 |
 | **CADDELL** | Gen 9 | 1 | 709 |
 | **CANCINO** | Gen 5 | 1 | 57 |
@@ -580,6 +718,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **CARDINAUX** | Gen 9 | 1 | 655 |
 | **CAROBBI** | Gen 8 | 3 | 79 |
 | **CASTELLANICH** | Gen 7 | 1 | 155 |
+| **CASTILE** | Gen 23 | 1 | 11569175 |
 | **CERPA** | Gen 5 | 2 | 28 |
 | **CERPA GONZALEZ** | Gen 3 | 1 | 14 |
 | **CERPA-PEREZ** | Gen 2 | 1 | 7 |
@@ -592,6 +731,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **CREAGH** | Gen 10 | 1 | 1443 |
 | **CUSHEN** | Gen 6 | 3 | 17 |
 | **CUSIN** | Gen 11 | 3 | 649 |
+| **DARCY** | Gen 20 | 1 | 1446147 |
 | **DAVIES** | Gen 7 | 3 | 129 |
 | **DILLON** | Gen 14 | 1 | 22657 |
 | **DUFFE** | Gen 12 | 1 | 5665 |
@@ -607,8 +747,13 @@ From here only known ancestors are listed. Empty slots omitted.
 | **EVANS** | Gen 6 | 6 | 3 |
 | **EYLANDT** | Gen 9 | 4 | 83 |
 | **FENSOM** | Gen 7 | 4 | 25 |
-| **FITZGERALD** | Gen 13 | 2 | 5649 |
+| **FITZANTHONY** | Gen 23 | 1 | 11569153 |
+| **FITZGERALD** | Gen 25 | 12 | 5649 |
+| **FITZGIBBON** | Gen 16 | 2 | 11299 |
+| **FITZMAURICE** | Gen 24 | 3 | 1446145 |
+| **FITZOTHER** | Gen 27 | 1 | 185106432 |
 | **FITZSIMON** | Gen 8 | 1 | 355 |
+| **FLANDERS** | Gen 29 | 1 | 740427141 |
 | **FOX** | Gen 12 | 1 | 5769 |
 | **FREYENMUTH** | Gen 9 | 2 | 323 |
 | **FURLONG** | Gen 14 | 1 | 22593 |
@@ -649,12 +794,14 @@ From here only known ancestors are listed. Empty slots omitted.
 | **MAGDALENA** | Gen 9 | 1 | 659 |
 | **MAINWARING** | Gen 7 | 3 | 69 |
 | **MARECHAL** | Gen 10 | 1 | 1297 |
+| **MARISCO** | Gen 24 | 1 | 23138305 |
 | **MARSTETTER** | Gen 11 | 1 | 2569 |
 | **MARTIN** | Gen 6 | 3 | 54 |
 | **MESTRAL** | Gen 11 | 2 | 1301 |
 | **MEYTRAUX** | Gen 10 | 1 | 1299 |
 | **MICHOD** | Gen 10 | 1 | 1307 |
 | **MONTAGNON** | Gen 11 | 6 | 81 |
+| **MONTGOMERY** | Gen 25 | 1 | 46276609 |
 | **MORA** | Gen 6 | 1 | 121 |
 | **MORGAN** | Gen 7 | 6 | 35 |
 | **MORGANS** | Gen 8 | 2 | 268 |
@@ -663,6 +810,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **NABGTEN** | Gen 10 | 1 | 1313 |
 | **NERFIN** | Gen 10 | 2 | 651 |
 | **NEWCOMB** | Gen 7 | 4 | 53 |
+| **NORMANDY** | Gen 29 | 3 | 185106785 |
 | **NÄTER** | Gen 10 | 1 | 1285 |
 | **O'BRYEN** | Gen 9 | 2 | 361 |
 | **O'FLAHERTY** | Gen 13 | 1 | 11297 |
@@ -672,15 +820,18 @@ From here only known ancestors are listed. Empty slots omitted.
 | **PARRA** | Gen 5 | 1 | 59 |
 | **PEREZ** | Gen 8 | 5 | 30 |
 | **PEREZ ESCOBAR** | Gen 3 | 1 | 15 |
+| **PLANTAGENET** | Gen 27 | 6 | 5784587 |
 | **PLARINO** | Gen 9 | 2 | 305 |
 | **PLUNKETT** | Gen 14 | 8 | 177 |
 | **POLETTIT** | Gen 8 | 1 | 315 |
 | **POPE** | Gen 7 | 4 | 51 |
+| **PROVENCE** | Gen 24 | 1 | 23138349 |
 | **QUAIFE** | Gen 6 | 1 | 103 |
 | **RAND** | Gen 7 | 1 | 209 |
 | **REES** | Gen 8 | 1 | 257 |
 | **REGAMAY** | Gen 11 | 1 | 2593 |
 | **REGAMEY** | Gen 12 | 1 | 5186 |
+| **RHYS** | Gen 26 | 1 | 92553217 |
 | **RIDSDALE** | Gen 8 | 2 | 173 |
 | **ROBUSTELLA** | Gen 9 | 2 | 313 |
 | **ROCHE** | Gen 12 | 8 | 45 |
@@ -698,6 +849,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **SCHMIDHUSSER** | Gen 12 | 1 | 5137 |
 | **SCHUEMPERLI** | Gen 13 | 2 | 5121 |
 | **SCHULTZ** | Gen 9 | 2 | 329 |
+| **SCOTLAND** | Gen 28 | 1 | 370213571 |
 | **SHAW** | Gen 13 | 1 | 11059 |
 | **SHEA** | Gen 6 | 1 | 92 |
 | **SOUTH** | Gen 6 | 1 | 107 |
@@ -720,6 +872,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **WHITE** | Gen 11 | 11 | 11 |
 | **WIEDAU** | Gen 8 | 1 | 333 |
 | **WILLOUGHBY** | Gen 6 | 1 | 111 |
+| **WINDSOR** | Gen 26 | 1 | 92553216 |
 | **ZERAUSCHEK** | Gen 7 | 5 | 9 |
 | **ZUAJETTO** | Gen 7 | 1 | 147 |
 

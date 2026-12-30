@@ -1,0 +1,11 @@
+id: 1907-mackenzie-dromana-memoirs
+title: "Mackenzie, Dromana: the Memoirs of an Irish Family (1907)"
+remote:
+  webpage_url: https://archive.org/details/dromanamemoirsof00mackiala
+fetches:
+- kind: web
+  url: https://archive.org/download/dromanamemoirsof00mackiala/dromanamemoirsof00mackiala_djvu.txt
+  at: '2026-12-30T00:00:00Z'
+  sha256: b079174ac3519f1e8e7e5e414f14235a5827cd0d49b82999cb078923b0a2a26d
+files:
+  reference: reference.md

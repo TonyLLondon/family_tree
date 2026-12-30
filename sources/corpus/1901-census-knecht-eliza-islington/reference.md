@@ -8,4 +8,4 @@ No scan is held. This table is the index transcript as recorded on the person pa
 
 ## Persons
 
-- [Eliza Sarah Glasscock](../../../people/eliza-knecht.md)
+- [Eliza Knecht](../../../people/eliza-knecht.md)

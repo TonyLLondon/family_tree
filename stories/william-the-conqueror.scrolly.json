@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "title": "From the Conqueror to Los Gatos",
+    "subtitle": "Twenty-nine generations from William of Normandy to Archer and Sloan Lewis",
+    "era": "1066 – today"
+  },
+  "scrollyStepCount": 11,
+  "steps": [
+    {
+      "era": "1028 – 1087",
+      "media": {
+        "src": "media/context/conqueror-line/bayeux-hastings.jpg",
+        "alt": "The death of Harold in the Bayeux Tapestry",
+        "caption": "The Bayeux Tapestry: the death of King Harold at Hastings"
+      }
+    },
+    {
+      "era": "1100 – 1167",
+      "media": {
+        "src": "media/context/conqueror-line/empress-matilda.png",
+        "alt": "The Empress Matilda crowned, holding a cross",
+        "caption": "The Empress Matilda, from the Gospels of Henry the Lion, 12th century"
+      }
+    },
+    {
+      "era": "1154 – 1216",
+      "media": {
+        "src": "media/context/conqueror-line/magna-carta.jpg",
+        "alt": "A manuscript copy of Magna Carta",
+        "caption": "Magna Carta, 1215: British Library copy"
+      }
+    },
+    {
+      "era": "1216 – 1316",
+      "media": {
+        "src": "media/context/conqueror-line/rhuddlan-castle.jpg",
+        "alt": "The ruins of Rhuddlan Castle above the river",
+        "caption": "Rhuddlan Castle, where Elizabeth was born"
+      }
+    },
+    {
+      "era": "1327 – 1382",
+      "media": {
+        "src": "media/context/conqueror-line/kilkenny-castle.jpg",
+        "alt": "Kilkenny Castle",
+        "caption": "Kilkenny Castle, later the chief seat of the Butlers of Ormond"
+      }
+    },
+    {
+      "era": "1359 – 1462",
+      "media": {
+        "src": "media/context/conqueror-line/youghal-st-marys.jpg",
+        "alt": "St Mary's Collegiate Church, Youghal",
+        "caption": "St Mary's Collegiate Church, Youghal"
+      }
+    },
+    {
+      "era": "1462 – 1620",
+      "media": {
+        "src": "media/context/conqueror-line/dromana-gate.jpg",
+        "alt": "The domed gate lodge and bridge at Dromana",
+        "caption": "Dromana Gate, a much later lodge at the entrance to the estate"
+      }
+    },
+    {
+      "era": "1629 – 1700",
+      "media": {
+        "src": "media/context/conqueror-line/huntington-castle-clonegal.jpg",
+        "alt": "Huntington Castle, Clonegal",
+        "caption": "Huntington Castle, Clonegal, seat of the senior Esmondes"
+      }
+    },
+    {
+      "era": "1701 – 1800",
+      "media": {
+        "src": "sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/white-of-scarnagh-part-2.jpg",
+        "alt": "Printed pedigree of White of Scarnagh",
+        "caption": "Burke's Landed Gentry, 1850: White of Scarnagh"
+      }
+    },
+    {
+      "era": "1801 – 1869",
+      "media": {
+        "src": "media/context/ireland-white-esmonde/carlow-courthouse.jpg",
+        "alt": "Carlow Courthouse",
+        "caption": "Carlow Courthouse"
+      }
+    },
+    {
+      "era": "1878 – today",
+      "media": {
+        "src": "media/context/conqueror-line/madras-high-court.jpg",
+        "alt": "The red domes and towers of the Madras High Court",
+        "caption": "The High Court of Madras"
+      }
+    }
+  ]
+}

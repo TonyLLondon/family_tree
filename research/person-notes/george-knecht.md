@@ -1,5 +1,7 @@
 # Research notes: George Knecht
 
+> **Read with care (30 December 2026).** These notes merge two George Knechts. See [Two George Knechts](../two-george-knechts.md).
+
 Person page: [people/george-knecht.md](../../people/george-knecht.md)
 
 Working notes. The passages below were removed from the person page during the light edit of its wording. They are kept here verbatim, with their links adjusted to this folder.

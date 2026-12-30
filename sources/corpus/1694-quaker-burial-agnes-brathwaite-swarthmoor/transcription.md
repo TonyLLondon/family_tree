@@ -14,7 +14,7 @@ Two-page spread showing burials from 1692 (left) and 1694 (right). This is the L
 
 Re-read from an enlarged page image on 30 December 2026. The fifth month is July. The day of death is faint and agrees with the index (5 July).
 
-Lanethwaite is where [Ann Brathwaite](../1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md) was born to George and Agnes in 1663. This Agnes is therefore the likely mother of Ann, and is not [Agnes Benson](../../../people/agnes-benson.md), whose husband was George of High Wray.
+Lanethwaite is where [Ann Brathwaite](../1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md) was born to George and Agnes in 1663. This Agnes is therefore [Ann's mother](../../../people/agnes-braithwaite-of-loanthwaite.md), and is not [Agnes Benson](../../../people/agnes-benson.md), whose husband was George of High Wray.
 
 The same page has another George:
 

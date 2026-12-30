@@ -13,7 +13,8 @@ export type Person = {
   alsoKnownAs?: string[];
   role?: string;
   birthLinkStatus?: string;
-  residences?: { place: string; period?: string }[];
+  /** `held`: land or a manor held there, with no claim of living on it. */
+  residences?: { place: string; period?: string; held?: boolean }[];
 };
 
 export type Union = {

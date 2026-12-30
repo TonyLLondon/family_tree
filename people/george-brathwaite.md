@@ -21,11 +21,11 @@ The family became Quakers, and their births, marriages and burials are in the re
 
 ## His death
 
-The date in the tree, 4 March 1682, comes from the burial of "George Brathwaite of Coulthouse". Colthouse is another hamlet near Hawkshead, and when Edward was buried in 1684 his father was still described as George of High Wray. The 1682 burial may therefore be of another man. Several George Brathwaites belonged to the meeting: one of Lanethwaite, one of Fieldhead who died in 1694, and a son of Rowland Brathwaite who was buried in March 1688.
+The date in the tree, 4 March 1682, comes from the burial of "George Brathwaite of Coulthouse". Colthouse is another hamlet near Hawkshead, and when Edward was buried in 1684 his father was still described as George of High Wray. The 1682 burial may therefore be of another man. Several George Brathwaites belonged to the meeting: one of Loanthwaite, one of Fieldhead who died in 1694, and a son of Rowland Brathwaite who was buried in March 1688.
 
 ## Was he Ann's father?
 
-The family tree used to make him the father of [Ann Braithwaite](ann-braithwaite.md), born in 1663. Her parents were a George and Agnes who were already married and living at Lanethwaite, three years before this George married. The link has been removed from the tree.
+The family tree used to make him the father of [Ann Braithwaite](ann-braithwaite.md), born in 1663. Her parents were [another George](george-braithwaite-of-loanthwaite.md) and [Agnes](agnes-braithwaite-of-loanthwaite.md), who were living at Loanthwaite nearly three years before this George married.
 
 ## Evidence
 

@@ -18,7 +18,11 @@ The two families married twice. On 23 January 1668 Barnard Benson, son of Franci
 
 ## Was she Ann's mother?
 
-The family tree used to make her the mother of [Ann Braithwaite](ann-braithwaite.md), born in 1663. She was a spinster until 1666, and Ann's parents were already married and living at Lanethwaite, so Ann was probably the daughter of another George and Agnes. The burial of 7 July 1694, once given here as hers, is of "Agnes the wife of George Brathwaite of Lanethwaite" and belongs to that other Agnes. Her own death has not been found.
+The family tree used to make her the mother of [Ann Braithwaite](ann-braithwaite.md), born in 1663. She was a spinster until 1666, and Ann's parents were already married and living at Loanthwaite. They were [another George](george-braithwaite-of-loanthwaite.md) and [Agnes](agnes-braithwaite-of-loanthwaite.md). The burial of 7 July 1694, once given here as hers, is of "Agnes the wife of George Brathwaite of Lanethwaite" and belongs to that other Agnes.
+
+## Her death
+
+Agnes Benson was probably the "Agnes wife of George Brathwaite" buried at Colthouse, the Quaker burial ground near Hawkshead, on 28 October 1679. Some copies of the index say August, probably a misreading of "eighth month", which was October in the Quaker calendar. The Agnes of Loanthwaite was still alive then, though another George in the meeting could also have had a wife Agnes.
 
 ## Evidence
 
@@ -26,9 +30,10 @@ The family tree used to make her the mother of [Ann Braithwaite](ann-braithwaite
 - [Births of her children](../sources/corpus/1667-quaker-births-brathwaite-children-swarthmoor/transcription.md).
 - [Burials of Edward and of Rebecca Benson](../sources/corpus/1681-quaker-burials-brathwaite-swarthmoor/transcription.md).
 - [Burial of Agnes of Lanethwaite, 1694](../sources/corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/transcription.md).
+- [Hawkshead register and index extracts](../sources/corpus/hawkshead-loanthwaite-braithwaite-extracts/reference.md): the 1679 burial.
 - Tree id: I618.
 
 ## Open questions
 
 - Who was her mother? A Dorothy Benson, wife or daughter of a Francis Benson, was buried in the same meeting in 1669.
-- When did she die?
+- Does the 1679 register page give a residence for her husband?

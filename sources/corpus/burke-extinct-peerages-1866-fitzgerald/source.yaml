@@ -1,0 +1,13 @@
+id: burke-extinct-peerages-1866-fitzgerald
+title: "Burke, Dormant and Extinct Peerages (1866), pp. 204 and 561"
+remote:
+  webpage_url: https://archive.org/details/bub_gb_K3MaAAAAYAAJ
+fetches:
+- kind: image
+  url: https://archive.org/download/bub_gb_K3MaAAAAYAAJ/page/n223_w2000.jpg
+  at: '2026-12-30T00:00:00Z'
+- kind: image
+  url: https://archive.org/download/bub_gb_K3MaAAAAYAAJ/page/n591_w2000.jpg
+  at: '2026-12-30T00:00:00Z'
+files:
+  reference: reference.md

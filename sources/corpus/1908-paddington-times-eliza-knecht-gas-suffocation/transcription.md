@@ -1,5 +1,7 @@
 # Old Resident Suffocated — Kilburn Times, 20 November 1908
 
+> **A different George Knecht.** This is the Paddington family, not that of [George Knecht of Islington](../../../people/george-knecht.md), the ancestor in the tree. See [Two George Knechts](../../../research/two-george-knechts.md). Notes below that connect it with Dorothea or Eliza Glasscock of Bethnal Green predate this finding.
+
 **Source:** Kilburn Times, 20 November 1908. Also Paddington Times, 20 November 1908; Daily Telegraph, 17 November 1908. Via British Newspaper Archive / FindMyPast. [Scan (Kilburn Times)](../../media/docs/1908-kilburn-times-eliza-knecht-suffocation-inquest.png).
 
 ## Transcription

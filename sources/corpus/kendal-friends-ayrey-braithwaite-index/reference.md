@@ -57,6 +57,19 @@ Supporting lines (no parent named, same event or piece):
 - The 1698 entries are probably a second copy of the 1692 marriage, since a daughter was born in 1696. The images would show it.
 - Several George Brathwaites married or had children in the Swarthmoor registers between 1665 and 1700. The name alone does not identify one of them.
 
+## Search for Joseph Ayrey's parents, 30 December 2026
+
+No line in this index or in FamilySearch gives a birth or baptism for a Joseph Ayrey near 1660 with named parents.
+
+| Candidate | For | Against or missing |
+|---|---|---|
+| Thomas Ayrey, buried 1679, and Emma (also indexed Emlate) Ayrey, buried 1694 with "Husband / Father: Thomas Ayrey" (RG6/1246, RG6/1384) | Right district and generation. Joseph's daughter Emma was born in 1688, and a Thomas with Joseph as husband or father was buried in 1697 | No record names Joseph as their son. The bracket does not say whether Emma was a wife or a daughter |
+| Richard Ayray and Mary | Joseph born 1675 | He would have been nine at the 1684 marriage |
+
+- A younger Thomas Ayrey had children from 1667 to 1692, too late to be the father.
+- Online trees and biographies identify the Thomas who died in 1679 with Thomas Ayrey of Birkfield, one of the early Quaker travelling preachers. None that could be read names his wife or children.
+- FamilySearch NX92-YBD: John, son of Joseph and Mary Ayrey "of Stricklandgate", christened at Kendal 4 September 1710. FamilySearch NX9L-PJM: Mary, daughter of Joseph, christened at Kendal 26 October 1696. Both fall in years when this index has a Quaker birth of the same name, so the 1696 and 1710 births may belong to another Joseph.
+
 ## Identification
 
 - **Birth accepted, identity not:** a Joseph born in 1675 was son of [Richard Ayray](../../../people/richard-ayray.md). Whether he is the [Joseph Ayrey](../../../people/joseph-ayrey.md) who married Ann Braithwaite is unconfirmed: an older Joseph was having children at Grayrigg from 1684, his wife Mary was buried in 1690, and the index lists a Joseph Ayrey and an Ann Braithwaite marrying in 1692 (RG6/1246) and again in 1698 (RG6/1384).
@@ -64,7 +77,7 @@ Supporting lines (no parent named, same event or piece):
 - **Accepted (Joseph Burgess's marriage):** [Joseph Burgess](../../../people/joseph-burgess.md) married at Kendal in 1769 and his record names John Burgess as father. The same piece and year carry "Sarah Airey [Father: Joseph Airey]", which matches [Sarah Airey](../../../people/sarah-airey.md) and her father [Joseph Airey](../../../people/joseph-airey.md). This pair is strong. The index does not show Joseph Burgess's birth at Leicester in 1735, nor his mother's name.
 - **Accepted (Grave):** [Joseph Grave](../../../people/joseph-grave.md) (b. 1671) was the son of [Thomas Grave](../../../people/thomas-grave.md). Mother not named on the birth line. "Jane Grave" buried 1686 with Thomas as husband fits the tree's Jane, but does not prove she was Joseph's mother.
 - **Accepted (Brathwaite):** [George Brathwaite](../../../people/george-brathwaite.md) married at Swarthmore in 1666 and his record names William Brathwaite as father. William's burial in 1689 at Swarthmore agrees with the tree's date of death. The tree places William at Hawkshead; the index does not say where he lived.
-- **Probable (Benson):** Agnes Benson married at Swarthmore in 1666 (RG6/1085), the same year and piece as George Brathwaite's marriage. That fits [Agnes Benson](../../../people/agnes-benson.md) as George's wife and Ann Braithwaite's mother. Her father is not named on any line that surfaced.
+- **Probable (Benson):** Agnes Benson married at Swarthmore in 1666 (RG6/1085), the same year and piece as George Brathwaite's marriage. That fits [Agnes Benson](../../../people/agnes-benson.md) as George's wife. Ann Braithwaite's mother was [another Agnes](../../../people/agnes-braithwaite-of-loanthwaite.md), of Loanthwaite.
 
 ## Conflicts and cautions
 

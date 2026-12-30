@@ -1,15 +1,11 @@
+# 1881 Census — Knecht household, 19 Chichester Road, Paddington
+
 ## Summary
 
-Census schedule for the household of **[George Knecht](../../../people/george-knecht.md)** at **19 Chichester Road, Paddington** (Mary Magdalene parish), enumerated **3 April 1881**. Three persons: George (head, 55, cabinet maker, born Germany, naturalised), wife **[Eliza](../../../people/eliza-knecht.md)**, and a son, **George**, a clerk Daughter [Dorothea](../../../people/dorothea-knecht.md) had married [William Evans](../../../people/william-evans-i289.md) in 1878 and is absent from the household.
+> **A different George Knecht.** This is the Paddington family, not that of [George Knecht of Islington](../../../people/george-knecht.md), the ancestor in the tree. See [Two George Knechts](../../../research/two-george-knechts.md). Notes below that connect it with Dorothea or Eliza Glasscock of Bethnal Green predate this finding.
 
-**Files:** 1881-census-knecht-household-paddington · [transcription](transcription.md)
+George Knecht (55, cabinet maker, born Germany, naturalised British subject), his wife Eliza V. (41, born Paddington) and their son George (16, clerk, born Paddington), on 3 April 1881.
 
 **Image:** [media/docs/1881-census-knecht-household-paddington-rg11-4181079.jpg](../../../media/docs/1881-census-knecht-household-paddington-rg11-4181079.jpg)
 
-**Archive reference:** TNA RG 11, piece 4181079, folio 35, page 102.
-
-## Persons
-
-- [George Knecht](../../../people/george-knecht.md) (head)
-- [Eliza Knecht](../../../people/eliza-knecht.md) (wife)
-- George Y. Knecht (son, not in tree)
+**Archive reference:** TNA RG 11/3, folio 102, page 35 (read from the scan; Findmypast film number 4181079). [Transcription](transcription.md).

@@ -43,7 +43,17 @@ It adds that he died at Adamstown two months after Duncannon surrendered, was "b
 
 [Wikipedia](https://en.wikipedia.org/wiki/John_Esmonde_(United_Irishman)), citing Pakenham's *The Year of Liberty*: a physician of Sallins, County Kildare, son of Sir James Esmonde, 7th Baronet, and Ellice White; a lieutenant in the Clane Yeomanry who led the rebels at the Battle of Prosperous and was hanged on 13 June 1798 with his coat reversed to mark him as a deserter. The Peerage gives the same date of death.
 
-## Where they disagree
+## Which wife bore James (read 30 December 2026)
+
+- Debrett, [*Baronetage*](https://archive.org/details/ageneralandhera01burkgoog) (early 19th-century edition, Internet Archive item `ageneralandhera01burkgoog`, text recognition): Sir Thomas married Ellice, daughter of Sir John FitzGerald of Dromana and relict of Thomas, Baron Caher, "by whom he had issue" sons including Laurence, Patrick, James of Ballynastragh and Edward.
+- Burke, [*Peerage and Baronetage*, 1846](https://archive.org/details/b29328913_0001) and [1869](https://archive.org/details/genealogicalhera00inburk): the same marriage, "and had issue" I. Laurence, II. James of Ballynastragh.
+- Cokayne, [*Complete Baronetage*, vol. 2](https://archive.org/details/completebaroneta02coka), p. 255: Laurence is "1st s. and h. by 1st wife". James is not named there.
+- Cokayne, [*Complete Peerage*, 1910, vol. 2](https://archive.org/details/completepeerageo02coka), pp. 466–467: Lord Cahir's only daughter Margaret was "aged 21 in 1627"; his widow remarried Esmonde, was pardoned 19 March 1629, died 16 January 1644/5 and was buried at Ardcavan (funeral certificate).
+- Lodge, [*Peerage of Ireland*, 1789, vol. 6](https://archive.org/details/peerageofireland06lodg), under Lord Cahier: the same daughter, age and remarriage; no Esmonde children given.
+
+No work read gives James to Joan Butler, the second wife.
+
+
 
 | Point | Readings | Used in the tree |
 |---|---|---|
