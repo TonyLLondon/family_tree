@@ -89,7 +89,7 @@ const ROOT_GAP = 36;
 /** Initial ancestor rings shown (parents = 1); capped by data depth. */
 const DEFAULT_FAN_DISPLAY_GENERATIONS = 7;
 /** A narrow screen starts with fewer rings so the names are large enough to read. */
-const PHONE_FAN_DISPLAY_GENERATIONS = 4;
+const PHONE_FAN_DISPLAY_GENERATIONS = 5;
 const PHONE_QUERY = "(max-width: 639px)";
 
 function watchPhone(onChange: () => void) {
