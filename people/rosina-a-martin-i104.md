@@ -15,11 +15,11 @@ children:
 
 # Rosina A Martin
 
-Rosina was born in 1891 at Orpington, Kent, the youngest child and only daughter of Peter Martin, a master chimney sweep, and Clara Webb of Chelsfield. The 1891 census finds her as an infant at 1 Alpine Cottages, Orpington, in a household with seven brothers, three of whom were already chimney sweeps.
+Rosina was born in 1891 at Orpington, Kent, the youngest child and only daughter of [Peter Martin](peter-martin-i596.md), a master chimney sweep, and [Clara Webb](clara-webb-i597.md). The 1891 census finds her as an infant at 1 Alpine Cottages, Orpington, with her parents, five full brothers and her half-brother Peter. Her father, Peter and thirteen-year-old Arthur were all working as chimney sweeps.
 
 She married [Archibald Percy Coolbear](archibald-percy-coolbear.md) on 28 October 1911. Archibald was also a chimney sweep, almost certainly through a trade connection with the Martin family. Her name appears as next of kin on Southend and Holloway lines in his RAF file. She was the mother of [May](may-coolbear-i100.md) and at least three other children.
 
-Her father, Peter Martin, was born about 1840 in Sevenoaks or Woolwich, Kent. Her mother, Clara Webb, was born about 1854 at Chelsfield. Clara was first Peter's housekeeper. In 1881 she was listed as unmarried, with children surnamed Webb; by 1891 she was listed as Peter's wife, and the children were listed under the name Martin. Peter's first marriage, to Catherine Hosten in early 1857, produced James (about 1859, Bletchingley, Surrey), Samuel (about 1862), Catherine (about 1866, Orpington), Emma (about 1868, Orpington) and Peter Jr (about 1870, Orpington). Rosina's full brothers, the children of Peter and Clara, were Arthur (about 1877), William (about 1879), Albert (about 1881), Harry (about 1884) and Edward (about 1888).
+Her father was baptised at Bexley in Kent on 23 February 1840, the son of a sweep. Her mother was born in 1851 at St Paul's Cray, the daughter of [Richard Webb](richard-webb-i652.md) and [Charlotte Willoughby](charlotte-willoughby-i653.md). Clara was first Peter's housekeeper. In 1881 she was listed as unmarried, with children surnamed Webb; by 1891 she was listed as Peter's wife, and the children were listed under the name Martin. Peter's first marriage, to Catherine Hosten in early 1857, produced James (about 1859, Bletchingley, Surrey), Samuel (about 1862), Catherine (about 1866, Orpington), Emma (about 1868, Orpington), Peter Jr (about 1870, Orpington) and William (1871, Orpington), who died young. Rosina's full brothers, the children of Peter and Clara, were Arthur (about 1877), William (about 1879), Albert (about 1881), Harry (about 1884) and Edward (about 1888).
 
 Her children were Archibald Jr, born 8 February 1912 at Rochford; [May](may-coolbear-i100.md), born 25 January 1916 at Southend; Henry Charles, born in 1917 at Southend; and Irene Barbara, born 23 January 1921 at Southend.
 
@@ -31,9 +31,6 @@ Archibald died in 1928, and Rosina remarried. By the 1939 Register all four of h
 
 - What is Rosina's surname after her remarriage? A marriage search for Rosina Coolbear between 1928 and 1939 in Islington or Holloway would name her new husband and locate her in the 1939 Register.
 - The Martin family cannot be found in the 1901 census. Did Peter Martin die between 1891 and 1901? Clara may have remarried, or the children may have been scattered. A death index search for Peter Martin between 1891 and 1901 in the Bromley or Dartford district would clarify this.
-- Peter Martin's first wife is not named in the records. She died at some point between about 1872 and about 1876, and her name is unknown. Her death record would be in the Bromley or Dartford district.
-- Was Peter born in Sevenoaks, as the 1881 census says, or in Woolwich, as the 1891 census says? A baptism or birth record would resolve this.
-- Who were Clara Webb's parents? They have not been traced.
 
 ## Evidence
 

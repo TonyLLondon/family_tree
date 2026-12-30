@@ -10,10 +10,14 @@ Two-page spread showing burials from 1692 (left) and 1694 (right). This is the L
 
 **Right column, 1694 burials:**
 
-Agnes the wife of George Brathwaite of [Swarthmoor?]... dyed the [?] days... was buried... the [thirtieth?] day of the... month Anno Domini 1694
+> Agnes the wife of George Brathwaite of Lanethwaite dyed the 5th day & was buryed the seventh day of the fifth month Anno Domini 1694
 
-FMP transcription gives: death 5 Jul 1694, burial 7 Jul 1694, Swarthmoor. Spouse's first name: George.
+Re-read from an enlarged page image on 30 December 2026. The fifth month is July. The day of death is faint and agrees with the index (5 July).
 
-Also visible on the same page: George Brathwaite — "George Brathwaite late of [?]... dyed the [29th?] days... was buried the thirtieth day of the... month... 1694." This may be a different George or possibly a re-recording.
+Lanethwaite is where [Ann Brathwaite](../1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md) was born to George and Agnes in 1663. This Agnes is therefore the likely mother of Ann, and is not [Agnes Benson](../../../people/agnes-benson.md), whose husband was George of High Wray.
 
-**Note:** Agnes survived her husband George (buried 4 Mar 1681) by thirteen years. She is identified as "the wife of George Brathwaite," confirming the identification of this Agnes née Benson as the same woman.
+The same page has another George:
+
+> George Brathwaite Late of ffieldhead dyed att Hauxhead the 29th day & was buried the thirtieth day of the Eight month Anno 1694
+
+That is October 1694. Nothing on the page connects him with Lanethwaite.

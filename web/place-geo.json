@@ -1899,5 +1899,16 @@
     "lat": 46.0500268,
     "lng": 14.5069289,
     "cc": "si"
+  },
+  "Surb Astvatsatsin, Tabriz, Iran": {
+    "lat": 38.0738612,
+    "lng": 46.2978789,
+    "cc": "ir"
+  },
+  "Loughrigg, Ambleside, Westmorland, England": {
+    "lat": 54.4374547,
+    "lng": -3.0083697,
+    "cc": "gb",
+    "nation": "England"
   }
 }

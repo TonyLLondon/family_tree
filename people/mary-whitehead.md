@@ -7,18 +7,18 @@ birth_place: Shap, Westmorland, England
 sex: female
 spouses:
   - richard-ayray
-children:
-  - joseph-ayrey
 ---
 
 # Mary Whitehead
 
-**Mary Whitehead** was born about **1637** at **Shap**, **Westmorland**. She married [Richard Ayray](richard-ayray.md) and was mother of [Joseph Ayrey](joseph-ayrey.md). The working tree flags death **Y** without date.
+**Mary Whitehead** was born about **1637** at **Shap**, **Westmorland**. She married [Richard Ayray](richard-ayray.md).
 
 ## Family
 
 - Husband: [Richard Ayray](richard-ayray.md).
-- Children: [Joseph Ayrey](joseph-ayrey.md).
+- A son Joseph, born in 1675, is recorded in the [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) for Richard Ayray and a wife named Mary.
+
+The family tree once took this Joseph for the [Joseph Ayrey](joseph-ayrey.md) who married Ann Braithwaite in 1692. He was too young: that Joseph was a widower who had first married in 1684. The link has been removed.
 
 ## Evidence
 

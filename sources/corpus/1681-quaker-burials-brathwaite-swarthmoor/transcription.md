@@ -4,11 +4,13 @@
 
 ---
 
-## George Brathwaite — buried 4 March 1681
+## George Brathwaite of Colthouse — buried 4 March 1682
 
 **Image:** `TNA/RG6/1085/0/0060` (p. 49, burials 1681–1684)
 
-George Brathwaite of [Colthouse?]... was buried the fourth day of the first month Anno Domini 1681
+George Brathwaite of Coulthouse was buryed the fourth day of the first month 1681/2
+
+The heading of the page is 1681/2, so the date is March 1682 by the modern year. He is "of Coulthouse", while the George who married Agnes Benson was of High Wray, and is so described again in 1684. They may be different men.
 
 ---
 
@@ -16,9 +18,9 @@ George Brathwaite of [Colthouse?]... was buried the fourth day of the first mont
 
 **Image:** `TNA/RG6/1085/0/0060` (same page as above)
 
-Edward son of George Brathwaite of [Hawrey?]... was buried the fourth day of the fourth month Anno Domini 1684
+Edward son of George Brathwaite of hyewrey was buryed the fourth day of the fourth month Anno Domini 1684
 
-Edward was born 2 Jul 1667 and died aged approximately 17.
+Edward was born 2 Jul 1667 and died aged 16.
 
 ---
 
@@ -26,7 +28,7 @@ Edward was born 2 Jul 1667 and died aged approximately 17.
 
 **Image:** `TNA/RG6/1085/0/0061` (p. 49, burials 1687–1689)
 
-George son of Rowland Brathwaite of [?] was buried the twelfth day of the first month Anno Domini 1687
+George son of Rowland Brathwaite of Pull was buried the twelfth day of the first month Anno Domini 1687
 
 **Note:** This is a DIFFERENT George Brathwaite — son of Rowland, not our George (son of William) who was buried in 1681.
 
@@ -36,9 +38,9 @@ George son of Rowland Brathwaite of [?] was buried the twelfth day of the first 
 
 **Image:** `TNA/RG6/1085/0/0061` (same page)
 
-Rebecka daughter of Barnad Benson... in Longriggs was buried... Anno Domini 1688
+Rebecca daughter of Barnard Benson of ffould in Loughrigge was buryed the 27th day of the Tenth month Anno Domini 1688
 
-Agnes Brathwaite's sister. Confirms the Benson family's location at **Longriggs**.
+27 December 1688. She was the niece of Agnes Brathwaite, née Benson: Barnard was Agnes's brother. The place is Fould in Loughrigg, Westmorland.
 
 ---
 
@@ -46,7 +48,7 @@ Agnes Brathwaite's sister. Confirms the Benson family's location at **Longriggs*
 
 **Image:** `TNA/RG6/1085/0/0061` (same page)
 
-William Brathwaite of [?]... was buried the [twentieth?] day of the second month Anno Domini 1689
+William Brathwaite of hyewrey was buryed the Twentieth day of the second month Anno Domini 1689
 
 This is George's father — William Brathwaite of Hawkshead, who married Sibell Mackreth in 1634.
 
@@ -58,7 +60,7 @@ This is George's father — William Brathwaite of Hawkshead, who married Sibell 
 
 [?] daughter of Barnard Benson was buried the eleventh day of the fourth month Anno Domini 1689
 
-Another of Agnes's siblings.
+Another of Barnard's daughters, and so a niece of Agnes.
 
 ---
 

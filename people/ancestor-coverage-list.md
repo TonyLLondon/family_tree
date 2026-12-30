@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 406
+**Total distinct people on this walk:** 400
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -377,7 +377,7 @@
 | `I366` | Jane CREAGH | `people/christian-jane-creagh.md` | yes |
 | `I646` | Jean François MONTAGNON 🔗⚠ | `people/jean-francois-montagnon-1666.md` | yes |
 | `I647` | Jeane MARECHAL | `people/jeane-marechal.md` | yes |
-| `I190` | Joseph AYREY 🔗⚠ | `people/joseph-ayrey.md` | yes |
+| `I190` | Joseph AYREY | `people/joseph-ayrey.md` | yes |
 | `I90` | Joseph GRAVE 🔗⚠ | `people/joseph-grave.md` | yes |
 | `I812` | Katherine KENNEDY | `people/katherine-kennedy.md` | yes |
 | `I790` | Laurence ESMONDE | `people/laurence-esmonde-of-ballynastragh.md` | yes |
@@ -397,7 +397,6 @@
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
-| `I618` | Agnes BENSON | `people/agnes-benson.md` | yes |
 | `I775` | Anna MARSTETTER | `people/anna-marstetter.md` | yes |
 | `I153` | Augustin STUMPF 🔗⚠ | `people/augustin-stumpf.md` | yes |
 | `I377` | BURKE | `people/burke.md` | yes |
@@ -409,7 +408,6 @@
 | `I33` | Daniel ADDOBBATI | `people/d-daniel-addobbati.md` | yes |
 | `I782` | Denise REGAMAY | `people/denise-regamay.md` | yes |
 | `I645` | Estienne MESTRAL | `people/estienne-mestral.md` | yes |
-| `I617` | George BRATHWAITE | `people/george-brathwaite.md` | yes |
 | `I774` | Hanss JUNG 🔗⚠ | `people/hanss-jung.md` | yes |
 | `I792` | Henry BROWNRIGG | `people/henry-brownrigg-of-wingfield.md` | yes |
 | `I794` | James ESMONDE | `people/james-esmonde-of-ballynastragh.md` | yes |
@@ -423,9 +421,7 @@
 | `I814` | Josiah ST LAWRENCE | `people/josiah-st-lawrence.md` | yes |
 | `I370` | Juliana O'MOORE | `people/juliana-omoore.md` | yes |
 | `I813` | Luke PLUNKETT | `people/luke-plunkett-of-portmarnock-1683.md` | yes |
-| `I193` | Mary WHITEHEAD | `people/mary-whitehead.md` | yes |
 | `I767` | Philip GLASCOCK | `people/philip-glascock-i767.md` | yes |
-| `I192` | Richard AYRAY | `people/richard-ayray.md` | yes |
 | `I369` | Robert ROCHE | `people/robert-roche.md` | yes |
 | `I92` | Thomas GRAVE 🔗⚠ | `people/thomas-grave.md` | yes |
 | `I378` | Thomas LYSAGHT | `people/thomas-lysagt-burke.md` | yes |
@@ -451,9 +447,7 @@
 | `I371` | John ROCHE | `people/john-roche.md` | yes |
 | `I374` | Nicholas STACKPOLE | `people/nicholas-stackpole.md` | yes |
 | `I375` | Phillis FOX | `people/phillis-fox.md` | yes |
-| `I620` | Sibell MACKRETH | `people/sibell-mackreth.md` | yes |
 | `I796` | Thomas ESMONDE | `people/thomas-esmonde-1st-baronet.md` | yes |
-| `I619` | William BRATHWAITE | `people/william-brathwaite-hawkshead.md` | yes |
 | `I93` | William GRAVE 🔗⚠ | `people/william-grave.md` | yes |
 | `I815` | William PLUNKETT | `people/william-plunkett-of-portmarnock.md` | yes |
 | `I170` | Wybrata ROCKENBASS | `people/wybrata-rockenbass.md` | yes |
@@ -507,7 +501,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **406** / **406**
+- Person files that exist today: **400** / **400**
 - Missing articles: **0**
 
 ---

@@ -16,20 +16,14 @@ children:
 
 # Joseph Airey
 
-**Joseph Airey** was born **10 April 1701** and died **31 August 1777**. He married [Sarah Grave](sarah-grave.md) and fathered [Sarah Airey](sarah-airey.md). His parents in the graph are [Joseph Ayrey](joseph-ayrey.md) and [Ann Braithwaite](ann-braithwaite.md) (**Ayrey** / **Braithwaite** spellings follow the import spellings).
-
-## Family
-
-- Wife: [Sarah Grave](sarah-grave.md).
-- Parents: [Joseph Ayrey](joseph-ayrey.md); [Ann Braithwaite](ann-braithwaite.md).
-- Children: [Sarah Airey](sarah-airey.md).
+Joseph Airey was born on 10 April 1701, the son of [Joseph Ayrey](joseph-ayrey.md) and [Ann Braithwaite](ann-braithwaite.md), in a Quaker family of Westmorland. He married [Sarah Grave](sarah-grave.md) on 19 May 1731 at Grayrigg, and they were the parents of [Sarah Airey](sarah-airey.md). He died on 31 August 1777. The registers spell the name both Ayrey and Airey.
 
 ## Evidence
 
-- **Friends' register index (name lines only):** [Ayrey and Braithwaite index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) — a Joseph Airey marriage at Grayrigg in 1731 (RG6/1384). Three later Kendal marriage lines name a Joseph Airey as father of Ann (1760), Sarah (1769) and Thomas (1773). The Sarah line matches [Sarah Airey](sarah-airey.md) and her 1769 marriage to Joseph Burgess, which the index accepts.
-- **Not proven:** the 10 Apr 1701 birth (no birth line for him appears in the index), and his parentage by Joseph Ayrey and Ann Braithwaite, which rests on the surname. The index also shows Kendal Airey children from 1784 to 1794 under a later Joseph Airey; they are not his.
-- **Tree id:** **I88** — unions **F42** (with Sarah Grave), **F96** (parents); FamilySearch **LHDT-5PG**.
+- [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md): the birth in 1701 of Joseph Ayrey, son of Joseph Ayrey, in Westmorland (TNA RG6/1246). It confirms the year and his father's name; the day comes from the family tree. The 1731 marriage is in RG6/1384 for Grayrigg and RG6/1282 for Kendal.
+- Three Kendal marriages name a Joseph Airey as father: Ann in 1760, [Sarah](sarah-airey.md) in 1769 and Thomas in 1773.
+- Tree id: I88; marriage F42, parents' union F96.
 
 ## Open questions
 
-- **Quaker** meeting minutes for **Kendal** **Airey** births.
+- Does his birth entry name his mother? The index line gives only his father.

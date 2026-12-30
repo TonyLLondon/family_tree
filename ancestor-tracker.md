@@ -33,14 +33,14 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 8 | 6×great | 256 | 54 | 21% | 33 | 54 |
 | 9 | 7×great | 512 | 56 | 11% | 28 | 56 |
 | 10 | 8×great | 1024 | 41 | 4% | 22 | 41 |
-| 11 | 9×great | 2048 | 33 | 2% | 16 | 33 |
-| 12 | 10×great | 4096 | 22 | 1% | 12 | 22 |
+| 11 | 9×great | 2048 | 29 | 1% | 12 | 29 |
+| 12 | 10×great | 4096 | 20 | 0% | 11 | 20 |
 | 13 | 11×great | 8192 | 17 | 0% | 6 | 17 |
 | 14 | 12×great | 16384 | 6 | 0% | 2 | 6 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 409 ancestor slots across 17 generations.** (405 unique individuals.)
+**Total: 403 ancestor slots across 17 generations.** (399 unique individuals.)
 
 ---
 
@@ -413,7 +413,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1336 | George | **BUSSE** | ?–? | ? | I680 | [page](people/george-busse-elder.md) |
 | 1337 | Anna Margaretha | **BOHM** | ?–? | ? | I681 | [page](people/anna-margaretha-bohm.md) |
 | 1338 | Hinrich | **BISCHANZ** | ?–? | ? | I310 | [page](people/hinrich-bischanz.md) |
-| 1380 | Joseph 🔗⚠ | **AYREY** | 1675– | ? | I190 | [page](people/joseph-ayrey.md) |
+| 1380 | Joseph | **AYREY** | ~1660– | ? | I190 | [page](people/joseph-ayrey.md) |
 | 1381 | Ann | **BRAITHWAITE** | 1663– | Swarthmoor, Lancashire, England | I191 | [page](people/ann-braithwaite.md) |
 | 1382 | Joseph 🔗⚠ | **GRAVE** | 1671–1722 | Westmorland, England | I90 | [page](people/joseph-grave.md) |
 | 1383 | Sarah | **BECKE** | 1679–1709 | Grayrigg, Westmorland, England | I91 | [page](people/sarah-becke.md) |
@@ -432,7 +432,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (33 of 2048 known)
+### Generation 11 (29 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -448,10 +448,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2600 | Bernard | **CHENEVARD** | ?–? | Céligny, Geneva, Switzerland | I644 | [page](people/bernard-chenevard.md) |
 | 2602 | Estienne | **MESTRAL** | ?–? | ? | I645 | [page](people/estienne-mestral.md) |
 | 2624 | Vater | **ERBE** | ?–? | ? | I322 | [page](people/vater-erbe.md) |
-| 2760 | Richard | **AYRAY** | ~1634–1683 | Shap, Westmorland, England | I192 | [page](people/richard-ayray.md) |
-| 2761 | Mary | **WHITEHEAD** | ~1637– | Shap, Westmorland, England | I193 | [page](people/mary-whitehead.md) |
-| 2762 | George | **BRATHWAITE** | 1637–1681 | Hawkshead, Lancashire, England | I617 | [page](people/george-brathwaite.md) |
-| 2763 | Agnes | **BENSON** | ?–1694 | Longriggs, Lancashire, England | I618 | [page](people/agnes-benson.md) |
 | 2764 | Thomas 🔗⚠ | **GRAVE** | 1633–1708 | Westmorland, England | I92 | [page](people/thomas-grave.md) |
 | 2765 | Jane | **—** | ?–? | ? | I133 | [page](people/jane.md) |
 | 2766 | John | **BECK** | ?–? | ? | I763 | [page](people/john-beck-i763.md) |
@@ -470,7 +466,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
-### Generation 12 (22 of 4096 known)
+### Generation 12 (20 of 4096 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -483,8 +479,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | 5137 | Barbel | **SCHMIDHUSSER** | ?–? | ? | I777 | [page](people/barbel-schmidhusser.md) |
 | 5186 | Bernardin | **REGAMEY** | ?–? | ? | I783 | [page](people/bernardin-regamey.md) |
 | 5187 | Jehanne | **COPPET** | ?–? | ? | I784 | [page](people/jehanne-coppet.md) |
-| 5524 | William | **BRATHWAITE** | 1614–1689 | Hawkshead, Lancashire, England | I619 | [page](people/william-brathwaite-hawkshead.md) |
-| 5525 | Sibell | **MACKRETH** | ?–? | ? | I620 | [page](people/sibell-mackreth.md) |
 | 5528 | William 🔗⚠ | **GRAVE** | 1587–1641 | Kendal, Westmorland, England | I93 | [page](people/william-grave.md) |
 | 5529 | Elizabeth | **MACKERETH** | 1584–1670 | Kendal, Westmorland, England | I95 | [page](people/elizabeth-mackereth.md) |
 | 5648 | Thomas | **ESMONDE** | ?–1664 | ? | I796 | [page](people/thomas-esmonde-1st-baronet.md) |
@@ -555,13 +549,11 @@ From here only known ancestors are listed. Empty slots omitted.
 | **ANKETTLE** | Gen 8 | 2 | 181 |
 | **ARANCIBIA** | Gen 7 | 1 | 233 |
 | **ARCOLIN** | Gen 10 | 2 | 627 |
-| **AYRAY** | Gen 11 | 1 | 2760 |
 | **AYREY** | Gen 10 | 1 | 1380 |
 | **BAUDOUIN** | Gen 6 | 1 | 85 |
 | **BAWCOCK** | Gen 10 | 1 | 1585 |
 | **BECK** | Gen 11 | 1 | 2766 |
 | **BECKE** | Gen 10 | 1 | 1383 |
-| **BENSON** | Gen 11 | 1 | 2763 |
 | **BILICIC** | Gen 8 | 1 | 318 |
 | **BILLICICH** | Gen 7 | 1 | 159 |
 | **BISCHANZ** | Gen 10 | 2 | 669 |
@@ -570,7 +562,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | **BOREL** | Gen 9 | 2 | 327 |
 | **BOTTIN** | Gen 8 | 5 | 21 |
 | **BRAITHWAITE** | Gen 10 | 1 | 1381 |
-| **BRATHWAITE** | Gen 12 | 2 | 2762 |
 | **BROWN** | Gen 9 | 3 | 201 |
 | **BROWNRIGG** | Gen 11 | 2 | 1413 |
 | **BRUESCHWILER** | Gen 10 | 1 | 1281 |
@@ -653,7 +644,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | **LEWIS** | Gen 8 | 9 | 1 |
 | **LYSAGHT** | Gen 11 | 1 | 2882 |
 | **MACKERETH** | Gen 14 | 3 | 5529 |
-| **MACKRETH** | Gen 12 | 1 | 5525 |
 | **MACMAHON** | Gen 12 | 2 | 2885 |
 | **MAGASSICH** | Gen 6 | 1 | 75 |
 | **MAGDALENA** | Gen 9 | 1 | 659 |
@@ -728,7 +718,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | **WEBB** | Gen 6 | 2 | 55 |
 | **WEBER** | Gen 13 | 1 | 10243 |
 | **WHITE** | Gen 11 | 11 | 11 |
-| **WHITEHEAD** | Gen 11 | 1 | 2761 |
 | **WIEDAU** | Gen 8 | 1 | 333 |
 | **WILLOUGHBY** | Gen 6 | 1 | 111 |
 | **ZERAUSCHEK** | Gen 7 | 5 | 9 |

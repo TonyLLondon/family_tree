@@ -19,7 +19,9 @@ Page covers births from 1662 and 1663. Also recorded on TNA RG6/1084 (separate r
 
 - **Jacob Gunson** — [Jacob?] son of John Gunson & Maybel his wife of [?]... the eighth day of the seventh month anno Domini 1663
 
-- **Ann Brathwaite** — **Ann daughter of George Brathwaite & Agnes his wife was borne att [Swarthmoor?] the twenty first day of the seventh month anno 1663**
+- **Ann Brathwaite** — **Ann daughter of George Brathwaite & Agnes his wife was borne att Lanthwaite the twenty first day of the seventh month anno 1663**
+
+  Re-read from the page image on 30 December 2026. The place is Lanthwaite, spelled Lanethwaite in the [1694 burial of Agnes](../1694-quaker-burial-agnes-brathwaite-swarthmoor/transcription.md). Seventh month = September (Old Style, year beginning in March).
 
 - **Moses Pennington** — Moses son of Robert Pennington & Agnes his wife of [?]... the [?] day of the twelfth month anno 1663
 

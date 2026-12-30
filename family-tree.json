@@ -1445,20 +1445,19 @@
     "I190": {
       "id": "I190",
       "displayName": "Joseph AYREY",
-      "birthUnionId": "F97",
+      "birthUnionId": null,
       "spouseUnionIds": [
         "F96"
       ],
-      "birthDate": "1675",
+      "birthDate": "ABT 1660",
       "deathDate": null,
       "personPage": "people/joseph-ayrey.md",
-      "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "sex": "M"
     },
     "I191": {
       "id": "I191",
       "displayName": "Ann BRAITHWAITE",
-      "birthUnionId": "F98",
+      "birthUnionId": null,
       "spouseUnionIds": [
         "F96"
       ],
@@ -7269,7 +7268,7 @@
         "F98"
       ],
       "birthDate": "1637-05-07",
-      "deathDate": "1681-03-04",
+      "deathDate": "1682-03-04",
       "birthPlace": "Hawkshead, Lancashire, England",
       "deathPlace": "Swarthmoor, Lancashire, England",
       "personPage": "people/george-brathwaite.md",
@@ -7282,9 +7281,7 @@
       "spouseUnionIds": [
         "F98"
       ],
-      "deathDate": "1694-07-05",
-      "birthPlace": "Longriggs, Lancashire, England",
-      "deathPlace": "Swarthmoor, Lancashire, England",
+      "birthPlace": "Loughrigg, Ambleside, Westmorland, England",
       "personPage": "people/agnes-benson.md",
       "sex": "F"
     },
@@ -11927,9 +11924,7 @@
         "I192",
         "I193"
       ],
-      "childIds": [
-        "I190"
-      ],
+      "childIds": [],
       "marriageDate": null
     },
     "F98": {
@@ -11938,9 +11933,7 @@
         "I617",
         "I618"
       ],
-      "childIds": [
-        "I191"
-      ],
+      "childIds": [],
       "marriageDate": "1 JUL 1666"
     },
     "F99": {
@@ -22561,11 +22554,6 @@
         "kind": "spouse"
       },
       {
-        "from": "F97",
-        "to": "I190",
-        "kind": "descent"
-      },
-      {
         "from": "I617",
         "to": "F98",
         "kind": "spouse"
@@ -22574,11 +22562,6 @@
         "from": "I618",
         "to": "F98",
         "kind": "spouse"
-      },
-      {
-        "from": "F98",
-        "to": "I191",
-        "kind": "descent"
       },
       {
         "from": "I195",

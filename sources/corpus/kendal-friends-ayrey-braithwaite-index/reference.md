@@ -41,6 +41,22 @@ Supporting lines (no parent named, same event or piece):
 | Hannah Burgess | `Hannah \| Burgess \| 1762 \| Marriage \| Leicester, Leicestershire \| RG6/1567` |
 | Mary Whitehead | `Mary \| Whitehead \| 1657 \| Marriage \| Strickland, Westmorland \| RG6/1206` |
 
+## Further searches, 30 December 2026
+
+| Event | Lines naming Joseph Ayrey |
+|---|---|
+| Marriages | 1684 Grayrigg (RG6/1384); 1692 Westmorland (RG6/1246); 1698 Grayrigg (RG6/1384); 1731 Grayrigg and Kendal |
+| Children, first group | Margaret 1684, Mabell 1686, Emma 1688, Rebecca 1690, all Grayrigg |
+| Children, second group | Mary 1696, **Joseph 1701**, Sarah 1707, John 1710, all RG6/1246 |
+| Burials with Joseph as husband or father | Mary 1690, Rebecka 1692, Thomas 1697 |
+| His own burial | Joseph 1726 (RG6/1246), age not given |
+| Ann Braithwaite, marriages | 1692 (RG6/1246) and 1698 Grayrigg (RG6/1384), the same years as Joseph |
+
+- The husband of 1692 is best read as the man who married in 1684 and lost his wife Mary in 1690. The Joseph born in 1675 was nine in 1684. The mother of Margaret (1684) in the table above, Mary Ayray, is that first wife.
+- The 1701 line names Joseph Ayrey as father of Joseph. It settles the gap noted below for his birth.
+- The 1698 entries are probably a second copy of the 1692 marriage, since a daughter was born in 1696. The images would show it.
+- Several George Brathwaites married or had children in the Swarthmoor registers between 1665 and 1700. The name alone does not identify one of them.
+
 ## Identification
 
 - **Birth accepted, identity not:** a Joseph born in 1675 was son of [Richard Ayray](../../../people/richard-ayray.md). Whether he is the [Joseph Ayrey](../../../people/joseph-ayrey.md) who married Ann Braithwaite is unconfirmed: an older Joseph was having children at Grayrigg from 1684, his wife Mary was buried in 1690, and the index lists a Joseph Ayrey and an Ann Braithwaite marrying in 1692 (RG6/1246) and again in 1698 (RG6/1384).
@@ -55,7 +71,7 @@ Supporting lines (no parent named, same event or piece):
 - **Two or more Joseph Ayreys at Grayrigg and Kendal.** "Margaret Ayrey [Father: Joseph Ayrey]" was born at Grayrigg in 1684 (RG6/1384), and Joseph Ayrey married there in 1684. Joseph Ayrey (b. 1675) would have been nine. Births at Kendal in 1737 and 1745 also name a Joseph Ayrey as father, and that cannot be the 1675 man. Each "[Father: Joseph Ayrey]" line must be checked against the child's date before it is taken for the tree's Joseph.
 - **Mary Ayray as mother of two children** (1675 and 1684, both RG6/1246). If the same woman, she would have borne a child at about 47. The 1684 pair is more likely a different household, so the 1675 mother line is the one to rely on, and only as a name match.
 - **Marriage piece for Joseph Ayrey and Ann Braithwaite.** The people page cites RG6/1384 for their 6 October 1692 marriage at Grayrigg. The index puts "Joseph Ayrey, 1692, Westmorland" on RG6/1246, and RG6/1384 lists Joseph Ayrey's marriages in 1684 and 1698. The people page's citation needs checking against the image.
-- **Agnes Benson's father.** The tree (and [Ann Braithwaite's page](../../../people/ann-braithwaite.md)) names Barnard Benson of Longriggs as Agnes's father, citing a Quaker marriage register of 1666. This index gives Barnard Benson's own marriage at Swarthmore as **1667** (RG6/1085), and the Barnard-Agnes link does not appear on any line. The Agnes who appears as "[Father: Barnard Benson]" married in 1762. The free lines cannot test it; the 1666 register image already in the vault names Barnard, and the tree relies on that.
+- **Agnes Benson's father.** The tree (and [Ann Braithwaite's page](../../../people/ann-braithwaite.md)) names Barnard Benson of Longriggs as Agnes's father, citing a Quaker marriage register of 1666. This index gives Barnard Benson's own marriage at Swarthmore as **1667** (RG6/1085), and the Barnard-Agnes link does not appear on any line. The Agnes who appears as "[Father: Barnard Benson]" married in 1762. The 1666 register image, re-read on 30 December 2026, names her father as **Francis** Benson of Loughrigg. Barnard was her brother, and his 1667 marriage is on the same page.
 - **Hannah Burgess, 1762, Leicester (RG6/1567).** This is the piece the tree cites for Joseph Burgess's 1735 birth. The line is a marriage of a woman named Burgess in 1762, which does not fit a mother who bore Joseph in 1735 unless she remarried. It is not taken as his mother's record.
 - **Event labels on children.** Some child lines carry the label "Marriage" in years when the child was an infant (for example, "Dorothy Brathwaite [Father: George Brathwaite] 1665 Marriage"). Treat the event label with caution when the year looks like a birth.
 - **Spelling of Ann's surname.** The index has Brathwaite, the tree Braithwaite, and the tree's "Ayrey" is "Ayray" on the 1675 birth. These are spelling variants, not separate families.

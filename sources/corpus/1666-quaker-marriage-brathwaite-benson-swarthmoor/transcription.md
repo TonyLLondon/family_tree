@@ -2,49 +2,31 @@
 
 **Source:** TNA RG6/1085, p. 29. Image: `TNA/RG6/1085/0/0041`.
 
-Three marriages appear on this page. The first two are direct-line ancestors.
+Three marriages appear on this page. Re-read from an enlarged page image on 30 December 2026. This replaces an earlier reading that gave Agnes's father as Barnard and the third marriage as 1664. Dates are Old Style, with March as the first month.
 
 ---
 
-## Marriage 1: George Brathwaite & Agnes Benson — 1 July 1666
+## Marriage 1: George Brathwaite and Agnes Benson, 1 July 1666
 
-**Left margin:** George Brathwaite / Agnes Benson
+> George Brathwaite [eldest?] son of Willm Brathwaite of Hyewrey & Agnes Benson second daughter of Francis Benson of [Fould] in Loughrigge in the County of Westmerland spinster tooke each other in Marriage in a publick assemblie in the house of the sd Francis Benson the first day of the 5t month called July Anno Domini 1666 in the presence of
 
-**Text:** George Brathwaite son of William Brathwaite of the parish of Hawkshead in the county of Lancaster and Agnes Benson daughter of Barnard Benson... on the [first?] day of the [fifth?] month Anno Domini 1666 in the presence of...
+Witnesses: Francis Benson, Barnard Benson, John Brathwaite, James Rigge, Reignald Walker, George Brathwaite, Giles Walker, Willm Willson, Reignald Holme, Jo: Benson.
 
-**Witnesses** (partial list, hand difficult):
-- [names partially legible — includes Brathwaite and Benson witnesses]
-- Barnard Benson [?]
-- [?] Holme
-- Agnes [?]
+The place name before "in Loughrigge" is faint here. It reads "Fould in Loughrigge" in the [1688 burial of Rebecca Benson](../1681-quaker-burials-brathwaite-swarthmoor/transcription.md).
 
----
+## Marriage 2: George Holme and Dorothy Satterthwaite, 1666
 
-## Marriage 2: George Holme
+George Holme, son of George Holme, in the county of Lancaster. Not transcribed in full; a different family.
 
-**Left margin:** George Holme / [?] Satterthwaite
+## Marriage 3: Barnard Benson and Elizabeth Brathwaite, 23 January 1668
 
-[Middle entry — George Holme son of George Holme...]
+> Barnard Benson son of Francis Benson of [Fould] in Loughrig in the County of Westmerland and Elizabeth Brathwaite second daughter of Willm Brathwaite of hyewrey in the County of Lancaster spinster tooke Each other in Marriage in a publick assemblie in the house of George Brathwaite of hyewrey the twenty third day of the Eleventh month Anno Domini 1667 in the presence of
 
----
+Witnesses: Willm Brathwaite, Francis Benson, Reignald Holme, John Dixon, George Benson, James Rigge, Willm Grave, George Brathwaite, John Brathwaite, Agnes Brathwaite, Dorothy Brathwaite.
 
-## Marriage 3: Barnard Benson & [?] Brathwaite — 1664
+The eleventh month of 1667 is January 1668 by the modern year. The [free index](../kendal-friends-ayrey-braithwaite-index/reference.md) also dates Barnard's marriage 1667.
 
-**Left margin:** Barnard Benson / Elizabeth Brathwaite [?]
+## What it shows
 
-**Text:** Barnard Benson son of Francis Benson... in the county of Westmorland and [Agnes/Elizabeth?] Brathwaite second daughter of William Brathwaite of Hawkshead... in the county of Lancaster... married in the house of George Brathwaite... the [?] day of the eleventh month... 1664 in the presence of...
-
-**Witnesses** (partial list):
-- William Brathwaite
-- James Rigg [?]
-- Daniel Benson
-- Wm [?]
-- Reginald Holme
-- George Brathwaite [?]
-- John Dixon
-- John Brathwaite [?]
-- George Benson
-- Daniel Brathwaite
-- Dorothy [?]
-
-**Note:** This marriage shows intermarriage between the Brathwaite and Benson families. The bride was George's sister ("second daughter of William Brathwaite"). The marriage took place at George's house, confirming he was already an established householder at Swarthmoor by 1664 — before his own Quaker marriage to Agnes in 1666. Their daughter Ann had already been born in 1663.
+- Agnes was the daughter of Francis Benson, and Barnard was her brother.
+- Agnes was a spinster in July 1666. The George and "Agnes his wife" who had a daughter Ann at Lanthwaite in [1663](../1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md) are a different couple.

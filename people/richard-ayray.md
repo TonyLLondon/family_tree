@@ -8,18 +8,18 @@ died: 1683-11-16
 sex: male
 spouses:
   - mary-whitehead
-children:
-  - joseph-ayrey
 ---
 
 # Richard Ayray
 
-**Richard Ayray** was born about **1634** at **Shap**, **Westmorland**. He married [Mary Whitehead](mary-whitehead.md) and fathered [Joseph Ayrey](joseph-ayrey.md). He died **16 November 1683**.
+**Richard Ayray** was born about **1634** at **Shap**, **Westmorland**. He married [Mary Whitehead](mary-whitehead.md) and had a son Joseph, born in 1675. He died **16 November 1683**.
 
 ## Family
 
 - Wife: [Mary Whitehead](mary-whitehead.md).
-- Children: [Joseph Ayrey](joseph-ayrey.md).
+- A son Joseph, born in 1675, is recorded in the [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) for Richard Ayray and a wife named Mary.
+
+The family tree once took this Joseph for the [Joseph Ayrey](joseph-ayrey.md) who married Ann Braithwaite in 1692. He was too young: that Joseph was a widower who had first married in 1684. The link has been removed.
 
 ## Evidence
 

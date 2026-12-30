@@ -15,7 +15,7 @@ mother: lady-frances-lawson
 
 Richard Braithwaite was a son of the poet [Richard Braithwaite](richard-braithwaite-2.md) and his first wife, [Frances Lawson](lady-frances-lawson.md), who married at Hurworth, near Darlington, on 4 May 1617. The family tree gives his birth as 19 May 1621 at Cartmel in Lancashire, and his death as 14 April 1679, with burial at Windermere in Westmorland. He was one of nine children. No wife or children of his are known.
 
-Earlier versions of the tree made him the father of [Ann Braithwaite](ann-braithwaite.md), who married [Joseph Ayrey](joseph-ayrey.md) in 1692. The Quaker register of her birth, at Swarthmoor on 21 September 1663, names her parents as [George Brathwaite](george-brathwaite.md) and Agnes, so she belongs to a different family. No link between George's family and the poet's has been found.
+Earlier versions of the tree made him the father of [Ann Braithwaite](ann-braithwaite.md), who married [Joseph Ayrey](joseph-ayrey.md) in 1692. The Quaker register of her birth, at Swarthmoor on 21 September 1663, names her parents as George and Agnes, so she belongs to a different family. No link between that family and the poet's has been found.
 
 ## Evidence
 
