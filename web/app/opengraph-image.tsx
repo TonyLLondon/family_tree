@@ -92,7 +92,7 @@ export default async function OgImage() {
             textAlign: "center",
           }}
         >
-          More than 8 generations from South Wales and London to Chile
+          Generations of one family, from South Wales and London to Chile
         </div>
 
         {/* Accent line */}

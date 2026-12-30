@@ -2,7 +2,7 @@
 
 ## Summary
 
-**1941:** Ausonia rep. moves to **via Corsica 9** (from via Lazzaretto vecchio). Same spread lists **Zerauschek Giusto**, Cereria (Bar Calypso block).
+**1941:** Ausonia rep. moves to **via Corsica 9** (from via Lazzaretto vecchio).
 
 ## Provenance
 
@@ -15,8 +15,8 @@
 ## Transcript
 
 - [Italian](transcription-ausonia-1941.it.md)
+- [English translation](translation-ausonia-1941.en.md)
 
 ## People
 
 - [Antonio Zerauschek](../../../people/antonio-zerauschek.md)
-- [Giusit Zerauschek](../../../people/giusit-zerauschek.md)

@@ -44,7 +44,7 @@ By the 1920s, according to Dr. Sayyah, Stump was one of only **three qualified d
 
 Stump published an article on dental hygiene in *Nasvan* magazine in 1922 and was elected a **Fellow of the International College of Dentists** in 1929 — among the earliest Fellows, just two years after the ICD's founding in Chicago. Persian-language sources describe him among the **second generation of foreign-trained dentists** in Iran, alongside **Hartioun Stepanian** (Armenian, American-trained) and **Falak Kush Melczarski** (Polish, Reza Shah's personal dentist). The rivalry with Melczarski was bitter: it kept Stump off examining boards and blocked his joint dental-school proposal with Stepanian — submitted to the Ministry of Education in 1916, years before Melczarski's school opened.
 
-Simin Daneshvar's novel *Savushun* — the best-selling Persian novel of the twentieth century — uses the idiom of getting "a proper set of teeth from Dr. Eshtamp" as a byword for quality. Stump had become a household name.
+Simin Daneshvar's novel *Savushun* — the best-selling Persian novel of the twentieth century — has a character speak of "ordering a set of false teeth by Dr. Schtomp" among a man's ambitions. Stump had become a household name.
 
 ## 5. Henriette and the family (1909–c. 1940s)
 

@@ -2,7 +2,7 @@
 
 The **Independent Order of Odd Fellows, Manchester Unity Friendly Society** was founded in **1810** by members who broke from the older Grand United Order, dissatisfied with centralised control. Meeting first at the **Ropemakers Arms** in Salford, the new order grew into the largest friendly society in the world by mid-century — a mutual-aid network that insured working families against sickness, injury, death, and destitution in the decades before the welfare state.
 
-In the South Wales coalfield the Odd Fellows became part of the fabric of community life, as fundamental as chapel and rugby. **[Samuel Lewis](../people/samuel-lewis.md)** of Aberdare rose through the order's ranks to **Provincial Grand Master** — the highest degree Grand Lodge could confer — a position of genuine civic standing in the Cynon Valley.
+In the South Wales coalfield the Odd Fellows became part of the fabric of community life, as fundamental as chapel and rugby. **[Samuel Lewis](../people/samuel-lewis.md)** of Aberdare rose through the order's ranks to **Provincial Grand Master**, a position of genuine civic standing in the Cynon Valley.
 
 ---
 
@@ -50,7 +50,7 @@ A studio portrait — now in `media/images/portraits/` — shows Samuel wearing 
 ![Samuel Lewis in Odd Fellows regalia](../media/images/portraits/samuel-lewis-odd-fellows-provincial-grand-master-c1930s.jpg)
 *Samuel Lewis as Provincial Grand Master, Independent Order of Odd Fellows (Manchester Unity), c. 1930s.*
 
-Samuel's Odd Fellows career ran alongside his chapel life — thirty-five years as deacon (*Blaenor*) at **Carmel Calvinistic Methodist, Trecynon**, and decades as chapel secretary and corresponding secretary. The combination was not unusual: in the valleys, lodge and chapel drew on the same culture of mutual obligation, democratic governance, and public service. The chapel taught moral duty; the lodge put it into actuarial practice.
+Samuel's Odd Fellows career ran alongside his chapel life — thirty-five years as deacon (*Blaenor*) at **Carmel Calvinistic Methodist, Trecynon**, and many years as church secretary and corresponding secretary. The combination was not unusual: in the valleys, lodge and chapel drew on the same culture of mutual obligation, democratic governance, and public service. The chapel taught moral duty; the lodge put it into actuarial practice.
 
 ## Decline and legacy
 

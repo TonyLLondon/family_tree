@@ -35,7 +35,28 @@ class Browser:
         fleet("fleet_release", lease_token=self.lease)
 
     def evaluate(self, function):
-        return fleet("fleet_evaluate", lease_token=self.lease, function=function).get("value")
+        result = fleet("fleet_evaluate", lease_token=self.lease, function=function)
+        if result.get("ok") is False and result.get("exception"):
+            raise SystemExit(f"evaluate failed: {result['exception'].get('text', result)}")
+        return result.get("value")
+
+    def wait(self, seconds: float) -> None:
+        fleet("fleet_wait", lease_token=self.lease, time_sec=seconds)
+
+    def resize(self, width: int, height: int) -> None:
+        fleet(
+            "fleet_resize",
+            lease_token=self.lease,
+            width=int(width),
+            height=int(height),
+        )
+
+    def screenshot(self, path: str) -> str:
+        return fleet(
+            "fleet_screenshot",
+            lease_token=self.lease,
+            save_path=os.path.abspath(path),
+        )["saved_path"]
 
     def pace(self):
         try:

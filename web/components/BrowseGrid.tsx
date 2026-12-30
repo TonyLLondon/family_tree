@@ -15,6 +15,8 @@ export type BrowseItem = {
   credit?: string;
   /** When set, enables chip row; items are filtered by exact match on this key. */
   filterKey?: string;
+  /** Small picture beside the text, e.g. of the record itself. */
+  thumb?: string;
 };
 
 /** Items loaded per step — cursor is the slice end index into the filtered list. */
@@ -28,6 +30,7 @@ export function BrowseGrid({
   searchPlaceholder = "Search…",
   filterLabels,
   filterTitle = "Filter",
+  filterOrder,
 }: {
   items: BrowseItem[];
   emptyMessage?: string;
@@ -35,6 +38,8 @@ export function BrowseGrid({
   /** Human labels for `item.filterKey` values (e.g. census → Census). */
   filterLabels?: Record<string, string>;
   filterTitle?: string;
+  /** Chip order by key; without it the largest groups come first. */
+  filterOrder?: string[];
 }) {
   const [q, setQ] = useState("");
   const [activeFilter, setActiveFilter] = useState<string | null>(null);
@@ -55,8 +60,12 @@ export function BrowseGrid({
         count,
         label: filterLabels?.[key] ?? key.replace(/-/g, " "),
       }))
-      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
-  }, [items, filterLabels]);
+      .sort((a, b) =>
+        filterOrder
+          ? filterOrder.indexOf(a.key) - filterOrder.indexOf(b.key)
+          : b.count - a.count || a.label.localeCompare(b.label),
+      );
+  }, [items, filterLabels, filterOrder]);
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -233,16 +242,22 @@ export function BrowseGrid({
                     href={it.href}
                     className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-5 shadow-sm transition hover:border-sky-200 hover:shadow-md"
                   >
-                    <span className="flex items-start justify-between gap-2">
-                      <h2 className="text-base font-semibold leading-snug text-zinc-900 group-hover:text-sky-700">{it.title}</h2>
+                    <span className="flex items-start gap-3">
+                      {it.thumb ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={it.thumb} alt="" loading="lazy" className="h-20 w-20 flex-none rounded-md border border-zinc-200 object-cover" />
+                      ) : null}
+                      <span className="min-w-0 flex-1">
+                        <h2 className="text-base font-semibold leading-snug text-zinc-900 group-hover:text-sky-700">{it.title}</h2>
+                        {it.meta ? <span className="mt-1 block text-xs font-medium uppercase tracking-wide text-zinc-400">{it.meta}</span> : null}
+                      </span>
                       <span className="mt-0.5 flex-none text-zinc-300 transition group-hover:text-sky-500" aria-hidden>
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                           <path d="M9 18l6-6-6-6" />
                         </svg>
                       </span>
                     </span>
-                    {it.meta ? <p className="mt-1 text-xs font-medium uppercase tracking-wide text-zinc-400">{it.meta}</p> : null}
-                    {it.subtitle ? <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-600">{it.subtitle}</p> : null}
+                    {it.subtitle ? <span className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-600">{it.subtitle}</span> : null}
                   </Link>
                 )}
               </li>

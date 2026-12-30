@@ -109,7 +109,7 @@ The Italian Dalmatian exodus is covered in [Esuli Dalmati — Zara and exile](es
 | *Gazzetta Ufficiale* — Antonio Zerauschek, presidente E.P.T. (1938) | [source card](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md) |
 | *Guida generale di Trieste* 1924 — A. Zerauschek, Ufficio Cambio | [source card](../sources/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt.md) |
 | *Guida generale di Trieste* 1925 — Zerauschek F.lli & A. Zerauschek | [source card](../sources/guida-trieste-1925-zerauschek-fratelli-excerpt.md) |
-| *Guida generale di Trieste* 1927 — A. Zerauschek, commissario d'avveri (excerpt) | [source card](../sources/guida-trieste-1927-zerauschek-commissario-avveri-excerpt.md) |
+| *Guida generale di Trieste* 1927 — A. Zerauschek, commissions and agencies (excerpt) | [source card](../sources/guida-trieste-1927-zerauschek-commissario-avveri-excerpt.md) |
 | *Guida generale di Trieste* 1931 — Ausonia / A. Zerauschek (excerpt) | [source card](../sources/guida-trieste-1931-zerauschek-ausonia-excerpt.md) |
 | *Guida generale di Trieste* 1941 — Ausonia, via Corsica (excerpt) | [source card](../sources/guida-trieste-1941-zerauschek-ausonia-excerpt.md) |
 | *Guida generale di Trieste* 1940 — Ausonia / A. Zerauschek (excerpt) | [source card](../sources/guida-trieste-1940-zerauschek-ausonia-excerpt.md) |

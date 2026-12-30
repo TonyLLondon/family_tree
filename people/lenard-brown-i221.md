@@ -24,7 +24,7 @@ An old tree export gives Lenard's baptism at **St Mary, Luton**, on **11 Novembe
 
 ## Death
 
-The compiled tree records his death in Luton in 1823. This is also unsourced, and no burial or probate record has been read.
+A Leonard Brown, born 1753, was [buried at Luton on 2 February 1823](../sources/corpus/fs-qpcq-lb6s-leonard-brown-burial-luton-1823/reference.md). The year of birth agrees with the 1753 baptism.
 
 ## Family
 
@@ -33,11 +33,12 @@ The compiled tree lists Lenard with Elizabeth as his wife, with four children: A
 ## Evidence
 
 - [Luton baptism index, 11 November 1753](../sources/corpus/fs-qpmh-h34z-lenard-brown-baptism-luton-1753/reference.md): Lenord Brown, son of Wm Brown and Ann.
+- [Luton burial index, 2 February 1823](../sources/corpus/fs-qpcq-lb6s-leonard-brown-burial-luton-1823/reference.md): Leonard Brown, born 1753.
 - [Birthplaces card](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md): the 1753 baptism, which the card records as an old tree export only, and the Brown link as unconfirmed.
 - Old tree export (compiled, unsourced): baptism 11 November 1753 at St Mary, Luton; death 1823 at Luton; children and parents as listed above.
 
 ## Open questions
 
 - Read the 1753 entry in the Luton register or its Bishop's Transcript. The indexed image is restricted to FamilySearch Centres.
-- Find his burial or will, which would confirm the 1823 death and the Luton residence.
+- Find a will, or a register image, that ties the 1823 burial to his wife or children.
 - Confirm that the child baptised in 1753 is the man who died in 1823.

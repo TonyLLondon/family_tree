@@ -19,6 +19,7 @@ Context and census citations: [George Coolbear](george-coolbear-i107.md) · [Geo
 
 ## Evidence
 
+- [Marriage to George Coolbear, 7 July 1844](../sources/corpus/1844-marriage-coolbear-gridley/reference.md) (index entry)
 - [1841 census: Gridley household, Bicknacre](../sources/corpus/1841-census-gridley-bicknacre/reference.md)
 - [1851 census: Coolbear household, Maldon](../sources/corpus/1851-census-coolbear-maldon/reference.md)
 

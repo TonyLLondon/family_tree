@@ -5,9 +5,12 @@ import {
   SOURCE_CATEGORY_LABEL,
   type SourceBrowseCategory,
   inferSourceBrowseCategory,
+  SOURCE_CATEGORY_ORDER,
   sourceCategorySortIndex,
 } from "@/lib/sourceBrowseFilters";
 import { getAllSourcePageSlugs, resolveSource } from "@/lib/sourceResolver";
+import { readerSummary } from "@/lib/readerSummary";
+import { sourceThumbUrl } from "@/lib/sourceThumb";
 
 /**
  * Full catalog: every `/sources/[slug]` (root cards + all corpus folders). See
@@ -25,9 +28,11 @@ export default function SourcesIndexPage() {
     items.push({
       id: slug,
       title: source.title,
-      subtitle: source.blurb || undefined,
+      subtitle: readerSummary(source.blurb),
+      thumb: sourceThumbUrl(source),
       href: `/sources/${encodeURIComponent(slug)}`,
-      meta: sourceBrowseMeta(source),
+      // "Record" is true of nearly every card, so only the other kinds are labelled.
+      meta: sourceBrowseMeta(source) === "Record" ? undefined : sourceBrowseMeta(source),
       filterKey: cat,
     });
   }
@@ -41,13 +46,14 @@ export default function SourcesIndexPage() {
   return (
     <PageShell
       title="Sources"
-      subtitle="Original records, transcriptions, scans, and notes we cite across people, topics, and stories. Use filters to narrow by record type, or search by title and text."
+      subtitle="The records, scans and publications behind the people, topics and stories. Filter by type, or search by title and text."
     >
       <BrowseGrid
         items={items}
         searchPlaceholder="Search records and notes…"
         filterLabels={SOURCE_CATEGORY_LABEL}
         filterTitle="Record type"
+        filterOrder={SOURCE_CATEGORY_ORDER}
       />
     </PageShell>
   );

@@ -38,7 +38,7 @@ Abolqasem Khan interrupted Fotuhi. "I know the rest by heart. You want to take t
 
 The coffin was covered with roses and sweetbriars, and it was decided that it would be carried through the garden walkway on the shoulders of Hoseyn Aqa, Hasan Aqa, Majid Khan and Mr. Fotuhi. Malek Rostam insisted on being a pallbearer, but Zari made him change his mind and said, "Of all Khan Kaka said this one thing was true: You have shown up in public without weighing the consequences." And she made him promise, "When we leave, put on Khadijeh's chador and get yourself to a safe place through the back door of the garden."
 
-"It doesn't ma—" Malek Rostam said. "Let whatever is going to happen, happen." Abolqasem Khan asked the ladies to stay for lunch; he said he was sure a bite of bread and cheese could be found in this humble house, but that it would not be advisable to take part in the funeral procession. He said that her honorable eminence Ezzatoddowleh would also stay behind.
+"It doesn't ma[illegible]" Malek Rostam said. "Let whatever is going to happen, happen." Abolqasem Khan asked the ladies to stay for lunch; he said he was sure a bite of bread and cheese could be found in this humble house, but that it would not be advisable to take part in the funeral procession. He said that her honorable eminence Ezzatoddowleh would also stay behind.
 
 The banner and the candelabra proceeded, and the Qasem wedding chamber followed the coffin. Khan Kaka gave his arm to one of Yusof's
 

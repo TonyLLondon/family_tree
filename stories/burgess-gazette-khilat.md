@@ -10,7 +10,7 @@ Issue **131** is dated **Thursday 28 Shawwāl 1269** — **4 August 1853**. On t
 
 ## “Confined to his bed by fever”
 
-On **30 October 1853** a correspondent in Tehran sent home a dispatch that reached London in mid-December. The *Evening Standard* quoted it at length under **Persia**. One sentence names **Mr. Burgess**, English editor of the government gazette, **confined to his bed by fever** while **a Persian ignoramus** published an article that offended British readers. Edward’s own letters had already warned that a substitute could blunder into diplomacy; here was the proof in print.
+On **30 October 1853** a correspondent in Tehran sent home a dispatch that reached London in mid-December. The *Evening Standard* printed it under **Persia**. The gazette had announced that the King permitted the British mission to travel to Qazvin before ordering it on to Sultanieh, and the mission took offence. The writer says the article was published by **a Persian ignoramus** while **Mr. Burgess** was **confined to his bed by fever**. Edward apologised privately and publicly, and was still told that the head of the mission, Mr. Thompson, would no longer receive him. Edward’s own letters had already warned that a substitute could blunder into diplomacy.
 
 ## Issue 156 — **برجیس صاحب** in court news
 

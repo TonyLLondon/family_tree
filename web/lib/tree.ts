@@ -14,7 +14,6 @@ export {
   lineageChildTowardFocus,
   buildAncestorTree,
   maxAncestorRingGeneration,
-  getGenerationCount,
   getYearSpan,
 } from "./genealogy";
 

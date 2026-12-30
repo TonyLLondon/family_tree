@@ -2,7 +2,7 @@
 
 ## Summary
 
-Excerpt from the 1923 *Guida generale di Trieste* commercial directory. Lists **Zerauschek F.lli Giov. e Giusto** at **calle Catena**, Zara — the brothers' cigarette workshop before Antonio's later Manifattura Zaratina acquisition (1928).
+Excerpt from the 1923 *Guida generale di Trieste* commercial directory. Lists **Zerauschek F.lli Giov. e Giusto** at **calle Catena**, Zara — the brothers' carpentry workshop (*lavoratorio di falegname*: building work and furniture making), printed page 1754.
 
 ## Provenance
 
@@ -14,6 +14,7 @@ Excerpt from the 1923 *Guida generale di Trieste* commercial directory. Lists **
 ## Transcript
 
 - [Italian extract](transcription-zerauschek-fratelli-1923.it.md)
+- [English translation](translation-zerauschek-fratelli-1923.en.md)
 
 ## People
 

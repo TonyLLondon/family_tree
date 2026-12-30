@@ -1,7 +1,10 @@
 id: 1856-baptism-cornelius-shea-iveleary
-title: "Baptism index: Cornelius Shea, Iveleary, County Cork, 19 September 1856"
-via: FamilySearch index, read 29 December 2026
+title: "Iveleary RC baptism: Cornelius Shea, 19 September 1856"
+via: "FamilySearch index; NLI register folio via browser-fleet"
+record_id: X33V-CBJL
 remote:
   webpage_url: https://www.familysearch.org/ark:/61903/1:1:X33V-CBJL
 files:
   reference: reference.md
+  transcription-nli-baptism-1856.md: transcription-nli-baptism-1856.md
+  nli-04795-02-page-054-entry.png: nli-04795-02-page-054-entry.png

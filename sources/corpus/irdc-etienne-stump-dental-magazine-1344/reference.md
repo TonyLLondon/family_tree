@@ -11,7 +11,7 @@
 
 ## Content summary
 
-Four consecutive pages from a serialised memoir titled *Tarikhcheh-ye Dandanpezeshki* ("History of Dentistry") published in the dental faculty journal. The unnamed narrator, a dentist, recalls arriving in Tehran in the early twentieth century and setting up his practice, with extended passages on his three qualified colleagues in the city.
+Four consecutive pages from a serialised memoir titled *Tarikhcheh-ye Dandanpezeshki* ("History of Dentistry") published in the dental faculty journal. The narrator, a dentist not named on these pages (the [1345 reprint](../irdc-etienne-stump-dental-magazine-1345/reference.md) is by Dr Mohsen Sayyah), recalls arriving in Tehran in the early twentieth century and setting up his practice, with extended passages on his three qualified colleagues in the city.
 
 Pages 279–282 centre on **Dr Étienne (اتین) Stump** (اشتومپ):
 
@@ -34,7 +34,7 @@ His large garden in the northern part of what is now Firdausi Square, between Fi
 He welcomed the narrator warmly but said nothing useful about their profession in Tehran. His passions were hunting, horsemanship, and bridge. The narrator notes mild exaggeration in his stories but acknowledges the warmth of his delivery.
 
 **International College of Dentists diploma — page 281**  
-A full-page reproduction of Eshtomp's FICD certificate (four languages: English, French, German, Spanish), made out to **"E. M. Stump, Teheran, Persia"**, signed by the President and Registrar **Louis Ottofy**, dated **8 November 1924** (handwriting on the facsimile). F.I.C.D. credential confirmed. Facsimile scan: [media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg](../../../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg). Magazine caption: *"مدرک عضویت اشتومپ در مدرسه بین‌المللی دندانپزشکی"* ("Stump's membership certificate in the International College of Dentistry"). Diploma text transcribed in full in `transcription.fa.md`.
+A full-page reproduction of Eshtomp's FICD certificate (four languages: English, French, German, Spanish), made out to **"E. M. Stump, Teheran, Persia"**, signed by the President and Registrar **Louis Ottofy**, dated **8 November 1929** (handwritten "29" after the printed "19"). F.I.C.D. credential confirmed. Facsimile scan: [media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg](../../../media/docs/irdc-etienne-stump-dental-magazine-1344-ficd-diploma.jpg). Magazine caption: *"مدرک عضویت اشتومپ در مدرسه بین‌المللی دندانپزشکی"* ("Stump's membership certificate in the International College of Dentistry"). Diploma text transcribed in full in `transcription.fa.md`.
 
 **Background — page 282**  
 Eshtomp told the narrator himself he was Swiss. Dr Mahmoud Najm-Abadi provided biographical detail separately: when **Atabak** (Mirza Ali Asghar Khan Amin al-Sultan, Grand Vizier) travelled to America with Haj Mokhber al-Saltaneh Hedayat, he hired Eshtomp in New York as his **personal dentist** and brought him to Tehran. Eshtomp then served Atabak's household and the city's nobility; after Atabak's assassination (1907) he continued in private practice. He was **Austrian by origin** but had obtained **Swiss citizenship**.
@@ -53,7 +53,7 @@ Dr Eshtomp died in 1330 SH (1951–52) at the age of **83**. His deputy, **Dr Go
 |-------|-------|
 | Diploma Western name | E. M. Stump |
 | Diploma location | Teheran, Persia |
-| Diploma date | 8 November 1924 |
+| Diploma date | 8 November 1929 |
 | Diploma credential | F.I.C.D. (Fellow of the International College of Dentists) |
 | Iranian transliteration | اتین اشتومپ / دکتر اشتومپ |
 | Origin | Austrian |

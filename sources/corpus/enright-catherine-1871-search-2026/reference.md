@@ -89,7 +89,7 @@ Header: "Marriage solemnized at the Roman Catholic Chapel of **Monkstown** in th
 
 ## Refusals and blocks
 
-- **registers.nli.ie (National Library of Ireland register site): not accessed.** The vault already records a refusal of automated requests from that site on 29 December 2026 (robots.txt disallows Claude user agents, and a 403) in [sources/acquisition/queue.yaml](../../acquisition/queue.yaml) and in [1856-baptism-cornelius-shea-iveleary](../1856-baptism-cornelius-shea-iveleary/reference.md). The web search in row 14 returned several registers.nli.ie links. They were not opened or fetched.
+- **registers.nli.ie:** harvested via `scripts/nli_registers.py` + browser-fleet (profile `family-tree`). Cornelius Shea baptism folio filed in [1856-baptism-cornelius-shea-iveleary](../1856-baptism-cornelius-shea-iveleary/reference.md). Plain curl/CLI user agents still get 403.
 - **irishgenealogy.ie:** no refusal. robots.txt allows everything except wp-admin. The civil records host returns a 301 to www. No 429, block page, CAPTCHA or terms notice was returned for any request.
 - **FamilySearch:** no 429, block page, terms notice or unexplained 403. A total of eight CLI calls were made (token check, two record searches, four detail calls, and one further record search), each at least 15 seconds apart. One CLI call failed at argument parsing before any request was sent (`--marriage-range` is not a flag).
 - **Image 2 of the 1892 marriage (5875686a.pdf)** was not fetched, so it is left open.

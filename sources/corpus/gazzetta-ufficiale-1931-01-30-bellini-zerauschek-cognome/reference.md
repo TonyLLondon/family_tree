@@ -15,6 +15,7 @@ Prefectural decree (**Zara**, 12 January 1931; published *Gazzetta Ufficiale* **
 ## Transcript
 
 - [Italian](transcription-bellini-zerauschek-cognome-1931.it.md)
+- [English translation](translation-bellini-zerauschek-cognome-1931.en.md)
 
 ## People
 

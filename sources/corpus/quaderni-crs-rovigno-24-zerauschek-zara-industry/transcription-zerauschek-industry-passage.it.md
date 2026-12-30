@@ -1,6 +1,6 @@
 ---
 title: "Quaderni del CRS Rovigno n. 24 — Zara industry passage (2013)"
-source_file: ../../../../media/docs/internet-archive/zerauschek/quaderni-crs-rovigno-24-zerauschek-passage.png
+source_file: ../../../media/docs/internet-archive/zerauschek/quaderni-crs-rovigno-24-zerauschek-passage.png
 language: it
 person: antonio-zerauschek
 publication: "Quaderni del CRS Rovigno"

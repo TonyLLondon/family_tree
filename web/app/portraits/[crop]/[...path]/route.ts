@@ -1,15 +1,17 @@
 import sharp from "sharp";
 import { loadRawPhotoMap, parseEntry } from "@/lib/photos";
-import { CARD_KEY, cropKey, cropSquare, PORTRAIT_PIXELS } from "@/lib/portraits";
+import { cropKey, cropSquare, PORTRAIT_PIXELS } from "@/lib/portraits";
 import { repoPath } from "@/lib/paths";
 import { decodeUriPathSegment } from "@/lib/vaultLinks";
+import { sourceThumbPaths, THUMB_KEY } from "@/lib/sourceThumb";
 
 /**
  * Small copies of the portraits in `photo-map.json`, made at build time:
- * a face crop for the charts, and the whole picture (`card`) for listing cards.
+ * a face crop for the charts and lists.
+ * Also the small square of each record shown in the Sources list (`thumb`).
  */
 export const dynamic = "force-static";
-/** Only listed portraits are served; nothing is resized on request. */
+/** Only listed pictures are served; nothing is resized on request. */
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -17,9 +19,11 @@ export function generateStaticParams() {
   for (const value of Object.values(loadRawPhotoMap())) {
     const entry = parseEntry(value);
     if (!entry) continue;
-    for (const crop of [cropKey(entry.focal, entry.zoom), CARD_KEY]) {
-      seen.set(`${crop}/${entry.src}`, { crop, path: entry.src.split("/") });
-    }
+    const crop = cropKey(entry.focal, entry.zoom);
+    seen.set(`${crop}/${entry.src}`, { crop, path: entry.src.split("/") });
+  }
+  for (const rel of sourceThumbPaths()) {
+    seen.set(`${THUMB_KEY}/${rel}`, { crop: THUMB_KEY, path: rel.split("/") });
   }
   return [...seen.values()];
 }
@@ -27,17 +31,16 @@ export function generateStaticParams() {
 export async function GET(_req: Request, context: { params: Promise<{ crop: string; path: string[] }> }) {
   const { crop, path } = await context.params;
   const source = repoPath(...path.map(decodeUriPathSegment));
-  if (crop === CARD_KEY) {
+  if (crop === THUMB_KEY) {
     return webp(
       await sharp(source)
         .rotate()
-        .resize({ width: 800, height: 600, fit: "outside", withoutEnlargement: true })
+        .resize({ width: 200, height: 200, fit: "cover", position: "top" })
         .flatten({ background: "#ffffff" })
-        .webp({ quality: 80 })
+        .webp({ quality: 70 })
         .toBuffer(),
     );
   }
-
   // Rotate first, so the width and height are the ones the browser would see.
   const { data, info } = await sharp(source)
     .rotate()

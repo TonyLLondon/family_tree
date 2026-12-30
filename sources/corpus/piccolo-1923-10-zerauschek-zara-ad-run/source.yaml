@@ -12,4 +12,6 @@ fetches:
   media_reference: media/docs/internet-archive/zerauschek/piccolo-1923-10-26.pdf
 files:
   media_reference: media/docs/internet-archive/zerauschek/piccolo-1923-10-26.pdf
+  notice_crop: media/docs/internet-archive/zerauschek/piccolo-1923-10-26-lampo-sale-notice.png
   transcription_it: transcription-zerauschek-zara-ads-1923.it.md
+  translation_en: translation-zerauschek-zara-ads-1923.en.md

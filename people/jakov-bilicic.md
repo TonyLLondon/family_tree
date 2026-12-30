@@ -24,3 +24,4 @@ children:
 ## Open questions
 
 - **Kotor** / **Cattaro** parish—**Bilicic** household before **Marianna**’s **1795** birth.
+- No record naming Jakov Bilicic is held. The 1849 Boara–Carobbi marriage names Marianna Billicich as bride’s mother, with no parents for her. The 1820 Kotor marriage of Marianna and Casimiro Carobbi is not held. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).

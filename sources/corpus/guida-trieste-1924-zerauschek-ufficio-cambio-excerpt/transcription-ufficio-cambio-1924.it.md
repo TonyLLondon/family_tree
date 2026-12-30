@@ -1,6 +1,6 @@
 ---
 title: Guida Trieste 1924 — A. Zerauschek, Ufficio Cambio, Zara
-source_file: ../../../../media/docs/internet-archive/zerauschek/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt.pdf
+source_file: ../../../media/docs/internet-archive/zerauschek/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt.pdf
 language: it
 year: 1924
 ---

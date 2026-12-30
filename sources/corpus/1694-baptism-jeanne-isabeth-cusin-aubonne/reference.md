@@ -22,6 +22,8 @@ Probably. The volume's name index lists one Jeanne Elisabeth Cusin among the Cus
 
 The index has gaps for 1671 to 1676, inherited from the register.
 
+The index was checked again on 29 December 2026 for a birth about 1685. It lists no plain *Jeanne* among the Cusin or Cuzin baptisms; the other Jeannes are Jeanne Françoise and Jeanne Gabrielle (page 59, too early), Jeanne Judith (page 177) and Jeanne Elisabeth (page 181).
+
 ## People
 
 - [Jeane Elizabeth Cusin](../../../people/jeane-elizabeth-cusin.md)

@@ -4,14 +4,6 @@
  */
 
 export const PORTRAIT_PIXELS = 300; // circles are at most 112 CSS px
-/** The whole picture, small: for rectangular listing cards. */
-export const CARD_KEY = "card";
-
-/** `/files/…` address of a listed portrait → its card-sized copy. */
-export function cardPortraitUrl(url: string): string {
-  return url.replace("/files/", `/portraits/${CARD_KEY}/`);
-}
-
 /** `[0.45, 0.25]` at zoom 3.2 → `320-45-25`. */
 export function cropKey(focal: [number, number], zoom: number): string {
   return [zoom, focal[0], focal[1]].map((n) => Math.round(n * 100)).join("-");

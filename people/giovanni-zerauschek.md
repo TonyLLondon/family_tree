@@ -12,7 +12,7 @@ spouses:
 
 # Giovanni Zerauschek (Zio Nini)
 
-Giovanni, known to the family as Zio Nini, ran a small shipyard in Zara along the strada di Cereria. He and his wife had fourteen children, and seven of them lived. A Trieste trade directory of 1923 lists him with his brother [Giusit](giusit-zerauschek.md) under the name Zerauschek F.lli Giov. e Giusto, as a cigarette workshop on calle Catena, in the same tobacco quarter where [Antonio](antonio-zerauschek.md) would later buy the Manifattura Zaratina in 1928. He married Enrichetta Decovich, born in Zara on 2 February 1894. The exile community remembered her as always on the move and always smiling, the energy of a household where work never ran short. Her obituary describes her as belonging to the Zerauschek shipyards along the strada di Cereria. In exile she went to Sardinia with her daughter, who had married Gino Marsan.
+Giovanni, known to the family as Zio Nini, ran a small shipyard in Zara along the strada di Cereria. He and his wife had fourteen children, and seven of them lived. A Trieste trade directory of 1923 lists him with his brother [Giusit](giusit-zerauschek.md) under the name Zerauschek F.lli Giov. e Giusto, as a carpentry workshop on calle Catena, doing building work and furniture making, on the street where [Antonio](antonio-zerauschek.md) would later buy the Manifattura Zaratina in 1928. He married Enrichetta Decovich, born in Zara on 2 February 1894. The exile community remembered her as always on the move and always smiling, the energy of a household where work never ran short. Her obituary describes her as belonging to the Zerauschek shipyards along the strada di Cereria. In exile she went to Sardinia with her daughter, who had married Gino Marsan.
 
 After the transfer of 1945 Giovanni missed the chance of a clean exit. He faced a Communist trial and served eight months of hard labour before Italy took him in. He finished his life in Sardinia, still building boats, near Alghero. Enrichetta died there on 14 October 1972. Her obituary in the A.N.D.A.Z. placed her among "le famiglie più salde e più quotate degli artigiani zaratini", the most solid and respected families of Zara's craftsmen.
 
@@ -30,7 +30,7 @@ The handwritten family tree names seven surviving children: Aldo, Ferruccio, Bru
 
 ## Evidence
 
-- Guida commerciale Trieste, 1923: Zerauschek F.lli Giov. e Giusto, calle Catena, cigarette workshop: [source card](../sources/guida-trieste-1923-zerauschek-fratelli-excerpt.md) and [record excerpt](../sources/corpus/guida-trieste-1923-zerauschek-fratelli-excerpt/).
+- Guida commerciale Trieste, 1923: Zerauschek F.lli Giov. e Giusto, calle Catena, carpentry workshop: [source card](../sources/guida-trieste-1923-zerauschek-fratelli-excerpt.md) and [record excerpt](../sources/corpus/guida-trieste-1923-zerauschek-fratelli-excerpt/).
 - Fulvia's family memoir, 1996: [source card](../sources/famhist-nonna-memoir-1996.md) and [full record](../sources/corpus/famhist-nonna-memoir-1996/).
 - Handwritten family trees: [FT-ExtraA-001](../media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg), which names the surviving children, and [NTree02](../media/docs/fulvia-family-tree-file/NTree02.jpg), the Giovanni branch.
 - Enrichetta Decovich's obituary from the A.N.D.A.Z.: [scan](../media/docs/zerauschek-family/AZ%20family/Enrica/EnricaZer141072.jpg). It gives her birth at Zara on 2 February 1894 and her death at Alghero (Sardinia) on 14 October 1972.

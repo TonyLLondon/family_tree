@@ -1,10 +1,10 @@
 ---
 title: "Gazzetta Ufficiale 1931 — Bellini-Zerauschek cognome, Zara"
-source_file: ../../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-page.png
+source_file: ../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-page.png
 language: it
 publication: "Gazzetta Ufficiale del Regno d'Italia"
 date: 1931-01-30
-printed_page: 20
+printed_page: 446
 ---
 
 # Prefettura di Zara — riduzione cognome Bellini-Zerauschek

@@ -1,6 +1,6 @@
 ---
 title: "Proche-Orient chrétien 1972 — footnote (125), Daoud Khan Saginian"
-source_file: ../../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png
+source_file: ../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-footnote-125-daoud-khan-saginian.png
 language: fr
 person: daoud-khan-saginian
 publication: "Proche Orient chrétien, vol. 22 (1972)"
@@ -9,7 +9,7 @@ page: 404
 
 # Footnote (125)
 
-> (125) Il est assez curieux que notre *Mémoire* ne dise absolument rien de la fonction de « Sarparast », que Mohammed Shah créa en mai 1845, à la demande conjointe des ambassadeurs anglais et russe. C'était un gouverneur spécial des chrétiens de la région. Le premier nommé fut **Daoud (ou David) Khan Saginian (ou Séguinoff)** de Tabriz, un **Arménien de Géorgie**, officier de l'armée persane et favorable aux protestants (Anderson, vol. 1, p. 325 ; Perkins, *Missionary Herald*, 45 (1849), p. 26). Sa fille **Anna (1815 – 8 janvier 1892)** épousa **Edward Burgess** à l'automne 1851, dont nous parlons ci-dessous, note 142. On voit encore sa tombe, ainsi que celle de leur fils **John**, mort à l'âge de vingt et un mois le **16 novembre 1853**, dans l'église arménienne **Saint Thaddée-Barthélemy** à Téhéran. On y trouve aussi, entre autres, la tombe de **Rosina Regina**, fille de **Richard Stevens**, morte à vingt…
+> (125) Il est assez curieux que notre *Mémoire* ne parle absolument pas de la fonction de « Sarparast » qui avait été créée par Mohammed Shah en mai 1845, à la demande conjointe des ambassadeurs anglais et russe. Il s'agissait d'un gouverneur particulier pour les chrétiens de la région. Le premier nommé fut **Daoud (ou David) Khan Saginian (ou Séguinoff)** de Tabriz, un **Arménien de Géorgie**, officier de l'armée persane et favorable aux protestants (Anderson, vol. 1, p. 325 ; Perkins, *Missionary Herald*, 45 (1849), p. 26). Sa fille **Anna (1815 – 8 janvier 1892)** épousa à l'automne 1851 **Edward Burgess**, dont nous parlons ci-dessous, note 142. On peut encore voir sa tombe ainsi que celle de leur fils **John**, mort à l'âge de vingt-et-un mois le **16 novembre 1853**, dans l'église arménienne de **Saint Thaddée-Barthélemy** à Téhéran. On y trouve aussi, entre autres, la tombe de **Rosina Regina**, fille de **Richard Stevens**, décédée à vingt…
 
 *(Transcription from vault PNG; ellipses where text continues off-crop.)*
 

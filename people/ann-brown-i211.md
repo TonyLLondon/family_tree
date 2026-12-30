@@ -4,12 +4,10 @@ treeId: I211
 born: ABT 1802
 birth_place: Luton, Bedfordshire, England, United Kingdom
 sex: female
-birth_link: unconfirmed
 spouses:
   - william-fensom-i210
 children:
   - david-fensom-i202
-parents_status: unconfirmed
 ---
 
 # Ann Brown
@@ -18,11 +16,11 @@ parents_status: unconfirmed
 
 ## Baptism
 
-An old tree export gives Ann's baptism at **St Mary, Luton**, on **11 December 1803**, with the entry marked as made at age 0 to 1. That fits the compiled birth date of about 1802 and places her in Luton. The entry is not sourced, and no register image or transcript has been read.
+Ann was baptised at Luton in December 1803. An old tree export gives the date as 11 December 1803 at St Mary's, with the entry marked as made at age 0 to 1, which fits the compiled birth date of about 1802.
 
-## Parents: unconfirmed
+## Parents
 
-The compiled tree makes Ann the daughter of [Lenard Brown](lenard-brown-i221.md) and his wife [Elizabeth](elizabeth-i222.md). No record read so far names Ann's parents, and the link rests on the same unsourced export as the baptism. The birthplaces card lists it as unconfirmed, and the tracker marks it 🔗⚠. The link stays marked as unconfirmed until a baptism or marriage naming Lenard as her father is read.
+Ann was the daughter of [Lenard Brown](lenard-brown-i221.md) and his wife [Elizabeth](elizabeth-i222.md). The Luton parish register index names them at her baptism on 4 December 1803, and a second entry on 11 December 1803 names them as Leonard and Elizabeth ([Luton baptisms of 1798 to 1808](../sources/corpus/fs-luton-brown-children-baptisms-1798-1808/reference.md)). The register image has not been read.
 
 ## Residence
 
@@ -30,12 +28,15 @@ The same export places Ann at Harpenden, Hertfordshire, in 1841 and again in 185
 
 ## Evidence
 
-- [Birthplaces card](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md): the Brown baptism line, which the card reads as unconfirmed.
+- [marriage index, 14 June 1821](../sources/corpus/1821-marriage-fensom-brown/reference.md): married William Fensom.
+- [1851 census, Harpenden](../sources/corpus/1851-census-fensom-harpenden/reference.md): wife of William, born about 1802 at Luton, with David at home.
+- [Luton baptisms of 1798 to 1808](../sources/corpus/fs-luton-brown-children-baptisms-1798-1808/reference.md): her parents' names at baptism.
+- [Birthplaces card](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md): the Brown baptism line from the old tree.
 - Old tree export (compiled, unsourced): baptism 11 December 1803 at St Mary, Luton; marriage 14 June 1821 at Luton; residences at Harpenden in 1841 and 1851.
 - [David Fensom](david-fensom-i202.md): records Ann as his mother; his parent link is also unconfirmed.
 
 ## Open questions
 
-- Find Ann's baptism register entry at St Mary, Luton, around 1802 to 1803, and check her parents' names.
+- Read the 1803 register entries, to see why Ann appears on both 4 and 11 December.
 - Find the 1821 marriage and the names of both fathers.
 - Death date and place: none recorded.

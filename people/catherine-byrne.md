@@ -24,7 +24,7 @@ Mother of [William O'Byrne White](william-obyrne-white.md). She connects the **W
 
 ![Holy Cross Church and graveyard, Killeshin, County Laois](../media/context/killeshin/holy-cross-church-graveyard-killeshin-co-laois.png)
 
-Her husband [Matthew Esmond White](matthew-esmond-white.md) died **1866** in Carlow; William’s **~1844** birth in **Carlow Town** fits the hypothesis that the couple had **settled in Carlow** well before her death.
+She and [Matthew Esmond White](matthew-esmond-white.md) had children baptised at Carlow from 1837 to 1843, among them [William](william-obyrne-white.md) on 29 September 1843. Matthew died at Carlow in **1866**.
 
 ## Family
 
@@ -33,6 +33,7 @@ Her husband [Matthew Esmond White](matthew-esmond-white.md) died **1866** in Car
 
 ## Evidence
 
+- [Carlow baptisms, 1837–1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md): mother of five children, including William.
 **Tree id:**
 - **treeId** **I328** — union **F157**.
 - [Gravestone at Holy Cross, Killeshin (transcription)](../sources/corpus/killeshin-holy-cross-white-byrne-gravestone/reference.md): names her as born Byrne and wife of Dr Mathew Esmonde White.

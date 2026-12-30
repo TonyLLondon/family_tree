@@ -15,6 +15,7 @@ Trademark register (Supplemento ordinario, **14 December 1932**, p. 84): **Nicol
 ## Transcript
 
 - [Italian](transcription-peristeridis-mzs-1932.it.md)
+- [English translation](translation-peristeridis-mzs-1932.en.md)
 
 ## People
 

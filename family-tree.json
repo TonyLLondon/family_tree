@@ -147,11 +147,10 @@
       "spouseUnionIds": [
         "F52"
       ],
-      "birthDate": "Q2 1855",
+      "birthDate": "14 APR 1855",
       "birthPlace": "Tolleshunt Knights, Essex, England",
       "personPage": "people/alma-newcomb-i106.md",
-      "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "sex": "F"
     },
     "I107": {
       "id": "I107",
@@ -561,14 +560,13 @@
       "spouseUnionIds": [
         "F67"
       ],
-      "birthDate": "1844-05",
+      "birthDate": "1843",
       "deathDate": "1931",
       "birthPlace": "Carlow Town, County Carlow, Ireland",
       "deathPlace": "Tralee, County Kerry, Ireland",
       "personPage": "people/william-obyrne-white.md",
       "role": "Military surgeon",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed",
       "residences": [
         {
           "place": "Jabalpur, India",
@@ -901,7 +899,13 @@
       ],
       "personPage": "people/barbara-rutershauer.md",
       "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1662"
+        }
+      ]
     },
     "I155": {
       "id": "I155",
@@ -1083,7 +1087,13 @@
         "F84"
       ],
       "personPage": "people/zacharias-schuemperli.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1608–1625"
+        }
+      ]
     },
     "I168": {
       "id": "I168",
@@ -1093,7 +1103,13 @@
         "F84"
       ],
       "personPage": "people/barbel-weber.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1608"
+        }
+      ]
     },
     "I169": {
       "id": "I169",
@@ -1138,7 +1154,13 @@
         "F86"
       ],
       "personPage": "people/wendel-rutishauser.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Langrickenbach, Thurgau, Switzerland",
+          "period": "1628"
+        }
+      ]
     },
     "I172": {
       "id": "I172",
@@ -1148,7 +1170,13 @@
         "F86"
       ],
       "personPage": "people/adelheit-claarer.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Langrickenbach, Thurgau, Switzerland",
+          "period": "1628"
+        }
+      ]
     },
     "I173": {
       "id": "I173",
@@ -1609,10 +1637,9 @@
         "F103"
       ],
       "birthDate": "ABT 1836",
-      "birthPlace": "Luton, Hertfordshire, England",
+      "birthPlace": "Harpenden, Hertfordshire, England",
       "personPage": "people/david-fensom-i202.md",
-      "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "sex": "M"
     },
     "I203": {
       "id": "I203",
@@ -1710,8 +1737,9 @@
         "F105"
       ],
       "sex": "M",
-      "birthPlace": "St Albans, Hertfordshire, England",
-      "personPage": "people/william-fensom-i210.md"
+      "birthPlace": "Caddington, Hertfordshire, England",
+      "personPage": "people/william-fensom-i210.md",
+      "birthDate": "~1801"
     },
     "I211": {
       "id": "I211",
@@ -1723,7 +1751,6 @@
       "birthDate": "ABT 1802",
       "birthPlace": "Luton, Bedfordshire, England, United Kingdom",
       "sex": "F",
-      "birthLinkStatus": "unconfirmed",
       "personPage": "people/ann-brown-i211.md"
     },
     "I212": {
@@ -1856,7 +1883,13 @@
         "F110"
       ],
       "sex": "F",
-      "personPage": "people/elizabeth-i222.md"
+      "personPage": "people/elizabeth-i222.md",
+      "residences": [
+        {
+          "place": "Luton, Bedfordshire, England",
+          "period": "1796–1810"
+        }
+      ]
     },
     "I223": {
       "id": "I223",
@@ -3630,7 +3663,13 @@
       "personPage": "people/francisco-cerpa-i348.md",
       "role": "1909 index; two 1887 Francisco Antonio Cerpa homonyms (insc 113/119) unlinked; matrimonio 59 decisive; F267 unconfirmed",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "residences": [
+        {
+          "place": "Chanco, Maule, Chile",
+          "period": "1909"
+        }
+      ]
     },
     "I349": {
       "id": "I349",
@@ -3646,7 +3685,13 @@
       "personPage": "people/ana-gonzalez-i349.md",
       "role": "1889/267 libro 3 birth acta not yet on audited FS frame; vitals hypothesis from index",
       "sex": "F",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "residences": [
+        {
+          "place": "Chanco, Maule, Chile",
+          "period": "1909"
+        }
+      ]
     },
     "I35": {
       "id": "I35",
@@ -4019,7 +4064,13 @@
       ],
       "deathDate": "1622",
       "personPage": "people/nicholas-stackpole.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Limerick, Ireland",
+          "period": "1622"
+        }
+      ]
     },
     "I375": {
       "id": "I375",
@@ -4039,7 +4090,13 @@
         "F177"
       ],
       "personPage": "people/denis-macmahon.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Clonagh, County Clare, Ireland",
+          "period": ""
+        }
+      ]
     },
     "I377": {
       "id": "I377",
@@ -4069,7 +4126,13 @@
         "F179"
       ],
       "personPage": "people/alexander-omoore.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Ballina, County Kildare, Ireland",
+          "period": ""
+        }
+      ]
     },
     "I38": {
       "id": "I38",
@@ -7108,7 +7171,13 @@
         "F215"
       ],
       "personPage": "people/mary-thompson-i603.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Whitechapel, London, England",
+          "period": "1768"
+        }
+      ]
     },
     "I604": {
       "id": "I604",
@@ -7133,7 +7202,13 @@
         "F216"
       ],
       "personPage": "people/wife-of-abraham-glascock-i605.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Bishop's Stortford, Hertfordshire, England",
+          "period": "1733–1736"
+        }
+      ]
     },
     "I608": {
       "id": "I608",
@@ -7189,7 +7264,13 @@
         "F219"
       ],
       "personPage": "people/catherine-rees-briton-ferry.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Briton Ferry, Glamorgan, Wales",
+          "period": "1794"
+        }
+      ]
     },
     "I613": {
       "id": "I613",
@@ -7233,7 +7314,13 @@
         "F221"
       ],
       "personPage": "people/jane-stephen-i616.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Llandybie, Carmarthenshire, Wales",
+          "period": "1790"
+        }
+      ]
     },
     "I617": {
       "id": "I617",
@@ -7542,7 +7629,13 @@
         "Christine Nerpin"
       ],
       "personPage": "people/christine-nerfin.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Céligny, Geneva, Switzerland",
+          "period": "1720–1732"
+        }
+      ]
     },
     "I641": {
       "id": "I641",
@@ -7576,7 +7669,13 @@
         "F233"
       ],
       "personPage": "people/francoise-mestral.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Céligny, Geneva, Switzerland",
+          "period": "1688"
+        }
+      ]
     },
     "I644": {
       "id": "I644",
@@ -7631,7 +7730,13 @@
         "Jeane Marechal Montagnon"
       ],
       "personPage": "people/jeane-marechal.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Aubonne, Vaud, Switzerland",
+          "period": "1742"
+        }
+      ]
     },
     "I648": {
       "id": "I648",
@@ -7646,6 +7751,10 @@
         {
           "place": "Vufflens-la-Ville, Vaud, Switzerland",
           "period": "1664–1676"
+        },
+        {
+          "place": "Vufflens-la-Ville, Vaud, Switzerland",
+          "period": "1664–1667"
         }
       ],
       "alsoKnownAs": [
@@ -7789,7 +7898,13 @@
         "F243"
       ],
       "personPage": "people/lettuce-llywel.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Llywel, Breconshire, Wales",
+          "period": "1794–1795"
+        }
+      ]
     },
     "I661": {
       "id": "I661",
@@ -7799,7 +7914,13 @@
         "F244"
       ],
       "personPage": "people/morgan-i661.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Llywel, Breconshire, Wales",
+          "period": "1776"
+        }
+      ]
     },
     "I662": {
       "id": "I662",
@@ -7809,7 +7930,13 @@
         "F244"
       ],
       "personPage": "people/rachel-i662.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Llywel, Breconshire, Wales",
+          "period": "1776"
+        }
+      ]
     },
     "I656": {
       "id": "I656",
@@ -7830,7 +7957,13 @@
         "F245"
       ],
       "personPage": "people/george-busse-elder.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Tallinn, Estonia",
+          "period": "1726–1739"
+        }
+      ]
     },
     "I681": {
       "id": "I681",
@@ -7840,7 +7973,13 @@
         "F245"
       ],
       "personPage": "people/anna-margaretha-bohm.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Tallinn, Estonia",
+          "period": "1726–1739"
+        }
+      ]
     },
     "I682": {
       "id": "I682",
@@ -7914,7 +8053,13 @@
         "F248"
       ],
       "personPage": "people/dorothea-brueschwiler.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1697"
+        }
+      ]
     },
     "I688": {
       "id": "I688",
@@ -8651,6 +8796,16 @@
         "Rose Marguerite Cardinaux",
         "Jeane Cardinaux",
         "Marguerite Cardenau"
+      ],
+      "residences": [
+        {
+          "place": "Savigny, Vaud, Switzerland",
+          "period": "1735"
+        },
+        {
+          "place": "Lutry, Vaud, Switzerland",
+          "period": "1742"
+        }
       ]
     },
     "I758": {
@@ -8661,7 +8816,13 @@
         "F276"
       ],
       "sex": "M",
-      "personPage": "people/nicolas-dumont.md"
+      "personPage": "people/nicolas-dumont.md",
+      "residences": [
+        {
+          "place": "Grancy, Vaud, Switzerland",
+          "period": "1726"
+        }
+      ]
     },
     "I759": {
       "id": "I759",
@@ -8674,6 +8835,12 @@
       "personPage": "people/christine-michod.md",
       "alsoKnownAs": [
         "Cristine Michod"
+      ],
+      "residences": [
+        {
+          "place": "Grancy, Vaud, Switzerland",
+          "period": "1726"
+        }
       ]
     },
     "I760": {
@@ -8688,7 +8855,13 @@
       "birthPlace": null,
       "deathPlace": null,
       "personPage": "people/james-buckley-i760.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Inchigeelagh, County Cork, Ireland",
+          "period": "1819"
+        }
+      ]
     },
     "I761": {
       "id": "I761",
@@ -8702,7 +8875,13 @@
       "birthPlace": null,
       "deathPlace": null,
       "personPage": "people/margaret-murphy-i761.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Inchigeelagh, County Cork, Ireland",
+          "period": "1819"
+        }
+      ]
     },
     "I762": {
       "id": "I762",
@@ -8728,7 +8907,13 @@
       "birthDate": null,
       "deathDate": null,
       "personPage": "people/john-beck-i763.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Grayrigg, Westmorland, England",
+          "period": "1679–1687"
+        }
+      ]
     },
     "I764": {
       "id": "I764",
@@ -8764,7 +8949,13 @@
       "birthDate": null,
       "deathDate": null,
       "personPage": "people/helena-bruewschwyler.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1596"
+        }
+      ]
     },
     "I767": {
       "id": "I767",
@@ -8774,7 +8965,13 @@
         "F282"
       ],
       "personPage": "people/philip-glascock-i767.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Bishop's Stortford, Hertfordshire, England",
+          "period": "1703"
+        }
+      ]
     },
     "I768": {
       "id": "I768",
@@ -8784,7 +8981,13 @@
         "F64"
       ],
       "personPage": "people/margherita-canova.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Zadar, Croatia",
+          "period": "1732–1736"
+        }
+      ]
     },
     "I769": {
       "id": "I769",
@@ -8818,7 +9021,13 @@
         "F284"
       ],
       "personPage": "people/margaretha-nater.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1703"
+        }
+      ]
     },
     "I772": {
       "id": "I772",
@@ -8828,7 +9037,13 @@
         "F285"
       ],
       "personPage": "people/hanss-caspar-keller.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1696"
+        }
+      ]
     },
     "I773": {
       "id": "I773",
@@ -8838,7 +9053,13 @@
         "F285"
       ],
       "personPage": "people/elsbeth-ruegger.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1696"
+        }
+      ]
     },
     "I774": {
       "id": "I774",
@@ -8861,7 +9082,13 @@
         "F286"
       ],
       "personPage": "people/anna-marstetter.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1660–1667"
+        }
+      ]
     },
     "I776": {
       "id": "I776",
@@ -8871,7 +9098,13 @@
         "F287"
       ],
       "personPage": "people/barttli-jung.md",
-      "sex": "M"
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1631"
+        }
+      ]
     },
     "I777": {
       "id": "I777",
@@ -8881,7 +9114,13 @@
         "F287"
       ],
       "personPage": "people/barbel-schmidhusser.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sulgen, Thurgau, Switzerland",
+          "period": "1631"
+        }
+      ]
     },
     "I778": {
       "id": "I778",
@@ -8930,7 +9169,7 @@
     "I782": {
       "id": "I782",
       "displayName": "Denise REGAMAY",
-      "birthUnionId": null,
+      "birthUnionId": "F291",
       "spouseUnionIds": [
         "F238"
       ],
@@ -8944,7 +9183,29 @@
           "place": "Vufflens-la-Ville, Vaud, Switzerland",
           "period": "1664"
         }
-      ]
+      ],
+      "birthDate": "~1626",
+      "birthPlace": "Lausanne, Vaud, Switzerland"
+    },
+    "I783": {
+      "id": "I783",
+      "displayName": "Bernardin REGAMEY",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F291"
+      ],
+      "personPage": "people/bernardin-regamey.md",
+      "sex": "M"
+    },
+    "I784": {
+      "id": "I784",
+      "displayName": "Jehanne COPPET",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F291"
+      ],
+      "personPage": "people/jehanne-coppet.md",
+      "sex": "F"
     }
   },
   "unions": {
@@ -12191,6 +12452,16 @@
         "I779"
       ],
       "marriageDate": null
+    },
+    "F291": {
+      "id": "F291",
+      "partnerIds": [
+        "I783",
+        "I784"
+      ],
+      "childIds": [
+        "I782"
+      ]
     }
   },
   "graph": {
@@ -17552,6 +17823,22 @@
         "id": "I782",
         "kind": "person",
         "label": "Denise REGAMAY"
+      },
+      {
+        "id": "I783",
+        "kind": "person",
+        "label": "Bernardin REGAMEY"
+      },
+      {
+        "id": "I784",
+        "kind": "person",
+        "label": "Jehanne COPPET"
+      },
+      {
+        "id": "F291",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       }
     ],
     "edges": [
@@ -22564,6 +22851,21 @@
         "from": "I782",
         "to": "F238",
         "kind": "spouse"
+      },
+      {
+        "from": "I783",
+        "to": "F291",
+        "kind": "spouse"
+      },
+      {
+        "from": "I784",
+        "to": "F291",
+        "kind": "spouse"
+      },
+      {
+        "from": "F291",
+        "to": "I782",
+        "kind": "descent"
       }
     ]
   }

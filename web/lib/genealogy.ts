@@ -103,36 +103,6 @@ export type AncestorNode = {
   mother: AncestorNode | null;
 };
 
-export function getGenerationCount(tree: FamilyTree): number {
-  const gen = new Map<string, number>();
-  const roots = Object.keys(tree.people).filter((id) => {
-    const p = tree.people[id];
-    return !p.birthUnionId || !(p.birthUnionId in tree.unions);
-  });
-  const queue = roots.map((id) => {
-    gen.set(id, 0);
-    return id;
-  });
-  let head = 0;
-  while (head < queue.length) {
-    const pid = queue[head++];
-    const p = tree.people[pid];
-    for (const uid of p.spouseUnionIds ?? []) {
-      const u = tree.unions[uid];
-      if (!u) continue;
-      for (const cid of u.childIds ?? []) {
-        if (!gen.has(cid)) {
-          gen.set(cid, gen.get(pid)! + 1);
-          queue.push(cid);
-        }
-      }
-    }
-  }
-  let max = 0;
-  gen.forEach((v) => { if (v > max) max = v; });
-  return max + 1;
-}
-
 export function getYearSpan(tree: FamilyTree): number {
   let min = Infinity;
   let max = -Infinity;

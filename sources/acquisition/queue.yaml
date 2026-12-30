@@ -38,6 +38,20 @@ items:
     corpus_slug: 1939-register-coolbear-household-islington
     notes: "Household filed from the index transcript; scan not held."
 
+  - id: 1891-census-cushen-dowlais-continuation-page
+    title: "1891 census: page after RG 12/4438 p. 50 (David Cushen household, schedule 57)"
+    status: open
+    priority: P3
+    corpus_slug: 1891-census-david-cushen-household-dowlais
+    notes: "The held page ends before Elizabeth Lilian Cushen (direct ancestor); she rests on the index."
+
+  - id: 1901-census-lewis-aberdare-continuation-page
+    title: "1901 census: page after RG 13/5035 p. 40 (David John Lewis household, schedule 242)"
+    status: open
+    priority: P3
+    corpus_slug: 1901-census-aberdare-david-john-lewis
+    notes: "The held page ends after the head and wife; Samuel Lewis (direct ancestor) rests on the index."
+
   # —— Saginian / Persia ——
   - id: tna-fo-749-34-cormick-tamar-marriage-1850
     title: TNA FO 749/34 — Tabriz marriage register f.1 (Cormick × Tamar, 1850)
@@ -539,6 +553,7 @@ items:
     title: Germany — Schweinau / Ohrdruf parish (Vater Erbe chain)
     status: open
     legacy_ref: sources/wishlist/erbe-baltic-german-line.md
+    notes: "Archion volumes, images behind a paid account (29 Dec 2026): Ohrdruf St. Michaelis baptisms 1618-1722 (Georg Christian Erbe, 1714) and marriages 1711-1760 (Korber, c. 1735); Nuernberg St. Leonhard baptisms 1623-1685 (Hanns Erbe, c. 1680) and marriages 1703-1774 (Nabgten, c. 1705). Search log: research/unsourced-erbe-2026.md."
 
   - id: erbe-louise-stump-1910-tallinn-obit
     title: DIGAR — Louise Stump ~1910 Tallinn obituary
@@ -800,16 +815,26 @@ items:
       practical: Record 4VCL-P2W2, image 3:1:3QS7-9964-6F42; FamilySearch Centre or affiliate library only
 
   # —— Ireland ——
+  - id: 1843-baptism-william-white-carlow-image
+    title: "Carlow Catholic parish register: baptism of William White, 29 September 1843"
+    status: open
+    priority: P3
+    notes: "Entry crop filed; 29 Sept William line read as Arthur/Mary Pollerton — need line matching index (Mathew White/Cath Byrne) or FS image ARK."
+    corpus_slug: 1843-baptism-william-white-carlow
+    access:
+      repository: nli
+      site: Dublin
+      practical: scripts/nli_registers.py capture vtls000634426
   - id: shea-iveleary-baptism-1856-nli-register
     title: Cornelius Shea — Iveleary (Inchigeelagh) baptism register page, 19 September 1856
-    status: blocked
+    status: open
     priority: P3
-    blocked_reason: registers.nli.ie disallows Claude user agents in robots.txt and answered 403 on 29 December 2026. No automated requests to that site. Index entry held.
+    notes: "Folio 54 entry crop filed; 19 Sept Cornelius read as Mich. Leary/Mary Buckley vs index Shea/Norry Buckley — resolve identification."
     corpus_slug: 1856-baptism-cornelius-shea-iveleary
     access:
       repository: nli
       site: Dublin
-      practical: National Library of Ireland Catholic parish registers, viewed in person or by a person online
+      practical: scripts/nli_registers.py capture vtls000634160
 
   - id: shea-buckley-marriage-1841-fsc
     title: Shea × Buckley — marriage register image, County Cork, 23 February 1841
@@ -1160,6 +1185,47 @@ items:
       site: Swiss libraries; second-hand copies are offered by booksellers
       practical: "Printed book, 416 pages."
 
+  - id: brabin-regamey-baptism-1652-image
+    title: "Baptism of Jaques Brabin, son of Abraha Brabin and Denise Regamey, 25 January 1652"
+    status: open
+    priority: P3
+    legacy_ref: research/jean-montagnon-marriage-search.md
+    notes: "Index 6NQF-GSJ4; image ARK 3:1:3Q9M-CSVW-MXQ1. Parish not indexed; not in the Lausanne (ACV Eb 71/3) or Vallorbe (Eb 130/1) registers, and Cossonay has a gap for 1652. Possibly the earlier family of Denise Regamay, partner of Jean Montagnon."
+    access:
+      repository: familysearch-center
+      site: any FamilySearch Center or affiliate library
+      practical: "Image restricted to FamilySearch Centers and affiliates (29 Dec 2026)."
+
+  - id: 1851-census-fensom-harpenden-image
+    title: "1851 census image: Fensom household, Harpenden"
+    status: open
+    priority: P3
+    legacy_ref: ""
+    notes: "Index filed in corpus/1851-census-fensom-harpenden; image 3:1:3Q9M-CSQ7-2SP1-R."
+    access:
+      repository: familysearch-center
+      site: https://www.familysearch.org/ark:/61903/1:1:SGPF-TV6
+      practical: "Open at a FamilySearch Center or affiliate library."
+  - id: 1821-marriage-fensom-brown-image
+    title: "Marriage register image: William Fensom and Ann Brown, 14 June 1821"
+    status: open
+    priority: P3
+    legacy_ref: ""
+    notes: "Parish and witnesses wanted; image 3:1:3QS7-L9K1-ZKBL."
+    access:
+      repository: familysearch-center
+      site: https://www.familysearch.org/ark:/61903/1:1:QP3W-L2XX
+      practical: "Open at a FamilySearch Center or affiliate library."
+  - id: 1844-marriage-coolbear-gridley-image
+    title: "Essex marriage register image: George Coolbear and Ann Gridley, 7 July 1844"
+    status: open
+    priority: P2
+    legacy_ref: ""
+    notes: "Should name George's father; image 3:1:S3HY-DTPQ-VPS."
+    access:
+      repository: familysearch-center
+      site: https://www.familysearch.org/ark:/61903/1:1:XK8H-TJ6
+      practical: "Open at a FamilySearch Center or affiliate library."
   - id: sulgen-bartli-jung-burial-1631-image
     title: "Sulgen Reformed register film DGS 4104443 — marriages 1623-1635 (Barttli Jung × Barbel Schmidhusser), baptisms 1590-1609, burial of Bartli Jung 1631"
     status: open

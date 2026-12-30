@@ -1,20 +1,16 @@
 ---
 title: "Il Piccolo Oct 1923 — A. Zerauschek Zara advertisements"
-source_file: ../../../../media/docs/internet-archive/zerauschek/piccolo-1923-10-26-page-6.png
+source_file: ../../../media/docs/internet-archive/zerauschek/piccolo-1923-10-26-page-6.png
 language: it
 publication: "Il Piccolo di Trieste"
 year: 1923
 person: antonio-zerauschek
 ---
 
-# A. ZERAUSCHEK — ZARA (26–28 October 1923)
+# Pattiera & Zerauschek — vendita del motoveliero "Lampo" (26–28 ottobre 1923)
 
-**26 October 1923** (*Il Piccolo*, p. 6):
+The same notice appears in the issues of 26, 27 and 28 October 1923:
 
-> A. **ZERAUSCHEK — ZARA**. Deposito allevamento cavalli di **Prestranek** e **Lipizza**. … VENDITA DI QUERCIE …
+> La ditta Pattiera & Zerauschek in liquidazione, Zara, mette in vendita il motoveliero "LAMPO". Per offerte e informazioni rivolgersi presso **A. ZERAUSCHEK - ZARA**.
 
-**27 October 1923** — see [piccolo-1923-10-27 corpus](../piccolo-1923-10-27-zerauschek-zara-ad/).
-
-**28 October 1923** (*Il Piccolo*, p. 8):
-
-> A. **ZERAUSCHEK — ZARA**. **LIQUORI FINISSIMI** — Ananas, Cognac all'uovo, Anicette, Curacao, Arancio, Kimmel, Altvater, **Maraschino** …
+The advertisements printed below it (horse depot and oak sale on 26 and 27 October, *Liquori finissimi* on 28 October) belong to other advertisers.

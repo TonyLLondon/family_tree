@@ -7,7 +7,7 @@
 
 | Finding | IA identifier | Action |
 |---------|---------------|--------|
-| **Mandamus — full *Dental Digest* Aug 1902** with court caption **Propte Ex. Rel. ETIENNE STUMP** | `sim_dental-digest_the-dental-digest_1902-08_8_8` | **New corpus** [1902-dental-digest-etienne-stump-mandamus](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/) + PNGs in `media/docs/internet-archive/etienne-stump/` |
+| **Mandamus — full *Dental Digest* Aug 1902** with court caption **People Ex. Rel. ETIENNE STUMP** | `sim_dental-digest_the-dental-digest_1902-08_8_8` | **New corpus** [1902-dental-digest-etienne-stump-mandamus](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/) + PNGs in `media/docs/internet-archive/etienne-stump/` |
 | ***Savushun* (Ghanoonparvar trans.) — “Dr. Schtomp” / false teeth** | `savushunnovelabo00dani` p.396 OCR | Confirms repo scan [pp. 366–367](../sources/corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/); IA borrow link added to `reference.md` |
 
 ## Chicago / US (already held + IA corroboration)

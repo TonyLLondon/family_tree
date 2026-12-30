@@ -290,17 +290,6 @@
       "hrefLabel": "Pahlavi athletics notice"
     },
     {
-      "id": "ficd",
-      "date": "1924-11-08",
-      "dateLabel": "8 November, year unsettled",
-      "place": "Tehran",
-      "title": "International College of Dentists fellowship",
-      "summary": "The faculty-journal facsimile is made out to E. M. Stump, Teheran, and dated 8 November. The printed year has been read as 1924; later Persian summaries give 1308 / 1929. The college itself was founded in 1927.",
-      "status": "uncertain",
-      "href": "/sources/irdc-etienne-stump-dental-magazine-1344",
-      "hrefLabel": "Diploma facsimile"
-    },
-    {
       "id": "fisherabad-fifth",
       "date": "1925-08-13",
       "dateLabel": "13 August 1925",
@@ -387,6 +376,17 @@
       "status": "reported",
       "href": "/people/jean-stump",
       "hrefLabel": "Jean Stump"
+    },
+    {
+      "id": "ficd",
+      "date": "1929-11-08",
+      "dateLabel": "8 November 1929",
+      "place": "Tehran",
+      "title": "International College of Dentists fellowship",
+      "summary": "The faculty-journal facsimile is made out to E. M. Stump, Teheran, and dated 8 November 1929, which agrees with the 1308 given in later Persian summaries.",
+      "status": "confirmed",
+      "href": "/sources/irdc-etienne-stump-dental-magazine-1344",
+      "hrefLabel": "Diploma facsimile"
     },
     {
       "id": "tashviq-satire",

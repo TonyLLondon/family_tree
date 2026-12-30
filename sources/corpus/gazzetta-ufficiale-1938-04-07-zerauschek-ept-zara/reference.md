@@ -2,7 +2,7 @@
 
 ## Summary
 
-Official notice listing **Antonio Zerauschek, son of Antonio**, as **presidente E.P.T.** (Ente Provinciale del Turismo) for **Zara**. Confirms his public role in interwar Zadar tourism alongside his commercial and industrial profile.
+Official notice listing **Antonio Zerauschek, son of Antonio**, as **presidente E.P.T.** (Ente Provinciale del Turismo) for **Zara**. Confirms his public role in interwar Zadar tourism.
 
 ## Provenance
 
@@ -15,6 +15,7 @@ Official notice listing **Antonio Zerauschek, son of Antonio**, as **presidente 
 ## Transcript
 
 - [Italian extract](transcription-zerauschek-ept-1938.it.md)
+- [English translation](translation-zerauschek-ept-1938.en.md)
 
 ## People
 

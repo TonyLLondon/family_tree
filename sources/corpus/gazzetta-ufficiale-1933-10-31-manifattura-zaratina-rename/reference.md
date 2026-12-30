@@ -14,6 +14,7 @@ Trademark transfer (**31 October 1933**, n. 253): marchio n. **38013** (*sigaret
 ## Transcript
 
 - [Italian](transcription-manifattura-zaratina-rename-1933.it.md)
+- [English translation](translation-manifattura-zaratina-rename-1933.en.md)
 
 ## People
 

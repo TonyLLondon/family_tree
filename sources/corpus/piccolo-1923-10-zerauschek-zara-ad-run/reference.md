@@ -2,7 +2,7 @@
 
 ## Summary
 
-Three consecutive *Il Piccolo* issues carry **A. ZERAUSCHEK — ZARA** contact lines: **26 Oct** (horse breeding, Prestranek/Lipizza); **27 Oct** (existing corpus); **28 Oct** (fine liquors — Ananas, Cognac, Maraschino, etc.).
+Three consecutive *Il Piccolo* issues (**26, 27 and 28 October 1923**) carry one notice: the firm **Pattiera & Zerauschek**, Zara, in liquidation, offers the motor sailer **"Lampo"** for sale, with enquiries to **A. ZERAUSCHEK - ZARA**. [Crop of the notice](../../../media/docs/internet-archive/zerauschek/piccolo-1923-10-26-lampo-sale-notice.png).
 
 ## Provenance
 
@@ -15,6 +15,7 @@ Three consecutive *Il Piccolo* issues carry **A. ZERAUSCHEK — ZARA** contact l
 ## Transcript
 
 - [Italian](transcription-zerauschek-zara-ads-1923.it.md)
+- [English translation](translation-zerauschek-zara-ads-1923.en.md)
 
 ## People
 

@@ -2,7 +2,7 @@
 
 ## Summary
 
-Earliest standalone **A. ZERAUSCHEK** listing: **Ufficio Cambio**, Zara, tel. 48 (exchange bureau established 1826).
+**A. ZERAUSCHEK** advertisement, also carried in the 1923 guide: **Ufficio Cambio**, Zara, tel. 48 (exchange bureau established 1826).
 
 ## Provenance
 
@@ -15,6 +15,7 @@ Earliest standalone **A. ZERAUSCHEK** listing: **Ufficio Cambio**, Zara, tel. 48
 ## Transcript
 
 - [Italian](transcription-ufficio-cambio-1924.it.md)
+- [English translation](translation-ufficio-cambio-1924.en.md)
 
 ## People
 

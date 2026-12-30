@@ -1,6 +1,6 @@
 # Guida di Trieste — Ausonia / A. Zerauschek (1932–1947 sweep)
 
-Internet Archive **full-text OCR** sweep for shelved *Guida di Trieste e dell’Istria* years after the 1931 and 1940–1941 ingests. Each year lists **rag. Vincenzo Grassi** as representative of **Fabbrica «Ausonia» A. Zerauschek di Zara** (Trieste office; Zara factory).
+Internet Archive **full-text OCR** sweep for shelved *Guida di Trieste e dell’Istria* years after the 1931 and 1940–1941 ingests. Each year lists **rag. Vincenzo Crassi** as representative of **Fabbrica «Ausonia» A. Zerauschek di Zara** (Trieste office; Zara factory).
 
 ## Year → excerpt artifacts
 

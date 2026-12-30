@@ -14,18 +14,20 @@ export type SourceBrowseCategory =
   | "death"
   | "birth"
   | "military"
-  | "newspaper"
-  | "book"
-  | "web"
   | "legal"
+  | "newspaper"
   | "photo"
+  | "book"
+  | "directory"
+  | "archive"
+  | "web"
+  | "other"
+  | "tree"
   | "index"
-  | "note"
-  | "other";
+  | "note";
 
-const ORDER: SourceBrowseCategory[] = [
-  "index",
-  "note",
+/** Records first, other people's trees and our own notes last. */
+export const SOURCE_CATEGORY_ORDER: SourceBrowseCategory[] = [
   "census",
   "parish-register",
   "baptism",
@@ -34,17 +36,20 @@ const ORDER: SourceBrowseCategory[] = [
   "death",
   "birth",
   "military",
-  "newspaper",
-  "book",
-  "web",
   "legal",
+  "newspaper",
   "photo",
+  "book",
+  "directory",
+  "archive",
+  "web",
   "other",
+  "tree",
+  "index",
+  "note",
 ];
 
 export const SOURCE_CATEGORY_LABEL: Record<SourceBrowseCategory, string> = {
-  index: "Multi-record indexes",
-  note: "Notes & pointers",
   census: "Census",
   "parish-register": "Parish registers",
   baptism: "Baptism",
@@ -53,52 +58,112 @@ export const SOURCE_CATEGORY_LABEL: Record<SourceBrowseCategory, string> = {
   death: "Death",
   birth: "Birth",
   military: "Military & service",
-  newspaper: "Newspapers & periodicals",
-  book: "Books & chapters",
-  web: "Web captures",
   legal: "Legal & wills",
+  newspaper: "Newspapers & periodicals",
   photo: "Photographs",
-  other: "Other documents",
+  book: "Books & articles",
+  directory: "Directories & lists",
+  archive: "Archive files",
+  web: "Web pages",
+  other: "Other",
+  tree: "Family trees",
+  index: "Several records",
+  note: "Research notes",
 };
 
-export function sourceCategorySortIndex(cat: SourceBrowseCategory): number {
-  const i = ORDER.indexOf(cat);
-  return i === -1 ? ORDER.length : i;
+/** Folder names that mark our own searching and working papers. */
+const NOTE_SLUG =
+  /-search(-|$)|search-20\d\d|coverage-20\d\d|-pass-|-sweep(-20\d\d|$)|followup|url-offline|curl-mirror|footnote-url|-test$|merkblatt|extension-20\d\d|executive-summary|-memo$|connections/;
+const TREE_SLUG = /(^|-)tree(-|$)|geneanet|myheritage|genealog|lineage|ancestors?-chart|parentage|geogen/;
+/** Authored works whose titles mention an event without being a record of one. */
+const AUTHORED_SLUG = /^(uffindell|wright-|iranica|burke-|sadre)/;
+
+/** Folder-name rules, tried in order. An event in the name says more than the file type. */
+const EVENT_RULES: [SourceBrowseCategory, RegExp][] = [
+  ["census", /census|1939-register/],
+  ["baptism", /baptism|christening/],
+  ["marriage", /marriage|matrimoni|licence-bond/],
+  ["burial", /burial|^cemet-/],
+  ["death", /(^|-)(death|deces)(-|$)/],
+  ["birth", /(^|-)(births?|nacimientos)(-|$)/],
+  ["directory", /^guida-.*excerpt|indicateur|directory|dental-register|schematismus|almanach|nomina|victimas|exiliados|exonerados|cartilla|mujeres/],
+  ["newspaper", /examiner|newspaper|newsman|chronicle|piccolo|sun-london|british-press|morning-post|advertiser|globe|reporter|wexford-people|hamshahri|kaveh|revalsche|feuille|the-day|gazzetta|(?<!london-)gazette|herald|missionary-herald|(limerick|dublin|solicitors)-journal|journal-(yverdon|morges)|-times(-|$)|obituary|leader|merthyr-express|holloway-press|free-press|-mail(-|$)|citizen(-|$)|courier|dental-digest|tjednik/],
+  ["military", /army|regiment|london-gazette|royal-scots|silver-star|half-pay/],
+];
+
+/** For records named only by the people in them: the event stated in the title. */
+const TITLE_RULES: [SourceBrowseCategory, RegExp][] = [
+  ["baptism", /\bbaptism|\bchristening/i],
+  ["marriage", /\bmarriage|\bmarried\b/i],
+  ["burial", /\bburial|\bburied\b/i],
+  ["death", /\bdeath\b|\bdied\b/i],
+];
+
+/** Tried after the kind the card or corpus states. */
+const SUBJECT_RULES: [SourceBrowseCategory, RegExp][] = [
+  ["legal", /(^|-)(will|wills|probate|naturalisation|outlawry|court|contract)(-|$)/],
+  ["photo", /portrait|photo|plate|cigarette|postcard|gravestone|certi-ricordi/],
+  ["archive", /^(dazd|arhinet|oesta|qdl|fo-index|irdc|loc-|saaga|russia-armenia|deeds-|its-iro|petition-)/],
+  ["parish-register", /register|church-books|-entries-|quaker|^sulgen|kendal-friends|^fs-glascock/],
+  ["web", /wikipedia|wiki(-|$)|-site-/],
+];
+
+const BOOK_RULES: [SourceBrowseCategory, RegExp][] = [
+  ["book", /^iranica|-ch\d+$|-(1[6-9]|20)\d\d(-|$)|-[0-9a-f]{10}$|^(wikidata|navasargian|ter-hovhaneants|bbld|nypl)|vol\d|pp\d|monograph|dissertation|khatirat|encyclop/],
+];
+
+function firstMatch(rules: [SourceBrowseCategory, RegExp][], slug: string): SourceBrowseCategory | null {
+  return rules.find(([, re]) => re.test(slug))?.[0] ?? null;
 }
 
-function readCorpusYamlKind(corpusSlug: string | null): string | null {
-  if (!corpusSlug) return null;
+export function sourceCategorySortIndex(cat: SourceBrowseCategory): number {
+  const i = SOURCE_CATEGORY_ORDER.indexOf(cat);
+  return i === -1 ? SOURCE_CATEGORY_ORDER.length : i;
+}
+
+function readCorpusYaml(corpusSlug: string | null): Record<string, unknown> {
+  if (!corpusSlug) return {};
   const p = repoPath("sources", "corpus", corpusSlug, "source.yaml");
-  if (!fs.existsSync(p)) return null;
+  if (!fs.existsSync(p)) return {};
   try {
-    const raw = fs.readFileSync(p, "utf8");
-    const { data } = matter(`---\n${raw}\n---`);
-    const d = data as Record<string, unknown>;
-    const k = d.kind ?? d.source_type ?? d.record_type;
-    return typeof k === "string" ? k.toLowerCase() : null;
+    return matter(`---\n${fs.readFileSync(p, "utf8")}\n---`).data as Record<string, unknown>;
   } catch {
-    return null;
+    return {};
   }
 }
 
-function slugTitleHay(slug: string, title: string): string {
-  return `${slug} ${title}`.toLowerCase();
+/** What was saved: a PDF is treated as a publication, a web address as a web page. */
+function savedForm(yaml: Record<string, unknown>): SourceBrowseCategory {
+  const text = JSON.stringify(yaml).toLowerCase();
+  if (text.includes(".pdf")) return "book";
+  if (text.includes("http")) return "web";
+  return "other";
 }
 
 /**
- * One primary category per source row for filtering. Uses card kind, then
- * corpus source.yaml kind, then slug/title heuristics.
+ * One primary category per source row for filtering: our notes and other people's
+ * trees, then the event named in the folder, then the stated kind, then the subject,
+ * and failing all of those the form that was saved.
  */
 export function inferSourceBrowseCategory(slug: string, source: ResolvedSource): SourceBrowseCategory {
   const meta = sourceBrowseMeta(source);
+  if (NOTE_SLUG.test(slug)) return "note";
+  if (TREE_SLUG.test(slug)) return "tree";
   if (meta.startsWith("Index")) return "index";
   if (meta === "Note") return "note";
 
+  const event = AUTHORED_SLUG.test(slug) ? null : firstMatch(EVENT_RULES, slug);
+  if (event) return event;
+
   const fm = source.cardFrontmatter;
-  const kindRaw =
-    (fm?.kind as string | undefined) ?? (fm?.source_type as string | undefined);
-  const fromYaml = readCorpusYamlKind(source.primaryCorpusSlug);
-  const kind = (kindRaw ?? fromYaml ?? "").toLowerCase();
+  const yaml = readCorpusYaml(source.primaryCorpusSlug);
+  const stated =
+    (fm?.kind as string | undefined) ??
+    (fm?.source_type as string | undefined) ??
+    yaml.kind ??
+    yaml.source_type ??
+    yaml.record_type;
+  const kind = typeof stated === "string" ? stated.toLowerCase() : "";
 
   const mapKind: Record<string, SourceBrowseCategory> = {
     census: "census",
@@ -111,29 +176,20 @@ export function inferSourceBrowseCategory(slug: string, source: ResolvedSource):
     "book-chapter": "book",
     book: "book",
     periodical: "newspaper",
-    doc: "other",
+    newspaper: "newspaper",
+    newspaper_article: "newspaper",
+    social_report: "newspaper",
+    "collaborative-tree": "tree",
     photo: "photo",
     image: "photo",
     scan: "photo",
-    pdf: "other",
     web: "web",
-    spreadsheet: "other",
   };
-  if (kind && mapKind[kind]) return mapKind[kind]!;
-
-  const hay = slugTitleHay(slug, source.title);
-  if (/\bcensus\b|rg\d+|ho\d+|piece\s/i.test(hay)) return "census";
-  if (/\bparish\b|\bregister\b|\bchurch\b|\bbanns\b/i.test(hay)) return "parish-register";
-  if (/\bbaptism\b|\bchristening\b/i.test(hay)) return "baptism";
-  if (/\bmarriage\b|\bwedding\b|\bmatrimon/i.test(hay)) return "marriage";
-  if (/\bburial\b|\bburied\b/i.test(hay)) return "burial";
-  if (/\bdeath\b|\bdied\b|\bdeath notice\b/i.test(hay)) return "death";
-  if (/\bbirth\b|\bborn\b/i.test(hay)) return "birth";
-  if (/\barmy\b|\bmilitary\b|\bmedal\b|\bwar\b|\bregiment\b|\bgazette\b/i.test(hay)) return "military";
-  if (/\bnewspaper\b|\bobituary\b|\bnyt\b|\btimes\b|\bherald\b|\bjournal\b/i.test(hay)) return "newspaper";
-  if (/\bbook\b|\bchapter\b|\bhistory\b|\bvolume\b/i.test(hay)) return "book";
-  if (/\bhttp|\.html\b|wikipedia|wiki\b/i.test(hay)) return "web";
-  if (/\bwill\b|\bprobate\b|\bcontract\b|\bcourt\b|\bdeed\b/i.test(hay)) return "legal";
-
-  return "other";
+  return (
+    mapKind[kind] ??
+    firstMatch(SUBJECT_RULES, slug) ??
+    (AUTHORED_SLUG.test(slug) ? null : firstMatch(TITLE_RULES, source.title)) ??
+    firstMatch(BOOK_RULES, slug) ??
+    savedForm(yaml)
+  );
 }

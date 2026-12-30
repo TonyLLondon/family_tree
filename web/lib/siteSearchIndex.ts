@@ -16,6 +16,9 @@ import {
   titleFromSlug,
 } from "@/lib/browse";
 import { getPersonBySlug, loadFamilyTree } from "@/lib/tree";
+import { formatDate } from "@/lib/dates";
+import { buildRelations } from "@/lib/relationship";
+import { readerSummary } from "@/lib/readerSummary";
 import { getAllSourcePageSlugs, resolveSource } from "@/lib/sourceResolver";
 
 const CATEGORY_ORDER = [
@@ -38,6 +41,7 @@ function categoryRank(meta?: string): number {
 export function getSiteSearchItems(): BrowseItem[] {
   const tree = loadFamilyTree();
   const items: BrowseItem[] = [];
+  const relations = buildRelations(tree);
 
   const { title: homeTitle, blurb: homeBlurb } = readVaultIndexCard();
   items.push({
@@ -51,12 +55,12 @@ export function getSiteSearchItems(): BrowseItem[] {
   for (const slug of getPeopleSlugs()) {
     const p = getPersonBySlug(tree, slug);
     const title = p?.displayName ?? titleFromSlug(slug);
-    const parts: string[] = [];
-    if (p?.birthDate) parts.push(`b. ${p.birthDate}`);
-    if (p?.deathDate) parts.push(`d. ${p.deathDate}`);
-    if (p?.birthPlace && !p?.deathDate) parts.push(p.birthPlace);
-    if (p?.id) parts.push(`Tree ${p.id}`);
-    const subtitle = parts.length ? parts.join(" · ") : undefined;
+    const relation = p ? relations.get(p.id) : undefined;
+    const facts: string[] = [];
+    if (p?.birthDate) facts.push(`b. ${formatDate(p.birthDate)}`);
+    if (p?.deathDate) facts.push(`d. ${formatDate(p.deathDate)}`);
+    if (p?.birthPlace && !p?.deathDate) facts.push(p.birthPlace);
+    const subtitle = [relation?.text, facts.join(" · ")].filter(Boolean).join(" — ") || undefined;
     items.push({
       id: `person:${slug}`,
       title,
@@ -97,12 +101,10 @@ export function getSiteSearchItems(): BrowseItem[] {
     const href = `/sources/${encodeURIComponent(slug)}`;
     if (seenSourceHrefs.has(href)) continue;
     seenSourceHrefs.add(href);
-    const parts: string[] = [];
-    if (source.blurb) parts.push(source.blurb);
     items.push({
       id: `source:${href}`,
       title: source.title,
-      subtitle: parts.length ? parts.join(" · ") : undefined,
+      subtitle: readerSummary(source.blurb),
       href,
       meta: "Source",
     });
@@ -114,11 +116,10 @@ export function getSiteSearchItems(): BrowseItem[] {
     const href = `/sources/${segs.map(encodeURIComponent).join("/")}`;
     if (seenSourceHrefs.has(href)) continue;
     seenSourceHrefs.add(href);
-    const pathHint = segs.join("/");
     items.push({
       id: `source:${href}`,
       title,
-      subtitle: blurb ? `${blurb} · ${pathHint}` : pathHint,
+      subtitle: readerSummary(blurb),
       href,
       meta: "Source",
     });

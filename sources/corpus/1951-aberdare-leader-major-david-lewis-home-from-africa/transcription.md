@@ -22,8 +22,8 @@ On behalf of his parents, Major Lewis presented the church with a communion clot
 
 **Notes:**
 
-- Major David John Lewis (1918–2000): treeId I15. Welsh Regiment, Silver Star, Foreign Office in Tripoli, then Colonial Office in Northern Rhodesia (later Zambia). This article fills a gap in his career chronology — the three years with the Foreign Office administering British-occupied Tripolitania before his transfer to Northern Rhodesia.
+- Major David John Lewis (1918–2000): treeId I8. Welsh Regiment, Silver Star, Foreign Office in Tripoli, then Colonial Office in Northern Rhodesia (later Zambia). This article fills a gap in his career chronology — the three years with the Foreign Office administering British-occupied Tripolitania before his transfer to Northern Rhodesia.
 - Samuel Lewis (1887–1967): treeId I17. Named as father, resident at Penydarren Street (previously documented at 32 Penydarren Street).
-- Mrs. Samuel Lewis: Elizabeth Lilian Cushen (treeId I74). The communion cloth "embroidered with lace crocheted by his mother" is notable given Fulvia Lewis's lace collection — an inherited craft interest.
+- Mrs. Samuel Lewis: Elizabeth Lilian Cushen (treeId I28). The communion cloth "embroidered with lace crocheted by his mother" is notable given Fulvia Lewis's lace collection — an inherited craft interest.
 - David Wilson: identified as "the oldest deacon" at Carmel. Named repeatedly in chapel records across this period.
 - Cor Carmel: the chapel choir, conducted by Mr. Llewelyn Jones.

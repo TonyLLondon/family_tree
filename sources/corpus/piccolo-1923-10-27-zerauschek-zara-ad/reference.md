@@ -2,7 +2,7 @@
 
 ## Summary
 
-*Il Piccolo* (Trieste), **27 October 1923** — business contact line **A. ZERAUSCHEK — ZARA** in a classified/notice column. Early public trace of Antonio's commercial presence in Zara (age 34).
+*Il Piccolo* (Trieste), **27 October 1923**: the firm **Pattiera & Zerauschek**, Zara, in liquidation, offers the motor sailer **"Lampo"** for sale, with offers and enquiries to **A. ZERAUSCHEK - ZARA**.
 
 ## Provenance
 
@@ -15,6 +15,7 @@
 ## Transcript
 
 - [Italian extract](transcription-zerauschek-zara-ad-1923.it.md)
+- [English translation](translation-zerauschek-zara-ad-1923.en.md)
 
 ## People
 

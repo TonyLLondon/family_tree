@@ -1789,5 +1789,58 @@
     "lat": 43.1672059,
     "lng": 11.467561,
     "cc": "it"
+  },
+  "Briton Ferry, Glamorgan, Wales": {
+    "lat": 51.6360419,
+    "lng": -3.8216718,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Chanco, Maule, Chile": {
+    "lat": -35.7341836,
+    "lng": -72.5331642,
+    "cc": "cl"
+  },
+  "Langrickenbach, Thurgau, Switzerland": {
+    "lat": 47.5935913,
+    "lng": 9.2472949,
+    "cc": "ch"
+  },
+  "Lutry, Vaud, Switzerland": {
+    "lat": 46.5032766,
+    "lng": 6.6867879,
+    "cc": "ch"
+  },
+  "Savigny, Vaud, Switzerland": {
+    "lat": 46.5384249,
+    "lng": 6.7316194,
+    "cc": "ch"
+  },
+  "Zadar, Croatia": {
+    "lat": 44.1168594,
+    "lng": 15.2353257,
+    "cc": "hr"
+  },
+  "Clonagh, County Clare, Ireland": {
+    "lat": 52.8572575,
+    "lng": -8.9374359,
+    "cc": "ie"
+  },
+  "Lausanne, Vaud, Switzerland": {
+    "lat": 46.5218269,
+    "lng": 6.6327025,
+    "cc": "ch"
+  },
+  "Caddington, Hertfordshire, England": {
+    "lat": 51.8656601,
+    "lng": -0.456191,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Harpenden, Hertfordshire, England": {
+    "lat": 51.8145103,
+    "lng": -0.3549311,
+    "cc": "gb",
+    "nation": "England"
   }
 }

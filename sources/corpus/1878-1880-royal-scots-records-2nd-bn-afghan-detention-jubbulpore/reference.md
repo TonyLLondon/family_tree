@@ -1,6 +1,6 @@
 ## Summary
 
-**2nd Battalion, 1st (Royal) Regiment of Foot (Royal Scots)** at **Jubbulpore**, Central Provinces: arrived **1 March 1877**; ordered home **January 1879** and **January 1880** but **detained in India** by Viceroy telegrams owing to the **Second Anglo-Afghan War**; left Jubbulpore **1 October 1880**. The battalion did **not** deploy to the Afghan frontier.
+**2nd Battalion, 1st (Royal) Regiment of Foot (Royal Scots)** at **Jubbulpore**, Central Provinces: arrived **1 March 1877**; ordered home **January 1879** and **January 1880** but **detained in India** by Viceroy telegrams owing to the **Second Anglo-Afghan War**; left Jubbulpore **1 October 1880**. The history records no Afghan frontier service for the battalion.
 
 Relevant to [William O'Byrne White](../../../people/william-obyrne-white.md) (regimental medical officer; [Gerald](../../../people/gerald-sebastian-white.md) born Jubbulpore **12 February 1878**).
 
@@ -15,9 +15,9 @@ Relevant to [William O'Byrne White](../../../people/william-obyrne-white.md) (re
 
 ## Facsimiles
 
-- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png) — arrival at Jubbulpore, 1 March 1877 (printed p. 494)
-- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png) — Afghan-war detention telegrams (printed p. 495)
-- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p582.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p582.png) — inspection at Jubbulpore, departure October 1880 (printed pp. 495–496)
+- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png) — arrival at Jubbulpore, 1 March 1877 (printed p. 493)
+- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png) — cholera passage (printed p. 494)
+- [records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p582.png](../../../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p582.png) — Afghan-war detention telegrams (printed p. 495); the October 1880 departure is on printed p. 496 (PDF p. 583)
 
 ## Related
 

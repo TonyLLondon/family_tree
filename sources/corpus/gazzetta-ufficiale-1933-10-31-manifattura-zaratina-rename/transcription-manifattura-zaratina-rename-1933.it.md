@@ -1,6 +1,6 @@
 ---
 title: "Gazzetta Ufficiale 1933 — Manifattura Zaratina S.A. rename"
-source_file: ../../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-page.png
+source_file: ../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-page.png
 language: it
 date: 1933-10-31
 ---

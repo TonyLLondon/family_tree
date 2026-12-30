@@ -43,7 +43,7 @@
 
 ## What would settle it
 
-1. The register page for Iveleary, 19 September 1856 (**X33V-CBJL**), read in person or via a reading route. The NLI site is refused and must not be used.
+1. The register entry for 19 September 1856, with parents, townland and sponsors (not yet captured; see [transcription-nli-baptism-1856.md](transcription-nli-baptism-1856.md)).
 2. A civil death record for Cornelius O'Shea, 1929, with age and parents (irishgenealogy.ie civil death index; not yet searched).
 3. A 1901 census return for Cornelius in Monkstown / Carrigaline (census.nationalarchives.ie; not yet searched).
 4. Birth or baptism of Cornelius O'Shea with a Michael and a mother matching the 1892 family, checked against the Donaghmore (6P8H-CSWQ) and Mitchelstown (QL3W-VD4Q) entries.

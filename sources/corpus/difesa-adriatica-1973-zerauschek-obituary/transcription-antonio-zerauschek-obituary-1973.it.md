@@ -3,17 +3,12 @@ title: "Difesa Adriatica — Necrologio: Antonio Zerauschek (1973) — italiano"
 source_file: ../../../../media/docs/Difesa Adriatica 1973 Antonio Zerauschek obituary Zara Florence.jpeg
 language: it
 person: antonio-zerauschek
-transcriber_note: >
-  Testo ricostruito da scansione; OCR (Tesseract, ita) con correzione di refusi,
-  sillabazioni a fine riga e unione di parola spezzate. Un punto nel corpo centrale
-  («non per … economica») era illeggibile nel flusso OCR; integrato come «interesse
-  economico», formulazione usuale in italiano giornalistico.
 ---
 
 # Difesa Adriatica — «Un altro amico ci ha lasciato»
 
 **Testata:** DIFESA ADRIATICA  
-**Battuta:** A. XXVII — N. 3 — 25 marzo–3 aprile 1973  
+**Battuta:** A. XXVII — N. 8 — 25 marzo–3 aprile 1973  
 **Titolo:** UN ALTRO AMICO CI HA LASCIATO  
 **Nome:** ANTONIO ZERAUSCHEK  
 
@@ -35,7 +30,7 @@ La situazione particolarmente favorevole creata con la istituzione del «Porto F
 
 Nonostante gli impegni che gli derivavano dalle sue molteplici attività, che assorbivano gran parte delle sue giornate, Antonio Zerauschek sapeva ben distribuire e dividere il suo tempo libero tra la famiglia e i suoi numerosi amici. Il centro delle sue attenzioni, fuori degli affari, è stata sempre la Sua famiglia e fu marito e padre affettuoso, consigliere ed amico dei propri figli, che lo ricambiarono di pari affetto e di attenzioni, in particolare nell’ultimo più doloroso periodo della sua vita.
 
-Antonio Zerauschek contò anche una larga schiera di amici, legati a Lui non per interesse economico, ma per sincera amicizia, attratti dalla sua cordialità, dalla sua semplicità, dal fascino della sua modestia e della sua innata signorilità: doti che lo fecero accogliere in tutte le sfere della società zaratina.
+Antonio Zerauschek contò anche una larga schiera di amici, legati a Lui non per la sua invidiabile situazione economica, ma per sincera amicizia, attratti dalla sua cordialità, dalla sua semplicità, dal fascino della sua modestia e della sua innata signorilità: doti che lo fecero accogliere in tutte le sfere della società zaratina.
 
 Una delle maggiori soddisfazioni per Lui era quella di poter riunire attorno a sé nella sua sempre accogliente abitazione qualche gruppo dei più cari e fidati amici. Non ho avuto occasione di godere, perché allora assente da Zara, delle riunioni da lui organizzate nella sua bella nuova casa, che si era fatto costruire, secondo i suoi desideri, poco prima dello scoppio della seconda guerra mondiale.
 

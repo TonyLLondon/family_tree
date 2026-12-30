@@ -1,46 +1,32 @@
 ---
 title: "Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili)"
-source_file: ../../../../media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf
+source_file: ../../../media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf
 language: ru
 person: daoud-khan-saginian
 publication: "Дворянские роды Российской империи. Том IV, Князья Царства Грузинского (1998)"
-printed_pages: "197–200"
+printed_pages: "197–198"
 ---
 
-# Князья Сагиновы (Сагинашvili) — excerpt
+# Князья Сагиновы (Сагинашвили) — стр. 197–198
 
-Cleaned from PDF text layer (Internet Archive `4-1998_202212`, repo pages 202–205). Layout columns and table numbers are imperfect in the source file; substantives checked against the spread PNG.
+Расшифровано по изображению стр. 197 и текстовому слою стр. 198; переносы строк сняты. Статья С. В. Думина, таблицу составили кн. Ю. К. Чиковани и С. В. Думин.
 
-## Section header and origin
+САГИНОВЫ (САГИНАШВИЛИ, они же САГИДЗЕ) — кахетинский княжеский род. Возводили свое происхождение к первому дому князей Дадиани, владетелей Мегрелии (см.), на что указывал в 1771 г. в своих письмах к русскому генералу Тотлебену имеретинский царь Соломон I [212б. С.72].
 
-**1713. Иван Барамович (1787–?)**
+Показаны в списке князей Кахети, приложенном к Георгиевскому трактату 1783 г.
 
-**КНЯЗЬЯ САГИНОВЫ (САГИНАШВИЛИ)** — **САГИНОВЫ (САГИНАШВИЛИ)**, also **Kaplanovich (Glakhovich)**, **они же САГИДЗЕ** — Kakhetian princely house. Catherine II raised them; Senate resolution **23 September 1859**; origin traced to the **Dadiani** princes of Mingrelia (per letters of 1771 to General Totleben and King Solomon I). Listed among Kakhetian princes in the appendix to the **Treaty of Georgievsk (1783)**. Enrolled in **Part V** of the Tiflis guberniya genealogical book.
+В Высочайше утвержденных 6 декабря 1850 и 24 июня 1856 гг. списках князей Грузии показаны Мамука Гивиевич, жена его Дарья, дочери их Нина, Ефемия и Тасия (№ 14, 24–26); Андроз (Андарос) Гивиевич, жена его Анна, сыновья их Георгий и Давид (№ 15, 27–28); Паата Зурабович, жена его Марфа, сыновья их Елеазар, Иосиф (Иессе) и Михаил (№ 13, 21–23); Луарсаб Георгиевич (№ 29); вдова Гарсевана Кетевана и сын их Заал (№ 31); Давид Саббович, жена его Евфимия и дочь их Анна (№ 19, 35); Николай Александрович и сестры его Тамара и Наталья (№ 32–35); Григорий Капланович (Глахович) (№ 20) и жена его Екатерина. Определением Сената 23 сентября 1859 г. к роду был сопричислен князь Александр Давидович Сагинов (№ 36 в табл. 112). Внесены в V часть родословной книги Тифлисской губернии [194. С.76].
 
-No arms confirmed in Russia; V. Tsikhinsky assigns the same arms as the Dadiani (tradition of common origin). Genealogy in **table 112**. A separate untitled **Saginov (Saginashvili)** line also exists.
+Род князей Сагиновых не имеет утверждённого в России герба. В. Цихинский приписывает им тот же герб, что и князьям Дадиановым [212б. С.72], вероятно, исходя из традиции общего их происхождения; к сожалению, мы не знаем, действительно ли и князья Сагиновы этим гербом пользовались.
 
-## Named representatives (prose list)
+Их родословная представлена в таблице 112.
 
-- **Lieutenant-General Alexander Dmitrievich Saginov (1808–1887)** — enrolled in Part I of the genealogical book (Highest confirmation **December 1850** and **24 June 1856**). Graduated **Tiflis Noble School**; career officer, lieutenant-general from 1860, deputy commander of troops in Tiflis, Elisavetpol, Baku, and Erivan guberniyas; Knight of many orders; married Princess Varvara Smaragdova Dzhambakurian-Orbeliani, then Princess Elizaveta Chavchavadze (sister of Ilia Chavchavadze); no children, adopted nephew **Ivan Vissarionovich Saginov**.
+Существует также род нетитулованных грузинских дворян Сагиновых (Сагинашвили), внесённый в I часть родословной книги Тифлисской губернии, многие представители которого в XIX–XX вв. получили известность как на военной службе, так и в местном дворянском самоуправлении.
 
-- **Mamuka Givievich** — wife Darija, daughters Nina, Efemia, Tasia (№ 24–26).
+Из рода дворян Сагиновых (Сагинашвили) наиболее известны:
 
-- **Androz (Andaros) Givievich** — wife Anna; sons **Georgii and David (№ 15, 27–28)**.
+Александр Дмитриевич (1808–1887), окончил Тифлисское благородное училище, кадровый военный, генерал-лейтенант. С 1860 г. был заместителем командующего войсками в Тифлисской, Елизаветпольской, Бакинской и Эриванской губерниях. Кавалер многих боевых орденов. Первым браком был женат на княжне Варваре Смарагдовне Джамбакуриан-Орбелиани; она рано умерла; женат вторым браком на княжне Елизавете Григорьевне Чавчавадзе, сестре великого грузинского поэта и общественного деятеля князя Ильи Чавчавадзе. Детей не имел, усыновил племянника Ивана Виссарионовича Сагинова.
 
-- **Psata Zurabovich** — wife Marfa; sons Eleazar, Iosif (Isse), Mikhail (№ 13, 21–23).
+Иван Виссарионович (1825–1909), племянник и приёмный сын предыдущего, генерал-майор, кавалер многих орденов; после отставки тифлисский уездный предводитель дворянства (1897–1903). Был женат на княжне Екатерине Ревазовне Вачнадзе и имел четверых детей.
 
-- **Luarsab Georgievich (№ 29)**.
-
-- **Widow of Garsevan, Ketevana**, and **their son Zaal (№ 31)**.
-
-- **David Sabovich** — wife Efimia; daughter Anna (№ 19, 35).
-
-- **Nikolai Alexandrovich** and sisters Tamara, Natalia (№ 32–35).
-
-- **Grigory** — (entry continues on following pages in full volume).
-
-## Vault reading
-
-- Confirms a documented **princely Saginov / Saginashvili** house with **David** and **Zaal** as recurring given names in **table 112**.
-- **Does not** name parents of **Daoud Khan Saginian** or tie **1811** deserters to a numbered row in this excerpt.
-- **Alexander D. Saginov (1808–1887)** is the same documented officer generation referenced in [surname-saginian.md](../../../topics/surname-saginian.md) as **circumstantial** context for Tiflis noble military education — not proof of shared father **Dmitry** with Daoud (~1790).
+Николай Иванович (1876–1915), сын предыдущего, окончил Тифлисский кадетский корпус (1895), камер-юнкер, предводитель дворянства Тифлисской губернии. Был женат на дворянке Нине Александровне Сагиновой; у них два сына: Александр Николаевич (1904–1976), юрист, и Иван Николаевич (1907–1932).

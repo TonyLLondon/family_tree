@@ -28,7 +28,7 @@ portrait: "media/images/portraits/anna-saginian-fanny-burgess.jpg"
 
 Fanny Burgess was born in Tehran on 9 June 1854, the daughter of [Anna Saginian](anna-saginian.md) and [Edward Burgess](edward-burgess.md). Her life links the British-Armenian diplomatic circle of mid-nineteenth-century Persia with the French engineering household of late Qajar Tehran. She appears under the compound name Fanny Burgess Bottin in the NYPL Burgess papers and on her grave marker in the Tehran Protestant Cemetery.
 
-Fanny and her elder brother John were both baptised at home according to Armenian rites. Their godfather was Ronald Thompson of the British mission, who had also stood for John; John was born around 1852 and died at eighteen months. As an infant Fanny had smallpox in late 1854 and recovered, according to her father's letter.
+Fanny and her elder brother John were both baptised at home according to Armenian rites. Their godfather was Ronald Thompson of the British mission, who had also stood for John; John was born around 1852 and died in November 1853. As an infant Fanny had smallpox in late 1854 and recovered, according to her father's letter.
 
 Her father died in Tabriz in June 1855, after a journey of nearly three months by takhteravan from Tehran. Her mother Anna wrote that he died "when Fanny was three days past one year old", around 12 June 1855. His last wish was that Fanny be taken to his father in England and taught English as soon as she could speak. Anna took her to London to see grandfather [Henry Burgess](henry-burgess.md), who could not support them, and they went back to Tehran.
 

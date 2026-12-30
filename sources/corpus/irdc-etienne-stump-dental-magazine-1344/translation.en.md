@@ -57,7 +57,7 @@ Dr Eshtomp received me with great warmth, but however hard I tried to gather inf
 
 ---
 
-*[This page is largely taken up by a photographic reproduction of Eshtomp's International College of Dentists certificate. Narrow columns of continuation text run on either side.]*
+*[This page holds only a photographic reproduction of Eshtomp's International College of Dentists certificate and its caption.]*
 
 ---
 
@@ -79,7 +79,7 @@ Dr Eshtomp received me with great warmth, but however hard I tried to gather inf
 > **F. I. C. D.**
 >
 > Given under the hands and the Seal of the College,  
-> *[date, handwritten:]* **November 8, 1924**  
+> *[date, handwritten:]* **November 8, 1929**  
 > President · Registrar
 
 ---

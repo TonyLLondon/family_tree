@@ -12,6 +12,7 @@ import { formatDate } from "@/lib/dates";
 import { yearRange } from "@/lib/pedigreeLayout";
 import { repoPath } from "@/lib/paths";
 import { loadPersonTimeline } from "@/lib/personTimeline";
+import { buildRelations } from "@/lib/relationship";
 import { photoInfoForPerson } from "@/lib/photos";
 import { getParents, getSpouses, getChildren, getPersonBySlug, loadFamilyTree, personSlugFromPage } from "@/lib/tree";
 import type { Person } from "@/lib/tree";
@@ -188,7 +189,7 @@ export default async function PersonPage({ params }: Props) {
   const title =
     person?.displayName || formalName || slug.replace(/-/g, " ");
   const subtitle =
-    formalName && formalName !== title ? formalName : null;
+    formalName && formalName.toLowerCase() !== title.toLowerCase() ? formalName : null;
   const role =
     typeof parsed.data.role === "string"
       ? parsed.data.role
@@ -202,6 +203,7 @@ export default async function PersonPage({ params }: Props) {
         ? "unconfirmed parent"
         : null;
   const treeId = typeof parsed.data.treeId === "string" ? parsed.data.treeId : person?.id;
+  const relation = treeId ? buildRelations(tree).get(treeId) : undefined;
   const pInfo = treeId ? photoInfoForPerson(treeId) : null;
   const photo = pInfo?.url ?? null;
   const [father, mother] = treeId ? getParents(tree, treeId) : [null, null];
@@ -255,6 +257,9 @@ export default async function PersonPage({ params }: Props) {
               <h1 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
                 {title}
               </h1>
+              {relation && (
+                <p className="mt-1 text-sm font-semibold text-sky-800">{relation.text}</p>
+              )}
               {subtitle && (
                 <p className="mt-0.5 text-sm font-medium text-zinc-500">
                   {subtitle}

@@ -14,7 +14,7 @@ note: "Chapter follows 'Who Was Dawood Khan Saginashvilli' in the same memoir; f
 # Armen Saginian (2022) — *Who Was My Father*
 
 **Full work:** Armen Saginian, *Thank You, America & Americans* (Xlibris, 2022).  
-**This bundle:** facsimile of **WHO WAS MY FATHER** — Hovsep Sarginian’s introduction, Solomon Khan / Nunya Ter-Ohanian, then **Treaty of Gulistan (24 Oct 1813)** and flight of **Heracles II** with **Colonel David Khan Saginashvilli**, **Captain Gorgin Khan**, **Captain Zali Khan**, and **Crown Prince Alexei**; assignments at Tehran, Isfahan (artillery school), Tabriz (Azerbaijan cavalry); **Mary, Mother of God** cemetery; spread **cuts off** mid-sentence (“I learned that high ranking”). **Page numbers** not visible on scan.
+**This bundle:** facsimile of **WHO WAS MY FATHER** — Hovsep Saginian’s introduction, Solomon Khan / Nunya Ter-Ohanian, then **Treaty of Gulistan (24 Oct 1813)** and flight of **Heracles II** with **Colonel David Khan Saginashvilli**, **Captain Gorgin Khan**, **Captain Zali Khan**, and **Crown Prince Alexei**; assignments at Tehran, Isfahan (artillery school), Tabriz (Azerbaijan cavalry); **Mary, Mother of God** cemetery; spread **cuts off** mid-sentence (“I learned that high ranking”). **Page numbers** not visible on scan.
 
 ## Conflicts and dating (vault)
 

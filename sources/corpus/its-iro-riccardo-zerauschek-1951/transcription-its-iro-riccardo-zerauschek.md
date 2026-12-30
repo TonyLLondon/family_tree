@@ -40,6 +40,7 @@ CM/1: 3 [3 accompanying persons]
 Father: Antonio, late
 Mother: Anna HERENDA
 Entry date: 1.4.1947
+Place & date of completion: TS 17.9.51
 
 A. ZERAUSCHEK
 Religion: Roman Catholic
@@ -47,8 +48,8 @@ Marital Status: Married
 Nationality: Italian
 
 Family members:
-- a) Ricardo — M — head — born 17.6.1896 — [status note: "new TUB" — likely tuberculosis flag]
-- b) Tatiana M[ACHIEDO] — F — wife — born 15.3.1912 — [status: 30m?]
+- a) Ricardo — M — head — born 17.6.1896
+- b) Tatiana M[ACHIEDO] — F — wife — born 16.3.1912
 - c) Nora — F — dau — born 14.4.1933 — Zara
 - d) Renato — M — son — born 5.10.1934 — Zara
 - e) Luciano — M — son — born 3.6.1939 — Zara
@@ -57,67 +58,64 @@ Family members:
 
 | From | To | Place |
 |------|-----|-------|
-| Re 1938 | 1.44 | Zara |
-| 1.44 | 3.44 | Losin Grande (island in Adriatic Sea) |
-| [illegible] | 4.45 | Silba (island in Adr. Sea) |
+| 1938 | 1.44 | Zara |
+| 1.44 | 2.45 | Losin Grande (island in Adriatic Sea) |
+| 2.45 | 4.45 | Silba (island in Adr. Sea) |
+| 4.45 | 4.47 | Zara |
 | 4.47 | now | Trieste |
 
 11. EMPLOYMENT FOR LAST 12 YEARS:
 
 | From | To | Type of work | Employer | Town | Reason for change |
 |------|-----|-------------|----------|------|-------------------|
-| Re 1938 | 1.44 | proveditore | Gerandealt[?] | Zara | |
-| 1.44 | 3.45 | hidden be/ur Germans | | Losini/[?]mode | |
-| 3.45 | 4.45 | nothing | | Silba | |
-| 4.45 | 4.47 | singer | [?]ater | Split | left f. Trieste |
+| 1938 | 1.44 | procurator | Zerasvschek [sic] | Zara | |
+| 1.44 | 2.45 | hidden be/or Germans | | Losinj Grande | |
+| 2.45 | 4.45 | nothing | | Silba | |
+| 4.45 | 4.47 | singer | Teater | Split | left f. Trieste |
 | 4.47 | now | jobless | | Trieste | |
 
-Education: Re 5 Elem. school, 3 Comp[?]
+Education: 5 Elem. school, 3 Comm., Zara
 
 ---
 
 ## Document 4: Application for IRO Assistance (page 2) — image copy 3.png
 
-13. LANGUAGES:
+13. LANGUAGES: Italian — speaks, reads and writes fluently; Croat — speaks slightly.
 
-| Person | Fluently | Slightly |
-|--------|----------|----------|
-| Re (Ricardo) | Italian | |
-| I | | Croat |
-
-14. FINANCIAL RESOURCES: [none listed]
+14. FINANCIAL RESOURCES: [blank]
 
 17. DOCUMENTS in family's possession:
 
-| Date | Document | Ref. | Note |
-|------|----------|------|------|
-| 3.1.49 | Iden. Card No 122[?] | T3 | Comm |
-| 3.1.49 | Iden. Card (1921?) | T3 | Comm — Property |
-| 10.7.48 | carta di... (in fail/43?) | | Comm — Sovereignty |
-| 18.3.47 | Family certif. | | Nationality |
+| Date | Type | Place of issue | By whom issued |
+|------|------|----------------|----------------|
+| 3.1.49 | Iden. Card No 122191 | TS | Comm |
+| 3.1.49 | Iden. Card No 122189 | TS | Comm |
+| 17.9.44 | Matrim. cert. [first letter faint] | Zara | Parocchy |
+| 3.7.43 | Family's certif. No 9073/43 | Zara | Comm. |
+| 28.2.47 | Family certif. | Zara | Parocchy |
 
-18. ORGANIZATIONS: None
+18. ORGANIZATIONS: none
 
-19. PRESENT ADDRESS: Via 41 Brigata 1 — Trieste (17.7.51)
+19. PRESENT ADDRESS (17.9.51): Via di Roiano 1 — Trieste
 
-21. REMARKS:
-- a) First application made on: 17.7.51
-- b) Profession: commercialista
-- c) Which previous segments: all
-- d) Foreign to emigrate to: 1st choice USA, 2nd Canada
+20. REMARKS:
+- a) First application made on: 17.9.51
+- b) Profession: commercialist
+- c) Which services requested: all
+- d) Desires to emigrate to: 1st choice USA, 2nd Canada
 - e) Steps taken for emigration: not yet
-- f) Previous do more request: no means
-- g) Registration certificate: [illegible]
+- f) Statement on travel expenses: no means
+- g) Registration certificate No: [blank]
 
 Signed: Riccardo Zerauschek
 Countersigned: [officer signature] — D.R.A. stamp
-Date: [?] 1951
+Date (stamp): 19 SEP. 1951
 
 ---
 
 ## Document 5: IRO Preliminary Information / Interview Report — image copy 4.png
 
-Trieste, 17.8.51
+Trieste, 17.9.51
 ZERAUSCHEK, Ricardo — M
 17.6.1896 at Zara, now YU
 

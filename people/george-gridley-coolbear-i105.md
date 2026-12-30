@@ -68,7 +68,7 @@ On 19 June 1891 the *Chelmsford Chronicle* reported "Maldon County Court": Georg
 ## Open questions
 
 - Death registration and burial for 1892.
-- Ellen Alice and Charles: the 1871 census records George as a widower. His first marriage and first wife are still to be found.
+- Ellen Alice and Charles: the 1871 census records George as a widower. His first marriage and first wife are still to be found. An [1889 marriage record](../sources/corpus/coolbear-marriage-1889-joseph-charles-george-hume/reference.md) names George as the father of Joseph Charles George Coolbear, probably the Charles of 1881.
 - 1861 census: George Gridley would be about 17. Not yet found. He may have been working away from the family, just as his father was at the same age (apprenticed in Bicknacre in 1841).
 - Siblings' fates: Samuel Olonzo Coolbear (about 1847) and Elizabeth Ann Coolbear (about 1851). No records traced yet.
 - Alma's parents: [James Newcomb](james-newcomb-i184.md) (born about 1823, labourer) and [Susannah South](susannah-south-i185.md) (born about 1824). Both vanished from the record between 1857 and 1861. See [Alma's page](alma-newcomb-i106.md) for the full Newcomb–South–Cousins reconstruction.

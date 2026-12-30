@@ -1,6 +1,6 @@
 ---
 title: "Gazzetta Ufficiale 1932 — Peristeridis, Manifattura Zaratina, Zara"
-source_file: ../../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1932-12-14-peristeridis-page.png
+source_file: ../../../media/docs/internet-archive/zerauschek/gazzetta-ufficiale-1932-12-14-peristeridis-page.png
 language: it
 publication: "Gazzetta Ufficiale del Regno d'Italia — Supplemento ordinario n. 287"
 date: 1932-12-14

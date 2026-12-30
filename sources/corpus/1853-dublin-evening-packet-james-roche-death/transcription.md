@@ -7,7 +7,7 @@
 ## Transcription (combined from multiple papers)
 
 **Dublin Evening Packet, 7 Apr 1853:**
-> The Directorship of the National Bank, Cork, and Presidency of the Cork Library Society, are vacant by the lamented death of **James Roche, Esq., J.P., formerly an eminent banker, and brother of Thomas Roche**, Esq.
+> The Directorship of the National Bank, Cork, and Presidency of the Cork Library Society, are vacant by the lamented death of **James Roche, Esq., J.P., formerly an eminent banker, and brother of Thomas Roche**, Esq., of that city.
 
 **Bell's Weekly Messenger, 11 Apr 1853:**
 > **James Roche, Esq., J.P.**, the well-known "J.R." of the literary world, and the author of *Essays of an Octogenarian*, died on the 1st instant, his residence... in his 83rd year.
@@ -16,7 +16,7 @@
 > **JAMES ROCHE, ESQ.** — This distinguished antiquary and writer died on Friday morning, in Cork, at the age of 83.
 
 **Monmouthshire Merlin, 8 Jul 1853 (2,230-word obituary):**
-> **JAMES ROCHE.** An extraordinary man recently died in Cork, at the ripe age of 86 years, who was called the **Roscoe of his native city**, and who had seen the "world at large" more intimately than many thousands of travellers...
+> **JAMES ROCHE.** An extraordinary man recently died in Cork, at the ripe age of 86 years, who was called the **Roscoe of his native city**, and who had seen the "world at large" more intimately than many that had played the most prominent parts on its wide and extended stage.
 
 **Cork Examiner, 13 Apr 1853:**
 > Mr. James Roche, well known as a most learned and copious contributor to the "Gentleman's Magazine," under the signature of "J.R.," died last week, at Cork, in his 83rd year.

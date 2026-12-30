@@ -6,7 +6,7 @@
 
 ---
 
-CARMEL (Trecynon) Y.P.S. opened their winter session with a tea and social evening on Tuesday week, and took the advantage of the occasion to bid farewell and bon voyage to Mrs. Rachel M. Frost (here from Australia), who had been a worshipper at the church during her stay.
+CARMEL (Trecynon) Y.P.S. opened their winter session with a tea and social evening on Tuesday week, and took advantage of the occasion to bid farewell and bon voyage to Mrs. Rachel M. Frost (here from Australia), who had been a worshipper at the church during her stay.
 
 After an excellent meat tea, a miscellaneous concert was held under the presidency of Mr. T. Marchant Harris. He expressed the society's regret at the impending departure of Mrs. Frost, who during her visit had endeared herself to everyone. It was to be hoped that she would, in due course, make a return visit.
 
@@ -22,7 +22,7 @@ Mr. E. J. Williams also sang some verses of his own composition.
 
 Responding, Mr. Wilson thanked the society for their good wishes. Accompanist was Mr. David Llewelyn Jones (who, incidentally, also played at the children's harvest festival on Sunday week).
 
-At the tables during the evening were: Mrs. J. T. Davies and Mrs. H. Phillips, Mrs. M. E. Jones and Miss A. Powell, Miss P. Davies, Mrs. E. J. Williams and Mrs. — Jones; cutters: **Mrs. Samuel Lewis**, Mrs. E. A. Thomas, Mrs. Phoebe Evans, Mrs. L. George, Mrs. Griffith Wilson and Mrs. Janet Roberts; tea brewers: Mr. Edwin Davies and Mr. Llewelyn Jones. Several other members gave valuable assistance.
+At the tables during the evening were: Mrs. J. T. Davies and Mrs. H. Phillips, Miss M. E. Jones and Miss A. Powell, Miss P. Davies, Mrs. E. J. Williams and Miss A. Jones; cutters: **Mrs. Samuel Lewis**, Miss E. A. Thomas, Mrs. Phoebe Evans, Mrs. L. George, Mrs. Griffith Wilson and Mrs. Janet Roberts; tea brewers: Mr. Edwin Davies and Mr. Llewelyn Jones. Several other members gave valuable assistance.
 
 The officers for the session are: Chairman, Mrs. Annie Jones; secretary, Mr. Llewelyn Jones; treasurer, Miss Phoebe Davies.
 
@@ -30,7 +30,7 @@ The officers for the session are: Chairman, Mrs. Annie Jones; secretary, Mr. Lle
 
 **Notes:**
 
-- **Master Keith Lewis**: Brynmor Keith Lewis (b. 1934), treeId I100 — Samuel's younger son, here age 15, performing a vocal solo accompanied by his father at the piano.
-- **Mr Samuel Lewis** (1887–1967): treeId I17 — accompanying his son on piano, confirming musical ability within the family.
-- **Mrs. Samuel Lewis**: Elizabeth Lilian Cushen (treeId I74) — working as a cutter at the tea tables.
+- **Master Keith Lewis**: Brynmor Keith Lewis (b. 1934), treeId I73 — Samuel's younger son, here age 15, performing a solo accompanied by his father.
+- **Mr Samuel Lewis** (1887–1967): treeId I17 — accompanying his son, confirming musical ability within the family.
+- **Mrs. Samuel Lewis**: Elizabeth Lilian Cushen (treeId I28) — working as a cutter at the tea tables.
 - David Wilson: the oldest deacon, reaching his 80th birthday in 1949 (b. ~1869).

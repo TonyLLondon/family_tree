@@ -62,6 +62,9 @@ from urllib.error import HTTPError, URLError
 # policies/automated-source-access.md: 15 s between requests, across separate runs.
 MIN_REQUEST_INTERVAL = 15.0
 LAST_REQUEST_FILE = os.path.expanduser("~/.cache/family_tree/fs_last_request")
+# A 429 blocks every later run until the cool-down has passed.
+COOLDOWN_SECONDS = 600
+COOLDOWN_FILE = os.path.expanduser("~/.cache/family_tree/fs_cooldown_until")
 
 # ── Endpoints ────────────────────────────────────────────────────────────────
 CATALOG_SEARCH_URL = "https://www.familysearch.org/service/search/catalog/v3/search"
@@ -97,6 +100,14 @@ _FS_HEADERS_BASE = {
 def _rate_limit() -> None:
     """Wait until MIN_REQUEST_INTERVAL has passed since any run's last request."""
     try:
+        with open(COOLDOWN_FILE) as f:
+            left = float(f.read()) - time.time()
+    except (OSError, ValueError):
+        left = 0.0
+    if left > 0:
+        print(f"ERROR: FamilySearch cool-down after HTTP 429, {left:.0f}s left.", file=sys.stderr)
+        sys.exit(1)
+    try:
         with open(LAST_REQUEST_FILE) as f:
             last = float(f.read())
     except (OSError, ValueError):
@@ -116,6 +127,10 @@ def _token() -> str:
 
 def _handle_http_error(exc: HTTPError) -> None:
     err_body = exc.read().decode(errors="replace")[:2000]
+    if exc.code == 429:
+        os.makedirs(os.path.dirname(COOLDOWN_FILE), exist_ok=True)
+        with open(COOLDOWN_FILE, "w") as f:
+            f.write(str(time.time() + COOLDOWN_SECONDS))
     if exc.code == 401:
         print(
             "ERROR: 401 Unauthorized — token has expired.\n"

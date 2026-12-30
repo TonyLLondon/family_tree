@@ -37,10 +37,10 @@ The **Beytoote/Sayyah** synthesis and **Najm-Abadi** provide the clearest accoun
 
 ## The rivalry with Melczarski
 
-**Dr Mohsen Sayyah** (writing c. **1927**) describes Stump as one of only **three qualified dentists** in Tehran at that time. The others were Melczarski and Stepanian. The relationship with **Melczarski** was competitive:
+**Dr Mohsen Sayyah**, in a memoir printed in 1965–66, recalls finding only **three qualified dentists** in Tehran when he returned there in 1306 (1927–28), Stump among them. The others were Melczarski and Stepanian. The relationship with **Melczarski** was competitive:
 
 - **1916 (1334 AH)**: Stump and Stepanian jointly proposed a dental school to the **Ministry of Education** — a proposal that predates the founding of the school eventually established under Melczarski's leadership. Secondary syntheses cite National Archives file **297/34821** for that paper; the file has not been read here ([Dandane card](../sources/dandane-mirsaeedi-eshtomp.md)). The **1918** cabinet minute above is a separate, read decision: money to rebuild a guardhouse as a school.
-- Sayyah suggests Stump was **excluded from the examining board** and the founding of the formal dental school, possibly through Melczarski's influence.
+- Sayyah records that after a law of **1310** (1931) the Minister of Education invited Melczarski, Stump and Sayyah to form an examining board. Because of the bad feeling between Stump and Melczarski, Stump asked to be excused from the sittings, and Dr Musa Feyz took his place ([memoir](../sources/corpus/irdc-etienne-stump-dental-magazine-1345/translation.en.md)).
 
 The **TUMS Faculty of Dentistry** historical booklet acknowledges Stump's role in the institutional narrative.
 

@@ -1,6 +1,6 @@
 ---
 title: "Il Piccolo 1978 — Riccardo Zerauschek obituary"
-source_file: ../../../../media/docs/internet-archive/zerauschek/piccolo-1978-02-14-riccardo-zerauschek-obituary.png
+source_file: ../../../media/docs/internet-archive/zerauschek/piccolo-1978-02-14-riccardo-zerauschek-obituary.png
 language: it
 publication: "Il Piccolo di Trieste"
 date: 1978-02-14

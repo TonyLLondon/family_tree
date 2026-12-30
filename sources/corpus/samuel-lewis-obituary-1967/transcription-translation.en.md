@@ -38,26 +38,26 @@ Three newspaper clippings from South Wales newspapers, August 1967.
 Original Welsh text (transcribed from rotated clipping):
 
 > Mr. Samuel Lewis, Carmel, Trecynon, gan Mr. D. Llewellyn Jones, Trecynon.
-> Cyfaill diffuant a phethau crefyddol oedd y cyfan iddo. Un o nodweddion ei
-> fywyd oedd ei ffyddlondeb di-dor i'r Achos yng Ngharmel. Cafod y Cyfarfod
-> Gweddi a'r Seiat lle blaenaf yn ei fywyd trwy'r blynyddoedd. Bu'n Flaenor
-> teimlwydd am 35 mlynedd a llanw y swydd gydag urddas. Cymriad cywir a
-> chesiai fyw ei grefydd. Bu'n Ysgrifennydd Gohebol yr eglwys am maith ond yn
-> herwydd aflechyd gorfu iddo roi fynny'r swydd. Fydd llanw y bwlch yr eglwys.
-> Cydymdemlir yn ddwys a'r weddw a'r plant.
+> Cyfaill diffuant a phethau crefyddol oedd y cyfan iddo. Un o nodweddion mawr ei
+> fywyd oedd ei ffyddlondeb di-dor i'r Achos yng Ngharmel. Cafodd y Cyfarfod
+> Gweddi a'r Seiat y lle blaenaf yn ei fywyd trwy'r blynyddoedd. Bu'n Flaenor
+> teilwng am 35 mlynedd a llanwodd y swydd gydag urddas. Cymeriad cywir a
+> cheisiai fyw ei grefydd. Bu'n Ysgrifennydd Gohebol yr eglwys am gyfnod maith ond yn
+> herwydd afiechyd gorfu iddo roi fynu'r swydd. Colled fawr i'r teulu ac anodd fydd llanw y bwlch yn yr eglwys.
+> Cydymdeimlir yn ddwys a'r weddw a'r plant.
 
 ### English translation
 
 Mr. Samuel Lewis, Carmel, Trecynon, by Mr. D. Llewellyn Jones, Trecynon.
 
 A sincere friend — religious matters were everything to him. One of the
-hallmarks of his life was his unwavering faithfulness to the Cause at Carmel
+great hallmarks of his life was his unwavering faithfulness to the Cause at Carmel
 [chapel]. The Prayer Meeting and the Seiat [fellowship meeting] held the
-foremost place in his life throughout the years. He was a sensitive Deacon
+foremost place in his life throughout the years. He was a worthy Deacon
 (Blaenor) for 35 years and filled the position with dignity. A true character
 who sought to live his religion. He served as Corresponding Secretary of the
 church for a long time, but due to illness was forced to give up the position.
-It will be hard to fill the gap in the church. Deepest sympathy is expressed to
+A great loss to the family, and it will be hard to fill the gap in the church. Deepest sympathy is expressed to
 the widow and children.
 
 ### Key facts
@@ -132,11 +132,11 @@ the widow and children.
 | Denomination | Calvinistic Methodist (Welsh Presbyterian) |
 | Chapel | Carmel Calvinistic Methodist Church, Trecynon |
 | Officiating minister | Rev. Glyndwr Richards, M.A., B.D. (former pastor of Carmel) |
-| Maesyffynnon | Care home; residents for 16 months before death |
+| Maesyffynnon | Residents for 16 months before death; matron and staff thanked |
 | Previous address | 32 Pendarren Street, Aberdare (almost 40 years, i.e. c. 1927–1966) |
 | Sunday school superintendent | 10 years (c. 1922–1932) |
 | Deacon | From 1932 (35 years to death) |
-| Church secretary | ~30 years (per headline) |
+| Church secretary | 30 years in the headline; "several years" in the text |
 | Employer | Scottish Legal Life Assurance Society |
 | Role | District manager |
 | Retired | 1954 |

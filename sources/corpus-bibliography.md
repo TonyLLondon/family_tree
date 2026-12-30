@@ -177,7 +177,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Guida Trieste 1923 (excerpt) — Zerauschek F.lli, Zara](corpus/guida-trieste-1923-zerauschek-fratelli-excerpt/) — `guida-trieste-1923-zerauschek-fratelli-excerpt`
 - [Guida Trieste 1924 (excerpt) — A. Zerauschek, Ufficio Cambio, Zara](corpus/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt/) — `guida-trieste-1924-zerauschek-ufficio-cambio-excerpt`
 - [Guida Trieste 1925 (excerpt) — Zerauschek F.lli & A. Zerauschek, Zara](corpus/guida-trieste-1925-zerauschek-fratelli-excerpt/) — `guida-trieste-1925-zerauschek-fratelli-excerpt`
-- [Guida Trieste 1927 (excerpt) — A. Zerauschek, commissario d'avveri, Zara](corpus/guida-trieste-1927-zerauschek-commissario-avveri-excerpt/) — `guida-trieste-1927-zerauschek-commissario-avveri-excerpt`
+- [Guida Trieste 1927 (excerpt) — A. Zerauschek, commissions and agencies, Zara](corpus/guida-trieste-1927-zerauschek-commissario-avveri-excerpt/) — `guida-trieste-1927-zerauschek-commissario-avveri-excerpt`
 - [Guida Trieste 1931 (excerpt) — Ausonia / A. Zerauschek, Zara](corpus/guida-trieste-1931-zerauschek-ausonia-excerpt/) — `guida-trieste-1931-zerauschek-ausonia-excerpt`
 - [Guida Trieste 1940 (excerpt) — Ausonia / A. Zerauschek, Zara](corpus/guida-trieste-1940-zerauschek-ausonia-excerpt/) — `guida-trieste-1940-zerauschek-ausonia-excerpt`
 - [Guida Trieste 1941 (excerpt) — Ausonia / via Corsica, Zara](corpus/guida-trieste-1941-zerauschek-ausonia-excerpt/) — `guida-trieste-1941-zerauschek-ausonia-excerpt`
@@ -398,6 +398,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 ## Other
 
 - [Marriage index: Robert Mackereth and Margrett Shaw, 26 January 1585](corpus/1585-marriage-mackereth-shaw-kendal/) — `1585-marriage-mackereth-shaw-kendal`
+- [Lausanne baptism register: Deniza Regamey, 29 January 1626](corpus/1626-baptism-deniza-regamey/) — `1626-baptism-deniza-regamey`
 - [Aubonne baptism of Barthélemi Cusin, 28 July 1639](corpus/1639-baptism-barthelemi-cusin-aubonne/) — `1639-baptism-barthelemi-cusin-aubonne`
 - [Quaker Birth Register: Ann Brathwaite, Swarthmoor, 1663](corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/) — `1663-quaker-birth-ann-brathwaite-swarthmoor`
 - [Quaker Marriage Register: George Brathwaite & Agnes Benson, Swarthmoor, 1666](corpus/1666-quaker-marriage-brathwaite-benson-swarthmoor/) — `1666-quaker-marriage-brathwaite-benson-swarthmoor`
@@ -466,6 +467,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1817-burial-jean-louis-montagnon](corpus/1817-burial-jean-louis-montagnon/) — `1817-burial-jean-louis-montagnon`
 - [Gimel death register: Jeanne Elisabeth Borel, 15 January 1817](corpus/1817-death-jeanne-elisabeth-borel/) — `1817-death-jeanne-elisabeth-borel`
 - [Baptism index: Norry Buckly, Iveleary, 9 April 1819](corpus/1819-baptism-norry-buckley-iveleary/) — `1819-baptism-norry-buckley-iveleary`
+- [Bedfordshire marriage index: William Fensom and Ann Brown, 14 June 1821](corpus/1821-marriage-fensom-brown/) — `1821-marriage-fensom-brown`
 - [Marriage index: James Coolbear and Elizabeth Rand, 16 May 1822](corpus/1822-marriage-coolbear-rand-essex/) — `1822-marriage-coolbear-rand-essex`
 - [Marriage of Thomas Morgan and Charlotte Davies, 5 July 1823, Aberystruth](corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/) — `1823-marriage-thomas-morgan-charlotte-davies-aberystruth`
 - [Parish Baptism — Keziah Morgan, 4 Jul 1824, Aberystruth](corpus/1824-baptism-keziah-morgan-aberystruth/) — `1824-baptism-keziah-morgan-aberystruth`
@@ -486,9 +488,12 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1841 Census — Pope household, Cranbrook, Kent](corpus/1841-census-pope-cranbrook/) — `1841-census-pope-cranbrook`
 - [1841 Census — Thomas Morgan household, Nantyglo, Aberystruth](corpus/1841-census-thomas-morgan-household-nantyglo-ho107-742/) — `1841-census-thomas-morgan-household-nantyglo-ho107-742`
 - [Marriage index: Michl Shea and Norry Buckley, 23 February 1841](corpus/1841-marriage-shea-buckley-cork/) — `1841-marriage-shea-buckley-cork`
+- [Carlow Catholic baptism index: William White, 29 September 1843, and siblings](corpus/1843-baptism-william-white-carlow/) — `1843-baptism-william-white-carlow`
+- [Essex marriage index: George Coobear and Ann Gridley, 7 July 1844](corpus/1844-marriage-coolbear-gridley/) — `1844-marriage-coolbear-gridley`
 - [Burial of Mary Lewis, Aberavon, 10 July 1849](corpus/1849-burial-mary-lewis-aberavon/) — `1849-burial-mary-lewis-aberavon`
 - [1851 Census — Alfred Evans household, Windsor Street, Islington](corpus/1851-census-alfred-evans-household-islington/) — `1851-census-alfred-evans-household-islington`
 - [1851 Census — Coolbear household, Butt Lane, St Peter, Maldon, Essex](corpus/1851-census-coolbear-maldon/) — `1851-census-coolbear-maldon`
+- [1851 census index: William and Ann Fensom with David, Harpenden](corpus/1851-census-fensom-harpenden/) — `1851-census-fensom-harpenden`
 - [1851 Census of England & Wales — 3 Bishop Town, Llywell (David Griffiths household, schedule 36)](corpus/1851-census-griffiths-household-llywell/) — `1851-census-griffiths-household-llywell`
 - [1851 Census — James Glasscock household, 11 Satchwell Rents, Bethnal Green](corpus/1851-census-james-glasscock-satchwell-rents-bethnal-green/) — `1851-census-james-glasscock-satchwell-rents-bethnal-green`
 - [1851 Census — Lewis Lewis household, Port Talbot, Aberavon](corpus/1851-census-lewis-lewis-aberavon/) — `1851-census-lewis-lewis-aberavon`
@@ -500,7 +505,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1851 Census — Thomas Morgan household, Ivy Cottages, Aberystruth](corpus/1851-census-thomas-morgan-household-aberystruth-ho107-2447/) — `1851-census-thomas-morgan-household-aberystruth-ho107-2447`
 - [Richard Webb × Charlotte Willoughby marriage, St Paul's Cray, 7 Jun 1851](corpus/1851-st-pauls-cray-marriage-webb-willoughby/) — `1851-st-pauls-cray-marriage-webb-willoughby`
 - [GRO Death Index — Ellen Cushan, Q4 1855, Merthyr Tydfil](corpus/1855-death-ellen-cushan-merthyr/) — `1855-death-ellen-cushan-merthyr`
-- [Baptism index: Cornelius Shea, Iveleary, County Cork, 19 September 1856](corpus/1856-baptism-cornelius-shea-iveleary/) — `1856-baptism-cornelius-shea-iveleary`
+- [Iveleary RC baptism: Cornelius Shea, 19 September 1856](corpus/1856-baptism-cornelius-shea-iveleary/) — `1856-baptism-cornelius-shea-iveleary`
 - [Birth register — Anna Petronilla Erenda Or Marzo, 14 February 1859, Pag](corpus/1859-birth-anna-herenda-pag/) — `1859-birth-anna-herenda-pag`
 - [1861 Census — Alfred Evans household, 1 Clarks Place, Anglers Gardens, Islington](corpus/1861-census-alfred-evans-household-islington/) — `1861-census-alfred-evans-household-islington`
 - [1861 Census of England & Wales — Clive Place, Aberdare (Thomas Griffiths household, schedule 114)](corpus/1861-census-griffiths-household-aberdare/) — `1861-census-griffiths-household-aberdare`
@@ -513,10 +518,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1861 Census — Webb household, Crockenhill, Eynsford, Kent](corpus/1861-census-webb-household-crockenhill/) — `1861-census-webb-household-crockenhill`
 - [Crown Solicitors for Munster Circuit](corpus/1861-cork-examiner-crown-solicitors-munster/) — `1861-cork-examiner-crown-solicitors-munster`
 - [Burial — Thomas Morgan, Aberystruth, 26 December 1862](corpus/1862-burial-thomas-morgan-aberystruth/) — `1862-burial-thomas-morgan-aberystruth`
+- [St Luke's Tiptree Heath baptisms: Alma, Martha and Oran Newcomb, 8 July 1863](corpus/1863-baptism-alma-newcomb-tiptree-heath/) — `1863-baptism-alma-newcomb-tiptree-heath`
 - [Burial — Margaret Griffiths, St Fagan's, Aberdare, 2 December 1863](corpus/1863-burial-margaret-griffiths-aberdare/) — `1863-burial-margaret-griffiths-aberdare`
 - [1871 Census of England & Wales — Aberavon (Lewis Lewis household, schedule 460)](corpus/1871-census-aberavon-lewis-lewis/) — `1871-census-aberavon-lewis-lewis`
 - [1871 Census — Alfred Evans household, Paradise Place, Islington](corpus/1871-census-alfred-evans-household-islington/) — `1871-census-alfred-evans-household-islington`
-- [1871 Census — George G Coolbear, lodger, Wantz Road, St Peter, Maldon](corpus/1871-census-coolbear-maldon/) — `1871-census-coolbear-maldon`
+- [1871 Census — George G Coolbear, lodger, Star inn, St Peter, Maldon](corpus/1871-census-coolbear-maldon/) — `1871-census-coolbear-maldon`
 - [1871 Census of England & Wales — Clive Street, Aberdare (Thomas Griffiths household, schedule 76)](corpus/1871-census-griffiths-household-aberdare/) — `1871-census-griffiths-household-aberdare`
 - [1871 Census — Keziah Morgan household, Dowlais Ward, Merthyr Tydfil](corpus/1871-census-keziah-morgan-household-dowlais/) — `1871-census-keziah-morgan-household-dowlais`
 - [1871 Census — Knecht household, 50 Upper Pembroke Street, Islington](corpus/1871-census-knecht-household-islington/) — `1871-census-knecht-household-islington`
@@ -638,6 +644,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Chilean GONZÁLEZ Family Line Extension: Ana González to José González (1740s-present)](corpus/chile-gonzalez-lineage-extension-2026/) — `chile-gonzalez-lineage-extension-2026`
 - [chile-perez-line-extension-2026](corpus/chile-perez-line-extension-2026/) — `chile-perez-line-extension-2026`
 - [Chanco — Santiago Cerpa × Emperatriz Garrido cluster (I348 parent lead)](corpus/chile-santiago-cerpa-chanco-2026/) — `chile-santiago-cerpa-chanco-2026`
+- [Essex marriage index: Joseph Charles George Coolbear and Susan Alice Hume, 1889](corpus/coolbear-marriage-1889-joseph-charles-george-hume/) — `coolbear-marriage-1889-joseph-charles-george-hume`
 - [Search for the wife of Philip Stacpole (Christian or Jane Creagh): printed sources read and not reached](corpus/creagh-stacpoole-wife-search-2026-12-29/) — `creagh-stacpoole-wife-search-2026-12-29`
 - [Registry of Deeds Index Project: Christopher Knight](corpus/deeds-index-knight-brickfield/) — `deeds-index-knight-brickfield`
 - [dumartheray-borel-maternal-extension-2026](corpus/dumartheray-borel-maternal-extension-2026/) — `dumartheray-borel-maternal-extension-2026`
@@ -664,9 +671,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Glascock family, Bishop's Stortford, 1703–1738 (FamilySearch index)](corpus/fs-glascock-bishops-stortford-1703-1738/) — `fs-glascock-bishops-stortford-1703-1738`
 - [Abraham Glasscock and Mary Thompson, 1768 marriage; Whitechapel christenings 1768 and baptism 1773 (FamilySearch index)](corpus/fs-glascock-thompson-whitechapel-1768-1773/) — `fs-glascock-thompson-whitechapel-1768-1773`
 - [Morgan Morgans index entries, Breconshire (FamilySearch index), 1776 baptism and 1839 burial](corpus/fs-kcvb-bq7-morgan-morgans-index-1776-1839/) — `fs-kcvb-bq7-morgan-morgans-index-1776-1839`
+- [Luton baptism index: children of Lenard and Elizabeth Brown, 1798-1808](corpus/fs-luton-brown-children-baptisms-1798-1808/) — `fs-luton-brown-children-baptisms-1798-1808`
 - [fs-q241-8dl9-bruno-cerpa-death-1894](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/) — `fs-q241-8dl9-bruno-cerpa-death-1894`
 - [fs-q241-cyqs-ignacio-cerpa-death-1885](corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/) — `fs-q241-cyqs-ignacio-cerpa-death-1885`
 - [Pedro González Parra (1875–1900), Ñuble civil death registration (FamilySearch index)](corpus/fs-q2s2-bbpf-pedro-gonzalez-parra-1875/) — `fs-q2s2-bbpf-pedro-gonzalez-parra-1875`
+- [Luton burial index: Leonard Brown, 2 February 1823](corpus/fs-qpcq-lb6s-leonard-brown-burial-luton-1823/) — `fs-qpcq-lb6s-leonard-brown-burial-luton-1823`
 - [Lenard Brown baptism, 11 November 1753, Luton (FamilySearch index)](corpus/fs-qpmh-h34z-lenard-brown-baptism-luton-1753/) — `fs-qpmh-h34z-lenard-brown-baptism-luton-1753`
 - [FamilySearch Family Tree — Pérez / Cerpa, Maule, Chile](corpus/fs-tree-perez-cerpa-chile/) — `fs-tree-perez-cerpa-chile`
 - [Rachel Stephen christening, 9 October 1825, Llanarthney (FamilySearch index)](corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/) — `fs-x1rf-9yk-rachel-stephen-christening-1825`

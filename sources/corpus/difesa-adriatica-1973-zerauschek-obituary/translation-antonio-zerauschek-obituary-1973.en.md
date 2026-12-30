@@ -33,7 +33,7 @@ The particularly favourable situation created by the establishment of Zara’s �
 
 Despite the demands of his many activities, which absorbed most of his days, Antonio Zerauschek knew how to apportion his free time between his family and his numerous friends. The centre of his attention, outside business, was always his family; he was an affectionate husband and father, counsellor and friend to his children, who returned his affection and care in equal measure, especially in the last, most painful period of his life.
 
-Antonio Zerauschek also had a wide circle of friends, bound to him not by economic interest but by genuine friendship—drawn by his warmth, his simplicity, the charm of his modesty and his innate gentlemanliness: qualities that won him acceptance in every sphere of Zara society.
+Antonio Zerauschek also had a wide circle of friends, bound to him not on account of his enviable economic position but by genuine friendship—drawn by his warmth, his simplicity, the charm of his modesty and his innate gentlemanliness: qualities that won him acceptance in every sphere of Zara society.
 
 One of his greatest pleasures was to gather around him, in his always welcoming home, a group of his dearest and most trusted friends. I had no chance to enjoy—because I was then away from Zara—the gatherings he organised in the fine new house he had built to his own design shortly before the outbreak of the Second World War.
 

@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 365
+**Total distinct people on this walk:** 367
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -73,7 +73,7 @@
 
 | JSON | Name | Target `people/` file | Has page? |
 |------|------|----------------------|----------|
-| `I106` | Alma NEWCOMB 🔗⚠ | `people/alma-newcomb-i106.md` | yes |
+| `I106` | Alma NEWCOMB | `people/alma-newcomb-i106.md` | yes |
 | `I26` | Anna HERENDA | `people/anna-herenda.md` | yes |
 | `I25` | Antonio ZERAUSCHEK | `people/antonio-zerauschek-senior.md` | yes |
 | `I119` | Catherine ENRIGHT | `people/catherine-enright.md` | yes |
@@ -104,7 +104,7 @@
 | `I748` | Sofanor ESCOBAR | `people/sofanor-escobar-linares.md` | yes |
 | `I700` | Valentin PEREZ | `people/valentin-perez-1827.md` | yes |
 | `I289` | William EVANS | `people/william-evans-i289.md` | yes |
-| `I135` | William WHITE 🔗⚠ | `people/william-obyrne-white.md` | yes |
+| `I135` | William WHITE | `people/william-obyrne-white.md` | yes |
 
 ## Generation 6
 
@@ -121,7 +121,7 @@
 | `I328` | Catherine BYRNE | `people/catherine-byrne.md` | yes |
 | `I138` | Charles BOTTIN | `people/charles-bottin.md` | yes |
 | `I653` | Charlotte WILLOUGHBY | `people/charlotte-willoughby-i653.md` | yes |
-| `I202` | David FENSOM 🔗⚠ | `people/david-fensom-i202.md` | yes |
+| `I202` | David FENSOM | `people/david-fensom-i202.md` | yes |
 | `I120` | Denis ENRIGHT | `people/enright.md` | yes |
 | `I79` | Edward BURGESS | `people/edward-burgess.md` | yes |
 | `I360` | Eliza KNIGHT | `people/eliza-knight.md` | yes |
@@ -169,7 +169,7 @@
 |------|------|----------------------|----------|
 | `I55` | (Domenica) COLTELLI | `people/domenica-vincenza-coltelli.md` | yes |
 | `I57` | Anastasia CASTELLANICH | `people/anastasia-castellanich.md` | yes |
-| `I211` | Ann BROWN 🔗⚠ | `people/ann-brown-i211.md` | yes |
+| `I211` | Ann BROWN | `people/ann-brown-i211.md` | yes |
 | `I610` | Ann DAVIES | `people/ann-davies-briton-ferry.md` | yes |
 | `I145` | Anna HAGG | `people/anna-margaretha-hagg.md` | yes |
 | `I389` | Antonio GUERINO | `people/antonio-guerino.md` | yes |
@@ -414,11 +414,13 @@
 | `I164` | Anna SCHUEMPERLI | `people/anna-schuemperli.md` | yes |
 | `I777` | Barbel SCHMIDHUSSER | `people/barbel-schmidhusser.md` | yes |
 | `I776` | Barttli JUNG | `people/barttli-jung.md` | yes |
+| `I783` | Bernardin REGAMEY | `people/bernardin-regamey.md` | yes |
 | `I163` | Casper STUMP | `people/caspar-stumpp.md` | yes |
 | `I376` | Denis MACMAHON | `people/denis-macmahon.md` | yes |
 | `I95` | Elizabeth MACKERETH | `people/elizabeth-mackereth.md` | yes |
 | `I169` | Hans RUTISHAUSER 🔗⚠ | `people/hans-rutishauser.md` | yes |
 | `I34` | Ivanes Baptista ADDOBBATI | `people/d-ivanes-baptista-addobbati.md` | yes |
+| `I784` | Jehanne COPPET | `people/jehanne-coppet.md` | yes |
 | `I371` | John ROCHE | `people/john-roche.md` | yes |
 | `I374` | Nicholas STACKPOLE | `people/nicholas-stackpole.md` | yes |
 | `I375` | Phillis FOX | `people/phillis-fox.md` | yes |
@@ -466,7 +468,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **365** / **365**
+- Person files that exist today: **367** / **367**
 - Missing articles: **0**
 
 ---

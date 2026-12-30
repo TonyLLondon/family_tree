@@ -3,7 +3,9 @@ import { SiteNav } from "@/components/SiteNav";
 import { MasterSearch } from "@/components/MasterSearch";
 import { StoryCarousel, type StorySlide } from "@/components/StoryCarousel";
 import { RandomizedPortraits, type PortraitEntry } from "@/components/RandomizedPortraits";
-import { loadFamilyTree, getGenerationCount, getYearSpan } from "@/lib/tree";
+import { loadFamilyTree, getYearSpan } from "@/lib/tree";
+import { buildAncestorTree, maxAncestorRingGeneration } from "@/lib/genealogy";
+import { LEWIS_LINEAGE_FOCUS_ID } from "@/lib/lewisLineageFocus";
 import { buildPhotoInfoMap } from "@/lib/photos";
 import { getTopicSlugs, countBiographicalPersonPages } from "@/lib/content";
 import { getSiteSearchItems } from "@/lib/siteSearchIndex";
@@ -36,8 +38,8 @@ function getStorySlides(): StorySlide[] {
 
 export default function HomePage() {
   const tree = loadFamilyTree();
-  const totalPeople = Object.keys(tree.people).length;
-  const generationCount = getGenerationCount(tree);
+  // Same figures as the fan chart and the People list.
+  const generationCount = maxAncestorRingGeneration(buildAncestorTree(tree, LEWIS_LINEAGE_FOCUS_ID, 64));
   const yearSpan = getYearSpan(tree);
   const allPortraits = getAllPortraits();
   const storySlides = getStorySlides();
@@ -65,13 +67,13 @@ export default function HomePage() {
             Lewis · Evans · Zerauschek · Cerpa
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-zinc-600">
-            More than 8 generations from South Wales and London to Chile — through Qajar Persia,
+            {generationCount} generations from South Wales and London to Chile — through Qajar Persia,
             Habsburg Dalmatia, and Baltic Tallinn. Pieced together from parish registers,
             military citations, diplomatic letters, and family portraits.
           </p>
           <MasterSearch items={siteSearchItems} />
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm text-zinc-500">
-            <span><strong className="text-zinc-900">{totalPeople}</strong> people</span>
+            <span><strong className="text-zinc-900">{personPageCount}</strong> people</span>
             <span><strong className="text-zinc-900">{generationCount}</strong> generations</span>
             <span><strong className="text-zinc-900">{yearSpan}</strong> years</span>
             <span><strong className="text-zinc-900">{storySlides.length}</strong> stories</span>
@@ -148,7 +150,7 @@ export default function HomePage() {
             Lewis · Evans · Zerauschek · Cerpa
           </p>
           <p className="text-xs text-zinc-400/70">
-            {totalPeople} people · {generationCount} generations · {yearSpan} years · {storySlides.length} stories · {topicCount} topics
+            {personPageCount} people · {generationCount} generations · {yearSpan} years · {storySlides.length} stories · {topicCount} topics
           </p>
         </div>
       </footer>

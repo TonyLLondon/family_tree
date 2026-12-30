@@ -11,6 +11,7 @@
 ## Open gaps
 
 - The image is restricted to FamilySearch Centers and affiliate libraries.
+- A second index search on 29 December 2026 (William Romley at Whitgift) found no other child of a William near 1746, and no marriage naming Eliza's mother. The Romley and Freeman marriage it returned is dated 1699.
 
 ## Related
 

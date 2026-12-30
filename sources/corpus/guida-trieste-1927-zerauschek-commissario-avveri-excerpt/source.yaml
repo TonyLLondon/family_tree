@@ -1,5 +1,5 @@
 id: guida-trieste-1927-zerauschek-commissario-avveri-excerpt
-title: "Guida Trieste 1927 (excerpt) — A. Zerauschek, commissario d'avveri, Zara"
+title: "Guida Trieste 1927 (excerpt) — A. Zerauschek, commissions and agencies, Zara"
 remote:
   primary_pdf_url: https://archive.org/download/Guida_TS-1927/Guida_TS-1927.pdf
   webpage_url: https://archive.org/details/Guida_TS-1927
@@ -14,3 +14,4 @@ files:
   media_reference: media/docs/internet-archive/zerauschek/guida-trieste-1927-zerauschek-commissario-excerpt.pdf
   page_image: media/docs/internet-archive/zerauschek/guida-trieste-1927-zerauschek-commissario-page.png
   transcription_it: transcription-zerauschek-commissario-1927.it.md
+  translation_en: translation-zerauschek-commissario-1927.en.md

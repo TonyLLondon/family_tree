@@ -29,18 +29,18 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 4 | 2×great | 16 | 16 | 100% | 14 | 16 |
 | 5 | 3×great | 32 | 32 | 100% | 27 | 32 |
 | 6 | 4×great | 64 | 52 | 81% | 45 | 52 |
-| 7 | 5×great | 128 | 61 | 48% | 45 | 61 |
+| 7 | 5×great | 128 | 61 | 48% | 46 | 61 |
 | 8 | 6×great | 256 | 52 | 20% | 33 | 52 |
 | 9 | 7×great | 512 | 50 | 10% | 24 | 50 |
 | 10 | 8×great | 1024 | 33 | 3% | 20 | 33 |
-| 11 | 9×great | 2048 | 26 | 1% | 11 | 26 |
-| 12 | 10×great | 4096 | 16 | 0% | 8 | 16 |
+| 11 | 9×great | 2048 | 26 | 1% | 12 | 26 |
+| 12 | 10×great | 4096 | 18 | 0% | 8 | 18 |
 | 13 | 11×great | 8192 | 11 | 0% | 4 | 11 |
 | 14 | 12×great | 16384 | 2 | 0% | 1 | 2 |
 | 15 | 13×great | 32768 | 1 | 0% | 1 | 1 |
 | 16 | 14×great | 65536 | 1 | 0% | 1 | 1 |
 
-**Total: 368 ancestor slots across 17 generations.** (364 unique individuals.)
+**Total: 370 ancestor slots across 17 generations.** (366 unique individuals.)
 
 ---
 
@@ -116,7 +116,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 41 | Olga | **ERBE** | 1844–1894 | St. Petersburg, Russia | — | I141 | [page](people/olga-caroline-erbe.md) |
 | 42 | Julien | **BOTTIN** | 1853– | Nice, Saint-Barthélemy | — | I77 | [page](people/julien-bottin.md) |
 | 43 | Fanny | **BURGESS** | 1854–1938 | Tehran, Iran | — | I78 | [page](people/fanny-burgess.md) |
-| 44 | William 🔗⚠ | **WHITE** | 1844–1931 | Carlow Town, County Carlow, Ireland | — | I135 | [page](people/william-obyrne-white.md) |
+| 44 | William | **WHITE** | 1843–1931 | Carlow Town, County Carlow, Ireland | — | I135 | [page](people/william-obyrne-white.md) |
 | 45 | Katie | **ROCHE** | 1841–1937 | Dublin, Ireland | — | I136 | [page](people/catherine-mary-roche.md) |
 | 46 | Cornelius | **O'SHEA** | 1856–1929 | Inchigeelagh, County Cork, Ireland | — | I118 | [page](people/cornelius-oshea.md) |
 | 47 | Catherine | **ENRIGHT** | ~1871–1956 | County Cork, Ireland | — | I119 | [page](people/catherine-enright.md) |
@@ -125,7 +125,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 50 | David | **FENSOM** | 1864–1929 | Islington, London, England, United Kingdom | — | I292 | [page](people/david-william-fensom-i292.md) |
 | 51 | Minnie Flora | **POPE** | 1865– | Cranbrook, Kent, England | — | I293 | [page](people/minnie-pope-i293.md) |
 | 52 | George | **COOLBEAR** | 1844–1892 | Hazeleigh, Essex, England | — | I105 | [page](people/george-gridley-coolbear-i105.md) |
-| 53 | Alma 🔗⚠ | **NEWCOMB** | 1855– | Tolleshunt Knights, Essex, England | — | I106 | [page](people/alma-newcomb-i106.md) |
+| 53 | Alma | **NEWCOMB** | 1855– | Tolleshunt Knights, Essex, England | — | I106 | [page](people/alma-newcomb-i106.md) |
 | 54 | Peter | **MARTIN** | ~1840– | Bexley, Kent, England | — | I596 | [page](people/peter-martin-i596.md) |
 | 55 | Clara | **WEBB** | ~1851– | St Paul's Cray, Kent, England | — | I597 | [page](people/clara-webb-i597.md) |
 | 56 | Juan de Dios | **CERPA** | ?–? | Chile | — | I736 | [page](people/juan-de-dios-cerpa-chanco.md) |
@@ -177,7 +177,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 97 | Catherine | **BURTON** | ~1824– | Clapton, Hackney, London, England | — | I608 | [page](people/catherine-burton-evans-i608.md) |
 | 98 | George | **KNECHT** | ~1815–1898 | Wasserlos, Alzenau, Unterfranken, Bavaria, Germany | — | I579 | [page](people/george-knecht.md) |
 | 99 | Eliza Sarah | **GLASSCOCK** | ~1828– | Bethnal Green, London, England | — | I580 | [page](people/eliza-knecht.md) |
-| 100 | David 🔗⚠ | **FENSOM** | ~1836– | Luton, Hertfordshire, England | — | I202 | [page](people/david-fensom-i202.md) |
+| 100 | David | **FENSOM** | ~1836– | Harpenden, Hertfordshire, England | — | I202 | [page](people/david-fensom-i202.md) |
 | 101 | Georgiana 🔗⚠ | **GRINDLAY** | 1835–1921 | Middlesex, England, United Kingdom | — | I203 | [page](people/georgiana-grindlay-i203.md) |
 | 102 | George 🔗⚠ | **POPE** | ~1825–1887 | Cranbrook, Kent, England | — | I296 | [page](people/george-pope-i296.md) |
 | 103 | Sarah Ann | **QUAIFE** | ~1828– | Cranbrook, Kent, England | — | I297 | [page](people/sarah-ann-quaife-i297.md) |
@@ -249,8 +249,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 187 | Margaret | **MURPHY** | ?–? | ? | I761 | [page](people/margaret-murphy-i761.md) |
 | 198 | James | **GLASSCOCK** | ~1794–1863 | Stepney, London, England | I598 | [page](people/james-glasscock-i598.md) |
 | 199 | Sarah Ann | **HOLLES** | ~1809– | Bethnal Green, London, England | I599 | [page](people/sarah-ann-holles-i599.md) |
-| 200 | William | **FENSOM** | ?–? | St Albans, Hertfordshire, England | I210 | [page](people/william-fensom-i210.md) |
-| 201 | Ann 🔗⚠ | **BROWN** | ~1802– | Luton, Bedfordshire, England, United Kingdom | I211 | [page](people/ann-brown-i211.md) |
+| 200 | William | **FENSOM** | ~1801– | Caddington, Hertfordshire, England | I210 | [page](people/william-fensom-i210.md) |
+| 201 | Ann | **BROWN** | ~1802– | Luton, Bedfordshire, England, United Kingdom | I211 | [page](people/ann-brown-i211.md) |
 | 202 | William | **GRINDLEY** | ~1791– | Marylebone, London, England | I204 | [page](people/william-grindley-i204.md) |
 | 203 | Elizabeth | **TALBOT** | ~1805– | Marylebone, Middlesex, England, United Kingdom | I208 | [page](people/elizabeth-talbot-i208.md) |
 | 204 | William | **POPE** | ~1801– | Kent, England | I591 | [page](people/william-pope-i591.md) |
@@ -425,7 +425,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2569 | Anna | **MARSTETTER** | ?–? | ? | I775 | [page](people/anna-marstetter.md) |
 | 2574 | Johannes | **RÜEGGER** | ?–? | ? | I778 | [page](people/johannes-ruegger.md) |
 | 2592 | Jean | **MONTAGNON** | ?–? | ? | I648 | [page](people/jean-montagnon.md) |
-| 2593 | Denise | **REGAMAY** | ?–? | ? | I782 | [page](people/denise-regamay.md) |
+| 2593 | Denise | **REGAMAY** | ~1626– | Lausanne, Vaud, Switzerland | I782 | [page](people/denise-regamay.md) |
 | 2596 | Claude | **CUSIN** | ?–? | Aubonne, Vaud, Switzerland | I780 | [page](people/claude-cusin.md) |
 | 2600 | Bernard | **CHENEVARD** | ?–? | Céligny, Geneva, Switzerland | I644 | [page](people/bernard-chenevard.md) |
 | 2602 | Estienne | **MESTRAL** | ?–? | ? | I645 | [page](people/estienne-mestral.md) |
@@ -445,7 +445,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2885 | Christian 🔗⚠ | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
-### Generation 12 (16 of 4096 known)
+### Generation 12 (18 of 4096 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
@@ -456,6 +456,8 @@ From here only known ancestors are listed. Empty slots omitted.
 | 5123 | Wybrata | **ROCKENBASS** | ?–? | ? | I170 | [page](people/wybrata-rockenbass.md) |
 | 5136 | Barttli | **JUNG** | ?–? | ? | I776 | [page](people/barttli-jung.md) |
 | 5137 | Barbel | **SCHMIDHUSSER** | ?–? | ? | I777 | [page](people/barbel-schmidhusser.md) |
+| 5186 | Bernardin | **REGAMEY** | ?–? | ? | I783 | [page](people/bernardin-regamey.md) |
+| 5187 | Jehanne | **COPPET** | ?–? | ? | I784 | [page](people/jehanne-coppet.md) |
 | 5524 | William | **BRATHWAITE** | 1614–1689 | Hawkshead, Lancashire, England | I619 | [page](people/william-brathwaite-hawkshead.md) |
 | 5525 | Sibell | **MACKRETH** | ?–? | ? | I620 | [page](people/sibell-mackreth.md) |
 | 5528 | William 🔗⚠ | **GRAVE** | 1587–1641 | Kendal, Westmorland, England | I93 | [page](people/william-grave.md) |
@@ -554,6 +556,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **CLAARER** | Gen 13 | 1 | 10245 |
 | **COLTELLI** | Gen 9 | 3 | 153 |
 | **COOLBEAR** | Gen 8 | 6 | 13 |
+| **COPPET** | Gen 12 | 1 | 5187 |
 | **CREAGH** | Gen 10 | 1 | 1443 |
 | **CUSHEN** | Gen 6 | 3 | 17 |
 | **CUSIN** | Gen 11 | 3 | 649 |
@@ -634,6 +637,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **RAND** | Gen 7 | 1 | 209 |
 | **REES** | Gen 8 | 1 | 257 |
 | **REGAMAY** | Gen 11 | 1 | 2593 |
+| **REGAMEY** | Gen 12 | 1 | 5186 |
 | **RIDSDALE** | Gen 8 | 2 | 173 |
 | **ROBUSTELLA** | Gen 9 | 2 | 313 |
 | **ROCHE** | Gen 12 | 8 | 45 |
@@ -704,7 +708,6 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1380 | Joseph Ayrey (I190) | An older Joseph Ayrey was active from 1684 | Register pages for the 1692 and 1698 marriages |
 | 100 | David Fensom (I202) | No record names his parents | Baptism or marriage naming the parent |
 | 101 | Georgiana Grindlay (I203) | No record names her parents | Baptism or marriage naming the parent |
-| 201 | Ann Brown (I211) | No record names her parents | Baptism or marriage naming the parent |
 | 402 | Lenard Brown (I221) | No record names his parents | Baptism or marriage naming the parent |
 | 792 | Abraham Glasscock (I602) | Baptism not shown to be this man | Baptism or marriage naming the parent |
 | 104 | George Coolbear (I107) | No record names him as son of James and Elizabeth | Baptism or marriage naming the parent |

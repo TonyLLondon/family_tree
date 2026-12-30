@@ -2,7 +2,7 @@
 
 ## Summary
 
-First **Ausonia** factory listing with **rag. Vincenzo**, via Lazzaretto vecchio — three years after 1928 Manifattura acquisition.
+**Ausonia** factory listing with **rag. Vincenzo**, via Lazzaretto vecchio.
 
 ## Provenance
 
@@ -15,6 +15,7 @@ First **Ausonia** factory listing with **rag. Vincenzo**, via Lazzaretto vecchio
 ## Transcript
 
 - [Italian](transcription-ausonia-1931.it.md)
+- [English translation](translation-ausonia-1931.en.md)
 
 ## People
 

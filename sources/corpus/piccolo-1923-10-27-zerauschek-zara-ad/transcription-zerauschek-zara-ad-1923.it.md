@@ -1,22 +1,14 @@
 ---
 title: "Il Piccolo — A. Zerauschek Zara notice (27 October 1923)"
-source_file: ../../../../media/docs/internet-archive/zerauschek/piccolo-1923-10-27-page-6.png
+source_file: ../../../media/docs/internet-archive/zerauschek/piccolo-1923-10-27-page-6.png
 language: it
 person: antonio-zerauschek
 publication: "Il Piccolo di Trieste"
 date: 1923-10-27
-transcriber_note: >
-  Business/contact line embedded in editorial text; OCR of full newspaper page is
-  noisy. Core line confirmed on IA full-text search and page image.
 ---
 
-# Il Piccolo — A. ZERAUSCHEK — ZARA
+# Il Piccolo, 27 October 1923 — sale notice for the "Lampo"
 
-**Testata:** IL PICCOLO di Trieste  
-**Data:** 27 ottobre 1923
+> La ditta Pattiera & Zerauschek in liquidazione, Zara, mette in vendita il motoveliero "LAMPO". Per offerte e informazioni rivolgersi presso **A. ZERAUSCHEK - ZARA**.
 
-Extract (contact line):
-
-> Per offerte e informazioni rivolgersi presso **A. ZERAUSCHEK — ZARA**.
-
-(Context: notice concerning horse breeding / Prestrane deposit — full column text partially illegible in OCR.)
+The horse depot and oak sale notice printed below it is a separate advertisement.

@@ -2,7 +2,7 @@
 
 ## Summary
 
-New Year's issue (*Il Piccolo*, **1 January 1914**, p. 10): seasonal advertising spread — **Girolamo Luxardo** maraschino (*Fabbrica Maraschino Excelsior*) adjacent to **Antonio Zerauschek**, *proprietario del ufficio Reclame*, Zara, calle Larga 26.
+New Year's issue (*Il Piccolo*, **1 January 1914**, p. 10): seasonal advertising spread — **Girolamo Luxardo** maraschino (*Fabbrica Maraschino Excelsior*) adjacent to **Antonio Zerauschek**, *proprietario del Buffet Réclame*, Zara, calle Larga 26.
 
 ## Provenance
 
@@ -15,6 +15,7 @@ New Year's issue (*Il Piccolo*, **1 January 1914**, p. 10): seasonal advertising
 ## Transcript
 
 - [Italian](transcription-zerauschek-luxardo-1914.it.md)
+- [English translation](translation-zerauschek-luxardo-1914.en.md)
 
 ## People
 

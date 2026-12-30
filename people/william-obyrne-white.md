@@ -2,7 +2,7 @@
 name: William O'Byrne White
 treeId: I135
 gedcom: "@I135@"
-born: 1844-05 (approx.)
+born: "1843"
 birth_place: Carlow Town, County Carlow, Ireland
 died: 1931
 death_place: Tralee, County Kerry, Ireland
@@ -26,7 +26,7 @@ The O'Byrne string in his given name stack usually signals Leinster Catholic gen
 
 ### Origins and parents
 
-He was born about May 1844 in Carlow Town, matching his parents' Leinster geography: [Matthew Esmond White](matthew-esmond-white.md) (Wexford birth, Carlow death) and [Catherine Byrne](catherine-byrne.md) (Wicklow birth, Carlow death).
+He was baptised at Carlow on [29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md), the son of [Matthew Esmond White](matthew-esmond-white.md), a doctor born in Wexford, and [Catherine Byrne](catherine-byrne.md), born in Wicklow. His brothers Mathew Laurence and Frederick and his sisters Mary Anne and Frances were baptised there between 1837 and 1840.
 
 ### Army career
 
@@ -38,7 +38,7 @@ The regiment was the 2nd Battalion, 1st (Royal) Regiment of Foot, the Royal Scot
 
 War Office station lists show the 2nd Bn/1st Foot at Jubbulpore (Jabalpur) from 1866 through at least 1879 — directly explaining Gerald's February 1878 birth there. Medical officers moved with their regiments; White's Jabalpur posting follows directly from the 1st Foot attachment. See [sources/fibis-jubbulpore.md](../sources/fibis-jubbulpore.md).
 
-The regimental history (*Regimental Records of the Royal Scots*, Internet Archive) pins the 2nd Battalion at Jubbulpore from 1 March 1877 (twelve days after White's Surgeon-Major promotion). During the Second Anglo-Afghan War (1878–1880) the battalion was twice under orders for England — embarkation 24 January 1879 on *Jumna*, then 31 January 1880 on *Euphrates* — but detained in India by Viceroy telegrams of 21 October 1878 and 26 December 1879 ("retain 2nd Battalion 1st Foot in India for another year"). The corps did not march to the frontier; it remained Central Provinces garrison while cholera struck the Saugor detachment in August 1878. White was therefore at Jubbulpore throughout Gerald's birth (February 1878) and the Afghan crisis, with no part in Roberts's columns at Ali Musjid or Charasia. See [1878–1880 Royal Scots detention — transcription](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md).
+The regimental history (*Regimental Records of the Royal Scots*, Internet Archive) pins the 2nd Battalion at Jubbulpore from 1 March 1877 (thirty days before White's Surgeon-Major promotion). During the Second Anglo-Afghan War (1878–1880) the battalion was twice under orders for England — embarkation 24 January 1879 on *Jumna*, then 31 January 1880 on *Euphrates* — but detained in India by Viceroy telegrams of 21 October 1878 and 26 December 1879 ("retain 2nd Battalion 1st Foot in India for another year"). The corps did not march to the frontier; it remained Central Provinces garrison while cholera struck the Saugor detachment in August 1878. White was therefore at Jubbulpore throughout Gerald's birth (February 1878) and the Afghan crisis, with no part in Roberts's columns at Ali Musjid or Charasia. See [1878–1880 Royal Scots detention — transcription](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md).
 
 The Royal Scots were the senior line regiment of the British Army ("Primus in Indis"). Assignment to them within the AMD was a mark of professional standing. Officers in the Central Provinces faced malaria and cholera outbreaks alongside garrison duties.
 
@@ -72,6 +72,7 @@ His parents were [Matthew Esmond White](matthew-esmond-white.md) and [Catherine 
 
 ## Evidence
 
+- [Carlow baptism, 29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md) (index entry): William, son of Mathew White and Catherine Byrne.
 - [William O’Byrne White — regimental & India postings memo](../sources/william-obyrne-white-regimental-india-primary-sources-memo.md) — PDF and extract: [ingest text](../sources/corpus/william-obyrne-white-regimental-india-primary-sources-memo/extracted.pdf.md); pairs with [irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md).
 - London Gazette, 15 March 1870, issue 23598, p. 1738 — regimental appointment to 1st Foot: [sources/london-gazette-1870-white-1st-foot.md](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md) · [full record](../sources/corpus/london-gazette-1870-white-1st-foot/) · [scan](../media/docs/London%20Gazette%2015%20Mar%201870%20William%20O%27Byrne%20White%201st%20Foot.pdf)
 - [Army List — surgeon lieutenant-colonels](../sources/army-list-amd-surgeon-lt-colonels.md) · [scan](../media/docs/Army%20List%20non-effective%20surgeon%20lieutenant-colonels%20page%202056-7%20Adye-Curran%20to%20White.jpg)
@@ -96,6 +97,5 @@ Additional newspaper mentions not yet in corpus: *Homeward Mail* 12 Dec 1870 (mi
 
 ## Open questions
 
-- Matthew White is named as his father in the records. That Catherine Byrne was his mother rests on the old family tree.
 - **Campaign medals:** **Afghanistan 1878–80 unlikely.** The 2nd Bn/1st Foot was **detained at Jubbulpore** as garrison, not listed among frontier actions ([Royal Scots records](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md)). The remaining check is a named **medal roll** or **service file** (TNA WO 100 / India Office), if a sale or probate inventory surfaces.
 - Whether **"Esmond"** on Matthew's name is the same **Esmonde** line as [Mary Esmonde](mary-esmonde.md) (Matthew's mother).

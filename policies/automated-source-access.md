@@ -39,7 +39,7 @@ Later that day the user confirmed that the vault may use FamilySearch, provided 
 - One request at a time, with at least **15 seconds** between requests, counted across separate runs and tools.
 - Look up named people with a place or date. No wildcards, no name loops, no paging through large result sets, no whole films.
 - Try an open source that holds the same record first (for Vaud parish registers, DAVEL).
-- On HTTP 429, pause FamilySearch for at least **10 minutes**, then carry on at the pace above, one request at a time. Say so in the next report. If the first request after the pause is refused too, stop FamilySearch use and tell the user.
+- On HTTP 429, pause FamilySearch for at least **10 minutes**, then carry on at the pace above, one request at a time. Say so in the next report. If the first request after the pause is refused too, stop FamilySearch use and tell the user. `scripts/fs_search.py` records the 429 and refuses to run until the 10 minutes have passed.
 - On a block page, terms notice or unexplained 403, stop all FamilySearch access, tell the user, and wait for their answer.
 - A Centre-only or affiliate-only image goes to the acquisition list and work carries on ([Items held on site](#items-held-on-site)).
 
@@ -57,3 +57,14 @@ The harvest steps in [familysearch-session-harvest.md](familysearch-session-harv
 - Fetch the registers the research needs, not whole series.
 - Keep downloaded volumes in `~/.cache/family_tree/davel/` (they run to hundreds of megabytes). File the cited pages in `media/docs/`.
 - On a CAPTCHA, 429 or block page, stop and tell the user.
+
+## National Library of Ireland (Catholic parish registers)
+
+`registers.nli.ie` disallows Claude user agents in `robots.txt` and answers plain requests with 403. On 29 December 2026 the user asked for the registers to be read with the vault browser; `scripts/nli_registers.py` does so. This approval covers that site only.
+
+- Open the parishes and register pages that a named ancestor needs. No whole-volume or whole-parish harvests.
+- One page at a time, at least **8–10 seconds** apart, counted across separate runs and threads (`nli_registers.py` uses 8 s unless raised).
+- On a 429, block page or 403 in the browser, wait at least **10 minutes**, then try once. If that is refused, wait an hour and try once more. If still refused, stop NLI work for the day and say so in the report.
+- On a CAPTCHA, do not solve it. Leave the page, add the item to the acquisition queue and carry on with other work.
+- A captured image must show the whole entry before anything is transcribed from it. An index reading is never filed as a transcription of the register.
+

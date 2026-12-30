@@ -57,7 +57,7 @@ Dr Stepanian was tall and broad-shouldered; a small chin beard made his kind fac
 
 Dr Harutiun Stepanian was born into a religious Armenian family in Istanbul; he began his schooling there, then went to England and on to America, taking his dental diploma from the Philadelphia dental school. He practised in America with some renown, came to Iran in **1278**, worked first in Tabriz then Tehran, and from the outset counted among court physicians.
 
-With the approval of the Ministry of Education and Health he opened classes and later taught dentistry; he married in **1286** and had six children, most of them now respected dentists and physicians.
+With the approval of the Ministry of Education and Health he opened classes and taught a number of people dental technician work; he married in **1286** and had six children, most of them now respected dentists and physicians.
 
 Dr Stepanian died in **1333**.
 

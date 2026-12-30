@@ -1,6 +1,6 @@
 ---
 title: "Il Piccolo — Necrologio: Antonio Zerauschek (1973) — italiano"
-source_file: ../../../../media/docs/internet-archive/zerauschek/piccolo-1973-03-03-antonio-zerauschek-obituary.png
+source_file: ../../../media/docs/internet-archive/zerauschek/piccolo-1973-03-03-antonio-zerauschek-obituary.png
 language: it
 person: antonio-zerauschek
 publication: "Il Piccolo di Trieste"
@@ -27,6 +27,6 @@ Si è spento serenamente lontano dalla sua Zara
 
 **Antonio Zerauschek**
 
-Ne danno il triste annuncio a tumulazione avvenuta i figli **GIULIANA**, **FULVIA**, **GUIDO** e **MARIO**, i generi, le nuore, i nipoti, il fratello **RICCARDO** con la moglie **TATIANA** ed i figli e i parenti tutti.
+Ne danno il triste annuncio a tumulazione avvenuta i figli **GIULIANA**, **FULVIA**, **GUIDO** e **MARIO**, i generi, le nuore, i nipoti, il fratello **RICCARDO** con la moglie **TATIANA** ed i figli • i parenti tutti.
 
 Firenze, 28 febbraio 1973

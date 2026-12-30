@@ -2,7 +2,7 @@
 
 ## Summary
 
-**1925:** brothers' workshop on calle Catena; **A. Zerauschek** insurance agency, riva 4 Novembre.
+**1925:** **A. Zerauschek** as insurance agent and money changer, riva 4 Novembre.
 
 ## Provenance
 
@@ -15,6 +15,7 @@
 ## Transcript
 
 - [Italian](transcription-fratelli-1925.it.md)
+- [English translation](translation-fratelli-1925.en.md)
 
 ## People
 

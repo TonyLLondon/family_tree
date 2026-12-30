@@ -131,6 +131,8 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `bmdregisters_search.py` — free name index of TNA non-parochial registers (RG 4–8, including Quakers) at bmdregisters.co.uk; no login; one page per run, 10 s apart. Never requests paid details or images. Searching a parent's name lists children as `[Father: …]`.
 - `thurgau.py` — Thurgau archive portal (`archivportal.tg.ch`, which replaced `query-staatsarchiv.tg.ch`): `search` the catalogue and read a `record` through browser-fleet (`fleet_browser.py`).
 - `scriptorium_search.py` — BCU Lausanne Scriptorium (`scriptorium.ch`) full-text search, highlight crops, and page stitch. No login. Playbook: [`projects/scriptorium/`](projects/scriptorium/AGENTS.md).
+- `irish_genealogy.py` — [IrishGenealogy.ie](https://www.irishgenealogy.ie) civil/church index search (`search`), record `view`, civil register `pdf` download; paced GET. Church index gaps vary by parish.
+- `nli_registers.py` — NLI Catholic parish registers (`registers.nli.ie`): `parishes`, `parish`, `pages`, `capture`, `scan` via browser-fleet profile `family-tree` (not curl; plain HTTP user agents blocked). **10 s** between pages across runs; block/CAPTCHA handling per [automated-source-access.md](policies/automated-source-access.md). `capture` fits the 2-up spread (tall viewport, zoom, scroll stitch, register crop). Direct-ancestor folios only.
 
 **Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (corpus `reference.md` links), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
 

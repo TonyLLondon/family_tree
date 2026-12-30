@@ -22,3 +22,4 @@ Pasquale Arcolin was father of [Francesca Arcolin](francesca-arcolin.md). The wo
 ## Open questions
 
 - **1740** death vs daughter’s later marriage — if **1740** is correct, **Francesca** cannot be biological child without merge error; reconcile the parental household in the working tree against images.
+- No record naming Pasquale Arcolin is held. The 1763 Boara–Robustella marriage names no mother for the bride, so it does not confirm Francesca’s mother. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).

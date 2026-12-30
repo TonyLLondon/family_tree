@@ -1,8 +1,8 @@
-# Guida Trieste 1927 — A. Zerauschek, commissario d'avveri
+# Guida Trieste 1927 — A. Zerauschek, commissions and agencies
 
 ## Summary
 
-Excerpt from *Guida generale di Trieste* (1927), **Zara** commercial section (printed p. **1768**): **A. Zerauschek**, **riva 4 Novembre**, listed among **COMMISSARI D'AVVERI** (average adjusters / free-port customs commissioners).
+Excerpt from *Guida generale di Trieste* (1927), **Zara** commercial section (printed p. **1768**): **A. Zerauschek**, **riva 4 Novembre**, listed under **COMMISSIONI E RAPPRESENTANZE** (commissions and agencies), and under banks and money changers.
 
 ## Provenance
 
@@ -15,6 +15,7 @@ Excerpt from *Guida generale di Trieste* (1927), **Zara** commercial section (pr
 ## Transcript
 
 - [Italian extract](transcription-zerauschek-commissario-1927.it.md)
+- [English translation](translation-zerauschek-commissario-1927.en.md)
 
 ## People
 
