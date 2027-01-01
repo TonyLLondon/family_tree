@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import { WEB_ROOT } from "./paths";
 import type { FamilyTree } from "./genealogy";
-import { collectDirectAncestorIds, personSlugFromPage } from "./genealogy";
+import { collectDirectAncestorIds, getParents, personSlugFromPage } from "./genealogy";
 import { LEWIS_LINEAGE_FOCUS_ID } from "./lewisLineageFocus";
 import {
   classifyBirthPlaceRegion,
@@ -10,6 +10,9 @@ import {
 } from "./birthPlaceChartColors";
 
 const NON_PLACE_RE = /^(before|after|about)\s/i;
+
+/** The map shows direct ancestors who were alive in this year or later. */
+export const MAP_START_YEAR = 1500;
 
 export type LocationType = "birth" | "death" | "burial" | "lived" | "held";
 
@@ -79,6 +82,8 @@ function addToLocationMap(
   date: string | null,
   period?: string,
 ) {
+  // Someone alive in 1500 may still have earlier events, especially a birth.
+  if (eventPredatesMap(date) || eventPredatesMap(period)) return;
   const resolved = resolvePlaceGeo(placeGeo, place);
   if (!resolved) return;
 
@@ -105,10 +110,55 @@ function addToLocationMap(
   });
 }
 
+function eventPredatesMap(text: string | null | undefined): boolean {
+  const year = text?.match(/\b\d{3,4}\b/)?.[0];
+  if (!text || !year) return false;
+  return Number(year) < MAP_START_YEAR ||
+    (Number(year) === MAP_START_YEAR && /^(bef|before)\b/i.test(text.trim()));
+}
+
+function latestYear(...texts: (string | null | undefined)[]): number | null {
+  const years = texts.flatMap((s) => s?.match(/\b\d{3,4}\b/g) ?? []).map(Number);
+  return years.length ? Math.max(...years) : null;
+}
+
+/**
+ * Lineage ancestors who were alive in or after MAP_START_YEAR. Someone with no dates is placed
+ * from their children: a life of 60 years, with children born at 30.
+ * `scripts/geocode_places.py` (mapped_ancestors) uses the same rule.
+ */
+export function collectMappedAncestorIds(tree: FamilyTree, focusId: string): Set<string> {
+  const lineage = collectDirectAncestorIds(tree, focusId);
+  const children = new Map<string, string[]>();
+  for (const id of lineage) {
+    for (const parent of getParents(tree, id)) {
+      if (parent) children.set(parent.id, [...(children.get(parent.id) ?? []), id]);
+    }
+  }
+  const known = new Map<string, number>();
+  const lastYear = (id: string): number => {
+    const cached = known.get(id);
+    if (cached !== undefined) return cached;
+    const person = tree.people[id]!;
+    const born = latestYear(person.birthDate);
+    const estimates = (children.get(id) ?? []).map(
+      (c) => (latestYear(tree.people[c]!.birthDate) ?? lastYear(c) - 60) + 30,
+    );
+    const year =
+      latestYear(person.deathDate) ??
+      (born !== null ? born + 60 : null) ??
+      latestYear(...(person.residences ?? []).map((res) => res.period)) ??
+      (estimates.length ? Math.max(...estimates) : Infinity);
+    known.set(id, year);
+    return year;
+  };
+  return new Set([...lineage].filter((id) => lastYear(id) >= MAP_START_YEAR));
+}
+
 export function buildMapData(tree: FamilyTree): MapData {
   const placeGeo = loadPlaceGeo();
   const locationMap = new Map<string, MapLocation>();
-  const lineageIds = collectDirectAncestorIds(tree, LEWIS_LINEAGE_FOCUS_ID);
+  const lineageIds = collectMappedAncestorIds(tree, LEWIS_LINEAGE_FOCUS_ID);
 
   for (const person of Object.values(tree.people)) {
     if (!lineageIds.has(person.id)) continue;

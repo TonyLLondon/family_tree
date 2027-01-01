@@ -8,6 +8,7 @@ approximate; anything unmatched is left off and reported.
 
     scripts/geocode_places.py            # look up and write
     scripts/geocode_places.py --check    # list missing places, exit 1 if any
+    scripts/geocode_places.py --no-place # list direct ancestors from 1500 on with no place at all
 """
 import difflib
 import json
@@ -23,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 GEO = ROOT / "web" / "place-geo.json"
 # Record wording the lookup cannot resolve -> the modern name to search for.
 ALIASES = ROOT / "web" / "place-aliases.json"
+MAP_START_YEAR = 1500  # same as web/lib/geo.ts
 ROOT_PERSON = "I7"  # same focus as web/lib/lewisLineageFocus.ts
 NON_PLACE = re.compile(r"^(before|after|about)\s", re.I)
 PARENTHETICAL = re.compile(r"^(.*)\s+\([^)]+\)\s*$")
@@ -40,8 +42,7 @@ def is_mapped(place, geo):
     return False
 
 
-def ancestor_places():
-    tree = json.loads((ROOT / "family-tree.json").read_text())
+def direct_ancestors(tree):
     seen, stack = set(), [ROOT_PERSON]
     while stack:
         pid = stack.pop()
@@ -50,6 +51,52 @@ def ancestor_places():
         seen.add(pid)
         union = tree["unions"].get(tree["people"][pid].get("birthUnionId") or "")
         stack += union["partnerIds"] if union else []
+    return seen
+
+
+def latest_year(*texts):
+    return max((int(y) for s in texts for y in re.findall(r"\b\d{3,4}\b", s or "")), default=None)
+
+
+def mapped_ancestors(tree):
+    """Direct ancestors alive in 1500 or later; same rule as collectMappedAncestorIds in web/lib/geo.ts."""
+    people, unions = tree["people"], tree["unions"]
+    lineage, children, known = direct_ancestors(tree), {}, {}
+    for pid in lineage:
+        union = unions.get(people[pid].get("birthUnionId") or "")
+        for parent in union["partnerIds"] if union else []:
+            children.setdefault(parent, []).append(pid)
+
+    def last_year(pid):
+        if pid not in known:
+            person = people[pid]
+            born = latest_year(person.get("birthDate"))
+            year = latest_year(person.get("deathDate")) or (born and born + 60)
+            year = year or latest_year(*(r.get("period") for r in person.get("residences", [])))
+            known[pid] = year or max(
+                ((latest_year(people[c].get("birthDate")) or last_year(c) - 60) + 30 for c in children.get(pid, [])),
+                default=9999,
+            )
+        return known[pid]
+
+    return {pid for pid in lineage if last_year(pid) >= MAP_START_YEAR}
+
+
+def without_place():
+    """Names of direct ancestors the map cannot show (policies/places-on-the-map.md)."""
+    tree = json.loads((ROOT / "family-tree.json").read_text())
+    people = tree["people"]
+    fields = ("birthPlace", "deathPlace", "burialPlace", "residences")
+    return sorted(
+        people[pid]["displayName"]
+        for pid in mapped_ancestors(tree)
+        if not any(people[pid].get(f) for f in fields)
+    )
+
+
+def ancestor_places():
+    tree = json.loads((ROOT / "family-tree.json").read_text())
+    seen = direct_ancestors(tree)
     places = set()
     for pid in seen:
         person = tree["people"][pid]
@@ -128,6 +175,10 @@ def add_countries(geo):
 
 
 def main():
+    if "--no-place" in sys.argv:
+        names = without_place()
+        print(f"{len(names)} direct ancestors from {MAP_START_YEAR} on have no place on the map: " + "; ".join(names))
+        return 0
     geo = json.loads(GEO.read_text())
     missing = [p for p in ancestor_places() if not is_mapped(p, geo)]
     if "--check" in sys.argv:

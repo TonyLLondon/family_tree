@@ -2,12 +2,11 @@ import Link from "next/link";
 import { SiteNav } from "@/components/SiteNav";
 import { FamilyMapLoader } from "@/components/FamilyMapLoader";
 import { loadFamilyTree } from "@/lib/tree";
-import { buildMapData } from "@/lib/geo";
+import { buildMapData, MAP_START_YEAR } from "@/lib/geo";
 
 export const metadata = {
   title: "Map – The Lewis Line",
-  description:
-    "Birthplaces, death places, and burial sites for direct ancestors of the Lewis chart root (collateral relatives excluded).",
+  description: `Where the family\u2019s direct ancestors were born, lived, died and were buried, from ${MAP_START_YEAR} to today.`,
 };
 
 export default function MapPage() {
@@ -31,6 +30,9 @@ export default function MapPage() {
           </Link>
           <span className="min-w-0 text-zinc-400">
             Islington, Clerkenwell &amp; Holloway addresses 1851&ndash;1926
+          </span>
+          <span className="ml-auto hidden shrink-0 text-zinc-500 sm:inline">
+            Direct ancestors from {MAP_START_YEAR} to today
           </span>
         </div>
         <FamilyMapLoader data={data} />
