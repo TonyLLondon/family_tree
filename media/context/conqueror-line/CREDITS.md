@@ -64,3 +64,17 @@ All from Wikimedia Commons, resized to at most 1920 px width.
 - **Author:** Yoga Balaji
 - **Licence:** CC BY 3.0
 - **URL:** <https://commons.wikimedia.org/wiki/File:Chennai_High_Court.jpg>
+
+## rollo-roll-of-dukes.jpg
+
+- **Subject:** RolloA
+- **Author:** AnonymousUnknown author
+- **Licence:** Public domain
+- **URL:** <https://commons.wikimedia.org/wiki/File:RolloA.jpg>
+
+## william-lifts-helmet-bayeux.jpg
+
+- **Subject:** William the Conqueror (TFA)
+- **Author:** Myrabella
+- **Licence:** Public domain
+- **URL:** <https://commons.wikimedia.org/wiki/File:William_the_Conqueror_(TFA).jpg>

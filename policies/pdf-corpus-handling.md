@@ -65,7 +65,7 @@ Do **not** treat pymupdf4llm garbage OCR as finished work. For image-only PDFs, 
 | Searchable derivative | `media/docs/korf-vospominanie-o-persii-1838-rgo-searchable.pdf` |
 | Bundle | `sources/corpus/korf-vospominanie-o-persii-1834-1835-rgo/` |
 
-Acquisition script (one-off): `manual/korf-rgo-download-pages.py` — not policy, not rerun automatically.
+Acquisition script (one-off): `media/originals/korf-1838/korf-rgo-download-pages.py` — not policy, not rerun automatically.
 
 Excerpt filing (Tabriz trade, **Борджесъ**): [foreign-primary-excerpts.md](foreign-primary-excerpts.md).
 

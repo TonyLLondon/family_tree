@@ -19,7 +19,14 @@ All images are public domain unless otherwise noted.
 | `shoghakat-church-tabriz-cemetery.jpg` | Shoghakat Church interior, Armenian cemetery, Tabriz. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shogaghat_Church_003_-_Tabriz.jpg) | CC BY-SA 3.0 |
 | `shoghakat-church-exterior-historic.jpg` | Historic exterior photograph of Shoghakat Church, Tabriz. Source: *Shahr-e man Tabriz* by Behrouz Khamachi. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saint_Shoghagat_Church.jpg) | Public domain (Iran copyright law) |
 | `shoghakat-church-exterior-2010.jpg` | Outdoor view of Shoghakat Church and cemetery grounds, Tabriz (2010). Photo by Jacopo188. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shogaghat_Church_001_-_Tabriz.jpg) | CC BY-SA 3.0 |
+| `maryam-nana-church-maralan-2002.jpg` | Church of Maryam Nana, Maralan, Tabriz. Photo by Mizbani, dated 1381-04-18 (July 2002). [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Maralan_Church) | CC BY-SA 3.0 |
 
 Flandin visited Tabriz in 1839–1841 as part of a French diplomatic mission — precisely the years Edward Burgess was living there. His lithographs depict the city Edward knew.
 
-The Baskerville grave photos show the same Armenian cemetery where Edward Burgess was buried in 1855. Howard Baskerville (d. 1909) was interred there fifty-four years after Edward. The Shoghakat Church (1940) stands within the cemetery grounds.
+The Baskerville grave photos show the Emamiyeh cemetery, opened in 1856, where the Shoghakat chapel (1940) stands. Edward Burgess (d. 1855) was buried in the older ground at Maryam Nana, Maralan.
+
+## The Russian battalion
+
+| File | Date | Source |
+|------|------|--------|
+| `russian-battalion-entering-tabriz-1839-colombari.jpg` | 22 January 1839 (printed caption; Commons has 1838) | Lithograph after F. Colombari, "Entry into Tavriz of the battalion of Russian deserters returning to the fatherland". Public domain. [Commons](https://commons.wikimedia.org/wiki/File:The_repatriation_of_the_Russian_deserters_in_Persia_(Iran),_1838.jpg) |

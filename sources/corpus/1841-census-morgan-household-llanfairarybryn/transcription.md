@@ -32,7 +32,7 @@
 - William Morgan → [people/william-morgan-llanfairarybryn.md](../../people/william-morgan-llanfairarybryn.md) (I657)
 - Sarah Morgan → [people/sarah-morgan.md](../../people/sarah-morgan.md) (I658)
 - Anne Morgan → [people/anne-morgan.md](../../people/anne-morgan.md) (I423)
-- 1881 census (Sarah as widow in Aberdare) → [1881-census-griffiths-household-aberdare-rg11-5320](../1881-census-griffiths-household-aberdare-rg11-5320/transcription.md)
+- 1881 census (Sarah as widow in Aberdare) → [1881-census-griffiths-household-aberdare](../1881-census-griffiths-household-aberdare/transcription.md)
 
 ## FindMyPast references
 

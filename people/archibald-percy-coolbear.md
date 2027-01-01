@@ -15,152 +15,144 @@ children:
 
 # Archibald Percy Coolbear
 
-Archibald Percy Coolbear was a First World War soldier who became an airman (RAF official number 125257). His paper trail, which includes the RAF service file (AIR 79/1122), medal index cards, award rolls, a pensions card and finding-aid captures, anchors the Coolbear side of the [Evans · Cerpa Pérez](../topics/evans-cerpa-perez-london-chile.md) line. He enlisted in the Essex Regiment as a 22-year-old chimney sweep in December 1914, fought at Gallipoli and in France, and transferred to the Royal Flying Corps in January 1918, where he served as an Instructor. On 1 April 1918 the RFC became the RAF, and he crossed that threshold with the institution, one of its founding generation. He married an Islington Martin daughter in 1911, and their daughter May married into the Holborn Evans family in 1940. Indexed records sometimes spell the surname Colbear or split it Cool Bear; they are treated as the same man when the service number matches.
+Archibald Coolbear was a chimney sweep from Maldon in Essex. He went to war as a private in the Essex Regiment, served at Gallipoli and in France, and was in the Royal Air Force on the day it was founded. He died in 1928, aged about 36. His daughter [May](may-coolbear-i100.md) married [Joseph Evans](joseph-evans-i99.md) in 1940.
 
-## Life
+His story is also told in [Chimney Sweep to the Founding of the RAF](../stories/coolbear-essex-gallipoli-raf.md).
 
-### Before the war
+## Childhood in Essex
 
-He was born at Maldon, Essex, in March 1892. His parents were [George Gridley Coolbear](george-gridley-coolbear-i105.md) and [Alma Newcomb](alma-newcomb-i106.md), whose marriage is dated 1879. His father died the same year (about 1892).
+He was born at Maldon in March 1892. His parents, [George Gridley Coolbear](george-gridley-coolbear-i105.md) and [Alma Newcomb](alma-newcomb-i106.md), had married in 1879. His father died in the year he was born.
 
-In the 1901 census, aged 9, he was living as stepson of Reuben South (farm dayman) at Little Totham, Essex. His mother, Alma, had remarried. [Source card](../sources/corpus/1901-census-south-coolbear-little-totham/reference.md).
+His mother married again. In 1901 Archibald was 9 and living at [Little Totham](../sources/corpus/1901-census-south-coolbear-little-totham/reference.md) as the stepson of Reuben South, a farm worker.
 
-The RAF service form gives his civilian occupation as chimney sweep.
+## A young sweep at Southend
 
-He married [Rosina A Martin](rosina-a-martin-i104.md) on 28 October 1911. The town on the service form is only partly legible (possibly Bottlewell or Southwell). An earlier note gave December 1911 for the marriage, but the form's date of 28 October 1911 is the primary evidence and takes precedence.
+Archibald became a chimney sweep. He married [Rosina Martin](rosina-a-martin-i104.md), a sweep's daughter from Orpington in Kent, at Prittlewell, now part of Southend. His service form gives the date as 25 October 1911. Their first son, Archibald Charles, was born on 8 February 1912.
 
-Their daughter [May Coolbear](may-coolbear-i100.md) was born in March 1916.
+On 10 May 1912 the [*Chelmsford Chronicle*](../sources/corpus/1912-chelmsford-chronicle-coolbear-sweep-at-meters/transcription.md) reported, under the heading "Sweep at the Meters", that "Archibald Percy Coolbear, a chimney sweep, Southend, was charged with stealing a door-key". It was worth ninepence and belonged to Charles Butler, a retired grocer. The outcome is not known.
 
-The RAF form records his height as 5 ft 7 in and his chest measurement as 39 in.
+At some time before the war he had belonged to the Southend detachment of the Royal Army Medical Corps.
 
-### Army service (Essex Regiment, 1914–1918)
+## Gallipoli and Egypt
 
-He enlisted in the Essex Regiment as a Private on 29 December 1914, aged 22. His regimental number was 16694, as recorded on the Victory Medal index card, the character page and the pensions card. A second number, 4677, appears on the 1914–15 Star medal index card and the Blandford Star roll, probably his original battalion number before the Army's 1917 regiment-wide renumbering.
+He enlisted in the Essex Regiment on 29 December 1914, aged 22, for the duration of the war. He was five feet seven inches tall, with a chest of 33 inches. A week later the [*Lincolnshire Free Press*](../sources/corpus/1915-lincolnshire-free-press-coolbear-enlistment/transcription.md) listed him among local recruits as "Archibald Percy Coolbear (Long Sutton), Essex Regiment". Why he was in Lincolnshire is not known.
 
-On 20 May 1915 he was deployed to Gallipoli with the Essex Regiment, according to the character page. On 7 June 1915 he officially entered the Mediterranean Expeditionary Force, according to his medal index card.
+He served as a private in the 1st Battalion. His RAF papers date his time at Gallipoli from 20 May 1915 to 23 April 1916. His medal card says he landed on 7 June 1915, with the Mediterranean Expeditionary Force.
 
-On 4 October 1915 he was admitted with rheumatism (SH) to the General Hospital at Zagazig, Alexandria.
+Illness soon took him to Egypt. On 4 October 1915 he was admitted to the General Hospital at Zagazig with slight rheumatism. On 4 December he was admitted to the 17th General Hospital at Alexandria with slight scarlatina. He was discharged to duty on 1 January 1916. The Army was leaving Gallipoli, and the regiment regrouped in Egypt.
 
-In about December 1915 he was admitted with scarlatina (SH) to hospital 1784 in Alexandria.
+His daughter May was born at Southend on 25 January 1916.
 
-On 1 January 1916 a medical board declared him fit for duty. Gallipoli had been evacuated by January 1916, and the Essex Regiment regrouped in Egypt.
+## France
 
-On 21 April 1916 he was transferred to France, according to the character page. A second number, "S. 8855C", appears on this France entry, possibly an attached-unit or MGC designation. The 1st Essex remained with the 88th Brigade, 29th Division, which attacked Beaumont-Hamel on 1 July 1916, the first day of the Somme. Coolbear's service record does not itemise individual engagements, but it places him with the unit at the time.
+His service in France is dated from 24 April to 2 November 1916. The 1st Essex belonged to the 88th Brigade of the 29th Division, which attacked Beaumont-Hamel on 1 July 1916, the first day of the Somme. His papers do not name the actions he was in.
 
-On 23 July 1916 he was admitted with dysentery to the 98th Hospital, Rouen. On 3 November 1916 he was evacuated to Mont Dore Military Hospital, Bournemouth, back in England.
+On 23 July he was admitted to the 9th General Hospital at Rouen with dysentery. By 3 November he was in England, at the Mont Dore Military Hospital in Bournemouth.
 
-On 20 August 1917 he was admitted with severe diarrhoea to the 4th General Hospital, Camiers, France. The same day he was under observation for mild dysentery at the 24th General Hospital, Étaples. On 31 August 1917 he was admitted to hospital in Fordham (or Frodsham), back in England.
+He was in France again in 1917. On 20 August he was admitted to the 4th General Hospital at Dannes-Camiers with severe diarrhoea, and on the same day to the 24th General Hospital at Étaples, under observation for mild dysentery. By 31 August he was back in England, at the Auxiliary Hospital in Frodsham, Cheshire. His second son, Henry Charles, was born about November.
 
-### Transfer to RFC/RAF (1918–1919)
+## The first days of the RAF
 
-On 26 January 1918 he was transferred to the Royal Flying Corps (RAF form; character page). According to the [RAFCommands service-number table](https://www.rafcommands.com/reference/raf-service-numbers/), numbers 125001–128000 were allocated in February 1918 specifically for RFC transfers, and Coolbear received 125257.
+On 26 January 1918 he was transferred to the Royal Flying Corps as an air mechanic, second class, with a new number, 125257. His trade was instructor. He did not serve overseas with the Corps. From 10 to 25 February he was absent, and he lost fifteen days' pay.
 
-On 1 April 1918 the Royal Air Force was formed from the RFC and RNAS. Coolbear crossed that threshold automatically (the RAF form gives "R.A.F. 1.4.18"), so he belongs to the RAF's founding generation.
+On 1 April 1918 the Royal Flying Corps and the Royal Naval Air Service became the Royal Air Force, and he passed into it with everyone else. His rank that day was air mechanic, third class. On the next day, 2 April, he was appointed corporal mechanic.
 
-His trade was Instructor (character and trade proficiency page). Corporal's pay is noted from about February 1918.
+He served with the Armament School at Uxbridge. On 27 October 1918 he was sent to its detachment at Ealing, and a medical board graded him A. On 1 February 1919 he went to the dispersal centre at Purfleet, and on 3 March 1919 he passed into the RAF Reserve. His address was 49 Milton Street, Southend-on-Sea.
 
-His postings included 18 Y.S. (likely 18th Training Squadron) and Spittalgate (an RFC/RAF training airfield near Grantham, Lincolnshire), about June 1918.
+He was awarded the 1914–15 Star, the British War Medal and the Victory Medal.
 
-On 3 March 1919 he was transferred to the RAF Reserve. His discharge address was 69 Milton Street, Southend-on-Sea, Essex. His next of kin was his wife, Rosina Coolbear, of 33 Army Road, Southend.
+## After the war
 
-The RAF Nominal Index (TNA series AIR 78, available via Fold3) confirms service number 125257, a transfer into the Royal Flying Corps after February 1918, RAF status by April 1918, and entitlement to the British War Medal and Victory Medal.
+In [June 1921](../sources/corpus/1921-census-coolbear-southend/reference.md) the family was at Southend. Archibald, 29, worked for himself as a chimney sweep, carpet beater and chair caner. Rosina, 30, had four children at home: Archibald, 9, May, 5, Henry Charles, 3, and Irene, five months. Her brother Edward Martin, 31, a stoker, lived with them, and three visitors made the household ten.
 
-Two AIR 78 pieces were downloaded and searched visually, as the scans have no OCR text. Piece AIR 78/36/1 ([C15623910](https://discovery.nationalarchives.gov.uk/details/r/C15623910), Cooke W to Cooney D) covers the expected alphabetical range but has no card under Coolbear. Piece AIR 78/34/2 ([C15623895](https://discovery.nationalarchives.gov.uk/details/r/C15623895), Cohen S D to Cole G H) has six Colbear entries: Brian William 2710634, David 586003, Derek John 4162660, Frank Arthur George 2537200, George Harold 1095523 and Robert 4243301. None is Archibald Percy, and all carry post-war service numbers. The Colbear section spans pages 55 and 56 of the first sub-file.
+By 1926 they were in Holloway, London. On 18 September the [*Holloway Press*](../sources/corpus/1926-holloway-press-coolbear-stolen-railings/transcription.md) reported, under "Whose Railings?", that Bernard MacDermott, a gardener, and "Archibald Percy Coolbear, 34, 20 Queensland Road, Holloway" had answered their bail at North London over some railings for which no owner could be found.
 
-The Fold3 record exists, which confirms that the card was once indexed, but the physical card was not located on the free TNA microfilm. Possible explanations are misfiling on the original microfilm, a card on a different reel from the one expected, or an indexing error on TNA's side. TNA has temporarily removed the digital images of the AIR 78 microfilm from its catalogue for review, with no restoration date given. The pieces were previously free as PDFs from [TNA Discovery](https://discovery.nationalarchives.gov.uk/details/r/C2132), and the piece references can be looked up in the [RAFCommands AIR 78 index](https://www.rafcommands.com/air78/).
+He died in 1928, and the death was registered at Hendon in Middlesex. The cause is not known. No war grave is recorded for him, and no commission or mention in dispatches has been found in the *London Gazette*.
 
-### Medals
-
-Three medals are confirmed across several records. The 1914–15 Star is recorded under his Mediterranean Expeditionary Force entry of 7 June 1915 (roll B76/2C, page 109) and on the Blandford roll (Army Order 20/1919, 9 October 1920). The British War Medal and the Victory Medal are recorded on the Warley roll and on the Victory Medal index card (K/2/102, B25, page 1260).
-
-The character page records the medal dates: the British War Medal and Victory Medal were authorised 23/4/12 to 5/5/22, and the 1914–15 Star was dated 26.1.31 and 16.4.21. The AIR 78 nominal index lists only the British War Medal and Victory Medal, reflecting RAF-era entitlement only. The Star was captured separately on the Army medal roll (WO 329).
-
-### Service numbers
-
-His service numbers were 4677 (Essex Regiment; the original battalion number, on the 1914–15 Star card and the Blandford roll); 16694 (Essex Regiment; the regiment-wide number after the 1917 renumbering, on the Victory and British War medal card, the character page and the pensions card); "S. 8855C" (unclear; on the character page for France service, possibly an attached-unit or MGC designation); and 125257 (RFC, then RAF; allocated in February 1918 for RFC transfers, and used on all RAF forms, rolls and the AIR 78 index).
-
-### After the war
-
-After the war he lived at first in Southend-on-Sea, Essex (his discharge address), and later at Hendon, Middlesex. His widow's pension address was 10 Queensland Road, Holloway, N.4 (Ministry of Pensions card).
-
-He died at Hendon, Middlesex, in 1928, aged roughly 36 (death year from an index). He has no CWGC commemoration, since he survived the war. No London Gazette commission, mention in dispatches or casualty notice has been found, which is consistent with enlisted rank throughout. Probate is likely in London in the third quarter of 1928.
-
-In 1929 a Ministry of Pensions card (P.F. 23 M.) was processed for his widow, Mrs Coolbear, at 10 Queensland Road, Holloway N.4. The awards reference is 11/W/42429. Card copies are stamped 3 August 1929, and entries are dated 3 May 1929 and 7 August 1929.
-
-The RAF service file notes "Last Card Destroyed 13.1.21", which refers to a prior administrative record, not the file itself.
+In August 1929 the Ministry of Pensions opened a card for his widow at 10 Queensland Road. Rosina later married again.
 
 ## Family
 
-His parents were [George Gridley Coolbear](george-gridley-coolbear-i105.md) and [Alma Newcomb](alma-newcomb-i106.md).
+- Parents: [George Gridley Coolbear](george-gridley-coolbear-i105.md) and [Alma Newcomb](alma-newcomb-i106.md)
+- Wife: [Rosina A Martin](rosina-a-martin-i104.md), born at Orpington, Kent, about October 1890, daughter of Peter Martin, a chimney sweep
+- Children:
+  - Archibald Charles, born 8 February 1912 at Rochford, Essex. He married Rosina Angus (born 25 March 1909) and was at 28 Crown Mansions, Lower Holloway, in 1939.
+  - [May](may-coolbear-i100.md), born 25 January 1916 at Southend. She married [Joseph Evans](joseph-evans-i99.md).
+  - Henry Charles, born about November 1917 at Southend
+  - Irene Barbara, born 23 January 1921 at Southend
 
-His wife was [Rosina A Martin](rosina-a-martin-i104.md), born in 1891 at Orpington, Kent. She was the daughter of Peter Martin, a chimney sweep from Woolwich, a trade family connection. Rosina's brother Edward Martin lived with the Coolbears in 1921.
-
-Their children were Archibald Coolbear Jr (born 8 February 1912, Rochford, Essex), who married Rosina Angus (born 25 March 1909) and was at 28 Crown Mansions, Lower Holloway, by 1939; [May Coolbear](may-coolbear-i100.md) (born 25 January 1916, Southend), who married [Joseph Evans](joseph-evans-i99.md); Henry Charles Coolbear (born 1917, Southend); and Irene Barbara Coolbear (born 23 January 1921, Southend).
-
-## Open questions
-
-- The "S. 8855C" number: the character page records this number for France service alongside the main Essex number, 16694. It may represent an attached-unit number (Machine Gun Corps or a labour detachment?) or a War Office administrative reference. The full WO 363 attestation papers, if they survive, would clarify it.
-- Marriage town: the town on the RAF form is only partly legible. The GRO marriage certificate would confirm the place and reconcile the December 1911 date in an earlier note with 28 October 1911 on the RAF form.
-- Cause of death (1928): he died at about 36, ten years after the war. The repeated hospitalisations for dysentery, diarrhoea and rheumatism across Gallipoli, France and England suggest long-term health consequences of service. The death certificate would clarify this.
-- Records still to obtain: the GRO birth certificate (1892, Maldon) would give the exact birth date and the parents' names and occupations; the GRO death certificate (1928, Hendon) would give the cause of death, occupation, residence and informant; the GRO marriage certificate (October 1911) would confirm the date, town, witnesses and occupations.
-- The 1928 probate calendar for London would name the executors and beneficiaries and confirm the death date.
-- Army attestation papers (WO 363, TNA) would show the pre-RFC career and may clarify the S. 8855C number, although many WWI Army records were destroyed.
-- Hendon local papers from about 1928 and the electoral registers are only partly searched. The British Newspaper Archive gave three press appearances but no death notice so far.
-- The Essex Record Office (Maldon region) would hold parish records and enlistment context.
-- An indexed-records search of Coolbear births, deaths and census entries in Essex and Middlesex, run with `scripts/fs_search.py`, is the best free route.
-- Done: the AIR 78 microfilm pieces were searched and no Archibald Coolbear or Colbear card was found. The RAF service file and two medal index cards are now in hand (see Evidence).
+The surname belongs to one corner of Essex, around Mundon and Maldon on the Blackwater, and was spelled Colbia, Coolbar, Colbear and Coolbear. More is on the [Coolbear surname page](../topics/surname-coolbear.md). Some of Archibald's own papers are filed under Colbear or Cool Bear. The service number shows they are his.
 
 ## Evidence
 
-### RAF service file (AIR 79/1122): the core record
+### His RAF file
 
-The full AIR 79 service file (TNA piece 1122) is in hand as image captures. It consists of two pages:
+The file is in the National Archives, AIR 79/1122. It has two pages.
 
-- [Service record form, filed under Colbear](../media/docs/Archibald%20Colbear%20RAF%20service%20record%20form%20official%20number%20125257.jpg) · [(2)](../media/docs/Archibald%20Colbear%20RAF%20service%20record%20form%20official%20number%20125257%20(2).jpg): enlistment, movements, promotions, medical boards, marriage, next of kin, discharge address.
-- [Character, trade and medals page, filed under Coolbear](../media/docs/Archibald%20Coolbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(3).jpg) · [variant spelling Colbear](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257.jpg) · [(2)](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(2).jpg) · [(4)](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(4).jpg): trade (Instructor), campaigns (Gallipoli, 20 May 1915; France, 21 April 1916), medals, Pte. 1st Essex Regt.
+- [Service record form, filed under Colbear](../media/docs/Archibald%20Colbear%20RAF%20service%20record%20form%20official%20number%20125257.jpg) · [(2)](../media/docs/Archibald%20Colbear%20RAF%20service%20record%20form%20official%20number%20125257%20(2).jpg): enlistment, postings, promotions, illnesses, marriage, next of kin and address on discharge.
+- [Character, trade and medals page, filed under Coolbear](../media/docs/Archibald%20Coolbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(3).jpg) · [variant spelling Colbear](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257.jpg) · [(2)](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(2).jpg) · [(4)](../media/docs/Archibald%20Colbear%20RAF%20record%20character%20trade%20medals%20Gallipoli%20France%20125257%20(4).jpg): trade, pay lost, campaigns and medals.
 
-### Ministry of Pensions card
+Several entries were misread in the past. The form reads as follows.
 
-- [Cool Bear, Archibald Percy (125257), pensions card](../media/docs/Cool%20Bear,%20Archibald%20Percy%20(125257).jpg) · [duplicate frame](../media/docs/Cool%20Bear,%20Archibald%20Percy%20(125257)%20(1).jpg): shows Essex no. 16694 (crossed out) and RAF 125257; regiment (1) Essex, (2) R.A.F.; widow Mrs Coolbear, 10 Queensland Rd, Holloway N.4.
+| Entry | On the form | Earlier reading |
+|-------|-------------|-----------------|
+| Marriage | 25.10.11, Prittlewell, checked against the certificate | 28 October 1911, at "Bottlewell" or "Southwell" |
+| Chest | 33 inches | 39 inches |
+| Rosina's address | 30 St Anne Road, Southend | 33 Army Road |
+| Address on discharge | 49 Milton St, Southend-on-Sea | 69 Milton Street |
+| 4 December 1915 | 17 G.H., Alexandria | hospital 1784 |
+| France | 24.4.16 to 2.11.16 | 21 April 1916 |
+| 23 July 1916 | 9 G.H., Rouen | 98th Hospital |
+| 31 August 1917 | Aux. H., Frodsham | Fordham |
+| Under the number 16694 | Essex, his regiment | "S. 8855C", taken for another service number |
+| British War and Victory Medals | 23 (or 25) April to 5 May 1922 | 23/4/12 to 5/5/22 |
+| 1914–15 Star | 26.1.21 and 16.4.21 | 26.1.31 and 16.4.21 |
+| Last line | "Cas. Card Destroyed 13-1-21", a casualty card | "Last Card Destroyed" |
 
-### Medal Rolls Index Cards (WO 372) and Award Rolls (WO 329)
+An earlier note in the family file put the wedding in December 1911.
 
-- [Medal Rolls Index Cards for A P Coolbear (PNG and notes)](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920.png) · [notes JPG](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920%20-%20notes.JPG) · [second notes sheet](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920%20-%20notes2.JPG).
-- [1914–15 Star, service medal rolls](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%201914-1915%20Star.png) · [notes JPG](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%201914-1915%20Star%20notes.JPG) · [British War Medal and Victory Medal](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%20British%20War%20Medal%20and%20Victory%20Medal.png) · [British War Medal and Victory Medal notes](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%20British%20War%20Medal%20and%20Victory%20Medal%20-%20notes.JPG).
-- [1914–15 Star, dedicated MEF index card crop](../media/docs/Medal%20index%20card%20A%20P%20Coolbear%20125257%201914-15%20Star%20MEF%20entry%201915-06-07.png), MEF entry card.
+One line does not fit the rest. It sends him from a training unit, perhaps "17 T.S.", to "3 Grp Spittlegate" on 26 April 1920, more than a year after he joined the Reserve. Spittlegate, also spelled Spittalgate, was an airfield near Grantham in Lincolnshire. The line was once read as "18 Y.S." and dated about June 1918.
+
+### His service numbers
+
+- **4677**, Essex Regiment: on the card and roll for the 1914–15 Star.
+- **16694**, Essex Regiment, a later number: on the card for the other two medals, in the RAF file and, crossed out, on the pension card.
+- **125257**, RFC and RAF. Numbers 125001–128000 were set aside in February 1918 for men transferred to the Flying Corps ([RAFCommands table](https://www.rafcommands.com/reference/raf-service-numbers/)). The RAF name index (AIR 78) has him under this number, with the British War Medal and the Victory Medal.
+
+### His medals
+
+The Star is on roll B76/2C, page 109, with his landing on 7 June 1915, and on a roll made at Blandford on 9 October 1920. The British War Medal and the Victory Medal are on the Warley roll, K/2/102, B25, page 1260.
+
+- [Medal Rolls Index Cards for A P Coolbear](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920.png) · [notes](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920%20-%20notes.JPG) · [second notes sheet](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20British%20Army%20World%20War%20I%20Medal%20Rolls%20Index%20Cards,%201914-1920%20-%20notes2.JPG).
+- [1914–15 Star, service medal rolls](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%201914-1915%20Star.png) · [notes](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%201914-1915%20Star%20notes.JPG) · [British War Medal and Victory Medal](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%20British%20War%20Medal%20and%20Victory%20Medal.png) · [British War Medal and Victory Medal notes](../media/docs/A%20P%20Coolbear%20in%20the%20UK,%20World%20War%20I%20Service%20Medal%20and%20Award%20Rolls,%201914-1920%20-%20British%20War%20Medal%20and%20Victory%20Medal%20-%20notes.JPG).
+- [1914–15 Star, index card](../media/docs/Medal%20index%20card%20A%20P%20Coolbear%20125257%201914-15%20Star%20MEF%20entry%201915-06-07.png).
 - [Essex Regiment numbers 4677 and 125257, index card](../media/docs/WWI%20medal%20index%20card%20A%20P%20Coolbear%20Essex%20Regiment%20MGC%20numbers%204677%20125257.png).
 - [Victory and British War medals, index card](../media/docs/WWI%20medal%20index%20card%20A%20P%20Coolbear%20Victory%20and%20British%20War%20medals.png).
-- [MEF entry card, roll B76/2C page 109](../media/docs/WWI%201914-15%20Star%20medal%20index%20card%20MEF%20entry%201915-06-07%20roll%20B76-2C%20page%20109.png).
-- [Essex MEF Star card](../media/docs/WWI%20medal%20index%20card%20A%20P%20Coolbear%20Essex%201914-15%20Star%20MEF%201915-06-07.png).
-- [1914–15 Star roll excerpt (Blandford / AO 20/1919)](../media/docs/RAF%201914%20Star%20roll%20Blandford%201920-10-09%20Army%20Order%2020%201919%20Coolbear%20125257.png).
+- [Card giving his landing, roll B76/2C page 109](../media/docs/WWI%201914-15%20Star%20medal%20index%20card%20MEF%20entry%201915-06-07%20roll%20B76-2C%20page%20109.png).
+- [Essex Regiment card for the Star](../media/docs/WWI%20medal%20index%20card%20A%20P%20Coolbear%20Essex%201914-15%20Star%20MEF%201915-06-07.png).
+- [1914–15 Star roll excerpt from Blandford, 9 October 1920, under Army Order 20 of 1919](../media/docs/RAF%201914%20Star%20roll%20Blandford%201920-10-09%20Army%20Order%2020%201919%20Coolbear%20125257.png).
 
-### Other service captures
+### His widow's pension
 
-- [WWI service summary, enlistment 29 December 1914](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257.JPG) · [(2)](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257%20(2).JPG) · [(3)](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257%20(3).JPG).
+- [Cool Bear, Archibald Percy (125257), pensions card](../media/docs/Cool%20Bear,%20Archibald%20Percy%20(125257).jpg) · [duplicate frame](../media/docs/Cool%20Bear,%20Archibald%20Percy%20(125257)%20(1).jpg): form P.F. 23 M., award 11/W/42429, "Mrs Coolbear, 10 Queensland Rd, Holloway N.7". It was copied on 3 August 1929, with entries on 3 and 7 August. The Essex Regiment and the number 16694 are crossed out and replaced by the RAF and 125257, initialled on 14 August 1929. The first entry was earlier read as 3 May, and the district as N.4.
+
+### Census
+
+- 1891, before the marriage: [Rosina's family at Orpington](../sources/corpus/1891-census-martin-orpington/reference.md). Peter Martin, 48, a chimney sweep born at Woolwich, and Clara, 40, with six sons and the baby Rosina. Peter the younger, 20, and Arthur, 13, were sweeps too. Edward, 3, is the brother-in-law of 1921. [Transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg)
+- [1921, Southend](../sources/corpus/1921-census-coolbear-southend/reference.md) (RG 15/9065). [Transcription](../sources/corpus/1921-census-coolbear-southend/transcription.md) · [image](../media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg)
+
+### Other papers
+
+- [Service summary, enlistment 29 December 1914](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257.JPG) · [(2)](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257%20(2).JPG) · [(3)](../media/docs/Archibald%20Coolbear%20WWI%20service%20summary%20enlistment%201914-12-29%20number%20125257%20(3).JPG).
 - [Western Front Association index](../media/docs/Archibald%20Percy%20Cool%20Bear%20RAF%20125257%20Western%20Front%20Association%20index%20Image%20Info.JPG) · [(2)](../media/docs/Archibald%20Percy%20Cool%20Bear%20RAF%20125257%20Western%20Front%20Association%20index%20Image%20Info%20(2).JPG).
-- [TNA AIR, airmen records file note, piece 1122](../media/docs/TNA%20AIR%20Airmen%20Records%20file%201122%20WWI%20Image%20Info.JPG).
-- [Fold3 AIR 79 collection metadata](../media/docs/Fold3%20UK%20RAF%20Airmen%20Records%201918-1940%20AIR%2079%20collection%20metadata.JPG) · [(2)](../media/docs/Fold3%20UK%20RAF%20Airmen%20Records%201918-1940%20AIR%2079%20collection%20metadata%20(2).JPG) · [WWI pension ledgers](../media/docs/Fold3%20UK%20WWI%20Pension%20Ledgers%20and%20Index%20Cards%201914-1923%20collection%20metadata.JPG).
+- [National Archives note on the airmen's records, piece 1122](../media/docs/TNA%20AIR%20Airmen%20Records%20file%201122%20WWI%20Image%20Info.JPG).
+- [Description of the airmen's records on Fold3](../media/docs/Fold3%20UK%20RAF%20Airmen%20Records%201918-1940%20AIR%2079%20collection%20metadata.JPG) · [(2)](../media/docs/Fold3%20UK%20RAF%20Airmen%20Records%201918-1940%20AIR%2079%20collection%20metadata%20(2).JPG) · [description of the pension ledgers](../media/docs/Fold3%20UK%20WWI%20Pension%20Ledgers%20and%20Index%20Cards%201914-1923%20collection%20metadata.JPG).
+- [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md)
 
-### 1891 Census: Martin family, Orpington
+## Open questions
 
-Rosina's birth family: Peter Martin (48, chimney sweep, born Woolwich) and Clara Martin (40) at 1 Alpine Cottages, Orpington, with seven sons and infant daughter Rosina. Three Martins are already sweeps: Peter Sr, Peter Jr (20) and Arthur (13). Edward Martin (3) is the brother-in-law later found in the 1921 Coolbear household. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md) · [transcription](../sources/corpus/1891-census-martin-orpington/transcription.md) · [census image](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg).
-
-### 1921 Census (RG 15/9065)
-
-The family at Southend-on-Sea, Essex. Archibald (29, head) is a self-employed chimney sweep, carpet beater and chair caner. Wife Rosina (30, born Orpington, Kent). Four children: Archibald Jr (9, born Rochford), May (5, born Southend), Henry Charles (3, born Southend) and Irene (infant, born Southend). Rosina's brother Edward Martin (31, stoker) is also in the household. [Source card](../sources/corpus/1921-census-coolbear-southend/reference.md) · [transcription](../sources/corpus/1921-census-coolbear-southend/transcription.md) · [census image](../media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg).
-
-### British Newspaper Archive
-
-Three press appearances were found in the British Newspaper Archive:
-
-- [Chelmsford Chronicle, 10 May 1912: "Sweep at the Meters"](../sources/corpus/1912-chelmsford-chronicle-coolbear-sweep-at-meters/transcription.md): "Archibald Percy Coolbear, a chimney sweep, Southend, was charged with stealing a door-key." Confirms occupation, residence and full name before the war.
-- [Lincolnshire Free Press, 5 January 1915: enlistment notice](../sources/corpus/1915-lincolnshire-free-press-coolbear-enlistment/transcription.md): "Archibald Percy Coolbear (Long Sutton), Essex Regiment." Lists him among local enlistees one week after his 29 December 1914 enlistment, and places him at Long Sutton, Lincolnshire.
-- [Holloway Press, 18 September 1926: "Whose Railings?"](../sources/corpus/1926-holloway-press-coolbear-stolen-railings/transcription.md): "Archibald Percy Coolbear, 34, 20 Queensland Road, Holloway." Post-war court appearance confirming age, full name and Holloway address, which match Rosina's pension card.
-
-### Structured tree
-
-Tree id I103, with unions F51 and F52. The children's ids are I593 (Archibald Jr), I100 (May), I594 (Henry Charles) and I595 (Irene Barbara).
-
-### Surname origins
-
-The Coolbear surname traces to a single Essex cluster around Mundon and Maldon on the Blackwater estuary, drifting through four spellings in two generations: Colbia, Coolbar, Colbear, Coolbear. Full etymology, variant spellings and the Mundon parish cluster are in [Surname: Coolbear](../topics/surname-coolbear.md).
+- What did he die of?
+- On what day was he born?
+- Why was he at Long Sutton when he enlisted? His Army papers, if they survived, might show it. Many were destroyed.
+- What was the posting to Spittlegate in April 1920?
+- Did he leave a will?

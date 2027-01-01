@@ -17,11 +17,3 @@ Anna Epper married [Andreas Heinrich](andreas-heinrich.md) and was the mother of
 
 - Husband: [Andreas Heinrich](andreas-heinrich.md).
 - Children: [Aenderli Heinrich](aenderli-heinrich.md).
-
-## Evidence
-
-- **Tree id:** **I160** — union **F80**.
-
-## Open questions
-
-- No record naming her has been read.

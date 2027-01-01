@@ -16,20 +16,24 @@ children:
 
 # Marianna Billicich
 
-Marianna Billicich was the wife of [Casimiro Carobbi](casimiro-carobbi.md) and mother of [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md). She was born about 1795 at Cattaro (Kotor) and died on 24 April 1860 at Zara.
+Marianna Billicich of Kotor was the wife of the government registrar [Casimiro Carobbi](casimiro-carobbi.md) and the mother of [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md).
+
+She was born about 1795 at Kotor (Cattaro), the daughter of [Giacomo Billicich](jakov-bilicic.md). She married Casimiro there on 5 May 1820, and by 1828 they were living in Zara.
+
+She [died of encephalitis](../sources/corpus/1860-death-marianna-billicich-zara/reference.md) at a quarter to two in the morning on 24 April 1860, aged sixty-four, in the house in Calle S. Maria where her daughter's family lived.
 
 ## Family
 
-- Husband: [Casimiro Carobbi](casimiro-carobbi.md).
-- Father: [Jakov Bilicic](jakov-bilicic.md).
-- Children include [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md).
+- Father: [Giacomo (Jakov) Billicich](jakov-bilicic.md)
+- Husband: [Casimiro Carobbi](casimiro-carobbi.md)
+- Daughter: [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md)
 
 ## Evidence
 
-- [Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Zadar](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md)
-- [Death register — Casimiro Carobbi, 5 April 1866, Zadar](../sources/corpus/1866-death-casimiro-carobbi-zara/reference.md)
-- **Tree id:** **I64** — unions **F31**, **F33**; FamilySearch **L22T-T73**.
+- Her death entry: linked above. It says that her father was dead.
+- [Her daughter's marriage, 1849](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md), and [her husband's death, 1866](../sources/corpus/1866-death-casimiro-carobbi-zara/reference.md)
+- Listed in the FamilySearch shared tree (person L22T-T73)
+
 ## Open questions
 
-- No record read so far names Jakov Bilicic as her father; the link rests on the old family tree.
-- **Billicich / Bilicic** spelling — same family, clerical variants.
+- Who was her mother? The death entry leaves her out. The marriage at Kotor in 1820 may name her.

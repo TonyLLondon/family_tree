@@ -16,15 +16,21 @@ children:
 
 # Graziella Nakic d’Osljak
 
-Wife of **[Juraj-Zorko Machiedo](juraj-zorko-machiedo.md)**; mother of **[Tatiana Machiedo](tatiana-machiedo.md)** and **[Sergije Makiedo](sergije-makiedo.md)**.
+Graziella Nakic d'Osljak was the mother of [Tatiana Machiedo](tatiana-machiedo.md), who married [Riccardo Zerauschek](riccardo-zerauschek.md). She was born in Zadar in 1883 to a family of Italian feeling, and she married into one with a strong Croatian current. She died in Trieste in 1964.
 
-Kovačić describes her family as **Italian-leaning** (*talijanskih osjećaja*). The noble-style **d’Osljak** segment refers to the **Ošljak** island estate opposite **Preko** (Zadar channel) — not to be confused with unrelated **Nakić** lines elsewhere in Dalmatia without this predicate.
+Her family took the title d'Osljak from its islet, Ošljak, which lies near Preko across the channel from Zadar. Other families called Nakić in Dalmatia are unrelated.
+
+Her husband was [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md), a mining engineer from Hvar. They had two sons and two daughters. Maksim was born in Zadar in 1907 and died in Florence in 1917. [Sergije](sergije-makiedo.md), born in Zadar on 18 April 1910, became a lawyer, a partisan and a diplomat, and died in Belgrade in 1991. Tatiana was born in Zadar on 16 March 1912. Isabella, known as Cinci, was born there in 1915 and became Signora Capanna. Both daughters died in Italy and left descendants.
 
 ## Family
 
-- Husband: [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md).
-- Children (Kovačić): **Maksim** (d. Florence 1917); **Sergije**; **Tatjana-Tanja**; **Isabella “Cinci”** (later Capanna).
+- Husband: [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md) (1879–1963).
+- Children: Maksim, [Sergije](sergije-makiedo.md), [Tatiana](tatiana-machiedo.md) and Isabella.
 
 ## Evidence
 
-- [kovacic-2014-rod-machiedo-hvar](../sources/kovacic-2014-rod-machiedo-hvar.md) — print **~237–238**; [reference](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).
+- Kovačić's history of the Machiedo family of Hvar, 2014, pages 237 and 238: [summary](../sources/kovacic-2014-rod-machiedo-hvar.md) and [notes on this branch](../sources/corpus/kovacic-2014-rod-machiedo-hvar/reference.md).
+
+## Open questions
+
+- Who were her parents?

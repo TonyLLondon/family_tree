@@ -11,18 +11,23 @@ children:
 
 # Dorothea Brueschwiler
 
-**Dorothea Brueschwiler** was the wife of [Caspar Stump](caspar-stump-1662.md) (1662–1729) in **Sulgen**, **Thurgau**, **Switzerland**. She is named as the mother of [Hans Conrad Stump](hans-conrad-stump-1697.md) in his 1697 baptism record.
+Dorothea Brueschwiler was the wife of [Caspar Stump](caspar-stump-1662.md) of Sulgen, in the Swiss canton of Thurgau. She is known from the christening of their son [Hans Conrad](hans-conrad-stump-1697.md) on 30 May 1697, which names both parents.
+
+Her birth and death are unknown. The marriage has been put at about 1685, but no entry for it has been found, and Hans Conrad is the only child known.
+
+Her surname was an old one in the parish. A century earlier our ancestor [Blaesi Stump](blaesi-stump.md) had children with two women who bore it, [Madalena](madalena-bruewschwyler.md) and [Helena Bruewschwyler](helena-bruewschwyler.md). Dorothea may have come from the same family, but no record connects them.
 
 ## Family
 
-- Husband: [Caspar Stump](caspar-stump-1662.md)
-- Son: [Hans Conrad Stump](hans-conrad-stump-1697.md) (baptized 30 May 1697, Sulgen)
+- Husband: Caspar Stump (1662–1729).
+- Son: Hans Conrad Stump, christened on 30 May 1697.
 
 ## Evidence
 
-- [Baptism of Hans Conrad Stump, 1697](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md).
-- **Son's baptism record:** Hans Conrad Stump, 30 May 1697, Sulgen, parents "Caspar Stump" & "Dorothea Brueschwiler" (collection: Switzerland, Baptisms, 1491–1940)
+- [Christening of Hans Conrad Stump, 1697](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md), known from an index.
 
-## Research Notes
+## Open questions
 
-The Brueschwiler/Bruewschwyler surname was well-established in the Sulgen STUMP family network. Earlier generations saw Blaesi Stumpp (c. 1560) marry two Bruewschwyler women (Madalena and Helena). Dorothea may have been from the same extended family, indicating a multi-generational marriage pattern between the STUMP and Brueschwiler clans in Sulgen.
+- Who were her parents, and when did she marry Caspar?
+- Did they have other children?
+- When did she die?

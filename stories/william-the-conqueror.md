@@ -1,14 +1,26 @@
 # From the Conqueror to Los Gatos
 
+## The Viking
+
+[Rollo](../people/rollo.md) came to France to rob it. He was one of the Viking leaders who besieged Paris in 885. In 911 he attacked Chartres and was beaten, and the king offered him a bargain. He could have the land around the mouth of the Seine if he was baptised and kept other Vikings out. The Northmen gave the place its name: Normandy.
+
+Norse sagas say he came from Norway, and was called the Walker because he was too big for any horse to carry.
+
+His son, [William Longsword](../people/william-longsword.md), was murdered at a peace meeting on an island in the Somme. William's son [Richard](../people/richard-i-of-normandy.md) was about ten. The King of France locked him up and shared out his lands. By fourteen he had them back, and he ruled for fifty years as Richard the Fearless.
+
+[Richard the Good](../people/richard-ii-of-normandy.md) followed him, and then [Duke Robert](../people/robert-i-of-normandy.md), who died on the way home from Jerusalem in 1035. Robert left one son, a boy of about seven. He had never married the mother, [Herleva](../people/herleva.md).
+
 ## The Duke who took England
 
-In the autumn of 1066 [William, Duke of Normandy](../people/william-the-conqueror.md), beat Harold at Hastings, and on Christmas Day he was crowned King of England. Near the end of his reign he ordered the great survey of his kingdom that became Domesday Book. His queen was [Matilda of Flanders](../people/matilda-of-flanders.md), daughter of the Count of Flanders.
+The boy was [William](../people/william-the-conqueror.md), and he grew up to be the most powerful Duke of Normandy yet.
+
+In the autumn of 1066 William beat Harold at Hastings, and on Christmas Day he was crowned King of England. Near the end of his reign he ordered the great survey of his kingdom that became Domesday Book. His queen was [Matilda of Flanders](../people/matilda-of-flanders.md), daughter of the [Count of Flanders](../people/baldwin-v-of-flanders.md). Through her mother, [Adela of France](../people/adela-of-france.md), she was descended from [Charlemagne](charlemagne.md), and through her father from [Alfred the Great](alfred-the-great.md).
 
 William stands twenty-nine generations before Archer and Sloan Lewis. What follows is the road between them, one parent at a time.
 
 ## A king and an empress
 
-William's youngest son, [Henry I](../people/henry-i-of-england.md), took the throne in 1100 and married [Matilda of Scotland](../people/matilda-of-scotland.md). Their daughter, the [Empress Matilda](../people/empress-matilda.md), was married first to the Holy Roman Emperor and kept his title for the rest of her life. Her second husband was [Geoffrey, Count of Anjou](../people/geoffrey-plantagenet-count-of-anjou.md). She fought her cousin Stephen for the English crown through years of civil war.
+William's youngest son, [Henry I](../people/henry-i-of-england.md), took the throne in 1100 and married [Matilda of Scotland](../people/matilda-of-scotland.md). Her father, [Malcolm](../people/malcolm-iii-of-scotland.md), had killed Macbeth, who had killed his father, [King Duncan](../people/duncan-i-of-scotland.md). Her mother, [Saint Margaret](../people/margaret-of-scotland.md), came from [Alfred the Great](alfred-the-great.md) and the old kings of England. Their daughter, the [Empress Matilda](../people/empress-matilda.md), was married first to the Holy Roman Emperor and kept his title for the rest of her life. Her second husband was [Geoffrey, Count of Anjou](../people/geoffrey-plantagenet-count-of-anjou.md). She fought her cousin Stephen for the English crown through years of civil war.
 
 ## Anjou
 
@@ -74,9 +86,15 @@ Kitty's son [Tony](../people/anthony-robert-lewis.md) was born at Macclesfield i
 - [FitzGerald of Dromana and Desmond in Burke's Extinct Peerages, 1866](../sources/corpus/burke-extinct-peerages-1866-fitzgerald/reference.md)
 - [Esmonde of Ballynastragh: published pedigrees](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md)
 - [White of Scarnagh in Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md)
+- [Matilda of Flanders and the kings of France](../sources/corpus/vermandois-capet-carolingian-descent/reference.md)
+- [The counts of Flanders, the dukes of Normandy and King Alfred](../sources/corpus/flanders-normandy-wessex-descent/reference.md)
+- [The kings of Scots, from Kenneth MacAlpin to Duncan](../sources/corpus/kings-of-scots-descent/reference.md)
+- [Matilda of Scotland's parents, and the line to King Alfred](../sources/corpus/matilda-of-scotland-wessex-descent/reference.md)
 
 ## Related
 
+- [From Alfred the Great to Los Gatos](alfred-the-great.md)
+- [From Charlemagne to Los Gatos](charlemagne.md)
 - [From Walter FitzOther to James Esmonde](../research/esmonde-fitzgerald-walter-fitzother.md)
 - [The Doctor's Pedigree](whites-esmondes-plunketts.md)
 - [Surname: Roche](../topics/surname-roche.md)

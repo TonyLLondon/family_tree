@@ -61,7 +61,7 @@
 - **Source record:** [cunrat-stump-family-1534](corpus/cunrat-stump-family-1534/reference.md)
 
 ### **4. People Page Creation**
-- **[Conradt Stumpp](../people/conradt-stumpp.md)** - Comprehensive documentation with Cunrat identity
+- **[Conradt Stumpp](../people/cunrat-stump-1500s.md)** - Comprehensive documentation with Cunrat identity
 - Updated **[Blaesi STUMP](../people/blaesi-stump.md)** with new parental information
 
 ## Research Significance
@@ -147,7 +147,7 @@ This research establishes the STUMP family as having **extraordinary depth** in 
 - [sources/corpus/cunrat-stump-family-1534/](corpus/cunrat-stump-family-1534)
 
 ### **People Pages:**
-- [people/conradt-stumpp.md](../people/conradt-stumpp.md) - New comprehensive page
+- [Conradt Stumpp](../people/cunrat-stump-1500s.md) - New page, since merged with Cunrat Stump
 - [people/blaesi-stump.md](../people/blaesi-stump.md) - Updated with new discoveries
 
 ### **Research Documentation:**

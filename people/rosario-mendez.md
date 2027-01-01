@@ -10,26 +10,22 @@ children:
 
 # Rosario Mendez
 
-**Spouse:** Justo Cerpa (~1775)  
-**Children:** Fabián Cerpa (1808-1888), Bruno Cerpa (1814-1894), Ignacio Cerpa Mendez (1815-1885)  
+Rosario Mendez was the wife of [Justo Cerpa](justo-cerpa.md) and the mother of [Fabián Cerpa](fabian-cerpa-1808.md), born about 1808, and Ignacio Cerpa Mendez, born about 1815. Their death entries at Talca, in Chile's Maule region, name her.
+
+A Rosario Mendez was buried at the cathedral of San Agustín in Talca on 11 May 1826. The index gives her parents as [Juan Mendez](juan-mendez-1750s.md) and [Nieves Castillo](nieves-castillo.md). She may be the same woman. The place and date would fit, but the index names no husband.
+
+Rosario is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). The Cerpas of Talca were once placed in Helia's line by mistake.
 
 ## Family
 
-- **Spouse:** Justo Cerpa (~1775, colonial ancestor)
-- **Children:** Fabián Cerpa → Francisco CERPA → modern family, plus Bruno and Ignacio Cerpa
-
-## Significance
-
-Rosario represents the **colonial-era CERPA maternal line**, mother of the documented Cerpa patriarch Fabián Cerpa (1808-1888) who appears in multiple Chilean civil death records.
+- Husband: [Justo Cerpa](justo-cerpa.md)
+- Sons: [Fabián](fabian-cerpa-1808.md) (about 1808–1888) and Ignacio Cerpa Mendez (about 1815–1885)
+- Possibly Bruno Cerpa (about 1814–1894), Justo's son. His death entry says that the mother was unknown.
 
 ## Evidence
 
-**Multiple CERPA family death records consistently show:**
-- Fabián Cerpa death 1888 (Q241-CBB4): parents "Justo Cerpa + Rosario Mendez"
-- Bruno Cerpa death 1894 (Q241-8DL9): parents "Justo Cerpa + Rosario Mendez" 
-- Ignacio Cerpa Mendez death 1885 (Q241-CYQS): parents "Justo Cerpa + Rosario Mendez"
-
-## Sources
-
-- **Primary:** [Rosario Mendez Death Registration (1826)](../sources/corpus/rosario-mendez-death-1826/reference.md) - FamilySearch 62XX-M8W7
-- **Supporting:** [Chilean CERPA Line Extension 2026](../sources/corpus/chile-cerpa-line-extension-2026/) - Multiple death records showing Rosario as mother
+- [Death of Fabián Cerpa, 1888](../sources/corpus/fabian-cerpa-death-1888/reference.md)
+- [Death of Ignacio Cerpa Mendez, 1885](../sources/corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/reference.md)
+- [Death of Bruno Cerpa, 1894](../sources/corpus/fs-q241-8dl9-bruno-cerpa-death-1894/reference.md)
+- [Burial of a Rosario Mendez, Talca, 1826](../sources/corpus/rosario-mendez-death-1826/reference.md), seen in an index only
+- [Summary of the Talca Cerpas](../sources/corpus/chile-cerpa-line-extension-2026/reference.md)

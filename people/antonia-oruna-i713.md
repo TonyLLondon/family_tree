@@ -12,16 +12,10 @@ children:
 
 # Antonia Oruna
 
-**Antonia Oruna** is named as mother of **[Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md)**, christened **25 January 1746** at El Sagrario, Santiago. The baptism index names the father as **[Pablo Escobar](pablo-escobar-1746.md)** ([baptism index](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md)).
+Antonia Oruna was the wife of [Pablo Escobar](pablo-escobar-1746.md) and the mother of [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md), who was baptised at El Sagrario, Santiago, on 25 January 1746. That baptism is the only record of her. Surnames vary in old Chilean indexes, and hers may also appear as Oruña or Aruna.
 
-Surnames in Chilean colonial indexes vary (**Oruña**, **Aruna**, and similar forms).
-
-## Family
-
-- Husband: [Pablo Escobar](pablo-escobar-1746.md).
-- Son: [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md).
+She is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). This Escobar family was once placed in Helia's line. The baptism of Helia's grandmother [Soraida](zoraida-escobar-i351.md) names a different father.
 
 ## Evidence
 
-- Pablo Thimoteo Escobar baptism, Santiago, 1746 — [corpus](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md).
-- Tree id **I713**.
+- [Baptism of Pablo Thimoteo Escobar, Santiago, 1746](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md), seen in an index only

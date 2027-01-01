@@ -1,0 +1,10 @@
+id: minasian-1974-new-julfa-cathedral-tombstones
+title: "L. G. Minasian, Brief survey of the tombstones in the precinct of the All-Saviour Monastery, New Julfa (Haigazian Armenological Review, 1974)"
+remote:
+  webpage_url: "https://haigrepository.haigazian.edu.lb/handle/123456789/531"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Downloaded from the Haigazian University repository; list and cited pages kept as images, full PDF not kept."
+files:
+  reference: reference.md

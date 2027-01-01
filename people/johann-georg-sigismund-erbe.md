@@ -37,10 +37,9 @@ Their children include Carl Wilhelm Sigimund Erbe (spelled that way in the 1808 
 
 ## Evidence
 
-- **Tree id:** I300. Family unions F141 and F149.
 - Marriage, 1 November 1804: [Estonia church books, Eylandt, Busse, Erbe and Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md). The bride is indexed as "Soph Doroth Caroline", with no surname. She is identified as Heimberger from other sources.
 - Burial near Pernau, 1 November 1841, in the same records. Two indexed entries give the birth year as 1771 and the death as 28 October 1841.
-- Children in the corpus: Carl Wilhelm Sigimund Erbe (baptised 6 September 1808 at Simuna; his mother is named as Caroline Heimberger, the first indexed record to confirm her surname); Ulrich Johan Erbe (born about 1809, buried 5 July 1814); and Hermann Eberhard Erbe, whose baptism is not indexed (see the archival references below).
+- Children found in the church books: Carl Wilhelm Sigimund Erbe (baptised 6 September 1808 at Simuna; his mother is named as Caroline Heimberger, the first indexed record to confirm her surname); Ulrich Johan Erbe (born about 1809, buried 5 July 1814); and Hermann Eberhard Erbe, whose baptism is not indexed (see the archival references below).
 - [Archival references, Estonian National Archives](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md). Hermann's birth and baptism are cited at EAA.3057.2.3:290 (Rakvere).
 - An online family profile (Geni), a secondary source for dates, parentage and archival citations. See the [Saaga archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).
 - A MyHeritage entry, "Georg Sigismund Erbe", is the source of the occupation text above.

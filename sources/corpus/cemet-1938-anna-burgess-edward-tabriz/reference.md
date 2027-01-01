@@ -1,16 +1,18 @@
-# Monumental inscriptions — Anna Burgess, Tabriz (1938 survey)
+# Burial entry — Anna Burgess, Tehran (Wright 1998, in a cemetery compilation)
 
-**Source:** *Monumental Inscriptions of Europeans in cemeteries in the Middle East and Africa* (1938). Internet Archive: [cemet-middle-east-africa-images](https://archive.org/details/cemet-middle-east-africa-images).
+**Source:** Internet Archive compilation [Cemeteries in the Middle East and Africa: images](https://archive.org/details/cemet-middle-east-africa-images). Its catalogue date is 1938, but it gathers journal articles from 1902 to 2001. This page is Denis Wright, "Burials and Memorials of the British in Persia", *Iran* 36 (1998), p. 168, already held as [the Wright bundle](../wright-burials-british-in-persia/reference.md). It is the same witness, not an independent 1938 survey.
 
-## Transcription (survey text)
+**Correction (December 2026):** this entry was first filed as a 1938 survey of graves at Tabriz. The passage stands under **Tehran, church of SS. Thadeus and Bartholomew**.
 
-> **Anna Burgess**, d. **8.1.1892**, aged **77**. **Armenian-born** widow of **Edward Burgess** (buried in Tabriz).  
-> **John Burgess**, d. **1855**, aged **18 months**. Son of the above.
+## Transcription
 
-Survey page **39** (PDF page 39). Facsimile: [png](../../../media/docs/internet-archive/saginian-burgess/cemet-1938-anna-burgess-tabriz.png) · [excerpt pdf](../../../media/docs/internet-archive/saginian-burgess/cemet-1938-anna-burgess-tabriz-excerpt.pdf).
+> **Anna Burgess**, d. 8.1.1892, aged 77. Armenian-born widow of Edward Burgess (buried in Tabriz).
+>
+> **John Burgess**, d. 1855, aged 18 months. Son of the above.
 
-## Genealogical note
+PDF page 39. Facsimile: [png](../../../media/docs/internet-archive/saginian-burgess/cemet-1938-anna-burgess-tabriz.png) · [excerpt pdf](../../../media/docs/internet-archive/saginian-burgess/cemet-1938-anna-burgess-tabriz-excerpt.pdf).
 
-**Edward Burgess** (d. Tabriz) belongs to the **Charles / Edward Burgess** Persia line that connects to [Fanny Burgess](../../../people/fanny-burgess.md) (Henriette Bottin × Julien) through the Tehran/London consular family. **Anna**’s Armenian origin aligns with the **Saginian–Cormick–Burgess** Armenian-Iranian network around Tabriz.
+## People
 
-Not a direct proof of [Daoud Khan Saginian](../../../people/daoud-khan-saginian.md); contextual for **Fanny’s Persia circle**.
+- [Anna Saginian](../../../people/anna-saginian.md)
+- [Edward Burgess](../../../people/edward-burgess.md)

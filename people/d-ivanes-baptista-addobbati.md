@@ -2,7 +2,7 @@
 name: D. Ivanes Baptista Addobbati
 treeId: I34
 gedcom: "@I34@"
-born: 1630
+born: BEF 1630
 sex: male
 father: d-jacobus-addobbati
 children:
@@ -11,16 +11,19 @@ children:
 
 # D. Ivanes Baptista Addobbati
 
-In the long chain that links Bergamo’s notarial benches to Zara’s council lists, **D. Ivanes Baptista Addobbati** appears as a seventeenth-century notary—a *D.* for *don* in the local Catholic idiom, a profession that left traces in civic memory if not always in the scans we have today. Sabalich, leaning on the 1745 Bergamo genealogical testimonial, gives his year as 1630 and his craft in plain Italian: *notajo*.
+Ivanes Baptista Addobbati, Giovanni Battista in Italian, was a notary at Bergamo in 1630. He is known from [a pedigree read there on 6 September 1745](../sources/corpus/sabalich-guida-zara/reference.md), drawn from the certificates of the city's notaries. Giuseppe Sabalich summarised it in 1897: "D. Ivanes Baptista notajo (1630)".
 
-He was the father of D. Daniel in the patriline that eventually sends captains and *cittadini* across the Adriatic. The name of his wife has not been found. For a man whose work was witnesses and contracts, the irony is how thin the paper trail can feel four centuries on.
+The year belongs to his work as a notary, so he was born some time before it.
 
 ## Family
 
-- Father: [D. Jacobus Addobbati](d-jacobus-addobbati.md).
-- Children: [D. Daniel Addobbati](d-daniel-addobbati.md).
+- Father: [D. Jacobus Addobbati](d-jacobus-addobbati.md), also a notary
+- Son: [D. Daniel Addobbati](d-daniel-addobbati.md)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 503:** “D. Ivanes Baptista notajo (1630)” — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Tree id:** **I34**, families F19 / F20.
+- Sabalich, *Guida archeologica di Zara* (1897), p. 503: [text](../sources/corpus/sabalich-guida-zara/)
+
+## Open questions
+
+- Who was his wife? No source names her.

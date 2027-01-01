@@ -1,6 +1,8 @@
 ---
 name: "Edward I"
 treeId: I859
+portrait: "media/context/royal-portraits/edward-i.jpg"
+portrait_note: "A wall painting in Westminster Abbey, made in his reign and thought to show him."
 born: 17 JUN 1239
 died: 7 JUL 1307
 sex: male

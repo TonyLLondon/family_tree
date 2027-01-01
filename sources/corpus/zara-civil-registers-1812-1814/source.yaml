@@ -1,0 +1,16 @@
+id: zara-civil-registers-1812-1814
+title: "Zara civil registers, 1812 and 1813–1814 — Addobbati entries and the siege weeks"
+kind: pages
+repository: "State Archives in Zadar (Državni arhiv u Zadru)"
+register_note: "Civil status registers, inv. br. 1543 (1812) and 1544 (6 January 1813 – 20 December 1814)"
+remote:
+  webpage_url: https://www.dazd.hr/en/pregled/invbr1543/invbr1543zadar-gradansko-stanjemkrvm-1812-1812
+  additional_urls:
+  - https://www.dazd.hr/en/pregled/invbr1544/invbr1544zadar-gradansko-stanjemkrvm1813-1814
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+  remote_url: https://www.dazd.hr/en/pregled/invbr1544/invbr1544zadar-gradansko-stanjemkrvm1813-1814
+files:
+  media_reference: media/docs/zara-civil-registers-1812-1814/
+  reference: reference.md

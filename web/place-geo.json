@@ -1900,6 +1900,11 @@
     "lng": 14.5069289,
     "cc": "si"
   },
+  "Vindol, Carniola (Kranjska), Austria": {
+    "lat": 46.0500268,
+    "lng": 14.5069289,
+    "cc": "si"
+  },
   "Surb Astvatsatsin, Tabriz, Iran": {
     "lat": 38.0738612,
     "lng": 46.2978789,
@@ -2065,5 +2070,714 @@
     "lat": 48.9467562,
     "lng": 11.4038717,
     "cc": "de"
+  },
+  "Birkfield, Firbank, Westmorland, England": {
+    "lat": 54.3416188,
+    "lng": -2.5779533,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Wakefield, Yorkshire, England": {
+    "lat": 53.6829541,
+    "lng": -1.4967286,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Woolley, Yorkshire, England": {
+    "lat": 53.6101088,
+    "lng": -1.5249249,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Wentworth, Yorkshire, England": {
+    "lat": 53.479246,
+    "lng": -1.4201935,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Castle Acre, Norfolk, England": {
+    "lat": 52.7040458,
+    "lng": 0.6879115,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Howden, Yorkshire, England": {
+    "lat": 53.7473189,
+    "lng": -0.8622549,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Lewes, Sussex, England": {
+    "lat": 50.8746139,
+    "lng": 0.0051153,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Aachen, Germany": {
+    "lat": 50.776351,
+    "lng": 6.083862,
+    "cc": "de"
+  },
+  "Melun, France": {
+    "lat": 48.539927,
+    "lng": 2.6608169,
+    "cc": "fr"
+  },
+  "Milan, Italy": {
+    "lat": 45.4641943,
+    "lng": 9.1896346,
+    "cc": "it"
+  },
+  "Saint-Quentin, France": {
+    "lat": 49.8465253,
+    "lng": 3.2876843,
+    "cc": "fr"
+  },
+  "Soissons, France": {
+    "lat": 49.3837621,
+    "lng": 3.327613,
+    "cc": "fr"
+  },
+  "Tarsus, Turkey": {
+    "lat": 36.9164834,
+    "lng": 34.895149,
+    "cc": "tr"
+  },
+  "Caen, France": {
+    "lat": 49.1813403,
+    "lng": -0.3635615,
+    "cc": "fr"
+  },
+  "Lille, France": {
+    "lat": 50.6365654,
+    "lng": 3.0635282,
+    "cc": "fr"
+  },
+  "Mesen, Belgium": {
+    "lat": 50.759827,
+    "lng": 2.8998324,
+    "cc": "be"
+  },
+  "Bruges, Belgium": {
+    "lat": 51.2085526,
+    "lng": 3.226772,
+    "cc": "be"
+  },
+  "Choisy-au-Bac, France": {
+    "lat": 49.439618,
+    "lng": 2.8774424,
+    "cc": "fr"
+  },
+  "Fécamp, France": {
+    "lat": 49.757156,
+    "lng": 0.3763863,
+    "cc": "fr"
+  },
+  "Picquigny, France": {
+    "lat": 49.9443256,
+    "lng": 2.1418065,
+    "cc": "fr"
+  },
+  "Saint-Denis, France": {
+    "lat": 48.9383732,
+    "lng": 2.3627508,
+    "cc": "fr"
+  },
+  "Tours, France": {
+    "lat": 47.3900474,
+    "lng": 0.6889268,
+    "cc": "fr"
+  },
+  "Winchester, England": {
+    "lat": 51.0612766,
+    "lng": -1.3131692,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "İznik, Turkey": {
+    "lat": 40.4303445,
+    "lng": 29.7223732,
+    "cc": "tr"
+  },
+  "Ingelheim am Rhein, Germany": {
+    "lat": 49.9752749,
+    "lng": 8.0547274,
+    "cc": "de"
+  },
+  "Farndon, Cheshire, England": {
+    "lat": 53.0842541,
+    "lng": -2.8757573,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Pucklechurch, England": {
+    "lat": 51.4860593,
+    "lng": -2.4341547,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Westminster, England": {
+    "lat": 51.5004439,
+    "lng": -0.1265398,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "City of Edinburgh, United Kingdom": {
+    "lat": 55.9533456,
+    "lng": -3.1883749,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Dunkeld, Perth and Kinross, United Kingdom": {
+    "lat": 56.5655711,
+    "lng": -3.5862546,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Dunnottar, Aberdeenshire, United Kingdom": {
+    "lat": 56.9459963,
+    "lng": -2.1970568,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Elgin, Moray, United Kingdom": {
+    "lat": 57.6487891,
+    "lng": -3.3148459,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Fettercairn, Aberdeenshire, United Kingdom": {
+    "lat": 56.8518556,
+    "lng": -2.5748445,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Forteviot, Perth and Kinross, United Kingdom": {
+    "lat": 56.3405865,
+    "lng": -3.5354795,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Glamis, Angus, United Kingdom": {
+    "lat": 56.608319,
+    "lng": -3.0034297,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Abbeville, France": {
+    "lat": 50.1060835,
+    "lng": 1.8337029,
+    "cc": "fr"
+  },
+  "Beeston Castle, Cheshire, United Kingdom": {
+    "lat": 53.2141028,
+    "lng": -2.4717701,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Brecon, Powys, United Kingdom": {
+    "lat": 51.9472048,
+    "lng": -3.391696,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Carlisle, Cumbria, United Kingdom": {
+    "lat": 54.8948478,
+    "lng": -2.9362311,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Caversham, Reading, United Kingdom": {
+    "lat": 51.4681022,
+    "lng": -0.9738896,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Ferns, County Wexford, Ireland": {
+    "lat": 52.5897916,
+    "lng": -6.4952889,
+    "cc": "ie"
+  },
+  "Montmartre, Paris, France": {
+    "lat": 48.8854619,
+    "lng": 2.3391535,
+    "cc": "fr"
+  },
+  "Pleshey, Essex, United Kingdom": {
+    "lat": 51.8049354,
+    "lng": 0.4114111,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Seville, Spain": {
+    "lat": 37.3886303,
+    "lng": -5.9953403,
+    "cc": "es"
+  },
+  "Aix-en-Provence, France": {
+    "lat": 43.5298424,
+    "lng": 5.4474738,
+    "cc": "fr"
+  },
+  "Altenburg, Germany": {
+    "lat": 50.9852411,
+    "lng": 12.4340988,
+    "cc": "de"
+  },
+  "Liège, Belgium": {
+    "lat": 50.6450944,
+    "lng": 5.5736112,
+    "cc": "be"
+  },
+  "Mainz, Germany": {
+    "lat": 49.9995205,
+    "lng": 8.2736253,
+    "cc": "de"
+  },
+  "Palencia, Spain": {
+    "lat": 42.4096322,
+    "lng": -4.6161004,
+    "cc": "es"
+  },
+  "Palermo, Italy": {
+    "lat": 38.1112268,
+    "lng": 13.3524434,
+    "cc": "it"
+  },
+  "Perpignan, France": {
+    "lat": 42.6985304,
+    "lng": 2.8953121,
+    "cc": "fr"
+  },
+  "Villanueva de Sigena, Spain": {
+    "lat": 41.6691304,
+    "lng": -0.0264938,
+    "cc": "es"
+  },
+  "Viso del Marqués, Spain": {
+    "lat": 38.5217338,
+    "lng": -3.5627159,
+    "cc": "es"
+  },
+  "Autun, France": {
+    "lat": 46.9510313,
+    "lng": 4.2989478,
+    "cc": "fr"
+  },
+  "Bamberg, Germany": {
+    "lat": 49.8916044,
+    "lng": 10.8868478,
+    "cc": "de"
+  },
+  "Benavente, Spain": {
+    "lat": 42.0032862,
+    "lng": -5.6738595,
+    "cc": "es"
+  },
+  "Besançon, France": {
+    "lat": 47.2380222,
+    "lng": 6.0243622,
+    "cc": "fr"
+  },
+  "Burgos, Spain": {
+    "lat": 42.3448498,
+    "lng": -3.6812477,
+    "cc": "es"
+  },
+  "Clontarf, Dublin, Ireland": {
+    "lat": 53.3608138,
+    "lng": -6.1968538,
+    "cc": "ie"
+  },
+  "Coimbra, Portugal": {
+    "lat": 40.2111874,
+    "lng": -8.4291478,
+    "cc": "pt"
+  },
+  "Dijon, France": {
+    "lat": 47.3215806,
+    "lng": 5.0414701,
+    "cc": "fr"
+  },
+  "Grajal de Campos, Spain": {
+    "lat": 42.3209003,
+    "lng": -5.0195201,
+    "cc": "es"
+  },
+  "Gutierre-Muñoz, Spain": {
+    "lat": 40.9832104,
+    "lng": -4.6384392,
+    "cc": "es"
+  },
+  "Navan, County Meath, Ireland": {
+    "lat": 53.6530941,
+    "lng": -6.6840434,
+    "cc": "ie"
+  },
+  "Saldaña, Spain": {
+    "lat": 42.5227119,
+    "lng": -4.7364391,
+    "cc": "es"
+  },
+  "Sarria, Spain": {
+    "lat": 42.7709847,
+    "lng": -7.4334912,
+    "cc": "es"
+  },
+  "Toledo, Spain": {
+    "lat": 39.8558913,
+    "lng": -4.024265,
+    "cc": "es"
+  },
+  "Valencia, Spain": {
+    "lat": 39.4697065,
+    "lng": -0.3763353,
+    "cc": "es"
+  },
+  "Valladolid, Spain": {
+    "lat": 41.6200024,
+    "lng": -4.7259906,
+    "cc": "es"
+  },
+  "Estella, Navarre, Spain": {
+    "lat": 42.6626058,
+    "lng": -2.022023,
+    "cc": "es"
+  },
+  "Emly, County Tipperary, Ireland": {
+    "lat": 52.4572434,
+    "lng": -8.3400329,
+    "cc": "ie"
+  },
+  "Arklow, County Wicklow, Ireland": {
+    "lat": 52.798221,
+    "lng": -6.1540035,
+    "cc": "ie"
+  },
+  "Callan, County Kilkenny, Ireland": {
+    "lat": 52.5445861,
+    "lng": -7.3900941,
+    "cc": "ie"
+  },
+  "Kilkenny, Ireland": {
+    "lat": 52.6506255,
+    "lng": -7.2514438,
+    "cc": "ie"
+  },
+  "Naas, County Kildare, Ireland": {
+    "lat": 53.2214677,
+    "lng": -6.6574093,
+    "cc": "ie"
+  },
+  "New Ross, County Wexford, Ireland": {
+    "lat": 52.3955671,
+    "lng": -6.9446066,
+    "cc": "ie"
+  },
+  "Borris, County Carlow, Ireland": {
+    "lat": 52.5987984,
+    "lng": -6.9202139,
+    "cc": "ie"
+  },
+  "Kildare, Ireland": {
+    "lat": 53.1568465,
+    "lng": -6.9117199,
+    "cc": "ie"
+  },
+  "Laraghbryan, County Kildare, Ireland": {
+    "lat": 53.3722557,
+    "lng": -6.6022866,
+    "cc": "ie"
+  },
+  "Lough Mask, County Mayo, Ireland": {
+    "lat": 53.9086522,
+    "lng": -9.2981258,
+    "cc": "ie"
+  },
+  "Lucan, County Dublin, Ireland": {
+    "lat": 53.3567157,
+    "lng": -6.4501534,
+    "cc": "ie"
+  },
+  "Maynooth, County Kildare, Ireland": {
+    "lat": 53.3830239,
+    "lng": -6.5922806,
+    "cc": "ie"
+  },
+  "Youghal, County Cork, Ireland": {
+    "lat": 51.9494736,
+    "lng": -7.8431892,
+    "cc": "ie"
+  },
+  "Athassel, County Tipperary, Ireland": {
+    "lat": 52.6848215,
+    "lng": -7.8981472,
+    "cc": "ie"
+  },
+  "Dover, Kent, England": {
+    "lat": 51.1251275,
+    "lng": 1.3134228,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Acre, Israel": {
+    "lat": 32.9281731,
+    "lng": 35.0756378,
+    "cc": "il"
+  },
+  "Bourbourg, Nord, France": {
+    "lat": 50.9466619,
+    "lng": 2.1973702,
+    "cc": "fr"
+  },
+  "Braine, Aisne, France": {
+    "lat": 49.3442899,
+    "lng": 3.5340221,
+    "cc": "fr"
+  },
+  "Coucy-le-Château-Auffrique, Aisne, France": {
+    "lat": 49.5193946,
+    "lng": 3.3205038,
+    "cc": "fr"
+  },
+  "Guines, Pas-de-Calais, France": {
+    "lat": 50.8690859,
+    "lng": 1.8704408,
+    "cc": "fr"
+  },
+  "Longpont, Aisne, France": {
+    "lat": 49.2731771,
+    "lng": 3.2201765,
+    "cc": "fr"
+  },
+  "Alton, Staffordshire, United Kingdom": {
+    "lat": 52.9768412,
+    "lng": -1.8930508,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Berkeley, Gloucestershire, United Kingdom": {
+    "lat": 51.6913643,
+    "lng": -2.4585247,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Conwy, United Kingdom": {
+    "lat": 53.1460931,
+    "lng": -3.7599202,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Istanbul, Turkey": {
+    "lat": 41.006381,
+    "lng": 28.9758715,
+    "cc": "tr"
+  },
+  "Kingsland, Herefordshire, United Kingdom": {
+    "lat": 52.2495981,
+    "lng": -2.8146415,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Kortrijk, Belgium": {
+    "lat": 50.8276429,
+    "lng": 3.2659884,
+    "cc": "be"
+  },
+  "Wigmore, Herefordshire, United Kingdom": {
+    "lat": 52.3158346,
+    "lng": -2.8600823,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Windsor, Berkshire, United Kingdom": {
+    "lat": 51.4800285,
+    "lng": -0.6125716,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Iona, Argyll and Bute, United Kingdom": {
+    "lat": 56.3289175,
+    "lng": -6.4084008,
+    "cc": "gb",
+    "nation": "Scotland"
+  },
+  "Whittington, Shropshire, United Kingdom": {
+    "lat": 52.8754011,
+    "lng": -3.0022578,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Carrigleigh, Inchigeelagh, County Cork, Ireland": {
+    "lat": 51.8473015,
+    "lng": -9.1274115,
+    "cc": "ie"
+  },
+  "Tracton, County Cork, Ireland": {
+    "lat": 51.7641414,
+    "lng": -8.3134029,
+    "cc": "ie"
+  },
+  "Bouteville, Charente, France": {
+    "lat": 45.5997508,
+    "lng": -0.1369241,
+    "cc": "fr"
+  },
+  "Trim, County Meath, Ireland": {
+    "lat": 53.5556053,
+    "lng": -6.7913717,
+    "cc": "ie"
+  },
+  "Damietta, Egypt": {
+    "lat": 31.4167427,
+    "lng": 31.8213657,
+    "cc": "eg"
+  },
+  "Cleanrath, Inchigeelagh, County Cork, Ireland": {
+    "lat": 51.8691,
+    "lng": -9.1366,
+    "cc": "ie"
+  },
+  "Corbeil-Essonnes, France": {
+    "lat": 48.6137734,
+    "lng": 2.4818087,
+    "cc": "fr"
+  },
+  "Corfe Castle, Dorset, England": {
+    "lat": 50.638888,
+    "lng": -2.0572257,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Limoges, France": {
+    "lat": 45.8354243,
+    "lng": 1.2644847,
+    "cc": "fr"
+  },
+  "Chemillé, France": {
+    "lat": 47.2300534,
+    "lng": -0.7323696,
+    "cc": "fr"
+  },
+  "Nantes, France": {
+    "lat": 47.2186371,
+    "lng": -1.5541362,
+    "cc": "fr"
+  },
+  "Hove, Sussex, England": {
+    "lat": 50.8286917,
+    "lng": -0.1745744,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Blaenavon, Monmouthshire, Wales": {
+    "lat": 51.7728191,
+    "lng": -3.0843833,
+    "cc": "gb",
+    "nation": "Wales"
+  },
+  "Coyanco, Rinconada, Laja, Chile": {
+    "lat": -37.4937411,
+    "lng": -72.5314165,
+    "cc": "cl"
+  },
+  "East Sheen, Surrey, England": {
+    "lat": 51.4623706,
+    "lng": -0.267094,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Brittany, France": {
+    "lat": 48.2640845,
+    "lng": -2.9202408,
+    "cc": "fr"
+  },
+  "Bergamo, Lombardy, Italy": {
+    "lat": 45.7566557,
+    "lng": 9.7542192,
+    "cc": "it"
+  },
+  "Corfu, Greece": {
+    "lat": 39.591337,
+    "lng": 19.8596189,
+    "cc": "gr"
+  },
+  "Naples, Italy": {
+    "lat": 40.8358846,
+    "lng": 14.2487679,
+    "cc": "it"
+  },
+  "Trieste, Italy": {
+    "lat": 45.6496485,
+    "lng": 13.7772781,
+    "cc": "it"
+  },
+  "Udine, Friuli-Venezia Giulia, Italy": {
+    "lat": 46.0634632,
+    "lng": 13.2358377,
+    "cc": "it"
+  },
+  "Vasciano, Umbria, Italy": {
+    "lat": 42.4516455,
+    "lng": 12.6083567,
+    "cc": "it"
+  },
+  "Conquereuil, France": {
+    "lat": 47.6245975,
+    "lng": -1.7503282,
+    "cc": "fr"
+  },
+  "Redon, France": {
+    "lat": 47.6510682,
+    "lng": -2.0842143,
+    "cc": "fr"
+  },
+  "Vimoutiers, France": {
+    "lat": 48.9297086,
+    "lng": 0.1970867,
+    "cc": "fr"
+  },
+  "Avignon, France": {
+    "lat": 43.9492493,
+    "lng": 4.8059012,
+    "cc": "fr"
+  },
+  "Château-du-Loir, France": {
+    "lat": 47.6995399,
+    "lng": 0.4311486,
+    "cc": "fr"
+  },
+  "Marçon, France": {
+    "lat": 47.710272,
+    "lng": 0.5095352,
+    "cc": "fr"
+  },
+  "Metz, France": {
+    "lat": 49.1196964,
+    "lng": 6.1763552,
+    "cc": "fr"
+  },
+  "Jerusalem": {
+    "lat": 31.7782872,
+    "lng": 35.2319526,
+    "cc": "il"
+  },
+  "Camden Town, St Pancras, Middlesex, England": {
+    "lat": 51.5392533,
+    "lng": -0.142757,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Great Wigborough, Essex, England": {
+    "lat": 51.7995922,
+    "lng": 0.8516339,
+    "cc": "gb",
+    "nation": "England"
+  },
+  "Layer Breton, Essex, England": {
+    "lat": 51.821161,
+    "lng": 0.8234536,
+    "cc": "gb",
+    "nation": "England"
   }
 }

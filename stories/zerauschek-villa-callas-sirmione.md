@@ -1,68 +1,117 @@
 # Villa Ester to Villa Callas
 
-On the tip of the Sirmione peninsula, where the road curves toward the Roman ruins improperly called the Grotte di Catullo, a villa rises at the edge of a park thick with conifers. The industrialist Giannantoni built it around 1928 — mixed styles, Swiss-inspired sloping roofs, four different window types on the front facade — and it passed through a chain of owners that connects Zadar's Italian exile community to the most famous soprano of the twentieth century.
+## The house at the end of the lake road
 
-## The pearl of Lake Garda
+Sirmione stands on a thin strip of land, about four kilometres long, that runs out into Lake Garda. A castle of the thirteenth century guards the way in. Beyond it are the old town, the hot springs and the olive trees, and at the far end the ruins of a great Roman house, the largest in northern Italy. People call them the Grottoes of Catullus, after the poet, though that is not what they are.
 
-Sirmione juts into Lake Garda like a finger: a narrow peninsula, barely four kilometres long, guarded at its neck by the thirteenth-century Scaliger castle. Beyond the castle gate the old town thins to a single road, flanked by olive trees and thermal springs, until it reaches the archaeological park of the so-called Grotte di Catullo — the remains of the largest Roman domestic villa in northern Italy. It was here, on the most coveted stretch of waterfront in Lombardy, that the Giannantoni family chose to build.
+Shortly before the road reaches the ruins, a large yellow house stands at the foot of a small hill. It was built in about 1928 by Giannantoni, a manufacturer from Mantua. He liked sloping roofs in the Swiss manner, and on the front alone he put four different kinds of window. A little turret on top gave a view of the lake.
 
-## Antonio Zerauschek buys the villa
+It was the Villa Giannantoni. Then it was Villa Ester, for a woman from Zara. Since the 1950s it has been known by the name of a singer.
 
-Antonio Zerauschek — trader, banker, factory owner in interwar Zara — acquired the Giannantoni villa at some point before the Second World War. He was at the peak of his commercial career: the Manifattura Zaratina Sigarette producing Calypso cigarettes, the Ausonia chocolate factory exporting to Western Europe, a hotel and café complex on Široka ulica designed by the Trieste architect Umberto Nordio. Sirmione was a natural choice for a man of his standing — Lake Garda had drawn Italian industrialists and professionals since the Belle Époque, and the peninsula's position between Lombardy, the Veneto, and the Trentino made it a social crossroads.
+## Between ten and eight
 
-The family called it **Villa Ester**, after Antonio's wife [Ester Addobbati](../people/ester-addobbati.md). In the villa's generous rooms and its park of conifers the Zerauschek family spent their summers and holidays, the children growing up between Zara's Adriatic light and Garda's Alpine calm.
+In July 1943 [Antonio Zerauschek](../people/antonio-zerauschek.md) came to see the house at ten in the morning. Before eight that evening he had bought it and paid for it. "Just like that, on the spot, as usual," his daughter wrote in the family album.
 
-## Fulvia at Villa Ester
+Antonio was a carpenter's son from Zara, an Italian city on the coast of Dalmatia. He had made [cigarettes, chocolate and a good deal of money](zerauschek-zadar.md), and had built a hotel on the main street. Italy was losing the war. He wanted a house on the mainland "just in case things went badly".
 
-[Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) was born in Zara in 1923, the daughter of Antonio and Ester. A photograph from the family archive — taken when Fulvia was a young woman, perhaps in the late 1930s or early 1940s — shows her sitting on the balustrade of the villa's loggia, framed by the open French doors of a room with polished marble floors. Behind her, the park is in full leaf. The wrought-iron scrollwork on the doors, the round stone medallions on the balustrade, the deep interior shadow and the bright garden beyond — this is Villa Ester as the Zerauscheks knew it.
+He named it Villa Ester after his wife, [Ester Addobbati](../people/ester-addobbati.md).
 
-The villa represented a world that would not survive the war. Within a few years of that photograph, Allied bombing would devastate Zara, the Yugoslav partisans would take the city, and the Italian-speaking families who had shaped its commercial life for generations would scatter into exile.
+The house saved him. After two weeks' holiday that September he was in Trieste, waiting for the boat home, when the radio announced that Italy had changed sides. The Germans took Zara. His brother told him by telephone to stay where he was.
 
-## War and exile
+## A letter from Sirmione
 
-The Zerauscheks left Zara under the bombing of 1943–44. Everything Antonio had built in the city — the cigarette factory, the chocolate works, the hotel, the houses — was either destroyed or confiscated by the incoming Yugoslav authorities. The Manifattura Zaratina Sigarette attempted to reconstitute itself in Florence, but the Tribunale di Firenze annulled the shareholders' resolution and the company ceased to exist.
+On 14 October 1943 Antonio wrote from Sirmione to his daughter [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md). She had done very well in her examinations, and he congratulated her and promised a present.
 
-Antonio and Ester settled in Florence. In the upheaval of the immediate post-war years, they sold the Sirmione villa to **Angelo Marinoni**, a Veronese manufacturer of electric ovens. Villa Ester passed out of the family's hands, though the connection to Sirmione endured — Fulvia and her husband [David John Lewis](../people/david-john-lewis.md) would eventually be buried there.
+The news from Zara was not too good, he said. Their flat was said to have been requisitioned. Patience: better that than ruined or burned.
 
-## Meneghini buys for Callas — December 1957
+A few weeks later the Allies began to bomb the city. By the end of 1944 most of it was destroyed, and Yugoslav forces held what was left. Antonio's factories were ruined, confiscated or shut. He never lived in Zara again. The exiles' newspaper recalled the loss in his obituary thirty years later.
 
-In December 1957, the villa changed hands for the last time that matters to this story. **Giovanni Battista Meneghini** — Commendatore, Veronese brick-and-tile industrialist, and husband of **Maria Callas** — bought it from Marinoni for approximately sixty million lire. It was a gift for his wife, who wanted a house on Lake Garda.
+Two of the young Luxardos, Nichetto and Andine, came to visit at the villa. They belonged to the great liqueur family of Zara. Their father had not bought a house "in case", Fulvia wrote in her album, and had not left "in case", and so he was killed.
 
-Meneghini had married Callas in Verona in April 1949, in a church ceremony witnessed by six people. By 1957 she was the most celebrated soprano in the world, and their Milan apartment on Via Buonarroti 40 was already famous for its French eighteenth-century furniture and Venetian Settecento paintings. Sirmione would be the summer counterpart: a lakeside retreat between international engagements.
+## The striped dress
 
-## Telefoni e rose
+Fulvia was nineteen when her father bought the villa. One of her photographs was taken through the open front door. She sits outside on the low wall in a striped dress, against the bright garden, with the dark hall in front of her.
 
-A journalist from the weekly *Incom*, Savino Mariani, visited the villa on 21 April 1958 and left a vivid record. Callas arrived in a green olive Giulietta, wearing a dark turban hat and a single strand of pearls. Her first order, given in February, had been: *"Telefoni, telefoni"* — telephones in every room. Her second: *"Rose, rose"* — the rarest varieties, climbers, hedgerow roses, dwarf and giant, to fill the park.
+She took it herself, with the self-timer, and only just reached the wall in time.
 
-She spent three hours inspecting the restoration work, directing an architect from Verona, a building contractor, and a Padua nursery specialist. She approved the arched entrance, the guest apartment, the wall colours. In the garden she ordered hundreds of new plantings: maples, acacias, araucarias, gardenias, magnolias, camellias — and along the travertine-paved path leading to the Lombard-era church of **San Pietro in Mavino**, fragrant hedges. The dominant note would be roses.
+The dress had a story. She had seen it as a sketch on the cover of *Bellezza*, a new fashion magazine, and was determined to have it copied line for line. Less than a week later there it was, ready-made, in a shop at Salò along the lake. "IT WAS WARTIME!" she wrote, with a row of exclamation marks.
 
-Mariani noted that Callas moved through practical problems with the same confidence she brought to the stage. At lunch afterward — marking the Meneghinis' ninth wedding anniversary — she discussed lead-polishing the floors and adjusting the kitchen, switching between Italian, Veronese dialect, and Milanese.
+Villa Ester stood on the hillside below the church of San Pietro. From every window, she remembered, you could see the lake. There were marble fireplaces, three of them, and no radiators.
 
-## "Questa villa è una catapecchia"
+## The soldier next door
 
-For all the restoration work, Callas was not entirely satisfied. At the summer 1957 inauguration she invited all her Milan friends but banned photographers: *"Verranno quando potrò mostrar loro la villa che dico io, non questa catapecchia"* — "They can come when I can show them the villa I have in mind, not this hovel." Meneghini hid his embarrassment with a quip: *"Tu meriteresti la villa più bella del mondo"* — "You would deserve the most beautiful villa in the world." The *catapecchia* was, a magazine correspondent noted drily, in fact elegant and comfortable: three floors plus a solarium built as a turret on the terrace, a rectangular swimming pool in the park.
+The house beside theirs, Villa Galletti, was requisitioned by one army after another: first the Germans, then the Americans, then a regiment of Welsh infantry. From Villa Galletti to Villa Ester, Fulvia wrote, was *un salto*, a hop.
 
-## Villa Callas
+With the Welsh came Major [David John Lewis](../people/david-john-lewis.md), a miner's son from Aberdare. He met Fulvia at Sirmione. By the summer of 1946 he had to leave, and they were writing to each other.
 
-The villa that the Zerauscheks had called Villa Ester became, in the eyes of the world, **Villa Callas**. Maria Callas lived there from 1958 to 1959, when her marriage to Meneghini collapsed after she met Aristotle Onassis aboard his yacht *Christina* in the summer of 1959. By late that year "Titta" Meneghini was receiving divorce lawyers from Verona and Milan in the villa's comfortable rooms, while the press reported that Onassis planned to give Callas the artistic direction of the Opera of Monte Carlo.
+She sent him a photograph of herself with three friends in the garden of Villa Ester. "Must I have a 'particular sign' in Dover?" she wrote on the back. "Do you can recognise me after so much time?"
 
-After the separation Meneghini moved to nearby Colombare; Callas kept the Sirmione villa until 1970. The property later passed through inheritance and subdivision, and is today a private condominium at Via Caio Valerio Catullo 7.
+He could. They married in October 1947.
 
-A plaque on the exterior commemorates Callas and Meneghini. The villa's facade has not changed since the 1950s restoration — the same mixed styles, the same sloping roofs, the same loggia where a young woman from Zara once sat in a striped dress, watching the conifers.
+In April 1948 her parents were still at the villa. In the years that followed Antonio sold it to Angelo Marinoni of Verona, who made electric ovens, and he and Ester settled in Florence.
+
+## A present for Maria Callas
+
+In December 1957 the house was sold again. The buyer was Giovanni Battista Meneghini, an industrialist from Verona who made bricks and tiles. He was said to have paid sixty million lire. It was a present for his wife, who wanted a villa on Lake Garda.
+
+His wife was Maria Callas, the most famous soprano in the world. They had married in Verona on 21 April 1949, in the church of the Filippini. Six people were there, counting the bride, the groom and the priest. The honeymoon lasted two hours, because she had to catch a train to Genoa on her way to sing in Argentina.
+
+They lived in Milan, in via Buonarroti, among French mirrors and Venetian paintings. Sirmione was to be the place where she rested between tours. The land register gave it three floors, counting the basement, with twenty-one rooms and more than seven thousand square metres of park.
+
+## Telephones
+
+"*Telefoni, telefoni,*" was the first order Callas gave when she came to take possession in February 1958. Soon there was a telephone in every room.
+
+On 21 April a reporter, Savino Mariani, watched her inspect the work. She stepped out of an olive-green Giulietta before her husband could open the door. She wore a dark turban hat, one string of large pearls and a grey coat, and she was holding a poodle called Toy.
+
+The architect, the builder and a nurseryman from Padua had been called for ten o'clock. Her husband's secretary drew up in a Studebaker with two frightened canaries in a cage, the first birds for a big aviary.
+
+She approved the arch at the entrance, the guest apartment and the colour of the walls. "This is where I shall come to rest between one tour and the next," she said.
+
+## Roses
+
+Her second order had been "*Rose, rose*": climbing roses, hedge roses, dwarf roses and giant ones.
+
+The inspection lasted more than three hours, most of it in the park, and she hardly stopped talking. Hundreds of plants were to go in: maples, acacias, araucarias, gardenias, magnolias and camellias. Scented hedges would line the path of travertine slabs that led to the old church of San Pietro in Mavino. Above all there would be roses.
+
+It was the Meneghinis' ninth wedding anniversary, and they took everyone to lunch. She talked about polishing the floors and about changes to the kitchen, in perfect Veronese dialect. She could speak Milanese too, said the secretary.
+
+She would never drive a car herself, she told them. "I love to be served."
+
+## "This hovel"
+
+She invited her friends from Milan to see the villa, and forbade photographers. "They can come when I can show them the villa I have in mind," she said, "not this hovel." *Catapecchia* was the word in Italian.
+
+"You would deserve the most beautiful villa in the world," said her husband. *Tu meriteresti la villa più bella del mondo.*
+
+The magazine *Grazia* told the story on 27 September 1959, and added that the hovel was elegant and comfortable. It had a turret for sunbathing and a small swimming pool in the park. By then the marriage was over. That summer Callas had been aboard the *Christina*, the yacht of the Greek shipowner Aristotle Onassis.
+
+Meneghini, whom she had called Titta, was in the villa with his lawyers from Verona and Milan, dividing the property to the last centesimo. "It is all Onassis's fault," he said. People were saying that Onassis would put her in charge of the opera at Monte Carlo.
+
+## Twenty doorbells
+
+Meneghini moved to Colombare, at the landward end of Sirmione. Callas kept the villa until 1970, and it kept her name.
+
+Fulvia's album records what became of the house. The wrought iron, which had cost more than a million lire, was taken out in the alterations. Two hotels were built in the garden. A photograph shows a panel by the gate with twenty bells, for the twenty apartments into which the property was divided.
+
+A plaque on the wall remembers Callas and Meneghini.
+
+The Zerauscheks' daughter came back to Sirmione in the end. David died on 22 August 2000 and Fulvia on 20 December, four months later. They are buried there, near the villa where a girl in a striped dress ran to beat the camera.
 
 ## Evidence
 
-- **Incom** reportage by Savino Mariani, published 10 May 1958 (reproduced on GBOPERA): corpus [gbopera-2009-telefoni-e-rose-sirmione-callas](../sources/corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/). Names the full ownership chain: Giannantoni → Antonio Zerauschek ("industriale zaratino, ora trasferitosi in quel di Firenze") → Angelo Marinoni → Comm. Battista Meneghini (December 1957, ~60 million lire, gift for Maria Callas). **Original magazine scans** (*La Settimana INCOM Illustrata*, N. 19, Anno XI, 10 Maggio 1958): [INCOM100558-01.jpg](../media/docs/sirmione-villa-ester/INCOM100558-01.jpg)–[07](../media/docs/sirmione-villa-ester/INCOM100558-07.jpg) — masthead, headline, exterior photo of the villa with 1950s cars, article text (two columns), photo of Callas on the villa steps with caretaker Emma Brutti, and group portrait of the restoration team (Ing. Neddo Faccioli, Comm. Battista Meneghini, Arch. Gianni Barbesi, Maria Callas, and Meneghini's secretary Aldo Maurin holding a signed Cho-cho-san photograph).
-- Family photograph: [Fulvia Zerauschek at Villa Ester, Sirmione](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png) — young woman on the loggia balustrade, marble floors, wrought-iron doors, conifer park behind.
-- Period exterior photograph: [Villa Ester exterior, c. 1958](../media/docs/Villa%20Ester%20Sirmione%20exterior%20c1958.png) — road-side view showing three floors, solarium turret, four window types, external staircase with quatrefoil balustrade, two late-1950s cars parked in front.
-- *Difesa Adriatica* obituary (1973): [translation (EN)](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md) — describes Antonio's post-war exile in Florence.
-- Fulvia and David John Lewis: buried at Sirmione (tree ids **I9**, **I8**).
-- Magazine clipping (c. 1959): *"Per Maria Callas questa villa è una catapecchia"* — [scan](../media/docs/Villa%20Callas%20Sirmione%20magazine%20clipping%20catapecchia%20c1959.png) · [Italian transcript](../sources/corpus/villa-callas-catapecchia-magazine-c1959/transcription-villa-callas-catapecchia.it.md) · [English translation](../sources/corpus/villa-callas-catapecchia-magazine-c1959/translation-villa-callas-catapecchia.en.md). Describes villa as three floors plus solarium turret, rectangular pool; dates to after the Callas–Meneghini separation.
-- Comune di Sirmione: [Villa Callas point of interest](https://www.comune.sirmione.bs.it/it/point-of-interest/755430).
+- Fulvia's album, [Certi Ricordi](certi-ricordi.md), with the [page on the purchase in July 1943](../media/docs/certi-ricordi/Nonna092.jpg), and her [memoir of 1996](../sources/famhist-nonna-memoir-1996.md). Her words on the album page are *Vista alle 10 di mattina comprata e pagata così, su due piedi come al solito, prima delle 8 di sera dello stesso giorno. Luglio 43*.
+- [Antonio's letter from Sirmione, 14 October 1943](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141043.jpg).
+- [Fulvia at Villa Ester](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png), the photograph with the striped dress, and [Fulvia with friends at Villa Ester, 1946](../media/docs/souvenirs/courtship/HPW%20Sirmione-116.jpg), with [her message on the back](../media/docs/souvenirs/courtship/HPW%20Sirmione-116A.jpg).
+- Savino Mariani in *La Settimana Incom Illustrata*, no. 19, 10 May 1958: [text](../sources/corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/) and magazine pages, from [page 1](../media/docs/sirmione-villa-ester/INCOM100558-01.jpg) to [page 7](../media/docs/sirmione-villa-ester/INCOM100558-07.jpg). It names every owner from Giannantoni to Callas. The pages show the villa from the road, Callas on the steps with the caretaker Emma Brutti, and the restoration team: the builder Neddo Faccioli, Meneghini, the architect Gianni Barbesi, Callas, and the secretary Aldo Maurin holding a signed photograph of her as Cho-cho-san.
+- [The villa from the road, about 1958](../media/docs/Villa%20Ester%20Sirmione%20exterior%20c1958.png).
+- *Grazia*, Milan, 27 September 1959, "Per Maria Callas questa villa è una catapecchia": [page](../media/docs/Villa%20Callas%20Sirmione%20magazine%20clipping%20catapecchia%20c1959.png), [Italian text](../sources/corpus/villa-callas-catapecchia-magazine-c1959/transcription-villa-callas-catapecchia.it.md) and [English translation](../sources/corpus/villa-callas-catapecchia-magazine-c1959/translation-villa-callas-catapecchia.en.md). *Grazia* says Meneghini bought the house three years before and that the party for her friends was in the summer of 1957. *Incom*, written at the time, dates the purchase to December 1957.
+- *Difesa Adriatica*, 1973: [Antonio's obituary in English](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md).
+- Town of Sirmione: [Villa Callas](https://www.comune.sirmione.bs.it/it/point-of-interest/755430), at via Caio Valerio Catullo 7.
 
 ## Related
 
-- [Antonio Zerauschek](../people/antonio-zerauschek.md) — person page
-- [Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) — person page
-- [Zara — Antonio Zerauschek (interwar)](zerauschek-zadar.md) — Zara narrative
-- [Zara / Italian Dalmatia line hub](../topics/zara-italy-dalmatia.md)
+- [Antonio Zerauschek](../people/antonio-zerauschek.md), [Ester Addobbati](../people/ester-addobbati.md) and [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md)
+- [The Hotel on Calle Larga](zerauschek-zadar.md), Antonio's years in Zara
+- [Sirmione on Lake Garda](../topics/sirmione-lake-garda.md)
+- [Zara and Italian Dalmatia](../topics/zara-italy-dalmatia.md)

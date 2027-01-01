@@ -11,16 +11,22 @@ children:
 
 # Rosario González
 
-Rosario González was the wife of [Valentín Pérez](valentin-perez-1827.md). His death entry at Quirihue in 1892 calls him married to her. Their son Juan de la Cruz Pérez González, a carpenter, died of consumption in the hospital at Chillán on 12 March 1896, aged 33, and the register names Valentín and Rosario as his parents.
+Rosario González was the wife of [Valentín Pérez](valentin-perez-1827.md), a farm labourer of Quirihue in Chile's Ñuble region. When he died there in 1892 the register described him as married to her.
+
+Their son Juan de la Cruz Pérez González, a carpenter, died of consumption in the hospital at Chillán on 12 March 1896. The register gives his age as 33. He was married to María Urrutia. A church index puts their wedding in December 1878, so he was probably a few years older than that.
 
 ![Chillán death register, entry 583: Juan de la Cruz Pérez González](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/images/entry-583.jpg)
 
-## Open questions
+## Is she Helia's ancestor?
 
-- Her birth year, given in the family tree as about 1830, is an estimate with no record behind it. Her parents are not known.
-- Was she the mother of [Francisco Antonio Pérez](francisco-antonio-perez-i350.md)? No record names her as his mother. A birth in 1882 would be about nineteen years after Juan de la Cruz's, and the second surname Avejares, given to Francisco in a shared family tree, points to a different mother.
+She is not known to be. The family tree makes her the mother of [Francisco Antonio Pérez](francisco-antonio-perez-i350.md), Helia's grandfather. No record names her as his mother. A birth in 1882 would come about nineteen years after Juan de la Cruz's. The second surname Avejares, given to Francisco in a shared online tree, points to a different mother.
 
 ## Evidence
 
-- [Civil death of Juan de la Cruz Pérez González, 1896](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md)
-- [Civil death of Valentín Pérez, 1892](../sources/corpus/valentin-perez-death-1892/reference.md)
+- [Death of Juan de la Cruz Pérez González, 1896](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md)
+- [Death of Valentín Pérez, 1892](../sources/corpus/valentin-perez-death-1892/reference.md)
+
+## Open questions
+
+- When was she born? The family tree's date of about 1830 is an estimate.
+- Who were her parents?

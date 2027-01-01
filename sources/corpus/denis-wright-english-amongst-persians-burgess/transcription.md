@@ -11,7 +11,7 @@ verified: false
 
 # Denis Wright, *The English Amongst the Persians*, chapter 7 excerpt
 
-Source pages are facsimiles in [`pages-png/`](pages-png/). The scan covers chapter 7, "The World of Business", pp. 94-100.
+Source pages are facsimiles in [page images](pages-png/). The scan covers chapter 7, "The World of Business", pp. 94-100.
 
 ## Page 94
 

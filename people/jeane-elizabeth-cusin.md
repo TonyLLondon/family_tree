@@ -19,7 +19,7 @@ also_known_as:
 
 # Jeane Elizabeth Cusin
 
-Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barthélemi Cusin](barthelemy-cusin.md) and [Pernette Meytraux](pernette-meytraux.md), baptised at Aubonne as Jeanne Isabeth on 23 August 1694. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) there on 22 June 1724. They lived at Trévelin, where their daughter Jeanne Louise was born in 1729, and she was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). She outlived her husband by sixteen years and was buried at Aubonne on **4 December 1753**, aged about 68.
+Jeane Elizabeth Cusin, also written *Cuzin*, was the daughter of [Barthélemi Cusin](barthelemy-cusin.md) and [Pernette Meytraux](pernette-meytraux.md), baptised at Aubonne as Jeanne Isabeth on 23 August 1694. She married [Jean Pierre Montagnon](jean-pierre-montagnon.md) there on 22 June 1724. They lived at Trévelin, where their daughter Jeanne Louise was born in 1729, and she was the mother of [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). She outlived her husband by sixteen years and was buried at Aubonne on **4 December 1753**, aged about 68.
 
 ![Aubonne burial register: Jeane Elizabeth Cuzin, 1753](../sources/corpus/1753-burial-jeane-elizabeth-cusin-aubonne/images/entry.jpg)
 
@@ -27,8 +27,8 @@ Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barth
 
 ## Family
 
-- Father: [Barthélemi Cusin](barthelemy-cusin.md) (probable, unconfirmed)
-- Mother: [Pernette Meytraux](pernette-meytraux.md) (probable, unconfirmed)
+- Father: [Barthélemi Cusin](barthelemy-cusin.md)
+- Mother: [Pernette Meytraux](pernette-meytraux.md)
 - Husband: [Jean Pierre Montagnon](jean-pierre-montagnon.md)
 - Son: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
 
@@ -43,6 +43,6 @@ Jeane Elizabeth Cusin, also written *Cuzin*, was probably the daughter of [Barth
 |---|---|---|
 | ACV Eb 8/5, marriages p. 1 | Married 22 Jun 1724 | [reference](../sources/corpus/1724-marriage-montagnon-cusin-aubonne/reference.md) |
 | ACV Eb 8/5 p. 42 | Daughter baptised 16 Dec 1729 | [reference](../sources/corpus/1729-baptism-jeanne-louise-montagnon-aubonne/reference.md) |
-| ACV Eb 8/1-2 p. 181 | Baptised 23 Aug 1694 (probable) | [reference](../sources/corpus/1694-baptism-jeanne-isabeth-cusin-aubonne/reference.md) |
+| ACV Eb 8/1-2 p. 181 | Baptised 23 Aug 1694 | [reference](../sources/corpus/1694-baptism-jeanne-isabeth-cusin-aubonne/reference.md) |
 | ACV Eb 8/8 p. 98 | Buried 4 Dec 1753 | [reference](../sources/corpus/1753-burial-jeane-elizabeth-cusin-aubonne/reference.md) |
 | Family register 6NQL-FNTW | Named as mother, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |

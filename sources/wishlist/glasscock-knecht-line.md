@@ -74,7 +74,8 @@ Two George Knechts were merged here until 30 December 2026: see [Two George Knec
 |--------|-----------|----------|
 | Birth of Dorodea Knecht: mother's maiden name | GRO, Islington, first quarter 1861, 1B, 242 | **High** |
 | Marriage of George Knacht, St Giles, fourth quarter 1855 | Findmypast `BMD/M/1855/4/KZ/000020/026` | **High** — bride, father's name |
-| Wasserlos Catholic baptisms 1823–1834 | Pfarrmatrikel 95 (Staatsarchiv Kitzingen per Deutsche Digitale Bibliothek) | Medium — covers both men's births |
+| Wenigumstadt baptisms, about 1826–1829 (not yet on Matricula) | [Knecht families around Wasserlos](../../research/knecht-wasserlos-bavaria.md); Wasserlos itself is [read](../corpus/wasserlos-baptism-johann-georg-knecht-1825/reference.md), and so is Pflaumheim | Medium — looks for the Islington George |
+| Knecht estate files, Wasserlos | [Knecht families around Wasserlos](../../research/knecht-wasserlos-bavaria.md) | Medium — heirs |
 | 1881 census image, Islington | FamilySearch `3:1:3Q9M-CS31-T3KF-M` | Medium — address, occupation, birthplace |
 
 ### Naturalisation papers — **HIGH PRIORITY**

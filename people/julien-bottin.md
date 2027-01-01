@@ -25,45 +25,88 @@ portrait: "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg"
 
 # Julien Bottin
 
-Julien Bottin was a French mechanical engineer who worked in Tehran in the late nineteenth and early twentieth centuries. The Persian Ministry of War contracted him directly for arsenal and munitions work. He married [Fanny Burgess](fanny-burgess.md), and the marriage linked the Saginian–Burgess line to Persia's military modernization and to the Alliance Française and Freemason networks documented in the city.
+Julien Bottin was a carpenter's son from Nice who became engineer to the Shah of Persia's arsenal. He spent more than thirty years in Tehran, taught Persian students how machines work, and helped to found the first Freemasons' lodge in Persia to be recognised from Paris.
 
-Julien was born on 29 June 1853 in Nice. The parish register of Saint-Barthélemy (S. Bartolomeo) records his baptism on 1 July 1853, of a child named Giuliano, son of Carlo Bottin and Giuseppa Baudoin, and his father signed the register ([the baptism record](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)). An Ancestry index gives the same baptism date ([screenshot](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png)).
+![Julien Bottin with his daughter Henriette](../media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg)
 
-In Tehran he was a named member of the committee of the Alliance Française, alongside its chair Dr Feuvrier, first secretary Paul Henri Morel, the orientalist Alphonse Nicolas and Jean-Baptiste Lemaire. He had been a registered member since 1898 of the lodge Orient de Tehran, which worked in the Spanish rite, together with Entezam al-Saltaneh.
+## A boy from Nice
 
-On 29 November 1906 he was one of ten people present when Lemaire convened the founding meeting of a new lodge, and he was named with Morel as a principal organiser. The group grew to seventeen three days later. On 23 December 1906 it formally constituted itself as Reveil de l'Iran (Bidari-ye Iran), choosing the Scottish rite and affiliating with the Grand Orient de France, which recognised it in November 1907.
+He was born at three in the afternoon on 29 June 1853. Two days later he was baptised in the parish of Saint-Barthélemy (San Bartolomeo). Nice did not yet belong to France, and the priest wrote in Italian. The child is Giuliano, the son of Carlo Bottin, a carpenter, and Giuseppa Baudoin, whom we call [Charles Bottin](charles-bottin.md) and [Josèphe Baudouin](josephine-baudouin.md). Carlo signed the register himself ([the baptism](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)).
 
-A French agreement between the Ministry of War of Persia and Julien Bottin survives, with a French text and an English translation. It names him as engineer for the arsenal and the military manufactures, on a two-year term at a salary of 2400 tomans. He was to oversee the arsenal machinery and teach applied mechanics to thirty students, working under the Ministry of War. He attended daily at the arsenal, the powder factory and the cartridge works, and he could supervise repairs outside Tehran.
+Where Julien trained, and what took him to Persia, is not known.
 
-The Iran Press Archive holds one record from a search for Bottin: an issue of the newspaper *Kaveh* dated 1300 in the Persian calendar, [record 01M5ESHVDQS2YMGM8K7C8EK1PJ](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ), with a [Persian transcript](../sources/corpus/irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md) and the [search index](../sources/corpus/irdc-edward-burgess-press-historiography/bottin-irdc-search.md). In the Houtum-Schindler material, a note about Edward's daughter by an Armenian wife names "Monsieur Bottin" in Tehran in 1330, holding a post at the qurkhāne. This is a secondary reference. No separate press hit has been found for Julien himself under his name or in Persian script. A history of the French Residence in Tehran says that the architect André de Balloy was assisted on site by "un ingénieur français, en poste à la direction de l'arsenal de Téhéran" in the years 1894 to 1896. That engineer is almost certainly Julien, though the history does not give his name.
+## Tehran
 
-He married Fanny Burgess in Tehran on 19 April 1884, and the couple were divorced by 1919. Their children were all born in Tehran: [Henriette](henriette-bottin.md), born 1888; [Alice](alice-bottin.md), born 1889; [Edward](edward-bottin.md), born 1891; [René](rene-bottin.md), born 1892; and [George](george-bottin.md), born 1895. In the 1901 census Fanny is recorded as head of a household in Hammersmith, London, with five children (Harriet, Alice, Edward, Rene and George). Fanny is listed as a French subject. Julien is not named in the household and was in Tehran. Alice's marriage in Liège in 1914 names Julien and Fanny as her parents. His own parents were [Charles Bottin](charles-bottin.md) and [Josèphe Baudouin](josephine-baudouin.md).
+He was there by 19 April 1884, when he married [Fanny Burgess](fanny-burgess.md). She had been born in Tehran, the daughter of an English merchant and an Armenian mother. They lived with her mother, [Anna](anna-saginian.md).
 
-The Tehran arsenal and the lodge are set out in [War Ministry arsenal (Tehran)](../topics/war-ministry-arsenal-tehran.md) and [Freemasonry — Orient de Tehran](../topics/freemasonry-orient-de-tehran.md). Julien's part in the lodge is told in [the Freemasonry story](../stories/freemasonry-tehran-bidari-julien-bottin.md), and the wider family in section 3 of [Saginian · Burgess · Bottin · Stump](../stories/saginian-burgess-bottin-stump.md).
+Five children were born to them in Tehran: [Henriette](henriette-bottin.md), in 1886 or 1888, [Alice](alice-bottin.md) in 1889, [Edward](edward-bottin.md) in 1891, [René](rene-bottin.md) in 1892 and [George](george-bottin.md) in 1895.
 
-## Research leads
+![The Bottin family in Tehran, 1896](../media/albums/henderson/Teheran%201896%20Fanny,%20Julien%20&%20Family.jpg)
 
-The Internet Archive was searched again in November 2026, using the French and Italian spellings of Nice and the keywords Persia and Freemasonry, and its Farsi text was searched for مسیو بوتن and بوطن. The Mashruteh wiki page on the employment law for [Monsieur Bottin](http://mashruteh.org/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85_%D9%85%D8%B3%DB%8C%D9%88_%D8%A8%D9%88%D8%AA%D9%86) was checked again. Neither gave new parent names for Charles or for Giuseppa or Josephine. The Internet Archive repeats the officers' list of the Alliance Française and Bidâri-e Irân, which names Julien as Premier Surveillant alongside Entezam al-Saltaneh. The log is in [research/nice-bottin-baudouin-internet-archive-2026.md](../research/nice-bottin-baudouin-internet-archive-2026.md).
+The few French people in the city knew one another well. When the French ambassador, André de Balloy, built a new Residence between 1894 and 1896, he was helped by "un ingénieur français, en poste à la direction de l'arsenal de Téhéran", a French engineer in the management of the arsenal. The embassy's history does not give his name, but he was almost certainly Julien ([the Residence](../sources/ambassade-france-iran-residence.md)).
 
-An open-web search in March 2026 found nothing further on this Julien Bottin. The hits were unrelated namesakes, a directory of the name Bottin, and false matches on Julien and Perse. Encyclopaedia Iranica and theses on the Dar al-Fonun and French schools did not show his name in their snippets. The published material on him is therefore the contract, the family album, Önnerfors's book and the [NYPL Burgess papers](../sources/nypl-burgess-papers.md), until archival work adds more.
+He also sat on the committee of the Alliance Française, which ran a French school. Dr Feuvrier was in the chair and Paul Henri Morel was first secretary. The orientalist Alphonse Nicolas and the court's director of music, Jean-Baptiste Lemaire, were members too.
 
-Further FamilySearch browsing for the civil status is logged in [research/nice-bottin-baudouin-familysearch-2026.md](../research/nice-bottin-baudouin-familysearch-2026.md). The catalogue and film numbers for the Nice registers (173771 and the digital-film numbers 9101673 and 9101848) are recorded in [the Giuliano baptism reference](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md).
+## The lodge
 
-Archives that may hold more include the Archives nationales, the Service historique de la Défense and the Ministère des Affaires étrangères in France. Their correspondence on French technicians, instructors and arsenal advisers in Persia is usually filed by topic rather than by personal name. In Iran, the National Library and Archives may hold a copy or registration of the War Ministry contract, along with military-industrial files from the late Qajar period. In England, the 1901 census image and the civil registration should be checked to confirm the head-of-household identity against the Tehran dates.
+The archives of the Grand Orient de France, the great Masonic lodge in Paris, list Julien from 1898 as a member of the Orient de Tehran. It followed the Spanish rite. Entezam al-Saltaneh, a Persian official, is listed with him. Paris later said that no lodge had ever been founded in Tehran in the nineteenth century, so it may have had no official standing.
 
-## Open questions
+On 29 November 1906 Lemaire invited nine men to his house to found a proper lodge. Julien was one of them, and he and Morel are named among the chief organisers. Three days later they were seventeen. On 23 December they took the name *Réveil de l'Iran*, in Persian *Bidari-ye Iran*, the awakening of Iran, and adopted the Scottish rite. The Grand Orient recognised them in November 1907.
 
-- When and where did Julien die, and did he marry again?
-- The index spells his mother's name Josèphe Baudoin, while elsewhere she is Josephine Baudouin. The difference may come from Niçois or Sardinian spelling.
+One later account makes Julien the first warden, next in rank below the head of the lodge. [The story of the lodge](../stories/freemasonry-tehran-bidari-julien-bottin.md) is told separately, and there is more on [the older one](../topics/freemasonry-orient-de-tehran.md).
+
+## A family in two places
+
+By 1901 Fanny had taken the children to London. The census of that year has her in Shepherd's Bush with all five of them, "living on husband's means, who is abroad". They went on to France, first to Melun and by 1906 to Paris. Julien found them the house there, and went back to Tehran by way of Marseille.
+
+When Alice married at Liège on 12 September 1914, the record named him and Fanny as her parents ([the marriage](../sources/corpus/1914-marriage-alice-bottin-liege/reference.md)). By 1919 the two were divorced, and Fanny was living alone in Tehran.
+
+## Engineer to the arsenal
+
+One of Julien's contracts with the Persian Ministry of War survives. It was endorsed in August 1916, when he was sixty-three, and renewed a post that he already held. It calls him "colonel, sujet français", a colonel and a French subject, without saying in which army.
+
+He was to serve for two more years as *ingénieur mécanicien de l'Arsenal et des manufactures militaires*, mechanical engineer of the arsenal and the military factories. The salary was 2,400 tomans, paid each quarter in advance, together with a rise of 300 tomans promised in an earlier contract.
+
+Every day except Fridays and holidays he had to be at the [arsenal](../topics/war-ministry-arsenal-tehran.md), the powder mill or the cartridge factory. He was to teach applied mechanics to thirty pupils. He could leave the city only to see to repairs at the powder mill, which stood outside it ([French and English text](../sources/corpus/bottin-government-contract/transcription-translation.en.md)).
+
+![First page of Julien Bottin's contract](../media/albums/henderson/Bottin-Contract-page01.png)
+
+There is one other glimpse of him, in a letter from the scholar Houtum-Schindler. Writing about [Edward Burgess](edward-burgess.md), he said that Edward's daughter by his Armenian wife had married "Monsieur Bottin", and was believed to be in Tehran in 1330, about 1912. Her husband was employed by the Persian government, with a post at the *qurkhāne*, the arsenal. The newspaper *Kaveh* printed this in 1921 ([Persian text](../sources/corpus/irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md)).
+
+## A second marriage
+
+On 5 July 1921, a few days after his sixty-eighth birthday, Julien married again, at Marseille. His wife was Rose Lafont. Nothing else is known of her. We know of the marriage because a clerk in Nice stamped it, six months later, in the margin of his baptism entry of 1853.
+
+When and where he died is not known.
+
+The wider family story is in [Saginian · Burgess · Bottin · Stump](../stories/saginian-burgess-bottin-stump.md).
 
 ## Evidence
 
-- [Government contract, French and English](../sources/corpus/bottin-government-contract/reference.md): [Bottin Contract.pdf](../media/albums/henderson/Bottin%20Contract.pdf), [French and English translation](../sources/corpus/bottin-government-contract/transcription-translation.en.md) and [machine extract](../sources/corpus/bottin-government-contract/extracted.pdf.md)
-- [Baptism, Nice, 1853](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md): [Italian and English](../sources/corpus/nice-bottin-giuliano-baptism-1853/transcription-translation.en.md) and [source card](../sources/nice-bottin-giuliano-baptism-1853.md)
-- [Ancestry index screenshot, 1853](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png)
-- [Onnerfors, Freemasonry and Fraternalism in the Middle East](../sources/onnerfors-freemasonry-fraternalism-middle-east.md), with the [full record](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/) and the [CEMOTI footnote mirror](../sources/corpus/cemoti-intro19-footnote-url/)
-- [Ambassade de France, the French Residence in Iran](../sources/ambassade-france-iran-residence.md) and the [full record](../sources/corpus/ambassade-france-iran-residence/)
-- [Encyclopaedia Iranica, Firearms](../sources/iranica-firearms-history.md) and the [full record](../sources/corpus/iranica-firearms-history/), which gives background on the Tehran arsenal, on French military specialists in the 1858 contract wave, and on Georgian artillerymen in the early Qajar army
-- [Family photograph, Tehran 1896](../media/albums/henderson/Teheran%201896%20Fanny,%20Julien%20&%20Family.jpg)
-- [Alice Bottin's marriage, Liège, 1914](../sources/corpus/1914-marriage-alice-bottin-liege/reference.md) and [image](../media/docs/1914-alice-bottin-majewski-marriage-liege.jpg)
-- [1901 census, Hammersmith](../sources/corpus/1901-census-bottin-household-hammersmith/reference.md) and [image](../media/docs/1901%20census%20London%20Hammersmith%20Blomfield%20Road%20RG13-42%20page%201%20Bottin%20household.png)
+### Birth and family
+
+- Baptism, Nice, 1853, with the note of his second marriage in the margin ([Italian and English](../sources/corpus/nice-bottin-giuliano-baptism-1853/transcription-translation.en.md); [about the source](../sources/nice-bottin-giuliano-baptism-1853.md)). An [index on Ancestry](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png) gives 1 July, the day of the baptism, and spells his mother's name Josèphe Baudoin. She is elsewhere Josephine Baudouin. The differences are probably those of Italian, French and the speech of Nice.
+- [Time line of Fanny's life](../sources/henderson-fbb-timeline.md), made from family papers: the marriage, the children, London, Paris and the divorce. The two dates for Henriette are explained on [her page](henriette-bottin.md).
+- [1901 census](../sources/corpus/1901-census-bottin-household-hammersmith/reference.md) ([picture](../media/docs/1901%20census%20London%20Hammersmith%20Blomfield%20Road%20RG13-42%20page%201%20Bottin%20household.png)), which lists Fanny, a French subject, with Harriet, Alice, Edward, Rene and George
+- [Alice's marriage record, 1914](../media/docs/1914-alice-bottin-majewski-marriage-liege.jpg)
+- [Burgess papers at the New York Public Library](../sources/nypl-burgess-papers.md)
+
+### Work
+
+- The contract ([scan](../media/albums/henderson/Bottin%20Contract.pdf); [about it](../sources/corpus/bottin-government-contract/reference.md); [machine-read text](../sources/corpus/bottin-government-contract/extracted.pdf.md)). The endorsement is dated 24 Shawwal 1334. The earlier contract was of 1331, about 1913. In Persian his name is مسيو ژولين بوتن, "Monsieur Julien Bottin", shortened to مسیو بوتن.
+- [The law on his employment](http://mashruteh.org/wiki/index.php/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85_%D9%85%D8%B3%DB%8C%D9%88_%D8%A8%D9%88%D8%AA%D9%86), in Persian, which also spells him بوطن
+- [Embassy history of the French Residence](../sources/corpus/ambassade-france-iran-residence/)
+- [Encyclopaedia Iranica on firearms](../sources/iranica-firearms-history.md) ([files](../sources/corpus/iranica-firearms-history/)), for the arsenal, the French specialists who came under a contract of 1858, and the Georgian gunners of the early Qajar army
+- [*Kaveh*, 1921](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ), and [what else the Iranian press archive has under his name](../sources/corpus/irdc-edward-burgess-press-historiography/bottin-irdc-search.md)
+
+### The Alliance and the lodges
+
+- [*Freemasonry and Fraternalism in the Middle East*](../sources/onnerfors-freemasonry-fraternalism-middle-east.md), edited by Andreas Önnerfors ([files](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/)), and a [related French article](../sources/corpus/cemoti-intro19-footnote-url/)
+- [Notes on an article in *La Revue de Téhéran*, 2014](../research/freemasonry-persia-bidari-julien-bottin-2026.md), which gives his rank as first warden
+
+## Open questions
+
+- When and where did he die? The Marseille marriage entry of 1921 should say where he was living and when he was divorced.
+- Who was Rose Lafont?
+- Where did he train, and when did he first come to Persia? He may have left Nice early.
+- In which army, if any, was he a colonel?

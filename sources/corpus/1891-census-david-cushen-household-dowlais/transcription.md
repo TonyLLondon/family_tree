@@ -9,7 +9,7 @@ Administrative County: Glamorganshire. Civil Parish: Merthyr Tydfil. Municipal B
 | David | Cushen | Head | Married | M | 34 | Bricklayer | Dowlais, Glamorganshire |
 | Mary | Cushen | Wife | Married | F | 36 | — | Dowlais, Glamorganshire |
 | Hezekiah | Cushen | Son | Single | M | 18 | Scholar | Dowlais, Glamorganshire |
-| Margaret | Cushen | Daughter | Single | F | 15 | Manager iron works | Dowlais, Glamorganshire |
+| Margaret | Cushen | Daughter | Single | F | 15 | [index: Manager iron works] | Dowlais, Glamorganshire |
 | David T | Cushen | Son | Single | M | 11 | Bricklayer's labourer | Dowlais, Glamorganshire |
 | Catherine | Cushen | Daughter | — | F | 8 | Scholar | Dowlais, Glamorganshire |
 | **Elizabeth** | **Cushen** | **Daughter** | **—** | **F** | **4** | **Scholar** | **Dowlais, Glamorganshire** |

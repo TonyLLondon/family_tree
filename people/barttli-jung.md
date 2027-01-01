@@ -10,7 +10,7 @@ children:
 
 # Barttli Jung
 
-Barttli (Bartholomew) Jung of Sulgen, Thurgau, and [Barbel Schmidhusser](barbel-schmidhusser.md) had a daughter, Angela, christened on 25 November 1625, and a son, Johanns, christened on 19 May 1631. The son is probably [Hans Jung](hanss-jung.md), from whom the line descends. Barttli was probably born around 1600. A Bartli Jung was buried at Sulgen on 10 November 1631, but the entry as indexed does not show whether this was him.
+Barttli (Bartholomew) Jung of Sulgen, Thurgau, and [Barbel Schmidhusser](barbel-schmidhusser.md) had a daughter, Angela, christened on 25 November 1625, and a son, Johanns, christened on 19 May 1631. The son was [Hans Jung](hanss-jung.md), from whom the line descends. Barttli was probably born around 1600. A Bartli Jung was buried at Sulgen on 10 November 1631, but the entry as indexed does not show whether this was him.
 
 ## Evidence
 

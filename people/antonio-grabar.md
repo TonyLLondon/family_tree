@@ -3,6 +3,7 @@ name: Antonio Grabar
 treeId: I114
 gedcom: "@I114@"
 birth_place: Palmanova, Udine, Friuli-Venezia Giulia, Italy
+died: BEF SEP 1821
 sex: male
 spouses:
   - antonia-polettit
@@ -12,18 +13,23 @@ children:
 
 # Antonio Grabar
 
-Antonio Grabar was born at Palmanova in Friuli, in a year not yet known. He married [Antonia Polettit](antonia-polettit.md) and was the father of [Giovanna Grabar](giovanna-grabar.md).
+Antonio Grabar was a sergeant whose family settled at Zara. The family tree makes him the father of [Giovanna Grabar](giovanna-grabar.md) and says that he was born at Palmanova, a fortress town in Friuli.
+
+One record appears to name him. [On 1 September 1821](../sources/corpus/1821-marriage-rovaro-brizzi-castellanich-zara/reference.md) Rosa Gabre, born at Brescia about 1789, married at Zara. She was the daughter of "the late Sergeant Antonio Gabre" and of [Antonia Poletti](antonia-polettit.md) of Brescia. Giovanna's husband was the first witness. The entry says that he was from Feltre.
+
+He had died, then, by September 1821.
 
 ## Family
 
-- Wife: [Antonia Polettit](antonia-polettit.md).
-- Children: [Giovanna Grabar](giovanna-grabar.md).
+- Wife: [Antonia Polettit](antonia-polettit.md)
+- Daughters: Rosa, born at Brescia about 1789, who married Giovanni Zanoni; and [Giovanna](giovanna-grabar.md)
 
 ## Evidence
 
-- **Tree id:** **I114** — union **F57**.
+- The marriage of 1821: linked above
+- [The marriage of Giovanna's son in 1849](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md), which gives her surname as Grabar and does not name her parents
 
 ## Open questions
 
-- What brought him from Palmanova, a fortress town, to Zara?
-- No record naming Antonio Grabar has been found. The 1849 Boara–Carobbi marriage record ([reference](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md)) names Giovanna Grabar as the groom’s mother but gives no parents for her. The 1819 Zara marriage of Giovanni Battista Boara and Giovanna Grabar has not been read. Still needed: that 1819 entry or Giovanna Grabar’s baptism.
+- Was he from Palmanova, as the family tree says, or from Feltre?
+- In whose army did he serve, and when did he come to Zara?

@@ -53,3 +53,16 @@ Working notes moved from the [person page](../../people/henry-burgess.md) during
 - **Birthplace:** the Monthly Meeting entry is given as Hinckley, while the Quarterly Meeting copy gives "born 7 Jul 1781, Leicester".
 - **Wife's death:** Frances is recorded as having died "before February 1855", but Henry is recorded as a widower in the 1851 census, which would put her death before 1851.
 - **Ages in the censuses** (60 in 1841, 69 in 1851, 80 in 1861) imply births of about 1781, 1782 and 1781 respectively; the 1851 figure is a year out of line with the rest.
+
+## Second rewrite, 31 December 2026
+
+Statements replaced or removed:
+
+- **Twigg.** Page had: "Twigg accompanied Charles to Persia in 1830." The letters send him out on the *Emma* in 1835, and home with Charles in 1836.
+- **Frances's death.** Page had "before February 1855", with Edward's letter about "the property my Mother left". She died in 1847 ([guide to the papers](../../sources/corpus/nypl-burgess-bulletin-pdf/extracted.pdf.md); Edward's letter of 18 October 1847), and the property letter is dated 31 March 1849.
+- **"Ebro".** Page had: "Henry also appears connected to Edinburgh intellectual circles". The letter shows only that he was travelling to Edinburgh.
+- **Credit of 1830.** Page had £200. The printed letter reads "200 fr.", which may be a misprint for pounds.
+- Inferences without a source: "Far from a passive patriarch"; "still remembered fondly in Tabriz"; "This prolonged financial strain likely affected both Henry's business and family resources during the peak years of his banking publication"; "Charles Henry's betrayal left a financial burden".
+- No source held here for: 81 Lombard Street, the six-guinea subscription, the secretaryship of the Association of British Provincial Bankers, and the evidence to the 1832 committee. They stay on the page.
+- The Hadwen family tree is cited from an external web page, of which no copy is held.
+- **Start of the *Circular*.** The guide gives 1827 for the *Circular*, the old page 1828.

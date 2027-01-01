@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1958-1959
+title: "David Lewis's diaries, 1958 and 1959"
+date: "1958/1959"
+place: "Livingstone and Ndola, Northern Rhodesia"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage and allowance claims, household sums and servants' names are summarised or left out.

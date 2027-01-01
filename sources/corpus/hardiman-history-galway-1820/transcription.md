@@ -6,7 +6,7 @@ Selected passages relating to the **Mac Tiege O'Briens of Arran** and their conn
 
 > Mem. the 14 of July, one **Morchowe Mac Tirrilogh Mac Denill, chief of his nacion, called Clinteige of Aron**, appeared before the mayor, bailiffs and combrethern, claiminge to have the ancient custom of Coinoice and Mealès due to him and to his auncestors within the town, to say, for two days and two nights, and the mayor, &c. calling before them auncient old credibel persons, they declared upon their oaths that they never heard of their parence, or saw the said sept have no more within this town but only two meales. It was thereupon ordered that said sept shall have no more but that two, they being always bound to serve, attend and wait upon us and in our service, as their auncestors hath bene; also the said sept is bound to give the accustomed Mealès and Connoive to all the comenc of Galway when they shall repaire to the isles of *Aron*: and the mayor, &c. did grant and promise to be aydors, helpers, mayntainers and assisters of said **Clinteige** against all persons that would lay siege, spoille or raise the said islands or castell of Aron, or otherwise wrong the said Morchowe or his sept.
 
-This is the same **Murrough Mac Turlough** named in the [1588 certificate](../1588-certificate-murrough-mac-turlough-aran.md) — confirming his status as chief thirteen years before that document.
+This is the same **Murrough Mac Turlough** named in the 1588 certificate — confirming his status as chief thirteen years before that document.
 
 ### Footnote (p. 207):
 

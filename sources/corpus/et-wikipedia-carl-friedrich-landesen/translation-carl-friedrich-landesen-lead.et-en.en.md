@@ -1,6 +1,6 @@
 # Wikipedia (et): Carl Friedrich Landesen — lead sentence (Estonian + English)
 
-**Source page:** [et.wikipedia.org/wiki/Carl_Friedrich_Landesen](https://et.wikipedia.org/wiki/Carl_Friedrich_Landesen)  
+**Source page:** [Estonian Wikipedia: Carl Friedrich Landesen](https://et.wikipedia.org/wiki/Carl_Friedrich_Landesen)  
 **API HTML mirror:** see `mirror.html` in this bundle; machine extract in `extracted.web.md`.
 
 ## Estonian (from rest HTML extract / article lead)

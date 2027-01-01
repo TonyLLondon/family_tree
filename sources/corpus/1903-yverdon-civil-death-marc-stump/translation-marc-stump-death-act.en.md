@@ -33,7 +33,7 @@ Communicated to the civil registry of **Erlen**.
 
 ## Reading
 
-The civil act settles the death as **16 April 1903 at 1.30 a.m.** in Yverdon. That date replaces both the Tallinn parish digest’s **3 April 1903** and the *Journal d’Yverdon* notice’s printed **19 April 1903**. The funeral on **18 April** now falls two days after the death, which is the ordinary interval.
+The civil act settles the death as **16 April 1903 at 1.30 a.m.** in Yverdon. That date replaces both the Tallinn parish digest’s **3 April 1903** and the *Journal d’Yverdon* notice’s printed **19 April 1903**. The Tallinn date is the same day: 3 April in the Russian (Julian) calendar was 16 April in the Swiss one. The funeral on **18 April** now falls two days after the death, which is the ordinary interval.
 
 Étienne was in Yverdon on the morning of 16 April: he declared the death and signed the act. The newspaper of 18 April then listed him among the mourners in the town.
 

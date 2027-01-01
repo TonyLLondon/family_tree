@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { repoPath } from "./paths";
+import { siteTargetExists, UNPUBLISHED_SOURCES } from "./siteTargets.mjs";
 import { extractFirstHeading, extractBlurb, titleFromSlug } from "./browse";
 
 /* ------------------------------------------------------------------ */
@@ -150,9 +151,7 @@ export function getAllSourceSlugs(): string[] {
       if (
         ent.isFile() &&
         ent.name.endsWith(".md") &&
-        ent.name !== "corpus-bibliography.md" &&
-        ent.name !== "master-source-list.md" &&
-        ent.name !== "legacy-index.md"
+        !UNPUBLISHED_SOURCES.has(ent.name.replace(/\.md$/, ""))
       ) {
         slugs.add(ent.name.replace(/\.md$/, ""));
       }
@@ -189,9 +188,7 @@ export function getAllSourcePageSlugs(): string[] {
       if (
         ent.isFile() &&
         ent.name.endsWith(".md") &&
-        ent.name !== "corpus-bibliography.md" &&
-        ent.name !== "master-source-list.md" &&
-        ent.name !== "legacy-index.md"
+        !UNPUBLISHED_SOURCES.has(ent.name.replace(/\.md$/, ""))
       ) {
         slugs.add(ent.name.replace(/\.md$/, ""));
       }
@@ -412,9 +409,9 @@ function readSnippetsManifest(
 
   const hits: SourceSnippetHit[] = (raw.hits ?? []).map((h, i) => {
     const anchor = typeof h.anchor_page === "number" ? h.anchor_page : 0;
-    const imgs = (h.image_files ?? []).map((rel) =>
-      filesUrl(`sources/corpus/${corpusSlug}/${rel}`),
-    );
+    const imgs = (h.image_files ?? [])
+      .map((rel) => filesUrl(`sources/corpus/${corpusSlug}/${rel}`))
+      .filter(siteTargetExists);
     return {
       id: h.id ?? `h${String(i + 1).padStart(3, "0")}`,
       anchorPage: anchor,
@@ -628,6 +625,9 @@ export function resolveSource(slug: string): ResolvedSource | null {
 
   const title = cardTitle ?? corpusTitle ?? titleFromSlug(slug);
   const blurb = cardBlurb || corpusBlurb;
+
+  // PDFs stay on the research machine, so the live site has no copy to offer.
+  if (pdfDownloadUrl && !siteTargetExists(pdfDownloadUrl)) pdfDownloadUrl = null;
 
   return {
     slug,

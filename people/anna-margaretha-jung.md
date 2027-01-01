@@ -22,28 +22,35 @@ children:
 
 # Anna Margaretha Jung
 
-Anna Margaretha Jung was christened Margreth on 24 July 1735 in Sulgen, Thurgau, the daughter of [Hans Jacob Jung](hans-jacob-jung.md) and [Maria Keller](maria-keller.md).
+Anna Margaretha Jung lived all her recorded life at Sulgen, in the Swiss canton of Thurgau. She was widowed in her late thirties with young children, and was buried in 1807 on the same day as her eldest son.
 
-In 1766 she married [Hans Konrad Stump](hs-konrad-stump.md), who was baptised in 1730 and died around 1774. Their three sons were all baptised in Sulgen: [Hans Ulrich Stump](hans-ulrich-stump.md) on 25 October 1767, Hans Conrad on 23 April 1769 and Hans Jacob on 12 December 1770. She was a widow for some 33 years.
+## Life
 
-She was buried in Sulgen on 18 December 1807, the same day as her son Hans Ulrich Stump. Why mother and son were buried the same day is not known.
+She was christened, as plain Margreth, on 24 July 1735. Her parents were [Hans Jacob Jung](hans-jacob-jung.md) and [Maria Keller](maria-keller.md).
 
-## The other Anna Margaretha Jung
+In 1766 she married [Hans Konrad Stump](hs-konrad-stump.md), who was about five years older. Their sons were [Hans Ulrich](hans-ulrich-stump.md), christened on 25 October 1767, Hans Conrad on 23 April 1769 and Hans Jacob on 12 December 1770. The family tree adds that Hans Conrad died as a baby, on 8 June 1769, and that a daughter, A. Barbara, was christened on 7 August 1774.
 
-A second woman of the name, christened on 5 April 1731 to [Hanss Ulrich Jung](hanss-ulrich-jung.md) and [Margreth Mockh](margreth-mockh.md), married Hans Ulrich Altwigg around 1757. Their children included Anna Margaretha Altwigg, baptised 24 October 1758, and Hans Conrad Altwigg, baptised 2 September 1760. She was [buried on 8 December 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md). The two women were once treated here as one.
+Hans Konrad died in 1774, and Anna Margaretha was a widow for some 33 years. She was buried at Sulgen on 18 December 1807, aged 72, on the same day as Hans Ulrich. The entries do not say why they died.
+
+## Family
+
+- Parents: Hans Jacob Jung and Maria Keller.
+- Husband: Hans Konrad Stump.
+- Children: Hans Ulrich (1767), Hans Conrad (1769), Hans Jacob (1770) and, in the family tree only, A. Barbara (1774).
 
 ## Evidence
 
-- [Baptism at Sulgen, 24 July 1735](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md), naming Hans Jacob Jung and Maria Keller
-- [Marriage of Hans Conrad Stump and Margaretha Jung, 1766](../sources/corpus/hans-konrad-stump-marriage-anna-jung-1766/reference.md)
-- [Burial at Sulgen, 18 December 1807](../sources/corpus/1807-burial-margaretha-jung-sulgen/reference.md), giving her birth year as 1735
-- [Burial of the other Anna Margaretha Jung, 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md)
-- [Baptism of the other Anna Margaretha Jung, 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md)
-- [Baptism of Hans Konrad Stump, 1730](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md)
-- Baptisms of the three sons at Sulgen, 1767 to 1770, with parents Hans Conrad Stump and Anna Margaretha Jung
-- Tree id I147; unions F73 and F75.
+- [Christening at Sulgen, 24 July 1735](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md), naming her parents.
+- [Marriage of Hans Conrad Stump and Margaretha Jung, 1766](../sources/corpus/hans-konrad-stump-marriage-anna-jung-1766/reference.md), with the christenings of the three sons.
+- [Burial at Sulgen, 18 December 1807](../sources/corpus/1807-burial-margaretha-jung-sulgen/reference.md). It gives her birth year as 1735 and names her husband.
+- [Christening of Hans Konrad Stump, 1730](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md).
+
+## Another woman of the same name
+
+A second Anna Margaretha Jung was [christened at Sulgen on 5 April 1731](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md), the daughter of [Hanss Ulrich Jung](hanss-ulrich-jung.md) and [Margreth Mockh](margreth-mockh.md). She married Hans Ulrich Altwigg around 1757. Their children included Anna Margaretha, baptised on 24 October 1758, and Hans Conrad, baptised on 2 September 1760.
+
+She was [buried on 8 December 1762](../sources/corpus/anna-margaretha-jung-altwigg-burial-1762/reference.md), so she cannot be the bride of 1766.
 
 ## Open questions
 
-- Who were the parents of Hans Jacob Jung and Maria Keller?
-- Why were she and her son Hans Ulrich buried on the same day in December 1807?
+- Why were she and Hans Ulrich buried on the same day in December 1807?

@@ -1,7 +1,7 @@
 ---
+status: collateral
 name: Barbel Cuntz
 display_name: Barbel CUNTZ
-treeId: I685
 sex: female
 spouses:
   - jacob-stump-1606
@@ -9,18 +9,27 @@ spouses:
 
 # Barbel Cuntz
 
-**Barbel Cuntz** was the wife of [Jacob Stump](jacob-stump-1606.md) (1606–c. 1654) in **Sulgen**, **Thurgau**, **Switzerland**. She is named as the mother of [Augustin Stump](augustin-stump-1628.md) in his 1628 baptism record.
+Barbel Cuntz was the mother of an [Augustin Stump](augustin-stump-1628.md) christened at Sulgen, in the Swiss canton of Thurgau, on 22 December 1628. The entry names the father as Jacob Stump. It is the only record of her found so far.
+
+Augustin was once taken for our ancestor [Augustin Stumpf](augustin-stumpf.md). That man is now thought to be another child, christened in 1640, so Barbel has no known descent to our family.
+
+## Her husband
+
+At least three boys named Jacob Stump had been christened at Sulgen by 1606. The family tree used to make Barbel the wife of [the son of Hanssen Stump and Annae Rued](jacob-stump-1606.md), but the entry of 1628 does not say which Jacob he was.
+
+A Jacob Stump also had a daughter, Madlen, christened on 20 November 1627. Her mother is named as Anna Bischoff. Jacob may have lost Anna and married Barbel within the year, or there were two couples.
 
 ## Family
 
-- Husband: [Jacob Stump](jacob-stump-1606.md)
-- Son: [Augustin Stump](augustin-stump-1628.md) (baptized 22 Dec 1628, Sulgen)
+- Husband: Jacob Stump, perhaps the one christened on 23 October 1606.
+- Son: Augustin Stump, christened on 22 December 1628.
 
 ## Evidence
 
-- [Baptism of Augustin Stump, 1628](../sources/corpus/augustin-stump-baptism-1628/reference.md).
-- **Son's baptism record:** Augustin Stump, 22 Dec 1628, Sulgen, parents "Jacob Stump" & "Barbel Cuntz" · FamilySearch FV8P-MBN
+- [Christening of Augustin Stump, 1628](../sources/corpus/augustin-stump-baptism-1628/reference.md), known from an index. The notes with it were written while he was still taken for our ancestor.
 
-## Research notes
+## Open questions
 
-The Cuntz surname appears in the Sulgen parish records. Jacob also had a daughter, Madlen, baptised on 20 November 1627, with a wife named "Anna Bischoff". This may mean that Jacob married twice, with Anna Bischoff as an earlier wife, or that Barbel Cuntz was a second name or second wife. The chronology, with Madlen in November 1627 and Augustin in December 1628, is tight but plausible for the same mother under a variant name.
+- Which Jacob Stump was her husband, and when did they marry?
+- Who were her parents? The name Cuntz is found in the Sulgen registers.
+- When did she die?

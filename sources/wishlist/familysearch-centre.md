@@ -10,7 +10,7 @@ Many **FamilySearch** films and **Deep Zoom** images are **not downloadable at h
 
 | Step | Detail |
 |------|--------|
-| **Find a center** | [familysearch.org/en/centers](https://www.familysearch.org/en/help/helpcenter/family-history-centers) — book if the location requires it. |
+| **Find a center** | [FamilySearch center finder](https://www.familysearch.org/en/help/helpcenter/family-history-centers) — book if the location requires it. |
 | **Sign in** | Use the same FamilySearch account you use for `fs_search.py` / bearer harvest. |
 | **Prepare ARKs** | From wishlist tables or corpus `reference.md` — open each **Image ARK** in Chrome at the center. |
 | **Capture** | Full-resolution **screenshot**, **Print to PDF**, or FS export if offered; prefer **PNG/PDF** over phone photos. |

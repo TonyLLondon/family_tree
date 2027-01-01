@@ -29,4 +29,3 @@ Hans Jacob was buried at Sulgen on 17 March 1772, and Maria five days later.
 - [Marriage to Maria Keller, 1724](../sources/corpus/hans-jacob-jung-maria-keller-marriage-1724/reference.md), naming his father
 - [Daughter Margreth's baptism, 1735](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md)
 - [Burials of the couple, 1772](../sources/corpus/jung-keller-burials-1772-sulgen/reference.md)
-- Tree id I150; unions F75 and F284.

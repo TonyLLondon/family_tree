@@ -37,7 +37,7 @@ The 1861 enumerator wrote **"Llywel"** — the parish name — rather than the v
 
 ### Margaret Griffiths — the lost daughter
 
-**Margaret** (age 6, b. ~1855) is the couple's eldest recorded child. She does not appear on the 1871 or 1881 censuses — she was [buried at St Fagan's, Aberdare on 2 December 1863](../1863-burial-margaret-griffiths-st-fagans-aberdare/transcription.md), age 8. The later daughter "Margaret A" (b. ~1866) was named after her.
+**Margaret** (age 6, b. ~1855) is the couple's eldest recorded child. She does not appear on the 1871 or 1881 censuses — she was [buried at St Fagan's, Aberdare on 2 December 1863](../1863-burial-margaret-griffiths-aberdare/transcription.md), age 8. The later daughter "Margaret A" (b. ~1866) was named after her.
 
 ### Ann's birthplace
 

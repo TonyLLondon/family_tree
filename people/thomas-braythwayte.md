@@ -13,16 +13,14 @@ children:
 
 # Thomas Braythwayte
 
-Thomas Braythwayte was father of [Richard Braithwait](richard-braithwait.md). He was born about 1459 at Brathay and died after 1494 there. The working tree’s household record for this line names no wife.
+Thomas Braythwayte stands at the head of the Braithwaites of Ambleside in the family tree, as the father of [Richard Braithwait](richard-braithwait.md). The tree gives his birth as about 1459 and his death as after 1494, both at Brathay, at the head of Windermere, then in Lancashire. It names no wife.
 
-## Family
-
-- Children include [Richard Braithwait](richard-braithwait.md).
+No record of him has been found, and the link to Richard rests on compiled trees.
 
 ## Evidence
 
-- **Tree id:** **I325** — union **F155**; FamilySearch **L2TF-KRZ**.
+- The FamilySearch shared tree.
 
 ## Open questions
 
-- **Brathay** vs **Braythwayte** spelling in **15th c.** records.
+- Is he named in any record of the fifteenth century? The place, Brathay, and the surname are easily confused in old spelling.

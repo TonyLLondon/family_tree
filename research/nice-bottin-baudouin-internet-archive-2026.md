@@ -12,9 +12,9 @@
 | Person | French / civil | Italian parish (S. Bartolomeo) | Notes |
 |--------|----------------|--------------------------------|-------|
 | Julien | Julien Bottin | **Giuliano** Bottin | Baptism **1853** act **20** |
-| Charles | Charles Bottin | **Carlo / Carolus** Bottin, **Bottan** | *falegname* on **1853** act |
+| Charles | Charles Bottin | **Carlo / Carolus** Bottin | *falegname* on **1853** act |
 | Mother | Josèphe / Josephine **Baudouin** | **Baudoin Giuseppa** | AGAM index spelling |
-| Surname | Baudouin | **Baudoin** (register) | Do not merge with **Bottin Giuseppina** (1840 index) |
+| Surname | Baudouin | **Baudoin** (register) | The "Bottin Giuseppina" of 1839–1840 once noted here was a misreading; that act is Pietro Bottau |
 
 **Outcome (Nice):** **No IA item gives a usable parent link for I139 or a Carlo × Giuseppa marriage.**
 
@@ -59,10 +59,10 @@
 
 | Identifier | Why opened | Result |
 |------------|------------|--------|
-| [bub_gb_7Y4IAQAAIAAJ](https://archive.org/details/bub_gb_7Y4IAQAAIAAJ) | *Biographie niçoise ancienne et moderne* | ~25 MB PDF downloaded; text search **negative** for Bottin/Gilli/Giuseppa |
-| [RepertorioGenealogicoDelleFamiglieCo](https://archive.org/details/RepertorioGenealogicoDelleFamiglieCo) | Piedmont–Savoy noble repertory | **No** relevant surnames in djvu.txt |
-| [NiceSainteReparate1687](https://archive.org/details/NiceSainteReparate1687) | Cathedral marriage act scans | **Franco-Bora** project only; **no** Bottin/Baudoin |
-| [mola-di-nomaglio-primi-5-volumi-della-bibliografia-famiglie-subalpine](https://archive.org/details/mola-di-nomaglio-primi-5-volumi-della-bibliografia-famiglie-subalpine) | Subalpine family bibliography | Points to **Joseph Casal** and ***Nice historique*** pieces — **targets for off-IA holdings** |
+| [Biographie niçoise, Internet Archive](https://archive.org/details/bub_gb_7Y4IAQAAIAAJ) | *Biographie niçoise ancienne et moderne* | ~25 MB PDF downloaded; text search **negative** for Bottin/Gilli/Giuseppa |
+| [Repertorio genealogico delle famiglie, Internet Archive](https://archive.org/details/RepertorioGenealogicoDelleFamiglieCo) | Piedmont–Savoy noble repertory | **No** relevant surnames in djvu.txt |
+| [Nice, Sainte-Réparate, 1687, Internet Archive](https://archive.org/details/NiceSainteReparate1687) | Cathedral marriage act scans | **Franco-Bora** project only; **no** Bottin/Baudoin |
+| [Mola di Nomaglio, bibliography of Subalpine families, vols 1–5](https://archive.org/details/mola-di-nomaglio-primi-5-volumi-della-bibliografia-famiglie-subalpine) | Subalpine family bibliography | Points to **Joseph Casal** and ***Nice historique*** pieces — **targets for off-IA holdings** |
 
 ## Shelved leads (not on IA or not OCR-useful)
 

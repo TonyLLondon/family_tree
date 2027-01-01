@@ -41,3 +41,26 @@ Reader page: [Thomas Griffiths](../../people/thomas-griffiths.md). Record refere
 ## Points to check
 
 - The mother is named "Margaret" in the opening and "Margaret Davies" in the family list; the link slug is `margaret-griffiths-mother`.
+
+## Corrected on 31 December 2026
+
+- Birthplace: Llywel in 1861, Trecastle in 1871 and 1881. The page said Trecastle on every census.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+- When and where did Thomas die? He may have died after his daughter Catherine's marriage in 1884, and a burial record in Aberdare or Breconshire would settle it.
+- Where and when did Thomas and Anne marry? A parish or registrar record from before 1855 would be needed, since their first child was born about then.
+- Was Thomas still alive in 1891, when he would have been about 61?
+
+### Evidence
+
+- [1830 baptism, Saron Independent Chapel, Llywell](../../sources/corpus/1830-baptism-thomas-griffiths-saron-llywell/transcription.md) — non-conformist register, TNA RG4/1725.
+- [1841 census, Tresgob, Llywell](../../sources/corpus/1841-census-griffiths-household-llywell/transcription.md): HO107/1367, folio 13, page 7, schedule 600. Transcribed as Thomas Griffis, age 11.
+- [1861 census, Aberdare](../../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md): RG09/4068, folio 71, page 24, schedule 114.
+- [1871 census, Aberdare](../../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md): RG10/5405, folio 12, page 17, schedule 76.
+- [1881 census, Aberdare](../../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md): RG11/5320, folio 50, page 6, schedule 409.
+- [1863 burial of Margaret Griffiths, St Fagan's, Aberdare](../../sources/corpus/1863-burial-margaret-griffiths-aberdare/transcription.md): Glamorgan Archives P/139/CW/3/2, page 85; age 8, residence Clive Street.

@@ -6,6 +6,14 @@ register: "Duomo di Zara — Marriages 1730 (Latin)"
 
 # Marriage register — D. Daniele Addobbati & Margherita Lanfranchi, 22 November 1730, Zadar
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+- The bride is "D. Margaritam filliam q.m Francisci Lanfranchi". Her age is not given. The age of fourteen below came from a baptism of 1715 that belongs to [another child](../1715-birth-margherita-lanfranchi-zara/reference.md). By her age at death she was about fifteen.
+- The witnesses read "Franc.o Armani[ni] et Petro Pilarino" (or *Pilaunò*).
+- Children of both marriages and the later marriages of the family: [Addobbati entries, 1731–1775](../addobbati-zara-registers-1731-1775/reference.md).
+
 Marriage entered in **Latin** in the Metropolitan parish of **Sv. Stošija**, Zara, on **22 November 1730**. **Canon Petrus Bado** officiated under licence from **Archbishop Vincenzo Zmajević**. Banns were dispensed (*Omissis Publicationibus*). The bride was **fourteen years old**.
 
 ## Register fields
@@ -28,7 +36,7 @@ Marriage entered in **Latin** in the Metropolitan parish of **Sv. Stošija**, Za
 - **Death of bride, Zara, 1749:** [1749-death-margherita-lanfranchi-addobbati-zara](../1749-death-margherita-lanfranchi-addobbati-zara/) — followed by Daniele's second marriage to Laura Tori within weeks (12 Mar 1749).
 - **Baptism of son Luigi, Duomo di Zara, 1744:** [1744-baptism-luigi-addobbati-zara](../1744-baptism-luigi-addobbati-zara/) — names both Daniele (*cittadino*) and Margherita.
 - **DAZD HR-DAZD-342 sig. 52 (23 Dec 1783):** Independent attested copy of Luigi's 1744 baptism naming Daniele and Margherita as parents. See [dazd-addobbati-family-fonds](../dazd-addobbati-family-fonds/).
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 503–506:** Daniele as one of three brothers (with Lorenzo, 1705, and Giuseppe, 1709) admitted as *cittadini originari* on **13 November 1733** — three years after this marriage. See [sabalich-guida-zara-addobbati](../sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), pp. 503–506:** Daniele as one of three brothers (with Lorenzo, 1705, and Giuseppe, 1709) admitted as *cittadini originari* on **13 November 1733** — three years after this marriage. See [the Sabalich text](../sabalich-guida-zara/).
 
 ## People
 

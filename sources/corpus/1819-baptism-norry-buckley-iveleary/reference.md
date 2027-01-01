@@ -1,10 +1,14 @@
-# Baptism index: Norry Buckly, Iveleary, 9 April 1819
+# Baptism: Norry Buckly, Iveleary, 9 April 1819
 
 ## Summary
 
 **Norry Buckly** was baptised on **9 April 1819** in the Roman Catholic parish of **Iveleary (Inchigeelagh)**, County Cork. The entry names her parents as **Jas Buckly** and **Margt Murphy**.
 
-This is the **typed index entry**. The register page has not been seen.
+**Register, read 31 December 2026:**
+
+> 9. Narry of Jas Buckly & Margt Murphy, sp[onsors] John Buckley & Mary Murphy. Gurtsmurrane [?]
+
+NLI microfilm 04794/05 (vtls000634158), viewer page 12. [Entry](1819-baptism-norry-buckley-entry.jpg) · [page](1819-baptism-norry-buckley-page.jpg)
 
 | Field | Value |
 |---|---|
@@ -12,13 +16,13 @@ This is the **typed index entry**. The register page has not been seen.
 | Record ID | X336-2DM7 |
 | Image | 3:1:3Q9M-CSR6-9457-4 |
 
-## Identification (accepted)
+## Identification (less likely)
 
-Norry Buckley married Michael Shea in 1841 and their children were baptised at Iveleary from 1846. This is the only Iveleary baptism of a Norry Buckley seen in searches on 29 December 2026. No record states that the two are the same woman. On 29 December 2026 the researcher accepted the identification as near certain, on the name, parish and dates. A Norry Buckley was baptised at Caheragh on the same day to other parents.
+This was accepted on 29 December 2026 as the baptism of the Norry Buckley who married Michael Shea, when it was the only one found. More have since been found at Iveleary. The one of 30 January 1820, daughter of John Buckley and Mary Coleman, is now preferred; [they are compared here](../shea-buckley-inchigeela-1824-1893/reference.md).
 
 A second index (Ireland, Births and Baptisms, 1620-1881) has the same entry as **Narry Buckley**, parents James Buckley and Mgt. Murphy, at Inchigeelagh. It also shows James Buckley with a Murphy wife there through 1833, so the family stayed in the parish.
 
-Her death registration of 1893 gives a birth year of about 1821, two years later than this baptism ([reference](../1893-death-registration-norah-shea-macroom/reference.md)).
+Norry Shea was 72 at her death in June 1893, a birth of about 1821, two years later than this baptism and one year later than the preferred one.
 
 ## Related
 

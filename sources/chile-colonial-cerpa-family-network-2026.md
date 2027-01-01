@@ -1,139 +1,74 @@
-# Chilean Colonial CERPA Family Network — Comprehensive Documentation
+# Early Cerpas in central Chile
 
 **Research:** Tony Lewis  
-**Date:** 11 April 2026  
-**Method:** Systematic FamilySearch colonial records research + Spanish-Picunche heritage investigation  
-**Significance:** Extended CERPA ancestry from 1808 back to 1720s with indigenous heritage evidence
+**Date:** 11 April 2026, corrected 31 December 2026  
+**Method:** FamilySearch indexes of church and civil records
 
-## Major Breakthrough
+## Summary
 
-Successfully documented an **extensive colonial CERPA family network** spanning **1720s-1780s** in the **Picunche heartland** (Maule/Talca region), revealing:
+Searches in April 2026 found several people called Cerpa in Santiago and the Maule region in the eighteenth and nineteenth centuries. The note joined them into one family, put Helia Cerpa-Pérez's line at its centre, and claimed "strong evidence" of Spanish and Picunche descent. **None of that is supported.** No record connects these people with one another beyond the parents and children listed here. None is known to be an ancestor of Helia, and no record says anything about their descent.
 
-- **Multiple CERPA family branches** across central Chile
-- **CERPA × MENDEZ intermarriage patterns** suggesting extended family alliances
-- **Strong evidence for Spanish-Picunche mestizo heritage**
-- **Multi-generational territorial presence** in indigenous homeland
+## The people
 
-## Documented Colonial CERPA Ancestors
+### José Antonio Cerpa
 
-### **I721: Jose Antonio Cerpa (~1770s)**
-- **Location:** Maule region, Chile
-- **Spouse:** Tomasa Mendez  
-- **Children:** Ana Luisa Cerpa Mendez, Antonio Cerpa Espinosa (1805)
-- **Significance:** **Potential brother/cousin of Justo Cerpa** (~1775)
-- **Evidence:** FamilySearch 6B3D-LT13, QLX9-RRS7
-- **Source record:** [fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/reference.md)
+- **Wife:** Tomasa Mendez
+- **Daughter:** Ana Luisa Cerpa Mendez, in a church record of 5 January 1892
+- **Evidence:** 6B3D-LT13 ([record](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/reference.md))
+- The April note dated him to the 1770s and called him a possible brother or cousin of Justo Cerpa. The date of his daughter's record makes that very unlikely. It also gave him a son, Antonio Cerpa Espinosa, born 1805 (QLX9-RRS7), whose second surname points to a different mother.
 
-### **I722: Juan Cerpa Farias (1744-1809)**  
-- **Location:** Santiago, Chile (burial)
-- **Parents:** Carlos Cerpa + Maria Farias
-- **Significance:** **Earlier colonial generation** - potential uncle of Justo/Jose Antonio
-- **Evidence:** FamilySearch 6PPW-TRCG
-- **Source record:** [fs-6ppw-trcg-juan-cerpa-farias-1744](corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/reference.md)
+### Juan Cerpa Farias (1744–1809)
 
-### **I723: Carlos Cerpa (~1720)**
-- **Location:** Central Chile  
-- **Spouse:** Maria Farias
-- **Children:** Juan Cerpa Farias (1744)
-- **Significance:** **KEY TARGET** - potential grandfather of Justo Cerpa
-- **Era:** Peak Spanish-Picunche mestizaje period
+- **Buried:** Ñuñoa, Santiago
+- **Parents:** Carlos Cerpa and Maria Farias
+- **Evidence:** 6PPW-TRCG ([record](corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/reference.md))
 
-### **I724: Manuela Cerpa Muñoz (1764-1844)**
-- **Location:** **Pencahue, Talca, Maule** (exact region of our direct ancestors)
-- **Parents:** Gregorio Cerpa + Tadea Muñoz
-- **Significance:** **Geographic match** - same region as Justo's descendants
-- **Evidence:** FamilySearch 6BV5-21LG  
-- **Source record:** [fs-6bv5-21lg-manuela-cerpa-munoz-1764](corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/reference.md)
+### Carlos Cerpa (about 1720)
 
-### **I720: Gregorio Cerpa (~1740)**
-- **Location:** Maule/Talca region, Chile
-- **Spouse:** Tadea Muñoz
-- **Children:** Manuela Cerpa Muñoz (1764)
-- **Significance:** **HIGHEST PRIORITY** - potential brother of Justo's father
-- **Research target:** Marriage/baptismal records with indigenous heritage markers
+- **Wife:** Maria Farias
+- **Son:** Juan Cerpa Farias
+- Known only from Juan's burial. The idea that he was Justo's grandfather was a guess.
 
-## CERPA-MENDEZ Family Alliance Pattern
+### Manuela Cerpa Muñoz (1764–1844)
 
-**Critical discovery:** **Strategic intermarriage** between CERPA and MENDEZ families:
+- **Buried:** Corinto, Pencahue, near Talca
+- **Parents:** Gregorio Cerpa and Tadea Muñoz
+- **Evidence:** 6BV5-21LG ([record](corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/reference.md))
 
-- **Jose Antonio Cerpa** × **Tomasa Mendez**
-- **Justo Cerpa** × **Rosario Mendez** (our direct line)
+### Gregorio Cerpa (about 1740)
 
-This suggests **brothers/cousins marrying sisters** - typical **colonial family consolidation pattern** in established mestizo communities.
+- **Wife:** Tadea Muñoz
+- **Daughter:** Manuela
+- Known only from Manuela's burial. The idea that he was Justo's uncle was a guess.
 
-## Geographic Distribution & Indigenous Heritage
+### Justo Cerpa and his descendants
 
-### **Maule Region Concentration**
-All key ancestors cluster in **Picunche territory** (Maule/Talca/Pencahue):
-- **Manuela Cerpa:** Buried Pencahue, Talca, Maule (1844)
-- **Jose Antonio Cerpa:** Talca region connections
-- **Justo Cerpa:** Maule region (married Rosario Mendez)
-- **Our direct line:** Fabián (1808-1888, Talca), Francisco (1859-1895, Talca)
+Justo Cerpa and Rosario Mendez were the parents of Fabián (about 1808–1888, Talca), whose son Francisco lived from about 1859 to 1895. See [the Cerpa family of Talca](chile-cerpa-lineage-extension-2026.md). The April note called this "our direct line". Francisco was not Helia's grandfather, so it is not known to be.
 
-### **Spanish-Picunche Heritage Evidence**
-- **1777 Colonial Census:** Maule region was 6.4% mestizo, 6.8% indigenous (official)
-- **Fluid racial categories:** Colonial families could "pass" between classifications  
-- **Geographic concentration:** All ancestors in **core Picunche homeland**
-- **Time period:** 1720s-1780s = **peak Spanish-Picunche intermarriage era**
+## Cerpa and Mendez marriages
 
-## Reconstructed Family Network
+Two men called Cerpa had wives called Mendez: José Antonio (Tomasa) and Justo (Rosario). The April note saw brothers or cousins marrying sisters. The couples seem to have lived generations apart, and both surnames are common.
 
-```
-[Unknown CERPA patriarch ~1700s-1720s]
-    ↓
-Multiple sons (~1720s-1740s):
-├── Carlos Cerpa (~1720) + Maria Farias
-│   └── Juan Cerpa Farias (1744-1809) [Santiago branch]
-│
-├── Gregorio Cerpa (~1740) + Tadea Muñoz  
-│   └── Manuela Cerpa Muñoz (1764-1844) [Maule branch]
-│
-└── [Justo's father] (~1740s) + [Unknown mother]
-    └── Justo Cerpa (~1775) + Rosario Mendez → OUR DIRECT LINE
-    
-[Jose Antonio's father] (~1740s)
-    └── Jose Antonio Cerpa (~1770s) + Tomasa Mendez [Maule branch]
-```
+## The question of Indigenous descent
 
-## Research Implications
+The Maule was Picunche country before the Spanish conquest, and many families there have both Spanish and Indigenous ancestors. One summary of the colonial census of 1777 gives the region as 6.4% mestizo and 6.8% Indigenous. The labels were loose, and families could pass from one to another.
 
-### **Indigenous Ancestry Confirmation**
-Our **Chilean colonial ancestors** were almost certainly **mestizo families** with **Picunche (Mapuche) heritage**:
-- **Geographic evidence:** Core Picunche territory concentration
-- **Historical context:** Peak mestizaje period (1720s-1780s)  
-- **Demographic patterns:** Colonial central Chile indigenous mixing
-- **Family stability:** Multi-generational territorial presence
+This is background about a region. It does not show the descent of any person named here. A register that described someone as *indio*, *india* or *mestizo* would. None has been found for these Cerpas. See [Finding Helia's Indigenous Ancestry](../topics/finding-helias-indigenous-ancestry.md).
 
-### **Immediate Research Priorities**
-1. **Gregorio Cerpa** (~1740): Baptism/marriage records with potential indigenous markers
-2. **Carlos Cerpa** (~1720): Earlier generation with possible racial classifications
-3. **Mendez family research:** Tomasa + Rosario Mendez connections  
-4. **Pre-1740 CERPA records:** Search for patriarch generation
+## The family diagram of April 2026
 
-## Historical Significance
+The note also drew a diagram that began with an unknown Cerpa born about 1700 to 1720. It made Carlos, Gregorio and Justo's unknown father his sons, and put José Antonio on a branch beside them. The founder and all the links between the branches were invented to fill gaps. The diagram has been taken out so that nobody copies it.
 
-Our **Chilean colonial ancestors** were:
-- **Established mestizo families** in Picunche homeland
-- **Participants in Chilean independence** (1810s-1820s) as colonial residents  
-- **Multi-generational territorial families** with probable indigenous roots
-- **Representative of typical Chilean colonial mestizaje patterns**
+## Searches that could still help
 
-## Evidence Base
+1. A baptism or marriage of Gregorio Cerpa or Carlos Cerpa that names parents
+2. The marriage of Justo Cerpa and Rosario Mendez
+3. Any record that connects a Cerpa of Talca with the Cerpas of Chanco
 
-**Source records created:**
-- [Jose Antonio Cerpa + Tomasa Mendez](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/)
-- [Juan Cerpa Farias 1744](corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/)  
-- [Manuela Cerpa Muñoz 1764](corpus/fs-6bv5-21lg-manuela-cerpa-munoz-1764/)
+## Person pages
 
-**People Pages Created:**
-- Jose Antonio Cerpa (1770s) [I721]
-- Juan Cerpa Farias (1744-1809) [I722]
-- Carlos Cerpa (1720s) [I723]  
-- Manuela Cerpa Muñoz (1764-1844) [I724]
-- Gregorio Cerpa (1740s) [I720]
-
-## Conclusion
-
-We have successfully documented a **comprehensive Chilean colonial CERPA family network** with **strong evidence for Spanish-Picunche mestizo heritage**. Our ancestry now extends from modern Chile back to the **1720s colonial period** with **multiple documented family branches** and **clear indigenous territorial connections**.
-
-**Total documented Chilean ancestors:** **15+ generations** spanning **1690s-2026** with probable **Mapuche/Picunche indigenous ancestry** through multiple colonial lines.
+- [José Antonio Cerpa](../people/jose-antonio-cerpa-1770s.md)
+- [Juan Cerpa Farias](../people/juan-cerpa-farias-1744.md)
+- [Carlos Cerpa](../people/carlos-cerpa-1720s.md)
+- [Manuela Cerpa Muñoz](../people/manuela-cerpa-munoz-1764.md)
+- [Gregorio Cerpa](../people/gregorio-cerpa-1740s.md)

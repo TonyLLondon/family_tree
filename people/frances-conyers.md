@@ -24,7 +24,7 @@ Frances Conyers was the wife of [Henry Lawson, of Nesham Abbey](henry-lawson-of-
 
 ## Evidence
 
-- Tree id: I530, union F200. The dates come from a shared tree on Geni.
+- The dates come from a shared tree on Geni.
 
 ## Open questions
 

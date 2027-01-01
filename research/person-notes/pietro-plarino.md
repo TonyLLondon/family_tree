@@ -21,3 +21,13 @@ Working notes moved off [the person page](../../people/pietro-plarino.md) by the
 ## Date that does not fit (reported, not resolved)
 
 - DAZD sig. 47 (29 Feb 1747): Will of **Pietro Plavino** (= Plarinò) — described as maternal grandfather of Pietro and Vincenzo Addobbati. Preserved at DAZD, 6 leaves bound. This entry was moved off the page because it does not fit the other dates. Maddalena was born in 1736 and married Luigi Addobbati in 1766, so in February 1747 she had no children. Sons of hers would be born after 1766, so a will of 1747 cannot name them as grandsons. Either the date of the will, the grandparentage, or the identity of the testator is wrong. Maria Domenica, born 1734, would have been 13 in 1747.
+
+## Added 31 December 2026, second pass
+
+These corrections replace the older notes above.
+
+- Marriage 19 February 1732. "Adì 19 Detto" had been read as 19 *Ottobre*. The contract is of 14 February 1732 (sig. 45). Witnesses "Franc.o Bonicelli, et ... Gio. Batta Ferrari", not Domenico Bonaielli and Giovanni Battista Romani. The bride's father is "S. Gio. Maria Canova", with no "q.m". The place is "in Casa di sua abitatione".
+- **The will of 29 February 1747 (sig. 47) fits after all.** "Maternal grandfather of Pietro and Vincenzo Addobbati" is the archivist's explanation of who he was; the will does not name grandsons. 1747 had no 29 February, but 1748 did: the Venetian year began on 1 March, so the day is probably 29 February 1748 in our calendar.
+- Dead by 7 November 1751: "Sig.ra Margarita relita q.m Pietro Plarinò", godmother with Lorenzo Adobati, on the right-hand page of the scan of Simon Sallustio Addobbati's baptism. In 1766 he is "q.m".
+- Alberto Canona or Canone, Margherita's brother, is on her page.
+- Margherita Canova has a page now.

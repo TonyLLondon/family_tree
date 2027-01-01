@@ -1,0 +1,10 @@
+id: zora-saginian-novels
+title: "Zora (Sohrab) Saginian (1883-1970): his novels The Spectators and Our Tabriz, from library and bibliography records"
+remote:
+  webpage_url: "https://arar.sci.am/dlibra/publication/286511/edition/263093"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Hovsep Nalbantian's bibliography read from the Armenian Academy's library; page 106 kept as an image, full PDF not kept."
+files:
+  reference: reference.md

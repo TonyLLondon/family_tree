@@ -21,6 +21,9 @@ export interface ScrollySidecar {
     title: string;
     subtitle: string;
     era: string;
+    /** Card and cover picture (repo-relative), when the first step is not the right one. */
+    image?: string;
+    focal?: [number, number];
   };
   layout?: "scrapbook";
   scrollyStepCount: number;

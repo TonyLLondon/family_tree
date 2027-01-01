@@ -1,0 +1,16 @@
+id: saginashvili-bokaultkhutsesi-papers
+title: "Pavel Saginov and the Saginashvili holders of the office of bokaultkhutsesi, 1643-1814"
+remote:
+  webpage_url: "https://dspace.nplg.gov.ge/handle/1234/150984"
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "Annotated Dictionary of Persons, vol. IV (2007), National Parliamentary Library of Georgia. PDF not kept; pp. 113, 116, 117, 119 kept as images."
+- kind: image
+  at: '2026-12-31T00:00:00Z'
+  note: "Akty, vol. 2 p. 43 (archive.org aktysobrannyekavkazskojarheografichesko51) and vol. 5 p. 237 (aktysobrannyekavkazskojarheografichesko43)."
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Manuscript list of nobles of 1783, https://dspace.nplg.gov.ge/handle/1234/596446 (21 pages). PDF not kept; the two Saginashvili entries kept as an image."
+files:
+  reference: reference.md

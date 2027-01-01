@@ -3,7 +3,10 @@ name: Giuliana Zerauschek
 also_known_as:
   - Liana Zerauschek
   - Giuliana Rivolta
+treeId: I46
 born: 1921-09-05
+died: 2000-09-02
+death_place: Florence, Italy
 birth_place: Zara, Dalmatia
 sex: female
 nationality: Italian
@@ -13,49 +16,70 @@ mother: ester-addobbati
 
 # Giuliana Zerauschek (Rivolta)
 
-Giuliana — known in the family as **Liana** — was the eldest daughter of [Antonio Zerauschek](antonio-zerauschek.md) and [Ester Addobbati](ester-addobbati.md), and the elder sister of [Fulvia](fulvia-ottilia-antonia-zerauschek.md). She and Fulvia were at **boarding school together in Genova** from at least **1936**; their father addressed letters to "Carissime Liana e Fulle." By **November 1940**, back in Zara during the war, Giuliana was working at the **hospital** (Ospedale): she rose at **6 a.m.** every morning to meet **Anita** at the **Piazza dei Signori**, and by **7 a.m.** they were in the **operating theatre** — "dicono loro" ("so they say"), Antonio added with paternal scepticism.
+Giuliana, called Liana, was the eldest child of [Antonio Zerauschek](antonio-zerauschek.md) and [Ester Addobbati](ester-addobbati.md), and the elder sister of [Fulvia](fulvia-ottilia-antonia-zerauschek.md). She grew up in Zara, married Carlo Enrico Rivolta and lived in Florence near her parents.
 
-She was born on **5 September 1921** in **Zara** — confirmed by the birthday calendar Peter Mark Lewis compiled for 1998 and cross-referenced against her own signature on a 1951 British Military Administration visa application giving her date of birth as "5 settembre 1921."
+## Zara
 
-She married **Dott. Carlo Enrico Rivolta** (born **9 November 1920**). Their first daughter **Daniela** was born on **2 February 1946**, and their second daughter **Silvana** on **5 August 1950** — both dates confirmed by the 1998 birthday calendar. By **April 1948**, the couple were living at **Sirmione** with Daniela, young enough for Carlo Enrico to be putting her into pyjamas at bedtime. In a long, witty letter to Fulvia (7 Apr 1948), Carlo Enrico — writing on "Dott. CARLO ENRICO RIVOLTA" letterhead — complained with mock despair that Giuliana and Ester constantly compared him unfavourably to **"il Pel"** (a family nickname, probably for David Lewis): "'Ma il Pel non fa mai queste cose!' 'Il Pel è molto più bravo.' 'Il Pel sarebbe capace.'" He discussed the **Marshall Plan**, the **stock market**, and the looming **18 April 1948 Italian general election** with financial acumen. Antonio and Ester ("i nonni") were in the Sirmione house, planning to wave handkerchiefs from the windows as Giuliana, Carlo Enrico, and Daniela flew past in a **tourist seaplane** over Lake Garda. The letter also mentions **"gli zii Pini"** (the Pini aunt and uncle) and a friend **Pino** who told risqué jokes at parties.
+She was born in Zara on 5 September 1921. A [snapshot of about 1922 to 1924](../media/docs/fulvia-lewis-photos/zara-album-02/ottilia-boara-and-liana.jpg) shows her as a toddler by the sea in the arms of her grandmother Ottilia.
 
-In **April 1951**, Giuliana applied for a visa from the **British Military Administration, Tripolitania** to visit her sister Fulvia and brother-in-law David in Libya — "per visita alla sorella e al cognato." She traveled with both daughters: Daniela (then five) and Silvana (eight months). The application lists her occupation as **casalinga** (housewife), her religion as *Cristiana, Cattolica, Romana*, and her passport as No. 1636109/P (issued Brescia, 20 Oct 1949). Her address was **Viale Mazzini 60, Firenze** — the same address that appears on Antonio's Florence stationery. She signed the form **"Giuliana Zerauschek Rivolta"** on 13 April 1951 in Florence.
+She and Fulvia were at boarding school together in Genoa from at least 1936. Their father wrote to "Carissime Liana e Fulle", as in [this letter of 9 April 1937](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ090437.jpg).
 
-The family later settled at **Via Masaccio 112, 50132 Firenze** — the address on the 1973 A.N.D.A.Z. mailing label. In 1999 Fulvia sent a Parcelforce parcel to "Dr M Zerauschek, c/o Rivolta, Via Masacci 0112, Firenze" — confirming the Rivoltas remained at the Masaccio address and that the Zerauschek siblings maintained close ties through Giuliana's household. In 1973 Giuliana was living at **Via Masaccio 112, 50132 Firenze** — the address on the mailing label of the A.N.D.A.Z. *ZARA* periodical carrying her father's obituary. In **November 1971** she added a note to one of Antonio's letters to Fulvia: "Sono qui dal Papà per una piccola visita perchè prima sono stata in centro per compere" — she was shopping in Florence and dropped in on her father. In **October 1972**, Antonio gave Carlo Enrico **2,500,000 lire**, warning: "queste sono le ultime, perciò prima di spenderle pensaci su." In **November 1972**, Giuliana relayed the news of David's mother's sudden death to Mario and his wife in Florence.
+By November 1940 she was back in Zara and working at the hospital. She got up at six every morning to meet Anita in the Piazza dei Signori, and by seven they were in the operating theatre, "dicono loro", [their father added](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141140-01.jpg): or so they say. In November 1941 she and their mother were the best customers of the new Caffè Centrale. The sleepy line at the end of that letter, ["sono le 23 e 10 e casco dal sonno"](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ121141-03.jpg), is most likely hers: it is ten past eleven at night, and I am dropping with sleep. [On 3 February 1942](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ031142.jpg) Zara was deep in snow, and she was amusing herself: "intanto la Liana si diverte sbalotando la Mina". That seems to mean that she was pelting Mina with snowballs. Mina went out armed from head to foot, in a balaclava, goggles, gloves and stout shoes, until she could no longer move.
 
-She is named on the [family grave slab](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png) in Florence alongside her parents Ester and Antonio.
+## Marriage and Sirmione
+
+She married Dr Carlo Enrico Rivolta, born on 9 November 1920, in the church of [San Pietro at Sirmione](../media/docs/certi-ricordi/Nonna091.jpg). Their daughter Daniela was born on 2 February 1946 and Silvana on 5 August 1950.
+
+In April 1948 the couple were at Sirmione, on Lake Garda, where her parents had a house. On the 7th Carlo Enrico wrote Fulvia a long and funny letter ([page 1](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-01.jpg), [page 2](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-02.jpg)). Daniela, "Danì", "ti ricorda molto spesso e spera di vederti presto": she often remembers you and hopes to see you soon.
+
+Giuliana filled the margins in her own hand. Danì, who was two, had been following her about, begging her to buy a little brother. At that moment Carlo Enrico was putting the child into her pyjamas. To tease her he threw her bow, stockings and knickers into the empty potty. She gathered up her dress, jersey and vest, held them out to him, "These too!", and ran off to bed.
+
+Giuliana and Ester, he complained, were always comparing him with "il Pel", Fulvia's husband David: "'Ma il Pel non fa mai queste cose!' 'Il Pel è molto più bravo.' 'Il Pel sarebbe capace.'" But Pel never does such things; Pel is much better; Pel would be able to. He congratulated Pel on his successes all the same.
+
+The letter goes on to the Marshall Plan, the stock market and the Italian election of 18 April. The Communists, he thought, would lose, and he offered to invest for Fulvia too. He, Giuliana and Danì were to fly over the lake in a tourist seaplane, while "i nonni", the grandparents, waved handkerchiefs from the windows. "I zii Pini", an uncle and aunt, were to have come too, but had dropped out. A friend, Pino, told risqué jokes at parties.
+
+## A visit to Libya
+
+On 13 April 1951, in Florence, she [applied to the British Military Administration of Tripolitania](../media/docs/souvenirs/zerauschek-documents/Liana190451.jpg) for a visa, "per visita alla sorella e al cognato", to visit her sister and brother-in-law at Zavia, west of Tripoli. She was to travel with Daniela, who was five, and Silvana, eight months old. She gave her date of birth as "5 settembre 1921", her occupation as *casalinga*, housewife, and her religion as "Cristiana, Cattolica, Romana". Her address was Viale Mazzini 60, Florence, where her parents lived too. She signed "Giuliana Zerauschek Rivolta".
+
+## Florence
+
+The Rivoltas later lived at Via Masaccio 112. In [a note of November 1971](../media/docs/correspondence/antonio-ester-to-fulvia/AZFL061171-02.jpg), added to one of their father's letters to Fulvia, she wrote: "Sono qui dal Papà per una piccola visita perchè prima sono stata in centro per compere." She had been shopping in the centre and had dropped in on Papa.
+
+[In October 1972](../media/docs/correspondence/antonio-ester-to-fulvia/AZFL231072.jpg) Antonio gave Carlo Enrico 2,500,000 lire to pass on to Fulvia, with a warning: "queste sono le ultime, perciò prima di spenderle pensaci su". This is the last, so think before you spend it. That November Giuliana told [Mario](mario-zerauschek.md) and his wife of the sudden death of David's mother.
+
+Her house stayed a meeting point for the family. In 1999 Fulvia sent a parcel to "Dr M Zerauschek, c/o Rivolta", at the Via Masaccio address.
+
+The family tree file says that she died in Florence on 2 September 2000. Her name is on [the family gravestone in Florence](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png), with her parents'.
+
+She shared Fulvia's sense of fun. For Christmas 1990 the Lewises had sent her a card with three Welsh goats. ["A 3 capre gallesi rispondo con 4 gatti e vinco io!"](../media/docs/souvenirs/zerauschek-documents/Liana1290-02.jpg) she wrote back, on a card with four cats: to three Welsh goats I reply with four cats, and I win.
+
+In May 1997 she and her sister and brothers gave four million lire and a crucifix to [Padre Flaminio Rocchi](../topics/esuli-dalmati-zara-exile.md), who had helped the exiles from Dalmatia. Her name comes first on the note that went with it.
+
+## The birth certificate
+
+On 18 December 1995 Fulvia sent Carlo Enrico [copies of two of her papers, with a joke](../media/docs/correspondence/carlo-enrico-rivolta/FLCE181295.jpg). Her birth certificate, stamped "3 Feb. 47 ZARA ITALIA", made her FIGLIO of Antonio and NATO at Zara: a son, born a boy. She underlined both words. "Insomma mi pare che sia meglio non esibirla," she wrote: all in all it seems better not to show it.
+
+The marriage declaration was safer. It had her as "cittadina Italiana nata a Zara Italia", twenty-three years old in 1947. "Non male no?" He could keep that one, since she had at least twelve true copies. "Dio ci guardi dai pignoli," she wrote: God save us from sticklers.
 
 ## Family
 
-- Parents: [Antonio Zerauschek](antonio-zerauschek.md); [Ester Addobbati](ester-addobbati.md).
-- Husband: **Dott. Carlo Enrico Rivolta** (born **9 November 1920**; professional title confirmed by his own letterhead, Apr 1948; birth date from 1998 birthday calendar).
-- Children: **Daniela Rivolta** (born **2 February 1946**), **Silvana Rivolta** (born **5 August 1950**), and possibly others (handwritten tree NTree02).
-- Siblings: [Fulvia](fulvia-ottilia-antonia-zerauschek.md), [Guido](guido-zerauschek.md), [Mario](mario-zerauschek.md).
+- Parents: [Antonio Zerauschek](antonio-zerauschek.md) and [Ester Addobbati](ester-addobbati.md)
+- Sister and brothers: [Fulvia](fulvia-ottilia-antonia-zerauschek.md), [Guido](guido-zerauschek.md) and [Mario](mario-zerauschek.md)
+- Husband: Dr Carlo Enrico Rivolta, born 9 November 1920
+- Children: Daniela Rivolta, born 2 February 1946, and Silvana Rivolta, born 5 August 1950
 
 ## Evidence
 
-- **Handwritten family tree (NTree01):** [NTree01.jpg](../media/docs/fulvia-family-tree-file/NTree01.jpg) — "Giuliana m. Carlo Enrico Rivolta"; children Daniela, Silvana.
-- **Handwritten family tree (NTree02):** [NTree02.jpg](../media/docs/fulvia-family-tree-file/NTree02.jpg) — same.
-- **A.N.D.A.Z. mailing label (Apr–May 1973):** [AZ-Obituary-02A.jpg](../media/docs/zerauschek-family/AZ%20Cert/AZ-Obituary-02A.jpg) — addressed to "RIVOLTA ZERAUSCHEK LIANA / Via Masaccio 112 / 50132 FIRENZE."
-- [Grave slab — Florence](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png).
-- **Handwritten tree (FT-ExtraA-001):** [FT-ExtraA-001.jpg](../media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg) — Giuliana branch with children.
-- **Portrait — Graziella Rivolta:** [Graziella Rivolta.jpg](../media/docs/zerauschek-family/Graziella%20Rivolta.jpg) — formal portrait of a young woman (1940s–50s style); filed among Zerauschek family photographs. Relationship to Carlo Enrico Rivolta's family uncertain — possibly a sister or cousin of Carlo Enrico.
-
-- **Antonio to "Liana e Fulle," 9 Apr 1937 (Zara):** [AZtoFZ090437.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ090437.jpg) — typed letter on letterhead; confirms both girls at school together.
-- **Antonio to Fulvia, 14 Nov 1940 (Zara):** [AZtoFZ141140-01.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141140-01.jpg) — "Liana coll'Ospedale, si alza ogni mattina alle 6 per trovarsi in Piazza dei Signori coll'Anita, e alle 7 sono già in sala operatoria (dicono loro)."
-- **Antonio to Fulvia, 3 Nov 1942 (Zara):** [AZtoFZ031142.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ031142.jpg) — "intanto la Liana si diverte sbalottando la Mima."
-- **Liana's note, 6 Nov 1971 (Florence):** [AZFL061171-02.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZFL061171-02.jpg) — "Sono qui dal Papà per una piccola visita."
-- **Antonio to Fulvia, 23 Oct 1972 (Florence):** [AZFL231072.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZFL231072.jpg) — "Ho [a Carlo Enrico] dato 2.500.000."
-- **Carlo Enrico to Fulvia, 7 Apr 1948 (Sirmione):** [CEFL070448-01.jpg](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-01.jpg), [CEFL070448-02.jpg](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-02.jpg) — typed letter on "Dott. CARLO ENRICO RIVOLTA" letterhead; puts "Dani" (Daniela) to bed; discusses Marshall Plan, stock market, 1948 election; complains about being compared to "il Pel"; seaplane flight on Lake Garda; "i nonni" at the Sirmione house; "gli zii Pini"; congratulates "Pel" for his successes. Dani "ti ricorda molto spesso e aspetta di vederti presto."
-- **Fulvia to Carlo Enrico, 18 Dec 1995:** [FLCE181295.jpg](../media/docs/correspondence/carlo-enrico-rivolta/FLCE181295.jpg) — Fulvia sends photocopies of a birth certificate (stamped "3 Feb. 47 ZARA ITALIA") and marriage declaration; advises against showing the birth certificate due to political sensitivity of the "ZARA ITALIA" designation.
-- **British Military Administration Tripolitania — visa application (13 Apr 1951):** [Liana190451.jpg](../media/docs/souvenirs/zerauschek-documents/Liana190451.jpg) — Giuliana Zerauschek Rivolta applies to visit her sister and brother-in-law in Libya, traveling with Daniela (age 5) and Silvana (8 months). Confirms: born 5 September 1921 in Zara; occupation casalinga; religion Cristiana Cattolica Romana; address Viale Mazzini 60, Firenze; passport 1636109/P (Brescia, 20 Oct 1949).
-- **1998 birthday calendar (Peter Mark Lewis):** [PMLBDayCalendar-10.jpg](../media/docs/souvenirs/peter-lewis-family/PMLBDayCalendar-10.jpg) — September 5 entry confirms Giuliana's birthday; "21" = born 1921. Also confirms **Carlo Enrico** (November 9, "20" = born 1920), **Daniela** (February 2, "46" = born 1946), **Silvana** (August 5, "50" = born 1950).
+- The application of 1951, the card of 1990 and the gift of 1997: [Italian text](../sources/corpus/zerauschek-sisters-papers-1941-1997/transcription.md) and [English](../sources/corpus/zerauschek-sisters-papers-1941-1997/translation.en.md)
+- The letters of 1948 and 1995: [transcription](../sources/corpus/zerauschek-family-letters-1948-1995/transcription.md) and [English translation](../sources/corpus/zerauschek-family-letters-1948-1995/translation.en.md)
+- [The family's birthday calendar for 1998](../media/docs/souvenirs/peter-lewis-family/PMLBDayCalendar-10.jpg), a present from Peter, which gives the birthdays of Giuliana, Carlo Enrico, Daniela and Silvana
+- Fulvia's handwritten family trees: [the Boara and Addobbati side](../media/docs/fulvia-family-tree-file/NTree01.jpg), [the Zerauschek side](../media/docs/fulvia-family-tree-file/NTree02.jpg) and [a sheet on squared paper](../media/docs/fulvia-family-tree-file/FT-ExtraA-001.jpg)
+- [Address label of the exiles' paper *ZARA*, April–May 1973](../media/docs/zerauschek-family/AZ%20Cert/AZ-Obituary-02A.jpg): "RIVOLTA ZERAUSCHEK LIANA / Via Masaccio 112 / 50132 FIRENZE". The issue carried her father's obituary.
+- [Portrait of Graziella Rivolta](../media/docs/zerauschek-family/Graziella%20Rivolta.jpg), a young woman photographed in the style of the 1940s or 1950s, kept with the family's pictures. She may have been a relation of Carlo Enrico.
 
 ## Open questions
 
-- ~~Vital dates (birth and death).~~ **Birth resolved:** 5 September 1921 (visa application + birthday calendar). Death date still unknown.
-- ~~Children's birth dates.~~ **Resolved:** Daniela (2 Feb 1946), Silvana (5 Aug 1950). Children's married names still unknown.
-- Identity and exact relationship of Graziella Rivolta (portrait in Zerauschek family papers).
-- Identity of **Anita** who accompanied Giuliana to the hospital operating theatre in 1940.
-- ~~Identity of **"il Pel"**~~ — **Resolved:** almost certainly David Lewis (family nickname used by CE in April 1948; Giuliana and Ester compared CE unfavourably to "Pel").
-- Identity of **"gli zii Pini"** — the Pini uncle and aunt mentioned in the Sirmione letter.
+- When did she marry?
+- Did she have other children, and what are her daughters' married names?
+- Who were Graziella Rivolta, "i zii Pini", and the Anita who went with her to the operating theatre?

@@ -41,3 +41,11 @@ The working tree places birth and christening **15 June 1800** at **Sulgen**, **
 - Birthplace: the page gives Riedt bei Erlen in its life entries and frontmatter, and Sulgen in the opening paragraph above. The baptism record is the Erlen one.
 - Marriage place: Sulgen in the opening paragraph above; Erlen in the family register and on the wife's page.
 - Death registered on 28 January 1883, per the life entries.
+
+## Rewrite, 31 December 2026
+
+- **Corrected:** he was the great-grandfather of Robert Marc Murard Stump (Jacob, Marc, Étienne, Robert). The page said great-great-grandfather.
+- **Added:** the Yverdon register calls him "Jean Jacob de Buchackern". This is the family's village from the 1600s.
+- The earlier Hans Jacob (1674) was described as "on the same line". In the present tree he is a brother of our ancestor Caspar.
+- The date of 25 September 1832 is the date of the family register entry. The source record says it may be the marriage or the enrolment.
+- The society notice of 1863 is known only from this page and these notes; the notice itself is not filed with the other Yverdon papers.

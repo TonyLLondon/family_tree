@@ -1,120 +1,101 @@
-# Lewis in Aberdare and Merthyr — coalfield labour and child mortality
+# From the Coalface to the Surface
 
-Multi-generation Welsh thread from an Aberavon porter's household to Aberdare deep mining and white-collar work by 1939. Centred on [Samuel Lewis](../people/samuel-lewis.md) and his parents. **Structured tree:** [Structured family tree](../family-tree.json).
+## The porter's house
 
----
+The Lewises of Aberdare came from the sea. [Lewis Lewis](../people/lewis-lewis.md), born at Briton Ferry in 1813, was a porter at Aberavon, a small port on Swansea Bay beside what is now Port Talbot. His wife [Rachel](../people/rachel-james.md) was a farmer's daughter from Llanarthne in Carmarthenshire, and twelve years younger.
 
-## 1. Aberavon — a porter's family on the coast (1850s–1870s)
+She was his second wife. On census night in 1871 there were eleven of them at 20 Port Talbot Houses. Lewis was fifty-eight. All nine of his children with Rachel had been born at Aberavon, and [David](../people/david-john-lewis-1857.md), the eldest, was thirteen and still at school. After him came Margaret, 12, Jane, 10, John, 9, Lewis, 8, Rachel, 7, William, 5, Thomas, 3, and Samuel, 2.
 
-The line begins not in the coalfield but on the coast. [Lewis Lewis](../people/lewis-lewis.md), born about **1813** at **Briton Ferry**, worked as a **porter** at **Aberavon** — the small town near what is now Port Talbot, where docks, tinplate works, and the railway met the shore of Swansea Bay. His wife [Rachel](../people/rachel-james.md), twelve years his junior, had come from **Llanarthne** in Carmarthenshire.
+Lewis died the next year, in December 1872. His eldest son would make his life inland, in the coalfield.
 
-The [1871 census](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) catches the household at its fullest: Lewis at 58, Rachel at 41, and **nine children** — every one born at Aberavon. The eldest was [David](../people/david-john-lewis-1857.md), thirteen and still a scholar, [baptised at Aberavon on 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) (Wales Births & Baptisms batch C02533-2). Below him came Margaret (12), Jane (10), John (9), Lewis junior (8), Rachel (7), William (5), Thomas (3), and Samuel (2) — a household of eleven in a port town far from the deep shafts.
+## David goes inland
 
-An older version of the working tree placed this family at **Gelligaer** and called Lewis Lewis a **carpenter** (census references RG09/4046, RG10/5388, RG11/5308). Those references belong to a **different Lewis Lewis**. The actual 1871 reference is **RG10/5424**, Aberavon. David himself would later report his birthplace as "Aberdare" on every census from 1891 onward — the two names, Aberavon and Aberdare, both beginning with "Aber-" and both in Glamorganshire, were evidently confused by the family or the enumerator. The baptism record and the 1871 census settle it: he was an Aberavon boy.
+Some twenty-five miles from Aberavon lay the Cynon Valley and the pits of Aberdare. By early 1884 David was in the district, and about that February he married [Catherine Griffiths](../people/catherine-griffiths.md) at Merthyr.
 
----
+Catherine was an Aberdare girl. Her father [Thomas](../people/thomas-griffiths.md) had come from Breconshire to labour in the ironworks. At eighteen she was a tin worker, and so were two of her sisters.
 
-## 2. Aberdare — coast to coalfield (1870s–1925)
+An army form of the same year, kept in the family as David's, enrols a David Lewis for six years in the militia, in the 3rd Battalion of the South Wales Borderers. His number was 1082. He did not sign his name. The sergeant-major wrote it for him, and he put a cross in the middle.
 
-Sometime between 1871 and 1881, David left Aberavon and made the twenty-five-mile journey inland to the **Cynon Valley**. It was the route half of young south Wales was taking: the coastal economy of docks and porterage could not absorb nine children, but the pits could. By the early 1880s he was a coal miner at **Aberdare**.
+## Underground at thirteen
 
-David had a spell in the **South Wales Borderers** — service number 1082, recorded in 1884 — a coalfield youth's passage through the regiment before returning to the pits. The army record deserves a WO 97 pull when the image bundle is ingested.
+By 1891 David and Catherine were living on Glan Road, Aberdare. He was a coal miner of thirty-two, and she was twenty-eight. They had [Mary Ann](../people/mary-ann-lewis.md), who was five, [Samuel](../people/samuel-lewis.md), three, and a baby, Thomas. Two lodgers from Hereford, Richard and William Gillias, worked underground too. The lodgers spoke only English, and the Lewises only Welsh.
 
-He married [Catherine Griffiths](../people/catherine-griffiths.md) at Merthyr around **February 1884** (civil marriage index 11A/611). Catherine had grown up in her father's Aberdare household (1871, RG10/5405); in 1881, aged about eighteen, she was working as a **tin worker** at Aberdare (RG11/5320).
+Ten years later, on 31 March 1901, the census taker came again. Samuel was thirteen, three months short of his fourteenth birthday, and already a coal miner like his father.
 
-The [1891 census](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) is the first to catch David and Catherine as a married household: **Glan Road, Aberdare**, David a coal miner at 32, Catherine 28, three small children — Mary Ann (5), Samuel (3), and infant Thomas — plus two Hereford boarders labouring underground. Thomas would be dead within the decade. David died about **May 1925** at Merthyr (civil deaths 11A/814, line 110).
+Mary Ann was fifteen. There were three younger children now: James Griffiths, seven, who carried his mother's maiden name, Elizabeth, three, and a new baby, Rachel. By this time the whole family spoke both languages. Thomas, who would have been ten, was no longer there.
 
----
+## Twelve born, five living
 
-## 2.5. The 1901 census — Glan Road, Aberdare
+In 1911 the census asked married women a question it had never asked before: how many children had they borne, and how many had died?
 
-The [1901 census](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) caught the household at **Glan Road, Gadlys** on 31 March 1901 — seven of the family in the house:
+At 41 Glan Road it was Samuel who filled in the form and signed it. His mother was forty-eight, and had been married for twenty-seven years. He wrote the figures beside her name. Twelve children had been born alive. Five were living, and seven had died.
 
-| Person | Age | Occupation |
-|--------|-----|-----------|
-| David John Lewis (head) | 42 | Coal Miner |
-| Catherine Lewis (wife) | 38 | — |
-| Mary A Lewis (daughter) | 15 | — |
-| Samuel Lewis (son) | 13 | **Coal Miner** |
-| James Griffiths Lewis (son) | 7 | — |
-| Elizabeth Lewis (daughter) | 3 | — |
-| Rachel Lewis (daughter) | 0 | — |
+All five were at home that night. Mary Ann was twenty-five, Samuel twenty-three, James seventeen, Elizabeth thirteen and Thomas John eight. James had followed his father and brother underground. Thomas John was at school.
 
-Samuel was underground at thirteen — three months short of his fourteenth birthday.
+Thomas, the baby of 1891, and Rachel, the baby of 1901, must have been among the dead. The names of the other five are not known.
 
-Two children from the tree are absent. **Thomas Lewis** (I336, b. 1891) should be about ten; he is not here. He had already died. **Rachel** is present as a newborn — but she too will be gone before the 1911 census. Of Catherine’s eventual twelve births, only five would survive to adulthood.
+## Out of work
 
-James’s full name is recorded as **James Griffiths Lewis** — his mother’s maiden name carried as a middle name, a common Welsh practice.
+Catherine died in the spring of 1920, aged fifty-eight. A year later the pits fell silent.
 
----
+On 31 March 1921 the government handed the coal mines back to their owners. The owners demanded wage cuts of up to half. The miners refused, and from 1 April they were locked out.
 
-## 2.6. The 1921 lockout — Bwllfa idle
+When the census was taken on 19 June, three men at 41 Glan Road put down the same words: "Out of Work". All three belonged to the Bwllfa colliery. David was sixty-two, a widower, and now worked on the surface. Samuel was thirty-four and Thomas John eighteen, both of them miners at Bwllfa No. 1.
 
-The [1921 census](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) was taken on **19 June 1921**, ten weeks into the coal lockout that shut every pit in South Wales. The government had returned the mines to private ownership on 31 March; the owners demanded wage cuts of up to 50 per cent; the miners refused. From 1 April to 1 July the coalfield was silent.
+Elizabeth was at home, and so was Samuel's wife Lily. The smallest person in the house was their son, another [David John Lewis](../people/david-john-lewis.md), aged two years and eight months.
 
-At **41 Glan Road, Aberdare** the household schedule — signed by Samuel, not his ageing father — records every working man as **out of work**:
+The lockout ended on 1 July with the miners beaten and their wages cut.
 
-| Person | Age | Occupation | Employer | Status |
-|--------|-----|-----------|----------|--------|
-| David John Lewis (head) | 62 | Surface Labourer, Colliery | Aberdare Bwllfa Co | **Out of Work** |
-| Samuel Lewis (son) | 34 | Coal Miner | Bwllfa Co No 1 | **Out of Work** |
-| Thomas John Lewis (son) | 18 | Coal Miner | Bwllfa Coy (No 1) | **Out of Work** |
+## Samuel and Lily
 
-**Bwllfa No. 1** was one of the principal deep mines in the Aberdare valley, sunk in the 1840s and later absorbed by **Powell Duffryn Associated Collieries**. All three generations of Lewis men drew their wages from the same company.
+[Lily Cushen](../people/elizabeth-lilian-cushen.md) came from Dowlais, the ironworks town above Merthyr. Her father was a bricklayer, and his father had come over from Cork. At fourteen she was a servant on a farm at Pentrebach. At twenty-one she married James Lynch, who worked as a fireman on the railway engines, and she was left a widow.
 
-David John Lewis was now a **widower** — [Catherine Griffiths](../people/catherine-griffiths.md) had died sometime between the 1911 census and this date. At 62 he had moved to **surface labouring**, the common trajectory as miners aged out of underground face work. Daughter Elizabeth (23, single) and daughter-in-law Lily (34, Samuel’s wife) were both at home. Samuel’s son — another **David John Lewis**, age two years and eight months — completed the household: four rooms, six people, no income.
+She married Samuel at Merthyr in the last months of 1917. Their first son, David, was born in October 1918. The second, [Keith](../people/brynmor-keith-lewis.md), was born in 1934.
 
-The lockout ended on 1 July 1921 with the miners’ defeat. Wages were cut. Within a few years Samuel had left the pit altogether, trading the coalface for insurance ledgers.
+Old David died in the spring of 1925.
 
----
+By 1939 Samuel had left the pit for good and was selling insurance. He rose to be a district manager of the Scottish Legal Life Assurance Society, and retired in 1954.
 
-## 3. Twelve births, seven deaths — the 1911 census return
+## Chapel and lodge
 
-The 1911 household return for **41 Glan Road, Aberdare** is preserved as a scan in the vault ([schedule image](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg)). It is one document, but it contains a line that distils the reality of coalfield family life into a pair of numbers.
+For almost forty years Samuel and Lily lived at 32 Pendarren Street, Aberdare. Much of Samuel's time belonged to Carmel, the Calvinistic Methodist chapel at Trecynon. He ran its Sunday school for ten years, became a deacon in 1932 and was for many years its secretary.
 
-**Catherine Lewis**, age 48, married 27 years, filled in the fertility columns unique to that census: **12 children born alive**, of whom **5 were still living** and **7 had died**. That is not a statistic. It is a mother's signed return.
+He belonged to the Odd Fellows too, a society whose members paid in to help one another through sickness and bad times. In the Lily of the Valley Lodge, said the newspaper, he "held some of the Order's highest offices". A portrait shows him in the sash of a Provincial Grand Master.
 
-The household at 41 Glan Road — seven people in four rooms:
+Around the spring of 1966 he and Lily moved to Maesyffynnon, a home at Aberaman, and he died there on 7 August 1967, aged eighty. The chapel's tribute was in Welsh: "Cymeriad cywir a cheisiai fyw ei grefydd." A true character, who sought to live his religion.
 
-| Person (as enumerated) | Age | Role / occupation |
-|------------------------|-----|-------------------|
-| David J Lewis | 52 | Head; **Coal Miner (Below Ground)** |
-| Catharine Lewis | 48 | Wife |
-| Mary Ann Lewis | 25 | Daughter |
-| Elizabeth Lewis | 13 | Daughter |
-| Samuel Lewis | 23 | Son; **Coal Miner (Below Ground)** |
-| James G Lewis | 17 | Son; **Coal Miner (Below Ground)** |
-| Thomas J Lewis | 8 | Son; school |
+## The boy from Glan Road
 
-Three generations of miners underground. Samuel was 23 and already below ground. James, at 17, was following the same path. Everyone in the household was recorded as **English and Welsh**.
+The two-year-old of the lockout did not follow them down the pit. David went from Aberdare Grammar School to the University of Bristol, and was a student there when the war came. In 1940 he had his portrait taken at Watson's Studio in Aberdare, in the full dress uniform of an officer.
 
-Samuel's age across two census nights confirms continuity: on 31 March 1901, he is 13, listed as son of the head, already marked **Coal Miner** — RG13/5035, folio 70 page 40, schedule 242. On 2 April 1911, he is 23 and still below ground.
+He fought in Italy as a major in the Welch Regiment, and won the American Silver Star at the crossing of the Po on 25 April 1945. That is told in [From Sicily to the Po](david-john-lewis-italy-1945-silver-star.md).
 
-The strict family tree under union **F87** lists seven named children (1886–1903). Only five appear on this schedule alongside the parents. Reconciling every birth with the twelve/twenty-seven-year fertility return — and with civil BMD for the seven deaths — is still open work.
+He went on to Africa, as a district commissioner, and then home to run the Keep Britain Tidy Group. He lived his last years at Hove and is buried at Sirmione, on Lake Garda.
 
----
+His great-grandfather had been a labourer and a porter, his grandfather and father miners.
 
-## 4. Out of the pit — Samuel Lewis and the next generation
+## Evidence
 
-[Samuel Lewis](../people/samuel-lewis.md) was born **23 June 1887** in Aberdare. He married [Elizabeth Lilian Cushen](../people/elizabeth-lilian-cushen.md) in **1917** at Merthyr (union F7).
+- [Baptism of David Lewis at Aberavon, 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md), son of Lewis Lewis and Rachael ([transcription](../sources/corpus/aberavon-baptism-david-lewis-1857/transcription.md); batch C02533-2)
+- [1871 census, Aberavon](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md): RG 10/5424, schedule 460 ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md), [picture](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)). It gives Rachel's age as 41; her baptism in 1825 makes her about 45
+- Catherine in her father's house at Aberdare: [1871 census](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md), RG 10/5405, and [1881 census](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md), RG 11/5320
+- Marriage of David Lewis and Catherine Griffiths, Merthyr Tydfil, first quarter of 1884, volume 11A, p. 611 ([his entry](../media/docs/gro-marriage-index-q1-1884-lewis-merthyr-tydfil.jpg), [hers](../media/docs/gro-marriage-index-q1-1884-griffiths-merthyr-tydfil.jpg))
+- [The militia form](../media/docs/David%20Lewis%20Senior%20Military.png). The part that survives here gives no age, home or trade, so it has not been proved that this David Lewis is the miner of Glan Road
+- [1891 census, Glan Road](../sources/corpus/1891-census-aberdare-david-lewis/reference.md): RG 12/4444, p. 7, schedule 41 ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md), [picture](../media/docs/1891-census-glan-road-aberdare-david-lewis-household-rg12-4444.jpg))
+- [1901 census, Glan Road, Gadlys](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md): RG 13/5035, folio 70, p. 40, schedule 242 ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md), [picture](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)). The picture shows only David and Catherine; the children are on the next page
+- [1911 census, 41 Glan Road](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg): RG 14/32495, schedule 77, seven people in four rooms. David, 52, Samuel and James are each "Coal Miner", with "below" added. The number of children was first written as 10 and corrected to 12. David is entered as speaking Welsh, and the others both languages
+- [1921 census, 41 Glan Road](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md): RG 15/26875, schedule 43, six people in five rooms, signed by Samuel ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md), [picture](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)). David worked for the "Aberdare Bwllfa Co", Samuel and Thomas John at "No 1". Lily was 34 and Elizabeth 23. Bwllfa No. 1 was one of the chief deep mines of the valley, sunk in the 1840s and later part of Powell Duffryn Associated Collieries
+- Deaths registered at Merthyr Tydfil: Catherine, second quarter of 1920, volume 11A, p. 851; David, second quarter of 1925, volume 11A, p. 814 ([index](../media/docs/gro-death-index-q2-1925-david-j-lewis-merthyr-tydfil.jpg))
+- [The newspaper notices of Samuel's death, 1967](../sources/corpus/samuel-lewis-obituary-1967/transcription-translation.en.md). He was cremated at Glyntaff on 11 August
+- Samuel's birth, 23 June 1887, his entry as an assurance agent in the 1939 register, and his other records are on [his own page](../people/samuel-lewis.md)
 
-By the **1939 Register** he had left the coalface: listed as **head** at Aberdare/Merthyr with occupation **assurance agent** — in fact **district manager** for the **Scottish Legal Life Assurance Society**, a post he held until retirement in **1954**. Insurance selling, not extraction — still within the same valley economy, but above ground and in a collar. He was a deacon at **Carmel Calvinistic Methodist Church, Trecynon** from **1932** and church secretary for some 30 years; also a senior member of the **Independent Order of Oddfellows, Lily of the Valley Lodge**. He and Elizabeth lived at **32 Pendarren Street, Aberdare** for almost 40 years before moving to **Maesyffynnon**, a care home in Aberaman, around early 1966. He died there on **7 August 1967**, aged 80. Cremated at Glyntaff Crematorium on 11 August.
+From 1891 David's censuses gave his birthplace as Aberdare, and in 1921 as Merthyr Tydfil. The baptism and the census of 1871 show that it was Aberavon, twenty-five miles away and easily mistaken for Aberdare. The ages he gave later would make him about two years younger than his baptism does.
 
-His son [David John Lewis](../people/david-john-lewis.md) (1918–2000) broke the Welsh pattern entirely: a student in the **1939 Register**, then the war. His commissioning portrait — taken at **Watson's Studio, Aberdare** — shows the young officer in full dress uniform before he left the valley for the Mediterranean. He served as a Major in the **1st Battalion, Welch Regiment** in Italy and was awarded the **United States Silver Star** for action at the Po bridgehead on 25 April 1945 — [the full story](david-john-lewis-italy-1945-silver-star.md). After the war: Brighton, then Sirmione. The grandson of a carpenter, the son of a miner, the father of another life altogether.
+Some older family trees mixed this family with that of another Lewis Lewis, a carpenter at Gelligaer. The census entries RG 9/4046, RG 10/5388 and RG 11/5308 are his.
 
-![David Lewis — commissioning portrait, Watson's Studio, Aberdare, c. 1940](../media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940.jpg)
+![The 1st Battalion, The Welch Regiment, on parade in Italy, about 1945](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-inspection-italy-c1945.jpg)
 
-![1st Battalion, The Welch Regiment on parade in Italy, c. 1945](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-inspection-italy-c1945.jpg)
+## Open questions
 
----
-
-## Evidence quick list
-
-- [Baptism — Aberavon, 11 August 1857](../sources/aberavon-baptism-david-lewis-1857.md) ([transcription](../sources/corpus/aberavon-baptism-david-lewis-1857/transcription.md)) — FamilySearch index, batch C02533-2; father Lewis Lewis, mother Rachael
-- [1871 census — Aberavon, Lewis Lewis household](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) ([transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) · [image](../media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png)) — RG 10/5424, schedule 460; Lewis Lewis (58, Porter, Briton Ferry), Rachel (41, Carmarthen), David (13) + 8 siblings
-- [1891 census — Glan Road, Aberdare](../sources/corpus/1891-census-aberdare-david-lewis/reference.md) ([transcription](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md) · [image](../media/docs/1891-census-glan-road-aberdare-david-lewis-household-rg12-4444.jpg)) — RG 12/4444, page 7, schedule 41
-- [1901 census — Glan Road, Aberdare](../sources/corpus/1901-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1901-census-glen-road-aberdare-david-john-lewis-household-rg13-5035.jpg)) — RG 13/5035, folio 70, p. 41, schedule 242
-- [1921 census — 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md) · [image](../media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg)) — RG 15/26875, schedule 43
-- [1911 census image — 41 Glan Road, Aberdare](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) (schedule 77 in RG14/32495)
-- Some **obsolete pedigree exports** embedded census text for persons **I17**, **I173**, **I174**, **I427**, **I428** (union **F87**). **Note:** those exports attached census districts for a different **Lewis Lewis** (RG09/4046, RG10/5388, RG11/5308) — not this Aberavon line.
-- [Structured family tree](../family-tree.json) — union F87, persons I17, I173, I174
+- Where was David in 1881, between the schoolroom at Aberavon and his marriage?
+- Who were the five children of David and Catherine whose names are missing?

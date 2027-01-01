@@ -28,3 +28,11 @@ Moved from the person page in the editorial rewrite. Record numbers, search logs
 ## Open question as first written, verbatim
 
 - Reconcile **Henriette passport birth 6 Mar 1886** with working-tree **treeId** **I76** (26 Jun 1888) if both describe one woman.
+
+## Page rewrite, 31 December 2026
+
+- "The household was Swiss and Anglo" replaced: Henriette's father was French and her mother half English, half Armenian.
+- "Robert's daughter Catherine, and his siblings, do not yet have pages of their own" was out of date. All have pages.
+- Henriette's passport reads **2 June 1886**, and not 6 March. The question of her birth is now on [her page](../../people/henriette-bottin.md).
+- Swiss Federal Archives, Tehran *Immatriculation* series `E2200.141-02#B.33`: a walk through the signed-out files on 27 December 2026 found no dossier titled for Robert.
+- The Shah's contribution to *L'Echo du Rosey* in 1935 is from a biography read in the [Le Rosey memo](../le-rosey-robert-stump-ia-desk-search.md). No Internet Archive volume names Robert in its scanned text, and most staff registers and yearbooks are not online.

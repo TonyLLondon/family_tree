@@ -14,8 +14,8 @@
 
 Pre-war court appearance at Southend petty sessions, May 1912. Confirms Archibald Percy Coolbear was:
 
-- Living and working in **Southend** (consistent with his later RAF service file discharge address at 69 Milton Street, Southend-on-Sea).
+- Living and working in **Southend** (consistent with his later RAF service file discharge address at 49 Milton Street, Southend-on-Sea).
 - Occupation: **chimney sweep** — matching the RAF service form (field 5a) and the 1921 census.
-- Aged about 20 at the time, having married Rosina on 28 October 1911.
+- Aged about 20 at the time, having married Rosina on 25 October 1911.
 
 A minor incident, but independently corroborates the biographical details in the military records.

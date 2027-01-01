@@ -40,7 +40,7 @@ Tracking table for all family history scrollytelling stories — shipped and pla
 |---|-----------------|-------|-----------|----------|--------------|
 | 20 | `cormick-irish-physicians-qajar` | The Cormick Doctors: Father and Son at the Qajar Court | [plan](cormick-irish-physicians-qajar.md) | persia | Collateral: William married Tamar Saginian (Anna's sister) |
 | 21 | `vera-obolensky-mahmoudieh` | Vera Obolensky: Revolution, Tehran, and the Mahmoudieh Guesthouse | [plan](vera-obolensky-mahmoudieh.md) | persia | Collateral: Étienne's second wife (not Henriette Bottin) |
-| 22 | `simeone-gilberto-addobbati-habsburg-general` | General Simeone Gilberto Addobbati — a Habsburg Military Life | [plan](simeone-gilberto-addobbati-habsburg-general.md) | zara-italy-dalmatia | Collateral: sibling of Pietro Pio Addobbati |
+| 22 | `simeone-gilberto-addobbati-habsburg-general` | General Simeone Gilberto Addobbati — a Habsburg Military Life | [plan](simeone-gilberto-addobbati-habsburg-general.md) | zara-italy-dalmatia | Collateral: sibling of Pietro Pio Addobbati. **Shipped** as `simeone-addobbati-general-and-diary` |
 
 ---
 

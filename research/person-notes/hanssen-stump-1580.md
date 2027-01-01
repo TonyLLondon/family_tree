@@ -34,3 +34,12 @@ A separate "Hannss Stumpe" died 2 Oct 1629 in Sulgen during the plague (FamilySe
 **Lineage labels as the page had them:** Augustin Stump (grandson, baptised 1628); Caspar Stump (great-grandson, baptised 1662); Hans Conrad Stump (4th generation, baptised 1697); Hans Konrad Stump (5th generation, baptised 1730); Hans Jacob Stump (8th generation, 1800–?).
 
 **Marriages as numbered on the page:** 1. Annae Rued (first wife, married c. 1604), established local Rued family; 2. Barbel Frue (second wife, married c. 1620); 3. Cathrin Bommeli / Drin Bommeli (third wife, married c. 1625).
+
+## Rewrite, 31 December 2026
+
+- **Not an ancestor on present evidence.** The page called him "the earliest confirmed direct ancestor", with the line Hanssen, Jacob (1606), Augustin (1628), Caspar (1662). The Buchackern Augustin is now taken as the child of 1640, son of Caspar and Anna.
+- **"Three marriages" is impossible as told.** Barbel Frue's children: 11 Dec 1623, 1 Apr 1627, 15 Mar 1628. Cathrin or Drin Bommeli's: 2 Dec 1627, 29 Apr 1630, 3 Mar 1633. They overlap, so at least two fathers named Hans Stump. The marriage dates about 1620 and about 1625 were estimates. Barbel Frue and Cathrin Bommeli were removed from the front matter, which now agrees with the tree.
+- **The death of 27 May 1647 is one candidate of three.** The page excluded the Hannss Stumpe buried on 2 October 1629 because "our Hanssen lived until 1647", which assumes the answer. The 1606 baptism notes give his death as "1647-1656".
+- **Dropped as conjecture:** isolation or immunity in 1629; "at least eight known children over four decades"; "death or separation" of Annae Rued; the twenty-year gap to Tomas as a sign of kinship; the Rued family as "established".
+- **Record number conflict:** the 1606 baptism is FV8P-D8Z in the source record and FV8P-D8C in the older note above.
+- The children are called "born" on some dates in the old page. The index is of baptisms.

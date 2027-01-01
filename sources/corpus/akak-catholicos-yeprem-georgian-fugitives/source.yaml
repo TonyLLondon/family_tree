@@ -1,0 +1,10 @@
+id: akak-catholicos-yeprem-georgian-fugitives
+title: "The Catholicos Yeprem and Georgian fugitives in Persia, 1811 and 1815 (Acts of the Caucasian Archaeographic Commission, vols 4 and 5)"
+remote:
+  webpage_url: "https://archive.org/details/09_20210923_202109"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Vols 4 and 5 read from the Internet Archive scan; cited pages kept as images, full PDFs not kept."
+files:
+  reference: reference.md

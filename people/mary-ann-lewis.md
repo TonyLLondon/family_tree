@@ -1,5 +1,5 @@
 ---
-name: Mary Lewis
+name: Mary Ann Lewis
 treeId: I337
 gedcom: "@I337@"
 also_known_as:
@@ -12,30 +12,34 @@ mother: catherine-griffiths
 portrait: "media/images/portraits/mary-ann-lewis-c1910.jpg"
 ---
 
-# Mary Lewis (b. 1886)
+# Mary Ann Lewis
 
-**Mary Lewis** — identified as **Miss M. A. Lewis** in her own postcard portrait — was the eldest recorded child of [David John Lewis (1857)](david-john-lewis-1857.md) and [Catherine Griffiths](catherine-griffiths.md), born in **1886** in **Aberdare**. She was a year older than her brother [Samuel](samuel-lewis.md), who arrived in June 1887.
+Mary Ann Lewis was the eldest of the children known to have been born to [David John Lewis](david-john-lewis-1857.md), a coal miner at Aberdare, and [Catherine Griffiths](catherine-griffiths.md). She was born there in 1886, a year before her brother [Samuel](samuel-lewis.md), and was one of only five in a family of twelve to grow up.
 
-She grew up in the household at **41 Glan Road, Aberdare**, the same address that appears on the **1911** census return where her mother's fertility line — twelve births, seven deaths, five surviving — recorded the weight of the coalfield on one family. Mary was among the survivors.
+## Life
 
-The middle initial **A** on her Edwardian studio postcard (c. 1910) is the only trace of a second name — possibly **Ann** or **Anne** — and the "Miss" confirms she was unmarried at the time of sitting. Samuel's 1967 obituary names nephews and nieces with surnames **Hennessey**, **Evans**, and **Southey**: one of these married names likely belongs to Mary.
+In the [census of 1891](../sources/corpus/1891-census-aberdare-david-lewis/transcription.md) she was five and already at school. The family lived on Glan Road and spoke only Welsh. In [1901](../sources/corpus/1901-census-aberdare-david-john-lewis/transcription.md) she was fifteen, at home with no occupation given, and they all spoke English as well.
+
+![Mary Ann Lewis, studio postcard, about 1910](../media/images/portraits/mary-ann-lewis-c1910.jpg)
+
+She had her portrait taken in a studio about 1910, and it was printed as a postcard. On the back is written "Miss M. A. Lewis".
+
+In [April 1911](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg) she was twenty-five and single, living with her parents at 41 Glan Road. Samuel filled in the form, and beside their mother's name he wrote that seven of her twelve children had died.
+
+By June 1921 Mary Ann had left the house. What became of her is not known. When Samuel died in 1967 his nieces and nephews included people named Hennessey, Evans and Southey. One of those may have been her married name.
 
 ## Family
 
-- Parents: [David John Lewis (1857)](david-john-lewis-1857.md); [Catherine Griffiths](catherine-griffiths.md).
-- Siblings: [Samuel Lewis](samuel-lewis.md) (1887), Thomas Lewis (1891), James Lewis (1894), Elizabeth Lewis (1898), Rachel Lewis (1901), Thomas J. Lewis (1903).
-
-## Photographs
-
-- [Studio portrait, c. 1910](../media/images/portraits/mary-ann-lewis-c1910.jpg) — Edwardian postcard; reverse reads "Miss M. A. Lewis."
+- Parents: [David John Lewis](david-john-lewis-1857.md) and [Catherine Griffiths](catherine-griffiths.md).
+- Brothers and sisters: [Samuel](samuel-lewis.md) (1887), Thomas (1891, died young), James Griffiths (about 1894), Elizabeth (about 1898), Rachel (about 1901, died young) and Thomas John (about 1903). Five more died as children.
 
 ## Evidence
 
-- **Tree id:** **I337** — union **F87**.
-- Postcard portrait: scans FLDavid-I-036.jpg and FLDavid-I-037.jpg in David Lewis's photo collection (david-ia); not yet copied into the vault.
+- The censuses of 1891, 1901 and 1911, linked above, and [that of 1921](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md), where she is missing from the house.
+- The postcard, from her nephew David Lewis's collection of photographs. There are two scans, and the back is not shown here.
+- [Notices of Samuel's death, 1967](../sources/corpus/samuel-lewis-obituary-1967/transcription-translation.en.md).
 
 ## Open questions
 
-- Which married surname (Hennessey, Evans, or Southey) belongs to Mary.
-- Marriage and death dates — civil index search under maiden and married names.
-- Full middle name behind the initial **A**.
+- Did she marry, and was her husband a Hennessey, an Evans or a Southey?
+- When did she die?

@@ -1,0 +1,23 @@
+id: dazd-court-of-appeal-zara-papers
+title: "State Archives in Zadar — where the staff papers of the Court of Appeal at Zara survive, 1798–1839"
+kind: archive-guide
+repository: "Državni arhiv u Zadru (HR-DAZD), fonds 88, 217, 219, 220, 231, 577"
+remote:
+  webpage_url: https://vodic.dazd.hr/dazd-0217/
+  additional_urls:
+  - https://vodic.dazd.hr/dazd-0088/
+  - https://vodic.dazd.hr/dazd-0231/
+  - https://vodic.dazd.hr/0577-biljeznici-zadra-1768-1847/
+fetches:
+- kind: pdf
+  at: '2026-12-31'
+  remote_url: https://www.dazd.hr/attachment/preview/5c657ca743e8d/dazd-88-vlada-za-dalmaciju-klasifikacijski-planovi-i-popis-gradiva.pdf
+  sha256: 9c82b96238e648239069cd51d57aa1d45311eeccae75ab9d1b59ec6da75be784
+- kind: pdf
+  at: '2026-12-31'
+  remote_url: https://www.dazd.hr/attachment/preview/5c657ca76ae49/dazd-88-namj-za-dalm-uredske-knjige.pdf
+  sha256: f0d2b0071ef4b2fdad3f38dbb5c2485b789110ea030839ca1d128b6ab1769120
+files:
+  reference: reference.md
+  pdf: dazd-88-klasifikacijski-planovi-i-popis-gradiva.pdf
+  additional_pdf: dazd-88-uredske-knjige.pdf

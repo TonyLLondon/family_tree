@@ -70,6 +70,75 @@ No line in this index or in FamilySearch gives a birth or baptism for a Joseph A
 - Online trees and biographies identify the Thomas who died in 1679 with Thomas Ayrey of Birkfield, one of the early Quaker travelling preachers. None that could be read names his wife or children.
 - FamilySearch NX92-YBD: John, son of Joseph and Mary Ayrey "of Stricklandgate", christened at Kendal 4 September 1710. FamilySearch NX9L-PJM: Mary, daughter of Joseph, christened at Kendal 26 October 1696. Both fall in years when this index has a Quaker birth of the same name, so the 1696 and 1710 births may belong to another Joseph.
 
+## Thomas Ayrey of Birkfield, further sources, 30 December 2026
+
+Birkfield is in Firbank, across the Lune from Grayrigg. All catalogue entries below are from [Lancashire Archives](https://archivecat.lancashire.gov.uk/); the wills have not been read.
+
+| Reference | Date | Entry |
+|---|---|---|
+| WRW/L/R541B/50 | 18 December 1679 | Thomas Ayray or Ayrey, Birkefield, Firbanke: will, inventory, administration bond, "CURON" (curation bond), recognizance |
+| WRW/L/R541B/51 | 29 May 1684 | Edwin Ayrey, Birkfield in Firbanke: will, inventory, administration bond, recognizance |
+| WRW/L/R542C/60 | 20 June 1708 | Thomas Ayrey, Birkfield, Firbank: will, inventory, administration bond, memorandum |
+| WRW/K/R403B/43 | 17 October 1705 | Thomas Ayrey, yeoman, Blaykthwaite, Selside: will, inventory, tuition bond |
+| WRW/K/R404B/69 | 19 June 1714 | Joseph Ayrey, husbandman, Strickland Kettle: will, administration bond, inventory |
+
+*The First Publishers of Truth* (ed. N. Penney, 1907, pp. 266–267, [Internet Archive](https://archive.org/details/thefirstpublishe00penn)) describes "Thomas Ayrey, of Birkfield, Husbandman, & of a Considrable Estate in the world". He set out with John Audland in 1654 through Wales to Bristol, Exeter and Plymouth, where he "begun to ffainte" and turned home. He kept coming to meetings but took an oath, agreed to bear arms and went once to the parish church to avoid punishment. He died on the 5th day of the 10th month 1679, which was December. The account names no wife or children.
+
+- The will is dated thirteen days after that death, so it is his.
+- A curation bond was normally given for a child under twenty-one who was past early childhood. Thomas therefore probably left at least one child under age. Joseph Ayrey, born about 1660, would have been about nineteen. That fits, but nothing names him.
+- The Joseph of Strickland Kettle who died by 1714 is a different man from the Joseph buried by the Quakers in 1726.
+- Besse's *Sufferings* names another Quaker, Thomas Ayrey of Blakethwaite in Selside. He is probably the younger Thomas with children from 1667, since a Thomas was buried in 1705, the year of the Selside will.
+
+## Parish registers and tax lists, 30 December 2026
+
+Searched for Thomas Ayrey's marriage and the baptism of Joseph (about 1660). Neither was found.
+
+**Registers**
+
+| Register | Result |
+|---|---|
+| Kendal, 1631–1680 | No open transcript found. Copies of the volumes to 1631 are offered on the Braithwaite Family Organization site, but its browser check did not clear and they were not read. They end too early for Joseph or for a marriage in the 1650s |
+| Kirkby Lonsdale, which included Firbank | No open transcript found for the 1600s. The originals start in 1538 (Cumbria Archive Centre, Kendal, WPR 19) |
+| Sedbergh, next to Firbank: marriages and burials, 1594–1800 (ed. A. T. Winn, 1911, [Internet Archive](https://archive.org/details/registersofparis02sedb)) | Read in machine text. No marriage of a Thomas Ayrey fits. Page 135: "Thomas Ayrey of Birkfeild in Firbank buryed June the tenth Day Ano Domi 1708" |
+| Sedbergh baptisms (volume 1) | Not on the Internet Archive |
+| FreeREG | Not searched here for Westmorland Ayrey coverage; other English lines use `scripts/freereg_search.py` |
+
+The 1708 burial is ten days before the date of the later Thomas's will (WRW/L/R542C/60). That Thomas was therefore buried in the parish church's register, so Birkfield passed to people outside the Quaker meeting.
+
+**Ayrey households near Grayrigg**
+
+| Date | Source | Households |
+|---|---|---|
+| 1581 | Tenants of Grayrigg manor, named in a Duckett charter ([Records of Kendale, vol. 1, Grayrigg](https://www.british-history.ac.uk/kendale-barony/vol1/pp214-221)) | Anthony, Richard, James, Edward and his son John, Thomas, John and Robert Airey |
+| February 1674 | Hearth tax, [Grayrigg and its neighbours](https://www.edenlinks.co.uk/KENDALWARD/KENDAL/HT-Grayrigg.HTM) | Richard and Robert Aray in Dillicar; Richard Aray, constable or assessor for Whinfell; none in Grayrigg, Docker or Lambrigg |
+| February 1674 | Hearth tax, [Killington](https://www.edenlinks.co.uk/LONSDALEWARD/KLONS/HT-Killington.HTM) | George and William Aray |
+| February 1674 | Hearth tax, [Firbank](https://www.edenlinks.co.uk/LONSDALEWARD/KLONS/HT-Firbank.HTM) | No Ayrey, although Thomas of Birkfield was alive |
+
+- The Firbank gap means the list is incomplete or he paid elsewhere, so the tax lists cannot rule a household out.
+- **Another possible father: Robert Aray of Dillicar.** Dillicar adjoins Grayrigg. The only Robert in the Quaker index is a birth at Grayrigg in 1679, and no Quaker record names an older Robert as a parent.
+- Richard of Dillicar may be the Richard Ayray buried in 1683, father of the Joseph born in 1675. He is unlikely to have had an older living son Joseph.
+- The surname was already common in Grayrigg in 1581, so a shared surname and district prove little.
+
+## Lawsuits, land and Quaker minutes, 30 December 2026
+
+Catalogue entries from The National Archives' Discovery, which also lists Cumbria Archive Centre's Kendal Quaker books. The documents have not been read and are not digitised.
+
+| Reference | Date | Entry |
+|---|---|---|
+| WDFCF 1/12, Cumbria Archive Centre, Kendal ([entry](https://discovery.nationalarchives.gov.uk/details/r/b4c8c39b-f77e-4935-840c-389b20398f0b)) | 1669–1726 | "Denials at Kendal Quarterly Meeting of Thomas Ayrey of Birkefield [ ] 1674". The same volume holds "Intents of marriage presented at quarterly or monthly meetings 1670-1713" |
+| [C 6/363/53](https://discovery.nationalarchives.gov.uk/details/r/C5277716), Kew | 1709 | Ayrey v Baines. Joseph Ayrey and John Ayrey, both yeomen of Firbank, against Richard Baines, attorney, of Appleby, over payment of a bonded debt. Bill and answer, with a schedule of accounts |
+| [C 10/413/2](https://discovery.nationalarchives.gov.uk/details/r/C5626773), Kew | 1713 | Ayrey v Nealson. Joseph Ayrey against Benjamin Nealson, and Joseph Grave and Mary his wife, over property in Firbank. Bill only |
+| WD MM/Box 53/1/T 17, Kendal ([entry](https://discovery.nationalarchives.gov.uk/details/r/8dbe8358-1f6a-4a63-9b10-e826677e9f1c)) | 27 September 1726, proved 16 October 1727 | Will of a Cartmell, leaving "two messuages in Delicar purchased of Thomas Braithwaite and Joseph Ayrey called Gill and Beckfoot" |
+| WPR 93/E 14, Kendal ([entry](https://discovery.nationalarchives.gov.uk/details/r/771d2bd0-6af0-4c35-8bfb-adc24c569a69)) | about 1610 to 1722 | Three deeds of Birkfield in Firbank |
+
+- **Joseph and Firbank.** A Joseph Ayrey was a yeoman of Firbank in 1709 and claimed land there in 1713. Birkfield is in Firbank. The 1709 suit came a year after the later Thomas of Birkfield died, so Joseph and John may have been his heirs or executors. This strengthens Thomas of Birkfield (died 1679) as Joseph's father.
+- **Same Joseph?** The 1713 suit names a Joseph Grave, and Joseph Ayrey's son married a Joseph Grave's daughter in 1731. That makes him probably our Joseph. The Joseph born in 1675 cannot be ruled out.
+- **In the tree since 30 December 2026:** [Thomas Ayrey of Birkfield](../../../people/thomas-ayrey-of-birkfield.md) as Joseph's likely father, marked unconfirmed.
+- **Dillicar.** The sale of Gill and Beckfoot keeps the Dillicar family (Robert and Richard) in play. The entry does not say when the sale was made or whether this is the same Joseph.
+- **The 1674 denial.** The volume lists it beside other statements by which the meeting disowned people, so the Quakers had probably disowned Thomas of Birkfield five years before he died.
+- **The marriage intentions** cover both 1684 and 1692 and may name parents.
+- Live CASCAT entries: `scripts/cascat.py` (user-approved browser-fleet; see the source access policy). Legacy TNA piece `WDFCF 1/12` is not a current CASCAT `Record.aspx` id (hierarchy renumbered); search CalmView for Ayrey/denials or map through `TreeBrowse.aspx` under `WDFCF`. `scripts/tna_search.py` still holds the older Discovery wording for `WDFCF 1/12`.
+
 ## Identification
 
 - **Birth accepted, identity not:** a Joseph born in 1675 was son of [Richard Ayray](../../../people/richard-ayray.md). Whether he is the [Joseph Ayrey](../../../people/joseph-ayrey.md) who married Ann Braithwaite is unconfirmed: an older Joseph was having children at Grayrigg from 1684, his wife Mary was buried in 1690, and the index lists a Joseph Ayrey and an Ann Braithwaite marrying in 1692 (RG6/1246) and again in 1698 (RG6/1384).

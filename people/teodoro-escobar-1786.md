@@ -15,24 +15,25 @@ research_status: unconfirmed_parent
 
 # Teodoro Escobar
 
-**Theodoro Escobar** was christened on **30 April 1786** at **Petorca**, Aconcagua. The baptism index names his parents as **Pablo Escobar** and **[Rosa Segura](rosa-segura-i711.md)** ([baptism index](../sources/corpus/theodoro-escobar-baptism-1786/reference.md)).
+Theodoro Escobar was baptised at Petorca, in Aconcagua, Chile, on 30 April 1786. The index names his parents as Pablo Escobar and [Rosa Segura](rosa-segura-i711.md).
 
-**[Felipe Escobar](felipe-escobar-1810.md)** died at Aconcagua in 1895; his death registration names **Teodoro Escobar** as father. The published tree treats that Teodoro as the 1786 Petorca child. The death entry does not give Teodoro’s age or baptism, so the identification stays open.
+A Teodoro Escobar was the husband of [Rosario Urrutia](rosario-urrutia-i709.md) and the father of [Felipe Escobar](felipe-escobar-1810.md), born about 1810. The family tree treats him as the child of 1786. The ages would fit, but no record says that they were one man.
+
+He is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). This family was once placed in her line through Felipe. The baptism of her grandmother [Soraida Escobar](zoraida-escobar-i351.md) names a different father.
 
 ## Family
 
-- Father: published as [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md); the 1786 index names **Pablo Escobar**.
-- Mother: [Rosa Segura](rosa-segura-i711.md).
-- Wife: [Rosario Urrutia](rosario-urrutia-i709.md), named as Felipe’s mother.
-- Son: [Felipe Escobar](felipe-escobar-1810.md).
+- Father: Pablo Escobar, whom the tree takes to be [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md), unproved
+- Mother: [Rosa Segura](rosa-segura-i711.md)
+- Wife: [Rosario Urrutia](rosario-urrutia-i709.md)
+- Son: [Felipe](felipe-escobar-1810.md) (about 1810–1895)
 
 ## Evidence
 
-- Baptism, Petorca, 30 April 1786 — [corpus](../sources/corpus/theodoro-escobar-baptism-1786/reference.md).
-- Felipe Escobar death, Aconcagua, 1895 — [corpus](../sources/corpus/felipe-escobar-death-1895/reference.md).
-- Tree id **I710**.
+- [Baptism at Petorca, 1786](../sources/corpus/theodoro-escobar-baptism-1786/reference.md), seen in an index only
+- [Death of Felipe Escobar, 1895](../sources/corpus/felipe-escobar-death-1895/reference.md)
 
 ## Open questions
 
-- Parish image of the 1786 baptism.
-- A record that joins the 1786 Petorca Theodoro to the Teodoro named on Felipe’s 1895 death.
+- Was the child baptised in 1786 the father of Felipe?
+- Does the original page of the baptism say more about his father?

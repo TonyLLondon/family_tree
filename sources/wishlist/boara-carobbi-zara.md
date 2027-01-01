@@ -1,7 +1,7 @@
 # Wishlist — Boara / Carobbi (Zara): parish records, civil registers, Senj origins
 **Acquisition queue:** [../acquisition/queue.yaml](../acquisition/queue.yaml) — filter `legacy_ref: sources/wishlist/boara-carobbi-zara.md`.
 
-The Boara–Carobbi union (**F11**, 8 Aug 1849, Sv. Šime, Zara) is well documented in the legacy export, Geni, and Fulvia's 1996 memoir, but **primary records** are not yet in corpus. The memoir names five of eight children; three remain unidentified. The Carobbi path from Senj → Kotor → Zara is undocumented in primary sources.
+The Boara line is documented in the Zara registers from 1846 onward. Before that only the 1763 marriage is held. The gaps are the 1780–1846 records of Giovanni Battista Boara and Giovanna Grabar, and the Carobbi records at Senj and Kotor.
 
 **Already in repo (secondary / memoir):**
 
@@ -11,29 +11,19 @@ The Boara–Carobbi union (**F11**, 8 Aug 1849, Sv. Šime, Zara) is well documen
 
 ---
 
-## Priority 1 — DAZD: Sv. Šime parish registers (Zara)
+## Priority 1 — Zara registers, 1780–1846
 
-**Holding:** Državni arhiv u Zadru (DAZD) — digitized parish registers 1564–1937.
+Found on 31 December 2026: both marriages of Simeone, the deaths of Lucia, Marianna, Simeone and Vittoria, and the birth of Ottilia. Volumes searched are listed in the [scout notes](../../research/dazd-sv-sime-scout-2026.md).
 
 | Record | What it would resolve |
-|--------|----------------------|
-| Marriage register, Sv. Šime, **8 Aug 1849** | Primary marriage record of Simeone Boara × Vittoria Carobbi; witnesses; parents' occupations |
-| Baptism registers, Sv. Šime, **c. 1850–1870** | Names of all eight Boara children (three currently unknown); godparents; birth dates |
-| Death register, Vittoria Carobbi, **11 Dec 1902** | Confirm date and burial location; any additional family details |
-| Death register, Simeone Boara, **3 Apr 1896** | Confirm date, occupation at death, burial |
-| Marriage or baptism entries pre-1849 | Resolve the **Lucia Bozich** question (legacy export NOTE in F11 — first wife or data error?) |
+|---|---|
+| Marriage of Giovanni Battista Boara and Giovanna Grabar, **2 October 1819** | Her parents, Antonio Grabar and Antonia Polettit, unconfirmed |
+| Baptism of Simeone, **July 1820**, and of Giovanni Battista, **September 1780** | Parents and godparents |
+| Deaths of Giovanni Battista Boara and Giovanna Grabar, **before 16 August 1846** | Ages and parents. Try S. Simeone deaths 1832–1848 (INV.BR.1530) and January–May 1839 in INV.BR.1519 |
 
-**Digital inventory (DAZD portal, 2026-12-26):** fond **HR–DAZD–378** — [Town zadar](https://www.dazd.hr/en/books/register-books?mjesto=zadar). Codes: **MKR** baptisms · **MKV** marriages · **MKM** deaths. **Marriage 8 Aug 1849** in **INV.BR.1529 MKV** — [corpus](../corpus/boara-carobbi-sv-sime-marriage-1849/reference.md). Still open: **1528 / 1802 MKR** (children), **2061 MKM** (Simeone 1896), **2214** (Vittoria 1902). Detail: [research/dazd-sv-sime-scout-2026.md](../../research/dazd-sv-sime-scout-2026.md).
+The cathedral volumes for 1780–1824 are not in the archive's online list. Checked again on 31 December 2026: its cathedral marriages begin in 1825 and its S. Simeone marriages in 1832. The civil registers (*građansko stanje*) cover 1812–1815 only (INV.BR.1543–1545).
 
-**Access:**
-
-- **Fond guide (scout 2026-12-26):** [HR–DAZD–378 Matične knjige](https://vodic.dazd.hr/dazd-0378/) lists **Zadar–Sveti Šime** — [research/dazd-sv-sime-scout-2026.md](../../research/dazd-sv-sime-scout-2026.md).
-- Digital portal: https://www.dazd.hr/en/books/register-books — locality **ZADAR105** (`?mjesto=zadar`); parish names are not directly searchable in `#searchInput` — use fond 0378 inventory + place codes.
-- Reading room: open 8:30–14:00 weekdays (8:30–18:00 Wednesdays)
-- Copy requests: https://www.dazd.hr/hr/posjetite-nas/rjesavanje-zahtjeva-prijamni-ured/11
-- Contact: **prijamni@dazd.hr**, **dazd@dazd.hr**
-
----
+**FamilySearch, 31 December 2026:** not searched. The catalogue request for Zadar was refused with HTTP 429, and refused again after a ten-minute pause, so FamilySearch use stopped there. This is no evidence about what it holds. Still to look up: catalogue entries for Zadar (cathedral, 1780–1824) and Senj (baptisms, 1780–1790), then named searches for Boara with Grabar or Gruber, 1819, and for Casimiro Carobbi, about 1786.
 
 ## Priority 2 — Kotor marriage record (Carobbi × Billicich, 1820)
 
@@ -49,19 +39,15 @@ Would confirm Casimiro's age (→ approximate birth year), occupation, and paren
 
 ---
 
-## Priority 3 — Senj: Carobbi origins
+## Priority 3 — Senj and Krk: Carobbi origins
 
-**What:** Establish whether the Carobbi were among Senj's inscribed Italian noble families or a later professional/merchant arrival.
-
-**Holdings to search:**
+Casimiro's baptism at Senj about 1786 would name his parents and test the link to the [Giovanni Battista baptised there in 1745](../corpus/1745-baptism-giovanni-battista-carobbi-segna/reference.md). That entry says the father, Carlo, came from "Veya", probably Veglia (Krk).
 
 | Source | Access |
 |--------|--------|
-| Senj baptism registers (for Casimiro's birth; also Giovanni Battista Carobbi) | DAZD or Senj parish; FamilySearch catalog |
-| Ljubović study: *Stemmi delle famiglie nobili italiane di Segna* (published via CORE/academic) | https://core.ac.uk — search "Senj noble family" or "stemmi famiglie nobili Segna" |
-| Senj "Golden Book" (Libro d'Oro) | Likely held at DAZD or Senj municipal archive |
-
----
+| Senj baptisms, 1780–1790 | FamilySearch catalogue; Croatian State Archives |
+| Krk (Veglia) baptisms and marriages, 1700–1745 | FamilySearch catalogue; State Archive in Rijeka |
+| Ljubović, *Stemmi delle famiglie nobili italiane di Segna* | https://core.ac.uk |
 
 ## Priority 4 — Portale Antenati (Italian state digitization)
 
@@ -84,12 +70,6 @@ Would confirm Casimiro's age (→ approximate birth year), occupation, and paren
 
 ---
 
-## Priority 6 — Boara children: remaining three
+## Priority 6 — Boara children
 
-Five named per memoir: Ottilia, Artemisia, Eveline, Casimiro (son), Carmela. Three unknown.
-
-**Strategy:** Systematic search of Sv. Šime baptism registers 1850–1870 (Priority 1 above). Cross-reference with:
-
-- FamilySearch person pages linked from @I22@ and @I27@
-- Geni tree (legacy export SOUR URLs for @I22@)
-- Zara civil death registers 1880–1920 (would capture deaths of unmarried Boara sons who left money to the Lega Nazionale)
+All eight are named. Births still to be read: Bate (1851), Casimiro (1852), Carmela (1858) and Riccardo.

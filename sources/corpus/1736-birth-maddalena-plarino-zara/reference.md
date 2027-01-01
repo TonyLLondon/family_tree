@@ -4,7 +4,17 @@ parish: "Sv. Stošija (St. Anastasia), Zadar — Metropolitan Church"
 register: "Duomo di Zara — Baptisms 1736"
 ---
 
-# Baptism register — Maddalena Plarinò, born 4 [Jun?] 1736, Duomo di Zara
+# Baptism register — Maddalena Plarinò, born 4 September 1736, Duomo di Zara
+
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+- **Birth:** "nata li 4 7bre p.p.", 4 September 1736. The earlier reading was June.
+- **Baptism:** "Adì 28 d.o", 28 October 1736 by its place between the entries of 27 October and 5 November.
+- **Celebrant:** the canon and curate Don Gio. Marinovich.
+- **Father:** "Sig.r Pietro Plarinò", with no *Don*. The margin has *Plavinò*.
+- **Godparents:** L'Ill.mo Sig. Tomaso Franceschi and Sig.ra Maddalena C…letti (?) Tipaldi.
 
 Baptism entry in the **Duomo di Zara** (Sv. Stošija / St. Anastasia, the Metropolitan Church) for **Maddalena Plarinò**, baptismal record reading "una Bambina nata li 4 d.o … figlia del Sig.r D. Pietro Plarinò … con la Sig.ra Margherita Canova … posto nome Maddalena".
 

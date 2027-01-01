@@ -1,6 +1,6 @@
 # *کاوه* — دوره جدید، سال دوم، شماره ۶ (۱۳۰۰) — نقل هوتوم شیندلر از ادورد برجیس
 
-**منبع:** [kaveh-ns-y2-no6-1921.pdf](../../../media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf) · IRDC [01M5ESHVDQS2…](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · **1300/03/18**.  
+**منبع:** [kaveh-ns-y2-no6-1921.pdf](../../../media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf) · IRDC [Iran Press Archive record](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · **1300/03/18**.  
 **Facsimile:** [kaveh-ns-y2-no6-p15-schindler-burgess.jpg](../../../media/docs/kaveh-1921/kaveh-ns-y2-no6-p15-schindler-burgess.jpg)  
 **نگهداری:** مقالهٔ «تاریخ روزنامه‌نگاری در ایران» (سید حسن تقی‌زاده) — پاورقی **برجس صاحب (۴)**.
 

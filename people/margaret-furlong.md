@@ -17,5 +17,3 @@ children:
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
 - Her son Laurence: Dictionary of National Biography, vol. 18.
 - Burke's Peerage (2003) gives a less likely alternative, placing a Patrick Esmonde and Katherine Gough between this couple and Lord Esmonde. The dates fit badly: that Patrick was sheriff of Carlow in 1627, when Lord Esmonde was about 57 ([both accounts](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md)).
-- **Tree id:** **I802** — union **F301**.
-

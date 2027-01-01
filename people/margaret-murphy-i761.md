@@ -1,22 +1,18 @@
 ---
 name: Margaret Murphy
-treeId: I761
-sex: female
-spouses:
-  - james-buckley-i760
-children:
-  - norry-buckley-i575
+status: hypothesis
 ---
 
 # Margaret Murphy
 
-**Margaret Murphy** is accepted as the mother of [Norry Buckley](norry-buckley-i575.md). A baptism at **Iveleary (Inchigeelagh)**, County Cork, on **9 April 1819** names a child Norry, daughter of Margt Murphy and Jas Buckly.
+Margaret Murphy and [James Buckley](james-buckley-i760.md) had a daughter Norry baptised at Inchigeelagh, County Cork, on 9 April 1819. She was once taken to be the [Norry Buckley](norry-buckley-i575.md) who married Michael Shea in 1841. That Norry is now thought more likely to be the daughter of [John Buckley](john-buckley-cleanrath.md) and [Mary Coleman](mary-coleman-cleanrath.md), baptised in 1820, so this couple stands outside the family tree as the less likely alternative.
 
 ## Family
 
 - Husband: [James Buckley](james-buckley-i760.md).
-- Daughter: [Norry Buckley](norry-buckley-i575.md).
+- Daughter: Norry, baptised 9 April 1819.
 
 ## Evidence
 
-- [Baptism index, Iveleary, 9 April 1819](../sources/corpus/1819-baptism-norry-buckley-iveleary/reference.md).
+- [Baptism register, Iveleary, 9 April 1819](../sources/corpus/1819-baptism-norry-buckley-iveleary/reference.md).
+- [The Norry Buckleys of Inchigeela compared](../sources/corpus/shea-buckley-inchigeela-1824-1893/reference.md).

@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { REPO_ROOT, repoPath } from "./paths";
+import { UNPUBLISHED_PEOPLE } from "./siteTargets.mjs";
 
 export type ParsedMd = {
   slug: string;
@@ -18,16 +19,10 @@ function listMdFiles(dir: string): string[] {
     .map((d) => path.join(dir, d.name));
 }
 
-/** Markdown in `people/` that is planning/meta, not a biographical page. */
-const NON_BIOGRAPHICAL_PEOPLE_SLUGS = new Set([
-  "ancestor-coverage-list",
-  "person-pages-extension-plan",
-]);
-
 export function getPeopleSlugs(): string[] {
   const dir = repoPath("people");
   return listMdFiles(dir)
-    .filter((f) => !NON_BIOGRAPHICAL_PEOPLE_SLUGS.has(path.basename(f, ".md")))
+    .filter((f) => !UNPUBLISHED_PEOPLE.has(path.basename(f, ".md")))
     .filter((f) => {
       const raw = fs.readFileSync(f, "utf8");
       const { data } = matter(raw);

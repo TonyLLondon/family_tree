@@ -24,7 +24,7 @@
 
 - **Archibald Percy Coolbear** (I103) — two years after RAF discharge, he is back to **chimney sweeping** plus two additional trades: **carpet beating** and **chair caning**. He is self-employed ("Own Account"). His age 29 confirms birth year 1892 and birthplace Maldon, Essex — consistent with all other records.
 - **Rosina Coolbear** née Martin (I104) — her birthplace is now confirmed as **Orpington, Kent**, and birth year as **1891**. She is occupied with "Domestic Duties" — running a large household of 10 including four young children, a brother-in-law, and three visitors.
-- **Archibald Coolbear Jr** — eldest son, born 1912 in **Rochford, Essex**. Born ~11 months after the Oct 1911 marriage. His birthplace of Rochford suggests the couple initially settled in the Rochford district before moving to Southend.
+- **Archibald Coolbear Jr** — eldest son, born 1912 in **Rochford, Essex**. Born 8 February 1912, under four months after the marriage of October 1911. His birthplace of Rochford suggests the couple initially settled in the Rochford district before moving to Southend.
 - **May Coolbear** (I100) — confirmed born **1916**, **Southend, Essex**. The GEDCOM had "MAR 1916" — this confirms the year and gives the specific town.
 - **Henry Charles Coolbear** — second son, born 1917, Southend. Born while Archibald was serving in France (he was hospitalised with dysentery Jul 1916, evacuated to England Nov 1916, so may have been home on medical leave when Henry Charles was conceived).
 - **Irene Coolbear** — baby daughter, born 1921, Southend. No age in years given (infant).
@@ -35,12 +35,12 @@
 
 | Year | Event | Location |
 |------|-------|----------|
-| Oct 1911 | Marriage | Possibly Rochford area |
+| Oct 1911 | Marriage | Prittlewell |
 | 1912 | Archibald Jr born | Rochford, Essex |
 | ~1914–1916 | Family moves to Southend | — |
 | 1916 | May born | Southend |
 | 1917 | Henry Charles born | Southend |
-| Mar 1919 | Archibald discharged from RAF | Address: 69 Milton St, Southend |
+| Mar 1919 | Archibald discharged from RAF | Address: 49 Milton St, Southend |
 | 1921 | Irene born; census taken | Southend |
 | 1928 | Archibald dies | Hendon, Middlesex |
 

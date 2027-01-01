@@ -1,5 +1,7 @@
 # Research — Eshtomp / Ahmad Shah gazette notice (1346)
 
+> **Wrong year, noted 31 December 2026.** The *Ettelaʿat* item is a reprint in a “40 years ago” column. The claim dates from about March 1928 (29 Esfand 1306), in Stump's lifetime. The searches below looked in 1346 and do not count as a negative. The gazette to look in is the justice ministry's of late 1306 and early 1307.
+
 **Trigger:** *Ettelaʿat* 29 Esfand 1346 (IRDC `01M4SWSYVMYQG4TH6XVNBY9A65`, p. 22) quotes a justice-ministry **official gazette** announcement: **Dr Eshtomp** and **Haj Morteza Khan** vs **Sultan Ahmad Mirza**, cash claim, branches 1 and 7; counter-notice by **Moʿazzaz al-Saltaneh** (Majestic Hotel, Paris). Vault transcript: [press notices bundle](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md) §2 · [scan](../media/docs/irdc-eshtomp-swsyvmyq-1346-12-29-p022.jpg).
 
 **Desk search:** 5 December 2026 (web + IRDC catalogue metadata). **No** digitised page found that reproduces the primary gazette text with Eshtomp’s name.

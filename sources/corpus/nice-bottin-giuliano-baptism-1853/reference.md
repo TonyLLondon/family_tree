@@ -18,11 +18,11 @@ Confirms the AGAM / Ancestry text index for [Julien Bottin](../../../people/juli
 | Child | **Giuliano** | Julien |
 | Father | **Bottin Carlo**, *falegname* (carpenter), domiciled S. Bartolomeo | [Charles Bottin](../../../people/charles-bottin.md) |
 | Mother | **Baudoin Giuseppa**, *signorile*, domiciled S. Bartolomeo | [Josèphe Baudouin](../../../people/josephine-baudouin.md) |
-| Godfather | Arnaudo Giuliano, wine retailer, S. Bartolomeo | — |
-| Godmother | Bremon Vittoria, *contadina*, S. Bartolomeo | — |
+| Godfather | Straudo Giulliano, wine seller, S. Bartolomeo | — |
+| Godmother | Bermon Vittoria, *contadina*, S. Bartolomeo, represented by Maria Bermon | — |
 | Father’s signature | **Bottin Carlo** (signed) | — |
 
-**Marginal note (later hand):** mentions **Marseille** and dates including **5 July 1881** and **18 January 1928**, with a **Lafont** surname — likely a later marriage/death annotation on the register; not yet matched to a person in the tree.
+**Margin stamp:** "Marié à Marseille le 5 juillet mil neuf cent vingt et un avec Lafont Rose. Le 5 janvier mil neuf cent vingt deux. Le Greffier." Julien married Rose Lafont at Marseille on **5 July 1921**, and the clerk added the note on 5 January 1922. Read from the scan on 1 January 2027; an earlier reading had 1881 and 1928.
 
 ## Images
 
@@ -42,7 +42,7 @@ Confirms the AGAM / Ancestry text index for [Julien Bottin](../../../people/juli
 
 | Item | Years | DGS | Contents |
 |------|-------|-----|----------|
-| 0 | 1814–1837 | **9101848** | Births/baptisms (Latin/Italian) — **Charles’s baptism** likely here (~late 1820s) |
+| 0 | 1814–1837 | **9101848** | Births/baptisms (Latin/Italian) — no Carolus Bottin in the indexes of 1814–1824 and 1825–1837 (leaf 1 of the second is not held) |
 | 1 | 1838–1841 | **9102904** | Births/baptisms |
 | 2 | 1842–1860 | **9101673** | Births/baptisms **and** marriages (this find) |
 | 3 | 1842–1860 | **9101674** | Deaths |
@@ -51,16 +51,16 @@ Confirms the AGAM / Ancestry text index for [Julien Bottin](../../../people/juli
 
 ## Marriage of Carlo × Giuseppa — still open
 
-S. Bartolomeo **marriage** register on **9101673** was read for **1850** (10 acts), **1851** (14), **1852** (17), and **1853** (7). **No** **Bottin Carlo × Baudoin Giuseppa** entry. Search next in **La Trinité** / other Nice parishes (e.g. bride’s kin in **Trinità Vittorio** on [context godmother act](images/context-baudoin-giovanna-godmother-1853.jpg)) or Alpes-Maritimes civil duplicates (**catalog 205179**, AD06).
+The S. Bartolomeo marriages on **9101673** have **not** been read in full. Only these acts of the years just before the birth are held: 1851 nos. 14 and 15; 1852 nos. 2, 3, 8, 9, 12 and 13; 1853 nos. 2 to 5. None is Bottin × Baudoin. No act of 1850 is held. An earlier note here said 1850 to 1853 had been read and was negative; that was wrong (checked 1 January 2027). What was read in each parish is in the [search notes](../nice-baudoin-giuseppa-search-2026/reference.md#s-bartolomeo-marriages-1842-to-1853-film-9101673).
 
 ## Related Bottin/Baudouin on same film (research leads)
 
 | Date | Event | Names | DGS page (approx.) |
 |------|--------|-------|---------------------|
-| 1853-06-16 | Baptism | Godmother **Giovanna Baudoin**, Trinità Vittorio | 00298 |
-| 1853-05-03 | Marriage | Bride’s mother **Maddalena Bottin** (fu) — Dalmas × Roulat | 00588 |
-| 1853-05-03 | Marriage | Groom’s mother **Margarita Bottin** (fu) — Chilianis × Taffoire | 00589 |
-| 1852-07-14 | Marriage | **Bottau Cattarina** × Barthélemy; parents Francesco Bottau × Dorotea Maudo | 00578 |
+| 1853-06-19 | Baptism, act 19 | Vincenzo Gellai, born 16 June. Godmother **Giovanna Baudoin**, countrywoman, of Trinità Vittorio | 00298 |
+| 1853-04-05 | Marriage, act 2 | Revelat × Dalmas. Mother the late Maddalena **Bottau** (earlier read Bottin) | 00588 |
+| 1853-05-03 | Marriage, act 3 | **Ghilionda × Teisseire**. Mother the late Margarita **Bottau** (earlier read Bottin) | 00588 |
+| 1852-07-14 | Marriage, act 8 | Barthélemy × **Cattarina Bottau**, daughter of Francesco Bottau and the late Dorotea **Straudo** | 00578 |
 
 ## People
 

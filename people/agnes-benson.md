@@ -31,7 +31,6 @@ Agnes Benson was probably the "Agnes wife of George Brathwaite" buried at Coltho
 - [Burials of Edward and of Rebecca Benson](../sources/corpus/1681-quaker-burials-brathwaite-swarthmoor/transcription.md).
 - [Burial of Agnes of Lanethwaite, 1694](../sources/corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/transcription.md).
 - [Hawkshead register and index extracts](../sources/corpus/hawkshead-loanthwaite-braithwaite-extracts/reference.md): the 1679 burial.
-- Tree id: I618.
 
 ## Open questions
 

@@ -10,7 +10,7 @@ children:
 
 # Barbel Schmidhusser
 
-Barbel (Barbara) Schmidhusser, also written Schmidhauser, and [Barttli Jung](barttli-jung.md) had a daughter, Angela, christened at Sulgen in 1625, and a son, Johanns, christened there on 19 May 1631. The son is probably [Hans Jung](hanss-jung.md), from whom the line descends. She was probably born around 1605.
+Barbel (Barbara) Schmidhusser, also written Schmidhauser, and [Barttli Jung](barttli-jung.md) had a daughter, Angela, christened at Sulgen in 1625, and a son, Johanns, christened there on 19 May 1631. The son was [Hans Jung](hanss-jung.md), from whom the line descends. She was probably born around 1605.
 
 ## Evidence
 

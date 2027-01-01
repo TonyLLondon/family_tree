@@ -8,17 +8,32 @@ spouses:
   - pascuala-villanueva
 children:
   - ignacio-perez-1806
+father: martin-perez-quirihue
 ---
 
-# Simon Perez
+# Simón Pérez
 
-Simon Perez was born in Chile in 1763 and died there in 1845. His parents were Juan Perez and Catalina Vásquez. The family dates Juan Perez to the 1690s, and he is the deepest colonial ancestor in this line. Simon married [Pascuala Villanueva](pascuala-villanueva.md).
+Simón Pérez was buried on 19 September 1845 at Dulce Nombre de Jesús, the parish of Quirihue in Chile's Ñuble region. He was born about 1763, under Spanish rule, and lived to about 82. The burial index names his wife as [Pascuala Villanueva](pascuala-villanueva.md). Their son [Ignacio](ignacio-perez-1806.md) married in 1818.
 
-Their son Ignacio Perez was born in 1806 and died in 1856. Ignacio married Isabel Mora. Ignacio's son Valentin Perez continues the line, which runs from him to Francisco Pérez and on to the family of today.
+## Who was his father?
 
-Simon represents the mid-colonial generation in the Pérez lineage extension. He connects the late colonial descendants, through his son Ignacio, born in 1806, with the deep colonial ancestors, through his father Juan. His long life, from 1763 to 1845, spans the Chilean independence period, the years 1810 to 1818.
+The burial index says [Martín Pérez](martin-perez-quirihue.md). It gives no mother. Nothing else is known of Martín.
+
+The family tree used to show a different couple, [Juan Pérez](juan-perez-1690s.md) and [Catalina Vásquez](catalina-vasquez.md). No record supports either of them as his parents, and the only burial that mentions Simón's father contradicts it.
+
+## Family
+
+- Father, according to the burial index: [Martín Pérez](martin-perez-quirihue.md)
+- Wife: [Pascuala Villanueva](pascuala-villanueva.md)
+- Son: [Ignacio](ignacio-perez-1806.md)
+
+The family tree carries this line down to [Helia](helia-cerpa-perez.md). The link from Simón's grandson Valentín to her grandfather is unproved.
 
 ## Evidence
 
-- Chilean Pérez line extension, corpus reference. Indexed Catholic records there cover Simon's burial (6KRX-96QJ), Ignacio's burial (62LV-X4Z5) and Ignacio's marriage to Isabel Mora (6RQ6-ZSQW) ([reference](../sources/corpus/chile-perez-line-extension-2026/reference.md)).
-- Pascuala Villanueva and their son Ignacio appear together in the same indexed records.
+- [Burial at Quirihue, 1845](../sources/corpus/chile-perez-line-extension-2026/reference.md), seen in an index only
+- [Marriage of Ignacio Pérez and Isabel Mora, 1818](../sources/corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md), which names Simón and Pascuala as Ignacio's parents
+
+## Open questions
+
+- Does the original burial page read Martín, and does it name his mother?

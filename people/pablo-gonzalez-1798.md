@@ -8,32 +8,27 @@ death_place: "Illapel, Coquimbo, Chile"
 sex: male
 father: pedro-gonzalez-1782
 mother: prudencia-arancibia-i696
-children:
-  - juan-gonzalez-cardenas-1838
-spouses:
-  - pabla-cardenas
 ---
 
 # Pablo González
 
-A **Pablo Gonzalez** died on **25 November 1878** and was buried the next day at **Illapel**, aged **80**. That burial index names his parents as **[Pedro Gonzalez](pedro-gonzalez-1782.md)** and **[Prudencia Arancibia](prudencia-arancibia-i696.md)**, and his spouse as **Maria Saavedra** ([burial index](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)).
+Two records name a Pablo González, and the family tree used to treat them as one man. Nothing shows that they were, and this page is about the man buried at Illapel.
 
-**[Juan González Cardenas](juan-gonzalez-cardenas-1838.md)** died at Rinconada, Ñuble, in 1898; his death registration names **Pablo González** as father and **[Pabla Cardenas](pabla-cardenas.md)** as mother. The published tree treats Juan’s father as this Illapel Pablo. The two records sit in different provinces, and they name different women beside Pablo, so that identification stays unconfirmed.
+## The man buried at Illapel
 
-## Family
+Pablo González died on 25 November 1878 and was buried the next day at Illapel, in the north of Chile. He was said to be 80, so he was born about 1798. The burial index names his parents as [Pedro González](pedro-gonzalez-1782.md) and [Prudencia Arancibia](prudencia-arancibia-i696.md), and his wife as Maria Saavedra.
 
-- Father: [Pedro González](pedro-gonzalez-1782.md).
-- Mother: [Prudencia Arancibia](prudencia-arancibia-i696.md).
-- Named on the 1878 burial: spouse Maria Saavedra.
-- Named as Juan’s mother in 1898: [Pabla Cardenas](pabla-cardenas.md).
+## The father of Juan
+
+[Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) died at Coyanco, in the department of Laja, in 1898. His death entry names his father as [Pablo González](pablo-gonzalez-coyanco.md) and his mother as [Pabla Cárdenas](pabla-cardenas.md). It says nothing else about Pablo.
+
+The two places are far apart, and the women named with each Pablo are different. The name is a common one. A record of Juan's birth or baptism might settle the matter.
+
+## Is he Helia's ancestor?
+
+He is not known to be, and is no longer shown as one. The link would depend first on this Pablo being Juan's father, and then on Juan being the father of [Ana Delia González](ana-gonzalez-i349.md). Neither step has been proved.
 
 ## Evidence
 
-- Burial, Illapel, 26 November 1878 — [corpus](../sources/corpus/pablo-gonzalez-burial-1878/reference.md).
-- Juan González Cardenas death, Rinconada, 1898 — [corpus](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md).
-- Tree id **I695**.
-
-## Open questions
-
-- A record that joins the Illapel burial to Juan’s father.
-- How Maria Saavedra and Pabla Cardenas relate to this Pablo, if at all.
+- [Burial at Illapel, 1878](../sources/corpus/pablo-gonzalez-burial-1878/reference.md), seen in an index only
+- [Death of Juan González Cárdenas, 1898](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md)

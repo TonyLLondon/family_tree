@@ -11,17 +11,15 @@ children:
 
 # Anna Duenner
 
-**Anna Duenner** married [Johannes Heinrich](johannes-heinrich.md) and was mother of [Anna Heinrich](anna-heinrich.md). The MyHeritage extract used here carries **no birth or death** for her.
+Anna Duenner was the wife of [Johannes Heinrich](johannes-heinrich.md) and the mother of [Anna Heinrich](anna-heinrich.md), who married Hans Jacob Stump at Sulgen, in the Swiss canton of Thurgau, in 1701. Nothing else is known of her.
+
+Her name comes from an old family tree, which gives no dates for her. Parish registers may spell it Dünner.
 
 ## Family
 
-- Husband: [Johannes Heinrich](johannes-heinrich.md).
-- Children: [Anna Heinrich](anna-heinrich.md).
-
-## Evidence
-
-- **Tree id:** **I156** — union **F78**.
+- Husband: Johannes Heinrich
+- Daughter: Anna Heinrich
 
 ## Open questions
 
-- **Duenner** vs **Dünner** spellings in parish books.
+- When and where was she born, and when did she marry?

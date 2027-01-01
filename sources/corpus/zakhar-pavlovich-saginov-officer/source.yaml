@@ -1,0 +1,10 @@
+id: zakhar-pavlovich-saginov-officer
+title: "Zakhar Pavlovich Saginov, Georgian nobleman and Russian officer, 1817-1829"
+remote:
+  webpage_url: "https://archive.org/details/tenginskijpolknakavkaze18191846persij15"
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "Rakovich 1900 and Boguslavsky 1892 vols 1 and 3, archive.org. PDFs not kept; cited pages kept as images."
+files:
+  reference: reference.md

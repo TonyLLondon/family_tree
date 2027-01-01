@@ -36,7 +36,7 @@
 
 ## Notes
 
-- **William O'Byrne White** was the **2nd Bn/1st Foot** regimental surgeon ([London Gazette, 15 Mar 1870](../../london-gazette-1870-white-1st-foot/reference.md)); promoted **Surgeon-Major** **31 March 1877** ([Monthly Army List, May 1877](../1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md)) — thirty days after the battalion reached Jubbulpore.
+- **William O'Byrne White** was the **2nd Bn/1st Foot** regimental surgeon ([London Gazette, 15 Mar 1870](../london-gazette-1870-white-1st-foot/reference.md)); promoted **Surgeon-Major** **31 March 1877** ([Monthly Army List, May 1877](../1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md)) — thirty days after the battalion reached Jubbulpore.
 - Son **Gerald Sebastian White** was born at Jubbulpore **12 February 1878** during this garrison posting (*Homeward Mail*, 11 Mar 1878).
 - The **1st Battalion** left for **Malta** in January 1878; only the **2nd Battalion** remained in India and was **retained as Central Provinces garrison** — not sent to Ali Musjid, Peiwar Kotal, or the Kabul columns. Stewart's *War Medals and Their History* (IA `warmedalstheirhi00stewrich`) lists regiments at each frontier action; **2nd Bn/1st Foot does not appear**.
 - **Campaign medals:** No **Afghanistan 1878–80** medal is expected for William O'Byrne White on this evidence; the regiment's war role was **detention in India**, not frontier service. Any future medal search should target **named medal rolls** only if independent detachment is found (none located on Internet Archive full-text search).

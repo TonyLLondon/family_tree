@@ -1,5 +1,7 @@
 # FamilySearch Record Q241-CBB4: Fabián Cerpa Death Registration (1888)
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **FamilySearch ID:** Q241-CBB4  
 **Collection:** Chile, Civil Registration, 1880-1933  
 **Record Type:** Death Registration  

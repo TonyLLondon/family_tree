@@ -2,7 +2,7 @@
 
 **Film:** 1219420 items 1–7 · **DGS:** `004702604` · **Catalog:** [96022](https://www.familysearch.org/search/catalog/96022).
 
-Same reel mixes **items 1–2** — inverted **vital** index (single-name + año + libro + inscrip.; nacimientos/defunciones band ~**1885–1918**) — and **item 3** — separate **matrimonio** index (**spouse A con spouse B** + inscrip., floor ~**1918**). Probes live under [parral-index-nacimientos-1910-1925/images/](../parral-index-nacimientos-1910-1925/images/) and [images/tree-lead-1908/](images/tree-lead-1908/).
+Same reel mixes **items 1–2** — inverted **vital** index (single-name + año + libro + inscrip.; nacimientos/defunciones band ~**1885–1918**) — and **item 3** — separate **matrimonio** index (**spouse A con spouse B** + inscrip., floor ~**1918**). Probes live under [Parral index images, 1910–1925](../parral-index-nacimientos-1910-1925/images/) and [images from the 1908 search](images/tree-lead-1908/).
 
 ## Matrimonio index (*con* format)
 
@@ -14,11 +14,11 @@ Same reel mixes **items 1–2** — inverted **vital** index (single-name + año
 | **355** | **F** | 1918 | [00355](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00355.jpg) |
 | **400** | **S** | 1928 | [00400](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00400.jpg) |
 | **420** | **V** | 1922–1924 | [00420](../parral-index-nacimientos-1910-1925/images/matrimonio-probe-00420.jpg) |
-| **356–395** | **L–R** (mixed) | 1918–1932 | [matrimonio-p-1910-2026/](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/) frames **356–395** |
+| **356–395** | **L–R** (mixed) | 1918–1932 | [Marriage index pages](../parral-index-nacimientos-1910-1925/images/matrimonio-p-1910-2026/) frames **356–395** |
 | **396–420** | **R–V** | 1918–1932 | [tree-lead-1908](images/tree-lead-1908/) — **S**/**V** floors **~1920**; still **no pre-1918** year header |
 | **431** | — | — | Item **4** title board (matrimonio **registers** follow — not index) |
 
-**Target:** **Francisco Pérez × Soraida/Zoraida Escobar** — Tree contributor cites **1908 Parral libro 1 inscrip. 138** — [tree API lead](../../../research/perez-escobar-fs-tree-api-lead-2026.md). **Dual-index audit** (Dec 2026): item **3** frames **300–431** + items **1–2** bands **~23–298** — [transcription-tree-lead-1908.md](transcription-tree-lead-1908.md); **260** images → [images/tree-lead-1908/](images/tree-lead-1908/).
+**Target:** **Francisco Pérez × Soraida/Zoraida Escobar** — Tree contributor cites **1908 Parral libro 1 inscrip. 138** — [tree API lead](../../../research/perez-escobar-fs-tree-api-lead-2026.md). **Dual-index audit** (Dec 2026): item **3** frames **300–431** + items **1–2** bands **~23–298** — [transcription-tree-lead-1908.md](transcription-tree-lead-1908.md); **260** images → [images from the 1908 search](images/tree-lead-1908/).
 
 ### Matrimonio **P** years on reel (from sweep)
 

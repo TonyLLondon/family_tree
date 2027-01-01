@@ -40,7 +40,7 @@ def year_token(raw: object) -> str:
     m = re.search(r"(\d{4})", s)
     if not m:
         return "?"
-    year = m.group(1)
+    year = m.group(1).lstrip("0")
     if re.match(r"^(c\.|~|abt|about)\b", s, re.I) or s.startswith("~"):
         return f"~{year}"
     return year
@@ -119,6 +119,11 @@ def ahnentafel(people: dict, unions: dict) -> dict[int, str]:
     return slots
 
 
+def slots_between(slots: dict[int, str], start: int, end: int) -> list[int]:
+    """Known slots in a generation. Walks the known slots, since deep generations span billions."""
+    return sorted(s for s in slots if start <= s <= end)
+
+
 def location_of(rec: dict) -> str:
     place = rec.get("birthPlace") or rec.get("deathPlace") or "?"
     return str(place).replace("|", "\\|")
@@ -164,7 +169,7 @@ def coverage_table(slots: dict[int, str], people: dict) -> tuple[str, int, int]:
         start = 1 if g == 0 else 2**g
         end = 1 if g == 0 else 2 ** (g + 1) - 1
         nslots = end - start + 1
-        known_ids = [slots[s] for s in range(start, end + 1) if s in slots]
+        known_ids = [slots[s] for s in slots_between(slots, start, end)]
         known = len(known_ids)
         total += known
         with_dates = sum(
@@ -197,7 +202,7 @@ def generation_tables(slots: dict[int, str], people: dict) -> str:
     for g in range(0, min(max_gen, 6) + 1):
         start = 1 if g == 0 else 2**g
         end = 1 if g == 0 else 2 ** (g + 1) - 1
-        known = [s for s in range(start, end + 1) if s in slots]
+        known = slots_between(slots, start, end)
         label = GEN_LABELS.get(g, f"Generation {g}")
         out.append(f"## Generation {g} — {label}\n\n")
         if g <= 2:
@@ -225,7 +230,7 @@ def generation_tables(slots: dict[int, str], people: dict) -> str:
         for g in range(7, max_gen + 1):
             start = 2**g
             end = 2 ** (g + 1) - 1
-            known = [s for s in range(start, end + 1) if s in slots]
+            known = slots_between(slots, start, end)
             out.append(f"### Generation {g} ({len(known)} of {end - start + 1} known)\n\n")
             out.append("| # | Name | Surname | Dates | Location | ID | Page |\n")
             out.append("|---|------|---------|-------|----------|-----|------|\n")

@@ -21,7 +21,7 @@ John married twice. His first wife, Sarah, was the mother of his son [James](jam
 
 ## Open questions
 
-- Was John's mother called Mary or Ann? The register image has not yet been read.
+- Was John's mother called Mary or Ann?
 
 ## Evidence
 

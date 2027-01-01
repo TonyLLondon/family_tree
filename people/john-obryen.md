@@ -11,90 +11,54 @@ children:
 
 # John O'Bryen
 
-John O'Bryen (also O'Brien) of Moyvanine and Clounties, both in the County of Limerick, was the chief of the O'Bryens of Arran and a lineal descendant of Brian Boru, High King of Ireland (d. 1014). He was the father of [Sarah O'Bryen](sarah-obryen.md), who married [Stephen John Roche](stephen-john-roche.md) of Limerick.
+John O'Bryen, or O'Brien, was a country gentleman in County Limerick in the 1700s, and head of a family that had once ruled the Aran Islands. Writers of his time called him chief of the O'Bryens of Arran and a descendant of [Brian Boru](brian-boru.md), the High King of Ireland who was killed at Clontarf in 1014. He lived on his own estate at Moyvanine and Clounties.
 
-Four independent sources, spanning sixty-three years, confirm his status.
+His dates are not known. The scholar Charles Vallancey described him, in a work published between 1770 and 1804, as "lately living".
 
-Vallancey's *Collectanea de Rebus Hibernicis* (vol. I, pp. 568–570, published 1770–1804) names him directly: "The chief and direct representative of this noble branch of the O Briens descended from Teige Gle, was John O Brien, lately living at his own estate of Moyvainine and Cluanties in the county of Limerick." Vallancey adds that John had a son, Thady O Brien, "an officer of known valour in the queen of Hungary's service", that is, in the army of Maria Theresa. On p. 570 Vallancey confirms John is "the sixth direct descendant from the said Morrogh… as appears by his genealogy". He had seen the family genealogy document but did not reproduce the intermediate names.
+## His family
 
-Ferrar's *History of Limerick* (1787, pp. 40–41) independently confirms the same facts. Among the descendants of Brian Boru, "one of the most direct branches was John O'Brien of Moyvanine and Cluanties in the county of Limerick, who had a son called Thady O'Brien, an officer of known valour in the Queen of Hungary's service." Ferrar footnotes Vallancey's *Collectanea*, part 4, p. 568. The subscriber list includes a "John O'Brien, esq", possibly our John, alive at or near the date of publication.
+- [Sarah](sarah-obryen.md), our ancestor, married the Limerick merchant [Stephen John Roche](stephen-john-roche.md) in the 1760s, and died in 1786.
+- Thady was "an officer of known valour in the queen of Hungary's service". The Queen of Hungary was Maria Theresa of Austria, who reigned from 1740 to 1780. Many Irish Catholic gentlemen served in armies on the Continent, because the penal laws kept them out of the British one.
+- There was probably another daughter, as Burke calls Sarah a "co-heiress".
 
-Hardiman's *History of the Town and County of the Town of Galway* (1820, p. 207) names "John O'Brien of Clonthis [Clounties], County Limerick" as "the direct chief of that princely family", that is, the Mac Tiege O'Briens of the Aran Islands.
+The estate passed through Sarah to the Roches. Her son [Thomas](thomas-roche.md) was managing Clounties, with his brothers William and Stephen, in 1808.
 
-Burke's *History of Commoners* (1833) describes Sarah as "daughter and co-heiress of John O'Bryen, esq. of Moyvanine and Clounties, both in the county of Limerick, chief of the O'Bryens, of Arran, lineal descendants of Brien Borroimhe."
+## The lords of Aran
 
-## The Claim
+The family were called the Clan Tiege, or Mac Tiege O'Briens, after an ancestor named Teige. For centuries they held the three Aran Islands, at the mouth of Galway Bay. They kept ships to protect the harbour from pirates, and the town of Galway paid them for it every year in wine. One old note says twelve tuns.
 
-The O'Bryens of Arran, properly the Mac Tiege or Clan Tiege, were descended from Teige Ó Briain, great-grandson of Brian Boru, from whom they took their name. They had been the temporal lords of the Aran Islands (Inishmore, Inishmaan, Inisheer) in Galway Bay "time out of man's memory." The Kings of Thomond exercised rule of the three islands, and in return for protecting shipping into Galway harbour against "pirates and coast plunderers," the Tribes of Galway paid them an annual tribute of wine.
+In the 1570s their chief was Murrough, son of Turlough, son of Donal. In 1575 he had mortgaged the islands to a Galway merchant, James Lynch. On 14 July that year he came before the mayor to claim an old custom, two days and nights of free board for his people in the town. The oldest citizens swore that it had only ever been two meals, and two meals was all he got.
 
-The key document attesting this lineage is a certificate dated 30 March 1588, signed by John Blake (Mayor of Galway), Walter Martin and Anthony Kirrivan (bailiffs), and countersigned by Anthony Dermot (notary), addressed to Queen Elizabeth:
+Soon afterwards the O'Flahertys of Connemara drove the O'Briens out. On 30 March 1588 the mayor, John Blake, and the bailiffs, Walter Martin and Anthony Kirrivan, wrote to Queen Elizabeth on Murrough's behalf. They testified:
 
-> They testify... in favour of Murrogh Mac Turlogh O'Brien, then living, that the Mac Tieges of Arran his ancestors, were, under her Majesty and her predecessors, the temporal captains or lords of the islands of Arran, and their territories and hereditaments elsewhere, under the name of Mac Tiege O'Brien of Arran, time out of man's memory; and that they had seen the said Murrogh Mac Turlogh, authorised by all his sept, as chief of that name, and in possession of the premises as his own lawful inheritance.
+> that the Mac Teiges of Arran, his ancestors, were under her majesty and her predecessors, the temporal captains or lords of the islands of Arran and their territories and hereditaments elsewhere, under the names of Mac Teige O Brien of Arran, time out of man's memory; and that they had seen the said Morrogh Mac Turlogh O Brien authorised by all his sept, as chief of that name and in possession of the premisses as his own lawful inheritance
 
-Burke's 1833 states that Murrogh O'Bryen was "the sixth progenitor of the said John", meaning six generations separated them.
+It did no good. The queen had already granted the islands to John Rawson of Athlone, on condition that he kept twenty English foot soldiers there. They later belonged to Sir Roebuck Lynch of Galway. In the troubles of 1641 the Clan Tiege planned to take them back, with the help of Boetius Clancy of County Clare. The Earl of Clanricarde heard of it and wrote to the Earl of Thomond, and the plan was stopped. That is the last known link between the family and the islands. The chiefs settled in County Limerick.
 
-## The 1588 Certificate
+## The paper that survived
 
-Vallancey himself held a copy: "I have in my possession an authentic copy of a public instrument signed by the mayor and bailiffs of the city of Galway the 30th of March 1588." By 1833, the original had passed to James Roche, Esq., of Cork, Thomas Roche's brother, the scholar and banker who died in 1853. Burke's 1833 confirms: "the original of this document is in the possession of James Roche, esq. of Cork." Hardiman's *History of Galway* (1820) also records that a copy was held by John O'Brien of Clounties himself.
+The certificate of 1588 was treasured. Vallancey had "an authentic copy". In 1833 the original belonged to John's grandson [James Roche](james-roche.md) of Cork, the banker and scholar. Burke says that Lady Morgan took the story of her novel *The O'Briens and the O'Flahertys* from events described in it. James died in 1853, and where the paper is now is not known.
 
-The certificate is referenced in Vallancey, *Collectanea de Rebus Hibernicis*, vol. I, p. 569; Hardiman, *History of Galway* (1820), p. 207; O'Brien's *Irish Dictionary*; and Ferrar's *History of Limerick*.
+James Hardiman's history of Galway, published in 1820, mentions a copy in the hands of John O'Brien of "Clonthis", County Limerick, "who is now the direct chief of that princely family". That may be a later John. Sarah's father would have been very old by then, if he was alive at all.
 
-## Descent from Brian Boru
+## The line from Brian Boru
 
-Vallancey (p. 570) confirms John O'Brien is "the sixth direct descendant from the said Morrogh son of Turlogh O Brien… as appears by his genealogy", meaning Vallancey had access to a family genealogy document belonging to John O'Brien himself. He chose not to reproduce the five intermediate names. Those five generations between Murrough (1588) and John (about the 1700s) remain unrecovered from any published source; they were dispossessed Catholic gentry in Co. Limerick, too minor for the annals after losing Arran.
+Vallancey had seen the family's own genealogy, but he printed only parts of it. The chain runs like this.
 
-### Brian Boru → Clan Tiege founders
-
-Brian Boru (Brian Bóroimhe mac Cennétig), about 941–1014, was High King of Ireland and was killed at Clontarf. His son Tadhg mac Briain, who died in 1023, was King of Munster. The third generation is left blank; Vallancey's chain runs from Tadhg to an unnamed link and then to Teige Gle.
-
-Teige Ó Briain ("Teige Gle" / "Neat"), about the 1050s–1100s, was a great-grandson of Brian Boru and founder of the Clan Tiege. He was blinded by his brother Dermod Fionn in 1154 (Vallancey p. 571). Five further generations follow. Vallancey says Teige Aluinn was "the sixth direct descendant from this Teige Gle". Teige Aluinn ("Sean Teige" — Comely), about the 1250s, was at Tromraith, Co. Clare.
-
-His son Donal mac Teige Aluinn flourished in 1277. He was at Tromraith and sent his sons Mahon and Donal Oge to war against Thomas de Clare (*Caithreim Thoirdhealbhaig*; Vallancey p. 568). Dermod Mór O Brien flourished about the 1300s. He was a grandson of Sean Teige and received twelve tuns of wine annually from Galway for protecting the harbour from pirates (marginal note in John O'Brien's genealogy; Vallancey p. 570).
-
-### Clan Tiege chiefs — Aran Islands → Co. Limerick
-
-Donal, of about the early 1500s, was Murrough's grandfather. He appears with a patronymic in the 1575 Galway record ("Mac Tirriligh Mac Donill"). Turlough mac Donal, of about the mid-1500s, was Murrough's father.
-
-Murrough mac Turlough flourished 1575–1588. He was chief of the Clan Tiege of Aran and the subject of the 1588 certificate, and he appeared before the Mayor of Galway on 14 July 1575 (Hardiman p. 207).
-
-Five unnamed generations follow. The first, of about the 1590s–1610s, is followed by a second, of about 1610s–1640s, when the family lost Arran to the O'Flahertys and retired to Co. Limerick. A third generation falls about 1640s–1670s, a fourth about 1670s–1700s, and a fifth, John's father, about 1690s–1720s.
-
-John O'Brien, of about 1700s–1770s, was of Moyvanine and Clounties, Co. Limerick. He is described as "the chief and direct representative" (Vallancey pp. 568–569) and as "the direct chief of that princely family" (Hardiman p. 207).
-
-### John O'Brien's children and descendants
-
-Thady O'Brien, the son, of about the 1720s with the date of death unknown, was "an officer of known valour in the queen of Hungary's service", in Maria Theresa's army (Vallancey p. 569).
-
-Sarah O'Bryen, the daughter, died in 1786. She was co-heiress and married Stephen John Roche about 1768.
-
-Their grandson [Thomas Roche](thomas-roche.md), of about 1769–1855, was a banker in George's Street, Limerick. [William Roche](william-roche.md), a great-grandson of John, of about 1806–1894, was Crown Solicitor for Limerick.
-
-## The Loss of Arran
-
-The Clan Tiege lost the Aran Islands to the O'Flahertys by 1581. By 1641 the islands had passed to Sir Roebuck Lynch of Galway. The Earl of Clanricarde warned the Earl of Thomond that "Boetius Clancy the younger and the Clan-Tiege of Thomond under pretence of some antiquated claim intend to invade" the islands, the last recorded attempt by the family to reclaim their ancient seat.
-
-Dispossessed of the islands, the O'Bryen chiefs of Arran retired to Moyvanine and Clounties in County Limerick, where John O'Bryen held the estates when his daughter Sarah married Stephen John Roche in the 1760s. Through that marriage, the Clounties estate passed to the Roche family. Thomas Roche was managing it in 1808, and Burke's 1833 notes that the Mountcashell estate fee was also in Thomas's name.
-
-## Family
-
-John's son was Thady O'Brien, "an officer of known valour in the queen of Hungary's service" (Vallancey, p. 569), who served in the army of Maria Theresa of Austria (reigned 1740–1780). This was part of the tradition of Irish Catholic gentry serving in Continental armies after the Penal Laws excluded them from commissions at home.
-
-His daughter was [Sarah O'Bryen](sarah-obryen.md), who died in 1786 as co-heiress and married [Stephen John Roche](stephen-john-roche.md).
-
-Burke's 1833 describes Sarah as "daughter and co-heiress", implying at least one other child, likely a second daughter.
+1. Brian Boru, High King, was killed in 1014.
+2. His son Tadhg died in 1023.
+3. Vallancey does not name every generation here.
+4. Teige Gle, "the Neat", is said to have been Brian's great-grandson. He gave the Clan Tiege its name. His younger brother Dermod put out his eyes in 1154, so there may be more generations between him and Brian than that.
+5. Teige Aluinn, "the Comely", also called Old Teige, was sixth in descent from Teige Gle.
+6. Teige Aluinn's son Donal lived at Tromraith in County Clare in 1277. He sent his own sons Mahon and Donal Oge to fight Thomas de Clare.
+7. Dermod Mór, a grandson of Teige Aluinn, was the one who received the twelve tuns of wine.
+8. Murrough, son of Turlough, was chief in 1575 and 1588.
+9. John O'Bryen was "the sixth direct descendant" of Murrough. The five people between them are not named.
 
 ## Evidence
 
-- [Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [ingest text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "daughter and co-heiress of John O'Bryen, esq. of Moyvanine and Clounties… chief of the O'Bryens, of Arran, lineal descendants of Brien Borroimhe." Footnote cites Vallancey, Hardiman, O'Brien's Irish Dictionary, and Ferrar's History of Limerick.
-- [Wikipedia — Murrough mac Toirdelbach Ó Briain](../sources/corpus/wikipedia-murrough-mac-toirdelbach-clan-tiege-aran/extracted.web.md): Hardiman (1820) names "John O'Brien of Clonthis [Clounties], County Limerick" as "the direct chief of that princely family."
-- [Vallancey, *Collectanea de Rebus Hibernicis*, vol. I, pp. 568–570](../sources/corpus/vallancey-collectanea-vol1-obrien-arran/transcription.md) · [scan pp. 568–569](../media/docs/vallancey-collectanea-vol1-pp568-569-obrien-arran.png) · [scan pp. 570–571](../media/docs/vallancey-collectanea-vol1-pp570-571-obrien-arran.png) · [source](../sources/corpus/vallancey-collectanea-vol1-obrien-arran/source.yaml): Names John O Brien as chief representative; names son Thady; gives full 1588 certificate text; confirms John is "the sixth direct descendant from… Morrogh… as appears by his genealogy" (p. 570).
-- [Ferrar, *History of Limerick* (1787), pp. 40–41](../sources/corpus/ferrar-history-limerick-1787/transcription.md) · [scan](../media/docs/ferrar-history-limerick-1787-pp40-41-obrien-moyvanine.png) · [source](../sources/corpus/ferrar-history-limerick-1787/source.yaml): "one of the most direct branches was John O'Brien of Moyvanine and Cluanties… who had a son called Thady O'Brien, an officer of known valour in the Queen of Hungary's service." Footnotes "Vallancey's Collectanea, part 4, page 568." Subscriber list includes "John O'Brien, esq."
-- [Hardiman, *History of the Town and County of the Town of Galway* (1820), p. 207](../sources/corpus/hardiman-history-galway-1820/transcription.md) · [source](../sources/corpus/hardiman-history-galway-1820/source.yaml): 1575 By-law records Murrough Mac Turlough ("chief of his nacion, called Clinteige of Aron") before the Mayor of Galway; Addenda (p. 319) gives full history of the Mac Tiege O'Briens of Arran.
-
-## Open questions
-
-- John O'Bryen's birth and death dates. Vallancey says "lately living," placing him in the mid-18th century; his son Thady served Maria Theresa (r. 1740–1780). "John O'Brien, esq" appears in Ferrar's 1787 subscriber list. If this is our John, he was alive at or near publication.
-- Whether the original 1588 certificate survived James Roche's death in 1853, and where it might be today. Vallancey held a copy; the original was later with James Roche.
-- The identity of the co-heiress (Sarah's sibling) mentioned in Burke's. Possibly a sister, or Thady may have predeceased without issue.
-- Thady O'Brien's military career. Austrian army records from the Maria Theresa period may survive in Vienna.
-- Whether parish registers in Moyvanine or Clounties survive for the O'Bryen family.
+- [Vallancey, *Collectanea de Rebus Hibernicis*, vol. I, pp. 568–571](../sources/corpus/vallancey-collectanea-vol1-obrien-arran/transcription.md) ([pp. 568–569](../media/docs/vallancey-collectanea-vol1-pp568-569-obrien-arran.png), [pp. 570–571](../media/docs/vallancey-collectanea-vol1-pp570-571-obrien-arran.png), [about the book](../sources/corpus/vallancey-collectanea-vol1-obrien-arran/source.yaml)): "The chief and direct representative of this noble branch of the O Briens … was John O Brien, lately living at his own estate of Moyvainine and Cluanties in the county of Limerick". Also Thady, the certificate and the descent. Vallancey says that the certificate was countersigned by Alexander Dermot, a notary. Hardiman calls him Anthony.
+- [Ferrar's *History of Limerick* (1787), pp. 40–41](../sources/corpus/ferrar-history-limerick-1787/transcription.md) ([scan](../media/docs/ferrar-history-limerick-1787-pp40-41-obrien-moyvanine.png), [about the book](../sources/corpus/ferrar-history-limerick-1787/source.yaml)): John as "one of the most direct branches" from Brian Boru. Ferrar took this from Vallancey. Two men called John O'Brien were among the people who paid for the book in advance.
+- [Hardiman's *History of Galway* (1820), pp. 207 and 319](../sources/corpus/hardiman-history-galway-1820/transcription.md) ([about the book](../sources/corpus/hardiman-history-galway-1820/source.yaml)): Murrough before the mayor in 1575, and the loss of the islands.
+- [Murrough mac Toirdelbach Ó Briain](../sources/corpus/wikipedia-murrough-mac-toirdelbach-clan-tiege-aran/extracted.web.md), Wikipedia: the mortgage, Clanricarde's letter and Hardiman's words about John O'Brien of Clounties. It says that the O'Flahertys had the islands by 1581.
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [full text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): John as Sarah's father, Murrough as "the sixth progenitor of the said John", and the certificate.

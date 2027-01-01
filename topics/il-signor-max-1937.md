@@ -1,103 +1,90 @@
 # *Il Signor Max* (1937) — Samos cigarettes on screen
 
-**Scope:** The appearance of **Samos** cigarettes — produced by [Antonio Zerauschek](../people/antonio-zerauschek.md)'s **Manifattura Zaratina Sigarette** — as a plot-critical prop in Mario Camerini's 1937 Italian comedy *Il Signor Max*, starring Vittorio De Sica and Assia Noris. The earliest documented example of **narrative brand integration** in cinema — where a real branded product drives the plot — predating the milestones usually cited (Reese's Pieces in *E.T.*, 1982) by nearly half a century.
+In the Italian comedy *Il Signor Max*, a packet of cigarettes nearly gives the hero away. The brand is Samos, made in Zara by [Antonio Zerauschek](../people/antonio-zerauschek.md). Vittorio De Sica smokes them in the film, and the heroine notices.
 
----
+Antonio's daughter [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md) was thirteen when it came out. Some sixty years later she bought the video and wrote about the scene in her scrapbook: "Not bad as an advertising idea. Who knows how much it cost!"
 
-## The film
+![The packet of Samos Export beside the ashtray](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/samos-il-signor-max-1937-still.png)
 
-*Il Signor Max* is a *telefoni bianchi* ("white telephones") comedy — the glossy, escapist genre that dominated Italian cinema under Fascism. Directed by **Mario Camerini** with a screenplay by Camerini and **Mario Soldati**, music by **Renzo Rossellini**, and cinematography by **Anchise Brizzi**, it was produced by C.O. Barbieri for Astra Film. Running time: 84 minutes. Released 1937 (Italy); 5 October 1939 (U.S.).
+## The story of the film
 
-**Gianni** (Vittorio De Sica) is a young, poor newspaper vendor who runs an **edicola** (newspaper and tobacco kiosk) in Rome. During his holidays he impersonates **Count Max Varaldo**, a wealthy aristocrat. On a cruise from Naples he meets **Donna Paola** (Rubi Dalma), a rich snob, and her maid **Lauretta** (Assia Noris), a shy, ordinary girl. After pursuing Donna Paola and finding her hollow, Gianni drops the act and proposes to Lauretta — but she now believes he really is a count. A series of comic misunderstandings follows before the truth comes out.
+Gianni, played by De Sica, is a poor but likeable young man with a newspaper kiosk, an *edicola*, in Via Veneto in Rome. While he is on holiday, through a string of misunderstandings he is taken for Count Max Varaldo, a rich aristocrat, and he plays along. On a cruise from Naples he meets the wealthy Donna Paola (Rubi Dalma) and her maid Lauretta (Assia Noris).
 
-The dual identity between a Roman kiosk vendor and a fake aristocrat is the engine of the comedy. The film is a class satire: Gianni is happiest as himself, not as the count, and the girl worth having is the working-class Lauretta, not the titled Donna Paola.
+Gianni pursues the lady. Lauretta prefers the newspaper seller, whom she meets by chance in Via Veneto. She notices how alike the "two" men are, and Gianni has to invent a trick to calm her suspicions. In the end he tires of the empty life of the rich and goes back to his kiosk and to Lauretta. On his uncle's advice he never tells her that he was both men.
 
----
+The film belongs to the *telefoni bianchi*, or "white telephones", the light and glossy comedies popular in Italy under Fascism.
 
-## The cigarette scene — Samos as plot device
+## "Do you smoke this brand?"
 
-The Samos cigarettes are not background dressing. They are a **narrative mechanism** — the physical evidence Lauretta uses to test whether the count and the kiosk vendor are the same man.
+Lauretta sits at a table with a man in a bow tie. He takes a cigarette from the packet beside the ashtray. She looks hard at him. In the English subtitles she asks:
 
-In the edicola, a **Samos** pack sits prominently on the counter — the brand's circular logo clearly legible. Lauretta, suspecting the truth, picks up the pack and asks:
+> "Do you smoke this brand?"
 
-> **"Do you smoke this brand?"**
+![Lauretta's question](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-lauretta-do-you-smoke-this-brand.png)
 
-Gianni, caught between his identities, deflects:
+He answers:
 
-> **"Not normally, but I do for this special occasion..."**
+> "Not normally, but I do for this special occasion..."
 
-The line is a masterstroke of product integration. As the kiosk vendor, Gianni sells Samos daily — it is his everyday stock. As the fake count, he claims to smoke it only on special occasions, positioning the same brand as both an everyman cigarette and something worthy of aristocratic notice. The brand bridges the class divide that the entire film revolves around.
+![De Sica's answer](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-de-sica-special-occasion.png)
 
-Whether Antonio Zerauschek paid for this placement or whether the props department simply used a real brand from Italy's free-port periphery, the effect is the same: Samos cigarettes from Zara are woven into one of the most commercially successful Italian films of the late 1930s, and they carry the plot at a key moment.
+Fulvia's note explains why it matters. The girl is suspicious "because the poor newspaper seller, like the 'refined gentleman', smokes Nonno's cigarettes". Nonno, "Grandfather", was Antonio. The same packet turns up in the hands of both men, and so it becomes a clue.
 
----
+The packet can be recognised. Its round badge matches the label for Samos Export [kept by the family](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/Samos.jpg). Two more stills show [the packet lying flat](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-edicola-samos-wide.png) and [Lauretta watching](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-lauretta-kiosk.png).
 
-## Film stills (evidence)
+## Antonio's cigarettes
 
-| Still | Description |
-|-------|-------------|
-| [Samos pack close-up](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/samos-il-signor-max-1937-still.png) | Samos cigarette pack on the edicola counter, circular logo visible, De Sica's hand reaching for it |
-| ["Do you smoke this brand?"](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-lauretta-do-you-smoke-this-brand.png) | Lauretta's question — the moment the cigarette brand becomes the test of identity |
-| ["Not normally, but I do for this special occasion..."](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-de-sica-special-occasion.png) | De Sica as Gianni/Max deflecting — the brand positioned as both everyday and aspirational |
-| [Film promotional material (Zara album)](../media/docs/fulvia-lewis-photos/zara-album-01/miscellaneous/SigMax.jpg) | Promotional material for *Il Signor Max* kept by Fulvia Zerauschek in the family's Zara album, alongside business documents and cigarette labels |
+Samos was one of the main brands of the Manifattura Zaratina Sigarette, which Antonio bought from Niccolò Peristeridis on 27 May 1928. The others were Calitea, Calypso, Diadora, Flavia, Lampo, Radio, Raminga, Samos Export and Si ([history of the Zara factories](../sources/sigaretteitaliane-zara-1920-43.md)).
 
----
+Zara, now Zadar in Croatia, belonged to Italy but lay outside its customs border, as a free port. Its cigarettes therefore counted as foreign in the rest of the country. That may have helped to make them seem a little exotic.
 
-## The Zerauschek connection
+## Did he pay for it?
 
-**Samos** was one of the core brands of the **Manifattura Zaratina Sigarette S.A.**, owned by [Antonio Zerauschek](../people/antonio-zerauschek.md) from **27 May 1928** when he acquired the company from Niccolò Peristeridis. The full brand portfolio: **Calitea, Calypso, Diadora, Flavia, Lampo, Radio, Raminga, Samos, Samos Export, Si**. The cigarettes were manufactured in **Zara** (modern Zadar, Croatia), which sat outside the Italian customs line as a free port — making them classified as "foreign" tobacco in mainland Italy. That exotic positioning — an Oriental cigarette from the Dalmatian periphery — may explain why Samos was chosen as the brand for a Roman edicola scene: it was real, available, and carried a whiff of the foreign.
+We do not know. Fulvia assumed that it was an advertisement and wondered about the price, so she had evidently not been told. No contract or letter about it has been found. The film-makers may simply have used a real brand that was on sale.
 
-The family tradition, passed down through [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md), held that Zerauschek cigarettes had appeared in Italian films of the 1930s–40s. The tradition never specified which brand — and the evidence shows it was **Samos**, not Calypso. Fulvia kept promotional material for *Il Signor Max* ([SigMax.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/miscellaneous/SigMax.jpg)) in her pre-marriage Zara album, filed alongside Antonio's business card, Ausonia chocolate letterheads, Raimondi watercolour commissions, and the original Samos/Calypso packet label designs. The promotional material was not a casual keepsake — it sat among business evidence, suggesting the family understood the film connection as a commercial achievement.
+The family had a story that Zerauschek cigarettes appeared in Italian films of the 1930s and 1940s, without saying which brand. This scene bears it out.
 
----
+## How early was it?
 
-## Product placement in historical context
+Showing real products in films is as old as cinema. Usually the product is only seen in the background or mentioned in passing. These are some early examples:
 
-Product placement in cinema is older than narrative film itself. The Lumière brothers may have featured **Sunlight soap** in short films for Lever Brothers as early as **1896**. By the 1920s, trade journal *Harrison's Reports* was already denouncing on-screen brand appearances: **Red Crown gasoline** in *The Garage* (1920), **Corona Typewriter** in several mid-1920s First National Pictures films including *The Lost World* (1925). Fritz Lang placed **Odol mouthwash** in *Woman in the Moon* (1929) and a **Wrigley's PK Chewing Gum** banner in *M* (1931). **Hershey's chocolate** appeared in *Wings* (1927), the first Best Picture winner.
+| Film | Product |
+|---|---|
+| Lumière short films, about 1896 | Sunlight soap, perhaps for Lever Brothers |
+| *The Garage*, 1920 | Red Crown gasoline |
+| *The Lost World*, 1925, and other First National Pictures films | Corona typewriters |
+| *Wings*, 1927, the first film to win Best Picture | Hershey's chocolate |
+| *Woman in the Moon*, 1929, by Fritz Lang | Odol mouthwash |
+| *M*, 1931, by Fritz Lang | Wrigley's PK chewing gum |
+| *Horse Feathers*, 1932 | Life Savers sweets: Groucho Marx throws one to the drowning Thelma Todd when she calls for a "life saver" |
 
-But all of these are what the modern advertising industry classifies as **basic placement** — a logo visible, a product on screen, a brand name readable. The closest pre-1937 example of verbal brand integration is *Horse Feathers* (1932), where Groucho Marx tosses a **Life Savers** candy to a drowning Thelma Todd who calls for a "life saver" — a pun, not a plot mechanism.
+The American trade paper *Harrison's Reports* was already complaining about the habit in the 1920s.
 
-The Samos placement in *Il Signor Max* is qualitatively different. The industry now distinguishes three levels:
+In *Il Signor Max* the brand is shown in close-up, spoken about and made part of the plot. Advertisers now call this brand integration. The examples usually given are much later: Reese's Pieces in *E.T.* (1982), Taco Bell in *Demolition Man* (1993) and FedEx in *Cast Away* (2000). We know of no earlier case than Samos, though no thorough search has been made.
 
-| Level | Definition | Pre-1937 examples |
-|-------|-----------|-------------------|
-| **Basic** | Logo or product visible on screen | Sunlight soap (1896), Red Crown gasoline (1920), Hershey's in *Wings* (1927), Wrigley's in *M* (1931) |
-| **Advanced** | Brand spoken in dialogue | Life Savers in *Horse Feathers* (1932) — as a pun |
-| **Brand integration** | Product becomes part of the narrative, drives plot or character development | **Samos in *Il Signor Max* (1937)** |
+## Who made the film
 
-In *Il Signor Max*, Samos is visually prominent (close-ups of the pack), verbally referenced in dialogue ("Do you smoke this brand?" / "Not normally, but I do for this special occasion..."), and **plot-critical** — it is the physical evidence that tests the dual identity at the heart of the film. The brand also carries thematic weight, bridging the class divide between the kiosk vendor and the fake aristocrat. This is full narrative brand integration, and it precedes by decades the examples usually cited as milestones: **Reese's Pieces** in *E.T.* (1982), **FedEx** in *Cast Away* (2000), **Taco Bell** in *Demolition Man* (1993).
+- Director: Mario Camerini
+- Story: Amleto Palermi
+- Screenplay: Mario Camerini and Mario Soldati
+- Photography: Anchise Brizzi
+- Music: Renzo Rossellini
+- Producer: C.O. Barbieri for Astra Film
+- Length: 84 minutes
+- Released: Italy, 1937; United States, 5 October 1939
+- Cast: Vittorio De Sica (Gianni/Max), Assia Noris (Lauretta), Rubi Dalma (Donna Paola), Umberto Melnati (Riccardo), Adonella (Pucci), Romolo Costa (Comandante Baldi), Virgilio Riento (the newsagent, *il giornalaio*), Giovanni Barrella (Uncle Pietro, *zio Pietro*), Caterina Collo (Aunt Lucia, *zia Lucia*) and Mario Casaleggio (Guido)
 
-Whether Antonio Zerauschek paid for this placement or achieved it through informal channels — Zara's business community had connections across Adriatic Italy, and the Manifattura Zaratina's "foreign" cigarettes were a real product sold at Roman edicole — remains unknown. The family's retention of the film's promotional material among business documents suggests they understood it as a commercial achievement rather than a coincidence.
+The whole film can be [watched online](https://m.ok.ru/video/1398507309724).
 
----
+## Read more
 
-## Watch the film
+- [Antonio Zerauschek of Zara](../stories/zerauschek-zadar.md): his cigarettes, chocolate and hotels
+- [Certi Ricordi](../stories/certi-ricordi.md): Fulvia's scrapbook
+- [Zara — Italian Dalmatia](zara-italy-dalmatia.md)
+- [Zara's hotels, cafés and industry between the wars](zadar-interwar-hotels.md)
 
-The full film is available online: [*Il Signor Max* (1937) — ok.ru](https://m.ok.ru/video/1398507309724).
+## Evidence
 
----
-
-## Production context
-
-| Detail | Value |
-|--------|-------|
-| **Director** | Mario Camerini |
-| **Screenplay** | Mario Camerini, Mario Soldati (story: Amleto Palermi) |
-| **Cinematography** | Anchise Brizzi |
-| **Music** | Renzo Rossellini |
-| **Cast** | Vittorio De Sica (Gianni/Max), Assia Noris (Lauretta), Rubi Dalma (Donna Paola), Umberto Melnati (Riccardo), Romolo Costa (Comandante Baldi), Virgilio Riento (il giornalaio), Giovanni Barrella (zio Pietro), Caterina Collo (zia Lucia), Mario Casaleggio (Guido) |
-| **Production** | C.O. Barbieri for Astra Film |
-| **Duration** | 84 minutes |
-| **Country / year** | Italy, 1937 |
-| **Genre** | *Telefoni bianchi* (white telephones) comedy |
-
----
-
-## Related
-
-- [Antonio Zerauschek](../people/antonio-zerauschek.md) — owner of the Manifattura Zaratina Sigarette; the brand portfolio and acquisition history.
-- [Zara — Antonio Zerauschek (interwar)](../stories/zerauschek-zadar.md) — the wider story of Zerauschek's commercial empire in Italian Zara.
-- [Zara — Italian Dalmatia hub](zara-italy-dalmatia.md) — regional hub for the Zerauschek/Addobbati network.
-- [Zadar interwar hotels and cafés](zadar-interwar-hotels.md) — the broader commercial landscape.
-- Cigarette sources: [sigaretteitaliane.org](../sources/sigaretteitaliane-zara-1920-43.md) · [zigsam.at — Calypso pack](../sources/zigsam-at-calypso-cigarette-packs.md).
-- [Samos/Calypso packet labels (Zara album)](../media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/Samos.jpg) — original label designs kept by the family.
+- Fulvia's scrapbook: [the programme pages with her handwritten note](../media/docs/certi-ricordi/Nonna033.jpg) and [the summary of the plot](../media/docs/certi-ricordi/Nonna034.jpg). Her words in Italian are "Mica male come idea di fare reclame. Chissà quanto era costato!"
+- [The page of credits](../media/docs/fulvia-lewis-photos/zara-album-01/miscellaneous/SigMax.jpg) kept in the Zara album, with Antonio's business card, Ausonia chocolate letterheads, watercolours commissioned from Raimondi and the cigarette labels.
+- [Zara cigarette makers, 1920–43](../sources/sigaretteitaliane-zara-1920-43.md) and [a Calypso packet of about 1940](../sources/zigsam-at-calypso-cigarette-packs.md).

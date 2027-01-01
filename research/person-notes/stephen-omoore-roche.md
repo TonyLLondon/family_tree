@@ -40,3 +40,9 @@ Stephen's story encapsulates the destruction of Catholic Ireland across three ge
 **Identifiers in frontmatter (kept for reference):** also known as "Dov (Geni)" and "Stephen Roche 'the Black'".
 
 **Contradiction noticed (not resolved):** Robert Roche's marriage to Juliana O'Moore is dated "~1660s", while his son Stephen is dated "~1660". The two dates are close enough that they need checking.
+
+## Added 31 December 2026
+
+- Corrected: Stephen Roche of Ryehill (1855) was the son of Stephen Roche of Cork, and so this Stephen's great-great-grandson. The page and the notes above say grandson.
+- Taken off the page as unsupported: that the family had held the estate for five centuries since Adam de Rupe; that William Apjohn sheltered Stephen; that he rebuilt the family's fortunes from nothing at Pallas; that the later fortune would rival any of the Tribes of Galway.
+- The tree has him dying after 1688. The forfeiture under William III puts it after about 1691.

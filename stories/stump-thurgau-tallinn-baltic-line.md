@@ -1,77 +1,134 @@
-# Stump / Stumpf — Thurgau parishes to Tallinn and the Baltic German Erbe line
+# From Thurgau to Tallinn
 
-**Europe-only** essay for [Marc Francois Stump](../people/marc-francois-stump.md) and [Olga Caroline Erbe](../people/olga-caroline-erbe.md): Swiss Protestant forebears in canton Thurgau, Marc's career as a French teacher in Imperial Russian Tallinn, marriage into a Baltic German household, and children baptised in the Tallinn Dome congregation. **Structured tree:** [Structured family tree](../family-tree.json).
+## The year of the burials
 
-**Geographic note:** casual family memory sometimes says "Emmental" for Swiss German lines. The strict-ancestor list anchors the Stump patriline in **Sulgen / Erlen / Buchackern, Thurgau** — not the Emmental (canton Bern). If a parish book ever ties this branch to Bern, the narrative can be retitled; until then, Thurgau is the documented canton.
+In 1629 the parish of Sulgen, in the Swiss canton of Thurgau, buried one Stump after another. There were nine between June and November. The register names Hanss, Barbel, Ulrich, Baschli, Steffan, Jacob and Hanssli. No cause is written down, though plague was moving through Europe that year.
 
-**Iran / dentistry** — son [Étienne Stump](../people/etienne-stump.md) and the Persia hub remain in [topics/persia.md](../topics/persia.md) and [saginian-burgess-bottin-stump.md](saginian-burgess-bottin-stump.md) (section 4); this file stops at the Baltic household and Marc's death.
+On 7 October it was the turn of [Blaesi Stump](../people/blaesi-stump.md). He was about sixty-four, and he is the earliest of the line we can be sure of. He had married twice, and his wives, [Madalena](../people/madalena-bruewschwyler.md) and [Helena](../people/helena-bruewschwyler.md), shared the surname Bruewschwyler.
 
----
+Helena's son [Caspar](../people/caspar-stumpp.md) had been christened on 26 October 1596. He outlived that autumn and married [Anna Schuemperli](../people/anna-schuemperli.md). In August 1631 they had a son christened Blasius, the name his grandfather had carried.
 
-## 1. Thurgau — the Stumpf patriline
+## Buchackern
 
-The family can be traced through the Reformed church books of northeastern Thurgau — Sulgen, Erlen, Buchackern — across roughly two centuries. Surname spellings alternate between **Stump**, **Stumpf**, and **Stumpp**, a common pattern in Germanophone parish registers where scribes standardised nothing.
+Nine years later, on 28 April 1640, Caspar and Anna brought another boy to be christened, [Augustin](../people/augustin-stumpf.md). A man of that name lived at Buchackern, a hamlet of the parish, with his wife [Barbara Rutershauer](../people/barbara-rutershauer.md). He died there on 30 August 1713. The two are almost certainly the same person, though his marriage, which should name his father, has not been found.
 
-| Generation | Person | Place |
-|------------|--------|-------|
-| 17th c. | [Augustin Stumpf](../people/augustin-stumpf.md) | Buchackern birth; Sulgen death; parents' marriage Sulgen Reformed (F82) |
-| 17th c. | [Hans Jacob Stump (b. 1674)](../people/hans-jacob-stump-1674.md) | Sulgen |
-| Late 18th c. | [Hans Ulrich Stump](../people/hans-ulrich-stump.md) | Sulgen birth 1767, marriage 1792 |
-| Early 19th c. | [Hans Jacob Stump (b. 1800)](../people/hans-jacob-stump-1800.md) | Sulgen birth; marriage 25 Sep 1832 to [Jeanne Benigne Montagnon](../people/jeanne-benigne-montagnon.md) (canton Vaud) |
-| 1834 | [Marc Francois Stump](../people/marc-francois-stump.md) | Christening 10 March 1834, Erlen, Thurgau (FamilySearch; ark on Marc's person page) |
+The Stumps stayed in and around Sulgen for at least seven generations. Clerks wrote them down as Stump, Stumpf or Stumpp.
 
-Detail and citations: individual person pages and the [Estonian Biographical Center — Stump report (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md).
+Augustin's son [Caspar](../people/caspar-stump-1662.md) was christened in 1662. Caspar's younger brother [Hans Jacob](../people/hans-jacob-stump-1674.md), born in 1674, died at thirty-one. Caspar lived to sixty-seven, and the line runs on through his son [Hans Conrad](../people/hans-conrad-stump-1697.md), his grandson [Hans Konrad](../people/hs-konrad-stump.md) and his great-grandson [Hans Ulrich](../people/hans-ulrich-stump.md).
 
----
+Hans Ulrich was buried at Sulgen on 18 December 1807, aged about forty. He left a son of seven.
 
-## 2. From Thurgau to Tallinn — Marc François Stump
+## The shoemaker
 
-Marc François Stump was born in **1834** — but where, exactly, depends on which record you trust. The Swiss extract gives **Erlen, Thurgau, 10 March 1834** (*Markus Franz* Stump, per FamilySearch). The Tallinn Dome parish digest, quoted in the [Estonian Biographical Center report (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md), gives **16 February 1834 at Yverdon**, with a possible 10 March baptism note — and an explicit warning about Gregorian versus Julian dating between Switzerland and the Russian Empire.
+The boy was [Hans Jacob Stump](../people/hans-jacob-stump-1800.md), born on 15 June 1800 at Riedt, near Erlen. He grew up to be a shoemaker, and he was the one who left.
 
-What is certain is where he ended up. By **March 1865** Marc was sitting his examinations at the **University of Tartu** — French language and literature, with prescribed minors — earning a certificate for gymnasium teaching. From **1868** he was ***Oberlehrer*** of French at the **Tallinn government gymnasium**, the senior teaching post in the city's main secondary school. A Swiss Protestant from Thurgau, teaching French to Baltic German and Russian students in the capital of the Estonian governorate. His mother, Jeanne Bénigne Montagnon, was herself from Vaud, the French-speaking canton where he later died.
+On 25 September 1832 he married [Jeanne Bénigne Montagnon](../people/jeanne-benigne-montagnon.md). The wedding is in the books of Erlen, in German-speaking Thurgau. The bride came from Vaud, at the French-speaking end of the country.
 
-He built a life in Tallinn: property on **Tatari** and **Mere 123**, tenants (a bakery, a pharmacist), litigation with a neighbour named Mühlberg in 1900. Marc was **Reformed**; his wife was **Lutheran** — a confessional difference that the parish records duly noted.
+They settled at her end. In November 1835 "Jacob Stump, master shoemaker" told the public of Yverdon that he now had the ground floor of the former Bezencenet house, in the rue du Milieu. He would "neglect nothing to deserve their confidence".
 
-Full digest + PDF: [estonian-biographical-center-stump-report-2005.md](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) · [extract](../sources/corpus/estonian-biographical-center-stump-report-2005/extracted.pdf.md) · scan [Estonian Biographical Center PDF](../media/albums/henderson/Estonian%20Biographical%20Center%20-%20Stump%20family%20research%20report%202005-09-01.pdf).
+He was still advertising in 1851. He died in Yverdon in January 1883, aged eighty-two, and Jeanne Bénigne in the autumn of 1889, aged eighty-four.
 
----
+## Marc goes east
 
-## 3. Olga Caroline Erbe — a Baltic German marriage
+Their son [Marc François](../people/marc-francois-stump.md) was born on 10 March 1834 and christened at Erlen on 25 April, as Markus Franz. He grew up to teach French, and he went a very long way to do it.
 
-[Olga Caroline Erbe](../people/olga-caroline-erbe.md) was born **11 November 1844** in **St. Petersburg** and died **15 October 1894** in **Tallinn**. Through her the Stump household connected to two established Baltic German families.
+In March 1865 he sat his examinations at the University of Tartu, in the Baltic provinces of the Russian Empire. He was examined in French, its literature and the history of that literature, with religion, history, geography and arithmetic besides. He scored fours and fives out of five for French, and fours for the rest.
 
-Her father [Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md) was born in **Rakvere**, married in Tallinn in 1839, and held the post of **Domschloßvogt** — a cathedral-chapter administrative role (the primary appointment file has not been located). He died in **Riga** in 1872. Her mother [Emilie Ida Eylandt](../people/emilie-ida-eylandt.md) was born and died in Tallinn; the Eylandt–Busse parents married in **Viljandi** in 1799.
+By 1868 he was senior master of French, *Oberlehrer*, at the government gymnasium in Reval, the city now called Tallinn. In time he held the Russian civil rank of collegiate councillor.
 
-Marc and Olga married in **1868** in Tallinn (union F70 in the tree; EBC parish summary). His Reformed confession beside her Lutheran status is recorded in the same register entry. The marriage joined a Swiss immigrant teacher to the Baltic German civic world — a pattern of integration through professional standing that their son Étienne would repeat, in an entirely different country, a generation later.
+When he first came to the Baltic, and why, nobody has found out.
 
-**Independent biographies:** [sources/erbe-baltic-german-web-references.md](../sources/erbe-baltic-german-web-references.md) — BBLD for Hermann Eberhard Erbe; vault page [Eugen Edmund Erbe](../people/eugen-edmund-erbe.md) (deputy mayor of Reval / Tallinn) with Wikipedia / Wikidata links.
+## Olga
 
----
+On 22 June 1868 Marc married [Olga Caroline Erbe](../people/olga-caroline-erbe.md) in Reval. He was thirty-four and she was twenty-three. He was Reformed and she was Lutheran, and the parish books noted the difference.
 
-## 4. The Tallinn household and the road to Tehran
+Olga had been born in St Petersburg on 11 November 1844, into the German-speaking society that ran the Baltic towns. Her father, [Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md), came from Rakvere and held the office of *Domschloßvogt*, bailiff of the cathedral castle. Her mother, [Emilie Ida Eylandt](../people/emilie-ida-eylandt.md), was a master tailor's daughter from Reval, whose own parents had married at Viljandi in 1799.
 
-The EBC report lists five children baptised in the Tallinn Dome congregation: **[Jean Jacque](../people/jean-jacque-stump.md)** (died 1874 as an infant), **[Arthur Roger](../people/arthur-roger-stump.md)** (later Moscow and Berlin), **[Marguerite Emilie](../people/marguerite-emilie-stump.md)** (married [von Frey](../people/cuno-von-frey.md)), **[Antoinette](../people/antoinette-stump.md)** (died 1881), and **[Étienne Stump](../people/etienne-stump.md)** — born **7 March 1880** in Tallinn, per the parish digest.
+Hermann and Emilie had married in Reval in 1839. They died in the same year, 1872, he at Riga in January and she at Reval in July.
 
-By 1910, a Tallinn obituary for Étienne's aunt Louise already noted "Dr Etienne Stump and wife in Teheran." The son of a Swiss French teacher and a Baltic German Erbe had somehow ended up practising dentistry in Qajar Iran — the first link in what would become the Persia line of the family tree.
+Olga's brother [Eugen](../people/eugen-edmund-erbe.md) was still a law student when he stood godfather to one of her sons. He rose to be deputy mayor of the city.
 
-Sibling IDs confirmed: [Jean Jacque](../people/jean-jacque-stump.md) (`@I398@`), [Arthur Roger](../people/arthur-roger-stump.md) (`@I399@`), [Marguerite Emilie](../people/marguerite-emilie-stump.md) (`@I400@`), [Antoinette](../people/antoinette-stump.md) (`@I401@`).
+## The house in Tatari Street
 
-**Next generation (Iran):** [Étienne Stump](../people/etienne-stump.md); Persia narrative [saginian-burgess-bottin-stump.md](saginian-burgess-bottin-stump.md) (section 4).
+Marc and Olga had five children, all baptised at home. [Jean Jacque](../people/jean-jacque-stump.md), the eldest, died at four of a heart disorder. [Antoinette](../people/antoinette-stump.md) died of the same thing at seven. [Arthur Roger](../people/arthur-roger-stump.md) and [Marguerite Emilie](../people/marguerite-emilie-stump.md) grew up. The youngest, [Étienne](../people/etienne-stump.md), was born on 7 March 1880 at nine in the evening.
 
----
+The register of his baptism calls his father a teacher of French.
 
-## Evidence quick list
+The family owned a house in the city, probably the one in Tatari Street, and lived for a time at Mere 123. From 1894 Marc let part of the house to Magnus Grube's bakery, and from 1897 the basement went to a pharmacist named Treublut.
 
-- [Estonian Biographical Center — Stump report 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) (central for Tallinn career, property, children, Marc's death note)
-- Swiss Thurgau lines in the structured tree — unions F70, F71, F140–F142
-- [Structured family tree](../family-tree.json) — topology; vitals may be incomplete (see `meta.coverage` in that file)
+There was a tinning workshop too, and it was noisy. In 1900 a neighbour, Konstantin Mühlberg, sued Marc for disturbing his peace, and claimed 600 rubles.
 
----
+Olga did not live to hear it. She died on 15 October 1894.
+
+## Home to Yverdon
+
+At the end Marc went back to the town where his father had made shoes. He died at rue Haldimand 36 in Yverdon on 16 April 1903, at half past one in the morning. He was sixty-nine, and the cause was cancer of the kidney.
+
+Étienne was with the family in Yverdon. He reported the death that same day. The registrar sent word to Erlen, the family's old parish.
+
+The notice in the *Journal d'Yverdon* shows how far the Stumps had scattered. Roger and his wife and children were in Moscow. Marguerite had married [Cuno von Frey](../people/cuno-von-frey.md) the year before, and was at Wolmar in what is now Latvia. Other Stumps, and their Jaccard relations, were at Yverdon and Morges.
+
+The funeral left the house at four in the afternoon on 18 April.
+
+## The one who went to Tehran
+
+When Marc's sister [Louise](../people/luise-elizabeta-stump.md) died in 1910, the Tallinn papers named her mourners. Roger was in Moscow, and Marguerite and her husband at Limbaži. The last on the list were "Dr Etienne Stump and wife in Teheran".
+
+Roger lost his wife in Russia in 1920. In the autumn of 1922 he passed through Tallinn on a Swiss passport, stayed four days and left for Stockholm. He died in Berlin in 1935.
+
+Étienne had trained as a dentist in Chicago and found his way to Persia, where he became [dentist to the Shah](etienne-stump-reval-to-tehran.md). In 1909 he married [Henriette Bottin](../people/henriette-bottin.md), and their children were the next Stumps.
+
+Their son Jacques was born at Morges in 1920, while they were staying there. The Swiss clerk wrote down the father as a dentist, of Tehran in Persia. For his home commune he put Buchackern, where Augustin Stumpf had died two centuries before.
+
+## Pictures of the next generation
+
+![A damaged portrait from an album, labelled as Étienne](../media/docs/Etienne%20-%20Damaged%20vintage%20portrait%20man%20mustache%20bow%20tie%20suit%20album%20page.jpg)
+
+![Henriette Stump's passport, with her photograph and a family group. It gives her birthplace as Tehran and the year as 1886](../media/docs/Henriette%20Stump%20passport%20signalement%20born%20Tehran%201886%20photos%20pages%204-5.jpg)
+
+![Étienne and Henriette's son Robert with Molly White, whom he married in 1944](../media/images/portraits/robert-stump-molly-white.jpg)
+
+## The line, father to son
+
+| Name | Born or christened | Died or buried | Wife |
+|---|---|---|---|
+| [Blaesi Stump](../people/blaesi-stump.md) | about 1565 | 7 October 1629 | [Helena Bruewschwyler](../people/helena-bruewschwyler.md) |
+| [Caspar Stumpp](../people/caspar-stumpp.md) | 26 October 1596 | not known | [Anna Schuemperli](../people/anna-schuemperli.md) |
+| [Augustin Stumpf](../people/augustin-stumpf.md) | 28 April 1640 | 30 August 1713 | [Barbara Rutershauer](../people/barbara-rutershauer.md) |
+| [Caspar Stump](../people/caspar-stump-1662.md) | 27 November 1662 | 9 December 1729 | [Dorothea Brueschwiler](../people/dorothea-brueschwiler.md) |
+| [Hans Conrad Stump](../people/hans-conrad-stump-1697.md) | 30 May 1697 | about 1735 | [Elssbeth Straub](../people/elssbeth-straub.md) |
+| [Hans Konrad Stump](../people/hs-konrad-stump.md) | 30 October 1730 | about 1774 | [Anna Margaretha Jung](../people/anna-margaretha-jung.md) |
+| [Hans Ulrich Stump](../people/hans-ulrich-stump.md) | 25 October 1767 | 18 December 1807 | [Anna Margaretha Hagg](../people/anna-margaretha-hagg.md) |
+| [Hans Jacob Stump](../people/hans-jacob-stump-1800.md) | 15 June 1800 | January 1883 | [Jeanne Bénigne Montagnon](../people/jeanne-benigne-montagnon.md) |
+| [Marc François Stump](../people/marc-francois-stump.md) | 10 March 1834 | 16 April 1903 | [Olga Caroline Erbe](../people/olga-caroline-erbe.md) |
+| [Étienne Stump](../people/etienne-stump.md) | 7 March 1880 | 1 November 1951 | [Henriette Bottin](../people/henriette-bottin.md) |
+
+The boy christened in 1640 fits the man of Buchackern in age and place.
+
+## Evidence
+
+- Sulgen church books: [the christening of 1596 and the burials of 1629](../sources/corpus/sulgen-stump-1596-and-1629/reference.md), [Caspar's marriage](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md), [Blasius, 1631](../sources/corpus/blasius-stump-christening-1631/reference.md) and [Augustin, 1640 to 1713](../sources/corpus/sulgen-augustin-stump-1640-1713/reference.md)
+- [Later entries from Erlen and Sulgen](../sources/swiss-erlen-stump-parish-records.md), 1767 to 1834
+- [Jacob Stump's advertisement, 1835](../sources/corpus/1835-feuille-yverdon-jacob-stump-shoemaker/reference.md), and the notices of [his death](../sources/corpus/1883-journal-yverdon-jacob-stump-death/reference.md) and [his wife's](../sources/corpus/1889-journal-yverdon-jeanne-benigne-stump-death/reference.md)
+- [Tallinn research report, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): Marc's examinations, career, house and lawsuit, and the children ([text](../sources/corpus/estonian-biographical-center-stump-report-2005/extracted.pdf.md); [original](../media/albums/henderson/Estonian%20Biographical%20Center%20-%20Stump%20family%20research%20report%202005-09-01.pdf))
+- [Marriage register, 1868](../sources/corpus/1868-marriage-stump-erbe-tallinn-dome/reference.md) and [Étienne's baptism, 1880](../sources/corpus/1880-baptism-etienne-stump-tallinn/reference.md)
+- [Reference works on the Erbe family](../sources/erbe-baltic-german-web-references.md)
+- [Marc's death act](../sources/corpus/1903-yverdon-civil-death-marc-stump/translation-marc-stump-death-act.en.md) and [death notice](../sources/corpus/1903-journal-yverdon-marc-stump-death-notice/translation-marc-stump-death-notice.en.md), 1903
+- [Jacques's birth at Morges, 1920](../sources/corpus/1920-journal-morges-jacques-stump-birth/reference.md)
+
+The records disagree about Marc's birth. The Swiss christening entry gives 10 March 1834 and Erlen. His death act gives the same day but puts the birth at Yverdon. The Tallinn parish book has 16 February 1834 at Yverdon, with 10 March written underneath.
+
+Family memory sometimes calls the Stumps an Emmental family, from the canton of Bern. Every record found so far puts them in Thurgau.
 
 ## Open questions
 
-- Single image reconciling **Erlen 10 Mar 1834** vs **Yverdon / Feb–Mar 1834** in Tallinn book.
-- Burial place in Yverdon after the funeral of 18 April 1903. The civil death act of 16 April does not name the cemetery.
-- **Jeanne Montagnon** — the Vaud parish of her baptism (1805) is not yet identified.
-- **Hermann Erbe** — archival shelf mark for Domschloßvogt duties.
-- Eight Tallinn real-estate files listed in EBC — not yet ingested as separate scans.
+- Who was the father named at Augustin's marriage, about 1661?
+- Where in Yverdon was Marc buried? His death act does not name the cemetery.
+- What do the eight Tallinn files on the family's property say?
+- What exactly was Hermann Erbe's office, and when was he appointed?
+
+## Related
+
+- [From Reval to Tehran](etienne-stump-reval-to-tehran.md): Étienne's life
+- [Saginian, Burgess, Bottin and Stump](saginian-burgess-bottin-stump.md): the family in Persia
+- [The Persian families](../topics/persia.md)

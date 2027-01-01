@@ -20,7 +20,7 @@ Anna Heinrich was the daughter of [Johannes Heinrich](johannes-heinrich.md) and 
 
 ## Evidence
 
-- **Tree id:** **I152** — unions **F76**, **F78**; FamilySearch **KZR1-Y8S**.
+- Listed in the FamilySearch shared tree (person KZR1-Y8S).
 
 ## Open questions
 

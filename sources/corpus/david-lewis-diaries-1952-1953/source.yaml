@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1952-1953
+title: "David Lewis's diaries, 1952 and 1953"
+date: "1952/1953"
+place: "Lusaka and Fort Jameson, Northern Rhodesia"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage claims, car prices, court clerks' names and household sums are summarised, not copied in full.

@@ -1,0 +1,11 @@
+id: krugov-nechitailov-persian-army-saginov
+title: "Krugov and Nechitailov, The Persian Army in the Wars with Russia 1796-1828, and Pylkov, The Russian Regiment of the Shah's Guard: David and Zaal Saginov"
+remote:
+  primary_pdf_url: https://www.militera.org/books/pdf/h/krugov_nechitaylov01.pdf
+  webpage_url: https://roskav.ru/bez-rubriki/russkij-polk-shahskoj-gvardii/
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Book read from the PDF, page 94 and note 616 on printed p. 233; PDF not kept. Article read as a web page."
+files:
+  reference: reference.md

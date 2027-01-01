@@ -1,45 +1,86 @@
 {
   "hero": {
     "title": "From Thurgau to Tallinn",
-    "subtitle": "A Swiss French teacher in the Baltic provinces of the Russian Empire",
-    "era": "1674 – 1910"
+    "subtitle": "The Stumps, from a Swiss village to the Russian Empire",
+    "era": "1565 – 1920",
+    "image": "media/context/reval-tallinn/aivazovsky-reval-1845.jpg"
   },
-  "scrollyStepCount": 4,
+  "scrollyStepCount": 8,
   "steps": [
     {
-      "era": "17th – 19th century",
+      "era": "1565 – 1631",
       "media": {
-        "src": "media/docs/Etienne - Damaged vintage portrait man mustache bow tie suit album page.jpg",
-        "alt": "Damaged vintage portrait from a family album — a young Stump man with bow tie and suit, creased and faded",
-        "caption": "The Stumpf patriline — Reformed parishes in Sulgen, Erlen, and Buchackern, northeastern Thurgau",
-        "focal": [0.5, 0.35]
+        "src": "media/context/thurgau-switzerland/thurgau-landscape.jpg",
+        "alt": "View over Sulgen and Erlen towards Lake Constance",
+        "caption": "Sulgen in front, Erlen in the middle and Lake Constance behind, in 2005. Photo: Monika Nagel, CC BY-SA 3.0",
+        "focal": [
+          0.3,
+          0.7
+        ]
       }
     },
     {
-      "era": "1834 – 1903",
+      "era": "1640 – 1807",
+      "media": {
+        "src": "media/context/swiss-landscapes/gude-lake-constance-1882.jpg",
+        "alt": "Painting of Lake Constance, 1882",
+        "caption": "Lake Constance, on the edge of Thurgau, painted by Hans Gude in 1882"
+      }
+    },
+    {
+      "era": "1800 – 1889",
+      "media": {
+        "src": "sources/corpus/1835-feuille-yverdon-jacob-stump-shoemaker/images/notice.png",
+        "alt": "Newspaper notice in French by Jacob Stump, master shoemaker",
+        "caption": "Jacob Stump's advertisement in the Yverdon paper, November 1835"
+      }
+    },
+    {
+      "era": "1834 – 1868",
+      "media": {
+        "src": "media/context/reval-tallinn/aivazovsky-reval-1845.jpg",
+        "alt": "Painting of sailing ships off Reval, with the church spires and castle hill behind",
+        "caption": "Reval, now Tallinn, painted by Ivan Aivazovsky in 1845, some twenty years before Marc taught there"
+      }
+    },
+    {
+      "era": "1868",
+      "media": {
+        "src": "media/docs/tallinn-stump/1868-marc-stump-olga-erbe-marriage-tallinn.jpg",
+        "alt": "Handwritten marriage list of 1868 in German",
+        "caption": "The marriage list of 1868. Marc and Olga are entry 6, on the left page",
+        "focal": [
+          0.25,
+          0.6
+        ]
+      }
+    },
+    {
+      "era": "1869 – 1900",
+      "media": {
+        "src": "media/docs/tallinn-stump/1880-etienne-stump-baptism-tallinn.jpg",
+        "alt": "Handwritten baptism register of 1880 in German",
+        "caption": "The baptism register of 1880. Étienne is entry 15"
+      }
+    },
+    {
+      "era": "1903",
+      "media": {
+        "src": "sources/corpus/1903-journal-yverdon-marc-stump-death-notice/images/printed-p2-marc-stump-death-notice.png",
+        "alt": "Printed death notice of Marc Stump in French",
+        "caption": "The family's notice in the Journal d'Yverdon, 18 April 1903. It misprints the day of death as the 19th"
+      }
+    },
+    {
+      "era": "1903 – 1920",
       "media": {
         "src": "media/images/portraits/etienne-stump-henriette-bottin-burgess-family.jpg",
-        "alt": "Étienne Stump and Henriette Bottin Burgess with family",
-        "caption": "Marc François Stump — Oberlehrer of French, Tallinn gymnasium",
-        "focal": [0.45, 0.2]
-      }
-    },
-    {
-      "era": "1844 – 1894",
-      "media": {
-        "src": "media/docs/Henriette Stump passport signalement born Tehran 1886 photos pages 4-5.jpg",
-        "alt": "Henriette Stump's passport — signalement page with personal photographs, born Tehran 1886, signed in her hand",
-        "caption": "Olga Caroline Erbe — born St. Petersburg, married in Tallinn, connecting the Baltic German civic world to a Swiss teacher's household",
-        "focal": [0.55, 0.3]
-      }
-    },
-    {
-      "era": "1874 – 1910",
-      "media": {
-        "src": "media/images/portraits/robert-stump-molly-white.jpg",
-        "alt": "Stump family descendants",
-        "caption": "Five children in the Tallinn Dome — and one who left for Tehran",
-        "focal": [0.5, 0.2]
+        "alt": "Étienne and Henriette Stump in a garden with two small boys and two dogs",
+        "caption": "Marc's youngest son, Étienne, with his wife Henriette and their sons Robert and Theo, in about 1912",
+        "focal": [
+          0.45,
+          0.2
+        ]
       }
     }
   ]

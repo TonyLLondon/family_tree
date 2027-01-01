@@ -22,23 +22,30 @@ portrait: "media/images/portraits/robert-stump-molly-white.jpg"
 
 # Maureen Catherine Finbarr White
 
-**Molly** White carried **Anglo-India** in her bones—born **2 June 1919** at **Madras**, christened there **8 June** the same week the peace treaties still shivered across Europe. She was daughter of [Gerald Sebastian White](gerald-sebastian-white.md) and [Mary O’Shea](mary-oshea.md), and in time wife to **[Robert Marc Murard Stump](robert-marc-murard-stump.md)**, the **Tehran-born** son of a Swiss–Baltic dentist who had made **Qajar** teeth fashionable. Their daughter **[Kitty / Catherine](catherine-stump.md)** is the path to [Anthony Robert Lewis](anthony-robert-lewis.md).
+Everyone called her Molly. She was born in India to Irish parents, taught in England during the Second World War, and married a painter who had been born in Tehran.
 
-Family memory sets the courtship in **wartime Essex**—two **teachers** in the same pressured English spring, continents away from the heat she’d first known. She outlived Robert by nearly a decade, dying **29 August 2006** at **Kingston upon Thames**, Surrey—the Thames-side sprawl a long way from the Coromandel coast, but still inside the same British civil register.
+![Molly White and Robert Stump](../media/images/portraits/robert-stump-molly-white.jpg)
 
-## Family
+She was born in Madras on 2 June 1919 and christened there on 8 June. Her father, [Gerald White](gerald-sebastian-white.md), was a solicitor who became Registrar of the High Court. Her mother, [May O'Shea](mary-oshea.md), came from Monkstown in County Cork. Gerald had been born in India too, the son of an army surgeon.
 
-- Parents: [Gerald Sebastian White](gerald-sebastian-white.md); [Mary O'Shea](mary-oshea.md).
-- Husband: [Robert Marc Murard Stump](robert-marc-murard-stump.md).
-- Children: [Catherine Stump](catherine-stump.md) and siblings — not yet on individual pages.
+By September 1939, when war had just begun, Molly was living with her parents in East Sheen, on the edge of London. She was twenty, single and a trained teacher. Someone has written her married name, Stump, above the entry.
+
+She met [Robert Stump](robert-marc-murard-stump.md) in Essex during the war. He was a teacher as well as a painter, the son of a Swiss dentist who had looked after the teeth of the Shah of Persia. They married on 19 August 1944.
+
+They had four children: Roland, Monica, Susan and [Catherine](catherine-stump.md), who was called Kitty. Kitty was born in 1949, and grew up in Geneva. The Lewis family of today descends from her.
+
+A photograph taken in Geneva in the early 1950s shows Molly in the back row, in glasses, with baby Mongie, who must be Monica, in her arms. Her father stands beside her, then Robert, and Mary White is at the far left. On Molly's other side are an au pair and, at the far right, her mother. Susan, Kitty and Roland are in front.
+
+![The White and Stump families in Geneva, early 1950s](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg)
+
+Robert died in Lausanne in 1997. Molly died on 29 August 2006 at Kingston upon Thames, in Surrey, a few miles from the house in East Sheen. She was eighty-seven.
+
+Through her father's family she came from [several royal lines](../topics/nearest-royal-ancestors.md), among them that of Brian Boru, High King of Ireland.
 
 ## Evidence
 
-- Context for White line: [1939 Register–style household page](../media/docs/1939%20Register%20style%20household%20page%20Prosser%20Stewart%20White%20Pallett%20closed%20records%20redactions.png); [1911 Ireland census PDF — Whites](../media/docs/census%20for%20whites%20in%201911%20in%20ireland.pdf).
-- **Tree id:** **I10**.
-- [White and Stump families, Geneva, c. 1953](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg) — Molly in back row holding Mongie, between Gerald White and an au pair. Front: Susan, Kitty, Roland. Source: Charlie Ginnane photocopy via Barbara Cantwell.
-- **Wartime Essex, teaching, meeting Robert** — family account (2026); tie to school or service records when images surface.
-
-## Open questions
-
-- Madras birth/baptism scan in `media/docs/` (optional).
+- [Register of September 1939](../sources/corpus/1939-register-white-household-east-sheen/reference.md) ([scan](../media/docs/1939%20Register%20style%20household%20page%20Prosser%20Stewart%20White%20Pallett%20closed%20records%20redactions.png)): Maureen C. White, "Trained Teacher", with her parents.
+- How she met Robert is a family account, given in 2026.
+- [The Whites and the Stumps in Geneva](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg): from Charlie Ginnane's photocopy, by way of Barbara Cantwell.
+- [Census of 1911](../media/docs/census%20for%20whites%20in%201911%20in%20ireland.pdf): her father's parents, in Tralee.
+- Her dates come from the family tree. Neither her birth nor her baptism at Madras has been seen in a register.

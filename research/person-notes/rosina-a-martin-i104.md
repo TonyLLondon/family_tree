@@ -43,3 +43,10 @@ Tree id **I104** — marriage **F51**. Union **F113** (Thomas Martin / Elizabeth
 - **Peter Martin's first wife:** Died between ~1872 (Peter Jr born) and ~1876 (before Clara arrived). Name unknown. Death record would be in the Bromley/Dartford district.
 - **Peter's birthplace discrepancy:** Sevenoaks (1881) vs Woolwich (1891). A baptism or birth record would resolve.
 - **Clara Webb's parents:** Born ~1854, Chelsfield, Kent. Not yet traced.
+
+## Readings corrected from the scans, 31 December 2026
+
+- The 1891 census gives Rosina's age as 6 months and spells her name "Rosena". She was born about October 1890. The 1921 census gives her age as 30 years.
+- The household had six sons, which settles the note above about seven brothers: James and Samuel had left home.
+- The marriage date on Archibald's form reads 25.10.11, and his next-of-kin address 30 St Anne Road, Southend.
+- The Holloway address comes from the pension card. The RAF form names only Southend.

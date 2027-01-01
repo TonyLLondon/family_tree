@@ -1,35 +1,43 @@
 ---
-name: Jane Morgan
+name: Jane Thomas
 treeId: I414
 born: ~1828
 birth_place: Dowlais, Glamorgan, Wales
 sex: female
+father: evan-thomas-dowlais
+mother: mary-thomas-dowlais
 spouses:
   - keziah-morgan
 children:
   - mary-morgan
 ---
 
-# Jane Morgan
+# Jane Thomas, later Morgan
 
-**Jane** was born about **1828** at **Dowlais**, Merthyr Tydfil, Glamorganshire. She married [Keziah Morgan](keziah-morgan.md) (b. 7 Mar 1824, Nantyglo, Aberystruth, Monmouthshire), a collier who had moved from the western Monmouthshire ironworks valleys to the Merthyr area by the late 1840s.
+Jane Thomas was born about 1828 at Dowlais, the ironworks town above Merthyr Tydfil. She was the wife of [Hezekiah Morgan](keziah-morgan.md), a collier, and the grandmother of [Lily Cushen](elizabeth-lilian-cushen.md).
 
-The couple settled on **Pond Street** in Dowlais, where they raised at least six children. The [1871 census](../media/docs/1871-census-keziah-morgan-household-dowlais-rg10-5397.jpg) records the household: Keziah (44, head, collier, born Blaina), **Jane** (43, wife, born Dowlais), and children [Mary](mary-morgan.md) (17), Margaret (16), Ann (12), Elizabeth (7), Jane (5), and Samuel (2).
+Her [marriage at Dowlais](../sources/corpus/1853-marriage-hezekiah-morgan-jane-thomas-dowlais/reference.md) on 4 July 1853 names her father, [Evan Thomas](evan-thomas-dowlais.md). Her mother was [Mary](mary-thomas-dowlais.md), from Carmarthenshire. Evan and Mary Thomas had a daughter Jane born on 5 April 1828 and baptised at Dowlais. In 1851 a Mary Thomas was living at Merthyr Tydfil with her daughter Jane, about 23, and son Samuel, about 19.
 
-Jane's maiden name remains unknown. An earlier family tree called her Amelia; the 1871 census gives Jane.
+Jane and Hezekiah had at least seven children, all born at Dowlais. In 1861 they lived at Cae Harris with the first three. In [1871](../media/docs/1871-census-keziah-morgan-household-dowlais-rg10-5397.jpg) she was 43, and six were at home at 16 Back of Caeharris: [Mary](mary-morgan.md), 17, Margaret, 16, Ann, 12, Elizabeth, 7, Jane, 5, and Samuel, 2. Hezekiah was born the next year or so.
+
+By [1891](../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg) she was a widow of 63 in two rooms at 16 Pond Street. Hezekiah, 19 and single, was head of the house, and he and Samuel, 21, were coal miners. A granddaughter, Mary J. Cushion, 13, was with them. Mary and her husband [David Cushen](david-cushen.md) lived next door with the rest of their children. Jane spoke only Welsh, while young Hezekiah and the granddaughter spoke English as well.
+
+She was still alive on 31 March 1901, aged about 73, living with her son Hezekiah and his wife, another Jane.
 
 ## Family
 
-- Husband: [Keziah Morgan](keziah-morgan.md) (b. 7 Mar 1824, Nantyglo, Aberystruth; collier).
-- Children: [Mary](mary-morgan.md) (~1854), Margaret (~1855), Ann (~1859), Elizabeth (~1864), Jane (~1866), Samuel (~1869).
-
-## Evidence
-
-- [1871 census — Dowlais Ward](../media/docs/1871-census-keziah-morgan-household-dowlais-rg10-5397.jpg) — RG 10/5397, p. 200. Jane Morgan, wife, age 43, born Dowlais.
-- **Tree id:** **I414** — union **F187**.
+- Father: [Evan Thomas](evan-thomas-dowlais.md)
+- Mother: [Mary Thomas](mary-thomas-dowlais.md)
+- Husband: [Hezekiah Morgan](keziah-morgan.md), born at Blaenavon about 1827, died between 1881 and 1891
+- Children: [Mary](mary-morgan.md) (about 1854), Margaret (about 1855), Ann (about 1859), Elizabeth (about 1864), Jane (about 1866), Samuel (about 1869) and Hezekiah (about 1872)
 
 ## Open questions
 
-- Maiden name — GRO marriage certificate for Keziah Morgan (pre-1854, Merthyr Tydfil district) would give her father's name and surname.
-- Death date and place.
-- 1841 and 1851 census appearances.
+- When did she die? It was after March 1901.
+
+## Evidence
+
+- [Her marriage, the baptism, and the censuses of 1851, 1861, 1881 and 1901](../sources/corpus/1853-marriage-hezekiah-morgan-jane-thomas-dowlais/reference.md), all from indexes
+- [1871 census, Dowlais](../sources/corpus/1871-census-keziah-morgan-household-dowlais/transcription.md)
+- [1891 census, Pond Street, Dowlais](../sources/corpus/1891-census-david-cushen-household-dowlais/transcription.md)
+- An older family tree called her Amelia. Every record found says Jane.

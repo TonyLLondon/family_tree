@@ -4,7 +4,7 @@
 
 Hand-maintained list of **outstanding** sources (`open`, `partial`, `blocked` only). Remove rows when ingested or dropped; do not archive `closed` rows in this file. **Do not list held corpus here** — see [`../master-source-list.md`](../master-source-list.md) and `sources/corpus/`.
 
-Narrative playbooks stay in [`../wishlist/`](../wishlist/). Add a row when you commit to tracking a named source; link with `legacy_ref`.
+Narrative playbooks stay in [the wishlist](../wishlist/). Add a row when you commit to tracking a named source; link with `legacy_ref`.
 
 **Policy:** [policies/acquisition-queue.md](../../policies/acquisition-queue.md) · **Live views:** `.venv/bin/python scripts/acquisition_queue_report.py` · P1 table retired: [research/acquisition-frontier.md](../../research/acquisition-frontier.md)
 

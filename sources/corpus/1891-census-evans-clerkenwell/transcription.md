@@ -25,7 +25,7 @@ The scan gives the address as 263 Rosoman Buildings, Clerkenwell (schedule 850).
 |---|------|-------------|-----------|-----|-----|------------|------------|
 | 1 | W. Evans | Head | Married | 33 | M | Brass Dresser | London |
 | 2 | D. Evans | Wife | Married | 30 | F | — | London |
-| 3 | D. Evans | Daughter | — | 12 | F | — | London |
+| 3 | D. Evans | Daughter | — | 10 | F | — | London |
 | 4 | W. Evans | Son | — | 9 | M | — | London |
 | 5 | K. Evans | Daughter | — | 3 | F | — | London |
 | 6 | B. Evans | Son | — | 1 | M | — | London |
@@ -48,8 +48,8 @@ This is [William Evans](../../people/william-evans-i289.md) (I289) and [Dorothea
 
 | Index initial | Age | Born | Identification | Notes |
 |--------------|-----|------|---------------|-------|
-| D. (daughter) | 12 | ~1879 | **Dorothea** | First child, born within months of the Q4 1878 marriage. The 1901 Census records her age as 19 (implying ~1882) — a common age understatement. By 1911 she had left the household. |
-| W. (son) | 9 | ~1882 | **William Henry** | Garment clerk by 1901; still at home in 1911. Our previous estimate (~1883) is close. |
+| D. (daughter) | 10 | ~1881 | **Dorothea** | The age was first transcribed as 12; the scan reads 10. She is not with her parents in April 1881, and is 19 in 1901, so she was born about 1881. By 1911 she had left the household. |
+| W. (son) | 9 | ~1882 | **William Henry** | Carrier's clerk in 1901, Rescue Society clerk in 1911; still at home in 1911. Our previous estimate (~1883) is close. |
 | K. (daughter) | 3 | ~1888 | Probably **Louisa** | Birth year matches Louisa (~1888) from the 1901 Census. The initial "K" may be a Findmypast misread of the handwriting, or Louisa may have had a first name beginning with K not used in later records. |
 | B. (son) | 1 | ~1890 | Probably **Herbert** | Birth year matches Herbert (~1890) from the 1901 Census. The initial "B" may be a Findmypast misread. |
 
@@ -73,7 +73,7 @@ The family is still in **Clerkenwell** in 1891 — the parish where William was 
 |-------------|---------|-------------|
 | W. Evans (head) | I289 | [william-evans-i289.md](../../people/william-evans-i289.md) |
 | D. Evans (wife) | I578 | [dorothea-knecht.md](../../people/dorothea-knecht.md) |
-| D. Evans (daughter) | — | Dorothea Evans (~1879), not in tree |
+| D. Evans (daughter) | — | Dorothea Evans (~1881), not in tree |
 | W. Evans (son) | — | William Henry Evans (~1882), not in tree |
 | K. Evans (daughter) | — | Probably Louisa Evans (~1888), not in tree |
 | B. Evans (son) | — | Probably Herbert Evans (~1890), not in tree |

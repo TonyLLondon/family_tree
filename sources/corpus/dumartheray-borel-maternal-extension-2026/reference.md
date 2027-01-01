@@ -218,4 +218,4 @@ The research establishes that both sides of Marc François Stump's ancestry repr
 
 This maternal line extension, combined with the concurrent paternal MONTAGNON research, establishes **Jeanne Bénigne Montagnon** as the confluence of multiple **documented multi-generational Swiss Reformed Protestant families** rather than isolated immigrant lines. The evidence supports **300+ years of continuous Swiss heritage** on both sides, significantly enriching the ancestral foundation leading to Marc François Stump and modern descendants.
 
-**Files:** [dumartheray-borel-family-extension](reference.md)
+

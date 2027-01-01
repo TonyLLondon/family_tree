@@ -43,7 +43,7 @@ The surname is transcribed as **Griffis** throughout — a common variant of Gri
 
 ### Margaret's birthplace
 
-The 1841 census did not require a specific birthplace, only whether the person was born in the same county ("Y" for yes) or not. Margaret's column is left blank (neither Y nor N), making it ambiguous. The [1851 census](../1851-census-griffiths-household-llywell-ho107-2489/transcription.md) would reveal she was born in **Cayo, Carmarthenshire** — not Brecknockshire.
+The 1841 census did not require a specific birthplace, only whether the person was born in the same county ("Y" for yes) or not. Margaret's column is left blank (neither Y nor N), making it ambiguous. The [1851 census](../1851-census-griffiths-household-llywell/transcription.md) would reveal she was born in **Cayo, Carmarthenshire** — not Brecknockshire.
 
 ## FMP record IDs
 

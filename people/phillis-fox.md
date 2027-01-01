@@ -22,7 +22,6 @@ Phillis Fox married [Nicholas Stackpole](nicholas-stackpole.md), a merchant of L
 
 - [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): named as wife in Nicholas Stackpole's will of 1622.
 - [Stacpoole pedigree](../sources/corpus/archer-family-stacpoole-pedigree/reference.md): gives her surname as Fox.
-- Tree id: I375, union F176.
 
 ## Open questions
 

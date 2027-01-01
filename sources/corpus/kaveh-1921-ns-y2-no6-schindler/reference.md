@@ -9,7 +9,7 @@
 |-------|------|
 | **Scan (Commons)** | [media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf](../../../media/publications/persia-iran/kaveh-ns-y2-no6-1921.pdf) |
 | **Wikimedia** | [upload.wikimedia.org — Kāveh NS y2 no. 6](https://upload.wikimedia.org/wikipedia/commons/c/c9/%DA%A9%D8%A7%D9%88%D9%87%D8%8C_%D8%AF%D9%88%D8%B1%D9%87%D9%94_%D8%AC%D8%AF%DB%8C%D8%AF%D8%8C_%D8%B3%D8%A7%D9%84_%D8%AF%D9%88%D9%91%D9%85%D8%8C_%D8%B4%D9%85%D8%A7%D8%B1%D9%87%D9%94_%DB%B6%D8%8C_%DB%B2%DB%B8_%D8%AF%DB%8C_%DB%B1%DB%B2%DB%B9%DB%B0_%DB%8C%D8%B2%D8%AF%DA%AF%D8%B1%D8%AF%DB%8C%D8%8C_%DB%B1_%D8%B4%D9%88%D8%A7%D9%84_%DB%B1%DB%B3%DB%B3%DB%B9_%D9%82%D9%85%D8%B1%DB%8C%D8%8C_%DB%B8_%DA%98%D9%88%D8%A6%D9%86_%DB%B1%DB%B9%DB%B2%DB%B1_%D9%85%DB%8C%D9%84%D8%A7%D8%AF%DB%8C.pdf) |
-| **IRDC (same issue)** | [01M5ESHVDQS2YMGM8K7C8EK1PJ](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · title **1300/03/18** · **20** pages |
+| **IRDC (same issue)** | [Iran Press Archive record](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · title **1300/03/18** · **20** pages |
 
 ## Schindler memorandum (press history)
 
@@ -21,7 +21,7 @@ Taqizadeh’s essay “تاریخ روزنامه‌نگاری در ایران”
 | [translation-schindler-burgess.en.md](translation-schindler-burgess.en.md) | English |
 | **Facsimile** | [kaveh-ns-y2-no6-p15-schindler-burgess.jpg](../../../media/docs/kaveh-1921/kaveh-ns-y2-no6-p15-schindler-burgess.jpg) (IRDC p. 17) |
 
-**Cross-refs:** Shorter duplicate transcription under [irdc-edward-burgess-press-historiography](../irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md); *Yadgar* 1324 reprint with **extra** Mohammad Shah / warehouse scene → [transcription-yadgar-1324](../irdc-edward-burgess-press-historiography/transcription-yadgar-1324-01M5AQBP.fa.md).
+**Cross-refs:** Shorter duplicate transcription under [irdc-edward-burgess-press-historiography](../irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md); *Yadgar* 1324 reprint with **extra** Mohammad Shah / warehouse scene → [Yadgar transcription, 1324](../irdc-edward-burgess-press-historiography/transcription-yadgar-1324-01M5AQBP.fa.md).
 
 ## Warehouse verdict (Dec 2025)
 

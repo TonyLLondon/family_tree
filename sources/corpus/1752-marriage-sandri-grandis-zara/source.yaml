@@ -1,0 +1,23 @@
+id: 1752-marriage-sandri-grandis-zara
+title: "Giacomo Sandri at Zara — marriages 1734 and 1752; baptisms of Cattarina, 1753, and Perina, 1755"
+date: "1752-09-18"
+place: "Cathedral of St Anastasia (Sv. Stošija), Zara"
+kind: pages
+register: "Sv. Stošija — marriages 1706–1739 and 1740–1768; births 1727–1761"
+repository: "Archdiocese of Zadar; filmed by FamilySearch"
+remote:
+  collection: "Croatia, Church Books, 1516-1994 (2040054)"
+  catalog: 664761
+  dgs: "005494420"
+  image: 196
+  marriage_1734_image: 64
+  births_dgs: "005494402"
+  births_images: [497, 529]
+  deaths_dgs: "005494415"
+  death_1750_image: 482
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+files:
+  media_reference: media/docs/zara-sandri/marriage-sandri-grandis-1752-09-18-page.jpg
+  reference: reference.md

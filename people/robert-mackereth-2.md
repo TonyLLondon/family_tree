@@ -9,17 +9,12 @@ children:
 
 # Robert Mackereth (senior)
 
-Robert Mackereth (senior) was father of [Robert Mackereth](robert-mackereth.md). The working tree flags birth and death without dates or places; the household record for this line names no wife.
-
-## Family
-
-- Children include [Robert Mackereth](robert-mackereth.md).
+Robert Mackereth the elder appears in the family tree as the father of [Robert Mackereth](robert-mackereth.md) of Kendal, who is said to have been born in 1559. The tree gives him no dates, no home and no wife, and no record of him has been found.
 
 ## Evidence
 
-- **Tree id:** **I98** — union **F48**.
-- **Searched, no record found:** the tree gives no dates or places for him. No Kendal or Westmorland record under his name was found in the free index of non-parochial registers, which has London marriages under the name only, or in printed sources on the Internet Archive. See the [search log](../sources/corpus/grave-mackereth-free-index-search-2026/reference.md).
+- [A search of the free register index and of printed sources](../sources/corpus/grave-mackereth-free-index-search-2026/reference.md) found no Robert Mackereth of the right time in Kendal or the rest of Westmorland. The index has the name only in London marriages of the eighteenth century.
 
 ## Open questions
 
-- Earlier **Mackereth** generation in **Westmorland** visitations (treat compilations as secondary).
+- Is there any record of him? The earliest Kendal registers and wills are the likeliest place.

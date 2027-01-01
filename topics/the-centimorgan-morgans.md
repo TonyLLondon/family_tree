@@ -5,110 +5,103 @@ card_focal: [0.5, 0.25]
 
 # The centiMorgan Morgans
 
-[Thomas Morgan](../people/thomas-morgan-nantyglo.md) and [William Morgan](../people/william-morgan-llanfairarybryn.md) were **brothers**, both baptised at Llywel parish church in Breconshire — Thomas on 15 February 1794, William on 15 September 1795. Their father was [Morgan Morgans](../people/morgan-morgans-llywel.md), their mother was [Lettice](../people/lettuce-llywel.md). The brothers took entirely different paths in life: Thomas walked thirty miles south-east to the ironworks at Nantyglo and became a miner; William crossed one parish boundary to Llanfairarybryn and became a farmer on 263 acres.
+When [Samuel Lewis](../people/samuel-lewis.md) married [Lily Cushen](../people/elizabeth-lilian-cushen.md) at Merthyr Tydfil in the last months of 1917, both had Morgans in the family. His grandmother was born a Morgan, and so was her mother. The family tree used to trace both lines to one couple, [Morgan Morgans](../people/morgan-morgans-llywel.md) and his wife [Lettice](../people/lettuce-llywel.md), who had two sons baptised at Llywel in Breconshire in the 1790s. That would make Samuel and Lily third cousins.
 
-Five generations later, their descendants married each other. [Samuel Lewis](../people/samuel-lewis.md) and [Lily Cushen](../people/elizabeth-lilian-cushen.md) wed in Merthyr Tydfil in 1917 without knowing they were **third cousins** — that they shared the same great-great-grandparents, **Morgan Morgans** and **Lettice** of Llywel. Their son [David John Lewis](../people/david-john-lewis.md), born in 1918 at Aberdare, carries this couple's blood from both sides of his family.
+The records do not bear this out. Samuel's descent from the couple is likely, though not proved. Lily's rests on the baptism of a child who turns out to have been a girl, and cannot have been her grandfather. Unless new evidence is found, the two families shared a common surname and nothing more.
 
-Lettice's maiden name is unknown. No marriage record for Morgan Morgans and Lettice has been found.
+## Two brothers
 
-## The evidence
+[Thomas Morgan](../people/thomas-morgan-nantyglo.md) was baptised at Llywel on 15 February 1794, and [William Morgan](../people/william-morgan-llanfairarybryn.md) on 15 September 1795. The register names the same parents both times:
 
-Two entries in the Llywel parish register, eighteen months apart, name the same parents:
+| Child | Baptised at Llywel | Father | Mother |
+|-------|-------------|--------|--------|
+| Thomas Morgan | 15 Feb 1794 | Morgan Morgans | Lettice |
+| William Morgan | 15 Sep 1795 | Morgan Morgans | Lettuce |
 
-| Child | Baptism date | Parish | Father | Mother | FMP ID |
-|-------|-------------|--------|--------|--------|--------|
-| **Thomas Morgan** | 15 Feb 1794 | Llywel, Breconshire | Morgan Morgans | **Lettice** | `R_732790425` |
-| **William Morgan** | 15 Sep 1795 | Llywel, Breconshire | Morgan Morgans | **Lettuce** | `R_732790335` |
+*Lettice* and *Lettuce* are spellings of one name. Nineteen months separate the baptisms, so the two boys were almost certainly brothers.
 
-Same parish, same register batch (C08147-1), same FamilySearch place ID (10578868). The mother's name is spelled *Lettice* on Thomas's record and *Lettuce* on William's — the same name with normal 18th-century spelling variation.
+The tree matches them with two grown men. One was a miner in 1824 at the ironworks town of Nantyglo, in Monmouthshire, about thirty miles south-east of Llywel. The other farmed at Llanfairarybryn, the next parish to Llywel, in Carmarthenshire. In 1851 he had 263 acres, 90 of them arable and 173 mountain land.
 
-Morgan Morgans himself was baptised at Llywel on 27 December 1776, son of **Morgan** and **Rachel** — the patronymic naming convention (Morgan son of Morgan) still in use in the Brecon Beacons at the end of the eighteenth century. He was 17 when Thomas was born and 18 when William arrived.
-
-## How the lines descend
+## The two lines
 
 ```mermaid
 graph TD
-    MM["Morgan Morgans<br/>bap. 1776, Llywel"]
-    LT["Lettice<br/>maiden name unknown"]
-    MM --- F243["⚭ marriage unknown"]
-    LT --- F243
+    MM["Morgan Morgans<br/>and Lettice<br/>Llywel"]
 
-    F243 --> TM["Thomas Morgan<br/>bap. 1794, Llywel<br/>miner → moulder<br/>Nantyglo"]
-    F243 --> WM["William Morgan<br/>bap. 1795, Llywel<br/>farmer, 263 acres<br/>Llanfairarybryn"]
+    MM -.->|possible| TM["Thomas Morgan<br/>miner, Nantyglo<br/>m. 1823 Charlotte Davies"]
+    MM -.->|likely| WM["William Morgan<br/>farmer, Llanfairarybryn<br/>m. 1831 Sarah Watkins"]
 
-    TM --- F217["⚭ 1823"]
-    CD["Charlotte Davies<br/>Aberystruth"] --- F217
-    F217 --> KM["Keziah Morgan<br/>b. 1824, Nantyglo<br/>collier, Dowlais"]
+    TM --> KG["Keziah Morgan<br/>a daughter<br/>b. 1824, Nantyglo"]
+    HM["Hezekiah Morgan<br/>b. about 1827, Blaenavon<br/>collier, Dowlais"]
+    JM["John Morgan<br/>probably of Blaenavon"]
 
-    KM --- F187["⚭"]
-    JM["Jane<br/>b. ~1828, Dowlais"] --- F187
-    F187 --> MaryM["Mary Morgan<br/>b. ~1854, Dowlais"]
+    JM --> HM
 
-    WM --- F242["⚭ 1831"]
-    SW["Sarah Watkins<br/>b. ~1806"] --- F242
-    F242 --> AM["Anne Morgan<br/>b. ~1829, Llanfair"]
+    HM --> MaryM["Mary Morgan<br/>b. about 1854, Dowlais<br/>m. 1876 David Cushen"]
+    MaryM --> LC["Lily Cushen<br/>b. 1886, Dowlais"]
 
-    AM --- F188["⚭ ~1854"]
-    TG["Thomas Griffiths<br/>b. 1830, Trecastle<br/>ironworks labourer"] --- F188
-    F188 --> CG["Catherine Griffiths<br/>b. 1862, Aberdare<br/>tin worker"]
+    WM -.->|likely| AM["Anne Morgan<br/>b. about 1829, Llanfair<br/>m. about 1854 Thomas Griffiths"]
+    AM --> CG["Catherine Griffiths<br/>b. about 1862, Aberdare<br/>m. 1884 David John Lewis"]
+    CG --> SL["Samuel Lewis<br/>b. 1887, Aberdare"]
 
-    MaryM --- FC["⚭"]
-    DC["David Cushen<br/>b. 1853, Merthyr"] --- FC
-    FC --> LC["Lily Cushen<br/>b. 1886, Merthyr"]
-
-    CG --- F87["⚭ 1884"]
-    DJL1["David John Lewis<br/>b. 1857, Aberavon<br/>coal hewer"] --- F87
-    F87 --> SL["Samuel Lewis<br/>b. 1887, Aberdare<br/>coal miner → insurance agent"]
-
-    SL --- F7["⚭ 1917<br/>THIRD COUSINS"]
-    LC --- F7
-    F7 --> DJL2["David John Lewis<br/>b. 1918, Aberdare<br/>Silver Star, Colonial Service"]
+    SL --- M7["m. 1917"]
+    LC --- M7
+    M7 --> DJL2["David John Lewis<br/>b. 1918, Merthyr Tydfil"]
 
     style MM fill:#4a6741,color:#fff
-    style LT fill:#4a6741,color:#fff
-    style F7 fill:#8b4513,color:#fff
+    style KG fill:#8b4513,color:#fff
+    style HM fill:#8b4513,color:#fff
     style SL fill:#2c5282,color:#fff
     style LC fill:#2c5282,color:#fff
     style DJL2 fill:#1a365d,color:#fff
 ```
 
-**Samuel's line to the brothers' parents:** Samuel → his mother Catherine Griffiths → her mother Anne Morgan → Anne's father **William Morgan** (bap. 1795) → William's parents **Morgan Morgans & Lettice**.
+A dotted line is a step that is not proved. The two brown boxes are the people the tree had joined into one.
 
-**Lily's line to the brothers' parents:** Lily → her mother Mary Morgan → Mary's father Keziah Morgan → Keziah's father **Thomas Morgan** (bap. 1794) → Thomas's parents **Morgan Morgans & Lettice**.
+Samuel's mother was [Catherine Griffiths](../people/catherine-griffiths.md), a tin worker before she married. Her mother was [Anne Morgan](../people/anne-morgan.md), the wife of [Thomas Griffiths](../people/thomas-griffiths.md), an ironworks labourer. Anne was probably the daughter of William, the farmer. If each step is right, Morgan Morgans and Lettice were Samuel's great-great-grandparents.
 
-Morgan Morgans and Lettice were the **great-great-grandparents** of both Samuel and Lily. People who share great-great-grandparents are third cousins.
+Lily's mother was [Mary Morgan](../people/mary-morgan.md), and Mary's father was [a Dowlais collier](../people/keziah-morgan.md), Hezekiah, whom one census index calls Keziah. His own father was [John Morgan](../people/john-morgan-blaenavon.md), and there the line stops. The son of Samuel and Lily, [David John Lewis](../people/david-john-lewis.md), therefore has the Llywel couple among his likely ancestors once, through his father.
 
-## How common was this?
+## The wrong Keziah
 
-In early-nineteenth-century rural Wales, third-cousin marriages were not just common — they were almost inevitable.
+A Keziah Morgan was baptised at Aberystruth, the parish of Nantyglo, on 4 July 1824. The parents were Thomas Morgan, the miner, and [Charlotte Davies](../people/charlotte-davies-aberystruth.md). Someone matched this child with the collier. The register itself calls the child a "daughter", born on 7 March.
 
-A parish like Llywel was a scattered upland community in the Brecon Beacons with perhaps 400–600 inhabitants. The pool of potential marriage partners across two or three generations was tiny. Studies of Welsh parish registers from this period consistently show that most marriages drew from a radius of 5–10 miles, and the same surnames recycle through the registers generation after generation. Morgan, Davies, Griffiths, Williams, and Jones dominate the Brecknockshire registers to such a degree that unrelated families sharing the same surname are the norm, and genuinely unrelated families sharing no common ancestor within six generations are the exception.
+The [census of 1871](../media/docs/1871-census-keziah-morgan-household-dowlais-rg10-5397.jpg) shows the collier. He was 44, so born about 1827, and his birthplace is written Blaenavon. His own name looks like "Heziah". He had a son called Hezekiah and a grandson of the same name, and his own [marriage in 1853](../sources/corpus/1853-marriage-hezekiah-morgan-jane-thomas-dowlais/reference.md) is indexed under that name. It gives his father as John Morgan, so he was no son of Thomas.
 
-Every person has 64 theoretical ancestor slots at the great-great-grandparent level. In a population of a few hundred, those 64 slots cannot all be filled by distinct individuals — the lines must cross somewhere. This is **pedigree collapse**: the theoretical number of ancestor slots doubles with each generation, but the actual population is finite. For anyone with deep roots in a single region, some degree of overlap is a mathematical certainty.
+John's family could still turn out to be related to the Morgans of Llywel, but nothing now suggests it.
 
-Geneticists measure shared DNA in [centimorgans](https://en.wikipedia.org/wiki/Centimorgan) — a unit named after Nobel laureate [Thomas Hunt Morgan](https://en.wikipedia.org/wiki/Thomas_Hunt_Morgan). Samuel and Lily would share about 50 of them: half a *morgan* of genetic overlap, every last nucleotide traceable to the same eighteenth-century Welsh hill farmer. His name was **Morgan Morgans**.
+## How sure is Samuel's line?
 
-## Why they had no idea
+The Llywel baptisms are known from an index to the register. They prove that Morgan Morgans and Lettice had sons called Thomas and William. They do not say what became of the boys, and both were very common names.
 
-Thomas Morgan left Llywel for the Nantyglo ironworks around 1820. William Morgan stayed in the neighbouring parish. Within one generation their descendants had scattered across the coalfield — Nantyglo, Dowlais, Aberdare — and within two generations the original connection was invisible.
+**William** fits well. The 1851 census makes him 55, which agrees with a baptism in 1795. It gives his birthplace as Llanfairarybryn, next to Llywel. One detail does not fit: an old widow named Anne Morgan, aged 84, was living with him as his "Mother". She may have been a stepmother. Lettuce's own mother she cannot have been, as she was born about 1767, only 27 years before Lettuce's first known child.
 
-- **Geography**: Thomas went south-east to Monmouthshire (Nantyglo, Aberystruth). William stayed in Carmarthenshire (Llanfairarybryn). Different counties, different economic worlds — iron versus farming.
-- **Names**: Thomas's line stayed Morgan. William's daughter Anne married a Griffiths. By the time Catherine Griffiths married David Lewis, the Morgan name was two generations buried and invisible.
-- **Time**: Morgan Morgans was baptised in 1776 — 141 years before Samuel and Lily's 1917 wedding. The shared great-great-grandparents had been dead for decades.
-- **Records**: Parish registers stayed in the parish. There was no centralised database. The only way to discover the connection would have been to physically visit Llywel church and read through the register page by page — something no one had any reason to do.
+**Anne** has no baptism that names her parents. Her widowed mother, [Sarah Morgan](../people/sarah-morgan.md), was living with her at Aberdare in 1881, and matches William's wife in name and roughly in age. Anne came from the same parish. But the two records of Sarah give different birthplaces, and Anne is not in William's house in 1841 or 1851.
 
-What makes it remarkable is that it is *discoverable* at all — because both baptism records survive in the same parish register and have now been indexed.
+**Thomas** fits less well, though he no longer matters to Lily's line. His ages point to a birth about 1798 or 1799, four or five years after the baptism. He gave his birthplace as Lampeter in Breconshire in 1851, and as "Llanworted", probably Llanwrtyd, in 1861.
 
-## Ahnentafel impact
+The next generation back is less certain still. A Morgan Morgans, son of Morgan and Rachel, was baptised at Llywel on 27 December 1776. The pattern of his name, Morgan son of Morgan, suits him. But if he was the father, he was only 17 when Thomas was baptised and 18 when William was. No marriage of Morgan Morgans and Lettice has been found, and her maiden name is unknown.
 
-Morgan Morgans occupies slots **268** (via the William/Griffiths line) and **280** (via the Thomas/Cushen line) in the [ancestor chart](../ancestor-tracker.md). Lettice occupies slots **269** and **281**. The total count of distinct ancestors is reduced by two.
+## Cousins and centimorgans
+
+The idea was a reasonable one. Marriages between distant cousins were common in rural Wales. Llywel was a scattered upland parish of perhaps 400 to 600 people, and most people married someone from within five or ten miles. But the same few surnames, such as Morgan, Davies, Griffiths, Williams and Jones, fill the registers, and many families who shared one were not related at all.
+
+Arithmetic makes shared ancestors hard to avoid. Everyone has 16 great-great-grandparents, and two generations further back there are 64 places to fill. In a small population some of those places are bound to be filled by the same people. Genealogists call this pedigree collapse.
+
+Shared DNA is measured in [centimorgans](https://en.wikipedia.org/wiki/Centimorgan), a unit named after the Nobel laureate [Thomas Hunt Morgan](https://en.wikipedia.org/wiki/Thomas_Hunt_Morgan). Third cousins share about 50 on average, or half a morgan, though any one pair may share more, less or none. Had Samuel and Lily been third cousins, those would have been Morgan morgans.
 
 ## Sources
 
-- [Baptism — Thomas Morgan, Llywel, 15 Feb 1794](../sources/corpus/1794-baptism-thomas-morgan-llywel/transcription.md) — FMP `R_732790425`
-- [Baptism — William Morgan, Llywel, 15 Sep 1795](../sources/corpus/1795-baptism-william-morgan-llywel/transcription.md) — FMP `R_732790335`
-- [Baptism — Morgan Morgans, Llywel, 27 Dec 1776](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md) — FMP `GBPRS/B/916017435/1`
-- [Ancestor tracker](../ancestor-tracker.md) — slots 268–269 = 280–281
+- [Baptism of Thomas Morgan, Llywel, 15 Feb 1794](../sources/corpus/1794-baptism-thomas-morgan-llywel/transcription.md)
+- [Baptism of William Morgan, Llywel, 15 Sep 1795](../sources/corpus/1795-baptism-william-morgan-llywel/transcription.md)
+- [Baptism of Morgan Morgans, Llywel, 27 Dec 1776](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md)
+- [Baptism of Keziah Morgan, Aberystruth, 4 July 1824](../media/docs/1824-baptism-keziah-morgan-aberystruth-monmouthshire.jpg)
+- [Marriage of Hezekiah Morgan and Jane Thomas, Dowlais, 4 July 1853](../sources/corpus/1853-marriage-hezekiah-morgan-jane-thomas-dowlais/reference.md)
+- [1851 census, William Morgan's household](../sources/corpus/1851-census-morgan-household-llanfairarybryn/transcription.md)
+- [1851 census, Thomas Morgan's household](../sources/corpus/1851-census-thomas-morgan-household-aberystruth-ho107-2447/transcription.md)
+- [Burial of Thomas Morgan, Aberystruth, 1862](../sources/corpus/1862-burial-thomas-morgan-aberystruth/transcription.md)
+
+The other steps are supported by the censuses and marriage entries cited on each person's page.
 
 ## Related
 

@@ -3,7 +3,7 @@ name: James Newcomb
 treeId: I184
 gedcom: "@I184@"
 born: "~1823"
-birth_place: Essex, England
+birth_place: Tolleshunt Knights, Essex, England
 sex: male
 spouses:
   - susannah-south-i185
@@ -13,41 +13,40 @@ children:
 
 # James Newcomb
 
-**James Newcomb** (b. ~1823, Essex) was a labourer at **Tolleshunt Knights**, Essex, and the father of [Alma Newcomb](alma-newcomb-i106.md). He married [Susannah South](susannah-south-i185.md) in the **January–March quarter of 1844** (GRO, Maldon Vol. 12 p. 229). The couple had at least nine children between 1844 and 1861, several of whom died in infancy. In 1861 Alma was with the Cousins household at Tiptree Heath and young James was in service at Tollesbury. James and Susanna were still living at Tiptree Heath on 8 July 1863, when three of their children were baptised together at St Luke's: Alma, Martha and Oran.
+James Newcomb was a labourer in the villages between Maldon and Colchester in Essex, and the father of [Alma Newcomb](alma-newcomb-i106.md). He was born at Tolleshunt Knights about 1823, the son of [William Newcomb](william-newcomb-i186.md), also a labourer, and his wife [Elizabeth](elizabeth-newcomb-i187.md).
 
-James's parents were [William Newcomb](william-newcomb-i186.md) (b. ~1793, labourer) and [Elizabeth](elizabeth-newcomb-i187.md) (b. ~1792, Witham / Layer Breton). In 1851 James and Susannah were still living in William's household at Tolleshunt Knights — a three-generation labourer's cottage with eight people.
+His marriage to [Susannah South](susannah-south-i185.md) was registered at Maldon between January and March 1844. In the [1851 census](../media/docs/1851-census-newcomb-household-tolleshunt-knights-ho107-1778.png) they were living with his parents at Tolleshunt Knights. James was 28 and Susannah 27, and eight people of three generations shared the house: William and Elizabeth, James and Susannah, James's unmarried brother Charles, and three grandchildren.
+
+More children followed through the 1850s. James and Susannah have not been found in the census of April 1861. That month Alma was with the Cousins family at Tiptree Heath, and their son James was a servant at Tollesbury. On 8 July 1863 the couple were living at Tiptree Heath themselves, and had Alma, Martha and Oran baptised at St Luke's. The register calls James a labourer. Nothing later is known of him.
 
 ## Family
 
-- Wife: [Susannah South](susannah-south-i185.md) (b. ~1824, Essex; m. Q1 1844, Maldon).
-- Parents: [William Newcomb](william-newcomb-i186.md) and [Elizabeth](elizabeth-newcomb-i187.md).
-- Brother: Charles Newcomb (b. ~1830, labourer — in the 1851 household, unmarried).
-- Probable brother: Thomas Newcomb (married Q4 1837, Maldon — likely another son of William and Elizabeth).
-- Children (from GRO birth index and 1851 census):
- - Charles (~1844)
- - James Jr (b. Q2 1846)
- - Sarah A / William (~1849)
- - Arthur (b. Q3 1851)
- - Emily (b. Q4 1852)
- - William (b. Q1 1854, died Q1 1854) and a twin sister (Female Newcomb, Q1 1854)
- - **[Alma](alma-newcomb-i106.md)** (b. Q2 1855)
- - Mary Ann (b. Q2 1857)
- - Martha (b. 13 February 1858)
- - Oran (b. April 1861)
+- Parents: [William Newcomb](william-newcomb-i186.md) and [Elizabeth](elizabeth-newcomb-i187.md)
+- Brother: Charles, born about 1830, a labourer. Thomas Newcomb, who married in the Maldon district late in 1837, was probably another.
+- Wife: [Susannah South](susannah-south-i185.md), born about 1824 at Great Wigborough
+
+Three of the children are in the 1851 census, and three were baptised in 1863. The others are known from the civil birth index, which gives the season when the birth was registered.
+
+- Charles, about 1844
+- James, born in the spring of 1846
+- Sarah A., about 1849. An earlier note lists a William at about the same date.
+- Arthur, born in the summer of 1851
+- Emily, born late in 1852
+- William and a twin sister, entered without a name, born early in 1854. William died in the same few months.
+- [Alma](alma-newcomb-i106.md), 14 April 1855
+- Mary Ann, registered between April and June 1857. Martha was born only months later, so Mary Ann may belong to another Newcomb family.
+- Martha, 13 February 1858
+- Oran, 17 April 1861
 
 ## Evidence
 
-- **1863 baptisms** — [baptism at St Luke's, Tiptree Heath](../sources/corpus/1863-baptism-alma-newcomb-tiptree-heath/reference.md): James and Susanna Newcomb, labourer, of Tiptree Heath (Tolleshunt Knights).
-- [1851 census newcomb tolleshunt knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
-- **GRO marriage index** — James Newcomb, Q1 1844, Maldon Vol. 12 p. 229.
-- **1841 Census** — Possibly James Newcomb (b. ~1825), St Osyth, Tendring, Essex, living with James and Martha — a childhood household before his move to Tolleshunt Knights (FMP: GBC/1841/0001362135). The two-year birth discrepancy is within normal range.
-- **1851 Census** — Tolleshunt Knights, Maldon (HO 107/1778): James Newcomb, son, married, 28, labourer, born Essex. In the household of his father William Newcomb (head, 58) with wife Susannah (daughter-in-law, 27) and children Charles (7), James (5), Sarah A (2).
-- **1861 Census** — Not found. No James Newcomb of the right age appears anywhere in the census in Essex or nationally.
-- **GRO death index** — No James Newcomb death in Maldon 1851–1861. The 1842 Maldon death (Vol. 12 p. 107) predates his 1844 marriage and is a different individual.
-- Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
+- [Baptisms at St Luke's, Tiptree Heath, 1863](../sources/corpus/1863-baptism-alma-newcomb-tiptree-heath/reference.md)
+- [1851 census, Tolleshunt Knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md)
+- Civil index of marriages, January to March 1844, and of births, 1846 to 1857, for the Maldon district. The certificates have not been seen.
+- [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md)
 
 ## Open questions
 
-- **After 1863:** James's death has not been found. Neither he nor Susanna has been found in the 1861 census.
-- **1841 identification:** The St Osyth household (James, b. ~1825, with James and Martha) is a plausible match but not confirmed. The elder James Newcomb (b. ~1816) at St Osyth on the same census page may be his father or uncle — but these are in Tendring district, not Maldon.
-- **Occupation:** Listed as "labourer" in 1851. No indication of maritime work, though the Cousins household Alma was placed with included a "mariner's wife."
+- When did he die? It was after July 1863.
+- Where were he and Susannah in April 1861? She was about to give birth to Oran.
+- Where was he in 1841? A James Newcomb born about 1825 was at St Osyth, on the coast in the Tendring district, living with an older James, born about 1816, and a Martha ([record references](../sources/findmypast-record-references.md)). Our James's parents were William and Elizabeth, so this was probably someone else.

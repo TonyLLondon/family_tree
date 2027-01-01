@@ -1,76 +1,70 @@
 # Zara — interwar hotels, cafés, and industry
 
-Under Italian rule (1920–1943), **Zara** (Zadar) was a free port — a sliver of Italian sovereignty on the Dalmatian coast, sustained by customs exemptions and maritime trade. **Antonio Zerauschek** built a commercial empire in this environment: hotels, cafés, a tobacco factory, a chocolate works, and import–export agencies that exploited the free-port franchise. When Allied bombing destroyed the city in 1943–44, he lost everything.
+Between 1920 and 1943 Zara, now Zadar in Croatia, was a small Italian free port on the Dalmatian coast. [Antonio Zerauschek](../people/antonio-zerauschek.md), the father of [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md), ran two of its hotels, rebuilt its best-known café, and made cigarettes and chocolate there. This page describes those places. His life is told in [The Hotel on Calle Larga](../stories/zerauschek-zadar.md).
 
 ![Zara (Zadar), c. 1920](../media/context/dalmatia-habsburg/zara-zadar-1920.jpg)
 
----
+## A town of cafés
 
-## The Caffè Centrale
+Zara had been a café town long before the Italians came. The Caffè al Giardino, in the public garden, was opened by the Dezorzi family, and the Emperor Franz Joseph visited it in 1875.
 
-The **Caffè Central** (later *Centrale*) opened on **14 November 1891** on the **Narodni trg** (People's Square), quickly becoming the social hub of Zara's Italian-speaking bourgeoisie.
+In 1890 came the Stefania (*Kavana Stefanija*), designed by the architect Doimo Marcocchia, who built the Centrale a year later. The Grand Hotel opened the same year, on the corner of Calle Larga and Calle Papuzzeri, with a restaurant and later a café. On the waterfront, the Caffè al Lloyd opened in 1902, a week after the Hotel Bristol. In about 1930 it became the Caffè Italia.
 
-In **1937–1938**, **Antonio Zerauschek** demolished the original building and commissioned the Trieste architect **Umberto Nordio** to design a new structure — a combined **hotel and café** on the same site. The ground-floor café reopened but, according to the Retrozadar chronicle, "never reached the old splendour" of the original. The Nordio building represented Antonio's ambition to transform Zara's hospitality trade from coffeehouse culture into modern tourism infrastructure.
+## The café in Cereria (1914)
 
-## Hotel Bristol → Hotel Excelsior
+Antonio's first café was across the water from the old town, in the suburb called Cereria, or Cererija in Croatian. Natale Mestrovich, a cloth merchant, had opened it in 1912, the first in that quarter. It did not do well. Antonio took it over in 1914, and then the misfortunes of the First World War spoiled it for him too.
 
-The **Hotel Bristol** opened on **22 March 1902** in the **Borelli** palace. Around **1936**, Antonio Zerauschek took over the Bristol and renamed it the **Hotel Excelsior**. The **Caffè Savoja** (formerly at Donatia) later moved into the Excelsior complex.
+## The Caffè Centrale and the Hotel Zerauschek
 
-## Other Zerauschek ventures
+The Caffè Central, later Centrale, opened at six in the evening on 14 November 1891 on Calle Larga, the main street. It quickly became the place where Zara met, for concerts, parties and business.
 
-The hotels and cafés were only part of the picture. The **Difesa Adriatica** obituary (1973) records Antonio as a self-made man whose enterprises included:
+Antonio bought it. In 1937 and 1938 he pulled the building down and put up a new one with a hotel above and a café on the ground floor. The architect was Umberto Nordio of Trieste. "Il Centrale è aperto, il successo è stato grande," he wrote to Fulvia on 12 November 1941: the Centrale is open, the success has been great.
 
-| Venture | Detail |
-|---------|--------|
-| **Import–export** | Agencies covering flour to automobiles, enabled by the free-port tariff regime |
-| **Manifattura Tabacchi Orientali** | Tobacco works; manufactured the **Calypso** cigarette brand |
-| **Ausonia** | The first and only **chocolate factory** in Zara; provided local employment |
+The trade guides tell something about who ran the café. From 1932 to 1940 they list the Centrale under the name of Battara, at Calle Larga 21, with no sign of the rebuilding. Giovanni Battara is the name in 1939 and 1940, and he had the Caffè Italia on the waterfront as well in 1939. The guides may have been slow to catch up. None of them from 1938 to 1940 lists a hotel in the new building.
 
-The obituary emphasizes the link between the free port and Antonio's ability to operate agencies that would not have been viable under standard Italian tariffs.
+A Croatian history of the town's cafés takes the other side. The new café, it says, never reached the splendour of the old one.
 
-## The Caffè Cererija (1914)
+![The old Caffè Centrale on Calle Larga, in two photographs from Fulvia's album](../media/docs/fulvia-lewis-photos/zara-album-01/zara-views/CafeCentrale-01.jpg)
 
-An earlier venture: in **1914**, Zerauschek took over the **Cererija** café. The Retrozadar chronicle notes cryptically that "war misfortunes" intervened — likely a reference to World War I disruption.
+## The Hotel Bristol, later the Excelsior
 
-## Loss and exile
+The Hotel Bristol opened on 22 March 1902 in Count Alfonso Borelli's new palace on the waterfront. A Croatian-Hungarian shipping company started it, and its café and restaurant had five large rooms on the ground floor.
 
-Before the war, Antonio had designed a new house for the family. He never lived in it. The **Allied bombing campaign** of 1943–44 devastated Zara, and the Zerauscheks fled. The obituary describes "the anguish of leaving" under bombardment. Antonio resettled in **Florence**, where he died in the last days of **February 1973**, aged **eighty-four**, roughly eighteen months after his wife **[Ester Addobbati](../stories/addobbati-dalmatian-habsburg.md)**.
+In about 1936 Antonio took over the running of it and renamed it the Hotel Excelsior. Fulvia thought that he only rented it. He was one of the four owners of its restaurant, the most elegant in the city, until it was sold in 1938. The trade guides put an Ildegarda Simon in charge of the Excelsior in 1938 and 1939, and Antonio in 1940. After the war it became the Hotel Zagreb.
 
-Before the war, Antonio had been active in Zara's civic life: the **Società Ginnastica** balls (where he was known as a dancer), the **Circolo Arturo Colautti**, and broader Italian irredentist patriotic circles.
+The Caffè Savoja, run by Umberto Donati, had been on the ground floor of the Bristol after 1920. In about 1930 it moved to Via Carriera, now Ulica Elizabete Kotromanić.
+
+## Cigarettes, chocolate and trade
+
+Antonio's hotels came late in his career. He began with import and export, and as the agent for foreign goods "from flour to mineral oils, from petrol to motor cars", in the words of his obituary in *Difesa Adriatica*. The free port, it says, opened every opportunity to him.
+
+He was one of the founders of the Manifattura Tabacchi Orientali, a large tobacco works. He later broke away and in 1928 bought a smaller firm, which became the Manifattura Zaratina Sigarette. This was the maker of Calypso, his most famous cigarette, and of Samos.
+
+His Ausonia was the first and only chocolate factory in Zara, and gave work to many people in the town. In 1938 he was president of the provincial tourist board.
+
+## What became of it
+
+Shortly before the war Antonio built a fine new house to his own design, where he liked to gather his friends. He was also a familiar figure in the social life of the town, a tireless dancer at the balls of the Società Ginnastica and a member of the circle at the Circolo Arturo Colautti. His obituary calls him a staunch patriot who always followed the fortunes of his city.
+
+He was in Italy in September 1943, when Italy surrendered and the Germans took Zara, and he did not go home. Allied bombing destroyed most of the old city in the following months. What was left of his property was taken by the Yugoslav state.
+
+He settled in Florence and died there on 28 February 1973, almost eighteen months after his wife [Ester Addobbati](../people/ester-addobbati.md). The newspapers of the exiles gave his age as eighty-four. By his birth record, of 24 June 1889, he was eighty-three.
 
 ## Family
 
 ![Antonio Zerauschek, c. 1920](../media/images/portraits/antonio-zerauschek-1920.jpg)
 
-- **[Antonio Zerauschek](../people/antonio-zerauschek.md)** (24 Jun 1889, Zara – Feb 1973, Florence)
-- Wife: **Ester Addobbati** — connecting the Zerauschek commercial family to the [Addobbati civic lineage](../stories/addobbati-dalmatian-habsburg.md)
-- Daughter: **[Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md)** — married **[David John Lewis](../people/david-john-lewis.md)**, bridging the Dalmatian and Welsh lines
-- Villa Ester at Sirmione: [stories/zerauschek-villa-callas-sirmione.md](../stories/zerauschek-villa-callas-sirmione.md)
-
-## Zara's café landscape (context)
-
-The Retrozadar survey places the Zerauschek ventures within a rich café culture stretching back to Habsburg times:
-
-- **Kavana Stefanija** (1890) — designed by **Marcocchije**, the same architect who built the original Central a year later
-- **Grand Hotel** — Calle Larga / Papuzzeri
-- **Caffè Lloyd / Italia** — on the riva
-- **Caffè al Giardino** — visited by **Emperor Franz Joseph** in **1875**
+Antonio married Ester in 1920. Her family, the [Addobbati](../stories/addobbati-dalmatian-habsburg.md), had been citizens of Zara since the 1730s. Their daughter Fulvia married [David John Lewis](../people/david-john-lewis.md), from Aberdare in Wales, in 1947. The house at Sirmione named after Ester has [a story of its own](../stories/zerauschek-villa-callas-sirmione.md).
 
 ## Sources
 
-| Source | Location |
-|--------|----------|
-| Retrozadar — Povijest kavana u Zadru | [full record](../sources/corpus/retrozadar-povijest-kavana-u-zadru/) · [extract](../sources/corpus/retrozadar-povijest-kavana-u-zadru/extracted.web.md) |
-| *Difesa Adriatica* obituary (1973) | [scan](../media/docs/Difesa%20Adriatica%201973%20Antonio%20Zerauschek%20obituary%20Zara%20Florence.jpeg) · [Italian transcript](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/transcription-antonio-zerauschek-obituary-1973.it.md) · [English translation](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md) |
-| *Il Piccolo* (1914, 1923, 1973, 1978) | [IA folder](../media/docs/internet-archive/zerauschek/) · [1914 Luxardo](../sources/piccolo-1914-01-01-zerauschek-luxardo-ad.md) · [1923 ads](../sources/piccolo-1923-10-zerauschek-zara-ad-run.md) · [Antonio 1973](../sources/piccolo-1973-03-03-antonio-zerauschek-obituary.md) · [Riccardo 1978](../sources/piccolo-1978-02-14-riccardo-zerauschek-obituary.md) |
-| *Guida generale di Trieste* (1923–1941) | [IA excerpts](../media/docs/internet-archive/zerauschek/) · [topic hub register](zara-italy-dalmatia.md#sources) |
-| *Gazzetta Ufficiale* (1931–1938) | [Bellini cognome 1931](../sources/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-cognome.md) · [Peristeridis 1932](../sources/gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina.md) · [MZS rename 1933](../sources/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename.md) · [E.P.T. 1938](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md) |
-| Quaderni CRS Rovigno n. 24 (2013) | [Zara industry passage](../sources/quaderni-crs-rovigno-24-zerauschek-zara-industry.md) |
-| Slobodna Dalmacija — Kavane Zadar (dio 2) | [web capture](../sources/corpus/slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror/) (Cloudflare-blocked; incomplete extract) |
-| Zerauschek collection scans | [media/collections/zerauschek/](../media/collections/zerauschek/) |
-
-## Narratives
-
-- [Zara — Antonio Zerauschek (interwar)](../stories/zerauschek-zadar.md)
-- [Addobbati: Venetian-Dalmatian civic family](../stories/addobbati-dalmatian-habsburg.md)
-- [Villa Ester — from the Zerauscheks to Maria Callas](../stories/zerauschek-villa-callas-sirmione.md)
+- **Cafés and hotels:** Retrozadar, *Povijest kavana u Zadru* (a history of the cafés of Zadar), [saved copy](../sources/corpus/retrozadar-povijest-kavana-u-zadru/) and [text](../sources/corpus/retrozadar-povijest-kavana-u-zadru/extracted.web.md). *Slobodna Dalmacija* also published a history of the cafés in two parts; [the saved copy of the second part](../sources/corpus/slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror/) is incomplete.
+- **The Centrale's opening letter:** Antonio to Fulvia, 12 November 1941, [Italian](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/transcription-1941-1972.md) and [English](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/translation-1941-1972.en.md).
+- **Who ran the Centrale and the Excelsior:** *Guida generale di Trieste*, Zara trades, 1932 to 1939 ([notes on the guides](../sources/corpus/guida-trieste-ausonia-zerauschek-1932-1947/reference.md)) and [1940](../media/docs/internet-archive/zerauschek/guida-trieste-1940-zerauschek-ausonia-excerpt.pdf).
+- **The lease of the Bristol:** Fulvia's album, [Certi Ricordi](../stories/certi-ricordi.md).
+- ***Difesa Adriatica*, 1973, obituary:** [scan](../media/docs/Difesa%20Adriatica%201973%20Antonio%20Zerauschek%20obituary%20Zara%20Florence.jpeg), [Italian](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/transcription-antonio-zerauschek-obituary-1973.it.md), [English](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md).
+- ***Il Piccolo*, Trieste:** [1914](../sources/piccolo-1914-01-01-zerauschek-luxardo-ad.md), a New Year greeting beside Luxardo's; [1923](../sources/piccolo-1923-10-zerauschek-zara-ad-run.md), advertisements; the death notices of [Antonio, 1973](../sources/piccolo-1973-03-03-antonio-zerauschek-obituary.md) and [his brother Riccardo, 1978](../sources/piccolo-1978-02-14-riccardo-zerauschek-obituary.md).
+- ***Gazzetta Ufficiale*:** [1931](../sources/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-cognome.md), a Bellini-Zerauschek family changes its name; [1932](../sources/gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina.md) and [1933](../sources/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename.md), the cigarette firm bought from Niccolò Peristeridis; [1938](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md), the tourist board, or E.P.T.
+- ***Guida generale di Trieste*, 1923–1941:** each year's entry is listed on [the page about Zara](zara-italy-dalmatia.md#sources). The [newspaper and guidebook pages](../media/docs/internet-archive/zerauschek/) can be seen together.
+- **Zara's industry:** [*Quaderni del CRS Rovigno*, no. 24, 2013](../sources/quaderni-crs-rovigno-24-zerauschek-zara-industry.md).
+- **Family registers:** [Zerauschek family scans](../media/collections/zerauschek/).

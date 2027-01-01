@@ -22,8 +22,8 @@ Alice Williamson was born about 1514 at Millbeck in Cumberland. She married [Rob
 
 ## Evidence
 
-- **Tree id:** **I200** — union **F101**; FamilySearch **L6C1-BM6**.
+- Listed in the FamilySearch shared tree (person L6C1-BM6).
 
 ## Open questions
 
-- No record of her birth, marriage or death has been read. Which Williamson family of Millbeck did she come from?
+- Which Williamson family of Millbeck did she come from?

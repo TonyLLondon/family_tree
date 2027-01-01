@@ -1,7 +1,7 @@
 ---
 generated: 2026-05-06T16:11:16Z
 generator: pymupdf4llm
-source_file: "manual/A brief notice respecting the trade of the northern provinces of Persia, addressed to T. H. Villiers.pdf"
+source_file: "media/publications/persia-iran/Burgess-1832-Brief-Notice-Trade-Northern-Persia-Villiers.pdf"
 page_markers: true
 ---
 

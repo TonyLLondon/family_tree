@@ -169,13 +169,13 @@ function fmtDate(d: string | undefined): string {
   if (!d) return "";
   const clean = d.replace(/^(ABT|BEF|AFT|aft|~|c\.?\s*)/i, "").trim();
   const m = clean.match(/^(\d{4})-(\d{2})-(\d{2})$/);
-  if (m) return `${m[1]}`;
+  if (m) return String(Number(m[1]));
   const m2 = clean.match(/^(\d{4})-(\d{2})$/);
-  if (m2) return `${m2[1]}`;
+  if (m2) return String(Number(m2[1]));
   const m3 = clean.match(/^(\d{4})$/);
-  if (m3) return m3[1];
+  if (m3) return String(Number(m3[1]));
   const m4 = clean.match(/(\d{4})/);
-  if (m4) return m4[1];
+  if (m4) return String(Number(m4[1]));
   return clean.length > 10 ? clean.slice(0, 10) : clean;
 }
 

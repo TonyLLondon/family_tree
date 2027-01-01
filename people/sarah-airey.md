@@ -17,23 +17,28 @@ children:
 
 # Sarah Airey
 
-**Sarah Airey** was born **22 February 1741** at **Kendal**, Westmorland, into the Quaker meeting there. Her father was [Joseph Airey](joseph-airey.md) and her mother [Sarah Grave](sarah-grave.md). She married [Joseph Burgess](joseph-burgess.md) on **6 February 1769** at the Kendal Monthly Meeting and was mother of [Henry Burgess](henry-burgess.md). She lived to **1828**.
+Sarah Airey was born into the Quaker meeting at Kendal in Westmorland in 1741. Her father was [Joseph Airey](joseph-airey.md) and her mother [Sarah Grave](sarah-grave.md). She left the north for Leicestershire, and her son [Henry Burgess](henry-burgess.md) became a financial editor in London.
+
+On 6 February 1769 she married [Joseph Burgess](joseph-burgess.md) at the Kendal meeting. He was a Quaker grazier from Leicester, who fattened livestock at Groby Lodge, north-west of the town. In 1779 the two of them sold land at Braunstone that his father had bought. Henry was born at Hinckley on 7 July 1780.
+
+Joseph died in March 1807. The family tree says that Sarah lived until 1828.
 
 ## Family
 
+- Parents: [Joseph Airey](joseph-airey.md) and [Sarah Grave](sarah-grave.md).
+- Probable sister and brother: Ann, who married at Kendal in 1760, and Thomas, who married there in 1773. Each was a child of a Joseph Airey.
 - Husband: [Joseph Burgess](joseph-burgess.md).
-- Parents: [Joseph Airey](joseph-airey.md); [Sarah Grave](sarah-grave.md).
-- Children: [Henry Burgess](henry-burgess.md).
+- Son: [Henry Burgess](henry-burgess.md).
 
 ## Evidence
 
-- **Quaker birth (1741):** TNA RG6/1246, Westmorland Quarterly Meeting — *Sarah*, daughter of *Joseph* [Airey] and *Sarah*, born 22 Feb 1741, Kendal. Image: `TNA/RG6/1246/0/0215`. FMP `TNA/RG6/BAP/1635760`. A second register copy: TNA RG6/1543, Kendal Monthly Meeting, *Sarah Ayrey* (FMP `TNA/RG6/BAP/1693375`).
-- **Quaker marriage (1769):** TNA RG6/134, Kendal Monthly Meeting — Joseph Burgess m. Sarah Airey, 6 Feb 1769. FMP `TNA/RG6/MAR/11654/1`.
-- **Friends' register index (name line):** [Ayrey and Braithwaite index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) — "Sarah Airey [Father: Joseph Airey]" on the 1769 marriage line at Kendal (RG6/0134), the same piece as Joseph Burgess's marriage. This confirms her father. Her mother is not named on any line the index returned, and her 1741 birth line did not appear in the search.
-- **Tree id:** **I87** — unions **F41**, **F42**.
-- FamilySearch **LHDT-RY5**.
+- Quaker register of births for Westmorland: Sarah, daughter of Joseph and Sarah, born at Kendal on 22 February 1741. The Kendal meeting's own copy spells her Sarah Ayrey ([record references](../sources/findmypast-record-references.md)).
+- Quaker register of marriages, Kendal, 6 February 1769, in the same references.
+- [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md), which names Joseph Airey as her father at the marriage.
+- [Deeds of Groby Lodge](../sources/corpus/groby-lodge-burgess-deeds/reference.md).
+- She is also in the FamilySearch shared tree.
 
 ## Open questions
 
-- **Death 1828** — source for death year (working tree only); Quaker burial register at Leicester or Kendal would confirm.
-- The working tree gives birth as 22 **Dec** 1741, but the Quaker register clearly states 22 **Feb** 1741 — the register is the primary source.
+- Was she born in February 1741 or February 1742? The family tree has 22 December 1741. Before 1752 the Quakers' twelfth month was February, and their year ran on until March. If the register says the twelfth month of 1741, the modern date is 22 February 1742, and the tree has misread the month.
+- Where did she die in 1828? No burial has been found.

@@ -1,0 +1,13 @@
+id: pericic-2000-dalmatinci-generali
+title: Peričić (2000) — Neki Dalmatinci – generali stranih vojski (Dalmatian generals in foreign armies, Zadar)
+kind: pdf
+remote:
+  primary_pdf_url: https://hrcak.srce.hr/file/18793
+fetches:
+- kind: pdf
+  at: '2026-12-31T05:30:00Z'
+  sha256: e24f9a84d5aec28004a39d5dda252edd0980697688c4e2396d3fc8a7de27aa06
+  remote_url: https://hrcak.srce.hr/file/18793
+files:
+  original_pdf: original.pdf
+  reference: reference.md

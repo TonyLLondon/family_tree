@@ -19,7 +19,7 @@ Documented actions and interventions:
 |-------|--------|
 | **Outreach** | Spoke with residents and sent emails to those on her database (minutes of 13 Feb 2012, p. 3). |
 | **Governance** | Missed a 1 March governance sub-meeting; complained about short notice. Questioned the validity of new tenants' associations, their principles and constitutions. |
-| **Planning** | Asked about council support for websites; objected to focusing on small issues — urged attention to “big issues” including development sites. |
+| **Planning** | Asked about council support for websites; objected to focusing on small issues — urged attention to “big issues”, such as unlocked courtyards attracting drug users. |
 | **Youth** | Pointed out Somers Town youth involvement in discussion. |
 | **Working groups** | Named to **Governance** group (with Mohammed Miah, Ashley Adkins, Sarah Elie, Donna Turnbull) and **Engagement, IT and outreach** group (with Sarah Elie, Ashley Adkins, Cathy Lettan). |
 

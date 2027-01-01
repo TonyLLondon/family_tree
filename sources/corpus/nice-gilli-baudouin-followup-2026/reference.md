@@ -1,168 +1,123 @@
-# Nice, S. Bartolomeo — Gilli / Bottin / Baudoin follow-up (Nov 2026)
+# Nice, S. Bartolomeo: Gilli, Bottin and Bottau, 1814 to 1837
 
-**Parish:** Saint-Barthélemy (*S. Bartolomeo*), Nice.  
-**Catalog:** [173771](https://www.familysearch.org/search/catalog/173771) · **DGS:** **9101848** (1814–1837 Latin nati + **2e période** matrimoni **1825–1837** on same film, fetch **~00248+**).
+> **Read again from the images, 1 January 2027.** These notes were first written in November 2026 from machine readings. The entries below are now as the pages have them. Earlier readings that were wrong are listed under [Readings withdrawn](#readings-withdrawn).
 
-Companion browse for [Baudoin collateral](../nice-baudoin-giuseppa-search-2026/reference.md). Images live under [`images/`](images/).
+**Parish:** Saint-Barthélemy (*S. Bartolomeo*), Nice. **Catalogue:** [173771](https://www.familysearch.org/search/catalog/173771), film **9101848**: Latin baptisms 1814–1837, then marriages 1814–1837. The last five digits of an image name are the film frame. Companion to the [Giuseppa Baudoin search](../nice-baudoin-giuseppa-search-2026/reference.md).
 
-## Primary line — Jean-Baptiste Bottin (I740)
+**Bottin** and **Bottau** are separate surnames. The clerk keeps them apart, often on the same page.
 
-### Son’s baptism points at **Stoaudo** union (1816)
+## The couples named Joannes Baptista
 
-| Field | Register |
-|-------|----------|
-| Baptism | **16 Jul 1816** |
-| Birth | **15 Jul 1816** |
-| Child | **Joannes Baptista Bottin** |
-| Father | **Joanne Baptista Bottin** |
-| Mother | **Birgitta Baptista Stoaudo** |
-| Godparents | **Joannes Baptista Fea**, **Hieronima Stoaudo** |
+| Man | Wife | Entries |
+|-----|------|---------|
+| Joannes Baptista **Bottin** | **Birgitta Straudo** | Parents of Joannes Baptista, 1816, and Maria Theresia, [1825](../nice-baudoin-giuseppa-search-2026/images/sb1814-bottin-maria-theresia-1825-00118.jpg) |
+| Joannes Baptista **Bottin** | **Elisabetha Maria** | Parents of [Ludovica, 1833](../nice-bottin-ludovica-baptism-1833/reference.md) |
+| Joannes Baptista **Bottau** | **Francisca Gilli** | Parents of Angela Maria, 1824, and the twins [Carolus and Isabella, 1829](../nice-bottin-carlo-baptism-1829/reference.md); godparents in 1837 |
+| Joannes, or Joannes Baptista, **Bottau** | **Theresia Vivando** or Vivaud | Godparents in 1824 and 1834; parents of the bride Victoria Bottau, 1824 |
+| Joannes Baptista **Bottau**, son of Antonius, of Cimiez ("Cemellae") | **Birgitta Straudo**, daughter of Vincentius | Married 13 January 1836. A second Birgitta Straudo |
 
-Register **245–246** · DGS `dgs:009101848.009101848_00028` · [image](images/jb-bottin-idx246-try3-00028.jpg)
+Whether the husband of Birgitta Straudo and the husband of Elisabetha Maria are one man is not stated.
 
-## Jean-Baptiste × Gilli
+### Joannes Baptista Bottin, 16 July 1816
 
-### **Conjuges** on **Angela Maria** baptism (1824) — before Charles
+Pages 247–248. Baptised 16 July, "heri natum". Son of Joanne Baptista Bottin and **Birgitta Straudo**. Godparents Joannes Baptista **Lea** and Hyeronima Straudo, who are husband and wife in an entry of May 1831, p. 491 ([frame 169](images/josepha-revelat-try-f00169.jpg)). Image: [frame 28](images/jb-bottin-idx246-try3-00028.jpg).
 
-| Field | Register |
-|-------|----------|
-| Baptism | **12 Dec 1824** |
-| Birth | **8 Dec 1824** |
-| Child | **Angela Maria** (*Bottau*) |
-| Parents | **Joanne Baptista Bottau** × **Francisca Gilli** (*ex conjugibus*) |
-| Godparents | **Joannes Baptista Bonifassi** & **Angela Gilli** (his wife) |
+### Angela Maria Bottau, 12 December 1824
 
-Register **315–316** · DGS `dgs:009101848.009101848_00098` · [angela-maria-bottin-baptism-1824-reg315-316.jpg](images/angela-maria-bottin-baptism-1824-reg315-316.jpg) (copy; also in [Baudoin browse](../nice-baudoin-giuseppa-search-2026/images/sb1814-2e-idx-00098.jpg))
+Pages 385–386. Born 8, baptised 12 December. Daughter of Joanne Baptista **Bottau** and Francisca Gilli. Godparents Joannes Baptista Bonifassi and Angela Gilli his wife. Image: [frame 98](images/angela-maria-bottin-baptism-1824-reg315-316.jpg).
 
-**Interpretation:** Same union as [Charles & Isabella 1829](../nice-bottin-carlo-baptism-1829/reference.md); **Angela Maria** is a full sibling (not yet on tree).
+### Godparents, 23 May 1837
 
-### Godparents as married couple (not marriage act)
+Page 583. Baptista Francisca Bonifassi, daughter of Joanne Baptista Bonifassi and Angelica Gilli. Godparents Joannes Baptista **Bottau** and **Francisca** Gilli his wife. Image: [frame 215](images/mat-00215.jpg).
 
-| Field | Register | Detail |
-|-------|----------|--------|
-| Event | Baptism **Baptista Francisca Bonifassi** | Register **383**, **27 May 1837** (*millesimo octingentesimo trigesimo septimo*) |
-| Godfather | **Joannes Baptista Bottin** | Same forename spelling as [Charles 1829](../nice-bottin-carlo-baptism-1829/reference.md) |
-| Godmother | **Joannina Gilli ejus uxor** | Latin “his wife” — **Joannina** ≈ **Francisca / Françoise** on 1829 act |
-| Parents of child | **Joanne Baptista Bonifassi** × **Angelica Gilli** | Bonifassi–Gilli network |
+### Theresia Vivando
 
-Image: [mat-00215.jpg](images/mat-00215.jpg) · DGS `dgs:009101848.009101848_00215`
+- 22 August 1824: Maria Theresia Fossat. Godparents Joannes Bottau and Theresia Vivando his wife. 12 September 1824, same pages (377–378): Joannes Baptista **Bottau**, son of Francisco Bottau and Catharina Revelat. Godparents Joannes Baptista **Bottau** and Theresia Vivaud his wife. Image: [frame 94](images/gilli-rosa-282-r282-f00094.jpg).
+- 1824, marriages p. 18: Dalbera × Victoria Bottau, daughter of Joannes Bottau and Theresia Vivando.
+- 7 December 1834, pp. 545–546: Theresia Bellon. Godparents Joannes **Bottau** and Theresia Vivando his wife. Image: [frame 196](../nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg).
 
-**Marriage** Bottin × Gilli **absent from both matrimoni indexes** on **9101848**:
+No Bottin was married to Theresia Vivando.
 
-| Volume | Cover / index | Result |
-|--------|----------------|--------|
-| **1re période** **1814–1824** | [mat1-00236.jpg](images/mat1-00236.jpg) · index [mat1-00246.jpg](images/mat1-00246.jpg) · [mat1-00247.jpg](images/mat1-00247.jpg) | **54** acts through **18 Oct 1824**; **Bottau** marriages listed (e.g. **Franciscus × Revelat** p.14, **Vincentius × Richier** p.15) but **no** **Bottau/Bottin × Gilli** |
-| **2e période** **1825–1837** | [mat2-00248.jpg](images/mat2-00248.jpg) · index [mat2-00264–266](images/mat2-00264.jpg) | Same negative (see above) |
+## The older Carolus Bottin
 
-They were **conjuges** by **8 Dec 1824** (Angela Maria act above) while the **1re** book’s last indexed act is **18 Oct 1824** — marriage may sit in the **Oct–Dec 1824** gap, in an **unfilmed act**, or **another parish** (then recorded at S. Bartolomeo only on baptisms).
+A grown man of this name was in the parish from 1820 to 1829. He was never in the earlier notes.
 
-### Name collision — two “Joannes Baptista Bottin” couples?
+| Date | Entry | Image |
+|------|-------|-------|
+| 30 January 1820, p. 299 | Anna Maria Felicitas Theresia Benza, born 27 January, daughter of Flaminio Benza and Victoria Bottin. "Patrini fuere **Carolus Bottin, ac Theresia ejus soror**" | [frame 54](images/jb-bottin-idx246-try2-00054.jpg) |
+| 7 October 1828, marriages p. 8 | Franciscus Risso × Theresia Bensa, "filiam Flaminii et Victoriae Bottin hujus paraeciae", "**coram Carolo Bottin** et Fr. Francisco Capucino" | [frame 253](images/mat2-00253.jpg) |
+| 18 January 1829, p. 455 | Felicita Maria Nicolai, born 13 January, daughter of Francisco Nicolai and Maria Authié. "Patrini fuere **Carolus Bottin ac Felicita Simon ejus uxor**" | [frame 151](images/barbe-hunt-453-r453-f00151.jpg) |
 
-| Date | Role | Wife / context | Image |
-|------|------|----------------|-------|
-| **12 Sep 1824** | Godparents | **Theresa Vivand ejus uxor** (of **Joannes Baptista Bottin**) | [gilli-rosa-282-r282-f00094.jpg](images/gilli-rosa-282-r282-f00094.jpg) — register **377–378** (child of **Francisco Bottin** × **Catharina Revelat**) — may be **same** JB as Gilli or a **cousin**; **Victoria Bottau** d. **Joannes** × **Theresia Vivando** m. **1824** [mat1-00246.jpg](images/mat1-00246.jpg) |
-| **27 May 1837** | Godparents | **Joannina Gilli ejus uxor** | [mat-00215.jpg](images/mat-00215.jpg) |
-| **7 May 1829** | Father | **Francisca Gilli** | [Charles 1829](../nice-bottin-carlo-baptism-1829/reference.md) |
+He could be the father or another relation of the Carlo Bottin who was father of [Giuliano in 1853](../nice-bottin-giuliano-baptism-1853/reference.md), or even the same man married again. Nothing held decides it. His marriage to Felicita Simon is not in the marriages read, and no child of theirs is in the index leaves held.
 
-Same forename + parish makes **one man** (Vivand → Gilli) or **two homonyms**; resolve with JB’s **own baptism** (index **Bottin Joannes Baptista → 246**) and **1re période** matrimoni.
+## Marriages 1814 to 1837
 
-## Gilli collateral (parish network)
+Every page was read except p. 1 (frame 237, not held).
 
-### Marriage **Ludovicus Gilli** × **Theresia Bonifassi**, 29 Oct 1816
+| Period | Extent | Result |
+|--------|--------|--------|
+| First | 54 acts, 1814 to 18 October 1824. Index: [frame 246](images/mat1-00246.jpg), [frame 247](images/mat1-00247.jpg) | No Bottin or Baudoin bride or groom. No Bottin or Bottau × Gilli |
+| Second | 83 acts, 1825 to 1837. Index: [frame 264](images/mat2-00264.jpg), [265](images/mat2-00265.jpg), [266](images/mat2-00266.jpg) | The same |
 
-Register matrimoni pp. **10–11** (1816 volume on same DGS sequence). Witnesses **Trophimo Fossat**, **Antonio Fossat**.
+Joannes Baptista Bottau and Francisca Gilli were married by December 1824, so either elsewhere or earlier than the book.
 
-Image: [mat2-00242.jpg](images/mat2-00242.jpg) · DGS `dgs:009101848.009101848_00242`
+| Date, page | Marriage | Image |
+|------------|----------|-------|
+| 29 October 1816, 10 | Ludovicus Gilli × Theresia Bonifassi | [frame 242](images/mat2-00242.jpg) |
+| 5 February 1826 | Josephus Sigaud × Francisca Gilli. She is not the wife of Joannes Baptista Bottau | [frame 250](images/mat2-00250.jpg) |
+| **16** May 1826 | Agapitus Bonfils × Honorata Sauvaigo; the groom's mother is a Francisca Gilli | same |
+| 28 September 1828 | Dominicus Bonifassi × Philippina Gilli, daughter of the late Petrus and Joanna **Ramoin** | [frame 252](images/mat2-00252.jpg) |
+| 13 January 1836, 20 | Joannes Baptista Bottau × Birgitta Straudo. The same page records the marriage of Benoît Bellon and Anne Marie Giaufret, 21 January 1833 | [frame 259](images/mat2-00259.jpg) |
+| 23 May 1837, 25 | Franciscus Bensa × Victoria Donadei | [frame 262](images/mat2-00262.jpg) |
 
-### Baptism **Paulinus Gilli**, 26 Mar 1822
+## Other Bottin and Bottau baptisms
 
-Parents **Ludovico Gilli** × **Theresia Bonifassi** (matches 1816 marriage). Register **335**.
+| Date, page | Entry | Image |
+|------------|-------|-------|
+| 27 October 1816, 252 | Carolus Straudo, son of Antonio Straudo and Maria Bottau. Godparents Franciscus Bottau and Theresia Gioan, widow Bottau | [frame 30](images/jb-bottin-idx246-try3-00030.jpg) |
+| 22 May 1819, 284 | Maria Victoria Bouttin, daughter of Joanne Bouttin and Maria Straudo. Godparents Honoratus Bermon and Victoria Bouttin | [frame 46](images/jb-bottin-idx246-try2-00046.jpg) |
+| 28 January 1820, 299 | Lucretia Bottau. Godparents Andreas Bottau and Lucretia Barbier his wife | [frame 54](images/jb-bottin-idx246-try2-00054.jpg) |
+| 28 March 1822, 337 | Magdalena Bellon, daughter of Joseph Bellon and Baptistina Bottin. Godparents Benedictus Bellon, grandfather, and Magdalena Bottin, grandmother | [frame 73](images/gilli-maria-francisca-220-r220-f00073.jpg) |
+| February 1823, 356 | Antonia Maria Astraudo, daughter of Joseph Astraudo and Maria Bottin. Godparents Antonius Bottin and Francisca Tordo his wife | [frame 82](images/jb-bottin-idx246-try-00082.jpg) |
 
-Image: [gilli-maria-francisca-220-r220-f00073.jpg](images/gilli-maria-francisca-220-r220-f00073.jpg) (same spread as index ref **220**)
+## Gilli baptisms
 
-### Baptism **Maria Catharina Gilli**, 1822
+| Date, page | Child | Parents | Godparents |
+|------------|-------|---------|------------|
+| 26 October 1819, 292 | Vincentius, born 23 | Ludovico × Theresia Bonifassi | |
+| 26 March 1822, **337** | Paulinus, born 25 ([image](images/gilli-maria-francisca-220-r220-f00073.jpg)) | Ludovico × Theresia Bonifassi | Paulinus Pin, Ludovica Pin |
+| 3 July 1822, 344 | Maria Catharina ([image](images/gilli-reg-220-film00076.jpg)) | Ludovico × **Maria Francisca Gianfret** | Joannes Antonius Martin, Maria Catharina Audoli |
+| 18 April 1824, 372 | Joannes, born 12 | Ludovico × Theresia Bonifassi | |
+| 26 August 1826, 413 | Joannes Baptista, born 23 | Ludovico × Theresia Bonifassi | Joannes Baptista Bottau, Maria Fossat wife of Laurentius Bottau |
+| 27 December 1828, 453 | Joseph Stephanus, born 25 ([image](images/barbe-hunt-450-r450-f00150.jpg)) | Francisco × Maria Bottau | Joseph Maria, Maria Bottin |
+| 2 June 1831, 493 | Victoria ([image](images/giuseppa-reg-495-film00170.jpg)) | Francisco × Maria Bottau | |
+| 29 June 1831, 494 | Petrus (same image) | Ludovico × Theresia Bonifassi | Antonius Bottau, Isabella Bellon |
 
-Parents **Ludovico Gilli** × **Maria Joanna Giausret** — second union or different **Ludovico**; index line **344** (film alignment: see [gilli-reg-344](images/) if captured).
+Two Revelat baptisms: Joseph Antonius, 5 October 1823, p. 364, son of Petrus Revelat and **Lucretia** Gilli, godparents Antonius **Bottau** and Theresia Vivaud ([frame 86](images/gilli-francisca-256-r256-f00086.jpg)); Josepha, born 2, baptised 7 June 1835, p. 554, daughter of Francisco Revelat and Benedicta **Lea** ([frame 200](images/josepha-revelat-try-f00200.jpg)).
 
-### Baptism **Joseph Antonius Revelat**, 5 Oct 1823
+No baptism of a Francisca Gilli was found.
 
-Parents **Petrus Revelat** × **Ludovica Gilli**; godfather **Antonius Bottin**. Register **363–364**.
+## Baudoin
 
-Image: [gilli-francisca-256-r256-f00086.jpg](images/gilli-francisca-256-r256-f00086.jpg) — index **256** mis-leads to this folio (not a **Francisca Gilli** baptism).
+The spreads held here, frames 22 to 200, are a sample and not a full sweep. None names a Baudoin parent.
 
-### Marriage **Philippina Gilli** × **Dominicus Bonifassi**, 28 Sep 1828
+## Readings withdrawn
 
-Daughter of **quondam Petri** × **Joanna Ravoin**. Matrimoni 2e période p. **7** (1828).
+| November 2026 | The page says |
+|---------------|---------------|
+| Joannes Baptista Bottin × Francisca Gilli | Joannes Baptista **Bottau**, in 1824, 1829 and 1837 |
+| Joannina Gilli, 27 May 1837 | **Francisca** Gilli, 23 May 1837 |
+| "Birgitta Baptista Stoaudo"; godfather Fea; pp. 245–246 | Birgitta **Straudo**; **Lea**; pp. 247–248 |
+| Francisco Bottin × Catharina Revelat; godfather Joannes Baptista Bottin, 1824 | **Bottau**, both |
+| Joanne Bottin × Theresia Vivando, 1834 | Joannes **Bottau** |
+| Elisabetha Masia | Elisabetha **Maria** |
+| Petrus Revelat × Ludovica Gilli, godfather Antonius Bottin | **Lucretia** Gilli, Antonius **Bottau** |
+| Ludovico Gilli × Maria Joanna Giausret | Maria **Francisca Gianfret** |
+| Joanna Ravoin; Benedicta Fea | Joanna **Ramoin**; Benedicta **Lea** |
+| Angela Maria on pp. 315–316; Paulinus on p. 335 | Pages 385–386; p. 337 |
 
-Image: [mat2-00252.jpg](images/mat2-00252.jpg)
+## Open gaps
 
-### Other Gilli on matrimoni sample (1825–1826)
-
-| Date | Couple | Note |
-|------|--------|------|
-| 1826-02-05 | **Josephus Sigaud** × **Francisca Gilli** | d. **Franciscus** Gilli × **Francisca Lea** — distinct from JB’s wife |
-| 1826-05-?? | **Agapitus Bonfils** × **Honorata Sauvaigo** | groom’s mother **Francisca Gilli** (older generation) |
-
-Image: [mat2-00250.jpg](images/mat2-00250.jpg)
-
-## Latin **2e période** birth index — Gilli lines (film ~103)
-
-| Index reg. | Target | Film result |
-|------------|--------|-------------|
-| **219** | Gilli | [gilli-reg-219-film00075.jpg](images/gilli-reg-219-film00075.jpg) — reg **341** (Bonifassi / Bottan collateral) |
-| **220** | Gilli | Paulinus act reg **335** — [gilli-reg-220-film00076.jpg](images/gilli-reg-220-film00076.jpg) |
-| **256** | Francisca Gilli | **Misaligned** — landed **363** (Revelat); do not treat as Françoise’s baptism |
-| **282** | Rosa Gilli | [gilli-rosa-282-r282-f00094.jpg](images/gilli-rosa-282-r282-f00094.jpg) |
-| **316** | Maria Francisca Gilli | Fetch [gilli-reg-316-film00109.jpg](images/gilli-reg-316-film00109.jpg) = blank — retry with folio calibration |
-| **344** | Gilli | Ludovico × Giausret child — see index |
-
-**Calibration:** `film ≈ 75 + (reg − 219) × (88−75)/(256−219)` is rough; always read printed folio on spread.
-
-## Jean-Baptiste × **Theresia Vivando** (primary, Dec 1834)
-
-On **7 Dec 1834** (register **546**), baptism of **Theresia Bellon**, godparents **Joanne Bottin** and **Theresia Vivando ejusdem uxor** — parish treats them as **husband and wife**, not merely a repeated **1824** godparent pair.
-
-Image: [giuseppa-nati-sweep-00196.jpg](../nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg) · DGS **9101848** fetch **`00196`**.
-
-Timeline with other acts: **1824** Angela Maria as **JB × Francisca Gilli** conjuges; **1829** Charles × Gilli; **1833** Ludovica × **Elisabeth Masia**; **1837** godparents **JB × Joannina Gilli uxor**; **1834** **Vivando uxor** here.
-
-## Giuseppa Baudoin index chase (negative)
-
-Index lines **Revelat Josepha → 564**, **Rolando Josepha → 256** tried on multiple film offsets:
-
-| Try | Result |
-|-----|--------|
-| [josepha-revelat-try-f00200.jpg](images/josepha-revelat-try-f00200.jpg) | **Josepha Revelat** b. **2 Jun 1835**, parents **Franciscus Revelat** × **Benedicta Fea** — wrong surname |
-| Rolando / Requin tries | No **Giuseppa Baudoin** |
-
-Register folios **495 / 505 / 515** on film **~170–177** ([giuseppa-reg-495-film00170.jpg](images/giuseppa-reg-495-film00170.jpg) etc.) — nati sweep; **no** Giuseppa Baudoin on captured spreads.
-
-## Matrimoni volume map (9101848)
-
-| DGS fetch | Content |
-|-----------|---------|
-| **00248** | Cover **ACTES DE MARIAGE 2e période 1825–1837** |
-| **00242** | 1816 marriages incl. **Gilli × Bonifassi** |
-| **00250–00255** | 1825–1830 marriages (Bottin/Bottan witnesses; no Bottin×Gilli) |
-| **00252** | 1827–1828 incl. **Philippina Gilli** |
-| **00260** | 1836 (different parish note on some acts — read folio headers) |
-
-## Still open
-
-| Item | Next step |
-|------|-----------|
-| **JB × Gilli marriage** | **Not in 1814–1824 or 1825–1837 indexes**; **1re** register **closes 18 Oct 1824** with **54** acts ([mat1-00246.jpg](images/mat1-00246.jpg)) — **no** further marriage folios on **9101848** before **2e** cover ([mat1-tail-00248.jpg](images/mat1-tail-00248.jpg)). Next: **other parish** or **AD06** civil. |
-| **JB vs JB (Vivand / Gilli / Masia)** | **1824** Vivand · **1833** Masia on Ludovica · **1837** Gilli godparents — same man, serial unions, or homonyms |
-| **Indexed JB → 246** | **Child** **Joannes Baptista Bottin**, b. **15 Jul 1816**, bapt. **16 Jul 1816**; parents **Joanne Baptista Bottin** × **Birgitta Baptista Stoaudo**; godparents **Joannes Baptista Fea**, **Hieronima Stoaudo** — register **245–246**, film [jb-bottin-idx246-try3-00028.jpg](images/jb-bottin-idx246-try3-00028.jpg). Likely [Jean-Baptiste I740](../../../people/jean-baptiste-bottin-nice.md) as **father**, not the indexed name’s own birth. |
-| **Françoise baptism** | Re-fetch index **256 / 316 / 372** with folio-locked offsets |
-| **Gilli burial** before **1833** Masia act | Death registers same catalog |
-| **Giuseppa Baudoin** | [Baudoin bundle](../nice-baudoin-giuseppa-search-2026/reference.md) — missing index leaves 1–2, **9102904** |
-
-## Fetch examples
-
-```bash
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101848.009101848_00215' \
-  -o sources/corpus/nice-gilli-baudouin-followup-2026/images/mat-00215.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101848.009101848_00242' \
-  -o sources/corpus/nice-gilli-baudouin-followup-2026/images/mat2-00242.jpg
-```
+- Marriages p. 1 (frame 237) and index leaf 1 of the baptisms of 1825–1837.
+- Marriage of Carolus Bottin and Felicita Simon, before January 1829.
+- Marriage of Joannes Baptista Bottin and Birgitta Straudo, before July 1816, and his baptism, before the register begins in 1814.

@@ -30,4 +30,4 @@
 
 ## See also
 
-- [1841 Census — Ann Gridley, servant in Chapman household](../1841-census-gridley-servant-bicknacre-danbury/transcription.md) — same hamlet, page 19
+- [1841 Census — Ann Gridley, servant in Chapman household](../1841-census-gridley-bicknacre/transcription.md) — same hamlet, page 19

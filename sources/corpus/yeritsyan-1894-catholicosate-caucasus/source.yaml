@@ -1,0 +1,10 @@
+id: yeritsyan-1894-catholicosate-caucasus
+title: "Alexander Yeritsyan, The Catholicosate of All Armenians and the Armenians of the Caucasus, 2 vols (Tiflis, 1894-1895)"
+remote:
+  webpage_url: "https://haygirk.nla.am/upload/1512-1940/1851-1900/amenayn_hayotsa_1894.pdf"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Both volumes downloaded from the National Library of Armenia (vol. 2: amenayn_hayockat_masb1895.pdf). Cited pages kept as images, full PDFs not kept."
+files:
+  reference: reference.md

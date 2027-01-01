@@ -1,0 +1,16 @@
+id: zara-national-guard-1810-1813
+title: "National guard of Zara under French rule, 1810–1813 — printed account and archive search"
+kind: pages
+remote:
+  webpage_url: https://archive.org/details/ladalmatiede179700pisa
+  additional_urls:
+  - https://vodic.dazd.hr/dazd-0073/
+  - https://www.dazd.hr/attachment/preview/5c657cd0b800d/dazd-583-narodna-straza-split.pdf
+  - https://www.dazd.hr/attachment/preview/69ba8c6c57488/hr-dazd-57-generalno-providurstvo-dalmacije-1806-1809.pdf
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+  remote_url: https://archive.org/details/ladalmatiede179700pisa
+files:
+  media_reference: media/docs/zara-vincenzo-addobbati/
+  reference: reference.md

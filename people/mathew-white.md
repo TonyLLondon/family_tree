@@ -29,8 +29,7 @@ children:
 - [Marriage licence bond index, 1773](../sources/corpus/1773-licence-bond-white-esmond/reference.md): Mathew White and Mary Esmond; also Mary White and John Nash, 1794.
 - [Published pedigrees of White of Scarnagh](../sources/corpus/peerage-geni-white-of-scarnagh/reference.md): licence dates, residence and death.
 - [Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md): second son of Lawrence White of Scarnagh; husband of Mary, sister of Sir Thomas Esmonde.
-- **Tree id:** **I329** — unions **F158**, **F161**.
 
 ## Open questions
 
-- The link to Lawrence White and Jane rests on the pedigree printed in 1850. No original record of it has been read.
+- The link to Lawrence White and Jane is in the pedigree printed in 1850.

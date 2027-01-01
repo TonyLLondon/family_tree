@@ -19,7 +19,6 @@ He married [Barbara Vincent](barbara-vincent.md). Their children included [Laure
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I794** — union **F297**.
 
 ## Open questions
 

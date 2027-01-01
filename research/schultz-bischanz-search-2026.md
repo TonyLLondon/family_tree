@@ -40,7 +40,7 @@ The first six agree with each other on the entries below. Four older uploads (`U
 ### Hinrich Bischanz (`@I310@`) and Margaretha Elisabeth Bischanz (`@I309@`)
 
 - `@F146@`: husband `@I310@` Hinrich Bischanz; child `@I309@` Margaretha Elisabeth Bischanz. No marriage date or place is given for the Ohrdruf-consistent entries, and Hinrich has no dates, places or sources of his own.
-- `@I309@` carries a source line (`SOUR @S43@` or `@S500001@` depending on the file) whose page is a MyHeritage record: "Margaretha Elisabeth Busse (born Bischanz, verw. Rippel) in Geni World Family Tree". That record is recorded in [myheritage-geni-margaretha-bischanz-record](schultz-bischanz-search-2026.md). It has not been read.
+- `@I309@` carries a source line (`SOUR @S43@` or `@S500001@` depending on the file) whose page is a MyHeritage record: "Margaretha Elisabeth Busse (born Bischanz, verw. Rippel) in Geni World Family Tree". That record is described in the MyHeritage section below. It has not been read.
 - `@F145@` links `@I309@` to her Busse marriage (to Georg Busse, 1744). Those Tallinn events are documented in [fs-estonia-church-books-eylandt-busse](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md), which names the Busse marriage record but not Hinrich.
 
 ---
@@ -53,7 +53,7 @@ The first six agree with each other on the entries below. Four older uploads (`U
 
 ### Related
 
-- Catalogue locations for the Ohrdruf and Gotha books: [archion-ohrdruf-gotha-church-book-locations](schultz-bischanz-search-2026.md).
+- Catalogue locations for the Ohrdruf and Gotha books: see the Archion section below.
 - Person pages: [Johanna Magdalena Schultz](../people/johanna-magdalena-schultz.md), [Johann Andreas Schultz](../people/johann-andreas-schultz.md), [Anna Magdalena](../people/anna-magdalena.md), [Hinrich Bischanz](../people/hinrich-bischanz.md).
 
 ## Archion catalogue: Ohrdruf and Gotha Lutheran church books, 1711–1808
@@ -111,7 +111,7 @@ Search snippets name Taufen 1718–1730, 1765–1786 (signature Local K 17/1-11,
 
 ### Related
 
-- Legacy tree export that supplies the working dates: [legacy-gedcom-schultz-erbe-bischanz](schultz-bischanz-search-2026.md).
+- Legacy tree export that supplies the working dates: see the first section above.
 - Person pages that use this bundle: [Johanna Magdalena Schultz](../people/johanna-magdalena-schultz.md), [Johann Andreas Schultz](../people/johann-andreas-schultz.md), [Anna Magdalena](../people/anna-magdalena.md).
 
 ## MyHeritage record: Margaretha Elisabeth Busse (born Bischanz, verw. Rippel), Geni World Family Tree
@@ -133,5 +133,5 @@ Search snippets name Taufen 1718–1730, 1765–1786 (signature Local K 17/1-11,
 
 ### Related
 
-- [legacy-gedcom-schultz-erbe-bischanz](schultz-bischanz-search-2026.md): the GEDCOM entries that carry this source.
+- The first section above: the GEDCOM entries that carry this source.
 - [fs-estonia-church-books-eylandt-busse](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): the Tallinn Busse records for Margaretha's marriage and children.

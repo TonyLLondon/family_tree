@@ -4,7 +4,30 @@ parish: "Sv. Stošija (St. Anastasia), Zadar — Metropolitan Church"
 register: "Duomo di Zara — Marriages 1707"
 ---
 
-# Marriage register — Francesco Lanfranchi & Francesca Doriceo, 4 June 1707, Zadar
+# Marriage register — Francesco Lanfranchi & Francesca Doriceo, 8 June 1707, Zadar
+
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+- **Date:** 8 June 1707 (the figure is worn and could be a 6). The earlier reading was 4 June.
+- **Place:** at home (*in Casa*), after the three banns. Canon Gio. Batta Cordini (or Cardini) married them by licence of Archbishop Vittorio Priuli.
+- **Couple:** "Franc.o Lanfranchi della Diocese di Bergamo e Franc.a figliola del q.m Sig.r Gio. Duoriceo".
+- **Witnesses:** "gl'Ill.mi Sig.ri Sebastian et Oratio fratelli Ponti con molti altri", the brothers Sebastian and Oratio Ponti. "Cocchiano" and "Bratto" were misreadings of these words.
+
+### Children of the couple in the baptism register
+
+| Scan | Reading |
+|---|---|
+| 1707, Santa | Santa Michiela Isabella, baptised in December 1707, is the child of another couple: the mother is Maria Scapassina or Scapallina, and the father's first name is smeared. |
+| 1708 | Orsola Lucia, born 19 October, baptised 4 November; mother Francesca Doricea; godparents Sebastian Ponte and a Countess Lantana. |
+| 1710 | Zuane, baptised at home, ceremonies 19 December; mother Francesca Doriceo. |
+| 1712 | Zuane Dionisio, born 8 April, baptised 22 May; mother Francesca; godfather Oratio Ponte. |
+| 1713 | Maria Cattarina, born 19 June, baptised 9 July; mother Francesca; godfather Marsilio Balio, with Francesco Cicanti. |
+| 1715 | Regina Margarita, born 26 December, baptised 2 January 1716, died 3 January: [her entry](../1715-birth-margherita-lanfranchi-zara/reference.md). |
+| 1717 | Francesco Giuseppe, born 9 July, baptised 26 July, a posthumous son (*postumo*) of the late Francesco Lanfranchi and Francesca Doriceo; godfather Dr Prosdocimo Belodi, physician, with Giacomo dall'Aqua. |
+
+Francesca is named as the mother before and after 1715, so "Margarita Doriceo" in the 1716 entry is a slip or a second name. Francesco Lanfranchi died before 9 July 1717. The baptism of the Margherita who married in 1730 is not among these scans.
 
 Marriage on **4 June 1707** in the Metropolitan parish of **Sv. Stošija**, Zara. The Curate **Don Giovanni Battista Cardini** officiated under licence of **Archbishop Vittorio Priuli**. **Three banns published, no impediment**.
 

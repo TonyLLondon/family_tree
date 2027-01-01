@@ -22,5 +22,4 @@ Her surname, birth year and birthplace come from the family tree. No record read
 
 ## Open questions
 
-- A marriage of William Grindlay and Elizabeth Talbot has not been found.
-- Georgiana's baptism would confirm her mother's name.
+- Where did she and William marry?

@@ -1,51 +1,41 @@
 ---
-name: Jean-Baptiste Bottin
-treeId: I740
-gedcom: "@I740@"
+status: hypothesis
+display_name: "Jean-Baptiste Bottau"
 also_known_as:
-  - Giovanni Battista Bottin
-  - Joannes Baptista Bottan
-sex: male
-birth_place: Nice, Saint-Barthélemy, France
-father: joanne-baptiste-bottin-pere-nice
-mother: brigitte-stoudo-nice
-children:
-  - charles-bottin
-research_status: unconfirmed_parent
-spouses:
-  - francesca-gilli-bottin-nice
+  - Joannes Baptista Bottau
+  - Jean-Baptiste Bottin
+birth_place: "Nice, Saint-Barthélemy, France"
 ---
 
-# Jean-Baptiste Bottin
+# Jean-Baptiste Bottau
 
-Jean-Baptiste Bottin lived in Nice in the early nineteenth century, and the parish registers of S. Bartolomeo give his name in Latin as Joannes Baptista Bottan. On 7 May 1829 the parish named him as the father of twins, Carolus and Isabella, who had been born on 6 May. Their mother was [Françoise Gilli](francesca-gilli-bottin-nice.md), recorded in the Latin register as Francisca. Carolus grew up to be [Charles Bottin](charles-bottin.md), and in 1853 a baptism names Carlo as the father of [Julien Bottin](julien-bottin.md).
+Jean-Baptiste Bottau of Nice is Joannes Baptista in the registers of Saint-Barthélemy. He was once thought to be an ancestor of [Julien Bottin](julien-bottin.md), under the name Jean-Baptiste Bottin. With his wife, [Francisca Gilli](francesca-gilli-bottin-nice.md), he had a daughter, Angela Maria, born on 8 December 1824, and the twins Carolus and Isabella, born on 6 May 1829. In May 1837 he and Francisca were godparents to a child of the Bonifassi family.
 
-His own baptism has not been found. His parents are given as [Joanne Baptista Bottin](joanne-baptiste-bottin-pere-nice.md) and [Birgitta Baptista Stoudo](brigitte-stoudo-nice.md), the same names as the parents of a namesake son, also called Joannes Baptista Bottin, who was baptised on 16 July 1816 after being born on 15 July. That baptism, in the register spread on pages 245–246 of film 9101848, names the couple only as the parents of the infant, and the link between this man and them is an inference from the shared names. The inference is put at about 85 per cent on the parish evidence, so the parent link stays unconfirmed until his own baptism turns up. The 1816 infant is not this man.
+The boy Carolus was taken for [Charles Bottin](charles-bottin.md), Julien's father, and the family stood on our tree on that footing. It was doubtful, and they have been taken off. Every one of these entries calls the family Bottau, and the parish knew the Bottins as a separate family.
 
-Later entries add to the picture without settling it. On 27 May 1837 the parish register names Joannes Baptista Bottin and "Joannina Gilli, his wife" as godparents, which ties Joannina to the same man as Françoise Gilli. On 7 December 1834 Joanne Bottin and Theresia Vivando, whom the register also calls his wife, stand as godparents to Theresia Bellon. The wife wording is the clerk's, and it is not only the 1824 godparent act in which Vivand appears as a collateral. A baptism on the same film, in 1833, names him with a wife called Elisabetha Masia and a daughter Ludovica, born on 16 June 1833. That suggests a second marriage, or two men with the same name, and the registers have not yet resolved which.
+## Which Jean-Baptiste?
+
+At least two men of this name lived in the parish. Jean-Baptiste Bottau was the husband of Francisca Gilli. [Joanne Battista Bottin](joanne-baptiste-bottin-pere-nice.md) was the husband of [Brigitte Straudo](brigitte-stoudo-nice.md) and had children in 1816 and 1825. In 1833 a Joanne Baptista Bottin and his wife Elisabetha Maria had a daughter, Ludovica. He may have been the same Bottin, married again, or his son. Earlier notes joined them all into one man with several wives.
+
+This Jean-Baptiste was also made a son of Joanne Battista Bottin and Brigitte. That rested on the shared name, and the two surnames now speak against it.
 
 ## Family
 
-His parents were [Joanne Battista Bottin](joanne-baptiste-bottin-pere-nice.md) and [Brigitte Stoudo](brigitte-stoudo-nice.md), a link that rests on the shared names. With Françoise Gilli he had Angela Maria, born on 8 December 1824, and the twins Charles and Isabella. With Elisabeth Masia he had Ludovica, born on 16 June 1833. Another child of the same name, Joannes Baptista, was baptised in 1816 and is not this man.
-
-## Open questions
-
-When was he born? His own baptism is not in the register volume checked so far (film 9101848, first period, which begins on 2 January 1814). Since his children start in 1824, an earlier birth is likely but not shown, and the earlier St Bartolomeo volume or the departmental archive (AD06) has not been checked. The 1816 namesake son is not this man.
-
-Was he married to Françoise Gilli, and when? No marriage act between them appears in the parish marriage indexes for 1814 to 1837, and the first marriage register closes on 18 October 1824. Their union rests on the 1824 baptism, which names them as spouses. The 1834 and 1837 godparent entries, and the 1833 entry with Elisabeth Masia, still need reconciling.
-
-Did Françoise die before 1833, or did he marry Elisabeth Masia while Françoise was still living? The register does not say.
-
-Which other children belong to him? The same cluster of Bottin entries on films 9101673 and 9101848 may hold more.
+- Wife: [Françoise Gilli](francesca-gilli-bottin-nice.md)
+- Children: Angela Maria (1824), Carolus and Isabella (1829)
+- Parents: not known
 
 ## Evidence
 
-- [Carlo/Charles baptism, 1829](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md).
-- **Tree:** **I740**; birth **F271**; union **F270** → **I138** (Charles).
-- [Julien (Giuliano) baptism, 1853](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md), which names Carlo as father.
-- [Ludovica Bottin baptism, 1833](../sources/corpus/nice-bottin-ludovica-baptism-1833/reference.md), with Elisabeth Masia; godparents Pierre Bottin and Ludovica.
-- [Gilli and Bottin follow-up, 2026](../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md), including the 1837 godparents.
-- Register spread for the 1816 namesake baptism, pages 245–246, film 9101848 ([image](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-jb1816-00028.jpg)).
-- Register entry for the 1834 godparents ([image](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg)).
-- Baptism of Angela Maria, 1824 ([image](../sources/corpus/nice-gilli-baudouin-followup-2026/images/angela-maria-bottin-baptism-1824-reg315-316.jpg)).
-- Marriage register page, 1824 ([image](../sources/corpus/nice-gilli-baudouin-followup-2026/images/mat1-00246.jpg)).
+- [Baptism of the twins, 1829](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md)
+- [Baptism of Angela Maria, 1824](../sources/corpus/nice-gilli-baudouin-followup-2026/images/angela-maria-bottin-baptism-1824-reg315-316.jpg), top right
+- [The godparents of 1837](../sources/corpus/nice-gilli-baudouin-followup-2026/images/mat-00215.jpg), bottom left, and [notes on the Gilli family](../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md)
+- [Baptism of Ludovica Bottin, 1833](../sources/corpus/nice-bottin-ludovica-baptism-1833/reference.md)
+- [Baptism of a younger Joannes Baptista Bottin, 1816](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-jb1816-00028.jpg)
+- Godparents of [December 1834](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/giuseppa-nati-sweep-00196.jpg) and of [September 1824](../sources/corpus/nice-gilli-baudouin-followup-2026/images/gilli-rosa-282-r282-f00094.jpg): a Joannes Bottau and his wife, Theresia Vivand. In 1824 he is Joannes Baptista Bottau, so there were two men of that name at the time.
+- [Index to the marriages of 1814 to 1824](../sources/corpus/nice-gilli-baudouin-followup-2026/images/mat1-00246.jpg). The marriage to Francisca is not in it, nor in the index for 1825 to 1837.
+
+## Open questions
+
+- Was Charles Bottin really the Carolus Bottau of 1829? Charles's marriage entry should name his parents.
+- When and where were Jean-Baptiste and Francisca married?

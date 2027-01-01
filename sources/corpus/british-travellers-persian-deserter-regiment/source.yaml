@@ -1,0 +1,10 @@
+id: british-travellers-persian-deserter-regiment
+title: "Travellers on the regiment of Russian deserters in Azerbaijan: Ker Porter (1822), Stuart (1854) and Perkins (1843)"
+remote:
+  webpage_url: "https://archive.org/details/dli.ministry.06824"
+fetches:
+- kind: web
+  at: '2026-12-31T00:00:00Z'
+  note: "Internet Archive machine-read texts: dli.ministry.06824 (Porter, vol. 2), in.ernet.dli.2015.83009 (Stuart), aresidenceeight00perkgoog (Perkins). Texts not kept."
+files:
+  reference: reference.md

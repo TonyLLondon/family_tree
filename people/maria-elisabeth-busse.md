@@ -25,7 +25,7 @@ Her children were baptised in Tallinn. Carolina Helena came in 1800, Henrietta i
 
 ## Open questions
 
-What caused her death at 43? Complications of childbirth and the epidemic conditions of that year in Tallinn are both possible, and the 1823 mortality lists may settle it.
+What caused her death at 43? Complications of childbirth and the epidemic conditions of that year in Tallinn are both possible.
 
 Louise Maria Eylandt Antonow was born in Fellin in 1811, a year before Emilie Ida, and died in St Petersburg in 1849. She may have been a sister or a cousin, and the [church-book reference](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md#louise-maria-eylandt-antonow--death-st-petersburg) is where her entry is held.
 

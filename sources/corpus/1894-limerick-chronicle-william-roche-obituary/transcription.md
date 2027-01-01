@@ -10,7 +10,7 @@ We regret to observe the announcement of the death of Mr **William Roche**, soli
 
 **Notes:**
 
-- **William Roche** (treeId I137): died 14 April 1894 at 72 Harcourt Street, Dublin, aged 88 — born ~1806, not "bef 1794" as in GEDCOM.
+- **William Roche** (treeId I137): died at 72 Harcourt Street, Dublin, aged 88, reported in the paper of 14 April 1894. The notice gives no day; the probate calendar, as quoted in the parentage report, says 12 April — born ~1806, not "bef 1794" as in GEDCOM.
 - Admitted as solicitor **Trinity term 1829** — aged ~23, consistent with ~1806 birth.
 - Senior partner, **William Roche and Sons**, Solicitors.
 - **Crown Solicitor for the county and city of Limerick** (appointed 1861).

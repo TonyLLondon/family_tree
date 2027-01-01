@@ -28,3 +28,17 @@ Earlier single-year bundles: [1931](../guida-trieste-1931-zerauschek-ausonia-exc
 
 - [Zerauschek IA README](../../../media/docs/internet-archive/zerauschek/README.md)
 - Hub: [Zara — Italy & Dalmatia](../../../topics/zara-italy-dalmatia.md)
+
+## The Caffè Centrale and the hotels of Zara
+
+Read from the text layer of the full guides, January 2027. It is a poor machine reading, so a missing name proves little.
+
+| Year | Caffè Centrale | Hotels |
+|---|---|---|
+| 1932–1935 | «Centrale» (Battara G.) | not checked |
+| 1937 | «Centrale» (Battara …), calle … | not checked |
+| 1938 | «Centrale», Battara Giuseppe, calle Larga, 21 | «Al Vaporetto», «Excelsior» (Simon Ildegarda) |
+| 1939 | «Centrale», Battara Giovanni, calle Larga, 21; he also has «Italia», riva Vitt. Em. III, 7 | «Al Vaporetto», «Excelsior» (Simon Ildegarda), «S. Marco» |
+| 1940 | «Centrale», Battara Giovanni, calle Larga, 21 | «Al Vaporetto», «Excelsior» (A. Zerauschek), «S. Marco», Pensione «Adria» |
+
+No hotel in the new building on Calle Larga is listed in 1938, 1939 or 1940. No "Cappuro" was found in any of these years. The Zara trades for 1941 and 1942 are not in the copies held.

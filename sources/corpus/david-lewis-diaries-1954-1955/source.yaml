@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1954-1955
+title: "David Lewis's diaries, 1954 and 1955"
+date: "1954/1955"
+place: "Fort Jameson, Northern Rhodesia"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage and allowance claims, household sums and servants' names are summarised or left out.

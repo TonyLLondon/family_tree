@@ -10,17 +10,17 @@ spouses:
 
 # Joseph Barnes
 
-**Joseph Barnes** was born about **1851** at **Shepton Mallet**, Somerset. On **31 March 1906** he married **[Georgina Elizabeth Fensom](georgina-fensom-i205.md)** (I205) at Islington — five years after the **1901 Census** recorded Georgina as single and an inmate in an Upper Holloway institution while working as a domestic servant.
+Joseph Barnes was the husband of [Georgina Elizabeth Fensom](georgina-fensom-i205.md), a decorator's daughter from Islington. He was born about 1851 at Shepton Mallet in Somerset. They married at Islington on 31 March 1906, when he was about 55 and she was in her forties. In the [1901 census](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg), five years before, she was a single woman and a domestic servant, and an inmate of an institution in Upper Holloway. No children are known.
 
 ## Family
 
-- Wife: [Georgina Elizabeth Fensom](georgina-fensom-i205.md) (I205), m. 31 Mar 1906, Islington.
+- Wife: [Georgina Elizabeth Fensom](georgina-fensom-i205.md), born about 1862, married 31 March 1906
 
 ## Evidence
 
-- [1901 Census — Georgina Fensom, institution, Islington](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg) — same household context before the marriage. [Source card](../sources/corpus/1901-census-georgina-fensom-islington/reference.md) · [bundle reference](../sources/corpus/1901-census-georgina-fensom-islington/reference.md).
+- [1901 census, Upper Holloway](../sources/corpus/1901-census-georgina-fensom-islington/reference.md): Georgina before her marriage.
+- His birthplace and the marriage date come from the family tree. The marriage entry has not been seen.
 
 ## Open questions
 
-- Earlier censuses and occupation trail for Joseph before 1906.
-- Whether the Barnes–Fensom union had children (union F107 currently has no children in the structured tree).
+- Where was he before 1906, what was his work, and had he been married before?

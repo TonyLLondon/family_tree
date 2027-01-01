@@ -18,7 +18,6 @@ children:
 ## Evidence
 
 - [Burke's Landed Gentry, 1850, and later pedigrees](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md).
-- **Tree id:** **I815** — union **F308**.
 
 ## Open questions
 

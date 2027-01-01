@@ -24,8 +24,8 @@ Henry Lawson, of Nesham Abbey in County Durham, was the husband of [Frances Cony
 
 ## Evidence
 
-- Tree id: I529, union F200. The family comes from a shared tree on Geni.
+- The family comes from a shared tree on Geni.
 
 ## Open questions
 
-- Who were his parents? Published pedigrees of the Lawson family should name them.
+- Who were his parents?

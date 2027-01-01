@@ -1,0 +1,12 @@
+id: mshak-1913-solomon-khan-saginian-obituary
+title: "\"Solomon Khan Saginian (1845-1913)\", obituary signed Haykazun, Mshak (Tiflis), no. 215, 29 September 1913 (old style), p. 3"
+remote:
+  webpage_url: "https://search.nla.am/"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Whole issue downloaded once from the National Library of Armenia's search site (document 28b4f1959a7c1a9d24ca57af249e0f8ebcf35f3cc1e0d13ee4347fd82d5f519f); page 3 and the masthead kept as pictures."
+files:
+  reference: reference.md
+  transcription: transcription.hy.md
+  translation: translation.en.md

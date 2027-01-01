@@ -129,7 +129,7 @@ The only English-language published source that directly names Stump. Page 536, 
 | CUP paperback reprint (2010) | £47 | Same link above; ISBN 9781108015882 |
 | Rare book dealer (1st ed. 1951) | $250 | <https://www.alexandremaps.com/pages/books/B6961/cyril-elgood/a-medical-history-of-persia-and-the-eastern-caliphate-from-the-earliest-times-until-the-year-a-d-1932> |
 | DOI | — | `10.1017/CBO9780511710766` |
-| **British Library** | — | Alma [alma990102232210109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990102232210109251) · shelf **W91/4424** · **Boston Spa** (London delivery ~48 h). Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md). The 1934 *Medicine in Persia* is at **St Pancras** **ORW.1986.a.4866**. |
+| **British Library** | — | [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990102232210109251) · shelf **W91/4424** · **Boston Spa** (London delivery ~48 h). Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md). The 1934 *Medicine in Persia* is at **St Pancras** **ORW.1986.a.4866**. |
 
 ### 2. Mustawfi, *Sharh-e Zendegani-ye Man* — English translation
 
@@ -139,7 +139,7 @@ The Mazda Publishers 1997 English translation covers the Mahmoudieh land ownersh
 |--------|-------|------|
 | Mazda Publishers (3-vol set, 1338 pp.) | ~$80–120 | <http://www.mazdapublishers.com/book/administrative-and-social-history-of-the-qajar-period> |
 | Used copies | varies | Search AbeBooks, Amazon for "Administrative and Social History of the Qajar Period" Mostofi-Glenn |
-| **British Library** | — | **No local holding** of the Mazda translation (2026-12-27). Persian original *Sharḥ-i zindagānī-i man* (1945–): [alma990131521300109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990131521300109251) · **14773.ee.22** · **St Pancras**. Confirm volumes on the record. |
+| **British Library** | — | **No local holding** of the Mazda translation (2026-12-27). Persian original *Sharḥ-i zindagānī-i man* (1945–): [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990131521300109251) · **14773.ee.22** · **St Pancras**. Confirm volumes on the record. |
 
 ### 3. Daneshvar, *Savushun* — English translation (if Internet Archive borrow doesn't suffice)
 

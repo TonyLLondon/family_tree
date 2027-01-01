@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "title": "The Man Who Ruled England",
+    "subtitle": "Roger Mortimer, the queen, and the night at Nottingham Castle",
+    "era": "1287 – 1330",
+    "image": "media/context/roger-mortimer/isabella-and-her-army.jpg",
+    "focal": [
+      0.45,
+      0.7
+    ]
+  },
+  "scrollyStepCount": 10,
+  "steps": [
+    {
+      "era": "1287",
+      "media": {
+        "src": "media/context/roger-mortimer/wigmore-castle.jpg",
+        "alt": "A ruined stone wall and gateway",
+        "caption": "The ruins of Wigmore Castle"
+      }
+    },
+    {
+      "era": "1301 – 1306",
+      "media": {
+        "src": "media/context/roger-mortimer/ludlow-castle.jpg",
+        "alt": "A long castle wall above a river",
+        "caption": "Ludlow Castle, which came to Roger through Joan"
+      }
+    },
+    {
+      "era": "1308 – 1318",
+      "media": {
+        "src": "media/context/roger-mortimer/trim-castle.jpg",
+        "alt": "A tall stone keep and its walls at sunrise",
+        "caption": "Trim Castle, County Meath"
+      }
+    },
+    {
+      "era": "1321 – 1323",
+      "media": {
+        "src": "media/context/roger-mortimer/tower-of-london-manuscript.jpg",
+        "alt": "A painted view of the Tower of London with a prisoner inside",
+        "caption": "The Tower of London, from a manuscript of the 1400s. The prisoner is the Duke of Orléans"
+      }
+    },
+    {
+      "era": "1325",
+      "media": {
+        "src": "media/context/roger-mortimer/isabella-welcomed-to-paris.jpg",
+        "alt": "A queen on a white horse is greeted by her brother the king",
+        "caption": "Isabella arrives in Paris, painted about 150 years later"
+      }
+    },
+    {
+      "era": "1326 – 1327",
+      "media": {
+        "src": "media/context/roger-mortimer/isabella-and-her-army.jpg",
+        "alt": "A queen in red stands with armoured men before a camp of white tents",
+        "caption": "Isabella with her army, from a manuscript of the 1400s"
+      }
+    },
+    {
+      "era": "1327",
+      "media": {
+        "src": "media/context/roger-mortimer/berkeley-castle.jpg",
+        "alt": "A castle of reddish stone with a gateway",
+        "caption": "Berkeley Castle, where Edward II died"
+      }
+    },
+    {
+      "era": "1328 – 1330",
+      "media": {
+        "src": "media/context/roger-mortimer/nottingham-castle-gatehouse.jpg",
+        "alt": "A stone gatehouse with two round towers",
+        "caption": "The gatehouse of Nottingham Castle, much restored. The passage in the rock is still called Mortimer's Hole"
+      }
+    },
+    {
+      "era": "1330",
+      "media": {
+        "src": "media/context/roger-mortimer/tyburn-gallows.jpg",
+        "alt": "An old print of a gallows with a crowd",
+        "caption": "The gallows at Tyburn, in a picture of about 1680"
+      }
+    },
+    {
+      "era": "1337 – today",
+      "media": {
+        "src": "media/context/codnor-mortimer/codnor-castle.jpg",
+        "alt": "The ruins of Codnor Castle",
+        "caption": "Codnor Castle, Derbyshire, home of the Greys and the Zouches"
+      }
+    }
+  ]
+}

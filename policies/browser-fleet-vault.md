@@ -29,6 +29,8 @@ Guide: [research/browser-fleet.md](../research/browser-fleet.md).
 5. **Downloads:** save to Chrome Downloads, then **move** (do not delete) into `manual/` and file per [AGENTS.md](../AGENTS.md) (`manual/` inbox) and [source-acquisition.md](source-acquisition.md).
 6. **`fleet_release`** when the browse pass ends (same task may re-acquire with the same `owner` next turn). If `local call` MCP times out after a long navigate, run **`fleet_doctor`**; re-acquire with the same `owner` or restart the browser-fleet MCP connection in Desktop if doctor fails.
 
+Vault scripts using `scripts/fleet_browser.py` **Browser** take an exclusive **per-profile** file lock (`~/.cache/family_tree/fleet_locks/<profile>.lock`) for the whole acquire→release span so two concurrent runs on the same profile (e.g. two threads on **`bna`**) queue instead of invalidating each other's lease (`unknown_lease`) and breaking paced spacing.
+
 One MCP tool per shell command. JSON payload is a single quoted argument to `local call`.
 
 ## Do not use for this vault

@@ -1,17 +1,13 @@
-# Simeone Addobbati — Kriegsarchiv / ÖStA excerpt scans (PNG)
+# Simeone Addobbati — Kriegsarchiv letter, 1968, and grave
 
-**Source record:** [full record](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `source.yaml` + searchable transcript [extracted.pdf.md](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/extracted.pdf.md).
+**Source record:** [full transcription and translation](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/extracted.pdf.md).
 
-**Canonical images (repo):**
+One three-page letter from the Vienna War Archive to Nicolò Luxardo De Franchi, 20 December 1968 (Zl. 49.082/1968), setting out Simeone's whole career, his awards and his marriage. It reports that his service file went to the Italian legation in Vienna in 1926.
 
-- [media/docs/addobbati-simeone-gilberto/kriegsarchiv-qualifikation-page-2-career-awards.png](../media/docs/addobbati-simeone-gilberto/kriegsarchiv-qualifikation-page-2-career-awards.png) — Qualifikationsliste page 2 (career 1900–1910, orders, marriage).
-- [media/docs/addobbati-simeone-gilberto/kriegsarchiv-letter-zara-1926-06-20.png](../media/docs/addobbati-simeone-gilberto/kriegsarchiv-letter-zara-1926-06-20.png) — KA letter, Zara 20 June 1926 (Italian national; files in Italy; death not in Vienna).
-- [media/docs/addobbati-simeone-gilberto/oesta-biography-letter-wien-1968-12-20.png](../media/docs/addobbati-simeone-gilberto/oesta-biography-letter-wien-1968-12-20.png) — ÖStA reply Wien 20 Dec 1968, Zl. 49.082/1968 (birth, early career; spelling note).
-- [media/docs/addobbati-simeone-gilberto/grave-monument-spirava-1926-06-20.png](../media/docs/addobbati-simeone-gilberto/grave-monument-spirava-1926-06-20.png) — Monument: *Generale Simeone Gilberto Addobbati*, *spirava 20-6-1926*.
-
-## Use in this research
-
-Habsburg military career, honours, 1926 file transfer context, and primary death date on stone.
+- [Page 1](../media/docs/addobbati-simeone-gilberto/kriegsarchiv-letter-1968-12-20-page-1.png) — birth, schooling, career 1870–1897
+- [Page 2](../media/docs/addobbati-simeone-gilberto/kriegsarchiv-letter-1968-12-20-page-2.png) — career 1900–1910, awards, marriage
+- [Page 3](../media/docs/addobbati-simeone-gilberto/kriegsarchiv-letter-1968-12-20-page-3.png) — file transfer; handwritten place and date of death
+- [Gravestone](../media/docs/addobbati-simeone-gilberto/grave-generale-addobbati-1926.png) — *spirava 20-6-1926*
 
 ## People linked
 

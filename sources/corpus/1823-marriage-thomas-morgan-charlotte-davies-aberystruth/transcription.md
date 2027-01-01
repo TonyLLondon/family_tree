@@ -1,7 +1,7 @@
 # Marriage of Thomas Morgan and Charlotte Davies — Aberystruth, 5 July 1823
 
 **Source:** Monmouthshire Marriages And Banns, p. 87
-**FMP record:** [GBPRS/M/913147209/1](https://www.findmypast.co.uk/transcript?id=GBPRS/M/913147209/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/M/913147209/1)
 **FMP image:** GBPRS/WAL/4393996/00439
 
 ## Transcription (from FMP index)

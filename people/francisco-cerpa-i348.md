@@ -21,29 +21,40 @@ research_status: hypothesis_parent
 
 # Francisco Cerpa
 
-Francisco Cerpa married [Ana Delia González](ana-gonzalez-i349.md) at Chanco, in the Cauquenes district of Maule, in 1909, and the marriage is recorded in the civil index as entry 59. The marriage index lists him as Cerpa, Francisco on the groom line. Their children were [Miguel Cerpa González](miguel-cerpa-gonzalez-i346.md), [Juana de Dios Cerpa González](juana-de-dios-cerpa-gonzalez.md), [René Cerpa González](rene-cerpa-gonzalez-i353.md) and [Narciso Cerpa Gonzales](narciso-cerpa-gonzales-i354.md).
+Francisco Cerpa was [Helia's](helia-cerpa-perez.md) grandfather on her father's side. One record of him is certain: in 1909 he married [Ana Delia González](ana-gonzalez-i349.md) at Chanco, near the coast of the Maule region of Chile.
 
-The family records carry a hypothesis that he was the son of [Juan de Dios Cerpa](juan-de-dios-cerpa-chanco.md) and [Rosa Mercedes Cancino](rosa-mercedes-cancino-chanco.md), and so a brother of [Santiago Cerpa](santiago-cerpa-1874-chanco.md). That link, F267, stays unconfirmed until a birth or marriage record names his parents.
+The marriage index has the couple twice, once under each surname, both times as entry 59. The full entry should name his parents and give his age, but it has not been seen. Until it is, his own birth, his parents and his work are all unknown.
 
-The Chanco birth register, libro 3, holds two births of 1887 for a Francisco Antonio Cerpa, at inscriptions 113 and 119. They are homonyms and are not yet tied to this groom. The entry at position 35 of ML28, inscription 125, is for Olga Rosa Fuentes, born 1889. The birth actas are described in the [actas bundle](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md#francisco-cerpa-i348--birth-acta-open-homonyms-on-libro-3-dec-2026), in the I348 section.
+## Family
 
-A separate Francisco line from Talca, descended from Fabián, has a Francisco who died in 1895. It should not be merged with this one. See [the separate Cerpa line](../sources/corpus/chile-cerpa-line-extension-2026/reference.md).
+- Wife: [Ana Delia González](ana-gonzalez-i349.md), married 1909
+- Children in the family's tree: [Miguel](miguel-cerpa-gonzalez-i346.md), [René](rene-cerpa-gonzalez-i353.md) and [Narciso](narciso-cerpa-gonzales-i354.md)
+- Possible daughter, from the birth index of 1912: [Juana de Dios](juana-de-dios-cerpa-gonzalez.md)
 
-Tree identifiers: I348, birth union F267, marriage F163.
+A Francisco Cerpa registered at Chanco in 1917 may be another son. The index gives him no second surname.
 
-## Open questions
+## Who were his parents?
 
-- Which Francisco Cerpa is the groom? Two births of 1887 at Chanco, both for a Francisco Antonio Cerpa, have not yet been tied to him.
-- The 1909 marriage record, which should give the groom's parents, has not yet been checked against the family records.
-- His civil death registration has not yet been found.
-- A libro 3 register sweep for Francisco Cerpa and Francisco Antonio Cerpa, off the combined birth index, is still needed.
-- Birth index: the groom is absent from the inverted index. Cerpa, Francisco, 1917, inscription 119 is a later homonym ([index pass](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md)).
+No record says. The family tree gives [Juan de Dios Cerpa](juan-de-dios-cerpa-chanco.md) and [Rosa Mercedes Cancino](rosa-mercedes-cancino-chanco.md). They were the parents of [Santiago Cerpa](santiago-cerpa-1874-chanco.md), who married at Chanco in 1900. Making Francisco his brother is a guess, resting on the surname, the town and the likely ages.
+
+There are other candidates. Two boys named Francisco Antonio Cerpa were born in or near Chanco within a fortnight of each other in 1887:
+
+- on 25 May at Los Ormes, to José María Cerpa, a farmer of 30, and María Estanislada Torres, aged 20 ([entry 119](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md))
+- on 7 June at Chanco, to Adolfo Cerpa, a farmer of 26, and Dolores Castillo ([entry 113](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md))
+
+Either would have been about 22 in 1909. Neither has been tied to the bridegroom.
+
+[Another Francisco Cerpa](francisco-cerpa-1859.md), son of Fabián, was once confused with him. That man died at Talca in 1895.
 
 ## Evidence
 
-- [1909 marriage index, entry 59](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md), with [groom crop](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) and [bride crop](../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg)
-- Two unlinked 1887 birth candidates: [inscrip. 119](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md) and [inscrip. 113](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md)
-- [Chanco marriage index bundle, 1900–1909](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/)
-- [Santiago's branch, parents of Santiago, 1900 birth record](../sources/corpus/chile-santiago-cerpa-chanco-2026/reference.md)
-- [Separate Cerpa line from Talca](../sources/corpus/chile-cerpa-line-extension-2026/reference.md)
-- [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+- [Marriage index, 1909, entry 59](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md): [his line](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) and [the page with hers](../sources/corpus/chile-francisco-cerpa-marriage-1909/images/index-matrimonios-G-pos380.jpg)
+- [Chanco marriage index, 1900–1909](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/reference.md)
+- [Birth registers read for him](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md) and [birth indexes read for him](../sources/corpus/chanco-index-pass-francisco-ana-2026/reference.md)
+- [Santiago Cerpa's marriage, 1900](../sources/corpus/chile-santiago-cerpa-chanco-2026/reference.md)
+- [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+
+## Open questions
+
+- Whom does the full marriage entry of 1909 name as his parents?
+- When and where did he die?

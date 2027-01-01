@@ -38,3 +38,14 @@ Dropped from the page:
 
 - "Additional details on parents' backgrounds and extended family connections" (boilerplate open question).
 - "Honorific 'Hs.' — period abbreviation (Herr / Hans) in register, not modern initials." The page now says only that "Hs." is an old abbreviation for Herr or Hans.
+
+## Rewrite, 31 December 2026
+
+- **The father is a name, not yet a man.** The 1730 baptism names Hanss Conrad Stump without age or parents. See the [notes on Hans Conrad](hans-conrad-stump-1697.md).
+- **"Generation 13: Augustin (baptized 1628)" and "Generation 14: Jacob (c. 1606)"** in the notes above are out of date. The line goes to Augustin (1640) and Caspar (1596). The page's generation labels were 11, 12 and 13.
+- **Death.** Two copies of the 2020 family tree differ: "1774" and "31 DEC 1774". The second looks like a filler date.
+- **Children in the 2020 file:** Hans Conrad, christened 23 April 1769, died 8 June 1769 (KZKW-W5R); Hans Jacob, 12 December 1770 (K4Z1-V4P); A. Barbara, 7 August 1774 (K4JQ-DWQ), all given as Erlen. The index notes give the boys' christenings as Sulgen.
+- The same file gives his own christening as 10 October 1730; the index says 30 October.
+- The marriage day of 19 June 1766 is from that file. The index has only the year.
+- "Hs." stands for Hans. The page had "Herr or Hans"; "Herr" was a guess.
+- The remark above that his wife's 1735 date is unresolved is settled: she is the Margreth christened on 24 July 1735.

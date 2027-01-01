@@ -18,38 +18,42 @@ children:
 
 # Pietro Paolo Addobbati
 
-Pietro Paolo Addobbati spent his life in Zara (Zadar), moving through the layers of a Habsburg Dalmatian career—accountant, reviewer of the lieutenant-governor’s books, a man whose witnesses at his wedding were fellow officers of the Ragioneria. He was born in April 1815 and died in late December 1888, dates that line up with civil and genealogical scrapes, though one printed guide gives his death two years earlier; the gap is small enough to feel like editorial noise rather than a second life.
-
-On 26 October 1845 he married Gerarda Rovero Brizzi in the Collegiate Church of Saint Simeon. He was thirty, an impiegato, a bachelor of that parish; she was twenty and still under the Austrian majority, so the praetor’s consent arrived hot on the heels of her birthday. The banns had been read without incident in high summer. Two accounts officers stood as witnesses—men whose titles sit comfortably beside the portrait Sabalich later drew of Pietro Paolo as *revidente contabile luogotenenziale* and as a lieutenant of the National Guard in 1848.
-
-His father had been dead since 1839, yet the marriage record still named him “C. R. Impiegato,” imperial-royal service echoing down from a household that had already seen Nin nobility and Coltelli kin. Pietro Paolo’s own sons would include Pietro Pio and Simeone Gilberto, one bound toward medicine and the other toward a k.k. officer’s braid and a general’s retirement.
-
-The Addobbati marriage alliances Sabalich catalogues—Lanfranchi, Plavinò, Sandri, Coltelli, Rovaro-Brizzi, and through Plavinò the tall Italian cousinage of Canova, Pasini, Marchio—read like a map of who could vouch for whom in a small Adriatic capital.
+Pietro Paolo Addobbati was an accountant in the service of Austrian Dalmatia, and he spent his life in Zara. In the revolutionary year of 1848 he was a lieutenant in its National Guard. One of his sons, [Pietro Pio](pietro-pio-addobbati.md), was the grandfather of Fulvia Zerauschek. Another, [Simeone Gilberto](simeone-gilberto-addobbati.md), became a general.
 
 ## Life
 
-- **27 Apr 1815** — Born Zara, Dalmatia (primary register; Sabalich gives “(1815)” for the year).
-- **26 Oct 1845** — Marriage at the Parrocchia di S. Simeone to Gerarda Rovero Brizzi; officiant D. Dom. Morovich (administrator). Banns 13, 20, and 27 July 1845. Witnesses Giuseppe Tenni Cupilli and Giuseppe Sebasticho, both *ufficiale dei conti della Ragioneria*.
-- **1848** — *Tenente della guardia nazionale* (national guard lieutenant), per Sabalich.
-- **Mid-century** — *Computista* at the Dalmatian accounts office; Sabalich styles him *Revidente Contabile Luogotenenziale*.
-- **Death** — 29 Dec 1888 in Zara in the structured tree; Sabalich (p. 508) prints “† 1886.” Treat both as competing secondary captures until a single parish or civil image decides.
+He was born in Zara on 27 April 1815, the son of [Vincenzo Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md), later a clerk of the Court of Appeal, and [Vincenza Coltelli](domenica-vincenza-coltelli.md). He was twenty-three when his father died.
+
+On 26 October 1845 he married [Gerarda Rovero Brizzi](geralda-rovero-brizzi.md) [in the collegiate church of San Simeone](../sources/corpus/1845-marriage-addobbati-rovaro-brizzi-zara/reference.md). He was thirty, an *impiegato*, or office employee. She had turned twenty that July and was under age, so the praetor, the local judge, had to consent. He did so on 14 July, two days after her birthday. The banns were read on 13, 20 and 27 July. Don Domenico Morovich, administrator of the parish, performed the ceremony. The two witnesses, Giuseppe Tenni Cupilli and Giuseppe Sebasticho, were officers of the *Ragioneria*, the accounts office.
+
+In 1848, by [Giuseppe Sabalich's account](../sources/corpus/sabalich-guida-zara/reference.md), he was *Tenente della guardia Nazionale*. Eight years later, on 23 June 1856, he [witnessed the marriage of his sister Luigia](../sources/corpus/1776-birth-vincenzo-addobbati-zara/reference.md) at Nin. The register calls him an imperial-royal officer of the State accounts office. He rose to be *Revidente Contabile Luogotenenziale*, reviewer of accounts to the lieutenancy, the government of Dalmatia.
+
+## Family business
+
+[The family papers](../sources/dazd-addobbati-family-fonds.md) keep three things of his. On 30 September 1850 a notary drew up an act on the inheritance of Lucio Antonio Balbi, which came to Pietro Paolo through his aunt Margherita Tironi. On 18 May 1854 he gave a power of attorney, as Margherita's heir, in a lawsuit against Antonio Michieli, guardian of the Dezić children. The third is a poem he wrote for the birthday and name-day of his son Simeone, dated 4 February 1870.
+
+## Death
+
+The family tree gives his death as 29 December 1888, in Zara. Sabalich printed "† 1886". No entry for the death itself has been found. He was certainly dead by 1890, when a register calls him a retired reviewer of accounts, deceased.
+
+## The families they married into
+
+Sabalich lists the families the Addobbati married into at Zara: Lanfranchi, Plavinò, Sandri, Coltelli and Rovaro-Brizzi. Going back through the Plavinò, he names Canova, Pasini, Marchio, Marchi (a witness in 1589), Carboncich and Ventura. His source was a set of family trees certified in 1803 by the notary Giovanni Grisogono de Franceschi.
 
 ## Family
 
-- Wife: [Geralda Rovero Brizzi](geralda-rovero-brizzi.md).
-- Children: [Pietro Pio Addobbati](pietro-pio-addobbati.md); [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md).
-- Parents: [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md); [(Domenica) Vincenza Coltelli](domenica-vincenza-coltelli.md).
-
-## Marriage alliances
-
-Sabalich (p. 508) records that the Addobbati family, after arriving in Zara, intermarried with: **Lanfranchi, Plavinò, Sandri, Coltelli, Rovaro-Brizzi**; and through the Plavinò (authenticated genealogical trees, 1803, notary Giov. Grisogono de Franceschi): **Canova, Pasini, Marchio, Marchi** (test. 1589), **Carboncich, Ventura**.
+- Parents: [Vincenzo Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md) and [Vincenza Coltelli](domenica-vincenza-coltelli.md)
+- Wife: [Gerarda (Geralda) Rovero Brizzi](geralda-rovero-brizzi.md), born 12 July 1825
+- Children: [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 508:** “Pietro Paolo Addobbati q.m Vincenzo (1815) Revidente Contabile Luogotenenziale, Tenente della guardia Nazionale (1848 — † 1886)”; marriage alliances — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) → [sabalich-guida-zara/](../sources/corpus/sabalich-guida-zara/).
-- **DAZD family fonds (HR-DAZD-342), Series 3.2:** sig. 38 — inheritance from Lucio Antonio Balbi via aunt Margherita Tironi (30 Sep 1850); sig. 39 — power of attorney as heir of aunt Margherita née Tironi, in suit against Michieli/Dezić (18 May 1854); sig. 40 — poem by Pietro Paolo for son Simeone's birthday and name-day (4 Feb 1870) — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) → [dazd-addobbati-family-fonds/](../sources/corpus/dazd-addobbati-family-fonds/).
-- **Filippi family fonds (HR-DAZD-355):** Pietro Addobbati appears in documents in the Filippi archive — [sources/dazd-hr-dazd-355-filippi-family.md](../sources/dazd-hr-dazd-355-filippi-family.md).
-- **Marriage register, 26 Oct 1845:** groom “Addobbati, Pietro” born 27 Apr 1815, *Impiegato*; bride “Gerarda Rovero Brizzi” born 12 Jul 1825, underage (Praetor's consent 14 Jul 1845); parents Vincenzo Addobbati / Vincenza Coltelli and Giuseppe Rovero Brizzi / Anastasia Castellanovich; witnesses Giuseppe Tenni Cupilli and Giuseppe Sebasticho (Accounts Officers) — [reference](../sources/corpus/1845-marriage-addobbati-rovaro-brizzi-zara/reference.md).
-- Narrative: [addobbati-dalmatian-habsburg.md](../stories/addobbati-dalmatian-habsburg.md).
-- **Tree id:** **I23**, families F12 / F14, source `@S12@`; MyHeritage Geni URL in SOUR.
-- [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Marriage register, 1845: his date of birth, his parents and hers, linked above
+- Sabalich, *Guida archeologica di Zara* (1897), p. 508: "Pietro Paolo Addobbati q.m Vincenzo (1815) Revidente Contabile Luogotenenziale, Tenente della guardia Nazionale (1848 — † 1886)"
+- [The Filippi family papers](../sources/dazd-hr-dazd-355-filippi-family.md), where a Pietro Addobbati appears
+- [The Addobbati of Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md), the family's story
+- [Meazza family tree](../sources/corpus/geneanet-meazza-addobbati/reference.md), another researcher's work
+
+## Open questions
+
+- Did he die in 1886 or 1888?

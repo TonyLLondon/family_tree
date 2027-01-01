@@ -8,7 +8,7 @@
 
 ## Open gaps
 
-- The entry names no wife. The clerk gives his commune as *Vaud sur Morges*; other records give Le Vaud.
+- The entry names no wife. The clerk gives his commune as *Vaud sur Morges*, which is Vaux-sur-Morges.
 
 | Field | Value |
 |---|---|

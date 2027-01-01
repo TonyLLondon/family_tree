@@ -1,6 +1,6 @@
 # Foreign Office correspondence index (1929, vol. 4 S–Z) — Saginian / Cormick
 
-**Internet Archive:** [index-to-the-correspondence-of-the-foreign-office_1929_4_s-z](https://archive.org/details/index-to-the-correspondence-of-the-foreign-office_1929_4_s-z)
+**Internet Archive:** [Internet Archive copy](https://archive.org/details/index-to-the-correspondence-of-the-foreign-office_1929_4_s-z)
 
 Machine index to **TNA Foreign Office** correspondence. Two **K13255** lines name **Mr. Cormick** — the family of [Anna Saginian](../../../people/anna-saginian.md) (Dr William Cormick × Tamar) and the Tabriz/London Burgess circle.
 
@@ -33,5 +33,5 @@ Same **K13255** stem, different suffix — likely the same consular or commercia
 ## People & next steps
 
 - [Daoud Khan Saginian](../../../people/daoud-khan-saginian.md) — slots 348–349 still open
-- [Anna Saginian](../../../people/anna-saginian.md) — Cormick marriage **FO 749/34** (1850) separate from this index line
+- [Anna Saginian](../../../people/anna-saginian.md) — Cormick marriage **FO 451/8** (1850) separate from this index line
 - Wishlist: [burgess-tna-persia.md](../../../sources/wishlist/burgess-tna-persia.md) — order **K13255/138255/234** at Kew

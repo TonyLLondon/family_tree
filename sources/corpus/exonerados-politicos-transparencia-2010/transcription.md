@@ -29,7 +29,7 @@ All Cerpa-surnamed entries visible in the document, transcribed from screenshots
 
 Helia was **27 years old** when Allende took office (November 1970) and **30** at the time of the coup. She was formally dismissed on **16 April 1974**, seven months after the coup. As of July 2010, she received a monthly reparation pension of **140,868 Chilean pesos** (~US$270) under Ley 19.234 (1993).
 
-**Cerpa González Marcial** — dismissed from SOCOAGRO on 30 November 1973 — shares the exact double surname of Helia's father [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md), making him almost certainly Miguel's brother and Helia's uncle. His higher pension (279,792 CLP) suggests either a more senior position or longer service. SOCOAGRO was an agricultural cooperative entity — its employees were among the first purged as the junta dismantled Allende's agrarian reform.
+**Cerpa González Marcial** — dismissed from SOCOAGRO on 30 November 1973 — shares the exact double surname of Helia's father [Miguel Cerpa González](../../people/miguel-cerpa-gonzalez-i346.md), so he may have been a relative. The surnames alone do not prove it, and no record found connects them. His higher pension (279,792 CLP) suggests either a more senior position or longer service. SOCOAGRO was an agricultural cooperative entity — its employees were among the first purged as the junta dismantled Allende's agrarian reform.
 
 **Cerpa Orellana Luis** — dismissed from the Superintendencia de Aduanas (Customs) on 31 December 1973 — also appears in the [Valech I victim list](../valech-i-nomina-victimas/source.yaml) (p. 57) as a survivor of political imprisonment and torture.
 

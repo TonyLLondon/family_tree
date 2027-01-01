@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "title": "From Charlemagne to Los Gatos",
+    "subtitle": "Forty-one generations from the emperor to Archer and Sloan Lewis",
+    "era": "800 – today"
+  },
+  "scrollyStepCount": 13,
+  "steps": [
+    {
+      "era": "748 – 814",
+      "media": {
+        "src": "media/context/charlemagne-line/charlemagne-bust-aachen.jpg",
+        "alt": "Gold and silver bust of Charlemagne, crowned",
+        "caption": "Reliquary bust of Charlemagne at Aachen, made about 1350"
+      }
+    },
+    {
+      "era": "781 – 840",
+      "media": {
+        "src": "media/context/charlemagne-line/bernard-tomb-milan.jpg",
+        "alt": "Painted figures of a king and an archbishop lying side by side above an inscribed stone",
+        "caption": "Bernard, King of Italy, beside Archbishop Anselm: Sant'Ambrogio, Milan. The painting is from the 17th century"
+      }
+    },
+    {
+      "era": "840 – 996",
+      "media": {
+        "src": "media/context/charlemagne-line/hugh-capet-coronation.jpg",
+        "alt": "A crowned king on a throne, holding a sceptre",
+        "caption": "Hugh Capet, from a later medieval manuscript"
+      }
+    },
+    {
+      "era": "996 – 1060",
+      "media": {
+        "src": "media/context/charlemagne-line/daughters-of-yaroslav-kyiv.jpg",
+        "alt": "Fresco of four standing figures in long robes",
+        "caption": "Thought to be the daughters of Yaroslav the Wise: Saint Sophia, Kyiv, 11th century"
+      }
+    },
+    {
+      "era": "1057 – 1101",
+      "media": {
+        "src": "media/context/charlemagne-line/siege-of-antioch.jpg",
+        "alt": "An army with spears before the walls of a city",
+        "caption": "The siege of Antioch, painted by Jean Colombe in the 15th century"
+      }
+    },
+    {
+      "era": "1101 – 1220",
+      "media": {
+        "src": "media/context/charlemagne-line/conisbrough-castle-keep.jpg",
+        "alt": "The tall white keep and curtain wall of Conisbrough Castle",
+        "caption": "Conisbrough Castle, Yorkshire"
+      }
+    },
+    {
+      "era": "1220 – 1385",
+      "media": {
+        "src": "media/context/charlemagne-line/sprotbrough-church.jpg",
+        "alt": "St Mary's Church, Sprotbrough",
+        "caption": "St Mary's, Sprotborough. In 1348 Isabel Deincourt, widow of old Sir William, asked to be buried in this church"
+      }
+    },
+    {
+      "era": "1385 – 1478",
+      "media": {
+        "src": "media/context/charlemagne-line/tickhill-church.jpg",
+        "alt": "St Mary's Church, Tickhill",
+        "caption": "St Mary's, Tickhill, where Sir Richard Fitzwilliam's tomb now stands"
+      }
+    },
+    {
+      "era": "1460 – 1558",
+      "media": {
+        "src": "media/context/charlemagne-line/wentworth-old-church.jpg",
+        "alt": "The ruined old church at Wentworth among gravestones",
+        "caption": "The old church at Wentworth, where Thomas and his parents were buried"
+      }
+    },
+    {
+      "era": "1542 – 1660",
+      "media": {
+        "src": "sources/corpus/wentworth-of-woolley-pedigree/images/visitation-1584-1612-p375.jpg",
+        "alt": "Printed pedigree of the Wentworths",
+        "caption": "The heralds' pedigree of the Wentworths, 1584 and 1612"
+      }
+    },
+    {
+      "era": "1660 – 1815",
+      "media": {
+        "src": "media/context/charlemagne-line/wakefield-cathedral.jpg",
+        "alt": "Wakefield Cathedral",
+        "caption": "Wakefield Cathedral, once the parish church of All Saints"
+      }
+    },
+    {
+      "era": "1830 – 1938",
+      "media": {
+        "src": "media/images/portraits/anna-saginian-fanny-burgess.jpg",
+        "alt": "Portrait of Anna Saginian and Fanny Burgess",
+        "caption": "Anna Saginian and her daughter Fanny Burgess"
+      }
+    },
+    {
+      "era": "1910 – today",
+      "media": {
+        "src": "media/docs/White and Stump families Geneva c1953.jpg",
+        "alt": "The White and Stump families in Geneva",
+        "caption": "Geneva, about 1953: Robert Stump is second from left at the back, and Kitty is in the front row"
+      }
+    }
+  ]
+}

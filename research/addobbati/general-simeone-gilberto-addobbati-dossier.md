@@ -1,12 +1,14 @@
 # General Simeone Gilberto Addobbati (1851–1926) analytical dossier
 
+> **Superseded, 31 December 2026.** The checked career is on the [person page](../../people/simeone-gilberto-addobbati.md), from the [1968 letter](../../sources/corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/extracted.pdf.md) and the [printed lists](../../sources/corpus/addobbati-simeon-landwehr-lists-1887-1909/reference.md). In 1866 he entered the academy at Wiener Neustadt, from the cadet institute at Marburg. He was attached to the Ragusa battalion, and commanded the one at Cattaro.
+
 ## Executive summary
 
 General Simeone Gilberto Addobbati (German administrative form: **Simeon Addobbati**) was a senior Habsburg officer born **4 February 1851** in Zara (Dalmatia) and deceased **20 June 1926**. His general-officer status and senior rank chronology are confirmed by the Austrian State Archives’ published list of the k.k./k.u.k. generality: **Generalmajor** effective **1 Nov 1906** (seniority **28 Oct 1906**), **retired (pens.)** effective **1 Nov 1909**, then granted **Titular Feldmarschalleutnant** on **17 Dec 1910**. citeturn0search44
 
 A crucial near-primary record is your scanned **Kriegsarchiv letter dated 20 Dec 1968** (reference Zl. 49.082/1968). It summarises his service postings (including teaching assignments and Landwehr commands), awards, and marriage; most importantly, it states that his **Qualifikationsliste/Dienstbeschreibung was transferred in 1926 to the Italian Embassy in Vienna**, implying that the most detailed personnel file may no longer be held in Austria. This aligns with ÖStA guidance that officers’ Qualifikationslisten were frequently **“ausgefolgt” (transferred out)** after 1918 when officers assumed successor‑state citizenship. citeturn5search37turn11search2
 
-Unresolved points requiring primary confirmation are: **campaigns served (unspecified)**, **exact death-place and burial location (unspecified)**, and the **current Italian repository/call reference for the transferred Qualifikationsliste (unspecified)**.
+Unresolved points requiring primary confirmation are: **campaigns served (none found; he was teaching at Laibach when his regiment attacked Sarajevo, and no War Medal is listed — [note](ir46-sarajevo-1878-and-alternate-lists.md))**, **exact death-place and burial location (unspecified)**, and the **current Italian repository/call reference for the transferred Qualifikationsliste (unspecified)**.
 
 ## Identity, name variants, and family linkage to the older Zara Addobbati line
 

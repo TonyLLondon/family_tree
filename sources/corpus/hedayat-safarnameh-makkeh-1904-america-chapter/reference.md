@@ -8,7 +8,7 @@ Dandane cited **p. 122** for this journey; on this scan p. 122 is a China page.
 
 | Pages | Facsimile | Persian | English |
 |-------|-----------|---------|---------|
-| 140–151 | [images/](images/) | [transcription](transcription-america-chapter.fa.md) | [translation](translation-america-chapter.en.md) |
+| 140–151 | [page images](images/) | [transcription](transcription-america-chapter.fa.md) | [translation](translation-america-chapter.en.md) |
 
 Printed pp. 143, 145, 150 and 151 are held as images without transcription.
 

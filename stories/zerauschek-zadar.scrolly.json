@@ -1,70 +1,161 @@
 {
   "hero": {
-    "title": "The Hotel on Široka Ulica",
-    "subtitle": "Antonio Zerauschek — trader, banker, factory owner in Italian Zara",
-    "era": "1920s – 1973"
+    "title": "The Hotel on Calle Larga",
+    "subtitle": "Antonio Zerauschek, a carpenter's son, and the free port of Zara",
+    "era": "1889 – 1973"
   },
-  "scrollyStepCount": 7,
+  "scrollyStepCount": 16,
   "steps": [
     {
-      "era": "Interwar Zara",
+      "era": "1889 – 1914",
       "media": {
-        "src": "media/images/portraits/antonio-zerauschek-ester-addobbati.jpg",
-        "alt": "Antonio Zerauschek and Ester Addobbati",
-        "caption": "Antonio Zerauschek and Ester Addobbati — the Italian-speaking elite of interwar Zara",
-        "focal": [0.3, 0.3]
+        "src": "media/images/portraits/antonio-zerauschek-1920.jpg",
+        "alt": "Studio portrait of Antonio Zerauschek in evening dress and a black bow tie",
+        "caption": "Antonio Zerauschek, about 1920",
+        "focal": [
+          0.5,
+          0.25
+        ]
       }
     },
     {
-      "era": "1936 – 1938",
+      "era": "1918 – 1925",
       "media": {
         "src": "media/docs/Luxardo Maraschino Zara Dalmatia vintage postcard aerial city.jpg",
-        "alt": "Vintage Luxardo Maraschino postcard showing an aerial view of Zara's harbour and rooftops — the Italian Adriatic enclave",
-        "caption": "Zara from the air — the Luxardo distillery on the harbour front, Široka ulica running through the centre. Zerauschek built his hotel on the main street"
+        "alt": "Old Luxardo Maraschino postcard with an aerial view of Zara, its harbour and its rooftops",
+        "caption": "Zara from the air on an old Luxardo postcard, with the distillery on the harbour front"
+      }
+    },
+    {
+      "era": "30 October 1920",
+      "media": {
+        "src": "media/images/portraits/antonio-zerauschek-ester-addobbati.jpg",
+        "alt": "Antonio Zerauschek and Ester Addobbati",
+        "caption": "Antonio Zerauschek and Ester Addobbati",
+        "focal": [
+          0.3,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "Before and after 1918",
+      "media": {
+        "src": "media/docs/Collage Pieretto Mime Field Marshal Simeone Adelshali handwritten family notes.jpeg",
+        "alt": "Two studio photographs of Ester's brother Pietro and her uncle Simeone, with handwritten family notes",
+        "caption": "Zio Pieretto, Ester's elder brother, and Zio Mime, the retired general, in two studio photographs with Fulvia's notes",
+        "focal": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "1891 – 1938",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zara-views/CafeCentrale-01.jpg",
+        "alt": "Two views of the old Caffè Centrale on Calle Larga, with columns and carved figures along its front",
+        "caption": "The old Caffè Centrale on Calle Larga, before Antonio pulled it down"
+      }
+    },
+    {
+      "era": "1928",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/Samos.jpg",
+        "alt": "Red and white Calypso cigarette packet design and a red and gold Samos Export design",
+        "caption": "Packet designs for Calypso and Samos Export, from the Manifattura Zaratina Sigarette"
+      }
+    },
+    {
+      "era": "1937",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/il-signor-max-1937-lauretta-do-you-smoke-this-brand.png",
+        "alt": "Assia Noris as Lauretta in a wide-brimmed hat, with the subtitle Do you smoke this brand?",
+        "caption": "Assia Noris as Lauretta in Il Signor Max, 1937"
       }
     },
     {
       "era": "1928 – 1940s",
       "media": {
-        "src": "media/docs/Difesa Adriatica 1973 Antonio Zerauschek obituary Zara Florence.jpeg",
-        "alt": "Difesa Adriatica obituary for Antonio Zerauschek, 1973",
-        "caption": "Calypso cigarettes — the Manifattura Zaratina Sigarette, acquired from Peristeridis in 1928",
-        "focal": [0.5, 0.3]
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zerauschek-business/Ausonia300539.jpg",
+        "alt": "Typed letter on the headed paper of the Ausonia chocolate and cocoa factory, A. Zerauschek, Zara",
+        "caption": "A letter from Ausonia to a customer in Naples, 30 May 1939, signed by Antonio"
       }
     },
     {
-      "era": "1929 – 1940s",
+      "era": "1920s – 1942",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zara-views/HQNonno-01.jpg",
+        "alt": "Postcard of the port of Zara with a seaplane on the water and a handwritten note above",
+        "caption": "The port of Zara. Fulvia's note marks her father's office and his store of oil for ships"
+      }
+    },
+    {
+      "era": "Between the wars",
       "media": {
         "src": "media/docs/Adolfobati family portrait nine Ottilie Piero Vittoria Pietro Ester Nonna caption.jpeg",
-        "alt": "The Addobbati family: Ottilie and Piero seated, with Vittoria, Pietro, Ester, Beatrice, Noemi, Elsa, and Irma — the civic dynasty behind the Ausonia factory and the Zerauschek partnership",
-        "caption": "The Addobbati family — Ester (centre, standing) married Antonio Zerauschek, connecting two of Zara's main investment families",
-        "focal": [0.5, 0.3]
+        "alt": "The Addobbati family: Ottilia and Pietro Pio seated, with Vittoria, Pietro, Ester, Beatrice, Noemi, Elsa and Irma",
+        "caption": "The Addobbati family, about 1916–1920. The names below begin with Vittoria, who became Antonio's secretary",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     },
     {
-      "era": "1930s – 1940s",
+      "era": "September 1943",
       "media": {
-        "src": "media/docs/Collage Pieretto Mime Field Marshal Simeone Adelshali handwritten family notes.jpeg",
-        "alt": "Collage of family photographs and handwritten notes — the Zerauschek and Addobbati network in Zara",
-        "caption": "Ford, Firestone, Telefunken, Esso — 'he was keen on new things and no sooner was invented, than he had to have it'",
-        "focal": [0.5, 0.3]
+        "src": "media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141043.jpg",
+        "alt": "Handwritten letter in Italian headed Sirmione, 14 October 1943, and signed Papà",
+        "caption": "Antonio's letter to Fulvia from Sirmione, 14 October 1943"
       }
     },
     {
-      "era": "1945",
+      "era": "1943 – 1944",
       "media": {
-        "src": "media/images/portraits/adolobati-family-group-handwritten-names-italian-caption.jpg",
-        "alt": "Addobbati family group portrait with handwritten Italian caption — the civic families of Zara",
-        "caption": "The communist trial — not a single worker would testify against him. Some were beaten. They still refused",
-        "focal": [0.5, 0.3]
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zara-views/CafeCentrale-03.jpg",
+        "alt": "A modern building on a narrow street, its windows empty and rubble heaped against the wall",
+        "caption": "The new Centrale after the bombing, from Fulvia's album"
       }
     },
     {
-      "era": "1943 – 1973",
+      "era": "1944 – 1951",
+      "media": {
+        "src": "media/docs/its-iro-riccardo-zerauschek/image.png",
+        "alt": "Card headed Italien with the names and birth dates of Riccardo Zerauschek, Tatiana Machiedo and their children Nora and Renato",
+        "caption": "The cover of Riccardo's refugee file, listing his wife and two of their three children, Nora and Renato. Luciano is on the back"
+      }
+    },
+    {
+      "era": "1945 – 1961",
+      "media": {
+        "src": "media/docs/certi-ricordi/Nonna104.jpg",
+        "alt": "Album page with a colour photograph of the elderly Antonio beside the harbour at Zadar and handwritten notes in Italian",
+        "caption": "Antonio on the quay at Zadar, dated 1961 in Fulvia's album",
+        "focal": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "Florence",
+      "media": {
+        "src": "media/docs/Difesa Adriatica 1973 Antonio Zerauschek obituary Zara Florence.jpeg",
+        "alt": "Newspaper obituary with a portrait of Antonio Zerauschek, 1973",
+        "caption": "Antonio's obituary in the exiles' newspaper Difesa Adriatica, 1973",
+        "focal": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "1971 – 2000",
       "media": {
         "src": "media/docs/Grave slab Florence Ester Addobbati Zerauschek Antonio Giuliana Zerauschek Rivolta.png",
-        "alt": "Grave slab in Florence for Ester Addobbati Zerauschek, Antonio Zerauschek, and Giuliana Zerauschek Rivolta",
-        "caption": "Florence — exile, confiscation, and the end of two factories. Antonio died in 1973, aged 84"
+        "alt": "Grave slab of Ester Addobbati Zerauschek, Antonio Zerauschek and Giuliana Zerauschek Rivolta",
+        "caption": "The grave of Ester, Antonio and their daughter Giuliana in Florence"
       }
     }
   ]

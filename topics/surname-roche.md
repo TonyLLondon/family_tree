@@ -1,90 +1,72 @@
 # Surname: Roche
 
-A Norman name that crossed the Irish Sea with the first invaders and never left. The Roches are one of the great Hiberno-Norman families — arriving as conquerors in the twelfth century, becoming "more Irish than the Irish" within a few generations, forfeiting estates under Cromwell and William III, and re-emerging as Catholic merchant-gentry in Limerick and Dublin. The surname itself means nothing more than "rock," but the family it attached to left a deep mark on southern Ireland.
+Our Roches were a Catholic merchant family of Limerick. The last to carry the name in our line was [Catherine Mary Roche](../people/catherine-mary-roche.md), born in Dublin in 1841, who married an army surgeon named [William O'Byrne White](../people/william-obyrne-white.md). Before Limerick the family came from Castletown-Roche in County Cork, where their kinsmen were the Viscounts Fermoy.
 
-![Castle Roche, County Louth — a 13th-century Norman castle on its rocky outcrop](../media/context/ireland-roche/castle-roche-louth.jpg)
+The name came to Ireland with the Normans in the twelfth century, by way of Wales. It means "rock".
 
----
+![Castle Roche, County Louth, a 13th-century Norman castle on its rocky outcrop](../media/context/ireland-roche/castle-roche-louth.jpg)
 
-## Etymology
+## What the name means
 
-From Old French **roche** — "rock." Originally a topographic name for someone who lived near a prominent rock formation, or a locational name from any of numerous places in France called *La Roche*. The Norman form **de la Roche** ("of the rock") was carried to England, Wales, and Ireland by the Norman aristocracy from the twelfth century onward.
+*Roche* is Old French for "rock". It could describe someone who lived near a prominent rock, or who came from one of the many places in France called La Roche. The Normans wrote it *de la Roche*, "of the rock", and carried it to England, Wales and Ireland from the twelfth century.
 
-However, the first bearer of the name in Ireland — **Richard FitzGodebert de la Roche** — adopted the surname not from a French location but from **Rhos** in Pembrokeshire, Wales. The Norman colony in southwestern Wales (the "Englishry" of Pembroke) was the staging ground for the invasion of Ireland, and several of the founding Anglo-Norman families in Ireland took their names from Welsh places rather than French ones.
+For the Irish family there is another possibility. Richard FitzGodebert de la Roche, often named as the first of them in Ireland, may have taken his name from Rhos, a district of Pembrokeshire in Wales. The Norman colony there, the "Englishry" of Pembroke, was the starting point for the invasion of Ireland, and several of the invading families were named after Welsh places.
 
-The heraldic arms of the Roche family play on the name: *Gules, three roaches naiant in pale* — three roach fish swimming vertically on a red field. The fish are a canting device (a visual pun on the surname), not an indication that the name derives from the fish.
+The family's coat of arms makes a joke of the name. It is *Gules, three roaches naiant in pale*: three roach, the freshwater fish, swimming one above another on a red field.
 
-**Classification:** topographic / locational (Old French *roche*, via Norman Wales).
+## How it was spelled
 
----
+| Form | Where it is found |
+|---|---|
+| de la Roche | The original Norman form; *de la* was dropped over time |
+| Roche | The usual form in Ireland and France |
+| Roach, Roache | English spellings, common after Cromwell's time |
+| Roch | A shorter form, and a place near St Davids in Wales |
+| de Róiste | The Irish form |
 
-## Variant spellings
+*Roach* spread in the seventeenth century, when English rule and the Penal Laws pressed Irish and Norman-Irish families to anglicise their names. Many families in Cork and Wexford are Roach in civil records and Roche in church and at home.
 
-| Form | Context |
-|------|---------|
-| **Roche** | Standard form in Ireland and France |
-| **de la Roche** | Original Norman form; the *de la* dropped over time |
-| **Roach** / **Roache** | Anglicised forms; common after the Cromwellian period |
-| **Roch** | Shortened; also a Welsh place name (St David's peninsula) |
-| **de Róiste** | Irish-language form |
+## The Roches in Ireland
 
-The shift from *Roche* to *Roach* accelerated during the seventeenth century, when English administrative pressure and the Penal Laws encouraged (or forced) Anglicisation of Irish and Norman-Irish surnames. Many Roche families in County Cork and Wexford appear as *Roach* in civil records while retaining *Roche* in family and church usage.
+Richard FitzGodebert landed in 1167, two years before the main Norman invasion of 1169 to 1171, and gained land in the south of County Wexford. The Cork family looked back to another founder, [Adam de Rupe](adam-de-rupe.md) of Pembrokeshire. From these beginnings the name spread across the south.
 
----
+- **Wexford** had the first grant. Six townlands called Rochestown survive in counties Wexford, Cork and Kilkenny.
+- **Cork** was the home of the lords of Fermoy, whose land was known as Roches Country. David Roche is said to have been created the first Viscount Fermoy in 1570, though the peerages number the viscounts in different ways.
+- **Limerick** had the merchant branch from which we descend.
+- **Kilkenny** was the seat of George Roche of Granagh Castle, elder half-brother of our Thomas.
 
-## The Normans in Ireland
+Like other "Old English" families, the Roches became, in the usual phrase, "more Irish than the Irish themselves". They married into the O'Moores, O'Briens, Burkes and Lysaghts, took up Irish customs and stayed Catholic when it cost them dearly. Several sat in the Catholic Parliament at Kilkenny in the 1640s. The confiscations under Cromwell and William III took the estates of the senior branches. Merchants and professional men of the name carried on.
 
-The Roche surname arrived with the **Norman invasion of Ireland** in 1169–1171. Richard FitzGodebert de la Roche was among the first wave, landing in **1167** — two years before the main invasion under Strongbow — and acquiring large tracts of southern **County Wexford**. The family rapidly established themselves across Munster:
+In the nineteenth century Edmund Burke-Roche was made Baron Fermoy. His descendants include Frances Shand Kydd, born a Roche, and her daughter Diana, Princess of Wales. Our family did not accept him as a relation. A [notice printed in April 1855](../sources/corpus/1855-limerick-examiner-roche-fermoy-claimant/transcription.md) named our Thomas and his brothers as the true descendants of the old viscounts, and said that the new lord "is not related to this family". The creation is usually dated 1856.
 
-- **County Cork:** The Roches became lords of **Fermoy**, and the area around Fermoy became known as "Roches Country." David Roche was created **1st Viscount Fermoy** in 1570.
-- **County Limerick:** A major branch settled in the city and its hinterland, building a merchant-gentry dynasty that Burke's *History of Commoners* (1833) documented in detail.
-- **County Wexford:** The original Norman grant; six townlands named **Rochestown** survive across counties Wexford, Cork, and Kilkenny.
-- **County Kilkenny:** The family held **Granagh Castle** (Burke's 1833).
+The name is still commonest in the south: Cork, Wexford, Limerick, Waterford, Kerry and Kilkenny. In the middle of the nineteenth century there were about 584 Roche households in Cork and 439 in Wexford. Emigrants took it to England, especially London, and to the Americas and Australasia. It is found in France too.
 
-The Roches became thoroughly Gaelicised — "more Irish than the Irish themselves," in the standard phrase applied to the Old English of Ireland. They intermarried with Gaelic families (O'Moore, O'Brien, Burke, Lysaght), adopted Irish customs, and were Catholic at a time when that carried political cost. Members sat in the **Catholic Parliament** of 1641. The Williamite confiscations stripped the senior branches of their estates, but the merchant and professional class survived.
+## Our line
 
-The family's prominence endured into the modern period. Edmund Burke-Roche was created **Baron Fermoy** in 1856; his descendants include **Frances Shand Kydd** (née Roche), mother of **Diana, Princess of Wales**.
+Burke's *History of Commoners* (1833) printed the family's descent.
 
----
+1. [John Roche](../people/john-roche.md) of Castletown-Roche, born about 1600, sat in the Catholic Parliament in the 1640s. Burke says he was descended from the Viscounts Fermoy.
+2. [Robert Roche](../people/robert-roche.md) married [Juliana O'Moore](../people/juliana-omoore.md).
+3. [Stephen O'Moore Roche](../people/stephen-omoore-roche.md) lost the estate under William III and moved to Clare and then Limerick. He married [Anastasia Lysaght](../people/anastasia-lysagt-burke.md), who is Anastasia Lysagt Burke in the family tree.
+4. [John Lysaght Roche](../people/john-lysaght-roche.md), born in 1688, built a trading business that reached Rotterdam and the West Indies. He married [Anna Stackpole](../people/anna-stackpole.md).
+5. [Stephen John Roche](../people/stephen-john-roche.md), born in 1724, was a Limerick merchant. His second wife, [Sarah O'Bryen](../people/sarah-obryen.md), was a daughter of [John O'Bryen](../people/john-obryen.md), chief of the O'Bryens of Arran and a descendant of Brian Boru.
+6. [Thomas Roche](../people/thomas-roche.md), about 1769 to 1855, was a [banker in George's Street, Limerick](bank-of-thomas-and-william-roche.md), whose bank survived the crash of 1820. He married [Hellen Ankettle](../people/hellen-ankettle.md).
+7. [William Roche](../people/william-roche.md), about 1806 to 1894, was Crown Solicitor for Limerick and President of the Incorporated Law Society. He married [Eliza Knight](../people/eliza-knight.md). Her sister Catherine married his brother Stephen.
+8. [Catherine Mary Roche](../people/catherine-mary-roche.md), born in 1841, followed her husband from Dublin to Bombay, and later lived in Tralee.
 
-## Geographic distribution
+Catherine Mary's son [Gerald Sebastian White](../people/gerald-sebastian-white.md) was a lawyer in Madras, where he became Registrar of the High Court. Through the Whites the Roches are ancestors of the [Lewis](surname-lewis.md) children of today.
 
-The Roche surname is concentrated in **southern Ireland**, with the densest clusters in Cork, Wexford, Limerick, Waterford, Kerry, and Kilkenny. Mid-nineteenth-century data shows approximately 584 Roche households in Cork and 439 in Wexford. The name is also found in England (particularly London), France, and across the Americas and Australasia through Irish emigration.
+## Read more
 
----
+- [The Bankers of George's Street](../stories/roche-limerick-bankers.md): armed ships, the crash of 1820, and pineapples in Limerick
+- [The Bank of Thomas and William Roche](bank-of-thomas-and-william-roche.md)
+- [Adam de Rupe](adam-de-rupe.md), the traditional founder of the Fermoy family, and [his own page](../people/adam-de-rupe.md)
+- [The Doctor's Pedigree](../stories/whites-esmondes-plunketts.md): the Whites of Scarnagh, the family Catherine Mary married into
+- [From the Conqueror to Los Gatos](../stories/william-the-conqueror.md): the line from William of Normandy to the Whites
 
-## In this tree
+## Evidence
 
-The Roche line in this tree belongs to the **Limerick Catholic merchant-gentry** branch documented in Burke's *History of Commoners* (1833). The descent runs:
-
-| Generation | Person | Note |
-|------------|--------|------|
-| c. 1641 | John Roche of Castletown-Roche (Cork) | Catholic Parliament; descendants forfeited under William III |
-| b. 1688 | [John Lysaght Roche](../people/john-lysaght-roche.md) m. [Anna Stackpole](../people/anna-stackpole.md) | Limerick/Rotterdam trading empire |
-| b. 1724 | [Stephen John Roche](../people/stephen-john-roche.md) m. [Sarah O'Bryen](../people/sarah-obryen.md) | Limerick merchant; Sarah was daughter of [John O'Bryen](../people/john-obryen.md), **chief of the O'Bryens of Arran, lineal descendants of Brian Boru** |
-| ~1769–1855 | [Thomas Roche](../people/thomas-roche.md) m. [Hellen Ankettle](../people/hellen-ankettle.md) | [Banker](bank-of-thomas-and-william-roche.md), George's Street, Limerick; survived the 1820 crisis |
-| ~1806–1894 | [William Roche](../people/william-roche.md) m. [Eliza Knight](../people/eliza-knight.md) | Crown Solicitor for Limerick; President of the Incorporated Law Society |
-| b. 1841 | [Catherine Mary Roche](../people/catherine-mary-roche.md) m. [William O'Byrne White](../people/william-obyrne-white.md) | Dublin → Bombay → Tralee |
-
-Catherine Mary Roche married a surgeon and followed him to Bombay; their son [Gerald Sebastian White](../people/gerald-sebastian-white.md) became a solicitor in Madras — repeating the legal profession that runs through the Roche line. Through the White family, the Roche surname connects to the broader [Lewis](surname-lewis.md) tree.
-
-The allied surnames tell the same story of Hiberno-Norman gentry networks: **Stackpole** (Anna Stackpole married John Lysaght Roche), **O'Moore** ([Stephen O'Moore Roche](../people/stephen-omoore-roche.md)), **Lysaght/Lysagt** ([Anastasia Lysagt Burke](../people/anastasia-lysagt-burke.md)), **O'Bryen** ([Sarah O'Bryen](../people/sarah-obryen.md)), **Ankettle** ([Hellen Ankettle](../people/hellen-ankettle.md)), **Knight** (Eliza and her sister Catherine Knight both married Roche brothers — a tight cousin-network marriage typical of Catholic gentry).
-
----
-
-## Related
-
-- [Adam de Rupe](adam-de-rupe.md) — traditional Norman–Welsh root of the Fermoy Roches; castles, fork model, viscount probabilities · [person page](../people/adam-de-rupe.md)
-- [The Bankers of George's Street](../stories/roche-limerick-bankers.md) — scrollytelling story: armed ships, the 1820 crisis, and pineapples in Limerick
-- [The Doctor's Pedigree](../stories/whites-esmondes-plunketts.md) — the Whites of Scarnagh, the family Catherine Mary Roche married into
-- [From the Conqueror to Los Gatos](../stories/william-the-conqueror.md) — the line from William of Normandy through the Butlers, Desmonds and Esmondes to the Whites
-- [The Bank of Thomas and William Roche, Limerick (1801–1825)](bank-of-thomas-and-william-roche.md)
-- [Roche of Limerick — Forgotten Victorians (Burke's 1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md)
-- [Lewis / White / Roche / Ireland sources hub](../sources/lewis-white-roche-ireland-corpus-cluster.md)
-- Surname: [Lewis](surname-lewis.md) — the Welsh line connected through the White family
-
-### See also
-
-- [Wikipedia — De la Roche family](https://en.wikipedia.org/wiki/De_la_Roche)
-- [Ireland Calling — Roche/Roach history](https://ireland-calling.com/irish-names-roche-roach/)
-- [Burke's History of Commoners, Vol. 1 (1833), pp. 669–671](../sources/corpus/roche-of-limerick-forgotten-victorians/)
+- [Roche of Limerick, from Burke's *History of Commoners*, vol. 1 (1833), pp. 669–671](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [text of the entry](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md).
+- [Irish sources for the Lewis, White and Roche families](../sources/lewis-white-roche-ireland-corpus-cluster.md).
+- [Viscount Fermoy](../sources/corpus/wikipedia-viscount-fermoy/extracted.web.md): the numbering of the viscounts.
+- General histories of the name: [De la Roche family](https://en.wikipedia.org/wiki/De_la_Roche) and [Ireland Calling, Roche and Roach](https://ireland-calling.com/irish-names-roche-roach/).

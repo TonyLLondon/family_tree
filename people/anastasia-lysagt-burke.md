@@ -18,24 +18,20 @@ children:
 
 # Anastasia Lysagt Burke
 
-**Anastasia Lysaght** (or Lysagt Burke) was the **elder daughter and co-heir** of **Thomas Lysaght, Esq.**, of County Limerick. She married [Stephen O'Moore Roche](stephen-omoore-roche.md) — the dispossessed heir of Castletown-Roche — and was the mother of [John Lysaght Roche](john-lysaght-roche.md), the Limerick merchant prince.
+Anastasia Lysaght was an heiress from Limerick who married a man about to lose everything. Her husband, [Stephen O'Moore Roche](stephen-omoore-roche.md), was driven out of County Cork under William III. Their son became one of the richest merchants in Limerick.
 
-Her son John took the **Lysaght** name from her family, becoming known as "John Lysaght Roche." Her sister **Catherine** married **William Apjohn, Esq.** — and it was to Apjohn's vicinity at **Pallas, County Limerick** that Stephen retreated after losing his Cork estates under William III.
+She was born at Limerick in 1665, the elder daughter of [Thomas Lysaght](thomas-lysagt-burke.md). He seems to have had no son, as Anastasia and her sister Catherine were his heirs. She married Stephen about 1685. Their son [John](john-lysaght-roche.md) was born in 1688.
 
-Burke's 1833:
+When the Roche estate was taken, the family went first to Kilrush in County Clare. Then they settled at Pallas in County Limerick, near Catherine and her husband, William Apjohn. When Anastasia died is not known.
 
-> He married **Anastasia, elder daughter and co-heir of Thomas Lysaght, esq.** (the other co-heir, Catherine, was the wife of Mr. Apjohn).
+John is called John Lysaght Roche after her family.
 
-The Lysaght connection was decisive: it gave the dispossessed Roches a foothold in Limerick society and the capital base from which John built his merchant empire.
+## Her name
 
-## Family
-
-- Husband: [Stephen O'Moore Roche](stephen-omoore-roche.md) ("Dov", ~1660–aft. 1688).
-- Father: Thomas Lysaght, Esq., of Co. Limerick.
-- Sister: Catherine Lysaght, m. William Apjohn, Esq.
-- Son: [John Lysaght Roche](john-lysaght-roche.md) (1688–1760).
+Every printed account calls her Lysaght. The Burke in the title of this page is [her mother's name](burke.md) in the family tree.
 
 ## Evidence
 
-- [Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [ingest text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "Anastasia, elder daughter and co-heir of Thomas Lysaght, esq."
-- **Tree id:** **I368** — unions **F172**, **F178**; FamilySearch **KCQZ-SZY**.
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [full text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "Anastasia, elder daughter and co-heir of Thomas Lysaght, esq. (the other co-heir, Catherine, was the wife of Mr. Apjohn)".
+- The year and place of her birth come from the family tree, and Burke does not give them.
+- Listed in the FamilySearch shared tree (person KCQZ-SZY). Another online tree has her as Anastatia Roche, born Lysaght.

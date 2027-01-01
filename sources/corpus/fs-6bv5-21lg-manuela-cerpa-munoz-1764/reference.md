@@ -1,5 +1,7 @@
 # Manuela Cerpa Muñoz (1764-1844) Maule Region Burial Record
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **FamilySearch Record:** 6BV5-21LG  
 **Collection:** Chile, Catholic Church Records, 1633-2015  
 **Record Type:** Burial  

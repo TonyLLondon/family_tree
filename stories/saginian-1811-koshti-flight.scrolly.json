@@ -1,89 +1,89 @@
 {
   "hero": {
     "title": "The wrestling leave",
-    "subtitle": "David asked for carnival leave and promised not to wrestle. By the next night he was riding to Abbas Mirza — and a captain’s rank in the guns.",
+    "subtitle": "David Saginean asked for carnival leave and promised not to wrestle. The next night he was riding for Persia, where he became a captain of artillery.",
     "era": "1795 – 1811"
   },
   "scrollyStepCount": 9,
   "steps": [
     {
-      "era": "Tbilisi, 1795",
+      "era": "September 1795",
       "media": {
         "src": "media/context/caucasus-1811/sack-tbilisi-miniature-saba-folio-1810.jpg",
         "alt": "Persian miniature of the capture of Tbilisi: a smoking walled city, defenders cut down, Qajar cavalry and trumpeters on the hill",
-        "caption": "Capture of Tbilisi, 1795 — folio from Saba’s Shahinshahnama, dated 1810.",
+        "caption": "The capture of Tbilisi in 1795, from Saba’s Shahinshahnama, dated 1810.",
         "focal": [0.5, 0.5]
       }
     },
     {
-      "era": "A soldier of the Tsar",
+      "era": "1801 – 1811",
       "media": {
         "src": "media/context/caucasus-1811/haxthausen-view-tiflis-1854.jpg",
         "alt": "Lithograph of Tbilisi across the river, churches and houses climbing the hills",
-        "caption": "Tbilisi — August von Haxthausen, Transcaucasia (1854). The garrison city David knew.",
+        "caption": "Tbilisi in August von Haxthausen’s Transcaucasia (1854), about forty years after David left.",
         "focal": [0.5, 0.42]
       }
     },
     {
-      "era": "The rumour",
+      "era": "Winter 1810 – 1811",
       "media": {
         "src": "media/context/caucasus-1811/yermakov-metekhi-bazaar-1900.jpg",
         "alt": "Metekhi Church on its cliff above a crowded Tbilisi bazaar, with horses, carts, and shop awnings in the square",
-        "caption": "Metekhi church above the Tbilisi bazaar — Dmitri Yermakov, published 1900. The Georgian church over the city where the conversion rumour ran.",
+        "caption": "The Metekhi church above the Tbilisi bazaar, from a photograph by Dmitri Yermakov published in 1900.",
         "focal": [0.58, 0.22]
       }
     },
     {
-      "era": "The wrestling leave",
+      "era": "February 1811",
       "media": {
         "src": "media/context/caucasus-1811/ermakov-georgian-wrestlers.jpg",
         "alt": "Sepia studio photograph of two barefoot men in belted tunics and soft caps, gripping each other’s arms",
-        "caption": "Georgian wrestlers — Dmitri Yermakov, no. 14664. The fight a Tbilisi officer assumed two young soldiers wanted to see.",
+        "caption": "Georgian wrestlers, a studio photograph by Dmitri Yermakov from the late nineteenth century.",
         "focal": [0.5, 0.4]
       }
     },
     {
-      "era": "Four rode out",
+      "era": "February 1811",
       "media": {
         "src": "media/context/caucasus-1811/porter-ananuri-1821.jpg",
-        "alt": "Watercolour of a fortress on a crag above a river, with two travelers and a dog on the bank",
-        "caption": "View of Ananuri — Robert Ker Porter, travels of 1817–1820 (published 1821). A winter road in the Georgian highlands, close to the years they left.",
+        "alt": "Watercolour of a fortress on a crag above a river, with two travellers and a dog on the bank",
+        "caption": "Ananuri, in the Georgian highlands, by Robert Ker Porter, who travelled there in 1817–1820. A scene of the period; it was not on their road.",
         "focal": [0.5, 0.5]
       }
     },
     {
-      "era": "The sirdar at Yerevan",
+      "era": "Early 1811",
       "media": {
         "src": "media/context/caucasus-1811/erivan-fortress-haxthausen.jpg",
         "alt": "Nineteenth-century view of the Erivan fortress and bridge over the river, mountains behind",
-        "caption": "Erivan fortress and bridge — Haxthausen, 1854. Hussein Khan the sirdar tried to keep them.",
+        "caption": "The fortress and bridge at Yerevan, from Haxthausen’s Transcaucasia (1854).",
         "focal": [0.5, 0.42]
       }
     },
     {
-      "era": "Tabriz",
+      "era": "Early 1811",
       "media": {
         "src": "media/context/caucasus-1811/abbas-mirza-youth.jpg",
         "alt": "Oil portrait of Abbas Mirza as a young Qajar prince, jewelled coat and black lambskin hat",
-        "caption": "Abbas Mirza — early nineteenth-century portrait. Aghalar presented them after Rostom’s funeral.",
+        "caption": "Abbas Mirza, crown prince of Persia, in an early nineteenth-century portrait.",
         "focal": [0.5, 0.22]
       }
     },
     {
-      "era": "Captain David",
+      "era": "1811",
       "media": {
         "src": "media/context/tabriz-qajar/tabriz-city-gate-flandin.jpg",
         "alt": "Lithograph of a city gate at Tabriz with figures in the street",
-        "caption": "City gate, Tabriz — Eugène Flandin, lithograph from his visit of 1839–1841.",
+        "caption": "A city gate of Tabriz, drawn by Eugène Flandin on his visit of 1839–1841.",
         "focal": [0.5, 0.5]
       }
     },
     {
-      "era": "The Armenian church",
+      "era": "After 1811",
       "media": {
         "src": "media/context/tabriz-qajar/shoghakat-church-exterior-historic.jpg",
         "alt": "Historic photograph of Shoghakat Church at the Armenian cemetery in Tabriz",
-        "caption": "Shoghakat Church, Tabriz Armenian cemetery — historic photograph. The church life David and Zaal kept after the ride.",
+        "caption": "The Armenian chapel of Shoghakat at Tabriz. It was built in 1940, long after the brothers’ time.",
         "focal": [0.5, 0.45]
       }
     }

@@ -50,7 +50,7 @@ Findmypast's index transcribes Alfred's personal occupation as **"Caster Manager
 - The **"Own Account"** employer status, consistent with self-employed street selling.
 - The Clerkenwell/Islington locality, which was a centre of the costermonger trade since the eighteenth century.
 
-If this reading is correct, Alfred was already working as a costermonger by age 28, having changed from his 1912 occupation of **barman** (recorded at marriage, St David's Church).
+If this reading is correct, Alfred was already working as a costermonger by age 28, having changed from his 1912 occupation of **carman** (recorded at marriage, St David's Church).
 
 ## Notes on Annie's occupation
 

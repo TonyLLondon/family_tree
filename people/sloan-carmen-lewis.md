@@ -11,5 +11,6 @@ mother: jacqueline-caroline-evans-i5
 
 # Sloan Carmen Lewis
 
-- **Born:** 29 September 2018 — Los Gatos, California, United States
-- **Parents:** [Anthony Robert Lewis](anthony-robert-lewis.md), [Jacqueline Caroline Evans](jacqueline-caroline-evans-i5.md)
+Sloan was born at Los Gatos, California, on 29 September 2018. She is the daughter of [Anthony Robert Lewis](anthony-robert-lewis.md) and [Jacqueline Caroline Evans](jacqueline-caroline-evans-i5.md), and has an elder brother, [Archer](archer-lewis.md).
+
+Three stories follow her family back through the centuries to people who are well known: [From Alfred the Great to Los Gatos](../stories/alfred-the-great.md), [From Charlemagne to Los Gatos](../stories/charlemagne.md) and [From the Conqueror to Los Gatos](../stories/william-the-conqueror.md).

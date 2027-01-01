@@ -14,25 +14,30 @@ children:
   - catherine-griffiths
 ---
 
-# Anne Morgan (Griffiths)
+# Anne Morgan (Mrs Griffiths)
 
-Anne Morgan was born about 1829 at Llanfair-ar-y-bryn, near Llandovery in Carmarthenshire, the daughter of [William Morgan](william-morgan-llanfairarybryn.md) and [Sarah Morgan](sarah-morgan.md). The 1841 census places the family at Coedevan, a farmstead in the parish. Anne is not in that household, and at about twelve she may already have been in service. Her maiden name is confirmed by the 1881 census, which shows her widowed mother living with the Griffiths family.
+Anne Morgan came from the hills near Llandovery and spent her married life at Cwmdare, near Aberdare, as the wife of an ironworks labourer. Her daughter [Catherine](catherine-griffiths.md) was the mother of [Samuel Lewis](samuel-lewis.md).
 
-She married [Thomas Griffiths](thomas-griffiths.md) of Trecastle in Breconshire, and by 1861 the couple were living in Aberdare. Their four surviving children, Eliza, [Catherine](catherine-griffiths.md), Margaret and David, were born there between about 1860 and 1869.
+## Life
 
-In 1861 Anne was thirty-one and the wife of the head of the household at Clive Place in Cwmdare. By 1871 she was forty-one and living on Clive Street. In 1881, aged fifty-two, she was at 11 Clive Street with her widowed mother, Sarah Morgan, who was seventy-five and born at Builth, and with her cousin John Morgan, a thirty-four-year-old coal miner born at Llanfair.
+She was born about 1829 at "Llanfair" in Carmarthenshire. In 1871 the name was written "Llan Ferbyn", which must be Llanfair-ar-y-bryn.
 
-Her husband was Thomas Griffiths, born on 16 June 1830 at Llywel, near Trecastle in Breconshire. Their children were Margaret (about 1855, died 1863), Eliza (about 1860), [Catherine Griffiths](catherine-griffiths.md) (about 1862), Margaret A (about 1866) and David (about 1869). Her father, William Morgan, was born about 1801 at Llanfair-ar-y-bryn. Her mother, Sarah Morgan, was born about 1806 at Builth, Brecknockshire, and died at Aberdare on 27 June 1887.
+About 1854 she married [Thomas Griffiths](thomas-griffiths.md), who came from Trecastle, just over the border in Breconshire. Their first child, Margaret, was born at Aberdare about 1855. She died at eight, and was buried at St Fagan's, Aberdare, on 2 December 1863.
+
+The family stayed in one street for at least twenty years. It was Clive Place in [1861](../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md) and Clive Street in [1871](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md). By [1881](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md) ten people lived at number 11. Anne was 52. Her widowed mother, [Sarah Morgan](sarah-morgan.md), 75, was with them, and so were a nephew, a niece and a cousin, John Morgan, a coal miner of 34 who was also born at Llanfair.
+
+## Her parents
+
+Her mother's place in the house in 1881 shows that Anne was born a Morgan. Her parents were [William Morgan](william-morgan-llanfairarybryn.md), a farmer at Coedefaur in Llanfairarybryn, and his wife Sarah Watkins. The parish, the mother's name and her age all fit.
+
+No baptism has been found. Anne is missing from the farm in both [1841](../sources/corpus/1841-census-morgan-household-llanfairarybryn/transcription.md), when she was about twelve and may have been in service, and 1851. She was also born a year or two before William and Sarah married in October 1831.
+
+## Family
+
+- Husband: [Thomas Griffiths](thomas-griffiths.md), born 16 June 1830.
+- Children: Margaret (about 1855 to 1863), Elizabeth or Eliza (about 1860), [Catherine](catherine-griffiths.md) (about 1862), Margaret A. (about 1866) and David (about 1869).
 
 ## Open questions
 
-- Which Llanfair in Carmarthenshire was she born in? A certificate or parish record would settle it.
-- Where and when did she marry Thomas? A parish record from before 1860 would be needed.
-- When and where did she die?
-
-## Evidence
-
-- [1841 census, Coedevan, Llanfairarybryn](../sources/corpus/1841-census-morgan-household-llanfairarybryn/transcription.md) — her parents' household.
-- [1861 census, Aberdare](../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md).
-- [1871 census, Aberdare](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md).
-- [1881 census, Aberdare](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md) — gives her mother's name and birthplace.
+- Is there a baptism at Llanfairarybryn, about 1829, that names her parents?
+- Where did she marry Thomas, and when did she die?

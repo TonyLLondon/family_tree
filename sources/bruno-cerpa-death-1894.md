@@ -1,14 +1,10 @@
-# Bruno Cerpa Death Registration (1894)
+# Bruno Cerpa death, 1894
 
-**FamilySearch Record Q241-8DL9**
+**FamilySearch record:** Q241-8DL9  
+**Document:** civil death registration, Talca, entry 429
 
-**Subject:** Bruno Cerpa (1814-1894)  
-**Document Type:** Chilean Civil Death Registration  
-**Date:** 1894  
+Bruno Cerpa died of old age in the hospice at Talca on 21 June 1894, aged 80 and single. The register names his father as Justo Cerpa and says that his mother was unknown. An earlier version of this card said that it named Rosario Mendez.
 
-## Summary
+He was probably a brother of [Fabián Cerpa](../people/fabian-cerpa-1808.md), whose parents were Justo Cerpa and Rosario Mendez. The family is not known to be Helia Cerpa-Pérez's.
 
-Civil death registration confirming **Justo Cerpa + Rosario Mendez** as parents of Bruno Cerpa, brother of Fabián Cerpa. Cross-validates the colonial ancestry connection.
-
-## Source record
-**Transcription and original image:** [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/) - Record Q241-8DL9
+Full reading and image: [corpus reference](corpus/fs-q241-8dl9-bruno-cerpa-death-1894/reference.md).

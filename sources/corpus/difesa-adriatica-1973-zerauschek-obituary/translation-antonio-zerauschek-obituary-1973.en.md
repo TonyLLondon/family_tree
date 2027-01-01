@@ -11,7 +11,7 @@ translator_note: >
 # *Difesa Adriatica* — “Another friend has left us”
 
 **Masthead:** DIFESA ADRIATICA  
-**Issue line:** Year XXVII — No. 3 — 25 March–3 April 1973  
+**Issue line:** Year XXVII — No. 8 — 25 March–3 April 1973  
 **Headline:** ANOTHER FRIEND HAS LEFT US  
 **Name:** ANTONIO ZERAUSCHEK  
 

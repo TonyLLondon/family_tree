@@ -20,7 +20,6 @@ children:
 - [Burke, *Dormant and Extinct Peerages* (1866), page 561](../sources/corpus/burke-extinct-peerages-1866-fitzgerald/reference.md): his parents, wife and daughters, with Ellice named.
 - [Mackenzie, *Dromana* (1907)](../sources/corpus/1907-mackenzie-dromana-memoirs/reference.md): his succession, marriage and death.
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I798** — union **F299**.
 
 ## Open questions
 

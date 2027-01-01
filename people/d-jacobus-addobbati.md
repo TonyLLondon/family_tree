@@ -2,7 +2,7 @@
 name: D. Jacobus Addobbati
 treeId: I35
 gedcom: "@I35@"
-born: 1610
+born: BEF 1610
 sex: male
 father: d-joanes-baptista-addobbati
 children:
@@ -11,16 +11,20 @@ children:
 
 # D. Jacobus Addobbati
 
-**D. Jacobus Addobbati** combines two honorable early-modern labels in one short line from Sabalich: *notajo* and *creato cittadino*, notary and enfranchised citizen, dated 1610 in the Bergamo testimonial of 1745. The juxtaposition hints at the social physics of north Italian towns—ink, property, belonging—long before any Addobbati swore an oath in Zara.
+Jacobus Addobbati, Giacomo in Italian, was a notary of Bergamo who was made a citizen in 1610. [A pedigree read at Bergamo on 6 September 1745](../sources/corpus/sabalich-guida-zara/reference.md) records him, and Giuseppe Sabalich summarised it in 1897: "D. Iacobus notajo, creato cittadino (1610)".
 
-He was the father of Ivanes Baptista. The name of his wife has not been found.
+He was therefore a grown man by 1610. His forefather [Pietro](pietro-addobbati.md) had been called a citizen of Bergamo in 1495, and the summary does not say why Jacobus had to be made one.
 
 ## Family
 
-- Father: [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md).
-- Children: [D. Ivanes Baptista Addobbati](d-ivanes-baptista-addobbati.md).
+- Father: [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md), also a notary
+- Son: [D. Ivanes Baptista Addobbati](d-ivanes-baptista-addobbati.md)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 503:** “D. Iacobus notajo, creato cittadino (1610)” — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Tree id:** **I35**, families F20 / F21; [FamilySearch collaborative tree](../sources/corpus/fs-tree-addobbati-zadar/reference.md) (GW1S-G8N); [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Sabalich, *Guida archeologica di Zara* (1897), p. 503: [text](../sources/corpus/sabalich-guida-zara/)
+- Other researchers' trees: [FamilySearch](../sources/corpus/fs-tree-addobbati-zadar/reference.md) and [Meazza](../sources/corpus/geneanet-meazza-addobbati/reference.md)
+
+## Open questions
+
+- Who was his wife? No source names her.

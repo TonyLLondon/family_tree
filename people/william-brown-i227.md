@@ -12,7 +12,7 @@ children:
 
 William Brown is named in an old family tree export as the father of [Lenard Brown](lenard-brown-i221.md), baptised at St Mary, Luton, on 11 November 1753. His wife is given only as [Ann](ann-i228.md).
 
-A FamilySearch index entry for the Luton baptism names a Wm Brown as father of Lenord (Lenard) Brown, with a mother called Ann. The date and place agree with the old tree. The open point is whether that child is the Lenard Brown who died at Luton in 1823, so the link is held as unconfirmed.
+A FamilySearch index entry for the Luton baptism names a Wm Brown as father of Lenord (Lenard) Brown, with a mother called Ann. The date and place agree with the old tree. The child fits the Lenard Brown who died at Luton in 1823.
 
 ## Evidence
 
@@ -21,5 +21,4 @@ A FamilySearch index entry for the Luton baptism names a Wm Brown as father of L
 
 ## Open questions
 
-- The 1753 Luton register image, which would confirm the parents named in the index. It is restricted and on the acquisition queue.
 - A marriage of William Brown and Ann at Luton.

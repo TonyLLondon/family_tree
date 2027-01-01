@@ -1,143 +1,186 @@
-# Addobbati: Venetian-Dalmatian civic family and the Habsburg postal service
+# From Bergamo to Zara
 
-Connected to the Zerauschek line via [Ester Addobbati](../people/ester-addobbati.md) × [Antonio Zerauschek](../people/antonio-zerauschek.md). **Archive:** Državni arhiv u Zadru (DAZD) — HR-DAZD-342 Obitelj Addobbati (1732–1930). **Narrative companion:** [Zara — Antonio Zerauschek](zerauschek-zadar.md). **Hub:** [topics/zara-italy-dalmatia.md](../topics/zara-italy-dalmatia.md).
+## Citizens of Bergamo
 
----
+In 1495 a man called Pietro de Adobatis was a citizen of Bergamo, a hill city in the mainland territories of the Republic of Venice. His is the oldest name in the family's papers.
 
-## Origins: Bergamo, 1495 to Dalmatia, 1733
+After him came notaries, father to son: [Giovanni Aloisio](../people/d-joannes-aloysious-addobbati.md) in 1511, [Giovanni Battista](../people/d-joanes-baptista-addobbati.md) in 1559, [Giacomo](../people/d-jacobus-addobbati.md) in 1610 and another [Giovanni Battista](../people/d-ivanes-baptista-addobbati.md) in 1630. [Daniele](../people/d-daniel-addobbati.md) follows in 1651. His son [Giovanni](../people/d-ioanes-addobbati.md), in 1676, was a captain of cuirassiers, the armoured cavalry.
 
-The earliest trace is a name in a register: **Pietro de Adobatis**, Bergamo, **1495**. Two and a half centuries later the family still held their place — hereditary citizens of one of the great cities of the Venetian Terraferma, with a formal testimonial from the Bergamo magistracy documenting their lineage, their coat of arms, and their unbroken status as *cives originarios*. That document, compiled in 1745, would underwrite the family's standing for the next century.
+The list was drawn up from the notaries' records and read out in Bergamo on 6 September 1745. Beside it was painted the family's coat of arms. [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md), who studied it two and a half centuries later, warned that the years mark offices and honours, and are not birth dates.
 
-Then three brothers crossed the Adriatic.
+The family had an older and grander version. Four brothers, it was said, gentlemen with diamond studs, had crossed the sea from Bergamo in 1493.
 
-**Daniele, Lorenzo, and Giuseppe** — sons of Giovanni (Ivan) Addobbati — arrived in Zara as **Venetian cavalry officers**. On **13 November 1733** the Zara council of citizens admitted them to the hereditary *cittadini originari* class. They carried the Bergamo testimonial, military commissions, and legal credentials. They were exactly the kind of family the city's institutions were built to absorb — and they moved immediately into its networks, forming alliances with families like the Pasini, Marchi, Canova, Petricioli, and Scarpi.
+## Three brothers
 
----
+The papers tell of three brothers, more than two hundred years later. Daniele, Lorenzo and Giuseppe were the sons of Giovanni, the cavalry captain. They settled in Zara, the capital of Venetian Dalmatia, now Zadar in Croatia.
 
-## The *cittadini originari*: the professional backbone of the Republic
+An Addobbati was in the nearby village of Turanj by 1728. On 22 November 1730 [Daniele](../people/d-daniele-addobbati.md) was married in Zara to [Margherita Lanfranchi](../people/margherita-lanfranchi.md), the daughter of a local family. She was about fifteen.
 
-Venetian Dalmatia ran on two parallel systems. The patriciate — the dynasties of the *Libro d'Oro* — held legislative power. Everyone else who mattered belonged to the *cittadini originari*, inscribed in the *Libro d'Argento* since 1315: a hereditary class of lawyers, notaries, merchants, and administrators who wrote the laws, certified the contracts, kept the records, and ran the institutions.
+On 13 November 1733 the council of citizens of Zara admitted Daniele and Lorenzo. Their descendants inherited the place. Margherita died in 1749, and within weeks Daniele married Laura Tori, the daughter of a nobleman of Siena.
 
-The entry requirements were steep: three generations of legitimate birth, a livelihood from the liberal arts or commerce, and unblemished civic reputation. In return, *cittadini* held the most powerful posts below the patrician level — secretaries to the Senate, the *Cancelliere Grando*, provincial officers across the empire. Their values were *mediocritas* (careful judgment) and *onorevolezza* (public respectability). Trust accumulated across generations, expressed through institutional competence.
+A new family needed proof of who it was. That is why, twelve years after the admission, Bergamo's roll of names was drawn up and sent across the Adriatic. It is still in the archives at Zadar.
 
-Zara's citizen council was the gate to this world — a hereditary body of wealthy merchants, notaries, and professionals. Admission meant civic privileges, social recognition, and access to the marriage market of the urban elite.
+## The people who kept the papers
 
----
+Venice was ruled by its nobles, whose names were written in the Golden Book. Below them stood a second class of families, the *cittadini originari*, or citizens by birth. They had a book of their own, the Silver Book.
 
-## Three generations of advancement: cavalry to the council of Nin
+To belong, a family had to show three generations of legitimate birth, a respectable living from learning or trade, and a clean name. In return its sons could be notaries, lawyers and secretaries. One of them could rise to be Grand Chancellor, the highest office open to a man who was not noble. They prized careful judgement, *mediocritas*, and the respect of others, *onorevolezza*.
 
-Each generation pushed further.
+Zara was a small copy of this world. It had a council of nobles and a council of citizens. The Addobbati joined the second, and for four generations they lived by the pen. They married into families of the same kind: Lanfranchi, Plarinò, Sandri, Coltelli and Rovaro Brizzi, and through them they were kin to the Canova, Pasini and Marchi.
 
-**Luigi (Lujo) Addobbati** (c. 1769–1824), a trained lawyer (*causidico*), petitioned the Venetian authorities in **1793** for his family's admission to the **council of Nin** — a small municipality in the Dalmatian hinterland whose noble council carried ancient standing. On **24 June 1804** his sons **Dr. Petar (Pietro)** and **Ivan Vicko** were formally inscribed as nobles of Nin, alongside Lujo's brothers Salustio and Don Giovanni, who had entered the council in 1793.
+## Luigi
 
-Petar had already collected a more unusual distinction. On **16 October 1786**, Bishop Ivan Dominik Stratico bestowed on him the papal title of **[Knight of the Golden Spur](../topics/order-golden-spur.md)** and the dignity of **lateran count** — the second-highest chivalric order of the Holy See, conferred through episcopal sub-collation on lawyers, physicians, and men of letters. By 1799 Petar was practising law in Zara. Papal knight, Nin noble, Zara lawyer — the family had never stood higher.
+Daniele and Margherita's son [Luigi](../people/luigi-anzolo-alloisio-addobbati.md) was born in Zara on 1 October 1744 and swore the citizen's oath at seventeen. In Croatian histories he is Lujo. On 26 April 1766 he married [Maddalena Plarinò](../people/maddelena-plarino.md) in her family's house.
 
-The honour was still remembered within the family two centuries later. Fulvia's 1996 memoir records that Petar received the Golden Spur while still a student at the University of Padova, and that only a hundred knights held the title at any one time. She had written to the Vatican seeking details but received no reply. The miniature of the order itself was passed down through the family and eventually given to Peter Martin Lewis. ([Fulvia memoir](../sources/famhist-nonna-memoir-1996.md).)
+He was a *causidico*, a lawyer who pleaded in court. In 1783 he was prior of the Casa di Pietà, a house of charity. In 1788 he held a magistrate's post, resigned it, and began a lawsuit that ended before Ludovico Manin, the last Doge of Venice, who decided in his favour.
 
-Then the ground shifted. The **1817 Granić list** records four Addobbati among the Nin nobility: Dr. Petar and Ivan Vicko (sons of Lujo), and Petar and Josip (sons of Ivan Vicko). The list was part of a petition from 52 Nin families to the Habsburg Heraldic Commission, marshalling genealogies, the 1745 Bergamo testimonial, papal honours, and council records into a dossier for Austrian recognition. The commission ruled that Nin council membership did not constitute nobility under Austrian law — a ruling applied uniformly across Dalmatian communal nobility, not specifically aimed at the Addobbati. Their civic standing within Zara continued undisturbed.
+In 1797 the Republic of Venice fell. Luigi was then head of the citizens of Zara. In July an emergency congress of the city sent out deputations, and he went with the one that sailed to meet the Austrians. He had died by February 1811.
 
----
+He had one more ambition for his family, and it led to a small town in a lagoon.
 
-## The French period and continuing civic role
+## The knight
 
-A family tradition, recorded in Fulvia's 1996 memoir, holds that an Addobbati ancestor travelled with a **delegation to Milan to beg Napoleon not to give Zara to Austria** — and failed. His wife went with him and, by Fulvia's account, was beautiful, witty, and intelligent enough to catch Napoleon's eye. The older Addobbati aunts used to giggle about the family being "Napoleon's cousins." Fulvia never established whether this meant a real liaison or was simply a joke about the wife's social triumph at court. ([Fulvia memoir](../sources/famhist-nonna-memoir-1996.md).)
+Luigi's son [Pietro](../people/dr-pietro-addobbati.md) was about seventeen and a student at Padua when a bishop made him a knight. On 16 October 1786 Giovanni Domenico Stratico, Bishop of Hvar and Brač, gave him the [Golden Spur](../topics/order-golden-spur.md), an honour of the popes, and with it the title of Count of the Lateran. When he received his law diploma he had a sonnet printed for his aunt, Domenica Plarinò Scarpi.
 
-Napoleon abolished the communal noble councils in 1806. The Addobbati barely noticed.
+He came home and practised. He was advocate for poor prisoners under Venice, a judge under Austria and a substitute judge of the Court of Appeal under Napoleon. In 1810 an opponent named Curnis wrote of him as the man "of whom it suffices to pronounce the name".
 
-The census that year shows **six** family members simultaneously active in the Zara citizen council: Anđelo, Ante, Dominik, Petar, Salustio, and Vicko. The French Illyrian administration (**1806–1813**) reorganized everything above them. Beneath the surface, the infrastructure of city life — the notaries, the lawyers, the men who certified contracts and recorded wills — remained the same people.
+His papers call the parchment highly dubious in more than one place. In 1817 the Austrian government let him use the titles all the same.
 
-**Angelo Daniele Addobbati** (c. 1760s–1831) practised as a **public notary** in Zara for thirty years, his register running from **1806 to 1831** and preserved in the DAZD Notaries series (HR-DAZD-31). A 1814 land register in the Petricioli archive carries his certification. The Filippi fonds reference documents involving Pietro Addobbati. A court case with the Caligarich family in 1801 shows the family embedded in property law years before the French even arrived. Regimes changed; the Addobbati kept notarizing.
+Fulvia wrote to the Vatican about the order and had no reply. She had been told that only a hundred men could hold it at one time. That limit was set in 1905. The miniature of the order came down through the family to Peter Martin Lewis.
 
----
+## The nobles of Nin
 
-## Habsburg administration: the Addobbati in imperial service
+Nin is a little walled town on an island in a lagoon, a few miles north of Zara. It had its own council of nobles, equal in law to those of much larger places. A family that was only of the citizen class in Zara could be noble in Nin.
 
-Dalmatia passed to the Habsburg Empire in 1814. The new administration needed precisely what the Addobbati had always been: educated, locally rooted, fluent in the city's legal and commercial traditions. Several branches entered imperial service.
+The Addobbati asked to join while Venice still ruled. Luigi's petition, made with his brothers Salustio and Don Giovanni, dates from 1792 and 1793. On 24 June 1804 his sons Pietro and [Vincenzo](../people/vincenzo-giovanni-domenico-valentino-addobbati.md) were written into the book.
 
-By **1909**, three Addobbati held Habsburg posts simultaneously:
+They did not enjoy it for long. Napoleon's government abolished the noble councils of Dalmatia in 1806.
 
-| Name | Post |
-|------|------|
-| **Marino Addobbati** | *Cancellista giudiziario* — judicial clerk |
-| **[Pietro Pio Addobbati](../people/pietro-pio-addobbati.md)** | *Ufficiale postale superiore* — senior postal officer |
-| **Vincenzo Addobbati** | *Ispettore del catasto* — cadastre inspector |
+When the Austrians returned, Nin tried to have its nobles recognised. A list of 1817 names fifty-two families. Four Addobbati are on it: Pietro and Vincenzo, and Vincenzo's sons Pietro and Giuseppe. On 3 February 1820 the government refused them all. The papers were sent back, and part of them stayed with the Addobbati, who had been among the most persistent in asking.
 
-All three appeared on the **1909 Italian protest list** — over 500 Italian-speaking Dalmatian officials who signed a public objection to the introduction of Croatian in the provincial administration. The list, published in the Società Dalmata di Storia Patria volume, is a snapshot of a community fighting for its bureaucratic language — and the Addobbati were among its signatories.
+## Napoleon's cousins
 
-[Pietro Pio](../people/pietro-pio-addobbati.md) (1852–1919) had built his career inside the Habsburg postal system, reaching the senior officer grade — a position requiring university or secondary education, carrying real administrative responsibility: staff, operations, and mail coordination across the province. His relatives covered the judiciary and land registry. Law, communications, and property — three pillars of provincial government, staffed by one family.
+One Addobbati, the family said, went with a delegation to Milan to beg Napoleon not to give Zara to Austria. It failed.
 
----
+His wife had gone with him. She was beautiful, witty and intelligent, and "she very much caught Napoleon's eye". Fulvia's aunts used to giggle about being Napoleon's cousins. Fulvia never found out whether it was true or only a joke about her success. No record of the journey has been found.
 
-## Marriage at the centre of Dalmatian civic life
+The French did come to Dalmatia, and the family worked under them as they had worked under Venice. In a count of 1806 six Addobbati sat in Zara's council of citizens: Angelo, Antonio, Domenico, Pietro, Salustio and Vincenzo.
 
-The Addobbati married the way they governed: strategically and within the network.
+One of them was still at his desk when the French had gone. Angelo Daniele Addobbati, from the branch of the second brother, Lorenzo, was a public notary in Zara from 1806 to 1831.
 
-Pietro Pio married [Ottilia Anna Vincenza Boara](../people/ottilia-anna-vincenza-boara.md) in **1890**, joining two of Zara's most established civic families. The broader web — [Boara](../people/giovanni-battista-boara.md), [Carobbi](../people/casimiro-carobbi.md), Coltelli, Sandri — formed the interlocking core of Venetian-Dalmatian urban life across generations.
+## The siege
 
-Their daughter [Ester Addobbati](../people/ester-addobbati.md) married [Antonio Zerauschek](../people/antonio-zerauschek.md), the interwar entrepreneur who built the Hotel Zerauschek and Caffè Centrale on Široka ulica — the signature private development of 1930s Zara.
+In the autumn of 1813 an Austrian army and British ships closed in on Zara, which the French still held. The bombardment opened on Sunday 21 November, at two in the afternoon, when people were out walking on the ramparts.
 
-### "Un vero Addobbati"
+On the morning of 26 November, as the guns opened up again, Dr Pietro was at the town registry. A servant, Stefano Gherzun, had come to register the birth of a son. Pietro stood witness, and the child was named Mattio Pietro.
 
-[Pietro Pio](../people/pietro-pio-addobbati.md) had originally been **destined for the church** and was placed in the Seminary in Zara. He was expelled after placing a rat in the dish of a visiting Bishop — "considered unsuitable and luckily released," as Fulvia put it. He became a civil servant, but the family was without money and his salary did not stretch. His wife Ottilia borrowed monthly from her Boara relations — Zio Casimiro and Zia Carmela — returning the money via one of the daughters. Casimiro always waved it off.
+On the night of 2 December the Croat soldiers of the garrison mutinied. The first man sent to reason with them was a Daniel Addobbati, very probably Angelo Daniele the notary. He came back with nothing. The next, Captain Giovanni Battista Knapich, was cut down and died on 5 December, the day the surrender was signed.
 
-Despite their financial difficulties, the Addobbati worked in ways that defied the gentry conventions of the period. Pietro Pio was a secretary in a lawyer's firm. His children continued the pattern: the eldest son became a doctor (qualified in Vienna, died in Trieste aged ~30); Noemi was an employee of the Poste & Telegraphs; Else a piano teacher; Irma and "Bill" were teachers; Villosie served 25 years as Antonio Zerauschek's secretary before becoming a nun at 50, rising to Sister Superior at the Convent of the Dame Inglesi in Rovereto; Bice married and settled in Rome. The expression *un vero Addobbati* was used as a compliment in Zara. ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+Dalmatia became Austrian and remained so for a hundred years.
 
-### The Boara inheritance
+## In the emperor's offices
 
-Ottilia's family, the **Boara**, were landowners and intellectuals. Her parents [Simeone Boara](../people/simeone-vincenzo-boara.md) and [Vittoria Carobbi](../people/vittoria-elisa-carobbi.md) had eight children. When one daughter, Eveline, married a Croat, the resulting family scandal led to a will that left all money to the men of the family and none to the women. None of the Boara men married; three left their inheritances to the **Lega**, an Italian association opposed to Austria. Casimiro, famous for his lectures on the classics, lived with his sister Carmela in what Fulvia remembered as absolute comfort — "the only people I ever heard of that sat down to a menu lunch and dinner every day." The last piece of Boara land was sold by Casimiro to Fulvia's father (Antonio Zerauschek). When Carmela died — the last of the Boara — she altered her will to leave something to the Addobbati who had assisted her. ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+Pietro had been a judge. His younger brother Vincenzo, from whom this family descends, became a clerk in the same Court of Appeal. He held the post until he died of pneumonia on 28 January 1839, two days short of his sixty-third birthday.
 
-Two hundred years after three cavalry officers crossed the Adriatic, the Addobbati name was still shaping the city.
+Vincenzo's son [Pietro Paolo](../people/pietro-paolo-addobbati.md) checked the accounts of the province and was a lieutenant in the National Guard in 1848. He had two sons to place. [Pietro Pio](../people/pietro-pio-addobbati.md) went into the post office. [Simeone](../people/simeone-gilberto-addobbati.md) went to the military academy at Wiener Neustadt.
 
----
+In 1909 the Austrian government prepared to bring Croatian into the offices of Dalmatia, and more than five hundred Italian-speaking officials signed a protest. Three were Addobbati: Marino, a court clerk, Vincenzo, an inspector of the land register, and Pietro Pio, a senior official of the post.
 
-## Archive and records
+In Zara the family stood with those who wanted a separate, Italian-speaking Dalmatia. The Addobbati of Makarska, further down the coast, took the Croatian side.
 
-The Državni arhiv u Zadru (DAZD) holds remarkable documentation for this family:
+## The general
 
-- **Addobbati family fonds (HR-DAZD-342)** — 1732–1930; includes the 1745 Bergamo testimonial, the 1786 Golden Spur diploma, genealogical notes, deeds, testaments, and the correspondence behind the 1817 Nin petition. Inventory: [fonds inventory](../sources/corpus/dazd-addobbati-family-fonds/)
-- **Notaries of Zara (HR-DAZD-31)** — Angelo Daniele Addobbati's notarial acts 1806–1831. Inventory: [notaries inventory](../sources/corpus/dazd-notaries-zadar/)
-- **Petricioli (HR-DAZD-497) and Filippi (HR-DAZD-355) fonds** — property registers and legal instruments bearing Addobbati involvement. Analytical inventories: [dazd-hr-dazd-497-petricioli-family](../sources/corpus/dazd-hr-dazd-497-petricioli-family/) · [dazd-hr-dazd-355-filippi-family](../sources/corpus/dazd-hr-dazd-355-filippi-family/)
-- **Parish registers** — St. Anastasia (Sveta Stošija) and other Zara churches, baptisms/marriages/deaths from 1730s; Diocesan Archive and DAZD; 2,400+ volumes digitised. FamilySearch microfilms from the 1980s.
-- **Nin Libri Consiliorum** — minutes including the 1804 Addobbati admission
+Simeone Gilberto Addobbati left home to be a soldier and retired as a general. He married Elisabetta Luxardo, of the maraschino family, on 11 April 1885.
 
----
+He spent his retirement in Zara with old books and manuscripts, among them a diary of the siege of 1813. On 20 June 1926, when Zara had been Italian for some years, he went to a reception given by the Italian commander of the fortress. He was shaking hands with the general when he died.
 
-## Key sources
+He never lost sight of his brother's children. When his nephew Pietro slapped a superior officer in the mess, it was the uncle's name that kept him from a court martial.
 
-| Source | Corpus slug | Notes |
-|--------|-------------|-------|
-| Sabalich — *Guida archeologica di Zara* (1897), pp. 503–509 | [sabalich-guida-zara-addobbati](../sources/corpus/sabalich-guida-zara/) | Full Addobbati family entry; 1745 Bergamo genealogy; civic offices; Dr. Pietro career; marriage alliances; 7 page-scans + transcription/translation. **Caveat (Fulvia, Jan 2000):** the dates in Sabalich refer to nominations, honours, and achievements — not birth dates. "The only [testimonial] I know of, is not always clear and in my chart partially not always right." — [NonnaNotes110100](../media/docs/fulvia-family-tree-file/NonnaNotes110100/page-1.jpg). |
-| Granić — Popis plemića grada Nina iz 1817. (Zbornik HAZU, 32, 2014) | [granic-nin-noble-list-1817](../sources/corpus/granic-nin-noble-list-1817/) | Primary article on the 1817 Nin noble list; Addobbati section; full text |
-| Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave (Radovi HAZU, 2014) | [celic-zadarsko-plemstvo-francuska-uprava](../sources/corpus/celic-zadarsko-plemstvo-francuska-uprava/) | 1806 census analysis; Addobbati in Zara citizen council; French period |
-| Società Dalmata di Storia Patria — Per l'Italia (2017) | [societa-dalmata-storia-patria-2017](../sources/corpus/societa-dalmata-storia-patria-2017/) | 1909 protest list: Pietro Pio *Ufficiale postale superiore*; Marino, Vincenzo |
-| DAZD Addobbati fonds inventory PDF | [dazd-addobbati-family-fonds](../sources/corpus/dazd-addobbati-family-fonds/) | HR-DAZD-342; 1732–1930 |
-| DAZD Notaries of Zara inventory PDF | [dazd-notaries-zadar](../sources/corpus/dazd-notaries-zadar/) | HR-DAZD-31; Angelo Daniele Addobbati 1806–1831 |
-| Venetian *cittadini originari* — academic chapter | [venetian-cittadini-originari-ch3](../sources/corpus/venetian-cittadini-originari-ch3/) | Ca' Foscari open-access; Libro d'Argento, Maggior Consiglio |
-| Dalbello — Italian consular presence in Dalmatia | [dalbello-consular-italiani-spalato](../sources/corpus/dalbello-consular-italiani-spalato/) | Venetian civic families; I.R. postal assistant context |
-| Historywalks Venice — Venetian citizenship overview | [historywalks-venetian-citizenship](../sources/corpus/historywalks-venetian-citizenship/) | Plain-language overview of the *cittadini* class |
-| HAZU DIZBI — Nin nobles list (1817 register PDF) | [hazu-dizbi-nin-nobles-list-1817](../sources/corpus/hazu-dizbi-nin-nobles-list-1817/) | Digitised list scan (context for Nin patriciate) |
-| ÖStA/KA — Personenforschung Merkblatt 1868–1918 | [oesta-ka-personenforschung-merkblatt-1868-1918](../sources/corpus/oesta-ka-personenforschung-merkblatt-1868-1918/) | Military personnel files overview |
-| ÖStA — Genealogie im Kriegsarchiv (2014 leaflet) | [oesta-kriegsarchiv-genealogie-2014](../sources/corpus/oesta-kriegsarchiv-genealogie-2014/) | KA genealogy leaflet |
-| ÖStA — k.k./k.u.k. Generale 1816–1918 (list PDF) | [oesta-kuk-generale-1816-1918](../sources/corpus/oesta-kuk-generale-1816-1918/) | Published generality row: Addobbati, Simeon |
-| Simeone Addobbati — KA/ÖStA excerpt scans + grave | [addobbati-simeone-oesta-kriegsarchiv-excerpts](../sources/corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) | PNG copies + transcript (`media/docs/addobbati-simeone-gilberto/`) |
-| DAZD HR-DAZD-497 Petricioli | [dazd-hr-dazd-497-petricioli-family](../sources/corpus/dazd-hr-dazd-497-petricioli-family/) | Analytical inventory PDF |
-| DAZD HR-DAZD-355 Filippi | [dazd-hr-dazd-355-filippi-family](../sources/corpus/dazd-hr-dazd-355-filippi-family/) | Analytical inventory PDF |
-| Viella — *urban-elites.pdf* | [viella-urban-elites-download](../sources/corpus/viella-urban-elites-download/) | Urban elites volume (remote) |
-| HVTG — Kirchgemeinden / Pfarrbücher Thurgau | [hvtg-kirchgemeinden-pfarrbuecher-thurgau](../sources/corpus/hvtg-kirchgemeinden-pfarrbuecher-thurgau/) | Parish-register reference PDF (Stump / CH context) |
-| Polito IRIS — *Adaptive cities* vol. completo | [polito-iris-adaptive-cities-volume-completo](../sources/corpus/polito-iris-adaptive-cities-volume-completo/) | Large scanned PDF; extract stub (see `extracted.pdf.md`) |
-| Hungaricana — Schematismus 1887 (pp. 471–472) | [hungaricana-militar-almanach-1887-pp471-472](../sources/corpus/hungaricana-militar-almanach-1887-pp471-472/) | *Hauptmann* line; PDF in `media/docs/hungaricana-schematismus/` |
-| Hungaricana — KriegsMarine / Schematismus 1909 (pp. 169–172) | [hungaricana-kriegsmarine-schematismus-1909-pp169-172](../sources/corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/) | General-officer table excerpt; PDF in `media/docs/hungaricana-schematismus/` |
-| Order of the Golden Spur — Wikipedia (2009) | [golden-spur-order-wikipedia-2009](../sources/corpus/golden-spur-order-wikipedia-2009/) | Institutional background; topic: [order-golden-spur](../topics/order-golden-spur.md) |
+His life is told in [The General and the Diary](simeone-addobbati-general-and-diary.md).
 
----
+## A mouse for the bishop
 
-## People
+Pietro Pio, the general's younger brother, was meant for the Church. He was sent to the seminary in Zara. When a bishop came to visit, there was a rat in the bishop's dish. "Considered unsuitable and luckily released," Fulvia wrote, "or we wouldn't be here." In another telling it was a dead mouse, at a lunch in the bishop's honour.
 
-- [Dr. Pietro Addobbati](../people/dr-pietro-addobbati.md) — Knight of the Golden Spur, Lateran Count, lawyer, noble of Nin (1769–1832)
-- [Luigi Anzolo Alloisio Addobbati](../people/luigi-anzolo-alloisio-addobbati.md) — *Procurator e Capo dell'Università*; father of Dr. Pietro and Vincenzo
-- [Simeone Gilberto Addobbati](../people/simeone-gilberto-addobbati.md) — k.k. Landwehr general (ret.); Luxardo marriage **1885**
-- [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md) — *Ufficiale postale superiore*; married [Ottilia Anna Vincenza Boara](../people/ottilia-anna-vincenza-boara.md) 1890
-- [Pietro Paolo Addobbati](../people/pietro-paolo-addobbati.md) — *Revidente Contabile Luogotenenziale*, Lt. National Guard; father of Pietro Pio
-- [Ester Addobbati](../people/ester-addobbati.md) — daughter of Pietro Pio; married [Antonio Zerauschek](../people/antonio-zerauschek.md)
-- [Giovanni Battista Boara](../people/giovanni-battista-boara.md) · [Simeone Vincenzo Boara](../people/simeone-vincenzo-boara.md) — intermarried network
-- [Casimiro Carobbi](../people/casimiro-carobbi.md) · [Vittoria Elisa Carobbi](../people/vittoria-elisa-carobbi.md) — intermarried network
+He worked for a time as secretary to a lawyer, and then for the post. On 12 February 1890 he married [Ottilia Boara](../people/ottilia-anna-vincenza-boara.md) in the cathedral, with his brother as a witness.
+
+They had more children than money. Each month Ottilia borrowed from her unmarried brother Casimiro and her sister Carmela, and sent one of the girls to pay it back. Aunt Carmela always pocketed the money. Uncle Casimiro always waved it away.
+
+Pietro Pio died on 8 April 1919, a few months after the empire he had worked for.
+
+## The professor and his sister
+
+Ottilia's father, [Simeone Boara](../people/simeone-vincenzo-boara.md), was a shopkeeper's son who became a landowner and a town councillor. The lane where he lived came to be called Calle Boara. There were eight children.
+
+Casimiro, one of the sons, taught at the upper school in Zara and was famous for his lectures on the classics. Fulvia's album says he was so lazy that he kept his hands in his pockets and turned the pages with his nose. He lived with Carmela in great comfort. They were "the only people I ever heard of", Fulvia wrote, "that sat down to a menu lunch and dinner every day".
+
+It was a very Italian household. None of the brothers married, and three of them left their money to the Lega, the league that paid for Italian schools under Austrian rule.
+
+Casimiro sold the last of the Boara land to his niece's husband, Antonio Zerauschek.
+
+## Vittoria's daughters
+
+Ottilia's mother was [Vittoria Carobbi](../people/vittoria-elisa-carobbi.md). She was the daughter of [Casimiro Carobbi](../people/casimiro-carobbi.md), a government registrar, and she was twenty when she married Simeone Boara on 8 August 1849. He was a widower. She died in Zara on 11 December 1902.
+
+One of her daughters, Evelina, married in 1886. "Eveline married a Croat," Fulvia wrote. "Hell." A will followed that left the family's money to the sons and none to the daughters.
+
+The husband was Giovanni Tommaso Velzek, a trainee judge of twenty-six. He was born in Split. His mother came from there, and his father, a prison warder, from near Pilsen in Bohemia.
+
+Ottilia was one of the daughters left out. Carmela was the last of the Boara, and before she died in 1934 she changed her will to leave something to the Addobbati who had looked after her.
+
+## A true Addobbati
+
+Families of their standing were not supposed to need work. Pietro Pio's children all worked.
+
+Pietro, the son, qualified as a doctor in Vienna and died of blood poisoning in Trieste at about thirty. Noemi was employed by the post and telegraphs. Elsa taught the piano. Irma was a teacher, and so was one the memoir calls "Bill", probably Beatrice, known as Bice, who married and went to live in Rome. Vittoria was a secretary for twenty-five years. At fifty she became a nun, and as Sister Daniela she rose to be head of the English Ladies' convent at Rovereto.
+
+[Ester](../people/ester-addobbati.md) went to the English Ladies' school in Zara. In one family story she was expelled for insisting on telling the truth.
+
+In Zara people said of someone, *El xe un vero Addobbati*: he is a true Addobbati. There was no higher compliment.
+
+## Ester and Antonio
+
+On 30 October 1920 Ester married [Antonio Zerauschek](../people/antonio-zerauschek.md), a carpenter's son who had made a fortune in trade. Vittoria was his secretary, and he bought the Boara land. He went on to make cigarettes and chocolate, and to build a hotel and café on the main street.
+
+Zara was Italian by then. Between 1797 and 1920 the city had passed from Venice to Austria, to Napoleon, to Austria again and to Italy. The Addobbati had kept its records under every one of them.
+
+In 1943 and 1944 it was bombed to ruins, and it became part of Yugoslavia. Ester and Antonio ended their days in Florence. Their [story](zerauschek-zadar.md) is told separately.
+
+The papers of the Addobbati are still in Zadar, in the State Archives: the roll from Bergamo, the bishop's parchment, the letters about Nin and the deeds and wills of two hundred years.
+
+## Evidence
+
+### The family and Bergamo
+
+- Giuseppe Sabalich, *Guida archeologica di Zara* (1897), pages 503–509: [page images and record](../sources/corpus/sabalich-guida-zara/) and [English translation](../sources/corpus/sabalich-guida-zara/transcription-translation.en.md). It prints the Bergamo roll, the family's offices and marriages, and the career of Dr Pietro.
+- [Fulvia's note on the dates, January 2000](../media/docs/fulvia-family-tree-file/NonnaNotes110100/page-1.jpg). The roll, she wrote, "is not always clear and in my chart partially not always right".
+- The family's papers, 1732–1930, State Archives in Zadar (Državni arhiv u Zadru, HR-DAZD-342): [inventory](../sources/corpus/dazd-addobbati-family-fonds/) and [translation](../sources/corpus/dazd-addobbati-family-fonds/transcription-translation.en.md).
+- [Marriage of Daniele and Margherita, 1730](../sources/corpus/1730-marriage-addobbati-lanfranchi-zara/reference.md), [baptism of Luigi, 1744](../sources/corpus/1744-baptism-luigi-addobbati-zara/reference.md) and [marriage of Luigi and Maddalena, 1766](../sources/corpus/1766-marriage-addobbati-plarino-zara/reference.md).
+
+### Nin, the French and the siege
+
+- Granić, on the list of the nobles of Nin of 1817 (2014): [text](../sources/corpus/granic-nin-noble-list-1817/) and [the list itself](../sources/corpus/hazu-dizbi-nin-nobles-list-1817/). Granić names Daniele and Lorenzo as the brothers admitted in 1733. Sabalich says Luigi was enrolled at Nin in 1789; Granić found only the entry of 1804.
+- Celić, on the nobles and citizens of Zara at the start of French rule (2014): [text](../sources/corpus/celic-zadarsko-plemstvo-francuska-uprava/).
+- [A diary of the siege of 1813 and Simeone's articles on it](../sources/corpus/addobbati-simeone-historian-1893-1904/reference.md) and [the town registers of 1812–1814](../sources/corpus/zara-civil-registers-1812-1814/reference.md).
+- [Notaries of Zara](../sources/corpus/dazd-notaries-zadar/) (HR-DAZD-31), with Angelo Daniele's volume. His name is also in the papers of the [Petricioli family](../sources/corpus/dazd-hr-dazd-497-petricioli-family/) (HR-DAZD-497), on a land register of 1814. The [Filippi family papers](../sources/corpus/dazd-hr-dazd-355-filippi-family/) (HR-DAZD-355) name Pietro.
+- [The Order of the Golden Spur](../sources/corpus/golden-spur-order-wikipedia-2009/), a history of the order and its rules.
+
+### Citizens by birth
+
+- [A study of the Venetian *cittadini originari*](../sources/corpus/venetian-cittadini-originari-ch3/), [a plain introduction](../sources/corpus/historywalks-venetian-citizenship/) and [a volume on city elites](../sources/corpus/viella-urban-elites-download/).
+
+### The Austrian years
+
+- [The protest of 1909](../sources/corpus/societa-dalmata-storia-patria-2017/), printed by the Società Dalmata di Storia Patria in *Per l'Italia* (2017), and [a study of Italian consuls and families in Dalmatia](../sources/corpus/dalbello-consular-italiani-spalato/).
+- [Marriage of Pietro Pio and Ottilia, 1890](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md), [marriage of Simeone Boara and Vittoria Carobbi, 1849](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md), [her death, 1902](../sources/corpus/1902-death-vittoria-carobbi-zara/reference.md) and [the Boara children](../sources/corpus/boara-children-zara-registers/reference.md), including Evelina's marriage.
+- Simeone's career: [army and Landwehr lists](../sources/corpus/addobbati-simeon-landwehr-lists-1887-1909/reference.md), [letter from the War Archive in Vienna and grave](../sources/corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/), [list of Austrian generals](../sources/corpus/oesta-kuk-generale-1816-1918/), [Peričić on Dalmatian generals](../sources/corpus/pericic-2000-dalmatinci-generali/reference.md), and army yearbooks of [1887](../sources/corpus/hungaricana-militar-almanach-1887-pp471-472/) and [1909](../sources/corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/).
+- Fulvia's memoir, 1996: [summary](../sources/famhist-nonna-memoir-1996.md) and [text](../sources/corpus/famhist-nonna-memoir-1996/extracted.pdf.md); her albums, [Certi Ricordi](certi-ricordi.md). These are the source for the diamond studs, Napoleon, the bishop's lunch, the borrowing and the will.
+
+## Related
+
+- [Zara and Italian Dalmatia](../topics/zara-italy-dalmatia.md)
+- [The noble council of Nin](../topics/nin-noble-council.md)
+- [The Order of the Golden Spur](../topics/order-golden-spur.md)
+- [The General and the Diary](simeone-addobbati-general-and-diary.md)
+- [The Hotel on Calle Larga](zerauschek-zadar.md)
+- The Boara line begins with [Giovanni Battista Boara](../people/giovanni-battista-boara.md)

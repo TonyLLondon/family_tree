@@ -7,6 +7,7 @@ also_known_as:
 born: 1828-10-10
 birth_place: Zara, Dalmatia
 died: 1902-12-11
+death_place: Zara, Dalmatia
 sex: female
 father: casimiro-carobbi
 mother: marianna-billicich
@@ -19,29 +20,45 @@ portrait: "media/images/portraits/vittoria-carobbi.jpg"
 
 # Vittoria Elisa Carobbi
 
-Vittoria Elisa Carobbi, also known as Elisa, was born on 10 October 1828 in Zara, Dalmatia. She married [Simeone Vincenzo Boara](simeone-vincenzo-boara.md) in 1849, and she was the mother of eight children, among them [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md). The years 1828 for her birth and 1902 for her death come from a Geni scrape and the structured tree (@S12@), which agree. Her death has not yet been confirmed by a death record, and the date of 11 December 1902 comes only from the family tree.
+Vittoria Carobbi was the wife of the Zara landowner [Simeone Vincenzo Boara](simeone-vincenzo-boara.md) and the mother of his eight children. One of them, [Ottilia](ottilia-anna-vincenza-boara.md), was the grandmother of Fulvia Zerauschek. The family also called her Elisa.
 
-Vittoria came from the Carobbi family, whose roots ran through Senj, Kotor and Zara, three Adriatic port towns under Habsburg rule. Her father, [Casimiro Carobbi](casimiro-carobbi.md), was born in Senj (Italian Segna), a town on the Croatian Military Border where Italian families had settled from the 15th century onward, drawn by sea trade and military service. Italian noble families in Senj were inscribed in the city's Golden Book and received coats of arms, and the Carobbi presence fits this pattern of Italian merchant or military families along the Habsburg Adriatic coast. He married [Marianna Billicich](marianna-billicich.md) at Kotor on 5 May 1820, and the couple then settled in Zara, where Vittoria was born in 1828.
+## Life
 
-On 8 August 1849 Vittoria married Simeone Boara at the Church of Sv. Šime (Saint Simeon) in Zara. The church is one of Zadar's most prominent, and it is famous for housing the silver sarcophagus of Saint Simeon the Prophet, commissioned in 1380 by Queen Elizabeth of Hungary. The marriage joined two of Zara's established Italian civic families: the Boara, landowners and intellectuals, Simeone having served as assessore comunale, and the Carobbi. It was part of a wider web of intermarriage among the city's Italian-speaking elite, which also took in the [Addobbati](pietro-pio-addobbati.md), Coltelli and Sandri families.
+She was born in Zara on 10 October 1828. Her father, [Casimiro Carobbi](casimiro-carobbi.md), was a registrar in the government offices. He came from Senj, up the coast, and her mother, [Marianna Billicich](marianna-billicich.md), from Kotor, far to the south. They had married at Kotor on 5 May 1820.
 
-Vittoria outlived Simeone by six years; he died in 1896. Her later years were marked by the Boara inheritance. Her daughter Evelina's marriage to a Croat caused a scandal, and it led to a will that left the women out. Three unmarried Boara sons left their inheritances to the Lega Nazionale, the Italian irredentist cultural association founded in 1891 in Trieste, which set up Italian schools and cultural circles across Habsburg Dalmatia, Istria and the Littoral. Her children Casimiro and Carmela lived together in comfort in their last years. Carmela, who died in 1934, was the last of the Boara line. Casimiro sold the last Boara land to [Antonio Zerauschek](antonio-zerauschek.md), and when Carmela died she left something to the Addobbati who had helped her.
+She [married Simeone on 8 August 1849](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md) in the church of San Simeone (Sveti Šime). She was twenty and he was twenty-nine, a widower. They lived in Calle S. Maria, at the number where his first wife had died two years before. Her parents moved close. Her mother died in the same house in 1860, and her father was living a few numbers along when he died in 1866.
 
-Her husband, Simeone Vincenzo Boara, died in 1896. Her parents, Casimiro Carobbi and Marianna Billicich, married at Kotor on 5 May 1820. Her eight children, identified from a handwritten family chart in Fulvia's hand, were Evelina (born 1861, who married a Croat named Velzek), Artemia (born 1850, who married Giuseppe Kirmayer), Riccardo, Bate (possibly Battista, 1851–1924), Casimiro (1852–1931, known for his lectures on the classics), Carmela (1858–1934), Alfonso (the chart marks him with a 'twins' notation), and [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md) (born 1865).
+Simeone died in 1896. Vittoria [died of bronchopneumonia](../sources/corpus/1902-death-vittoria-carobbi-zara/reference.md) at noon on 11 December 1902, aged seventy-four, on the first floor of her own house in via S. Maria. She was buried in the family tomb in the communal cemetery.
 
-Fulvia's 1996 memoir gives the dates 1820 to 1911 for Vittorie Carobbi. The 1820 is probably Simeone Boara's birth year, and 1911 may be a misremembered death year. The documentary dates, 1828 to 1902, from Geni, FamilySearch and the structured tree are preferred. The Boara story is also told in the [Addobbati, Dalmatia and Habsburg](../stories/addobbati-dalmatian-habsburg.md) story.
+## The Boara inheritance
 
-## Open questions
+[Fulvia's memoir of 1996](../sources/famhist-nonna-memoir-1996.md) tells how the family fell out. Evelina married a man whom the family thought of as a Croat, and a will followed that left the money to the men and nothing to the women. None of the sons married, and three of them left their money to the Lega Nazionale, an Italian association opposed to Austria.
 
-- Can the Kotor marriage record of her parents, dated 5 May 1820, be found and copied?
-- Do the Sv. Šime parish registers hold baptism records for all eight Boara children?
-- Can a civil or parish death record confirm her death on 11 December 1902, and show where she was buried?
+Casimiro, known for his lectures on the classics, and his sister Carmela lived together in comfort. Casimiro sold the last of the Boara land to [Antonio Zerauschek](antonio-zerauschek.md). When Carmela died in 1934, the last of the Boara, she left something to the Addobbati aunts who had looked after her.
+
+## Family
+
+- Parents: [Casimiro Carobbi](casimiro-carobbi.md) and [Marianna Billicich](marianna-billicich.md)
+- Husband: [Simeone Vincenzo Boara](simeone-vincenzo-boara.md)
+- Children, named on [a chart in Fulvia's hand](../media/docs/fulvia-family-tree-file/NTree01.jpg):
+  - Artemia, born 1850, who married Francesco Carlo Kirchmayer
+  - Bate, perhaps Battista, 1851–1924
+  - Casimiro, 1852–1931, a professor at the upper Gymnasium of Zara
+  - Carmela, 1858–1934
+  - Evelina, born 1861, who married Giovanni Tommaso Velzek. His marriage entry gives him a father from Bohemia and a mother from Spalato.
+  - the twins Alfonso and [Ottilia](ottilia-anna-vincenza-boara.md), born 14 April 1865
+  - Riccardo, an official at the court of Verlika in 1886
 
 ## Evidence
 
-- [Fulvia's 1996 family memoir](../sources/famhist-nonna-memoir-1996.md) — eight children and the Boara inheritance dispute; [full record](../sources/corpus/famhist-nonna-memoir-1996/).
-- [Handwritten family chart, NTree01](../media/docs/fulvia-family-tree-file/NTree01.jpg) — image; all eight children named and dated.
-- [Marriage of Ottilia Boara, Zara, 1890](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md) — entry 8, 12 February 1890, reads "Carobbi Vittoria, da Zara, Cattolica, Civile, Vivente" and gives Vittoria as her mother.
-- [Marriage register, Sv. Šime, 1849](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/reference.md) — marriage to Simeone Boara on 8 August 1849, DAZD INV.1529: Carobbi Vittoria and Boara Simeone; her parents are named as Casimiro Carobbi (I.R. navigation agent) and Maria Pillibich.
-- Tree: I27; unions F11 and F31.
-- Wishlist: [boara-carobbi-zara](../sources/wishlist/boara-carobbi-zara.md).
+- Marriage and death: linked above. Both entries give the same date of birth.
+- [Births and marriages of her children, 1850 to 1886](../sources/corpus/boara-children-zara-registers/reference.md) and [the twins of 1865](../sources/corpus/1865-birth-ottilia-alfonso-boara-zara/reference.md)
+- [Ottilia's marriage in 1890](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md): "Carobbi Vittoria, da Zara, Cattolica, Civile, Vivente"
+- A pair of [miniature portraits](../media/docs/certi-ricordi/Nonna012.jpg) of Vittoria and Simeone, copied in Fulvia's album. She wrote that the originals were stolen from her house in 1998.
+- Fulvia's memoir: [text](../sources/corpus/famhist-nonna-memoir-1996/). It gives Vittoria's dates as 1820 to 1911. The registers have 1828 and 1902. Simeone was born in 1820, and their son Alfonso died in 1911.
+- [The Addobbati of Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md), which tells the Boara story too
+
+## Open questions
+
+- Which grave in the communal cemetery was the Boara family tomb?
+- [The list of Boara and Carobbi records still to find](../sources/wishlist/boara-carobbi-zara.md) has the rest.

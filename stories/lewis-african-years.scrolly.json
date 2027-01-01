@@ -1,0 +1,171 @@
+{
+  "hero": {
+    "title": "The African Years",
+    "subtitle": "David, Fulvia and five children, from the ruins of Sabratha to the birth of Zambia",
+    "era": "1948 – 1968",
+    "image": "media/docs/fulvia-africa-albums/1954-fulvia-and-children-on-the-beach-lake-nyasa.jpg"
+  },
+  "scrollyStepCount": 20,
+  "steps": [
+    {
+      "era": "1948 – 1949",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1949-fulvia-and-valerie-roman-theatre-sabratha.jpg",
+        "alt": "Fulvia and Valerie at the Roman theatre of Sabratha, 1949",
+        "caption": "Fulvia and Valerie at the Roman theatre of Sabratha, 1949"
+      }
+    },
+    {
+      "era": "1949 – 1951",
+      "media": {
+        "src": "media/docs/david-john-lewis-colonial-service/libya-idris-1949/libya-1949-david-lewis-walking-libyan-officials.jpg",
+        "alt": "David, in the light suit, with Emir Idris, in white, and a Tripolitanian dignitary, 1949",
+        "caption": "David, in the light suit, with Emir Idris, in white, and a Tripolitanian dignitary, 1949"
+      }
+    },
+    {
+      "era": "Spring 1951",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1951-locust-patrol-jeeps-in-the-desert.jpg",
+        "alt": "The locust patrol in the desert, February 1951",
+        "caption": "The locust patrol in the desert, February 1951"
+      }
+    },
+    {
+      "era": "1950 – 1951",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1950-fulvia-valerie-and-michael-tripolitania.jpg",
+        "alt": "Fulvia, left, with Michael in the pram and Valerie beside it, about 1950",
+        "caption": "Fulvia, left, with Michael in the pram and Valerie beside it, about 1950"
+      }
+    },
+    {
+      "era": "January – March 1952",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1952-david-and-his-car-northern-rhodesia.jpg",
+        "alt": "David and his car, Northern Rhodesia, 1952",
+        "caption": "David and his car, Northern Rhodesia, 1952"
+      }
+    },
+    {
+      "era": "May 1952",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1952-fulvia-and-three-children-fort-jameson.jpg",
+        "alt": "Fulvia with Ivor in her arms, Valerie and Michael, 1952",
+        "caption": "Fulvia with Ivor in her arms, Valerie and Michael, 1952"
+      }
+    },
+    {
+      "era": "1952 – 1955",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/david-valerie-and-michael-with-elephant-tusks-fort-jameson.jpg",
+        "alt": "David, with Valerie and Michael standing between the tusks, Fort Jameson",
+        "caption": "David, with Valerie and Michael standing between the tusks, Fort Jameson"
+      }
+    },
+    {
+      "era": "About 1953",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/nsefu-i-and-the-elephant.jpg",
+        "alt": "“I and The Elephant”: Fulvia's shadow on the left, the elephant among the trees behind. Her own label",
+        "caption": "“I and The Elephant”: Fulvia's shadow on the left, the elephant among the trees behind. Her own label"
+      }
+    },
+    {
+      "era": "December 1953",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1953-david-and-ivor-fort-jameson.jpg",
+        "alt": "David and Ivor, 1953",
+        "caption": "David and Ivor, 1953"
+      }
+    },
+    {
+      "era": "June 1954",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1954-david-and-children-on-a-raft-lake-nyasa.jpg",
+        "alt": "David and the children on a raft, Lake Nyasa, 1954",
+        "caption": "David and the children on a raft, Lake Nyasa, 1954"
+      }
+    },
+    {
+      "era": "Christmas 1955",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1956-fulvia-and-five-children-st-helena.jpg",
+        "alt": "Fulvia and all five children on the voyage south, at St Helena, January 1956",
+        "caption": "Fulvia and all five children on the voyage south, at St Helena, January 1956"
+      }
+    },
+    {
+      "era": "January – June 1956",
+      "media": {
+        "src": "media/docs/david-john-lewis-colonial-service/northern-rhodesia-letters/1956-06-18-boma-staff-farewell.jpg",
+        "alt": "The farewell letter from the staff of the district office at Chinsali, 18 June 1956",
+        "caption": "The farewell letter from the staff of the district office at Chinsali, 18 June 1956"
+      }
+    },
+    {
+      "era": "1956 – 1958",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1958-five-children-by-the-lily-pond-livingstone.jpg",
+        "alt": "Valerie, Mark, Peter, Ivor and Michael by the lily pond, Livingstone, 1958",
+        "caption": "Valerie, Mark, Peter, Ivor and Michael by the lily pond, Livingstone, 1958"
+      }
+    },
+    {
+      "era": "1959 – 1960",
+      "media": {
+        "src": "media/docs/david-john-lewis-colonial-service/northern-rhodesia/rraf-aircraft-dignitaries-ndola.jpg",
+        "alt": "David, centre, shaking hands at the foot of a Royal Rhodesian Air Force aircraft, Ndola airport",
+        "caption": "David, centre, shaking hands at the foot of a Royal Rhodesian Air Force aircraft, Ndola airport"
+      }
+    },
+    {
+      "era": "December 1960",
+      "media": {
+        "src": "media/docs/david-john-lewis-colonial-service/northern-rhodesia-government/1961-01-11-times-for-europeans-only.jpg",
+        "alt": "The story as The Times told it, 11 January 1961. A typed copy from David's papers",
+        "caption": "The story as The Times told it, 11 January 1961. A typed copy from David's papers"
+      }
+    },
+    {
+      "era": "1961",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1961-fulvia-in-venice.jpg",
+        "alt": "Fulvia in Venice, August 1961",
+        "caption": "Fulvia in Venice, August 1961"
+      }
+    },
+    {
+      "era": "1962 – 1963",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1962-david-and-fulvia-lusaka.jpg",
+        "alt": "Fulvia and David in Lusaka, 1962",
+        "caption": "Fulvia and David in Lusaka, 1962"
+      }
+    },
+    {
+      "era": "1964",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1964-david-and-fulvia-luxor.jpg",
+        "alt": "David and Fulvia at the temple of Hatshepsut, Luxor, July 1964",
+        "caption": "David and Fulvia at the temple of Hatshepsut, Luxor, July 1964"
+      }
+    },
+    {
+      "era": "1965 – 1967",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1965-the-children-under-the-bougainvillea-lusaka.jpg",
+        "alt": "The five children under the bougainvillea, Lusaka, 1965. Valerie has a kitten",
+        "caption": "The five children under the bougainvillea, Lusaka, 1965. Valerie has a kitten"
+      }
+    },
+    {
+      "era": "1967 – 1968",
+      "media": {
+        "src": "media/docs/fulvia-africa-albums/1966-david-and-fulvia-at-a-party-lusaka.jpg",
+        "alt": "David, left, and Fulvia, right, with friends in Lusaka, 1966",
+        "caption": "David, left, and Fulvia, right, with friends in Lusaka, 1966"
+      }
+    }
+  ]
+}

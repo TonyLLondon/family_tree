@@ -1,0 +1,23 @@
+id: 1750-baptism-pietro-paolo-coltelli-zara
+title: "Baptism of Pietro Paolo Coltelli, born 23 October 1750, and his marriage to Perina Sandri, 21 June 1777, Zara"
+date: "1750-11-09"
+place: "Cathedral of St Anastasia (Sv. Stošija), Zara"
+kind: pages
+register: "Sv. Stošija — births 1727–1761 (last volume); marriages 1768–1791"
+register_note: "Births folio 31, last entry; marriages folio 95, second entry"
+repository: "Archdiocese of Zadar; filmed by FamilySearch"
+remote:
+  collection: "Croatia, Church Books, 1516-1994 (2040054)"
+  catalog: 664761
+  dgs: "005494402"
+  image: 454
+  parents_marriage_dgs: "005494420"
+  parents_marriage_image: 173
+  marriage_dgs: "005494421"
+  marriage_image: 224
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+files:
+  media_reference: media/docs/zara-coltelli/baptism-pietro-paolo-coltelli-1750-11-09-page.jpg
+  reference: reference.md

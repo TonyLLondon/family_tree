@@ -37,3 +37,10 @@ Working notes moved off [the person page](../../people/anna-schuemperli.md). The
 - **Extended SCHUEMPERLI Family Network (1590s-1625):** Recent research has revealed extensive **SCHUEMPERLI family presence** in Sulgen, Thurgau, with multiple contemporary branches including **Symon Schuemperli** (bapt. 1591, son of Hans Schuemperli × Margretha Stadler), **Ulrich Schuemperli** (multiple children 1592-1600), **Thoma Schuemperli** (children 1595-1597), and **Heinrich Schuemperli** (children 1637-1642). This suggests **Hans Schuemperli** (1560s generation) as potential **grandfather** to Anna's father Zacharias.
 - **Dual Ancestral Heritage:** Anna's marriage brings both **SCHUEMPERLI** (paternal) and **WEBER** (maternal) ancestries into the STUMP family tree, with potential documented heritage extending back to the **1560s Swiss Reformation era**.
 - Anna's marriage to Caspar Stump connects the **SCHUEMPERLI lineage** to the **STUMP family tree**, ultimately leading to Marc François Stump and modern descendants. Recent genealogical research has extended her ancestry back to the 1560s generation through a documented **SCHUEMPERLI family network** in Thurgau.
+
+## Rewrite, 31 December 2026
+
+- **Generation slip corrected.** The page made Hans Schuemperli a possible grandfather of Zacharias. With a son christened in 1591 he is of an age to be Zacharias's father. No record links them.
+- **Two Symons.** The network notes give Symon, christened 1591, as the father of Jacob (1592), Anna (1596) and Barbara (1599), with wives Cleophe Krayss and Ursula Mueller. The father must be an older Symon.
+- **Heinrich** (children 1637-1642: Jaggli, Lisabet and Barbeli) married Barbel Schmidhuser in 1628 and was the son of a Hanss Schuemperli.
+- That the Zacharias buried in 1625 was Anna's father is assumed from the name.

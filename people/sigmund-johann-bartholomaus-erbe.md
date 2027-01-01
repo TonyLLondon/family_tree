@@ -15,26 +15,24 @@ children:
 
 # Sigmund Johann Bartholomaus Erbe
 
-Great-grandfather of [Olga Caroline Erbe](olga-caroline-erbe.md). The working tree places his birth on **7 November 1746** with wife [Johanna Magdalena Schultz](johanna-magdalena-schultz.md). Parents: [Georg Christian Erbe](georg-christian-erbe.md) and [Catharia Dorothea Korber](catharia-dorothea-korber.md).
+Sigmund Johann Bartholomaus Erbe was a great-grandfather of [Olga Caroline Erbe](olga-caroline-erbe.md), who married Marc François Stump. He belonged to the last generation of the Erbe family to live in Thuringia, in central Germany, before his son went to the Baltic.
 
-## Life
+He was born on 7 November 1746. The family tree gives the place as Ohrdruf, a small town south of Gotha. His wife, [Johanna Magdalena Schultz](johanna-magdalena-schultz.md), was also born at Ohrdruf, on 23 October 1749. By 1771 they were at Gotha, where their son [Johann Georg Sigismund](johann-georg-sigismund-erbe.md) was born on 26 May. He became a school inspector at Pärnu, in what is now Estonia.
 
-- **7 November 1746** — Birth date in working tree (place field empty in the structured tree).
-- Marriage and death: union row exists in the working tree; **death date** was not filled in the tree extract—pull the full individual block when copying to `sources/corpus/` or when imaging Thuringian registers.
+Johanna died on 28 August 1803. When Sigmund died is not known.
 
 ## Family
 
-- Parents: [Georg Christian Erbe](georg-christian-erbe.md); [Catharia Dorothea Korber](catharia-dorothea-korber.md).
-- Wife: [Johanna Magdalena Schultz](johanna-magdalena-schultz.md).
-- Son: [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md); further child rows on the same unions in the working tree.
+- Parents, according to an old family tree: [Georg Christian Erbe](georg-christian-erbe.md) and [Catharia Dorothea Korber](catharia-dorothea-korber.md)
+- Wife: Johanna Magdalena Schultz
+- Son: Johann Georg Sigismund Erbe
 
 ## Evidence
 
-- **Tree id:** **I314** — unions **F149**, **F150**.
-- **Web (Mar 2026):** no **BBLD** / **Wikipedia** hit for **Sigmund** + **1746** + this **Erbe** line; [erbe-baltic-german-web-references.md](../sources/erbe-baltic-german-web-references.md) § *Thuringian / Franconian Erbe line*.
+- An old family tree is the source for his birth, his parents and his marriage. No church register entry for him has been read.
+- [Notes on the Erbe family](../sources/erbe-baltic-german-web-references.md) from printed and online biographies of Baltic Germans, none of which mentions Sigmund
 
 ## Open questions
 
-- The link to Georg Christian Erbe and Catharia Dorothea Korber rests on the old family tree: no record read so far names them as parents.
-- **Parish book** for birth (Ohrdruf / Gotha area cluster is likely given wife’s Ohrdruf birth).
-- Complete **death** and **marriage** lines from the working tree or from microfilm.
+- Was he baptised at Ohrdruf, and were Georg Christian Erbe and Catharia Dorothea Korber his parents?
+- When did he marry, when did he die, and what was his work?

@@ -37,3 +37,14 @@ Heading on the page was "## Open questions".
 
 - Birth index page: this note gives "p. 853"; the Evidence list gave "Vol 2A, p. 571" for the same entry.
 - Mother's name: the "Parents' later life" entry above gives "Sarah Ann Woolgar", while the marriage index gives Sarah Anne Quaife (see the "Woolgar debunked" entry).
+
+## Record references moved from the page, 1 January 2027
+
+- GRO birth index, Q4 1865: Cranbrook, Vol 2A, p. 571. The index page itself is numbered 853, which explains the two page numbers above.
+- GRO marriage index, Q4 1847: George Pope and Sarah Anne Quaife, Cranbrook, Vol 5, p. 163.
+- GRO marriage index, Q3 1886: Islington, Vol 1B, p. 355.
+
+## Read on the scans, 1 January 2027
+
+- 1911 census: eleven children born alive and eleven living. The youngest names read Lilly, Rose, Elsie and Allie.
+- 1891 census: Fred is 8 months old, so he was born about August 1890.

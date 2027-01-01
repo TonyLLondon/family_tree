@@ -1,121 +1,112 @@
 # Surname: Saginian
 
-A surname that was born in transit. The family left Georgia under the name **Saginskilli** (also transliterated *Saginashvili*) and arrived in Qajar Iran as **Saginian** — the shift from Georgian to Armenian marking a change not just of language but of communal identity.
+Saginian is the name of an Armenian family of Tabriz whose founder was a Georgian. [Daoud Khan Saginian](../people/daoud-khan-saginian.md) left Georgia for Persia in 1811 and became a general there. In Georgia his name was Saginashvili. His daughters [Anna](../people/anna-saginian.md) and [Tamar](../people/tamar-saginian.md) grew up as Armenians and were Saginian, and through Anna the name belongs to the ancestry of the Burgess, Bottin, Stump and Lewis families.
 
 ![Sartip Daoud Khan Saginian in Qajar uniform](../media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg)
 
----
+## One family, three surnames
 
-## Etymology
+Four records tie Saginashvili, Saginov and Saginian to the same household in Tabriz. The thread between them is a portrait of Prince Alexander of Georgia.
 
-The Georgian original is **Saginskilli** (საგინსკილი) or the related clan name **Saginashvili** — a noble designation from the Kartvelian naming tradition. The precise root meaning is debated; the Georgian suffix *-shvili* means "child of" (as in Stalin's birth name Jughashvili), while *-skilli* is a less common variant.
+- **1873, in Russian.** Adolf Berzhe wrote that a portrait of the prince, signed by Isai Janjughazov in December 1840, was kept in Tabriz by "the Persian subjects Saginov, descendants of Davud Khan, who came from Georgia" ([preface](../sources/corpus/akak-berzhe-davud-saginov/reference.md)).
+- **1896, in Georgian.** Lado Aghniashvili, who knew the family in Tehran, called their forebear David Saginashvili and said his descendants signed themselves Saginian ([Aghniashvili](../sources/corpus/aghniashvili-1896-persia-georgians/reference.md)).
+- **1912, in Georgian.** The Georgian Historical and Ethnographic Society in Tbilisi recorded a gift from "the family of Solomon and David Saginian, descendants of David Saginashvili, living in Tabriz": a picture of Prince Alexander painted by "one Janjulazian" in 1841 ([gift list](../sources/corpus/metreveli-1982-georgian-society-saginian-portrait/reference.md)). It is very probably the portrait Berzhe described.
+- **1961, in Georgian.** The historian Shota Khantadze, retelling Berzhe, wrote that the portrait was found "in the family of the Saginashvilis living in Tabriz". Where Berzhe had Saginov, he put Saginashvili ([article](../sources/khuskivadze-1902-alexander-portrait-saginov.md)).
 
-The **Armenian form Saginian** adopts the standard Armenian patronymic suffix ***-ian*** ("son of" or "descendant of"), which functions identically to Georgian *-shvili* or Persian *-zadeh*. The base element ***Sagin-*** is sometimes linked in folk etymology to Armenian words for **falcon** (*saghi* and similar roots behind surnames like Saghian) — plausible as a **hearing** of the Georgian form, not an established philological equation.
+The donors can be placed in the family. Armen Saginian's memoir of 2022 names Solomon Khan and Davud Khan among the sons of Gorgin Khan, and calls Gorgin's father "Brigadier General David Khan Saginashvili" ([his father's chapter](../sources/corpus/armen-saginian-2022-thank-you-america-who-was-my-father-chapter/transcription.md) · [Gorgin Khan's children](../sources/corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/transcription.md)). Aghniashvili lists the same brothers. The two men who sent the portrait to Tbilisi were therefore, almost certainly, Daoud Khan's grandsons.
 
-**Classification:** patronymic (Georgian → Armenian transformation).
+These are names other people wrote for Daoud Khan. Nothing in his own hand has been found, so the form he used himself is unknown.
 
----
+## Where the name comes from
 
-## The name transformation
+The endings are easy to explain. Georgian *-shvili* means "child of", as in Jughashvili, the name Stalin was born with. Armenian *-ian* means "son of" or "descendant of", and Persian *-zadeh* does the same work. Saginashvili and Saginian are the same family name with a Georgian and an Armenian ending.
 
-The shift from *Saginskilli* to *Saginian* is a communal re-identification. When **[Daoud Khan Saginian](../people/daoud-khan-saginian.md)** and his younger brother Zaal left Russian service in 1811 and rode south to Qajar Iran, they were Georgian Christians entering a predominantly Shia Muslim state. Galust Shermazanean’s *Nivter* (Rostov, 1890) names the elder **վրացի Դաւիթ Սագինեանց**. Solomon and David obtained leave at Barekendan as if for koshti wrestling; Abbas Mirza then posted them as sultan (captain) in the Tabriz artillery. Shermazanean still saw them Sunday by Sunday at the Armenian church, and writes that their sons were baptized as Armenians. That church life is the bridge into Iran’s Armenian community — churches, schools, merchants, and social networks. The surname change was part of that integration. [English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [church page](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-grigorian.jpg)
+The first part, *Sagin-*, is unexplained. One popular idea links it to Armenian words for a falcon, such as *saghi*, which are said to lie behind the surname Saghian. No source has been found for this. At most, Armenians may have heard their own word in a Georgian name.
 
-The British missionary Dr. Joseph Wolff, meeting Daoud Khan in Tabriz in 1843, called him "a genuine Georgian… Colonel in the Russian service." Four pages later in the same book, at departure, Wolff wrote "Daoud Khan the Armenian" — both identities coexisting within a single encounter. (*Narrative of a Mission to Bokhara*, 1845, Ch. XXVI.)
+The Armenian form may not have been wholly new in Persia. In an eighteenth-century lawsuit over garden water at the Georgian village of Chkhikvta, the judges first write "the Saginashvilis" and then give three weeks of water a month to "the Saginians" (საგინიანთ). The ending *-iani* names a family as a group ([judgment](../sources/corpus/saginashvili-kartli-1700s-records/reference.md#the-saginians-in-georgia)).
 
-By the next generation — Daoud Khan's daughters [Anna](../people/anna-saginian.md) and [Tamar](../people/tamar-saginian.md) — the Armenian identity was fixed. Georgia had become an origin story, not a lived identity.
+## How a Georgian name became Armenian
 
-### Qajar print confirmation (1972)
+Daoud Khan, born in Tbilisi in about 1790, and his younger brother Zaal were officers in the Russian army. In 1811 they rode south with their friend [Solomon Enikolopian](../people/solayman-khan-saham-al-dowleh.md), under cover of a leave granted at Barekendan, the Armenian Shrovetide, when their officer supposed they wanted to join in the *koshti* wrestling. At Tabriz the crown prince, Abbas Mirza, made Solomon and David *sultan*, or captain, in his artillery.
 
-For decades the vault inferred **Saginian** from Tamar’s portraits and **DAOUDIAN** patronymics while Anna’s 1880 NYPL appendix alone gave **Seguinoff** — as if the sisters wore different surnames. Footnote **(125)** in *Proche-Orient chrétien*, vol. 22 (1972), p. 404, stacks both spellings on **Daoud Khan himself**: **Saginian (ou Séguinoff)** de Tabriz, **Arménien de Géorgie**, officier de l'armée persane. His daughter **Anna (1815 – 8 janvier 1892)** is named explicitly. That is the capstone: **Seguinoff** is not a separate identity or a daughter-only mystery — it is the same Armenian-Iranian surname, once badly latinised by an English interviewer. [source card](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md) · [full record](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) · [EN translation](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md) · full write-up: [Was Anna a Saginian?](../topics/was-anna-saginian.md).
+They were Georgian Christians entering a mainly Shia Muslim state, and the Armenian church became their church. Galust Shermazanean, whose *Nivter* was printed at Rostov in 1890, calls the elder brother վրացի Դաւիթ Սագինեանց, "the Georgian David Saginean". He saw the brothers at the Armenian church Sunday by Sunday, and writes that their sons were baptised as Armenians ([English translation](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md) · [the church page](../sources/corpus/shermazanean-1890-nivter/pages-detail/p380-grigorian.jpg)). The church brought with it Armenian schools, merchants and friends.
 
----
+Strangers noticed both sides of him. The missionary Joseph Wolff met him in Tabriz late in 1844 and called him "a Colonel in the Russian service" and "a genuine Georgian". A few pages later, among the people who saw Wolff off, he is "Daoud Khan the Armenian" ([*Narrative of a Mission to Bokhara*](../sources/corpus/narrative-mission-bokhara/extracted.pdf.md), 1845, chapter XXVI).
 
-## Variant forms
+His daughters were brought up as Armenians. In 1880 Anna said that her ancestors on both sides were Armenians. Edward Burgess, her husband, had called her "a Georgian lady". [Was Anna a Saginian?](was-anna-saginian.md) sets out how both could be said of one family.
 
-| Form | Language | Context |
-|------|----------|---------|
-| **Saginskilli** | Georgian | Original military/clan name; used in Russian army records |
-| **Saginashvili** | Georgian | Alternative transliteration of the same clan |
-| **Saginean** / **Սագինեանց** | Armenian (1890) | Shermazanean, *Nivter*, pp. 377–380: **վրացի Դաւիթ Սագինեանց** |
-| **Sakinian** / **Սակինեան** | Armenian (1880) | Ter Hovhaneants, *Patmutiwn Nor Jughayu*, vol. 1: **Դաւիթ խան Սակինեան**, Mayor Khan |
-| **Saginian** | Armenian | Standard form used in Iran and by descendants |
-| **Sākinyān** / **ساکینیان** | Persian | Portrait caption and later Persian print |
-| **Séguinoff / Seguinoff** | French / English transcript | Alternate romanisation of **Saginian** on **Daoud Khan** (*Proche-Orient* 1972, footnote 125); Anna’s NYPL appendix spelling |
-| **Saginov** / **Сагинов** | Russian (imperial) | Russified register spelling used from the mid-19th century for the same princely house |
+## How it has been spelled
 
----
+| Form | Language | Where it appears |
+|------|----------|------------------|
+| Saginashvili, საგინაშვილი | Georgian | Daoud Khan himself in [Aghniashvili's book of 1896](../sources/aghniashvili-1896-persia-georgians.md), and as the ancestor in the [gift list of 1912](../sources/metreveli-1982-georgian-society-saginian-portrait.md); his family at Tabriz in [Khantadze's article of 1961](../sources/khuskivadze-1902-alexander-portrait-saginov.md) |
+| Saginov, Сагинов | Russian | Daoud Khan in a [Russian letter of 1832](../sources/akak-berzhe-davud-saginov.md) (Сагиновъ), and his family at Tabriz in 1873. Also the Russian form for the Saginashvili who stayed in Georgia |
+| Saginean, Սագինեանց | Armenian | Shermazanean, [*Nivter*](../sources/shermazanean-1890-nivter.md) (1890), pp. 377–380 |
+| Sakinian, Սակինեան | Armenian | Ter Hovhaneants, [*Patmutiwn Nor Jughayu*](../sources/ter-hovhaneants-1880-patmutiwn-nor-jughayu.md), vol. 1 (1880): Դաւիթ խան Սակինեան, known as Mayor Khan |
+| Saginian | Armenian | The usual form in Iran and among descendants |
+| Sākinyān, ساکینیان | Persian | The caption to his portrait, and later Persian books |
+| Shaginian, Шагинян | Armenian, in Russian books | Modern writers only: [Minasyan's study](../sources/minasyan-2003-role-armenians-persian-army.md) (2003) and [two accounts of the Russian battalion](../sources/krugov-nechitailov-persian-army-saginov.md), as another form of Saginov. No record of his own time has it |
+| Seguinoff, Séguinoff | English and French | Anna's interview of 1880, and a French article of 1972 |
 
-## Nobiliary documentation (Saginashvili / Saginov)
+Seguinoff once looked like a different surname, because it was known only from Anna's interview. The French article settles it. A footnote in *Proche-Orient chrétien*, vol. 22 (1972), p. 404, names her father as "Daoud (ou David) Khan Saginian (ou Séguinoff)" of Tabriz, an Armenian from Georgia and an officer in the Persian army. It gives his daughter Anna's dates as 1815 – 8 January 1892 ([about the article](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md) · [English translation](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md) · [all files](../sources/corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/)).
 
-Independent of whether **every** bearer named Saginashvili in Georgia belongs to the **same** line as **Daoud Khan**, there is **ordinary** Georgian and Russian-imperial documentation for **a** princely (**თავადური** / *tavadi*) house spelled **Saginashvili** (also **საგინაძეები** / *Saginadze*) — the stratum from which the **Saginskilli → Saginian** shift plausibly derives.
+Some family accounts give a further form, Saginskilli (საგინსკილი), as the Georgian original. No record read so far uses it. Every Georgian source has Saginashvili, so Saginskilli may be no more than a slip for that name.
 
-### Georgian reference points
+## The Saginashvili of Georgia
 
-- **Georgian Wikipedia — საგინაშვილები:** Princely family of eastern and south-western Georgia; connection to the **Dolengishvili** succession; **mouravi** role at **Kaikuli**; appearance among **Kakheti** nobles in the documentation attached to the **1783 Treaty of Georgievsk**; **imperial reconfirmation** of noble status on **6 June 1850** and **26 June 1856**; registration under the Russified surname **Сагинов** (*Saginov*). The same article notes that part of the name-bearers were unprivileged aznauris. [corpus](../sources/corpus/wikipedia-ka-saginashvili/reference.md)
-- **Georgian Genealogy (Geogen):** Treats **Saginashvili** among **royal aznauri** of **Qarthli** (Kartli). [English register](../sources/corpus/geogen-saginashvili-aznauri/reference.md) · [Kakheti places](../sources/corpus/geogen-saginashvili-kakheti/reference.md) · [princely origins](../sources/corpus/geogen-origin-princes/reference.md)
-- **Maia Tsertsvadze (2017 / 2018):** documents the aznauri house as relatives of the princely Saginashvili; first named in a 1523 Baratashvili partition; one aznauri household on the 1850 list; father of the Baratashvili cousins **Dimitri Zakarias dze Saginashvili**. [source card](../sources/tsertsvadze-baratashvili-saginashvili.md)
+Two noble houses in Georgia bore the name. One was princely and belonged to Kakheti, in the east. The other had no title and served the kings of Kartli, around Tbilisi. The records do not say which was Daoud Khan's, though the untitled house is the likelier: he is never called a prince, and it was a family of officers and court servants.
 
-### Russian imperial reference works
+### The princely house
 
-- **S. V. Dumin & Yu. K. Chikovani**, *Dvorianskie rody Rossiiskoi imperii. Tom 4: Kniaz'ia Tsarstva Gruzinskogo* (Moscow, 1998) — standard “noble families / Georgian kingdom princes” compendium. **Vault excerpt:** [source card](../sources/dumin-1998-georgian-princes-saginov.md) · [reference](../sources/corpus/dumin-1998-georgian-princes-saginov/) · [PDF excerpt](../media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf) — **David** and **Заал (№ 31)** in table 112 prose. Those princely-list names are not tied here to Daoud Khan’s parents.
-- **nobility.pro** lists the Kakhetian princely house on the 1783, 1850, and 1856 lists, including a **David** son of Androz and a **Zaal** son of Garsevan, and separately notes an untitled noble house in Part I of the Tiflis book. [corpus](../sources/corpus/nobility-pro-saginashvili/reference.md)
-- **Imperial Gerold**, item 36, repeats the 1783 Kakhetian listing and the 1850 imperial recognition. [corpus](../sources/corpus/imperialgerold-saginov-princely/reference.md)
+The princes were called Saginashvili or Saginadze (საგინაძეები). In Georgian they ranked as *tavadi* (თავადური). They stand among the nobles of Kakheti in the list attached to the Treaty of Georgievsk in 1783, and the Russian emperor confirmed their title in the nineteenth century, under the name Saginov.
 
-### Military service (context only)
+A Georgian encyclopaedia article adds that they received the lands of the Dolengishvili after that family died out, and that they were for a time *mouravi*, or governors, of Kaikuli ([Georgian Wikipedia](../sources/corpus/wikipedia-ka-saginashvili/reference.md)). It dates the confirmations 6 June 1850 and 26 June 1856. The Russian genealogists S. V. Dumin and Yu. K. Chikovani give 6 December 1850 and 24 June 1856.
 
-Open-web sweeps **do not** surface **“Zaal Saginov/Saginashvili”** or **“Saginskilli”** as indexed Russian-army strings beyond Armenian/Qajar scholarship (**Maeda**, **Wolff**, etc.). What **does** surface is a **documented sibling pair** with the **Saginov (Сагинов) / Saginashvili (Сагинашвили)** double name, **Tiflis-guberniya nobility**, and **Caucasian Corps** service — the same **officer milieu** the vault assigns to **David and Zaal Saginean** before **1811**. **[Yaghoubian (2014)](../sources/yaghoubian-2014-ethnicity-identity-nationalism-iran.md)** reports family tradition that the brothers studied **Russian military sciences at an academy in Tiblisi as teens**; Russian Wikipedia assigns **Alexander D. Saginov** to the **Tiflis Noble School** (*Тифлисское благородное училище*). That is the **same city and noble-education stratum**, not proof they shared a classroom or a father **Dmitry**.
+Dumin and Chikovani printed the princes' pedigree in *Dvorianskie rody Rossiiskoi imperii*, vol. 4, *Kniaz'ia Tsarstva Gruzinskogo* (Moscow, 1998). It includes men called David and Zaal, among them a Zaal (Заал, no. 31 in their table 112) born in 1834, but no brothers of those names who could have left in 1811 ([about the book](../sources/dumin-1998-georgian-princes-saginov.md) · [table and translation](../sources/corpus/dumin-1998-georgian-princes-saginov/) · [the pages](../media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf)).
 
-| Person | Relation / dates | Tie-in to this line |
-|--------|------------------|---------------------|
-| **Alexander Dmitrievich Saginov (Saginashvili)** | b. 15 Dec **1808**; Lt-Gen; **Tiflis Noble School**; entered corps **1826** | Same surname pair; too young to be Daoud (c. **1790**). Tsertsvadze names his father **Dimitri Zakarias dze**. [Russian Wikipedia corpus](../sources/corpus/wikipedia-ru-saginov-alexander-dmitrievich/reference.md) · [Georgian Wikipedia](../sources/corpus/wikipedia-ka-alexander-saginashvili/reference.md) · [NPLG](../sources/corpus/nplg-alexander-saginashvili/reference.md) |
-| **Yegor (Egor) Dmitrievich Saginov (Saginashvili)** | b. **1792 or 1800**; podpolkovnik, 13th Erivan Leib-Grenadier; d. **1844** | Alexander’s brother. Entered service in **1816** as a firework-man, after the 1811 flight. Tsertsvadze lists him as Giorgi, son of Dimitri and Mariam. [Russian Wikipedia corpus](../sources/corpus/wikipedia-ru-saginov-egor-dmitrievich/reference.md) · [Tsertsvadze](../sources/corpus/tsertsvadze-2017-baratashvili-epistolary/reference.md) |
+Two shorter accounts agree. One lists the house in 1783, 1850 and 1856, with a David son of Androz and a Zaal son of Garsevan, and notes the separate untitled house in Part I of the Tiflis book of nobility ([nobility.pro](../sources/corpus/nobility-pro-saginashvili/reference.md)). The other repeats the entries of 1783 and 1850 ([Imperial Gerold](../sources/corpus/imperialgerold-saginov-princely/reference.md)). Georgian registers of surnames also list [the princes](../sources/corpus/geogen-origin-princes/reference.md) and [the places in Kakheti](../sources/corpus/geogen-saginashvili-kakheti/reference.md) where the name was found.
 
-Tsertsvadze lists Dimitri’s children as Giorgi, Alexandre, Besarion, Mikheil, Ivane, Vasili, and Ketevan. David and Zaal of 1811 are absent from that list. That household is documented Georgian context for the surname. Daoud Khan’s parents remain unknown.
+### The untitled house
 
-Later **Saginov** officers (**Rostom Ivanovich**, **David Konstantinovich**, etc.) are listed on **ria1914.info** — useful for **descendant** lines, not for the **1811** generation.
+The untitled Saginashvili were *aznauri*, nobles below the princes. They are listed as [royal aznauri of Kartli](../sources/corpus/geogen-saginashvili-aznauri/reference.md), or Qarthli, and as relatives of the princes. Charters name them from 1493 to 1703. Anderman, between 1643 and 1657, and Zaal, in 1677, were chief bailiffs of the royal court. Pavel Saginov held the same post when the kingdom ended ([court papers and entries from a Georgian dictionary of persons, vol. IV, 2007](../sources/corpus/saginashvili-bokaultkhutsesi-papers/reference.md)).
 
-The English Wikipedia article on Solayman Khan Saham al-Dowleh restates Maeda (2019) on the flight with David and Zaal Saginean. The vault cites [Maeda (2019)](../sources/maeda-2019-enikolopians.md) and [Shermazanean](../sources/shermazanean-1890-nivter.md). Minasyan independently names **David and Zaal Saginov (Shaginian)** in the same 1809–1811 Tormasov window ([card](../sources/minasyan-2003-role-armenians-persian-army.md)).
+A census of 1721 and later records find them on the same land. Early in the century a Papua Saginashvili held Bogvi with his sons Ioram and Zurab. A Zurab was chief bailiff in 1768 and a later Papua from 1785 to 1789 ([records of the 1700s](../sources/corpus/saginashvili-kartli-1700s-records/reference.md)). The later Papua, probably the same man as Pavel Saginov, held Abulmugi with his nephew Dimitri in 1801 ([record](../sources/corpus/pavel-saginov-1762-1807/reference.md)). He was probably the father of the Zurab who was a captain in the Georgian Grenadiers in 1812.
 
-### What this does **not** settle
+In 1873 the Russian Senate named Major General Alexander Saginov and four relations as owners of Matsevani, Chkhikvta and Khopisi, villages of the same house ([judgment](../sources/corpus/saginov-chkhikvta-senate-1873/reference.md)).
 
-- **Ashkanian / Arsacid / “Parthian” descent** claims (e.g. in [Armen Saginian’s memoir transcripts](../sources/corpus/armen-saginian-2022-thank-you-america-dawood-khan-chapter/transcription.md)) are **not** echoed as standard in the nobiliary literature above; treat them as **family historiography**, not as documented genealogy.
-- **Prosopography:** *Proche-Orient chrétien* (1972) names **Daoud (ou David) Khan Saginian (ou Séguinoff)** in print — the capstone for the Saginian / Seguinoff equivalence on the father. Alexander and Yegor Saginov remain a documented aznauri brother-officer pair of the next age: Alexander too young for Daoud, Yegor enlisted in 1816. The bridge from documented Saginashvili houses to this tree’s David and Zaal remains [Maeda (2019)](../sources/maeda-2019-enikolopians.md), [Yaghoubian (2014)](../sources/yaghoubian-2014-ethnicity-identity-nationalism-iran.md), [Proche-Orient footnote (125)](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md), and the interview matter. External nobiliary sources back class, country of origin, and surname forms. They do not yet name Daoud’s father.
+David and Zaal were not the only ones to cross the border. The titles of files in the Georgian state archive, from 1805 to 1849, include one on carrying out the sentence on Ninia Saginov, by 1810, for flight abroad, and one on R. Saginov, who had been in Persia with Prince Alexander. Others hold the family's proofs of nobility, from 1806 to 1824 ([file titles](../sources/corpus/saginov-georgian-state-archive-inventories/reference.md)).
 
----
+### Two brothers of the next generation
 
-## Geographic distribution
+The best recorded officers of the untitled house are two brothers a little younger than Daoud Khan. Alexander, born on 15 December 1808, went to the Tiflis Noble School (*Тифлисское благородное училище*), entered the Caucasian Corps in 1826 and became a lieutenant general ([Russian](../sources/corpus/wikipedia-ru-saginov-alexander-dmitrievich/reference.md) and [Georgian](../sources/corpus/wikipedia-ka-alexander-saginashvili/reference.md) encyclopaedia articles · [Georgian national library](../sources/corpus/nplg-alexander-saginashvili/reference.md)). Yegor, or Giorgi, was born in 1792 or 1800, entered service in 1816 as a *feuerwerker*, an artillery rank, and died in 1844 a lieutenant colonel of the 13th Erivan Leib-Grenadiers ([article](../sources/corpus/wikipedia-ru-saginov-egor-dmitrievich/reference.md)).
 
-Saginian is not listed on Forebears or major surname databases — consistent with a very small family whose bearers were concentrated in **Iran** (Tehran, Tabriz, Isfahan) within the Armenian community, and subsequently dispersed through emigration to the Americas and Europe. The related form *Saghian* appears in Armenian diaspora communities worldwide, but Saginian as a specific variant belongs essentially to this one family line.
+Maia Tsertsvadze's studies of 2017 and 2018 give their family. Her earliest mention of the house is of 1523, when the Baratashvili divided their lands, and she says it was related to the princes. The list of 1850 has a single household of it. Their father was Dimitri, son of Zakaria (Dimitri Zakarias dze Saginashvili), their mother was Mariam Baratashvili, and the children were Giorgi, Alexandre, Besarion, Mikheil, Ivane, Vasili and Ketevan ([about the studies](../sources/tsertsvadze-baratashvili-saginashvili.md) · [2017 study](../sources/corpus/tsertsvadze-2017-baratashvili-epistolary/reference.md)).
 
----
+David and Zaal are not among them, so this was not their household. It does show the world they came from. Their descendants told David Yaghoubian that both had studied Russian military sciences at an academy in Tbilisi as teenagers ([Yaghoubian, 2014](../sources/yaghoubian-2014-ethnicity-identity-nationalism-iran.md)). The school is not named, and nothing shows it was Alexander's.
 
-## In this tree
+### What is still unknown
 
-The Saginian surname anchors the oldest documented generation of the [Persia line](persia.md). **[Daoud Khan Saginian](../people/daoud-khan-saginian.md)** — Georgian military officer, Qajar *sartip*, head of the Isfahan army — had two daughters who married into the European circles orbiting the Qajar court:
+No record found so far names Daoud Khan's parents. The obituary of his grandson Solomon, in 1913, says that he came "from a noble family of Kakheti" ([*Mshak*](../sources/corpus/mshak-1913-solomon-khan-saginian-obituary/translation.en.md)), which was the princes' country. Armen Saginian's memoir carries the family back to the ancient Parthian kings, the Arsacids or Ashkanians ([Dawood Khan chapter](../sources/corpus/armen-saginian-2022-thank-you-america-dawood-khan-chapter/transcription.md)). None of the Georgian or Russian works on the nobility repeats this. It is a family tradition.
 
-- **[Anna Saginian](../people/anna-saginian.md)** married **[Edward Burgess](../people/edward-burgess.md)** (British merchant/translator), whose granddaughter [Fanny Burgess](../people/fanny-burgess.md) married **[Julien Bottin](../people/julien-bottin.md)** (French arsenal engineer)
-- **[Tamar Saginian](../people/tamar-saginian.md)** married **[Dr. William Cormick](../people/william-cormick.md)** (physician to two Qajar shahs)
+## Our line
 
-Through the Burgess → Bottin → Stump chain, the Saginian surname connects to [Étienne Stump](../people/etienne-stump.md) and onward to the [Lewis](surname-lewis.md) line. The full genealogical narrative is in the [Persia hub](persia.md) and the [Saginian-Burgess-Bottin-Stump story](../stories/saginian-burgess-bottin-stump.md).
+[Daoud Khan](../people/daoud-khan-saginian.md) was a *sartip*, or brigadier general, and head of the army at Isfahan. He is the earliest ancestor known on the [Persian side of the family](persia.md). Two of his daughters married into the small European circle around the Persian court.
 
----
+- [Anna](../people/anna-saginian.md) married [Edward Burgess](../people/edward-burgess.md), an English merchant and translator. Their daughter [Fanny](../people/fanny-burgess.md) married the French arsenal engineer [Julien Bottin](../people/julien-bottin.md).
+- [Tamar](../people/tamar-saginian.md) married [Dr William Cormick](../people/william-cormick.md), physician to two shahs.
+
+Fanny's daughter married [Étienne Stump](../people/etienne-stump.md), and their descendants joined the [Lewis](surname-lewis.md) family. The whole story is told in [Saginian, Burgess, Bottin and Stump](../stories/saginian-burgess-bottin-stump.md).
+
+The surname itself is very rare. It lived in Tabriz, Tehran and Isfahan, and emigration later carried it to the Americas and Europe. The large surname databases do not list it. The similar name Saghian is found in Armenian communities across the world.
+
+## Evidence
+
+The flight of 1811 rests on Shermazanean's pages, which Hirotake Maeda studied in *The Persianate World* (Brill, 2019), pp. 189–195 ([Maeda](../sources/maeda-2019-enikolopians.md)). Sergey Minasyan names David and Zaal Saginov separately among the officers who fled while Tormasov commanded in the Caucasus, 1809 to 1811 ([Minasyan](../sources/minasyan-2003-role-armenians-persian-army.md)). The Russian letter of 1832 adds that Davud had married an Armenian and had two sons ([letter](../sources/akak-berzhe-davud-saginov.md)). The web pages used for the Georgian houses are [listed together](../sources/saginian-register-web-captures.md).
 
 ## Related
 
-- [Persia — Saginian → Burgess → Bottin → Stump](persia.md)
-- [Qajar Armenian military](qajar-armenian-military.md)
-- [NYPL Burgess Papers archive](nypl-burgess-papers-archive.md)
-- Story: [The wrestling leave](../stories/saginian-1811-koshti-flight.md) — 1811 koshti pretext, Abbas Mirza, sultan/captain
-- Story: [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md)
-- Topic: [Was Anna a Saginian?](../topics/was-anna-saginian.md) — *Proche-Orient* footnote (125) as smoking gun
-- Source: [*Proche-Orient chrétien* 1972 — Daoud Khan Saginian / Séguinoff](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md)
-- Surname: [Stump](surname-stump.md) — the Swiss line that married into the Bottin household
-- Surname: [Bottin](surname-bottin.md) — the French family connecting Burgess to Stump
-
-### See also
-
-- [Shermazanean 1890 — *Nivter*, pp. 377–380](../sources/shermazanean-1890-nivter.md) — **վրացի Դաւիթ Սագինեանց**; sons baptized as Armenians
-- [Ter Hovhaneants 1880 — Mayor Khan](../sources/ter-hovhaneants-1880-patmutiwn-nor-jughayu.md) — **Սակինեան** form
-- [Tsertsvadze — aznauri Saginashvili house](../sources/tsertsvadze-baratashvili-saginashvili.md)
-- [Register web captures](../sources/saginian-register-web-captures.md)
-- Maeda (2019), *The Persianate World*, Brill, pp. 189–195 — scholarly reading of those pages
+- [The wrestling leave](../stories/saginian-1811-koshti-flight.md): the flight of 1811
+- [The Russian battalion in Persia](russian-battalion-persia.md)
+- [Armenian officers in the Persian army](qajar-armenian-military.md)
+- [The Burgess papers in New York](nypl-burgess-papers-archive.md)
+- Surnames that follow in the same line: [Bottin](surname-bottin.md) and [Stump](surname-stump.md)

@@ -22,3 +22,12 @@ Working notes moved off [the person page](../../people/josephine-baudouin.md). T
 ## Noted during rewrite
 
 - Julien's birth is given as **1 July 1853** on this page and as **29 June 1853** (baptised **1 July 1853**) on the [Charles Bottin](../../people/charles-bottin.md) page.
+
+## Record references moved from the page, 1 January 2027
+
+- Menton civil births 1828, read from the images on 1 January 2027. The transcription of November 2026 is unreliable, and no Baudoin appears in these acts.
+  - [Frame 685](../../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00685.jpg), act 18, 25 February 1828: a boy, Protase Honoré, son of Pierre Boyer (de Protase), proprietor, 27, and Louise (surname unread), 24. Signed "Pierre Boyer père". The facing page is a court judgment on a petition of the brothers Charles Honoré and André Benjamin to correct their surname, which reads like "Aillaud de Jauffes", after their forebear Gaspard. It does not name Charles Bottin or a Josephe.
+  - [Frame 688](../../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00688-context.jpg): act 22, Jeanne Marie, daughter of Joseph Morro. Act 23, Étienne, son of Vincent Faraldo, shoemaker, and Cécile (surname perhaps Viale). Act 24, a daughter of Jean Baptiste Palmaro, declared by the midwife Françoise Allavena.
+  - [Frame 690](../../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00690.jpg): act 27, Thérèse Antoinette, daughter of Clément Bonaut. Act 28, 26 March 1828, a boy, Gabriel Joseph, born 25 March, son of Julien Raspaldo, joiner, 26, and Anne (surname perhaps Calvi), 29.
+- Saint-Jacques index, [typed list](../../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj1620/sj-bapt-idx-B-00744.jpg): "1822 12 Juin BAUDOIN Josepha Francisca, Aloysio, ICART Josepha". The register itself is held at the departmental archives in Nice and is not on FamilySearch.
+- Julien's baptism, act 20 of 1853 ([spread](../../sources/corpus/nice-bottin-giuliano-baptism-1853/images/giuliano-bottin-baptism-1853-act20-spread.jpg)), other corrections: godfather Giulliano Straudo, not Arnaudo. Godmother Vittoria Bermon, represented by Maria Bermon. Baptised by a Capuchin, Padre Berardo, as delegate. The marginal note reads "Marié à Marseille le 5 juillet mil neuf cent vingt et un avec Lafont Rose, le 5 janvier mil neuf cent vingt deux, Le Greffier", a marriage of 5 July 1921 noted on 5 January 1922. It was earlier read as 1881 and 1928.

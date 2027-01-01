@@ -19,7 +19,6 @@ children:
 
 # Jacqueline Caroline Evans
 
-- **Born:** 13 September 1983 — Camden, London, England
-- **Parents:** [Joseph Evans (1940)](joseph-evans-i18.md), [Helia Cerpa-Pérez](helia-cerpa-perez.md)
-- **Marriage:** 25 June 2012 — [Anthony Robert Lewis](anthony-robert-lewis.md)
-- **Children:** [Archer Robert David Lewis](archer-lewis.md), [Sloan Carmen Lewis](sloan-carmen-lewis.md)
+Jacqueline Evans, known as Jacquie, was born in Camden, London, on 13 September 1983. She is the daughter of [Joseph Evans](joseph-evans-i18.md), who was born in 1940, and [Helia Cerpa-Pérez](helia-cerpa-perez.md), who came to London as a refugee from Chile.
+
+She married [Anthony Robert Lewis](anthony-robert-lewis.md) on 25 June 2012. Their children, [Archer Robert David](archer-lewis.md) and [Sloan Carmen](sloan-carmen-lewis.md), were born at Los Gatos in California, in 2016 and 2018.

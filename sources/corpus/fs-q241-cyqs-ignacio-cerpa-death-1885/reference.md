@@ -1,5 +1,7 @@
 # FamilySearch Record Q241-CYQS: Ignacio Cerpa Mendez Death Registration (1885)
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **FamilySearch ID:** Q241-CYQS  
 **Collection:** Chile, Civil Registration, 1880-1933  
 **Record Type:** Death Registration  

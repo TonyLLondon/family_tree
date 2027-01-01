@@ -12,23 +12,31 @@ spouses:
 
 # Georgina Elizabeth Fensom
 
-**Georgina Elizabeth Fensom** was the eldest daughter of **David Fensom** (I202, labourer, b. ~1836, Harpenden, Hertfordshire) and **Georgiana Talbot Grindlay** (I203), born about **1862** in **Barnsbury**, the Islington district where the Fensom family was rooted for decades. She was a sister of [David William Fensom](david-william-fensom-i292.md) (I292, b. Oct 1864), whose daughter [Annie Fensom](annie-fensom-i291.md) married [Alfred Evans](alfred-evans-i101.md) in 1912.
+Georgina Elizabeth Fensom was a domestic servant in Islington, the eldest child of [David Fensom](david-fensom-i202.md) and [Georgiana Talbot Grindlay](georgiana-grindlay-i203.md). She was an aunt of [Annie Fensom](annie-fensom-i291.md), who married [Alfred Evans](alfred-evans-i101.md) in 1912.
 
-The **1901 Census** found Georgina at age 38, **single**, recorded as an **inmate** of an institution in **Upper Holloway, Islington** — her occupation given as **domestic servant**. Her parents David and Georgiana were living nearby at **13 Eden Grove, Islington** in the same census.
+## Life
 
-On **31 March 1906** she married **[Joseph Barnes](joseph-barnes-i212.md)** (I212).
+Georgina was born about 1862 in Barnsbury, part of Islington. In 1881, at 19, she was living with her parents at 8 Milton Place, Lower Holloway, a general servant out of work.
+
+On 31 March 1901 she was an inmate of an [institution in Upper Holloway](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg). She was 38, single and a domestic servant. On the next line of the page is Holly Fensom, four months old, born in Islington. The census does not say whose child Holly was, but Georgina was probably the mother. The women above and below her on the page are also each followed by a baby of the same surname. Her parents were then living at 13 Eden Grove, in Lower Holloway.
+
+Five years to the day after the census, on 31 March 1906, she married [Joseph Barnes](joseph-barnes-i212.md) at Islington. He came from Shepton Mallet in Somerset and was about ten years older.
 
 ## Family
 
-Parents: David Fensom (I202) and Georgiana Talbot Grindlay (I203), married 18 June 1861. Siblings: [David William Fensom](david-william-fensom-i292.md) (I292, b. Oct 1864), Ellen Fensom (I207), Fanny Fensom (I209), and others. Husband: [Joseph Barnes](joseph-barnes-i212.md) (I212), married 31 March 1906.
+- Parents: [David Fensom](david-fensom-i202.md) and [Georgiana Talbot Grindlay](georgiana-grindlay-i203.md)
+- Brother and sisters: [David William](david-william-fensom-i292.md) (October 1864), Annie (June 1870), Ellen (about 1875) and Fanny (about 1877)
+- Husband: [Joseph Barnes](joseph-barnes-i212.md)
+- Probably a child, Holly, born about the end of 1900
 
 ## Evidence
 
-- [1901 Census — David and Georgina Fensom, 13 Eden Grove, Islington](../sources/corpus/1901-census-fensom-david-household-islington/reference.md)
-- [1901 Census — Georgina Fensom, institution, Islington](../media/docs/1901-census-georgina-fensom-institution-islington-rg13-170.jpg) — RG13/170, folio 39, p. 11: Georgina Fensom, inmate, 38, single, domestic servant, born Barnsbury. [Source card](../sources/corpus/1901-census-georgina-fensom-islington/reference.md) · [transcription](../sources/corpus/1901-census-georgina-fensom-islington/transcription.md).
+- [1881 census, 8 Milton Place](../sources/corpus/1881-census-fensom-milton-place/reference.md)
+- [1901 census, the institution in Upper Holloway](../sources/corpus/1901-census-georgina-fensom-islington/reference.md), with a [transcription](../sources/corpus/1901-census-georgina-fensom-islington/transcription.md)
+- [1901 census, her parents at 13 Eden Grove](../sources/corpus/1901-census-fensom-david-household-islington/reference.md), from an index
 
 ## Open questions
 
-- What institution was she in — workhouse, infirmary, or lodging house?
-- Whether she appears in earlier censuses (1881, 1891) and in what circumstances.
-- Children from the Barnes marriage (F107 currently has no children).
+- What was the institution? The page does not name it. Most of the other inmates listed are children under five.
+- What became of Holly?
+- Where was Georgina in 1871 and 1891, and when did she die?

@@ -3,12 +3,14 @@ import { loadRawPhotoMap, parseEntry } from "@/lib/photos";
 import { cropKey, cropSquare, PORTRAIT_PIXELS } from "@/lib/portraits";
 import { repoPath } from "@/lib/paths";
 import { decodeUriPathSegment } from "@/lib/vaultLinks";
-import { sourceThumbPaths, THUMB_KEY } from "@/lib/sourceThumb";
+import { linkedFolders, listFolder } from "@/lib/siteTargets.mjs";
+import { GALLERY_IMAGE, GALLERY_KEY, sourceThumbPaths, THUMB_KEY } from "@/lib/sourceThumb";
 
 /**
  * Small copies of the portraits in `photo-map.json`, made at build time:
  * a face crop for the charts and lists.
- * Also the small square of each record shown in the Sources list (`thumb`).
+ * Also the small square of each record shown in the Sources list (`thumb`),
+ * and the pictures of each folder page (`gallery`).
  */
 export const dynamic = "force-static";
 /** Only listed pictures are served; nothing is resized on request. */
@@ -25,6 +27,12 @@ export function generateStaticParams() {
   for (const rel of sourceThumbPaths()) {
     seen.set(`${THUMB_KEY}/${rel}`, { crop: THUMB_KEY, path: rel.split("/") });
   }
+  for (const { rel } of linkedFolders().values()) {
+    for (const file of listFolder(rel)?.files ?? []) {
+      if (!GALLERY_IMAGE.test(file.name)) continue;
+      seen.set(`${GALLERY_KEY}/${file.rel}`, { crop: GALLERY_KEY, path: file.rel.split("/") });
+    }
+  }
   return [...seen.values()];
 }
 
@@ -36,6 +44,16 @@ export async function GET(_req: Request, context: { params: Promise<{ crop: stri
       await sharp(source)
         .rotate()
         .resize({ width: 200, height: 200, fit: "cover", position: "top" })
+        .flatten({ background: "#ffffff" })
+        .webp({ quality: 70 })
+        .toBuffer(),
+    );
+  }
+  if (crop === GALLERY_KEY) {
+    return webp(
+      await sharp(source)
+        .rotate()
+        .resize({ width: 480, height: 640, fit: "inside", withoutEnlargement: true })
         .flatten({ background: "#ffffff" })
         .webp({ quality: 70 })
         .toBuffer(),

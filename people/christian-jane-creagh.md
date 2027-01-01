@@ -17,32 +17,24 @@ children:
 
 # Jane Creagh
 
-**Jane Creagh** was the wife of [Philip Stackpole of Limerick](philip-of-limerick-stackpole.md). His will of 2 December 1715 names "wife Jane Creagh", as copied by Sir William Betham ([abstract](../sources/corpus/betham-abstract-stackpole-philip-1715/reference.md)). She died on 3 May 1717, aged 59, and lies with him in St Mary's Cathedral, Limerick.
+Jane Creagh was the wife of [Philip Stackpole](philip-of-limerick-stackpole.md), alderman and sheriff of Limerick. She is buried with him in St Mary's Cathedral there. Through their daughter [Anna](anna-stackpole.md) she is an ancestor of the Roches of Limerick.
 
-![Betham's abstract of Philip Stackpole's will](../media/docs/betham-stackpole-philip-1715-abstract-crop.jpg)
+She was born in 1658 in County Clare. Her father was John Creagh of Ballyvolane in Clare, who was a colonel in the army of the Confederate Catholics in 1642. Burke's *Landed Gentry* says that her mother was a Lysaght.
 
-## What the sources say
+Jane is said to have married Philip at Limerick in 1688. She was about thirty, and he was twelve years older. His will of December 1715 names a large family, though it does not say that all the children were hers. She outlived him by a year and a half, and died on 3 May 1717. The words on their tomb end: "Also his wife Jane Creagh, who deceased May ye 3th 1717, aged 59 years."
 
-- **Tomb, Pery Chapel, St Mary's Cathedral, Limerick.** Everett Stackpole copied the inscription in 1897: "ALSO HIS WIFE JANE CREAGH, WHO DECEASED MAY YE 3th 1717, AGED 59 YEARS." He gives no other name for her. ([Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md))
-- **Burke, *Commoners* (1836), vol. 1, p. 669.** Philip's wife is "Christian, daughter of John Creagh, of Ballyvolane, in the same shire, colonel in the Irish army, anno 1642". The same entry says John Roche "wedded Anne, youngest daughter of Philip Stacpole". ([Burke bundle](../sources/corpus/burke-commoners-vol1-1836-roche-of-limerick/reference.md))
-- **Burke, *Landed Gentry of Ireland* (1912), Creagh pedigree.** "John, of Ballyvolane, co. Clare, Col. in the Army of the Confederated Catholics 1642 … left issue a dau., Christian, m. Philip Stacpoole, of Mountcashell". The page number is not confirmed. ([Landed Gentry bundle](../sources/corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/reference.md))
-- **Archer family history page** (a family compilation, not a record). "Philip … m. Jane dau of Colonel John Creagh of Ballyvolane, Co. Clare", citing Burke's *Irish Family Records* (1976) and the tomb. It gives Philip's will as dated 2 December 1715 and proved 14 April 1716. ([search record](../sources/corpus/creagh-stacpoole-wife-search-2026-12-29/reference.md))
-- **Philip's will, Betham's abstract.** "wife Jane Creagh", with a daughter Anne and a daughter Jane married to Laurence Creagh. ([abstract](../sources/corpus/betham-abstract-stackpole-philip-1715/reference.md))
+![Betham's abstract of Philip Stackpole's will, naming "wife Jane Creagh"](../media/docs/betham-stackpole-philip-1715-abstract-crop.jpg)
 
-## Her name
+## Jane or Christian?
 
-The tomb and the will agree on Jane. Burke's editions of 1836 and 1912 call Philip's wife Christian, daughter of Colonel John Creagh of Ballyvolane. A Christian Woulfe appears among the daughters listed in the will abstract, which may be where the second forename crept in.
-
-The father Burke gives her, John Creagh of Ballyvolane, rests on those printed pedigrees. Neither the tomb nor the will abstract names her parents.
-
-**Which child descends.** The direct line passes through [Anna Stackpole](anna-stackpole.md), the daughter Anne of the will.
-
-## Open questions
-
-- Her parentage. Burke's *Irish Family Records* (1976), Brasier-Creagh entry, is cited for it and has not been read.
-- Whether all of Philip's children were hers. He was about twelve years older than Jane.
-- Registry of Deeds memorials or a marriage licence bond that would date the marriage; the tree's 1688 date has no source in the vault.
+Her tomb and her husband's will both call her Jane. So does the Archer family's pedigree, which makes her Colonel Creagh's daughter. Burke's books of 1836 and 1912 call the colonel's daughter Christian. They all agree that Philip Stackpole's wife was a daughter of John Creagh of Ballyvolane, so the two names seem to mean one woman.
 
 ## Evidence
 
-- Tree id **I366**; union **F171**; FamilySearch **LH1F-5W5** (identifier only).
+- [Everett Stackpole's history of the family](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): the tomb in the Pery Chapel, copied in 1897.
+- [Betham's abstract of Philip's will, 1715](../sources/corpus/betham-abstract-stackpole-philip-1715/reference.md): "wife Jane Creagh".
+- [Burke's *Commoners* (1836), p. 669](../sources/corpus/burke-commoners-vol1-1836-roche-of-limerick/reference.md): "Christian, daughter of John Creagh, of Ballyvolane, in the same shire, colonel in the Irish army, anno 1642".
+- [Burke's *Landed Gentry of Ireland* (1912), Creagh](../sources/corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/reference.md): "John, of Ballyvolane, co. Clare, Col. in the Army of the Confederated Catholics 1642 … left issue a dau., Christian, m. Philip Stacpoole, of Mountcashell".
+- [The Archer family's Stacpoole page](../sources/corpus/creagh-stacpoole-wife-search-2026-12-29/reference.md): "Jane dau of Colonel John Creagh of Ballyvolane, Co. Clare", citing Burke's *Irish Family Records* (1976) and the tomb.
+- The marriage in 1688 comes from the family tree. No record of it has been found.
+- Listed in the FamilySearch shared tree (person LH1F-5W5).

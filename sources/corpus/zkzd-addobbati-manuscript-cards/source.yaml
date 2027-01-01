@@ -1,0 +1,26 @@
+id: zkzd-addobbati-manuscript-cards
+title: "Znanstvena knjižnica Zadar — manuscript catalogue cards for the Addobbati papers and the Lorot diary (Ms. 130, 205, 382)"
+kind: image
+remote:
+  webpage_url: https://www.zkzd.hr/hr/skenirani-katalozni-listici
+fetches:
+- kind: image
+  at: '2026-12-31T12:00:00Z'
+  repo_path: media/docs/zkzd-manuscript-cards/ms-130-addobbati-pietro-1799.png
+  sha256: 0242748c981173c27f104077a4cafe2d2e079b9c366429fda437fe4987562937
+  remote_url: https://www.zkzd.hr/download/rukopisi/rukopisiA.pdf
+  source_page: 7
+- kind: image
+  at: '2026-12-31T12:00:00Z'
+  repo_path: media/docs/zkzd-manuscript-cards/ms-205-carte-addobbati.png
+  sha256: 0ac9cf04e6356f4e52a1913b200c1382fe544fca7d2d08198c30f254d46297c5
+  remote_url: https://www.zkzd.hr/download/rukopisi/rukopisiC.pdf
+  source_page: 51
+- kind: image
+  at: '2026-12-31T12:00:00Z'
+  repo_path: media/docs/zkzd-manuscript-cards/ms-382-storia-reggimento-reale-dalmata.png
+  sha256: baf877ee7a87dbabdf61fe14b23f821b6b41969e75b0c2d3b28bb011e9b0f733
+  remote_url: https://www.zkzd.hr/download/rukopisi/rukopisiS.pdf
+  source_page: 87
+files:
+  reference: reference.md

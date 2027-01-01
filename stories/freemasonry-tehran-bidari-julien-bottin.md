@@ -1,123 +1,127 @@
-# Réveil de l'Iran: Freemasonry in Qajar Tehran and Julien Bottin
+# Réveil de l'Iran
 
-**Topic:** [Freemasonry — Orient de Tehran](../topics/freemasonry-orient-de-tehran.md) · **Person:** [Julien Bottin](../people/julien-bottin.md) · **Persia arc:** [Saginian → Burgess → Bottin → Stump](saginian-burgess-bottin-stump.md)
+## The house of oblivion
 
-The Grand Orient lodge in Tehran was chartered as **Réveil de l'Iran** in French and **Bidâri-ye Irân** in Persian — the same name in two languages, not an English metaphor.
+In 1857 a Persian embassy came to Paris to make peace with Britain. While they were there the envoy and his whole staff were made Freemasons. One of them was Malkom Khan.
 
----
+He went home in 1858 and founded a secret society of his own, the *faramoushkhaneh*, or house of oblivion. It borrowed its ranks and rules from the Masons, but no European lodge had approved it. Members heard about law, progress, liberty and brotherhood. A royal prince lent his house for the meetings.
 
-## 1. The house of forgetting
+Within five years its enemies had turned the Shah against it. Malkom was accused of heresy and driven into exile. He went on writing, and in the 1890s his newspaper *Qanun*, "the law", was the first to call openly for a Persian parliament.
 
-Before there was an official lodge in Tehran, Iranians already had a language for secret brotherhoods: **faramoushkhâneh**, the “house of forgetting.” The name came from old prison-fortresses and from the ritual reply that what was sworn stayed forgotten.
+Half a century after his society was closed, some of its old members and their sons would help to found a real lodge in Tehran. So would a French engineer from Nice, [Julien Bottin](../people/julien-bottin.md).
 
-In **1857** the reformer **Mirzâ Malkom Khân** founded a pseudo-lodge on the French model, mixing liberal politics with Masonic form and Sufi habit. Naser al-Din Shah closed it in **1870**, but the pattern survived in the **Ligue Addamiyat** and in the minds of constitutionalists. When the Grand Orient finally chartered a Tehran atelier half a century later, many initiates already thought in Masonic and **tarikat**-like terms — and the word **bidari** was already in constitutional pamphlets and chronicles.
+## A parliament for Persia
 
-![Qajar audience scene — constitutional-era Tehran in European engravings](../media/context/qajar-persia/benjamin-1887-norooz-audience-pavilion.png)
+In 1906 the crowds got what Malkom had asked for. Great numbers took refuge in mosques, and then in the grounds of the British Legation, and the Shah granted a constitution. Students from the Dar al-Fonun, Tehran's modern college, taught them what the word meant.
 
----
+The first parliament, the Majles, met in October.
 
-## 2. Constitution in the air, October 1906
+Tehran was full of secret committees. One had been meeting since February 1905, under a respected cleric, Seyyed Mohammad Tabatabai. Its members swore an oath of secrecy on the holy book of their own faith, whether Muslim, Christian, Jewish or Zoroastrian. They promised to wake the people from "the sleep of ignorance".
 
-The **Constitutional Revolution** did not invent French masonry in Persia, but it gave masons a moment when their networks mattered. The first **Majles** met in **October 1906** while the court, the Russian-officered Cossacks, and the foreign legations watched a capital full of secret committees, mosque schools, and newspaper orators.
+The Persian word for waking is *bidari*. It was about to become the name of a lodge.
 
-French teachers, court physicians, and military engineers had spent years in the same rooms as Persian deputies and merchants. The lodge that would take the name **Réveil de l'Iran** was built in that winter, not in a calm decade.
+## The French school
 
-![The Marble Throne and royal audience — late Qajar Tehran](../media/context/qajar-persia/benjamin-1887-marble-throne-shah.png)
+The French in Tehran met at the Alliance Française, which opened a school there in 1889. Its committee was led by the Shah's physician, Dr Feuvrier. Paul Henri Morel was secretary. He taught French, and published a newspaper, *Echo de Perse*, until its liberal views got it closed.
 
----
+Julien Bottin sat on the committee, described as "a French engineer". So did Alphonse Nicolas, a scholar of Persian, and Jean-Baptiste Lemaire, who directed the music at the Shah's court.
 
-## 3. The Alliance Française as a Masonic nursery
+People whispered that the school was a cover for Freemasonry. The Austrian chief of police, the Comte de Montfort, was firmly against it. The British envoy thought it a front for French ambition. The French envoy calmed the Shah by making him honorary president, and in April 1891 the Alliance came under royal protection.
 
-The **Alliance Française** school in Tehran (from **1889**) was France’s cultural outpost: French language, French books, French diplomas recognised in Paris. Its committee was also a who’s who of francophone power:
+The gossips were not entirely wrong. Three of the men on that committee, Morel, Lemaire and Julien, would later help to found the lodge.
 
-- **Dr Feuvrier**, physician to the Shah, chairman  
-- **Paul Henri Morel**, secretary, publisher of *Echo de Perse*  
-- **Alphonse Nicolas**, orientalist, later consul in Tabriz  
-- **Jean-Baptiste Lemaire**, court musician, future Alliance director  
-- **Julien Bottin**, French engineer at the [War Ministry arsenal](../topics/war-ministry-arsenal-tehran.md)
+## A lodge that may not have existed
 
-Rumours equated the Alliance with masonry. The Austrian police chief **Montfort** was hostile; the British envoy saw French penetration. Önnerfors notes that by the 1900s most Alliance leaders in Tehran were **acknowledged masons of the Grand Orient**, and they would **organise and recruit** for the new lodge.
+Julien was a Mason well before 1906. The archives of the Grand Orient de France, the great lodge in Paris, list him as a member of the Orient de Tehran from 1898. It followed the Spanish rite. A Persian official, Entezam al-Saltaneh, is listed beside him.
 
-![Önnerfors, printed p. 130 — Alliance committee naming Julien Bottin](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p130.png)
+It is said to have met in the city, but no record shows that it ever had official standing. When a Persian historian asked Paris about it many years later, the Grand Orient replied that no lodge had ever been founded in Tehran in the nineteenth century.
 
----
+Yet the two names are on the list, and both men were in the room when the next lodge began.
 
-## 4. Orient de Tehran, 1898
+## Ten men at Lemaire's house
 
-Official Persia had no chartered lodge on paper in the 1890s, but masons were already meeting. Grand Orient archives list **Julien Bottin** and the government official **Entezam al-Saltaneh** as members of **Orient de Tehran**, a **Spanish rite** lodge, from **1898**. The Bulletin du Grand Orient mentions Persia; Paris later denied a nineteenth-century lodge to the historian Ra'in — the evidence survives as **membership lists**, not minutes.
+On the evening of 29 November 1906 Lemaire invited a few Masons to his house. They wanted a proper lodge, where they could meet regularly. Ten men were there.
 
-For Julien, the date matters: he was inside Tehran masonry **eight years** before the constitutional lodge took its name.
+Three were French: Lemaire, Morel and Julien Bottin. Entezam al-Saltaneh came too. Hakim al-Molk was a physician who had spent ten years in France. Lava al-Molk was a senior army officer, and Shaikh al-Molk Sirjani a journalist.
 
-![Önnerfors, printed p. 135 — footnote on Orient de Tehran, 1898](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p135.png)
+Hajj Sayyah, a preacher turned political speaker, had been one of Malkom's circle. Hajj Hosain Amin al-Zarb, a rich merchant, had belonged to the house of oblivion, like his father. The tenth man, Ahmad Khan, was a courtier who would be known to history as Qavam al-Saltaneh.
 
----
+Three days later they met again at Hakim al-Molk's house. Now there were seventeen, and they voted without dissent to join the Grand Orient de France.
 
-## 5. Ten men at Lemaire’s house, 29 November 1906
+## The lodge gets its name
 
-On **29 November 1906** **Jean-Baptiste Lemaire** invited French and Persian masons to his house to “discuss the need for a lodge in Tehran.” **Ten** came:
+Morel rented a room, and on 23 December 1906 they met there and chose a name. In French it was *Réveil de l'Iran*, in Persian *Bidari-ye Iran*, and both mean the awakening of Iran.
 
-**Lemaire**, **Julien Bottin**, **Paul Henri Morel**, Ibrahim Khan **Hakim al-Molk** (physician, trained in France), Mirza Fazlollah **Lava al-Molk** (army), Mohammad Hasan **Shaikh al-Molk Sirjani**, Hajj **Sayyah** Mahallati (orator, tied to Malkom’s world), Hajj Hosain **Amin al-Zarb** (merchant constitutionalist), **Entezam al-Saltaneh** (Julien’s lodge brother from 1898), and **Ahmad Khan** of the **Qavam** family — a court man who would shape the constitutional movement.
+They took the Scottish rite, which kept a belief in God and in the immortal soul. In a Muslim country that mattered. On 28 December they wrote to Paris and asked to be admitted.
 
-Three days later **seventeen** met at Hakim al-Molk’s house and voted to seek affiliation with the **Grand Orient de France**.
+Paris took almost a year to answer. Lemaire died in February 1907 and Morel took his place as Venerable, the head of the lodge. In March he wrote to Paris to hurry things along:
 
-![Önnerfors, printed p. 134 — 29 November 1906 meeting](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p134.png)
+> The current situation in Iran puts us under the obligation to act… Though staying out of the political factions, the lodge can and must take benevolent action.
 
----
+Recognition came in November 1907.
 
-## 6. Bidâri-ye Irân is born
+## Julien the engineer
 
-On **23 December 1906** the group met in a room **Morel rented** and registered the lodge under its charter names: **Réveil de l'Iran** and **Bidâri-ye Irân**. They chose the **Scottish rite**, keeping God and the immortal soul in the ritual because Islam mattered in public life. On **28 December** Lemaire’s committee wrote to Paris for admission.
+Julien was fifty-three when the lodge was founded. He had been born in Nice in 1853, and had married [Fanny Burgess](../people/fanny-burgess.md) in Tehran in 1884. A later history of the lodge names him as *Premier Surveillant*, or first warden, the officer next below the Venerable. Entezam al-Saltaneh was second warden.
 
-Paris took almost a year. The atelier worked as a full chapter while it waited. **Lemaire** died in **February 1907**; **Morel** became **Venerable** and wrote that “the current situation in Iran puts us under the obligation to act,” promising **benevolent action** while staying out of party factions. Recognition came in **November 1907**.
+The rest of his life was machinery. He worked for the Ministry of War at the [Tehran arsenal](../topics/war-ministry-arsenal-tehran.md). A contract of 1916 survives, renewing his post for two years at 2,400 tomans, paid in advance each quarter. It calls him "colonel, a French subject".
 
-![Önnerfors, printed p. 137 — Morel’s March 1907 appeal to Paris](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p137.png)
+He was to attend every day but Fridays and holidays, at the arsenal, the powder mill or the cartridge factory, and to teach applied mechanics to thirty pupils. If a machine at the powder mill broke down outside the city, he was to see it mended.
 
----
+The picture shows him with his daughter [Henriette](../people/henriette-bottin.md), who would marry the Swiss dentist [Étienne Stump](../people/etienne-stump.md) in 1909.
 
-## 7. Julien Bottin, Premier Surveillant
+## A brotherhood people understood
 
-In the founding generation Julien was not a background name. Grand Orient correspondence and the historical survey in **La Revue de Téhéran** (2014) place him on the **officers’ bench** as **Premier Surveillant** — first warden — with **Entezam al-Saltaneh** as second warden. The same account describes him as head of the **Iranian army’s orchestras**, which fits a French **colonel and mechanical engineer** under contract to the **Ministry of War**, running arsenal machinery and teaching **thirty pupils** applied mechanics.
+A lodge was not as strange to Persians as it might seem. Sufi orders also had initiations, ranks and secrets. The Persian Masons used the same word for both, *tarikat*, a path.
 
-Julien sat between **Morel** the political Mason and **Entezam** the Persian official: a French technician with a lodge title in a revolution that was also a Franco-Persian social world.
+Paris wanted everything done in French and refused to let its rules be translated. The lodge made short Persian versions anyway in 1908. In practice its meetings used both languages.
 
-![Julien Bottin with his daughter Henriette](../media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg)
+Joining was hard. Each candidate was investigated and needed a unanimous vote, then approval from Paris. Most were educated Muslims of good family. Tabatabai the cleric came often, with his son Mohammad Sadeq. There were radicals such as Taqizadeh, and royalists too. In sixteen years 168 men belonged. In 1912 Zoka al-Molk became the first Persian to lead it.
 
----
+Members swore to keep its secrets. They were also told to found schools and newspapers, and to "awake from the slumber of ignorance". When a member of the 1905 committee wrote the story of the revolution, he called it *The Awakening of the Iranians*.
 
-## 8. Lodge as tarikat, bidari in the revolution
+## The lodge goes to sleep
 
-Persian readers did not meet masonry cold. Thierry **Zarcone** (in the same Onnerfors volume) shows how Muslims mapped lodges onto **tarikat** — initiation, hierarchy, secrecy, mutual aid. When **Réveil de l'Iran** translated Grand Orient bylaws into Persian in **1908**, the lodge could be discussed in Sufi vocabulary even as clerics grew suspicious.
+By 1907 many of the brothers sat on a secret committee that often met at Hakim al-Molk's house. It planned the reformers' work in parliament and answered the attacks of the conservative cleric Fazlollah Nuri.
 
-Inside the lodge, membership read like a constitutional Who’s Who: **Tabatabai** the mojtahed and his son **Mohammad Sadeq**, later **Taghizadeh**, **Dehkhoda**, **Foroughi**, and more. Önnerfors counts on the order of **168** members over the lodge’s life. Initiation was selective; Paris could blacklist rejected candidates.
+In June 1908 a new Shah, Mohammad Ali, sent his Russian-officered Cossacks against the Majles. They shelled the building. Many reformers were killed, imprisoned or banished.
 
-The same **bidari** vocabulary appeared outside the temple — in **Nazem al-Islam**’s chronicle *Tarikh-e bidari-ye iraniyan* and in the slogans of secret **anjomans** that overlapped with lodge members.
+Morel declared the lodge *mis en sommeil*, put to sleep. He did not sleep himself. His house was a safe meeting place. He helped men on the run to reach Europe through the French Legation, and sent certificates to Paris so that true brothers could be told from impostors.
 
-![Mujtahid of Tabriz and vicars — religious authority in the constitutional era (Dieulafoy, 1887)](../media/context/qajar-persia/dieulafoy-1887-mujtahid-of-tabriz-and-vicars.png)
+In April 1909 he begged Paris for a new envoy who would not be "a clericalist, a resolute adversary of Freemasonry". A friendly French diplomat, he wrote, could "protect the life of our threatened brothers".
 
----
+The constitution was restored that July, and the lodge woke up. Morel died in 1910.
 
-## 9. June 1908: the Majles shelled, the lodge sleeps
+## The man in the photograph
 
-In **June 1908** Mohammad Ali Shah’s forces **bombarded the Majles**. Morel declared the atelier **mis en sommeil** — asleep — but the committee did not vanish. Letters in the Rue Cadet file show Morel arranging **refugee exit** through the French legation, certificates for exiled brothers, and pleas that Paris send a consul “not a resolute adversary of Freemasonry.”
+In 1896, two years before his name appears on a lodge list, Julien sat for a photograph in Tehran with Fanny and their five children. All five had been born in the city.
 
-Masonry in Persia was never only handshakes and ritual; it was **networks at a moment when networks could kill you**.
+The family did not stay together. By 1901 Fanny and the children were living in London without him, and by 1906 they had moved to Paris. Julien found the house for them there, then went back to Tehran by way of Marseille. It was in November of that year that he went to Lemaire's house.
 
-![Önnerfors, printed p. 138 — membership and Paris correspondence](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p138.png)
+By 1919 he and Fanny were divorced, and she was living alone in Tehran. She died there in 1938. When and where Julien died is not known.
 
----
+We have no letter of his about the lodge, and nothing to say what it meant to him. What survives is his name on the lists, his contract with the Ministry of War, and the photographs.
 
-## 10. Julien’s other life
+## Evidence
 
-Julien’s lodge career ran parallel to a household the photograph still shows. In **1896** he and **Fanny Burgess** posed in Tehran with five children born in the city — French father, Anglo-Armenian mother, Qajar childhood. He kept his **arsenal post** and his **Alliance** seat while he helped **launch** **Bidâri-ye Irân**, the lodge Iranian historians treat as the **first officially recognised** Persian obedience under the Grand Orient.
+- [*Freemasonry and Fraternalism in the Middle East*](../sources/onnerfors-freemasonry-fraternalism-middle-east.md), edited by Andreas Önnerfors ([full text](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/extracted.pdf.md)). The history of the Tehran lodge is on pp. 113–150 and rests on the lodge's file in Paris. Thierry Zarcone writes about lodges and Sufi orders on pp. 33–34.
+- Pages that name Julien or tell of the lodge: [p. 130](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p130.png), [p. 134](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p134.png), [p. 135](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p135.png), [p. 137](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p137.png), [p. 138](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p138.png) and [p. 139](../media/docs/onnerfors-freemasonry/onnerfors-pdf-p139.png)
+- [Notes on an article in *La Revue de Téhéran*, 2014](../research/freemasonry-persia-bidari-julien-bottin-2026.md), which gives Julien's rank as first warden
+- [Julien's contract with the Ministry of War](../sources/corpus/bottin-government-contract/transcription-translation.en.md)
+- [Time line of Fanny's life](../sources/henderson-fbb-timeline.md)
 
-The marriage later ended; Fanny raised the children between Tehran and Europe. Julien stayed on the Persian side of the story. His family line — through **Henriette** and **Étienne Stump** — remained tied to Tehran medicine and Europe’s wars. The lodge archives remember the **engineer**; the album remembers the **father**.
+The article of 2014 also says that Julien was in charge of the army's orchestras. Every other source makes him an engineer. The musician was Lemaire, so the writer has probably confused the two. The same article has Lemaire presiding in November 1907, nine months after his death.
 
-![Fanny, Julien and their children, Tehran, 1896](../media/albums/henderson/Teheran%201896%20Fanny,%20Julien%20&%20Family.jpg)
+It dates Malkom's society from 1857 to 1870. The history above puts its founding after his return in 1858 and its end within five years, and he was in Istanbul by 1862.
 
----
+Morel's letters about the exiles are printed with dates in June and July 1907, a year before the attack on parliament. The story there clearly places them after it, in 1908.
 
-## Sources
+The full names of the seven Persians at Lemaire's house were Ibrahim Khan Hakim al-Molk, Mirza Fazlollah Lava al-Molk, Mohammad Hasan Shaikh al-Molk Sirjani, Hajj Sayyah Mahallati, Hajj Hosain Amin al-Zarb, Entezam al-Saltaneh and Ahmad Khan, later Qavam al-Saltaneh.
 
-- [Önnerfors — Freemasonry and Fraternalism in the Middle East](../sources/onnerfors-freemasonry-fraternalism-middle-east.md) · [full text](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/)
-- [Freemasonry — Orient de Tehran](../topics/freemasonry-orient-de-tehran.md)
-- Research memo: [freemasonry-persia-bidari-julien-bottin-2026](../research/freemasonry-persia-bidari-julien-bottin-2026.md) (includes Revue de Téhéran 2014 survey notes)
+The lodge had 168 members according to the lists in Paris. The Persian historian Ismail Ra'in counted 120.
+
+## Related
+
+- [Julien Bottin](../people/julien-bottin.md)
+- [The Orient de Tehran and Freemasonry](../topics/freemasonry-orient-de-tehran.md)
+- [Saginian, Burgess, Bottin and Stump](saginian-burgess-bottin-stump.md)

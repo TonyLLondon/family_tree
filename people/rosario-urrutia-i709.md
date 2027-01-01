@@ -12,14 +12,10 @@ children:
 
 # Rosario Urrutia
 
-**Rosario Urrutia** is named as mother of **[Felipe Escobar](felipe-escobar-1810.md)** on his civil death registration of **18 February 1895** at Aconcagua. The same entry names his father as **[Teodoro Escobar](teodoro-escobar-1786.md)** and his wife as **[Rosa Rivera](rosa-rivera-i747.md)** ([death index](../sources/corpus/felipe-escobar-death-1895/reference.md)).
+Rosario Urrutia was the wife of [Teodoro Escobar](teodoro-escobar-1786.md) and the mother of [Felipe Escobar](felipe-escobar-1810.md), a miner born about 1810. Felipe's death entry of February 1895 is the only record that names her.
 
-## Family
-
-- Husband: [Teodoro Escobar](teodoro-escobar-1786.md).
-- Son: [Felipe Escobar](felipe-escobar-1810.md).
+She is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). Her son was once taken for the father of Helia's grandmother [Soraida](zoraida-escobar-i351.md), whose baptism names another man.
 
 ## Evidence
 
-- Felipe Escobar death, Aconcagua, 1895 — [corpus](../sources/corpus/felipe-escobar-death-1895/reference.md).
-- Tree id **I709**.
+- [Death of Felipe Escobar, 1895](../sources/corpus/felipe-escobar-death-1895/reference.md)

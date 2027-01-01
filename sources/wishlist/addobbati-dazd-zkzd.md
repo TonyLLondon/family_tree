@@ -16,7 +16,7 @@ Full **Latin text** of the **1745** Bergamo nobility instrument and the **1786**
 
 | Item | Signature | Note |
 |------|-----------|------|
-| 1745 Bergamo *publicum documentum originariae nobilitatis* (copy also ZKZd Ms. 910) | **kut. 1, br. 41** | Granić; family coat of arms on instrument |
+| 1745 Bergamo *publicum documentum originariae nobilitatis* (copy also ZKZd Ms. 910) | **kut. 1, sig. 46** (Granić prints br. 41) | The inventory lists the 6 September 1745 parchment as sig. 46; its sig. 41 is Simeone Addobbati's notes. Check both. Family coat of arms on instrument |
 | 1786 Stratik — *Miles … militiae* / Lateran knight-count titles | **kut. 1, br. 7** | Latin parchment per inventory |
 
 **Order copies**
@@ -26,7 +26,7 @@ Full **Latin text** of the **1745** Bergamo nobility instrument and the **1786**
 - Fee schedule (PDF): https://www.dazd.hr/storage/Cjenik%20naknada%202022.pdf
 - Contact: https://www.dazd.hr/hr/kontakt — **prijamni@dazd.hr**, **dazd@dazd.hr**
 
-Quote **HR-DAZD-342**, kutija **1**, brojevi **41** and **7**. After receipt: ingest via `scripts/ingest_source.py` into `sources/corpus/` and link from relevant `people/*addobbati*.md`.
+Quote **HR-DAZD-342**, kutija **1**, brojevi **46**, **41** and **7**. After receipt: ingest via `scripts/ingest_source.py` into `sources/corpus/` and link from relevant `people/*addobbati*.md`.
 
 ---
 
@@ -37,7 +37,9 @@ Quote **HR-DAZD-342**, kutija **1**, brojevi **41** and **7**. After receipt: in
 - Holdings overview: https://www.zkzd.hr/en/holdings
 - Scanned **catalogue cards** (locate Ms. 910): https://www.zkzd.hr/hr/scanned-card-catalogues
 
-Request digital images of the unit through library **Kontakt** (see site menu). Useful to compare with DAZd br. 41.
+Request digital images of the unit through library **Kontakt** (see site menu). Useful to compare with DAZd sig. 46.
+
+Cards read 31 December 2026 for Ms. 382 (the regiment's diary), Ms. 205 (Addobbati papers, 451 leaves with family trees) and Ms. 130 (Pietro Addobbati, 1799): [card bundle](../corpus/zkzd-addobbati-manuscript-cards/reference.md).
 
 ---
 

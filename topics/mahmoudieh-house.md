@@ -1,156 +1,99 @@
 # Mahmoudieh (Tehran)
 
-A Qajar-period **garden estate** (*Qasr-e Mohammadieh* → **Mahmoudieh**) in northern **Shemiran**, built by **Mohammad Shah Qajar** (d. 1848), passed through elite owners, acquired by **Dr. Étienne Stump** c. 1918, and subdivided after his death into the modern **Mahmoudieh neighbourhood**. The southwestern corner became the site of the **Royal Tehran Hilton** (1962, now **Hotel Esteghlal**).
+Mahmoudieh (محمودیه) is a wealthy district on the hillside of north Tehran, between Tajrish and Evin. It began as the garden of a royal palace, built by Mohammad Shah Qajar shortly before he died in 1848. The palace was said to bring its owners bad luck.
 
----
+In the twentieth century it belonged to one of our family. [Étienne Stump](../people/etienne-stump.md), the Swiss dentist of Ahmad Shah, bought the garden, restored the old mansion and began selling the land in plots. His second wife, [Vera Obolensky](../people/vera-obolensky.md), ran a guesthouse for him. After he died in 1951 the rest was divided, and the modern district grew over it.
 
-## Geography
+![A page from the family album of Étienne Stump's house: a brick house with a pitched roof and an open gallery](../media/albums/etienne-house/Album7006.jpg)
 
-The estate occupied hillside land on Tehran's north slope, roughly bounded by:
+## The unlucky palace
 
-- **East:** Vali-Asr Street (Valiasr)
-- **West:** Chamran Expressway / Evin–Darakeh foothills
-- **South:** Chaharrah Park Way (Park-Vi crossroads) — today the Hotel Esteghlal site
-- **North:** rising toward Tajrish (Bagh-e Ferdows area) and Evin village
+In the time of Fath-Ali Shah the land here belonged to the Mo'ayyer al-Mamalek family ([*Hamshahri*, 2022](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md)). Another account calls it ʿAbbāsiyeh, after Haj Mirza Aqasi, Mohammad Shah's minister, and says that it was sold as crown land after his death ([*Hamshahri*, 2025](../sources/corpus/hamshahri-1404-qanat-eshtomp/translation.en.md)).
 
-Modern **Mahmoudieh district** covers much of the original footprint at roughly **~1600 m** elevation, about **2 km southwest of Tajrish**.
+Towards the end of his life Mohammad Shah built a palace on it, called Mohammadieh, or in full *Qasr-e Mohammadieh*. The official and memoirist Abdollah Mustowfi places it between Bagh-e Ferdous at Tajrish and Evin. He says that the shah never lived there, and that "whoever bought it fell into some misfortune" ([the passage in English](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/translation.en.md); [the printed page](../media/docs/mustowfi/mustowfi-mahmoudieh-dr-stemp-p51-facsimile.png)).
 
-**Reference coordinates** (approximate estate corridor, not a single building):
+Others tell it more dramatically. In the newspaper histories the shah died of gout as soon as he entered, and the palace was left derelict (متروکه). A resident of Evin, Shokouh Khavarian, wrote in 1950 that the shah died in the palace. The old men of the village had it from their fathers that his body was carried to Tehran on a litter, by way of Evin and Vanak ([the letter in English](../sources/corpus/irdc-eshtomp-boundaries-mahmoudieh-1304-1329/translation.en.md)).
 
-| Anchor | Lat / Lon |
-|--------|-----------|
-| Bagh-e Ferdows (Tajrish) — NE anchor | ~35.79° N, 51.42° E |
-| Evin — NW anchor | ~35.796° N, 51.389° E |
-| Hotel Esteghlal (Park Way / Vali-Asr) — SW corner | ~35.783° N, 51.409° E |
+## How it became Mahmoudieh
 
-No surviving cadastral map details the exact borders. Descriptions imply the estate stretched several hundred metres from the Park Way intersection northward, covering much of the present district. By the 2020s almost all original gardens are built over.
+After the shah's death the estate came to Mohammad Rahim Khan Ala-ud-Dowleh, who served at the court of Naser al-Din Shah. The sources call him chamberlain or court minister. It passed to his youngest son, [Mahmoud Alamir](https://en.wikipedia.org/wiki/Mahmoud_Alamir), known by his title Ehtesham al-Saltana. Alamir (27 January 1863 – 26 January 1936) was a diplomat, the second Speaker of the Iranian parliament, and ambassador to the Ottoman Empire from 1910 to 1919 ([*Encyclopaedia Iranica*](https://iranicaonline.org/articles/ehtesam-al-saltana-1)).
 
-**Published neighborhood-level sources:**
+Mustowfi says that Alamir wanted to give the unlucky place a fresh start, so he renamed it Mahmoudieh. *Hamshahri* adds that he built a new palace in the garden. In a second version his father had already named it after him. Two other explanations are told locally: that the name comes from a resident called Mahmoudieh, who worked hard for the district in Reza Shah's time, or from the lands of a Haj Mahmoud Keshtkar ([Persian Wikipedia](https://fa.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%88%D8%AF%DB%8C%D9%87_(%D8%AA%D9%87%D8%B1%D8%A7%D9%86))).
 
-- **English Wikipedia** ([Mahmoodieh](https://en.wikipedia.org/wiki/Mahmoodieh)): south of **Zaferaniyeh**; Valiasr east; Velenjak west; Chamran south; close to Tajrish; 1950s shift to year-round wealthy residences; large plots and gardens; since the 1990s–2000s villas demolished for towers.
-- **Persian Wikipedia** ([محمودیه (تهران)](https://fa.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%88%D8%AF%DB%8C%D9%87_(%D8%AA%D9%87%D8%B1%D8%A7%D9%86))): similar boundaries (adds Park-Ve crossroads south, Haj Mahmoud Keshtkar lands east); ~1600 m elevation; historically ~2 km southwest of Tajrish as village and gardens.
+According to *Hamshahri*, Alamir sold the lands to Mirza Fath'ali Khan Sahebdivan, and they then went through the hands of various notables. One of these was the merchant Mohammad Hossein Amin al-Zarb (1872–1932), who bought part of the estate. He was the son of [Haj Mohammad Hassan Amin al-Zarb](https://en.wikipedia.org/wiki/Haj_Mohammad_Hassan_Amin-Alzarb), the financier.
 
----
+## Étienne Stump buys the garden
 
-## Ownership timeline
+The sources disagree about when Étienne bought the estate and who sold it to him, and no deed has been found.
 
-| Period | Owner / Use | Sources | Confidence |
-|--------|-------------|---------|------------|
-| c. 1838–1848 | Built by **Mohammad Shah** as **Qasr-e Mohammadieh** (palace-garden) on land previously belonging to the **Mo'ayyer al-Mamalek** family. Shah **never lived there** (Mustowfi); Hamshahri adds death of **gout on entering** (1848). Estate left abandoned / ill-omened. | [Mustowfi vol. 1, p. 51](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/translation.en.md) · [facsimile](../media/docs/mustowfi/mustowfi-mahmoudieh-dr-stemp-p51-facsimile.png); [Hamshahri (2022)](../sources/hamshahri-mahmoudieh-stump.md) · [translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md). | High |
-| 1850s–1880s | Estate sold post-1848 to **Mohammad Rahim Khan Ala-ud-Dowleh** (chamberlain under Naser al-Din Shah). His youngest son **[Mahmoud Alamir](https://en.wikipedia.org/wiki/Mahmoud_Alamir)** (*Ehtesham al-Saltana*, 27 Jan 1863 – 26 Jan 1936; Qajar diplomat, 2nd Speaker of Parliament, ambassador to the Ottoman Empire 1910–19) builds a new wing and renames it **Mahmoudieh**. | [Mustowfi p. 51](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/translation.en.md); [Hamshahri (2022)](../sources/hamshahri-mahmoudieh-stump.md); [Iranica — Ehtesham al-Saltana](https://iranicaonline.org/articles/ehtesam-al-saltana-1); [Wikipedia](https://en.wikipedia.org/wiki/Mahmoud_Alamir). | High |
-| 1880s–1910s | Alamir sells lands to **Mirza Fath'ali Khan Sahebdivan** (former court official) and others. **[Mohammad Hossein Amin al-Zarb](https://en.wikipedia.org/wiki/Haj_Mohammad_Hassan_Amin-Alzarb)** (1872–1932, son of the original financier) acquires parts. By 1920 most plots have new owners. | [Hamshahri (2022)](../sources/hamshahri-mahmoudieh-stump.md). | High |
-| c. 1918–1930 | **Dr. Étienne Stump** (Swiss dentist, Ahmad Shah's dentist) buys a large portion from **Mohammad Hossein Amin al-Zarb**. Builds a villa; farms the land. | [Hamshahri (2022)](../sources/hamshahri-mahmoudieh-stump.md); [Beytoote / Sayyah](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md); [TUMS dental history](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf). | High |
-| 1925 | A **city** garden and mansion of Dr Eshtomp, west of Monsieur Varne’s garden, in *Iran* boundary notices (Mordad and Aban 1304). This is not the Shemiran estate. | [Iran Press Archive](../sources/irdc-eshtomp-press-search-2026.md). | High (OCR snippet) |
-| 1950 | *Ettelaʿat-e mahaneh* (1 Ordibehesht 1329) says the Mahmoudieh garden was put up for sale and Dr Eshtomp, dentist, bought it. A magazine telling, not a dated deed. | [Iran Press Archive](../sources/irdc-eshtomp-press-search-2026.md). | Medium |
-| After Nov 1951 | Estate notices, Esfand 1330–Ordibehesht 1331. Neighbourhood journalism: about **2 hectares** to his wife (unnamed); heirs sold the rest; smaller parcels from the **early 1330s**. Large lots (5,000 m² and up) are attributed to his own sales to foreigners. Qanat-cleaning at **90,000 tomans**, farming, and pig-keeping are in the same modern articles. | [Shahr, 1400](../sources/shahr-1400-mahmoudieh-eshtomp.md); [Hamshahri, 1404](../sources/hamshahri-1404-qanat-eshtomp.md); [Hamshahri, 1400](../sources/hamshahri-mahmoudieh-stump.md). | Medium (journalism) |
-| 1920s–1930s | **[Vera Obolensky](../people/vera-obolensky.md)** (née Nemtchinova, Russian émigré) managed a **40+ room guesthouse** on Stump's estate, catering to European business travelers. Later married Stump. | Georges Obolensky, *Forever Russian* (AuthorHouse, 2013); [NYT obit (1974)](../sources/corpus/vera-obolensky-death-notice-nytimes-2644e85dac/); [source card](../sources/vera-obolensky-tehran.md). | High |
-| 1962 | **Royal Tehran Hilton** (now **Parsian Esteghlal Hotel**) opens on the estate's SW corner at Park Way / Vali-Asr. | [Persian Wikipedia — Hotel Esteghlal](https://fa.wikipedia.org/wiki/%D9%87%D8%AA%D9%84_%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%D8%A7%D9%86_%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84); [Shahbazi blog](https://www.darioush-shahbazi.com/articles/%D9%87%D8%AA%D9%84-%D9%87%DB%8C%D9%84%D8%AA%D9%88%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86); [Wikipedia (EN)](https://en.wikipedia.org/wiki/Parsian_Esteghlal_International_Hotel). | High |
-| Post-1979 | Hilton nationalized and renamed **Hotel Esteghlal** after the Revolution; remains on land originally part of Mahmoudieh. | Wikipedia; general history. | High |
+- **From Amin al-Zarb.** *Hamshahri* and the city news site [*Shahr*](../sources/shahr-1400-mahmoudieh-eshtomp.md) name Mohammad Hossein Amin al-Zarb (محمدحسین امین‌الضرب) as the seller. *Hamshahri* puts Étienne's ownership "around the twenties". In the Persian calendar that means the 1940s, but Amin al-Zarb had died in 1932.
+- **From the state.** The letter of April 1950, printed in *Ettelaʿat-e mahaneh* while Étienne was alive, says that he bought the garden when the Ministry of Finance sold it as state land. It gives no year.
+- **From Alamir.** Shireen Mahdavi, whose husband was related to Alamir, summarised Mustowfi in [an email of 2008](../sources/mustawfi-mahmoudieh-stump.md). She wrote that Alamir sold it to him. Mustowfi's own sentence does not name a seller.
 
----
+Mustowfi, writing in the 1940s, says only that the place "at present belongs to Dr. Stemp the dentist". If the guesthouse described below stood here, Étienne had the land by about 1925.
 
-## Disambiguation
+## The house and the farm
 
-- **Masoudieh** (palace): Built by **Mass'oud Mirza Zell-e Soltan**, **Baharestan** area, **1870s** — a different building and family entirely. See [Masoudieh Mansion](https://en.wikipedia.org/wiki/Masoudieh_Mansion).
-- **Mahmoudieh / Mahmoodieh**: this page covers the north Shemiran district name and the specific Qajar estate narrative.
+The 1950 letter gives the best description of what he did. The mansion had lain in ruins until a few years before. Étienne restored it thoroughly on its old foundations, improved the rooms and basements, faced the outside in brick and replaced the mud-and-straw roof with a pitched metal one. The pool and the ancient plane trees were kept.
 
----
+His colleague Dr Mohsen Sayyah, who met him in about 1927, remembered "a very large and grand villa with its own swimming pool, furnished with many antiques and costly carpets" ([memoir, 1965](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md); quoted in a [later Persian article](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md)). *Shahr* places the house in the north of Mahmoudieh.
 
-## Qajar palace lore (*Muhammadieh*) vs. naming of the district
-
-**Persian Wikipedia** (history section) states that in Mohammad Shah's time a palace called **Muhammadieh** was built in this area; the shah **died in connection with entering it**, after which the palace stood **derelict** (*متروکه*). The area was earlier known as **ʿAbbāsiyeh**, linked to **Haj Mirza Aqasi** (Muhammad Shah's minister). The same article records alternative etymologies: a Reza Shah–era story about a resident named Mahmoudieh, and a line that **Haj Mahmoud Keshtkar**'s lands explain the name. It also notes **Amin al-Zarb** purchasing parts of Mahmoudieh lands and an **1279 AH** electric plant near **Dr. Hesabi** intersection — without tying those threads directly to Stump.
-
-**Mustowfi, vol. 1, p. 51** ([full record](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) · [translation](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/translation.en.md) · [facsimile](../media/docs/mustowfi/mustowfi-mahmoudieh-dr-stemp-p51-facsimile.png)): Mohammad Shah built **Mohammadieh** between **Bagh-e Ferdous (Tajrish)** and **Evin** and **never lived there**; each buyer met misfortune (*ناخوش‌بوم* / *بدیمن*); **Mahmoud Alamir** (*Ehtesham al-Saltana*) renamed it **Mahmoudieh**; lands **belong to Dr. Stemp the dentist** at time of writing (*فعلاً*). Printed p. 51 = PDF p. 72 in IA holder `dli.ernet.508037`.
-
-**Hamshahri Online (2022)** ([source card](../sources/hamshahri-mahmoudieh-stump.md) · [translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md)): expands this with the full ownership chain — Ala-ud-Dowleh → Mahmoud Alamir → Sahebdivan → Amin al-Zarb → Stump — shah **gout on entering** variant; pins the Hotel Esteghlal to the estate's southern edge.
-
-**Legacy email** ([mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md)): Mahdavi → Henderson paraphrase — now superseded for citation by the Mustowfi source record above.
-
----
-
-## Hotel Esteghlal (ex-Hilton) connection
-
-All evidence points to the same plot at **Park Way / Vali-Asr** as the former estate's southern tip. Persian sources explicitly state "in the south of the Mahmoudieh lands (at Park Way intersection) lies the Hotel Esteghlal (ex-Hilton)." English Wikipedia confirms the hotel opened in **1962** as **Royal Tehran Hilton** and remains a landmark five-star hotel. The **1961 Abbas Sahab map** of central Tehran shows the area before the Hilton's construction; the southwest corner (Park Way / Chamran / Vali-Asr) where the hotel now stands lay on the edge of the estate.
-
-After the 1979 Revolution the hotel was nationalized and renamed **Hotel Esteghlal** (Parsian Esteghlal International Hotel). It continues to occupy land that was originally part of the Mahmoudieh garden.
-
-| Source | URL | Detail |
-|--------|-----|--------|
-| Persian Wikipedia — Hotel Esteghlal | [fa.wikipedia.org](https://fa.wikipedia.org/wiki/%D9%87%D8%AA%D9%84_%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%D8%A7%D9%86_%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84) | "on the south of Mahmoudieh" |
-| English Wikipedia — Parsian Esteghlal | [en.wikipedia.org](https://en.wikipedia.org/wiki/Parsian_Esteghlal_International_Hotel) | Opened 1962 as Royal Tehran Hilton |
-| Darioush Shahbazi blog | [darioush-shahbazi.com](https://www.darioush-shahbazi.com/articles/%D9%87%D8%AA%D9%84-%D9%87%DB%8C%D9%84%D8%AA%D9%88%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86) | Hotel history and location |
-
----
-
-## Dr. Stump's villa (memoir and newspaper accounts)
+He also farmed the land and kept animals, especially pigs. The newspaper histories say he spent 90,000 tomans on cleaning the qanats, the underground channels that watered it. About 60 people then lived in the old walled settlement. They were Christians who spoke Armenian, Persian and Turkish ([*Shahr*, 2021](../sources/corpus/shahr-1400-mahmoudieh-eshtomp/translation.en.md); [*Hamshahri* on the qanats](../sources/hamshahri-1404-qanat-eshtomp.md)).
 
 ![Étienne Stump, Henriette Bottin Burgess, and family](../media/images/portraits/etienne-stump-henriette-bottin-burgess-family.jpg)
 
-- **Abdollah Mustowfi**, *Sharh-e Zendegani-ye Man*, **vol. 1, p. 51** — [Mustowfi source record](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) · [Persian transcription](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/transcription.fa.md) · [English translation](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/translation.en.md) · [page facsimile](../media/docs/mustowfi/mustowfi-mahmoudieh-dr-stemp-p51-facsimile.png) · [full PDF](../media/docs/mustowfi/dli-508037-sharh-zendegani-vol1-text.pdf). Scholarly English: **Abdollah Mostofi**, *Administrative and Social History of the Qajar Period* (3 vol.), tr. Nayer Mostofi-Glenn, **Mazda Publishers**, **1997**, ISBN **1-56859-041-5** — [publisher page](http://www.mazdapublishers.com/book/administrative-and-social-history-of-the-qajar-period).
-- **Dr. Mohsen Sayyah** (c. 1927, via Beytoote): Stump built a **magnificent villa in old Mahmoudieh between Tajrish and Evin**, with valuable antiques and precious carpets. See [Beytoote translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) §4.
-- **Hamshahri Online (2022)** ([translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md)): Stump bought a large portion from **Mohammad Hossein Amin al-Zarb** (محمدحسین امین‌الضرب, 1872–1932); built a house and farmed there.
+The photograph shows Étienne with his first wife, [Henriette Bottin](../people/henriette-bottin.md), and two of their children. Henriette and the children left Persia around 1920. The [family album of the house](../media/albums/etienne-house/) has 26 scanned pages, showing gardens, water, animals and furnished rooms. A note beside one picture reads *La loggia dans la maison de Téhéran*, "the loggia in the Tehran house". Étienne had a [garden and mansion in the city](../people/etienne-stump.md) as well, and the album does not say which pictures belong to which.
 
----
+## The guesthouse
 
-## The Mahmoudieh guesthouse and Vera Obolensky
+Vera, born Nemtchinova, was a Russian refugee. She had married Prince Yuri Obolensky, and they fled the Revolution of 1917 through the Caucasus to Tehran, where their son Georges was born in 1920. Yuri died of malaria in 1925. Georges described what came next in his memoir, *Forever Russian*:
 
-**[Vera Obolensky](../people/vera-obolensky.md)** (née Nemtchinova), a Russian émigré, managed a large European-style guesthouse (**40+ single cabins**) on the Mahmoudieh estate from the **mid-1920s** through Stump's death (**1951**). Georges Obolensky's memoir is the primary English account:
+> Soon after my father's death, my mother was asked to manage a bed-and-breakfast-type hotel with 40 plus single cabins … She had no problems attracting guests who were sent by their respective companies from Europe for short-term assignments to meet with their local managements. My mother was very successful in helping her business guests deal with the Persian bureaucracy. She also had an Armenian assistant who was fluent in Farsi and Russian to help with these tedious chores.
 
-> Soon after my father's death, my mother was asked to manage a **bed-and-breakfast-type hotel with 40 plus single cabins** … She had **no problems attracting guests who were sent by their respective companies from Europe for short-term assignments** … very successful in **helping her business guests deal with the Persian bureaucracy** … an **Armenian assistant who was fluent in Farsi and Russian**.
+Étienne owned the business; Vera "managed and expanded" it ([chapters 1 and 9](../sources/corpus/forever-russian-stump-extract/transcription.md)). The passages we hold do not say where it stood. The family places it at Mahmoudieh. His surgery stayed in the middle of the city, near the end of Lalezar Street.
 
-([*Forever Russian*, ch. 1 — full transcription](../sources/corpus/forever-russian-stump-extract/transcription.md))
-
-**Stump** owned the estate and the lodging operation; **Vera** ran and expanded it. His **clinic** remained downtown on **Lalezar** (see Beytoote §5 — Kamareh'i). The guesthouse targeted **European company men**, not the shah's court — a parallel hospitality business on the same hillside that later became a wealthy neighbourhood.
-
-**Vera's background:** Born into Russian nobility (likely 1890s), she married **Prince Yuri Obolensky** before WWI. They fled the 1917 Revolution via the Caucasus to Tehran. Their son **Georges (Yuri) Obolensky** was born in Tehran in 1920. After Prince Yuri's death (~1925, malaria), Vera remained as widow and innkeeper. She later married Stump. **Note:** the Ancestry record for Georges lists his mother as "Vera Nemtchinova" — this is **not** the ballerina [Vera Nemtchinova](https://en.wikipedia.org/wiki/Vera_Nemtchinova) (1899–1984), who is a different person.
+Vera and Étienne married at some time after 1930. She was still in Tehran when Georges visited in 1954.
 
 ![Vera Obolensky and son Georges, c. 1920s Tehran](../media/collections/stump-etienne/vera-obolensky-and-georges.png)
 
-**Sources:** Georges Obolensky, *Forever Russian* (AuthorHouse, 2013); [NYT death notice (14 Nov 1974)](../sources/corpus/vera-obolensky-death-notice-nytimes-2644e85dac/); ["Princess Obolensky" (ProQuest)](../sources/corpus/princess-obolensky-abbcc58ed8/); [Vera person page](../people/vera-obolensky.md); [Mahmoudieh album](../media/albums/etienne-house/).
+## From estate to district
 
----
+The break-up began in Étienne's lifetime. By 1950, says the letter from Evin, he had divided and sold much of the land, and many villas stood on it. *Shahr* says that his plots were of 5,000 square metres and more, and went to foreigners living in Iran.
 
-## Modern fate
+He died on 1 November 1951. Between March and May 1952 the Tehran papers printed court notices in which Irene Margaret Doré Eshtomp, very probably his daughter [Irene](../people/irene-stump.md), was declared his only heir ([the notices](../sources/irdc-eshtomp-estate-notices-1330-1331.md)). *Shahr* tells it differently: about two hectares went to his wife, whom it does not name, and the heirs sold the rest. Smaller plots followed from the early 1950s, and in time the mansion and its bath disappeared.
 
-Published descriptions (EN/FA Wikipedia) confirm: large gardens and villas in Mahmoudieh are increasingly replaced by residential towers (pattern accelerating since the 1990s). Nothing in these general articles establishes that Stump's villa survives.
+In the 1950s rich families began to live in the district all the year round, in large houses with gardens. Since the 1990s many of the villas have given way to apartment towers, and almost all the old gardens are built over ([English Wikipedia](https://en.wikipedia.org/wiki/Mahmoodieh)).
 
----
+## The Hilton
 
-## Further reference (encyclopedia pointer)
+The Royal Tehran Hilton opened in 1962 at the Park Way crossing on Vali-Asr Street. Persian Wikipedia places it ["in the south of the Mahmoudieh lands"](https://fa.wikipedia.org/wiki/%D9%87%D8%AA%D9%84_%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%D8%A7%D9%86_%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84), at the south-west corner of the old estate. After the Revolution of 1979 it was nationalised and renamed Hotel Esteghlal. It is now the [Parsian Esteghlal International Hotel](https://en.wikipedia.org/wiki/Parsian_Esteghlal_International_Hotel), and there is a longer [history of the hotel in Persian](https://www.darioush-shahbazi.com/articles/%D9%87%D8%AA%D9%84-%D9%87%DB%8C%D9%84%D8%AA%D9%88%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86) by Darioush Shahbazi. A map by Abbas Sahab of 1961 shows the area just before it was built.
 
-The **Great Tehran Encyclopedia** (*Daneshnameh-ye Tehran-e Bozorg*) has an entry **«محمدیه، قصر»** (*Mohammadieh, Palace*) by **Golareh Moradi** (گلاره مرادی), in **Vol. 2 (Shemiranat)**, p. **358** — [CGIE publication index](https://www.cgie.org.ir/fa/publication/entryview/29088) ([Wayback](https://web.archive.org/web/20171222052659/https://www.cgie.org.ir/fa/publication/entryview/29088)). Full text is behind the CGIE reader; purchase the volume or access at a library holding the set. See also [Ehtesham al-Saltana article](https://iranicaonline.org/articles/ehtesam-al-saltana-1) (Encyclopaedia Iranica) for Mahmoud Alamir's biography.
+## Where it was
 
----
+The district lies about 1,600 metres above sea level and 2 km south-west of Tajrish. Vali-Asr Street is on its east side, with Zaferaniyeh to the north and Velenjak and the Evin and Darakeh foothills to the west. The Chamran Expressway and the Park Way crossing mark the south.
 
-## Family
+No map of the estate's own borders is known. The descriptions suggest that it ran several hundred metres north from Park Way and covered much of the present district. These points give an idea of its corners:
 
-- [Étienne Stump](../people/etienne-stump.md)
-- [Vera Obolensky](../people/vera-obolensky.md)
+| Place | Position |
+|---|---|
+| Bagh-e Ferdows, Tajrish (north-east) | about 35.79° N, 51.42° E |
+| Evin (north-west) | about 35.796° N, 51.389° E |
+| Hotel Esteghlal (south-west) | about 35.783° N, 51.409° E |
 
----
+The Masoudieh mansion, which has a similar name, is another building altogether. Mass'oud Mirza Zell-e Soltan built it in the 1870s in the Baharestan quarter ([Masoudieh Mansion](https://en.wikipedia.org/wiki/Masoudieh_Mansion)).
 
-## Primary email export (2008)
+## Evidence
 
-- HTML/XML: [media/albums/etienne-house/Mahmoudieh - Copy.html](../media/albums/etienne-house/Mahmoudieh%20-%20Copy.html) · [Mahmoudieh.xml](../media/albums/etienne-house/Mahmoudieh.xml)
-- Correspondent: **Shireen Mahdavi** (SKhistory@aol.com) to **John Henderson**; subject *Re: FW: Edward Burgess Letters* (August 2008).
+- **Abdollah Mustowfi**, *Sharh-e Zendegani-ye Man* ("An Account of My Life"), vol. 1, p. 51: [about the source](../sources/mustowfi-mahmoudieh-dr-stemp-dli-508037.md), [Persian text](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/transcription.fa.md), [all files](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/), [whole volume](../media/docs/mustowfi/dli-508037-sharh-zendegani-vol1-text.pdf). He calls the place ill-omened (بدیمن), and his "at present" is فعلاً. The English edition is Abdollah Mostofi, *Administrative and Social History of the Qajar Period*, translated by Nayer Mostofi-Glenn (3 vols, [Mazda Publishers](http://www.mazdapublishers.com/book/administrative-and-social-history-of-the-qajar-period), 1997, ISBN 1-56859-041-5).
+- **The 1950 letter**, *Ettelaʿat-e mahaneh*, 1 Ordibehesht 1329: [about the source](../sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329.md), and [other press items on Étienne](../sources/irdc-eshtomp-press-search-2026.md).
+- **Newspaper histories**, all modern and without footnotes: *Hamshahri*, 21 February 2022 ([about the source](../sources/hamshahri-mahmoudieh-stump.md); [files](../sources/corpus/hamshahri-mahmoudieh-stump/)); *Shahr*, 22 June 2021; *Hamshahri*, 4 May 2025.
+- **The 2008 email** from Shireen Mahdavi to John Henderson, sent on 4 August 2008 under the subject "Re: FW: Edward Burgess Letters": [saved copy](../media/albums/etienne-house/Mahmoudieh%20-%20Copy.html).
+- **Vera and the guesthouse:** Georges Obolensky, *Forever Russian* (AuthorHouse, 2013); her *New York Times* death notice of 14 November 1974 ([first copy](../sources/corpus/vera-obolensky-death-notice-nytimes-2644e85dac/); [second copy, "Princess Obolensky"](../sources/corpus/princess-obolensky-abbcc58ed8/)); [other sources on Vera](../sources/vera-obolensky-tehran.md). The ballerina [Vera Nemtchinova](https://en.wikipedia.org/wiki/Vera_Nemtchinova) (1899–1984) was a different person.
+- **On Étienne's career:** the [Persian article on the dentist of Atabak and Ahmad Shah](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/) and the Tehran dental faculty's [history booklet](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf).
+- **Further reading:** the Great Tehran Encyclopedia (*Daneshnameh-ye Tehran-e Bozorg*) has an article on the palace, «محمدیه، قصر», by Golareh Moradi (گلاره مرادی), in vol. 2, *Shemiranat*, p. 358 ([index entry](https://www.cgie.org.ir/fa/publication/entryview/29088); [archived copy](https://web.archive.org/web/20171222052659/https://www.cgie.org.ir/fa/publication/entryview/29088)). It has not been read.
 
----
+## Open questions
 
-## Sources
-
-| Source | Location | Note |
-|--------|----------|------|
-| Mustowfi — vol. 1, p. 51 (DLI 508037) | [Mustowfi source record](../sources/corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) · [source card](../sources/mustowfi-mahmoudieh-dr-stemp-dli-508037.md) | Primary Persian; facsimile + translation; legacy email [mustawfi-mahmoudieh-stump.md](../sources/mustawfi-mahmoudieh-stump.md) |
-| Hamshahri Online (2022) | [source card](../sources/hamshahri-mahmoudieh-stump.md) · [full record](../sources/corpus/hamshahri-mahmoudieh-stump/) · [translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md) | Ownership chain; ingested via Wayback Machine |
-| Beytoote — Stump / Sayyah | [Beytoote source record](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/) · [translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) | §4: villa in old Mahmoudieh |
-| TUMS dental history booklet | [PDF](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf) | Confirms dental school co-founding |
-| Shahbazi blog | [darioush-shahbazi.com](https://www.darioush-shahbazi.com/articles/%D9%87%D8%AA%D9%84-%D9%87%DB%8C%D9%84%D8%AA%D9%88%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86) | Hotel Hilton / Esteghlal history |
-| NYT death notice — Vera Obolensky (14 Nov 1974) | [NYT death notice](../sources/corpus/vera-obolensky-death-notice-nytimes-2644e85dac/) | Image-only PDF; read visually |
-| "Princess Obolensky" — ProQuest article | [ProQuest article](../sources/corpus/princess-obolensky-abbcc58ed8/) | Contemporaneous press; image-only PDF |
-| Georges Obolensky, *Forever Russian* (AuthorHouse, 2013) | Memoir (not in repo; e-book $3.99) | Primary source for guesthouse, Vera's life |
-| Portrait — Vera & Georges, c. 1920s | [media/collections/stump-etienne/vera-obolensky-and-georges.png](../media/collections/stump-etienne/vera-obolensky-and-georges.png) | Photo |
-| Wishlist — acquirables | [sources/wishlist/mahmoudieh-mustawfi-house.md](../sources/wishlist/mahmoudieh-mustawfi-house.md) | Books and archives to pursue |
-
-## Catalog
-
-- [archive/index.md](../archive/index.md) — Mahmoudieh file table
+- When did Étienne buy the estate, and from whom?
+- Did Vera's guesthouse stand on the Mahmoudieh land?
+- Does anything of the mansion survive? No source we have read says so.

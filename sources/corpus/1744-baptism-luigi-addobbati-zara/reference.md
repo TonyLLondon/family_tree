@@ -7,6 +7,15 @@ folio: "83 (right-hand page)"
 
 # Baptism register — Anzolo Alloisio (Luigi) Addobbati, 1 October 1744, Zadar
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+- **Baptism:** "Adi 11 Novembre 1744". The day is 11, not 2.
+- **Parents confirmed:** "figlio del Sig. Daniel Adobatti, Cittadino di questa Città, procreato da legittimo matrimonio con la Sig.ra Margarita Lanfranchi".
+- **Godfather:** Sig. Christofolo Guardi.
+- His mother was born about 1715: the baptism of 26 December 1715 is that of [another child](../1715-birth-margherita-lanfranchi-zara/reference.md). His brothers and sisters are listed with the [Addobbati entries, 1731–1775](../addobbati-zara-registers-1731-1775/reference.md).
+
 Baptism entry in the **Duomo di Zara** (Sv. Stošija / St. Anastasia, the Metropolitan Church), 1744 baptism register, folio 83 (right-hand page). Born 1 October 1744; baptized at the font in November 1744 by **Don Carlo Felicinouvich, Curate**. The baptismal names were **Anzolo Alloisio** (Angelo Aloysius); "Luigi" is the later civic-Italian rendering used in the citizen books and in his own marriage register entry of 1766. Croatian sources render him as **Lujo**.
 
 ## Register fields
@@ -27,7 +36,7 @@ Names recorded in the Venetian-Italian orthography of the 1740s Zara registers; 
 ## Cross-confirmation
 
 - **DAZD HR-DAZD-342 sig. 52 (23 Dec 1783)** — certified copy of this baptismal entry, issued for civic / nobility purposes, names the child as **"Alvise Anzolo Addobbati, son of Daniele and Margherita"** — independent attestation of the parentage and the baptismal-name combination Anzolo + Aloysius (= Alvise / Luigi). See [dazd-addobbati-family-fonds](../dazd-addobbati-family-fonds/).
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 505** — prints the register line as part of his Addobbati civic résumé. See [sabalich-guida-zara-addobbati](../sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), p. 505** — prints the register line as part of his Addobbati civic résumé. See [the Sabalich text](../sabalich-guida-zara/).
 
 ## People
 

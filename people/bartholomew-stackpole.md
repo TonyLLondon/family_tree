@@ -24,7 +24,6 @@ A grandson, also called Bartholomew, was Recorder of Limerick. He signed the sur
 - [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): merchant in 1591 and bailiff in 1596. Nicholas's will names brothers James and John, which matches the pedigree.
 - [Burke's *Landed Gentry of Ireland*](../sources/corpus/burke-landed-gentry-ireland-roche-stacpoole-creagh/reference.md): his son James. It names Robert as another of the three sons, where the pedigree has John and Nicholas. The will makes the pedigree the likelier version.
 - Burke's *Irish Family Records* (1976), p. 357, as abstracted by The Peerage website: James, Robert and a third son whose name is not known ([notes](../sources/corpus/archer-family-stacpoole-pedigree/reference.md)). Nicholas would fit that place.
-- Tree id: I823, union F313.
 
 ## Open questions
 

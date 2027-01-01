@@ -1,0 +1,9 @@
+id: counts-of-anjou
+title: "The counts of Anjou"
+via: "Internet Archive, Medieval Lands and Wikipedia, read 31 December 2026 and 1 January 2027"
+remote:
+  webpage_url: https://archive.org/details/chroniquesdescom00halpuoft
+files:
+  reference: reference.md
+  chroniques_p232: chroniques-des-comtes-p232.jpg
+  chroniques_p248: chroniques-des-comtes-p248.jpg

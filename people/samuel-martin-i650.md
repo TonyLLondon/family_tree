@@ -2,7 +2,7 @@
 name: Samuel Martin
 treeId: I650
 born: ABT 1805
-birth_place: Bexley, Kent, England
+birth_place: Kent, England
 sex: male
 spouses:
   - marianne-martin-i651
@@ -12,23 +12,23 @@ children:
 
 # Samuel Martin
 
-**Samuel Martin** was a **chimney sweep** working in the **Bexley Heath** area of north-west Kent. He is known from the 1840 baptism record of his son [Peter Martin](peter-martin-i596.md), where he is named as father with occupation "Sweep."
+Samuel Martin was a chimney sweep at Bexley Heath in north-west Kent, and the first of three generations of sweeps in the family. He is known for certain from one record, the baptism of his son [Peter](peter-martin-i596.md) at Bexley on 23 February 1840. It names Samuel as a sweep and his wife as [Marianne](marianne-martin-i651.md).
 
-A Samuel Martin (b. ~1805, Woolwich, widower) appears in the **1851 Census** as a lodger at Dog Yard, Woolwich (HO 107/1589, folio 124, p. 21, schedule 87), with children Mary, William, James, Benjamin, John, and George — but not Peter, who at eleven was likely already apprenticed out as a sweep. Samuel is listed without an occupation and as a widower, indicating his wife **[Marianne](marianne-martin-i651.md)** had died by 1851. Woolwich and Bexley are adjacent parishes; Peter gave both as his birthplace across different censuses.
+He may be the Samuel Martin who was lodging at Dog Yard, Woolwich, in 1851. That man was 46, a widower, and born at Woolwich. No occupation is given. With him were his children Mary, William, James, Benjamin, John and George. Peter, who would have been 11, was not there, and may already have been out learning the trade. Woolwich is not far from Bexley, and Peter gave it as his birthplace in two later censuses.
 
 ## Family
 
-- Wife: [Marianne Martin](marianne-martin-i651.md) (d. before 1851).
-- Son: [Peter Martin](peter-martin-i596.md) (b. 1840, Bexley; chimney sweep).
+- Wife: [Marianne](marianne-martin-i651.md)
+- Son: [Peter](peter-martin-i596.md), a master chimney sweep at Orpington
 
 ## Evidence
 
-- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley, Kent. Father: Samuel Martin, Sweep. Mother: Marianne. Residence: Bexley Heath. Record R_870887198. [Source bundle](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md).
-- **1851 Census (candidate)** — Dog Yard, Woolwich (HO 107/1589): Samuel Martin, lodger, 46, widower, born Woolwich. Findmypast reference GBC/1851/0005221991; no copy held yet.
+- [Baptism of Peter Martin, Bexley, 1840](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md)
+- 1851 census, Dog Yard, Woolwich, from an index ([record references](../sources/findmypast-record-references.md)). The page has not been seen.
 
 ## Open questions
 
-- Confirmation that the 1851 Woolwich Samuel is the same person as the 1840 Bexley baptism father.
-- Death date and burial record.
-- Marianne's maiden name and death date.
-- Whether Peter inherited the sweep trade directly from Samuel or was apprenticed to another master.
+- Was the widower at Woolwich the same man? His birth about 1805 is known only from that entry.
+- Did Peter learn the trade from his father or from another master?
+- What was Marianne's maiden name?
+- When and where did Samuel die?

@@ -1,0 +1,13 @@
+id: saginashvili-kartli-1700s-records
+title: "The Saginashvili of Kartli in eighteenth-century records, and Captain Zurab, son of Papua (1721-1812)"
+remote:
+  webpage_url: "https://dspace.nplg.gov.ge/handle/1234/87601"
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "National Parliamentary Library of Georgia handles 1234/493046, 555470, 87534, 68228, 87555, 87559, 87601, 87606, 268764, 77460. PDFs not kept; cited pages kept as images."
+- kind: text
+  at: '2026-12-31T00:00:00Z'
+  note: "Akty, vol. 5 pp. 72-74, machine text of archive.org aktysobrannyekavkazskojarheografichesko43, corrected by sense."
+files:
+  reference: reference.md

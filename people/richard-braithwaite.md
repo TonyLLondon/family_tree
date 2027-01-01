@@ -22,7 +22,6 @@ Earlier versions of the tree made him the father of [Ann Braithwaite](ann-braith
 - [Quaker birth register, Swarthmoor, 1663](../sources/corpus/1663-quaker-birth-ann-brathwaite-swarthmoor/transcription.md): names George and Agnes as Ann's parents.
 - His parents' marriage and their nine children are in the *Dictionary of National Biography*, cited on [his father's page](richard-braithwaite-2.md).
 - His own dates come from the family tree, and no register entry for them is held.
-- Tree id: I194; parents' union F99.
 
 ## Open questions
 

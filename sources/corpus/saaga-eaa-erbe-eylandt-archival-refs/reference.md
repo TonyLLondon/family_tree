@@ -226,7 +226,31 @@ The 1782 list would show Carl Gustav and Margaretha Elisabeth with their young c
 | Highlight coords | `660,878,2046,315,0` |
 | Geni note | "175o-ndatel sepp Veltsa mõisas" (In the 1750s a blacksmith at Veltsa manor) |
 
-EAA.3 is the fond for the Eestimaa Ülemmaakohus (Court of the Estland Governorate). EAA.3.1.491 may be a court or administrative record mentioning Caspar. The Geni profile (managed by Lea Kornel) gives his birthplace as **Riia, Läti** (Riga, Latvia), consistent with our tree's "Caspar Martin I. Eylandt, b. ~1713, Riga." He was a **blacksmith** (sepp) at Veltsa manor in the 1750s — an occupation not previously recorded in the vault.
+The archive catalogue (AIS, description unit 200000090033, read 31 December 2026) gives EAA.3.1.491 as *Revision im Jahre 1750. Inquisitionsprotokoll betreffend die fremden und freien Leuten*, 1751–1754, in the records of the Governor-General at Tallinn (*Tallinna kindralkuberner*). It is the interview record of the 1750 census for foreigners and free people. The scans open only after signing in to the archive, and neither page has been read here. The two notes above are Geni's short summaries.
+
+The Geni profile (managed by Lea Kornel) gives his birthplace as **Riia, Läti** (Riga, Latvia), consistent with our tree's "Caspar Martin I. Eylandt, b. ~1713, Riga." He was a **blacksmith** (sepp) at Veltsa manor in the 1750s — an occupation not previously recorded in the vault.
+
+---
+
+## Other Eylandt files in the archive catalogue
+
+Found in an AIS title search for "Eylandt", 31 December 2026. Titles only; none of the files has been read.
+
+| Shelf mark | Catalogue title | Date |
+|---|---|---|
+| EAA.4918.1.456 | Eyklundt, Eiklund, Eylandt (Törne archive, collection of genealogical materials; scanned) | undated |
+| EAA.861.1.1154 | Widow Anna Helena Busse née Seebach against Anna Florentine Forsmann née Busse and the guardians of the children of the alderman Jacob Eylandt (Eduard Hoeppener and Otto Eylandt), over an inheritance | 1832– |
+| EAA.861.1.788 | Master tailor Jacob Eylandt against Count Carl von Rehbinder, over a debt | 1830 |
+
+The Busse inheritance case probably concerns Johan Jacob Eylandt, who married Maria Elisabeth Busse. The file has to be read to settle that.
+
+## Printed family table
+
+Liselotte Finckenstein, *Stammtafel der Familie Eylandt aus Estland von 1701–1990* (Giessen: L. Finckenstein, about 1990; OCLC 866007844). Google Books lists it without a preview, and Geneanet indexes it in its subscription library. The German National Library's online catalogue returned no entry. Its text has not been seen.
+
+The National Archives of Estonia library in Tartu holds a copy, call number **Ks-450**, for use in the reading room only. The Estonian union catalogue ESTER ([record b4736399](https://www.ester.ee/record=b4736399~S1)) describes it as a computer printout in two volumes, 149 leaves, copied in 1997, and gives the title as *Stammtafel der Familie Eylandt von 1701-1909*. The end year may be a slip for 1990, or this may be a different version. No online copy is listed.
+
+HathiTrust, the Internet Archive and Open Library have no entry (searched 31 December 2026). WorldCat and the Library of Congress could not be searched automatically.
 
 ---
 

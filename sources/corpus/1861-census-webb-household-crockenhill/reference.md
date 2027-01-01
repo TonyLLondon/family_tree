@@ -4,9 +4,9 @@
 
 | Person | Relation | Age | Birthplace | Record ID |
 |--------|----------|-----|------------|-----------|
-| Richard Webb | Head | 34 | Eynsford, Kent | [GBC/1861/0003114987](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114987) |
-| Charlotte Webb | Wife | 29 | St Pancras Cray, Kent | [GBC/1861/0003114988](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114988) |
-| Clara Webb | Daughter | 9 | St Pancras Cray, Kent | [GBC/1861/0003114989](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114989) |
+| Richard Webb | Head | 34 | Eynsford, Kent | [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114987) |
+| Charlotte Webb | Wife | 29 | St Pancras Cray, Kent | [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114988) |
+| Clara Webb | Daughter | 9 | St Pancras Cray, Kent | [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBC/1861/0003114989) |
 
 **Address:** Crocker Hill Road, Crockenhill (hamlet within Eynsford), Dartford registration district, Kent.
 

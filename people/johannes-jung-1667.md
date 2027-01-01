@@ -32,7 +32,7 @@ Through his son, Johannes is the grandfather of [Anna Margaretha Jung, born 1731
 - Christening of Johanness Jung at Sulgen, 11 August 1667, naming Hanss Jung and Anna Marstetter as parents ([reference](../sources/corpus/johannes-jung-baptism-1667/reference.md)).
 - Death of Johannes Jung at Sulgen, 4 April 1726, aged 58.
 - Marriage: the christenings of children name Johannes Jung and Barbara Muntz as parents.
-- The death record of 4 April 1726 has no corpus reference yet.
+- The death record of 4 April 1726 has not been filed here yet.
 
 ## Research notes
 

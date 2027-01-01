@@ -213,9 +213,12 @@ export function buildAllStoryCards(): StoryCardInfo[] {
       const resolved = resolveScrollySteps(sidecar);
       const firstStep = resolved[0];
       const scrapbookCover = resolveScrapbookPages(sidecar)[0];
-      const heroImage =
-        firstStep?.media.src ?? scrapbookCover?.image ?? null;
-      const heroFocal = firstStep?.media.focal;
+      const heroImage = sidecar.hero.image
+        ? photoPublicPath(sidecar.hero.image)
+        : firstStep?.media.src ?? scrapbookCover?.image ?? null;
+      const heroFocal = sidecar.hero.image
+        ? sidecar.hero.focal
+        : firstStep?.media.focal;
       return {
         slug,
         title: sidecar.hero.title,

@@ -1,0 +1,19 @@
+id: zerauschek-family-letters-1948-1995
+title: "Zerauschek family letters, 1948-1995"
+date: "1948-1995"
+place: "Sirmione, Northern Rhodesia, Florence and England"
+repository: "Fulvia Lewis (Zerauschek) papers"
+languages: [it, en]
+files:
+  transcription: "transcription.md"
+  translation: "translation.en.md"
+  reference: "reference.md"
+  media_reference:
+    - "media/docs/correspondence/fulvia-to-antonio-ester/"
+    - "media/docs/correspondence/mario-zerauschek/"
+    - "media/docs/correspondence/carlo-enrico-rivolta/"
+notes: >
+  Four letters, two Christmas cards, a telegram and three watercolour pages on
+  eighteen scans. The scans FLtoAZ-001 to -006 are one letter, dated 12 December
+  1971. FLtoAZ-007 to -009 are the sketches sent with it, painted in December 1898
+  by an unnamed traveller. The scans stay in media/.

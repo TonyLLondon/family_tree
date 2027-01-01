@@ -329,6 +329,13 @@ export type PedigreeNodeLayout = {
 
 export type PedigreeEdge = { kind: "parent-child" | "spouse"; from: string; to: string };
 
+/** "before " or "after " when the tree date is only a limit, so the year is not read as exact. */
+function beforeOrAfter(date: string | undefined): string {
+  if (/^BEF\b/i.test(date ?? "")) return "before ";
+  if (/^AFT\b/i.test(date ?? "")) return "after ";
+  return "";
+}
+
 function yearRange(p: Person | null | undefined): string {
   if (!p) return "";
   const yRe = /\b(\d{4})\b/g;
@@ -343,8 +350,9 @@ function yearRange(p: Person | null | undefined): string {
     yRe.lastIndex = 0;
     while ((m = yRe.exec(p.deathDate)) != null) dy.push(m[1]!);
   }
-  const b = by.length ? by.sort()[0] : "";
-  const d = dy.length ? dy.sort().slice(-1)[0] : "";
+  /* Years before 1000 are stored with a leading zero (0814). */
+  const b = by.length ? beforeOrAfter(p.birthDate) + String(Number(by.sort()[0])) : "";
+  const d = dy.length ? beforeOrAfter(p.deathDate) + String(Number(dy.sort().slice(-1)[0])) : "";
   if (b && d) return `${b}–${d}`;
   if (b) return `b. ${b}`;
   if (d) return `d. ${d}`;

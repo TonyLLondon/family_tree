@@ -4,17 +4,23 @@ display_name: "Mabricio Marianjel"
 born_alt: "~1820"
 birth_place: "Chile"
 sex: "M"
+spouses:
+  - isabel-mora-ranquil-1858
 ---
 
 # Mabricio Marianjel
 
-Mabricio Marianjel was born in Chile, around 1820. Very little is known about him. No marriage or children are known for him, and no document so far names him as a parent or a spouse.
+Mabricio Marianjel was the husband of [Isabel Mora](isabel-mora-ranquil-1858.md), who died in childbirth at Agua Buena, in the Ránquil district of Chile's Ñuble region, on 16 October 1888. She was 30. The register of her death is the only record that names him. His birth about 1820 is an estimate with no record behind it, and he may have been much younger.
 
-His surname is found in the Nuble and Itata area of central Chile.
+He is not known to be connected with [Helia Cerpa-Pérez](helia-cerpa-perez.md). Isabel was once taken for one of Helia's ancestors, which made Mabricio seem part of the family. The Isabel Mora in the family tree's Pérez line is [an older woman](isabel-mora.md), the wife of Ignacio Pérez.
 
-A civil death record from the Mora family was checked. It gives the dead person's parents as Mabricio Mora and Bartola Flores, so it does not show him in that family. Regional essays associate the Marianjel surname with the Mapuche, but a surname alone proves no family link.
+People called Marianjel or Mariangel are found in the Ñuble and Itata area from the late eighteenth century. Older notes describe the surname as Mapuche. That has not been checked, and a surname alone would not show his descent.
 
 ## Evidence
 
-- Civil death record from the Mora line, checked for spouse details ([reference](../sources/corpus/mabricio-marianjel-isabel-mora-death-1888/reference.md))
-- Chile Mora line, evidence status 2026 ([source card](../sources/chile-mora-line-evidence-status-2026.md))
+- [Register of deaths, Ránquil, 1888, entry 129](../sources/corpus/mabricio-marianjel-isabel-mora-death-1888/reference.md)
+- [Mapuche surnames found in the searches](../sources/helia-indigenous-surnames-tribal-analysis-2026.md)
+
+## Open questions
+
+- Is there a record of his marriage to Isabel, or of their children?

@@ -15,7 +15,6 @@ William Martin was father of [Thomas Martin](thomas-martin-i229.md). The working
 
 ## Evidence
 
-- **Tree id:** **I231** — union **F114**.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions

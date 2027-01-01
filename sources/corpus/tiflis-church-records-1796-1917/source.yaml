@@ -1,0 +1,11 @@
+id: tiflis-church-records-1796-1917
+title: "Church registers and confession lists of Tiflis: the archive's inventory and what survives, 1796-1917"
+remote:
+  webpage_url: "https://www.familysearch.org/search/catalog/756754"
+fetches:
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "FamilySearch films of the Central State Historical Archive, Tbilisi. Selected pages read, not whole films."
+files:
+  reference: reference.md
+  images: [catholic-index-s-baptisms-1796-1830.jpg, catholic-index-s-baptisms-1831-1844.jpg, catholic-index-s-marriages-deaths.jpg, inventory-1817-1820.jpg, inventory-1826-regiment.jpg, inventory-introduction-p1.jpg, inventory-introduction-p2.jpg, inventory-tbilisi-p2.jpg, inventory-tbilisi-p9.jpg, sioni-confession-1850-officers.jpg, sioni-confession-cover.jpg]

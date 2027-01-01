@@ -9,9 +9,11 @@ People: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [Anna Sagi
 
 ## Background
 
-Daoud Khan Saginian (David Saginashvili / Saginskilli) was born in 1790 in Tbilisi, Georgia (Yaghoubian 2014, n. 5). He served in the Russian army after the 1801 annexation of Georgia, then fled to Qajar Iran in early 1811 with his brother **Zaal Saginashvili** and companion Solayman Khan Saham al-Dowleh. In Iran, the family integrated into the Armenian community, the surname shifted from Georgian **Saginashvili/Saginskilli** to Armenian **Saginian**, and Daoud Khan rose to the rank of Sartip (Brigadier General) under Fath Ali Shah.
+Daoud Khan Saginian (David Saginashvili) was born in 1790 in Tbilisi, Georgia (Yaghoubian 2014, n. 5). He served in the Russian army after the 1801 annexation of Georgia, then fled to Qajar Iran in early 1811 with his brother **Zaal Saginashvili** and companion Solayman Khan Saham al-Dowleh. In Iran, the family integrated into the Armenian community, the surname shifted from Georgian **Saginashvili** to Armenian **Saginian**, and Daoud Khan rose to the rank of Sartip (Brigadier General) under Fath Ali Shah.
 
-He died in 1867 in Tabriz (Yaghoubian 2014, n. 10) and was buried in the Saginian family mausoleum at Surb Astvatsatsin (Holy Mother of God church). His parents are completely unknown. This is the deepest dead end on the Burgess/Saginian branch.
+The form "Saginskilli" in older family notes has no source: neither Maeda nor any record read prints it.
+
+He died in Tabriz about 1863–64 (from Uffindell, p. 81) or in 1867 (Yaghoubian 2014, n. 10) and was buried in the Saginian family mausoleum at Surb Astvatsatsin (Holy Mother of God church). His parents are completely unknown. This is the deepest dead end on the Burgess/Saginian branch.
 
 ## What we know (search parameters)
 
@@ -57,7 +59,7 @@ Source: [PDF fonds catalogue](https://archive.gov.ge/storage/files/doc/eng_fonds
 ## Parish register search tool
 
 The Georgian National Archives has an online parish register search at:
-**[archival-services.gov.ge/saeklesio/](https://archival-services.gov.ge/saeklesio/)**
+**[Georgian National Archives: parish registers](https://archival-services.gov.ge/saeklesio/)**
 
 This covers the **Metrical books of the Georgian-Imereti Synod Cantor** (1819–1921). Relevant districts to search:
 
@@ -68,9 +70,11 @@ This covers the **Metrical books of the Georgian-Imereti Synod Cantor** (1819–
 | **Mtskheta** | Ancient capital, 20km north of Tbilisi, seat of the Catholicos |
 | **Gori District** | Major military garrison; Saginashvilis served in the Russian army |
 
-Note: the metric books start at **1819**, eight years after Daoud Khan fled. His baptism (c. 1790s) predates this collection. But family members who remained in Georgia would appear in these registers.
+Note: the online search starts at **1819**, eight years after Daoud Khan fled; the archive's inventory starts in 1817–1818 ([details](../corpus/tiflis-church-records-1796-1917/reference.md)). His baptism (c. 1790s) predates this collection. But family members who remained in Georgia would appear in these registers.
 
-## FamilySearch microfilm (not online)
+## FamilySearch microfilm
+
+**Update, 1 January 2027:** the films of the main Tbilisi churches, from 1818, can be read on FamilySearch ([films and image groups](../corpus/tiflis-church-records-1796-1917/reference.md)). The entry below was noted earlier as offline and has not been rechecked.
 
 FamilySearch catalog **765276** — მეტრიკული წიგნები (Metric Books), 1842–1916. Sourced from Fond 489 + Fond 1691. 87 reels, 35mm. Georgian, Russian, Armenian. Available at the FamilySearch Library in Salt Lake City or a FamilySearch Center. **Not digitized online.**
 

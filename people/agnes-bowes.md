@@ -23,7 +23,7 @@ Agnes Bowes was born about 1548 at Sockburn. She married [John Conyers, of Sockb
 
 ## Evidence
 
-- Tree id: I478, union F194. The dates come from shared trees on FamilySearch (GWXK-SP3) and Geni.
+- The dates come from shared trees on FamilySearch (GWXK-SP3) and Geni.
 
 ## Open questions
 

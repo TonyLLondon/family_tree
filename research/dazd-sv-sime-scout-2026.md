@@ -27,3 +27,20 @@
 3. Cross-link [Addobbati HR–DAZD–342](https://vodic.dazd.hr/dazd-0342/) (found via **Šimun** search on state vodič — collateral Zara family fond).
 
 Playbook: [sources/wishlist/boara-carobbi-zara.md](../sources/wishlist/boara-carobbi-zara.md).
+
+## Results, 31 December 2026
+
+The Boara lived in the cathedral parish, so their births and deaths are in the Sv. Stošija volumes, not Sv. Šime. `scripts/dazd_search.py page` saves one viewer page.
+
+| Volume | Read | Result |
+|---|---|---|
+| INV.BR.1514 marriages 1839–1852 | index, page 71 | [Boara × Bozich 1846](../sources/corpus/1846-marriage-boara-bozich-zara/reference.md). Index also has Giampieri × Vincenza Boara 1845 no. 32 and Travagini × Anna Maria Boara 1847 no. 23 |
+| INV.BR.1518–1522 deaths 1835–1847 | indexes, except January–May 1839 | Lucia 1847 no. 159; Francesca Buara 1836 no. 246; no Giovanni Battista, no Giovanna |
+| INV.BR.1523–1526 deaths 1847–1859 | indexes | Temistocle Boara 1855 no. 157 |
+| INV.BR.1530 S. Simeone deaths 1832–1848 | 1832–33 index only | nothing |
+| INV.BR.1786 births 1864–1867 | page 59 | [Ottilia and Alfonso 1865](../sources/corpus/1865-birth-ottilia-alfonso-boara-zara/reference.md) |
+| INV.BR.1791 deaths 1859–1862 | page 29 | [Marianna 1860](../sources/corpus/1860-death-marianna-billicich-zara/reference.md) |
+| INV.BR.1797 deaths 1893–1897 | page 99 | [Simeone 1896](../sources/corpus/1896-death-simeone-boara-zara/reference.md) |
+| INV.BR.2213 deaths 1902–1908 | page 28 | [Vittoria 1902](../sources/corpus/1902-death-vittoria-carobbi-zara/reference.md) |
+
+The online list has cathedral baptisms for 1569–1612 and from 1825. It has none for 1780 or 1820 and no cathedral marriage volume for 1819.

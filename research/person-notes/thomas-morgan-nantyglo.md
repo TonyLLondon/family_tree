@@ -32,3 +32,28 @@ Identifiers, census detail and speculation from the earlier page, kept verbatim.
 - [Baptism — Thomas Morgan, 15 Feb 1794, Llywel](../../sources/corpus/1794-baptism-thomas-morgan-llywel/transcription.md)
 - [Marriage — Thomas Morgan × Charlotte Davies, 5 Jul 1823, Aberystruth](../../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md)
 - [Keziah Morgan baptism — 4 Jul 1824, Aberystruth](../../media/docs/1824-baptism-keziah-morgan-aberystruth-monmouthshire.jpg)
+
+## Corrected on 31 December 2026
+
+- The link to Lily Cushen fails: see [Keziah Morgan](keziah-morgan.md).
+- Lampeter (1851) and Llanworted (1861) are his stated birthplaces. Llywel rests on the 1794 baptism only.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+- Where was he born? The 1851 census gives Lampeter and the 1861 census gives Llanworted (Llanwrtyd). Both are in Brecknockshire, about 15 miles apart. The baptism places him in Llywel parish, which borders both areas. The name Lampeter likely refers to Lampeter-Pont-Steffan, misheard by the enumerator.
+- When and where did Charlotte die? No record has been found. She probably died around 1824 or 1825, and she is probably buried at Aberystruth.
+- His burial age, 64 in December 1862, points to a birth around 1798, four years after the 1794 baptism. Estimated ages at burial often differ in this way.
+
+### Evidence
+
+- [Baptism, Llywel, 1794](../../sources/corpus/1794-baptism-thomas-morgan-llywel/transcription.md): father Morgan Morgans, mother Lettice.
+- [Marriage to Charlotte Davies, Aberystruth, 1823](../../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md): Monmouthshire Marriages, p. 87.
+- [Baptism of Keziah, Aberystruth, 1824](../../media/docs/1824-baptism-keziah-morgan-aberystruth-monmouthshire.jpg): son of Thomas and Charlotte Morgan, Nantyglo, 4 July 1824.
+- 1841 census: Thomas Morgan, head, 40, Nantyglo, Aberystruth; wife Mary (35). HO107/742, folio 30, schedule 457.
+- 1851 census: Thomas Morgan, head, 52, moulder, Ivy Cottages, Aberystruth; born Lampeter, Brecknockshire; wife Mary (48, born Cadirkstone, Glamorganshire). HO107/2447, folio 628, schedule 149.
+- 1861 census: Thomas Morgan, head, 63, labourer, Club Houses, Henwain Row, Aberystruth; born Llanworted [Llanwrtyd], Brecon. RG09/3997, folio 168, schedule 154.
+- Burial, 26 December 1862, Aberystruth: Thomas Morgan, age 64. Monmouthshire Burials, p. 111.

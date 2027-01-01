@@ -12,21 +12,23 @@ spouses:
 
 # Richard Ayray
 
-**Richard Ayray** was born about **1634** at **Shap**, **Westmorland**. He married [Mary Whitehead](mary-whitehead.md) and had a son Joseph, born in 1675. He died **16 November 1683**.
+Richard Ayray was a Quaker of Westmorland. The family tree gives his birth as about 1634 at Shap, and his death as 16 November 1683. The Quakers recorded his burial that year.
+
+He had a wife named Mary, and their son Joseph was born in 1675. The tree says that she was [Mary Whitehead](mary-whitehead.md). He may be the Richard Aray who was taxed at Dillicar, beside Grayrigg, in 1674.
+
+His son Joseph was once taken for the [Joseph Ayrey](joseph-ayrey.md) who married Ann Braithwaite in 1692. That Joseph was a widower who had first married in 1684, when Richard's son was nine, so they were different men. Richard is therefore not a known ancestor of the family.
 
 ## Family
 
-- Wife: [Mary Whitehead](mary-whitehead.md).
-- A son Joseph, born in 1675, is recorded in the [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) for Richard Ayray and a wife named Mary.
-
-The family tree once took this Joseph for the [Joseph Ayrey](joseph-ayrey.md) who married Ann Braithwaite in 1692. He was too young: that Joseph was a widower who had first married in 1684. The link has been removed.
+- Wife: Mary, perhaps [Mary Whitehead](mary-whitehead.md).
+- Son: Joseph, born in 1675.
 
 ## Evidence
 
-- **Friends' register index (name lines only):** [Ayrey and Braithwaite index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md) — a Richard Ayray burial in Westmorland in 1683 (RG6/1246). The year agrees with the death date on this page (16 Nov 1683); the index line gives no day and no parish. The index also names Richard Ayray as father of a Joseph Ayray born 1675, a link it does not accept for [Joseph Ayrey](joseph-ayrey.md).
-- **Not proven:** the birth about 1634 at Shap, and the marriage to [Mary Whitehead](mary-whitehead.md). The index's Mary Whitehead line is not tied to Richard.
-- **Tree id:** **I192** — union **F97**; FamilySearch **MPND-7BZ**.
+- [Friends' register index, and the tax lists of 1674](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md): his burial, his son's birth, and Richard Aray of Dillicar. The index gives neither the day nor the parish of the burial.
+- His birth at Shap, the day of his death and his wife's surname come from the family tree. He is also in the FamilySearch shared tree.
 
 ## Open questions
 
-- **Ayray** vs **Airey** in **Westmorland** registers.
+- Was he born at Shap? The registers spell the name Ayray, Ayrey, Aray and Airey.
+- Was Mary Whitehead his wife?

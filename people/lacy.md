@@ -13,20 +13,12 @@ children:
 
 # Miss Lacy
 
-Miss Lacy was the wife of [Christopher Knight](christopher-knight.md) of Brickfield and the mother of [Eliza Knight](eliza-knight.md). Her first name is not known. Burke's 1833 account of the Roche family calls her a cousin of Marshal Count Lacy, the friend and favourite of the Emperor Joseph II.
+We do not know her first name. She was a Miss Lacy who married [Christopher Knight](christopher-knight.md) of Brickfield, County Limerick, and was the mother of [Eliza Knight](eliza-knight.md).
 
-The family tree places her birth in Limerick. She was probably born about 1780, an estimate based on her daughters: Eliza married in 1832 and still had young children in the 1840s. An older version of the tree gave about 1748, which is too early for her to have been Eliza's mother.
+What was remembered about her was her cousin. Burke calls her "cousin of the celebrated Marshal Count Lacy, the favourite and friend of the Emperor Joseph II". How they were cousins is not explained.
 
-## Family
-
-- Husband: [Christopher Knight](christopher-knight.md).
-- Children: [Eliza Knight](eliza-knight.md).
+She was probably born about 1780. The date is worked out from her daughter, who married in 1832 and had children in the 1830s and 1840s. The family tree gives her birthplace as Limerick. She had two daughters, Eliza and Catherine, who married the brothers [William](william-roche.md) and Stephen Roche.
 
 ## Evidence
 
-- [Burke's 1833](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) names Eliza Knight's mother as Miss Lacy.
-- **Tree id:** **I381** — union **F180**.
-
-## Open questions
-
-- What was her first name, and how was she related to Marshal Lacy? Eliza's baptism would give the first.
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [full text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "Miss Lacy", her daughters and her cousin.

@@ -1,5 +1,7 @@
 # Chilean GONZÁLEZ Line Extension 2026-04-11
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **Research Date:** 11 April 2026  
 **Methodology:** FamilySearch systematic parent-tracing through death/burial records  
 **Geographic Focus:** Chile (Santiago, Illapel, La Serena regions)  

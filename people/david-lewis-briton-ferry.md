@@ -12,25 +12,15 @@ children:
 
 # David Lewis
 
-**David Lewis** was born **7 January 1794** at **Briton Ferry**, Glamorganshire — a coastal village on the west bank of the River Neath dominated by the copper and tinplate trades. He was the son of [William Lewis](william-lewis-briton-ferry.md) and [Catherine Rees](catherine-rees-briton-ferry.md) of Briton Ferry.
+David Lewis was a labourer at Briton Ferry, at the mouth of the River Neath in Glamorgan. He was the father of [Lewis Lewis](lewis-lewis.md), and the great-great-grandfather of [Major David John Lewis](david-john-lewis.md).
 
-On **23 May 1812** he married [Ann Davies](ann-davies-briton-ferry.md) at **Briton Ferry** parish church. Their son [Lewis Lewis](lewis-lewis.md) — the doubled Welsh patronymic — was baptised **14 March 1813** at Briton Ferry. The baptism register recorded David as a **labourer**.
+He was born on 7 January 1794, and the register has him [baptised](../sources/corpus/1794-baptism-david-lewis-briton-ferry/transcription.md) the same day. His parents were [William Lewis](william-lewis-briton-ferry.md) and [Catherine Rees](catherine-rees-briton-ferry.md).
 
-## Family
+On [23 May 1812](../sources/corpus/1812-marriage-david-lewis-ann-davies-briton-ferry/transcription.md), at eighteen, he married [Ann Davies](ann-davies-briton-ferry.md) at Briton Ferry ([register page](../media/docs/1812-marriage-david-lewis-ann-davies-briton-ferry-p70.jpg)). He was living in the next parish, Baglan. The witnesses were Rees Powell and Morgan Evans. Their son Lewis was [baptised](../sources/corpus/1813-baptism-lewis-lewis-briton-ferry/transcription.md) on 14 March 1813, when David was a labourer at Briton Ferry.
 
-- Parents: [William Lewis](william-lewis-briton-ferry.md) (I611) × [Catherine Rees](catherine-rees-briton-ferry.md) (I612).
-- Wife: [Ann Davies](ann-davies-briton-ferry.md) (of Briton Ferry).
-- Son: [Lewis Lewis](lewis-lewis.md) (b. 1813, Briton Ferry; d. 1872, Port Talbot).
-
-## Evidence
-
-- [Marriage of David Lewis and Ann Davies — Briton Ferry, 23 May 1812](../sources/corpus/1812-marriage-david-lewis-ann-davies-briton-ferry/transcription.md)
-- **Marriage — 23 May 1812, Briton Ferry** — David Lewis × Ann Davies. F218.
-- **Baptism of Lewis Lewis, 14 Mar 1813, Briton Ferry** — son of David Lewis (labourer) and Ann. From [lewis-lewis.md](lewis-lewis.md).
-- **Tree id:** **I609** — birth union **F219**, spouse union **F218**.
+He had an elder half-brother, William, baptised in 1783, from his father's first marriage.
 
 ## Open questions
 
-- Census appearances — not yet searched.
-- Death date and place.
-- Other children besides Lewis.
+- Is he in the census of 1841 or 1851, and when did he die? Neither has been searched.
+- Did he and Ann have other children?

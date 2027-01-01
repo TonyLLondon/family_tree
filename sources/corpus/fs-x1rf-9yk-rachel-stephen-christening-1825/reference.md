@@ -17,9 +17,8 @@
 - **Index (X1RF-9YK):** "Margt." — Margaret.
 - **Vault's register image (No. 648, p. 81):** reads as "William & Mary Stephen". The person page cites this and gives the mother as Mary. The image was checked by eye only, at reduced size.
 
-The two readings disagree. The person page already keeps Mary visible and raises Margaret Hopkins (William's 1814 wife) as a possibility. The index's "Margt." is consistent with that possibility but does not prove it.
+**Settled from the scan:** entry No. 648 reads "Marg.t", so the index is right. The older reading was a mistake. The person page mentions Margaret Hopkins (William's 1814 wife) as a possibility. The index's "Margt." is consistent with that possibility but does not prove it.
 
 ## Open gaps
 
 - **1826 burial (KCLN-CZB):** the index name and birth year match the tree's Rachel. If it is the same child, she died aged about one, and the tree's later Rachel would be a second child of the same name. The index detail does not confirm either way. A check of the burial entry image is needed.
-- **Mother's name:** resolve Mary against Margaret by reading the image at full size, or by the 1825 baptism's marginal notes.

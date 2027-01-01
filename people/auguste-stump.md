@@ -19,15 +19,14 @@ He died at Yverdon in October 1905, in his 67th year, after a short illness, and
 
 ## Family
 
-- Parents: [Hans Jacob Stump](hans-jacob-stump-1800.md); [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md). Both links are unconfirmed.
+- Parents: [Hans Jacob Stump](hans-jacob-stump-1800.md); [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md).
 - Sisters: [Louise](luise-elizabeta-stump.md), [Marie](marie-henriette-stump-jaccard.md).
 
 ## Evidence
 
 - [Death notice, 1905](../sources/corpus/1905-le-peuple-auguste-stump-death/reference.md).
 - Business notices, *Journal d'Yverdon* and *Le Peuple*, October–November 1885 and 1887 (Scriptorium items `273257`, `271860`, `273497`).
-- **Tree id:** **I755**.
 
 ## Open questions
 
-- A record naming his parents. His place as a son of Hans Jacob rests on the shared town and trade and on the relatives named in 1905.
+- When and where was he born? He shared Hans Jacob's town and trade, and Hans Jacob's daughters were named as his family in 1905.

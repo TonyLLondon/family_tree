@@ -1,0 +1,10 @@
+id: berzhe-1876-samson-khan-russian-fugitives
+title: "Adolf Berzhe — Samson Yakovlev Makintsev and the Russian fugitives in Persia (Русская старина, vol. 15, 1876)"
+remote:
+  webpage_url: "https://commons.wikimedia.org/wiki/File:1876,_Russkaya_starina,_Vol_15._%E2%84%961-4.pdf"
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "Wikimedia Commons scan of the whole volume, 953 pages. PDF not kept; p. 773 kept as an image."
+files:
+  reference: reference.md

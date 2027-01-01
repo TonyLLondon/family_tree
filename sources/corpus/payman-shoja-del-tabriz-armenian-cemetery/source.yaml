@@ -1,0 +1,9 @@
+id: payman-shoja-del-tabriz-armenian-cemetery
+title: "Shoja Del — The Armenian cemetery of Tabriz and the church of Holy Shoghakat (Peyman 37)"
+remote:
+  webpage_url: "https://paymanonline.ir/گورستان-ارامنه-تبریز-و-کلیسای-شوغاگات/"
+fetches:
+- kind: web
+  at: '2026-12-30T23:05:00Z'
+files:
+  reference: reference.md

@@ -16,18 +16,21 @@ spouses:
 
 # Hans Jacob Stump (b. 1674)
 
-Hans Jacob Stump was born at Buchackern, in Thurgau, and baptised at Sulgen on 13 September 1674. He married [Anna Heinrich](anna-heinrich.md) at Sulgen on 4 December 1701, and he died at Sulgen on 21 January 1706.
+Hans Jacob Stump was a son of [Augustin Stumpf](augustin-stumpf.md) and [Barbara Rutershauer](barbara-rutershauer.md) of Buchackern, in the Swiss canton of Thurgau. He was baptised at Sulgen on 13 September 1674. The tree treats his elder brother [Caspar](caspar-stump-1662.md) as our ancestor, though the line may run through Hans Jacob instead.
 
-He was the son of [Augustin Stumpf](augustin-stumpf.md) and [Barbara Rutershauer](barbara-rutershauer.md). [Caspar Stump](caspar-stump-1662.md), from whom the later family descends, was his elder brother. [Hans Jacob Stump (born 1800)](hans-jacob-stump-1800.md) was a later man of the same name.
+He married [Anna Heinrich](anna-heinrich.md) at Sulgen on 4 December 1701. He lived at Buchackern, written "Buhakeren", and died on 21 January 1706, aged 31.
 
-## Family
+## A possible son
 
-His wife was Anna Heinrich. His parents were Augustin Stumpf and Barbara Rutershauer.
+An older version of the family tree gave Hans Jacob and Anna a son, Hans Conrad, born in 1702, who married [Anna Barbel Kaegi](anna-barbel-kaegi.md) on 28 September 1728. No christening for him has been read. He matters because two or more men named Hans Conrad Stump were having children at Sulgen around 1730, and it is uncertain which was our ancestor. The question is set out on the page of [Hans Conrad Stump, born in 1697](hans-conrad-stump-1697.md).
+
+A later [Hans Jacob Stump](hans-jacob-stump-1800.md), born in 1800, had the same name.
 
 ## Evidence
 
-- Tree id: I151, unions F76 and F77. The FamilySearch record is in the [research notes](../research/person-notes/hans-jacob-stump-1674.md).
+- [Sulgen records](../sources/corpus/sulgen-augustin-stump-1640-1713/reference.md): an index lists his christening in 1674 among the children of Augustin Stump and Barbel Rutishauser.
+- His marriage, death and home come from the family tree. The FamilySearch person number is in the [research notes](../research/person-notes/hans-jacob-stump-1674.md).
 
 ## Open questions
 
-- The register entries for his baptism, marriage and burial have not been read.
+- Did he and Anna have a son Hans Conrad in 1702, or any other children?

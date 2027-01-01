@@ -26,4 +26,4 @@
 - William Morgan → [people/william-morgan-llanfairarybryn.md](../../people/william-morgan-llanfairarybryn.md) (I657)
 - Morgan Morgans → [people/morgan-morgans-llywel.md](../../people/morgan-morgans-llywel.md) (I659)
 - Morgan Morgans 1776 baptism → [1776-baptism-morgan-morgans-llywel](../1776-baptism-morgan-morgans-llywel/transcription.md)
-- 1851 census → [1851-census-morgan-household-llanfairarybryn-ho107-2470](../1851-census-morgan-household-llanfairarybryn-ho107-2470/transcription.md)
+- 1851 census → [1851-census-morgan-household-llanfairarybryn](../1851-census-morgan-household-llanfairarybryn/transcription.md)

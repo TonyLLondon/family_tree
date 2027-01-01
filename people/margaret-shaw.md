@@ -11,18 +11,14 @@ children:
 
 # Margaret Shaw
 
-**Margaret Shaw** married [Robert Mackereth](robert-mackereth.md) and was mother of [Elizabeth Mackereth](elizabeth-mackereth.md). Birth and death are flagged in the working tree without date or place.
+Margaret Shaw married [Robert Mackereth](robert-mackereth.md) of Kendal in Westmorland on 26 January 1585, and the family tree makes her the mother of [Elizabeth Mackereth](elizabeth-mackereth.md). The marriage index spells her name Margrett. Her birth, her death and her parents are not known.
 
-## Family
-
-- Husband: [Robert Mackereth](robert-mackereth.md).
-- Children: [Elizabeth Mackereth](elizabeth-mackereth.md).
+The tree gives Elizabeth's birth as November 1584, before the marriage, so one of the dates is probably wrong.
 
 ## Evidence
 
-- [Marriage index, 26 January 1585](../sources/corpus/1585-marriage-mackereth-shaw-kendal/reference.md)
-- **Tree id:** **I97** — union **F47**.
+- [Marriage index, 26 January 1585](../sources/corpus/1585-marriage-mackereth-shaw-kendal/reference.md). It gives no parish and no parents.
 
 ## Open questions
 
-- **Shaw** in **Kendal** registers (often tangled with Scottish **Shaw** clusters).
+- Which Shaw family did she come from? The Kendal registers may have her baptism.

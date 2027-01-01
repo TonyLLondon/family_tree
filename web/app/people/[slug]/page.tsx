@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { ClickableImage } from "@/components/ClickableImage";
 import { JumpNav, type JumpLink } from "@/components/JumpNav";
 import { headingId } from "@/lib/headingId";
 import { PageShell } from "@/components/PageShell";
+import { siteTargetExists } from "@/lib/siteTargets.mjs";
 import { PersonTimeline } from "@/components/PersonTimeline";
 import { getPeopleSlugs, readMarkdownFile } from "@/lib/content";
 import { stripInlineMarkdown } from "@/lib/browse";
@@ -35,7 +36,7 @@ function PersonLink({ person }: { person: Person }) {
       ) : null}
     </>
   );
-  if (slug) {
+  if (slug && siteTargetExists(`/people/${slug}`)) {
     return (
       <Link href={`/people/${slug}`} className="text-sky-700 hover:underline">
         {inner}
@@ -206,6 +207,7 @@ export default async function PersonPage({ params }: Props) {
   const relation = treeId ? buildRelations(tree).get(treeId) : undefined;
   const pInfo = treeId ? photoInfoForPerson(treeId) : null;
   const photo = pInfo?.url ?? null;
+  const portraitNote = typeof parsed.data.portrait_note === "string" ? parsed.data.portrait_note : null;
   const [father, mother] = treeId ? getParents(tree, treeId) : [null, null];
   const spouses = treeId ? getSpouses(tree, treeId) : [];
   const children = treeId ? getChildren(tree, treeId) : [];
@@ -273,6 +275,12 @@ export default async function PersonPage({ params }: Props) {
 
             <VitalsLine vitals={vitals} />
 
+            {photo && portraitNote ? (
+              <p className="text-sm text-zinc-500">
+                <span className="font-medium">Picture:</span> {portraitNote}
+              </p>
+            ) : null}
+
             {treeId && tree.people[treeId] ? (
               <Link
                 href={`/chart/pedigree?focus=${encodeURIComponent(treeId)}`}
@@ -307,12 +315,12 @@ export default async function PersonPage({ params }: Props) {
 
       {/* Article body */}
       <article className="mx-auto min-w-0 max-w-prose">
-        <MarkdownContent content={story} filePath={parsed.filePath} />
+        <VaultMarkdown content={story} filePath={parsed.filePath} />
         {notes ? (
           <details id="open-questions" className="scroll-mt-20 my-8 rounded-xl border border-zinc-200 bg-zinc-50/60 px-4">
             <summary className="cursor-pointer py-3 font-semibold text-zinc-800">{FOLDED_LABEL}</summary>
             <div className="pb-4">
-              <MarkdownContent content={notes} filePath={parsed.filePath} />
+              <VaultMarkdown content={notes} filePath={parsed.filePath} />
             </div>
           </details>
         ) : null}

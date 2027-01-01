@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import { remarkVaultLinks } from "@/lib/vaultLinks";
 import { useLightbox, LightboxOverlay } from "@/components/Lightbox";
 import { MermaidBlock } from "@/components/MermaidBlock";
+import { isPictureHref, rehypeInlinePictures } from "@/lib/inlinePictures";
 import { headingId } from "@/lib/headingId";
 
 type Props = {
@@ -15,6 +16,8 @@ type Props = {
   filePath: string;
   /** `/files/…` URLs of pictures the page already shows; these stay plain links. */
   shownImages?: string[];
+  /** Better captions for picture links, keyed `link words|file name` (see VaultMarkdown). */
+  captions?: Record<string, string>;
 };
 
 function decoded(url: string): string {
@@ -32,9 +35,11 @@ function textOf(node: ReactNode): string {
   return "";
 }
 
-export function MarkdownContent({ content, filePath, shownImages = [] }: Props) {
+export function MarkdownContent({ content, filePath, shownImages = [], captions = {} }: Props) {
   const filePosix = filePath.replace(/\\/g, "/");
   const shown = new Set(shownImages.map(decoded));
+
+  const isPicture = (href: unknown) => isPictureHref(href) && !shown.has(decoded(href));
 
   const lightbox = useLightbox();
 
@@ -43,26 +48,44 @@ export function MarkdownContent({ content, filePath, shownImages = [] }: Props) 
       <LightboxOverlay src={lightbox.src} alt={lightbox.alt} onClose={lightbox.close} />
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkVaultLinks(filePosix)]}
+        rehypePlugins={[rehypeInlinePictures(isPicture)]}
         components={{
-          a: ({ href, children }) => {
-            // Links to binaries: embed as <img> unless the URL has a #fragment (use that to force a text link).
-            const pathOnly = href?.split("#")[0] ?? "";
-            const isImagePath =
-              pathOnly.length > 0 &&
-              /\.(jpe?g|png|gif|webp|jfif|JPG|JPEG|PNG)(\?.*)?$/i.test(pathOnly);
-            const forceTextLink = typeof href === "string" && href.includes("#");
-            if (isImagePath && !forceTextLink && href && !shown.has(decoded(href))) {
-              const label = typeof children === "string" ? children : (Array.isArray(children) ? children.join("") : "");
+          div: ({ node, children, ...rest }) =>
+            node?.properties?.dataPictures ? (
+              <div className="not-prose my-4 flex flex-wrap items-start gap-x-4 gap-y-3 [&>span]:my-0">{children}</div>
+            ) : (
+              <div {...rest}>{children}</div>
+            ),
+          a: ({ node, href, children }) => {
+            // Links to pictures: shown as the picture unless the URL has a #fragment (use that to force a text link).
+            if (href && isPicture(href)) {
+              const words = textOf(children).trim();
+              const label = captions[`${words}|${decoded(href).split("/").pop()}`] ?? words;
+              if (node?.properties?.dataInline) {
+                return (
+                  <a
+                    href={href}
+                    className="cursor-zoom-in font-medium"
+                    onClick={(e) => {
+                      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+                      e.preventDefault();
+                      lightbox.open(href, label || words);
+                    }}
+                  >
+                    {children}
+                  </a>
+                );
+              }
               return (
                 <span className="not-prose my-3 block">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={href}
-                    alt={label}
+                    alt={label || words}
                     className="max-h-64 cursor-zoom-in rounded-md border border-zinc-200 object-contain transition hover:shadow-lg active:shadow-lg active:ring-2 active:ring-sky-300"
-                    onClick={() => lightbox.open(href, label)}
+                    onClick={() => lightbox.open(href, label || words)}
                   />
-                  {label && <span className="mt-1 block text-xs text-zinc-500">{label}</span>}
+                  {label && <span className="mt-1 block max-w-xs first-letter:uppercase text-xs text-zinc-500">{label}</span>}
                 </span>
               );
             }

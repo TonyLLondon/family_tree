@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { PageShell } from "@/components/PageShell";
 import { getSourceSegmentLists, readMarkdownFile } from "@/lib/content";
 import { repoPath } from "@/lib/paths";
@@ -153,7 +153,7 @@ function UnifiedSourcePage({ slug }: { slug: string }) {
         {source.cardContent && source.cardFilePath && (
           <section className="mb-10">
             <div className="prose prose-zinc min-w-0 max-w-none">
-              <MarkdownContent
+              <VaultMarkdown
                 content={stripFirstH1(source.cardContent)}
                 filePath={source.cardFilePath}
                 shownImages={shownImages}
@@ -305,7 +305,7 @@ function SnippetsSection({ snippets }: { snippets: SourceSnippets }) {
 
       {snippets.body && (
         <div className="prose prose-zinc mb-8 min-w-0 max-w-none">
-          <MarkdownContent
+          <VaultMarkdown
             content={stripFirstH1(snippets.body.content)}
             filePath={snippets.body.filePath}
           />
@@ -414,7 +414,7 @@ function BodySection({
         </div>
       )}
       <div className="prose prose-zinc min-w-0 max-w-none">
-        <MarkdownContent
+        <VaultMarkdown
           content={stripFirstH1(body.content)}
           filePath={body.filePath}
           shownImages={shownImages}
@@ -512,7 +512,7 @@ function LegacySourceCardPage({ segments }: { segments: string[] }) {
   return (
     <PageShell title={title}>
       <article className="mx-auto min-w-0 max-w-prose overflow-x-auto">
-        <MarkdownContent content={parsed.content} filePath={parsed.filePath} />
+        <VaultMarkdown content={parsed.content} filePath={parsed.filePath} />
       </article>
     </PageShell>
   );

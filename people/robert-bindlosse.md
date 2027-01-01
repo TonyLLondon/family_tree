@@ -1,5 +1,5 @@
 ---
-name: Sir Robert Bindlosse
+name: Robert Bindlosse
 treeId: I201
 gedcom: "@I201@"
 born: 1511
@@ -11,18 +11,23 @@ children:
   - dorothy-bindlose
 ---
 
-# Sir Robert Bindlosse
+# Robert Bindlosse
 
-**Sir Robert Bindlosse** of **Borwick**, **Lancashire**, was father of [Dorothy Bindlose](dorothy-bindlose.md). The working tree carries **Sir** and **Knight** style fields—treat heraldic rank against inquisition or pedigree sources, not Geni alone. No wife line on the parental union in this working-tree row.
+Robert Bindlosse was the father of [Dorothy Bindlose](dorothy-bindlose.md), and so the grandfather of the poet [Richard Braithwaite](richard-braithwaite-2.md). The poet's biography calls him Robert Bindloss of Haulston, in Westmorland.
+
+The family tree describes him differently, as Sir Robert Bindlosse of Borwick in Lancashire, a knight, born there in 1511, who died at Carnforth in 1589. The two places are about fifteen miles apart, and the Bindloss family held land in both. The title is doubtful. It may have been borrowed from a later Sir Robert Bindloss, who was made a baronet in 1641.
+
+His wife is not known. A younger Robert Bindlosse, to whom the poet dedicated *The Golden Fleece* in 1611 as his uncle, was probably his son or grandson.
 
 ## Family
 
-- Children: [Dorothy Bindlose](dorothy-bindlose.md).
+- Daughter: [Dorothy Bindlose](dorothy-bindlose.md), who married [Thomas Braithwait](thomas-braithwait-of-worcop.md).
 
 ## Evidence
 
-- **Tree id:** **I201** — union **F102**.
+- *Dictionary of National Biography* (1885–1900), "Brathwaite, Richard", for Robert Bindloss of Haulston.
+- Compiled family trees, Geni among them, for Borwick, the title and the dates.
 
 ## Open questions
 
-- Spouse on **F102**; **Bindlosse** of **Borwick** (heavy compiled-tree risk).
+- Was he of Haulston, of Borwick, or of both? A will, an inquest into his lands or a heralds' pedigree should say, and might name his wife.

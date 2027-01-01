@@ -10,22 +10,11 @@ children:
 
 # Catherine Rees
 
-**Catherine Rees** married [William Lewis](william-lewis-briton-ferry.md) at **Briton Ferry**, Glamorganshire. She is known from the baptism of their son [David Lewis](david-lewis-briton-ferry.md), born **7 January 1794** at Briton Ferry.
+Catherine Rees was the second wife of [William Lewis](william-lewis-briton-ferry.md) of Briton Ferry, in Glamorgan. She was the mother of [David Lewis](david-lewis-briton-ferry.md), and an ancestor of [Major David John Lewis](david-john-lewis.md).
 
-## Family
-
-- Husband: [William Lewis](william-lewis-briton-ferry.md) (of Briton Ferry).
-- Son: [David Lewis](david-lewis-briton-ferry.md) (b. 7 Jan 1794, Briton Ferry).
-
-## Evidence
-
-- [Baptism of David Lewis, 1794](../sources/corpus/1794-baptism-david-lewis-briton-ferry/transcription.md): names her as mother.
-- **Baptism of David Lewis, 7 Jan 1794, Briton Ferry** — mother Catherine Rees.
-- **Tree id:** **I612** — union **F219**.
+She is known from one entry. When David was [baptised](../sources/corpus/1794-baptism-david-lewis-briton-ferry/transcription.md) on 7 January 1794, the register gave his mother's own surname, Rees. William's first wife, Mary David, was living in 1783, so he and Catherine married between then and about 1793.
 
 ## Open questions
 
-- Maiden name confirmed as **Rees** from family records.
-- Marriage date — not found.
-- Birth, death, census appearances — not searched.
-- Parents — unknown.
+- Where and when did she marry William?
+- Who were her parents, and when did she die?

@@ -25,3 +25,10 @@ Reader page: [Jeanne Bénigne Montagnon](../../people/jeanne-benigne-montagnon.m
 - The baptism image is captioned "Gimel baptism register", while the text gives Essertines-sur-Rolle as the place of baptism.
 - The 1832 marriage is given as Erlen on this page, and as "Erlen/Sulgen" in its life entry; the husband's page gives Sulgen as the marriage place in its opening paragraph.
 - The death is recorded as "ABT OCT 1889", with the registration on 2 October.
+
+## Rewrite, 31 December 2026
+
+- **Commune.** "Of the commune of Le Vaud" was removed from her page. See the [notes on Louis](louis-montagnon.md).
+- The caption "Gimel baptism register" is right: the church was Essertines, the register is that of Gimel.
+- The index date of 15 July 1805 for the baptism is a misreading of *7bre*, September (6JCV-BDKJ).
+- The older tree placed the 1832 marriage at Sulgen.

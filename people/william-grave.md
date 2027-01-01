@@ -17,20 +17,26 @@ children:
 
 # William Grave
 
-**William Grave** was born **1587** at **Kendal**, **Westmorland**, and died **1641** at **Hugill**. He married [Elizabeth Mackereth](elizabeth-mackereth.md) and fathered [Thomas Grave](thomas-grave.md). Parents: [John Grave](john-grave.md) and [Jennett](jennett.md).
+William Grave lived at Hugill, in the hills north-west of Kendal in Westmorland. The family tree gives his birth as 1587 at Kendal, his marriage to [Elizabeth Mackereth](elizabeth-mackereth.md) as 19 June 1619, and his death as 1641 at Hugill.
+
+Elizabeth outlived him by almost thirty years. She was a widow at Broadgate, a farm in Hugill, when her estate was settled in September 1670. Graves were still there in the next century, and a later William Grave of Broadgate, yeoman, died in 1712.
+
+## His parents and his son
+
+The tree makes him the son of [John Grave](john-grave.md) and [Jennett](jennett.md), and the father of [Thomas Grave](thomas-grave.md) of Orrest Head. No record read so far proves either link. Lawsuits of 1691 and 1706 suggest that the Graves of Orrest Head came from Hugill, which supports the second.
 
 ## Family
 
+- Parents in the tree: [John Grave](john-grave.md) and [Jennett](jennett.md).
 - Wife: [Elizabeth Mackereth](elizabeth-mackereth.md).
-- Parents: [John Grave](john-grave.md); [Jennett](jennett.md).
-- Children: [Thomas Grave](thomas-grave.md).
+- Son in the tree, unconfirmed: [Thomas Grave](thomas-grave.md).
 
 ## Evidence
 
-- **Tree id:** **I93** — unions **F45**, **F46**.
-- **Searched, no record found:** his baptism at Kendal (1587), his marriage and his death at Hugill (1641) were not found in the free index of non-parochial registers or in printed sources on the Internet Archive. See the [search log](../sources/corpus/grave-mackereth-free-index-search-2026/reference.md).
+- [Wills and lawsuits of the Graves of Hugill](../sources/corpus/hugill-grave-probate-chancery/reference.md), from catalogue entries. They include Elizabeth's estate, but nothing for William about 1641.
+- [A search of the free register index and of printed sources](../sources/corpus/grave-mackereth-free-index-search-2026/reference.md) did not find his baptism, marriage or death.
 
 ## Open questions
 
-- The link to John Grave and Jennett rests on the old family tree: no record read so far names them as parents.
-- **Hugill** manor court fragments for **Grave** freeholders.
+- Do the Kendal parish registers have his baptism, his marriage and his burial?
+- Did he hold land in the manor of Hugill? The manor court records might name his heir.

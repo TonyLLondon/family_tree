@@ -4,9 +4,9 @@ Working notes moved off [the person page](../../people/hans-conrad-haag.md) duri
 
 ## Record and image numbers
 
-- Baptism, Hüttwilen, 24 Jun 1742: FamilySearch 6F83-6YDJ · [reference](../../sources/corpus/1742-baptism-hans-conrad-haag-hüttwilen/reference.md)
+- Baptism, Hüttwilen, 24 Jun 1742: FamilySearch 6F83-6YDJ · [reference](../../sources/corpus/1742-baptism-hans-conrad-haag-huettwilen/reference.md)
 - Marriage, 1765, Haag × Freyenmuth: FVJZ-3ZV · [reference](../../sources/corpus/1765-marriage-haag-freyenmuth/reference.md)
-- Burial, Hüttwilen, 15 Sep 1803: 6F87-6D7N · [reference](../../sources/corpus/1803-burial-hans-conrad-haag-hüttwilen/reference.md)
+- Burial, Hüttwilen, 15 Sep 1803: 6F87-6D7N · [reference](../../sources/corpus/1803-burial-hans-conrad-haag-huettwilen/reference.md)
 - Johann Conrad Haag × Anna Barbara Erbig: marriage indexed as FVJC-RPD
 - Genealogical IDs: Tree id **I182** — union **F92**; FamilySearch **KC92-TYB**
 

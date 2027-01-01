@@ -37,6 +37,6 @@ I am, my dear Sir, Your obedient Servant, **Edward Burgess**.
 
 ## Reading
 
-- Published **1845**; Wolff’s Tabriz stay **late 1844 / early 1845** — Edward still **Bahman Mirza’s** newspaper translator, **before** formal King’s Dragoman (1848 press) and consular charge (1842 Bonham letter).
-- Corroborates Charles’s default and Edward as **Persian-government hostage**; complements NYPL letters and [Korf 1834 merchant statistics](../../korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md).
+- Published **1845**; Wolff’s Tabriz stay **late 1844** (he left on 9 December) — Edward still **Bahman Mirza’s** newspaper translator, **before** formal King’s Dragoman (1848 press) and consular charge (1842 Bonham letter).
+- Corroborates Charles’s default and Edward as **Persian-government hostage**; complements NYPL letters and [Korf 1834 merchant statistics](../korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md).
 - [Edward Burgess](../../../people/edward-burgess.md) · [narrative-mission-bokhara source card](../../narrative-mission-bokhara.md)

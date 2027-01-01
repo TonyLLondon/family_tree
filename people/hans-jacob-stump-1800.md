@@ -21,33 +21,46 @@ children:
 
 # Hans Jacob Stump (b. 1800)
 
-Hans Jacob Stump of Sulgen, born in 1800, worked as a master shoemaker in Yverdon, Switzerland. He was the father of [Marc Francois Stump](marc-francois-stump.md) and great-great-grandfather of [Robert Marc Murard Stump](robert-marc-murard-stump.md). He carries the name of an earlier Hans Jacob on the same line, the seventeenth-century [Hans Jacob Stump (b. 1674)](hans-jacob-stump-1674.md).
+Hans Jacob Stump, usually called Jacob, was the shoemaker who took our branch of the family from German-speaking Thurgau to Yverdon, in French-speaking Switzerland. He was the father of [Marc Francois Stump](marc-francois-stump.md) and the great-grandfather of [Robert Marc Murard Stump](robert-marc-murard-stump.md).
 
-He was born on 15 June 1800 and baptised the same day at Riedt bei Erlen in Thurgau, Switzerland. Some records put his birth at Sulgen instead, but the baptism record gives Riedt bei Erlen. On 25 September 1832 he married [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md) at Erlen, although some records give Sulgen. His son Marc's marriage to [Olga Caroline Erbe](olga-caroline-erbe.md) at Tallinn came later.
+## Thurgau
 
-By November 1835 Jacob had a business in Yverdon as a master shoemaker, on the ground floor of the former Bezencenet house in the rue du Milieu. He was still advertising there as a boot and shoemaker in 1851. In January 1863 the local paper, the *Feuille d'avis d'Yverdon*, called him *Stump père*, and he was chosen as commissioner of a local society.
+He was born on 15 June 1800 and baptised the same day at Riedt bei Erlen. His parents, [Hans Ulrich Stump](hans-ulrich-stump.md) and [Anna Margaretha Hagg](anna-margaretha-hagg.md), had married at Sulgen in 1792. His father was buried on 18 December 1807, when Jacob was seven.
+
+The family belonged to Buchackern, the village where [Augustin Stumpf](augustin-stumpf.md) had lived in the 1600s. A century before Jacob, [another Hans Jacob Stump](hans-jacob-stump-1674.md) was born there. Jacob also had an uncle of the name, baptised in 1770.
+
+The church family register at Erlen enters Jacob with his wife, [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md), under 25 September 1832. That is probably their wedding day, though it may be the day they were enrolled in the parish.
+
+## Yverdon
+
+By November 1835 Jacob was in business at Yverdon as a master shoemaker, on the ground floor of the former Bezencenet house in the rue du Milieu. He told the public that he would "neglect nothing to deserve their confidence". He was still advertising there in 1851 as a boot and shoemaker (*bottier-cordonnier*).
 
 ![Feuille d’avis d’Yverdon, November 1835 — Jacob Stump, master shoemaker](../sources/corpus/1835-feuille-yverdon-jacob-stump-shoemaker/images/notice.png)
 
-He died at Yverdon in January 1883, aged 82, and the death was registered on 28 January.
+In January 1863 the local paper, the *Feuille d'avis d'Yverdon*, called him *Stump père*, the elder Stump, when he was chosen as commissioner of a local society.
+
+He died at Yverdon in January 1883, aged 82. The death was registered on 28 January under the French form of his name: "Stump, Jean Jacob, of Buchackern, born 15 June 1800".
 
 ![Yverdon civil register: Jean Jacob Stump](../sources/corpus/1883-journal-yverdon-jacob-stump-death/images/notice.png)
 
-His parents were [Hans Ulrich Stump](hans-ulrich-stump.md) and [Anna Margaretha Hagg](anna-margaretha-hagg.md). His father was baptised at Erlen in 1767. His parents married at Sulgen on 26 April 1792, and his father was buried there on 18 December 1807. His wife was Jeanne Bénigne Montagnon, and their children were [Marc Francois Stump](marc-francois-stump.md), [Luise Elizabeta Stump](luise-elizabeta-stump.md), [Marie Henriette Stump](marie-henriette-stump-jaccard.md) and [Auguste Stump](auguste-stump.md).
+## Family
 
-## Open questions
-
-- What was the exact day of his death? The Yverdon civil death register for January 1883 should show it.
-- Was he born at Sulgen, as some records have it, or at Riedt bei Erlen, as the baptism record gives?
-- Was his marriage on 25 September 1832 at Erlen or at Sulgen?
+- Parents: Hans Ulrich Stump and Anna Margaretha Hagg.
+- Wife: Jeanne Bénigne Montagnon.
+- Children: [Marc Francois](marc-francois-stump.md), [Luise Elizabeta](luise-elizabeta-stump.md), [Marie Henriette](marie-henriette-stump-jaccard.md) and [Auguste](auguste-stump.md).
 
 ## Evidence
 
-- [Swiss parish records for Erlen and Sulgen](../sources/swiss-erlen-stump-parish-records.md) — source card.
-- [Baptism, Riedt bei Erlen, 1800](../sources/corpus/1800-baptism-jakob-stump-erlen/reference.md) (FVFK-X5S).
-- [Family register entry, Erlen, 1832](../sources/corpus/1832-family-register-jakob-stump-montagnon-erlen/reference.md) (66JJ-3MYV).
-- Grandparents: [baptism of Hans Ulrich Stump, 1767](../sources/corpus/1767-baptism-hans-ulrich-stump-erlen/reference.md) (FVFK-CVL, baptised 25 October 1767); [parents' marriage, 1792](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md) (FVJR-RYX, 26 April 1792, Sulgen); [father's burial, 1807](../sources/corpus/1807-burial-hans-ulrich-stump-sulgen/reference.md) (6FZL-NLQ8, 18 December 1807, Sulgen).
-- [Yverdon advertisement, 1835](../sources/corpus/1835-feuille-yverdon-jacob-stump-shoemaker/reference.md). A further advertisement of December 1851 appears in Scriptorium items 313558 and 313572.
+- [Baptism, Riedt bei Erlen, 1800](../sources/corpus/1800-baptism-jakob-stump-erlen/reference.md) (FamilySearch FVFK-X5S). The older family tree gave his birthplace as Sulgen.
+- [Family register, Erlen, 1832](../sources/corpus/1832-family-register-jakob-stump-montagnon-erlen/reference.md) (66JJ-3MYV). The older family tree placed the marriage at Sulgen.
+- His father's [baptism, 25 October 1767](../sources/corpus/1767-baptism-hans-ulrich-stump-erlen/reference.md) (FVFK-CVL), [marriage, 26 April 1792](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md) (FVJR-RYX) and [burial](../sources/corpus/1807-burial-hans-ulrich-stump-sulgen/reference.md) (6FZL-NLQ8).
+- [Yverdon advertisement, 1835](../sources/corpus/1835-feuille-yverdon-jacob-stump-shoemaker/reference.md). The advertisement of December 1851 is in the Scriptorium newspaper library, items 313558 and 313572.
+- Society notice, *Feuille d'avis d'Yverdon*, January 1863 (Scriptorium item 314572).
 - [Death registration, Yverdon, January 1883](../sources/corpus/1883-journal-yverdon-jacob-stump-death/reference.md).
-- Society notice of January 1863 naming *Stump père*, *Feuille d'avis d'Yverdon* (Scriptorium item 314572).
-- Tree identifiers: I142, with unions F71 and F72.
+- [Summary of the Erlen and Sulgen records](../sources/swiss-erlen-stump-parish-records.md).
+
+## Open questions
+
+- On what day did he die? The register entry gives only the day the death was recorded.
+- Was 25 September 1832 the wedding day, and was the wedding at Erlen or at Sulgen?
+- When did the family settle at Yverdon? Their daughter Luise is said to have been born at Erlen in 1837, two years after Jacob's advertisement.

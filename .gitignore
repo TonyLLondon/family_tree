@@ -65,3 +65,7 @@ research/tehran-gazette-p025-ocr-bench/
 # Library lending (DRM) files stay local.
 *.lcpdf
 *.lcpl
+
+# Family originals: full sets of scans kept in the vault, on this machine only
+# (policies/originals-retention.md). Pages that are cited are copied to media/docs/.
+media/originals/

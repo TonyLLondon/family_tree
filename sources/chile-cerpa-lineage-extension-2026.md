@@ -1,42 +1,35 @@
-# Chilean CERPA Lineage Extension 2026
+# The Cerpa family of Talca
 
-**Date:** 11 April 2026  
+**Date:** 11 April 2026, corrected 31 December 2026  
 **Source record:** [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/)  
 **Kind:** genealogical research
 
 ## Summary
 
-Major breakthrough extending the Chilean **CERPA** family line from **Generation 5** (our shallowest dead end) back **four additional generations** to **Justo Cerpa** (active 1770s-1780s). This systematic FamilySearch research addresses a high-priority shallow dead end, adding approximately **100+ years** of documented Chilean ancestry.
+FamilySearch work in April 2026 followed a Cerpa family of Talca back from the 1890s to Justo Cerpa, who was probably born in the 1770s or 1780s. The note then claimed four more generations for Helia Cerpa-Pérez's line. **That claim was wrong.** The Francisco Cerpa of this family died in 1895. Helia's grandfather Francisco married at Chanco in 1909. No record connects the two families.
 
-## Key Lineage Extension
+## The family, as the registers give it
 
-**Generations 5 → 8+:**
-- **Abraham del Carmen Cerpa** (born 22 June 1890) ← **Francisco Cerpa** + **Bersabé Villegas**
-- → **Francisco Cerpa Fernandez** (1859-1895) ← **Fabián Cerpa** + **Engracia Fernandez**
-- → **Fabián Cerpa** (1808-1888) ← **Justo Cerpa** + **Rosario Mendez**
-- → **Justo Cerpa** × **Rosario Mendez** (active 1770s-1780s)
+- **Justo Cerpa** × **Rosario Mendez**, parents of Fabián and Ignacio. Bruno's death entry names Justo as his father and gives the mother as unknown.
+- **Fabián Cerpa** (about 1808–1888) × **Engracia Fernandez**
+- **Francisco Cerpa Fernandez** (about 1859–1895), their son, husband of Rosa Becerra
+- **Bruno** (about 1814–1894) and **Ignacio Cerpa Mendez** (about 1815–1885), Fabián's brothers
 
-## Geographic Span
+**Abraham del Carmen Cerpa**, born at Chanco on 22 June 1890, was the son of a **Francisco Cerpa** and **Bersabé Villegas**. The April note took this father to be Francisco Cerpa Fernandez. The birth entry does not say so, and the wife named in 1895 was Rosa Becerra.
 
-Central Chilean regions during colonial-to-republican transition:
-- **Chanco, Cauquenes, Maule** (1890s birth records)
-- **Talca, Talca, Maule** (1888, 1895 death records)
-- **Maule region** (consistent geographic pattern across generations)
+## Places
 
-## Research Impact
+- **Chanco, Cauquenes, Maule:** Abraham's birth, 1890
+- **Talca, Maule:** the deaths of Ignacio (1885), Fabián (1888), Bruno (1894) and Francisco (1895)
 
-- **Ancestor Tracker:** Resolves major Chilean shallow dead end (Gen 5 → Gen 8+)
-- **Methodology:** Confirms continued effectiveness of iterative parent-search via death records
-- **Historical Span:** Colonial-to-republican transition (1770s-1890s)
-- **Family Network:** Documents sibling relationships (Bruno, Ignacio Cerpa Mendez)
+## Related people
 
-## Related People
+- [Francisco Cerpa Fernandez](../people/francisco-cerpa-1859.md)
+- [Fabián Cerpa](../people/fabian-cerpa-1808.md)
+- [Justo Cerpa](../people/justo-cerpa.md)
+- [Francisco Cerpa of Chanco](../people/francisco-cerpa-i348.md), Helia's grandfather, a different man
 
-- [Francisco Cerpa Fernandez](../people/francisco-cerpa-1859.md) - key connecting generation
-- [Justo Cerpa](../people/justo-cerpa.md) - earliest documented ancestor
-- Future people pages needed for intermediate ancestors
+## Collections used
 
-## Collections Used
-
-- Chile, Civil Registration, 1880-1933
-- Chile, Catholic Church Records, 1633-2015
+- Chile, Civil Registration, 1880–1933
+- Chile, Catholic Church Records, 1633–2015

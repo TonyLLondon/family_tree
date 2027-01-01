@@ -10,7 +10,7 @@ npm install
 ../scripts/web_dev.sh start   # see ../policies/local-dev-server.md
 ```
 
-Production build (`npm run build` runs `scripts/check-markdown-links.mjs` first — validates every `sources/corpus/<slug>/reference.md` internal link and rejects path-like `.md` link labels).
+Production build (`npm run build` runs `scripts/check-markdown-links.mjs` first — validates every internal link in the hand-written pages and rejects path-like `.md` link labels and codes shown on people, topic and story pages).
 
 From the **repository root**, run Vercel-aligned gates before push:
 

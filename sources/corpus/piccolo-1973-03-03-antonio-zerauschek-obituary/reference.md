@@ -11,7 +11,7 @@ Death notice in *Il Piccolo di Trieste*, **Saturday 3 March 1973**, page **13**.
 | Field | Value |
 |-------|-------|
 | Internet Archive identifier | `Piccolo_1973-03-03` |
-| Full issue PDF | [archive.org/download/.../Piccolo_19730303.pdf](https://archive.org/download/Piccolo_1973-03-03/Piccolo_19730303.pdf) |
+| Full issue PDF | [Il Piccolo, 3 March 1973](https://archive.org/download/Piccolo_1973-03-03/Piccolo_19730303.pdf) |
 | Repo PDF | [media/docs/internet-archive/zerauschek/piccolo-1973-03-03.pdf](../../../media/docs/internet-archive/zerauschek/piccolo-1973-03-03.pdf) |
 | Obituary crop | [piccolo-1973-03-03-antonio-zerauschek-obituary.png](../../../media/docs/internet-archive/zerauschek/piccolo-1973-03-03-antonio-zerauschek-obituary.png) |
 | Full page | [piccolo-1973-03-03-page-13.png](../../../media/docs/internet-archive/zerauschek/piccolo-1973-03-03-page-13.png) |

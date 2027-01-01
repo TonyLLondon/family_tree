@@ -41,5 +41,5 @@ The censuses disagree: Bexley in 1861, Woolwich in 1871 and 1891, and Sevenoaks 
 
 ## Open questions
 
-- When did Peter die? The family has not been found in the 1901 census.
+- When did Peter die?
 - What became of Catherine? In 1881 Peter was listed as married, not widowed, so she may have been alive and living apart. A Catherine Hosten married at Sculcoates, Hull, in late 1883, but nothing connects her with this family.

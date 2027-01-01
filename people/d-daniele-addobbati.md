@@ -3,7 +3,8 @@ name: D. Daniele Addobbati
 treeId: I31
 gedcom: "@I31@"
 born: 1702
-birth_place: Zara, Dalmatia
+birth_place: Bergamo, Lombardy, Italy
+died: BEF 27 FEB 1775
 sex: male
 father: d-ioanes-addobbati
 spouses:
@@ -14,63 +15,51 @@ children:
 
 # D. Daniele Addobbati
 
-**D. Daniele Addobbati** is the man who planted the Zara branch—one of three brothers who crossed from the Venetian Terraferma, traded cuirassier service for urban oaths, and married the daughter of a Lanfranchi before the council book admitted them as *cittadini originari* in 1733. The initial “D.” is the honorific *don* of Dalmatian registers, not a doctorate; the title that mattered here was *cittadino*.
-
-His first marriage to Margherita Lanfranchi on 22 November 1730 was celebrated under archiepiscopal dispensation: Canon Petrus Bado, acting for Archbishop Zmajević, joined him to the daughter of the late Francesco Lanfranchi while witnesses with names like Armanini and Pilarino knitted the new household into old Zara kindreds. By the early 1730s baptisms in the city register multiply the surname; the formal admission of 1733 merely catches up to a family already in the contado—Turanj registers hint at presence by 1728.
-
-Widowed in early 1749, he married again within weeks—12 March 1749—to Laura Tori, daughter of the late Salustio Tori, *nobile senese*. The Tori arms (vairy argent and gules) and Sienese archives give Tuscan minor nobility to what had been, a generation earlier, artisan-officer stock from Bergamo. From Laura’s father’s name came *Simone Sallustio* in 1751, a thread Sabalich and the parish books draw through later Simon Salustios. Five sons received Zara citizenship attests in the printed tradition; the structured tree presently holds only Luigi from the first marriage, while civic notices and a gallery of baptism images crowd the evidence section with siblings waiting on transcription.
+Daniele Addobbati is the first ancestor of the Addobbati line known to have lived in Zara, the capital of Venetian Dalmatia, now Zadar in Croatia. The family came from Bergamo in northern Italy. He settled in the city with his brothers Lorenzo and Giuseppe, and in 1733 he and Lorenzo were admitted as citizens. The "D." before his name stands for *don*, a title of respect in the registers.
 
 ## Life
 
-- **1702** — Born (year from tree; likely Bergamo orbit before Dalmatian settlement).
-- **By 1728** — Addobbati in Turanj registers (DAZD inventory); may be Daniele or a brother.
-- **22 Nov 1730** — Marriage Zara to [Margherita Lanfranchi](margherita-lanfranchi.md); Canon Petrus Bado; banns omitted by faculty; witnesses Francesco Armanini, Pietro Pilarino.
-- **1731** — Two Addobbati births Zara (DAZD inventory).
-- **13 Nov 1733** — Admitted as *cittadini originari* with brothers Lorenzo (1705) and Giuseppe (1709).
-- **Early 1749** — Death of Margherita (see register image).
-- **12 Mar 1749** — Second marriage Zara to Laura Tori (*nobile senese*); Don Pietro Garo, Primicerio; witnesses Giam Battista Lorenzo Adobatti, Girolamo Lantana; scribe Don Giovanni Frangipani.
-- **Posterity** — Five sons with citizenship attest per Sabalich; the current tree emphasizes Luigi (b. 1744, first marriage); additional sons from both marriages in parish captures below.
+Daniele was born in 1702, according to the family tree, probably in or near Bergamo. His father, [Giovanni or Ioanes](d-ioanes-addobbati.md), was a captain of cuirassiers, armoured cavalry. An Addobbati family from Bergamo appears in the registers of Turanj, near Zara, in 1728. It may have been his or a brother's.
+
+On 22 November 1730 he married [Margherita Lanfranchi](margherita-lanfranchi.md) in Zara. She was the daughter of the late [Francesco Lanfranchi](francesco-lanfranchi.md), and was about fifteen. Canon Petrus Bado married them [without banns](../sources/corpus/1730-marriage-addobbati-lanfranchi-zara/reference.md), by leave of Archbishop Zmajević. The witnesses were Francesco Armanini and Pietro Pilarino. It is the first Addobbati entry in the city's registers.
+
+On 13 November 1733 the citizens' council of Zara [admitted Daniele and Lorenzo](../sources/corpus/granic-2014-popis-plemenica-nina/). Their descendants inherited the place as *cittadini originari*, hereditary citizens.
+
+Margherita died on 9 January 1749. On 22 March of that year Daniele married Laura Tori, the daughter of the late Salustio Tori, a nobleman of Siena (*nobile senese*). Don Pietro Bado, the *Primicerio*, married them. The witnesses were Giam Battista Lorenzo Adobatti and Girolamo Lantana, and Don Giovanni Frangipani wrote the entry. Their son Simone Sallustio, born in 1751, was named after Laura's father.
+
+Daniele was living when Luigi married in April 1766, and had died by 27 February 1775.
 
 ## Family
 
-- Wife (1st): [Margherita Lanfranchi](margherita-lanfranchi.md) — baptismal **Regina Margaritta**, b. 26 Dec 1715 Zara; d. 1749 Zara; married 22 Nov 1730 at fourteen; emergency baptism 2 Jan 1716.
-- Wife (2nd): **Laura Tori**, daughter of the late Salustio Tori; married 12 Mar 1749; son **Simone Sallustio** b. 1751 and others per registers.
-- Father: [D. Ioanes Addobbati](d-ioanes-addobbati.md).
-- Children: [Luigi Anzolo Alloisio Addobbati](luigi-anzolo-alloisio-addobbati.md); at least four further sons attested in civic tradition (Lorenzo, Daniele, Giuseppe lines in Sabalich); full list pending from images.
-- Brothers (not in same tree slice): **Lorenzo Addobbati** (1705); **Giuseppe Addobbati** (1709) — co-admitted 1733.
+Daniele was the son of [D. Ioanes Addobbati](d-ioanes-addobbati.md). His brothers were Lorenzo, born in 1705, and Giuseppe, born in 1709.
 
-### Brother Lorenzo's line
+His first wife was [Margherita Lanfranchi](margherita-lanfranchi.md), born about 1715. [The baptism registers](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md) name eight children: Francesco Zuanne (1731), Giovanna Domenica (1733), Iseppo Domenico (1735), Joanna Maria (1737), Maria Anna (1740), Luigi (1744), Catta Maria (1745) and Antonio (1748). The line runs on through their son [Luigi Anzolo Alloisio](luigi-anzolo-alloisio-addobbati.md), born in 1744.
 
-Lorenzo married **Anzola Plavino**; son **Zuanne** b. Zara 1731 (DAZD §2.2). Grimani investiture at Nadin (1756); plague deputacy at Dobropolci (1770); son Giuseppe *Capitano delle Craine* (1770). Notary **Angelo Addobbati q.m Lorenzo** (DAZD sig. 56); Dominican **Padre Daniele** (Sabalich p. 504).
+His second wife was Laura Tori. The Tori arms are vairy, silver and red. They had three children: Simone Sallustio (1751), Giovanni Gregorio (1754) and Antonia Maria (1755). Simone Sallustio is probably the "Simon Salustio" named with Luigi in later records.
+
+Sabalich, the historian of Zara, says that five of Daniele's sons received certificates of citizenship. The registers name six sons. One of them, Don Giovanni, was a priest.
+
+### His brother Lorenzo
+
+Lorenzo married Anzola Plavino, [the sister of Pietro Plarinò](pietro-plarino.md), and their son Zuanne was born in Zara in 1731. In 1756 Francesco Grimani invested him, in the name of Venice, with lands at Nadin. In 1770 he was a health deputy during the plague at Dobropolci, and his son Giuseppe was *Capitano delle Craine*, captain of the border militia. The notary Angelo Addobbati, "q.m Lorenzo" (son of the late Lorenzo), and Padre Daniele, a Dominican, are named in the records of the family.
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 503–504:** five sons, civic offices, Lorenzo’s Nadin investiture — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **DAZD family fonds (HR-DAZD-342):** 1745 Bergamo testimonial; 1728 Turanj; 1730/1731 Zara — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) · [full record](../sources/corpus/dazd-addobbati-family-fonds/).
-- **Marriage register, 22 Nov 1730 (Zara):** [reference](../sources/corpus/1730-marriage-addobbati-lanfranchi-zara/reference.md) — Latin entry; Canon Petrus Bado under Zmajević dispensation; banns omitted; witnesses Francesco Armanini, Pietro Pilarino.
-- **Baptism of son Luigi (Anzolo Alloisio), 1 Oct / 2 Nov 1744 (Zara):** [sources/1744-baptism-luigi-addobbati-zara.md](../sources/1744-baptism-luigi-addobbati-zara.md) · [full record](../sources/corpus/1744-baptism-luigi-addobbati-zara/) — names Daniele as *cittadino* father and Margherita Lanfranchi as mother; cross-attested by DAZD sig. 52 (1783 certified copy).
-- **Marriage register, 12 Mar 1749 (Zara):** — [media/collections/zerauschek/Zerauschek (1)/Marriage Daniele Addobbati Tori Zara 1749.jpg](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Daniele%20Addobbati%20Tori%20Zara%201749.jpg).
-- **Celić 1806 census (HAZU):** — [sources/celic-zadarsko-plemstvo-francuska-uprava.md](../sources/celic-zadarsko-plemstvo-francuska-uprava.md).
-- **Granić 1817 Nin list:** — [sources/granic-nin-noble-list-1817.md](../sources/granic-nin-noble-list-1817.md).
-- Narrative: [addobbati-dalmatian-habsburg.md](../stories/addobbati-dalmatian-habsburg.md).
-- **Tree id:** **I31**, families F16 / F17; [FamilySearch collaborative tree](../sources/corpus/fs-tree-addobbati-zadar/reference.md) (GW1S-FRS); [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Granić (2014), on the nobles of Nin, gives the admission of 1733 from the council's own records. It names three brothers, sons of a captain of cuirassiers, and says that Daniele and Lorenzo were admitted: [text](../sources/corpus/granic-2014-popis-plemenica-nina/) and [summary of the 1817 list](../sources/granic-nin-noble-list-1817.md).
+- Sabalich, *Guida archeologica di Zara* (1897), pp. 503–504, on the five sons, the family's offices and Lorenzo's lands at Nadin: [reference](../sources/corpus/sabalich-guida-zara/reference.md) and [full record](../sources/corpus/sabalich-guida-zara/).
+- Addobbati family papers, State Archives in Zadar, on Turanj in 1728, the register entries of 1730 and 1731, and the testimonial of nobility from Bergamo in 1745: [summary](../sources/dazd-addobbati-family-fonds.md) and [full record](../sources/corpus/dazd-addobbati-family-fonds/).
+- Marriage, 22 March 1749: [image](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Daniele%20Addobbati%20Tori%20Zara%201749.jpg).
+- Baptism of his son Luigi, born 1 October and baptised 11 November 1744, which calls Daniele *cittadino*: [summary](../sources/1744-baptism-luigi-addobbati-zara.md) and [full record](../sources/corpus/1744-baptism-luigi-addobbati-zara/). A certified copy of 1783 is among the family papers.
+- Celić, on the census of Zara in 1806: [summary](../sources/celic-zadarsko-plemstvo-francuska-uprava.md).
+- [The Addobbati, from Bergamo to Zara](../stories/addobbati-dalmatian-habsburg.md), the family's story.
+- Collaborative trees, used as secondary sources: [FamilySearch](../sources/corpus/fs-tree-addobbati-zadar/reference.md) and [Meazza on Geneanet](../sources/corpus/geneanet-meazza-addobbati/reference.md).
 
-## Children’s baptism images (Zerauschek collection)
+### Addobbati baptisms, 1731–1760
 
-The collection holds **25 Addobbati birth records** (1731–1760) for children of Daniele from both marriages—first with Margherita Lanfranchi (d. 1749; births 1731–1748), then with Laura Tori (married Mar 1749; births 1751–1760). Luigi’s 1744 birth is resolved above; the rest await transcription at `media/collections/zerauschek/Zerauschek (1)/`.
-
-**First marriage (Margherita Lanfranchi):** Francesco Giovanni 1731, Giobanni 1731, Valentino Pietro 1732, Giovanna Domenica 1733, Pietro 1733, Pietro Giuseppe 1734, Giuseppe Domenico 1735, Giuseppe Simone 1736, Giovanna Maria 1737, Maria Anna 1740, Simone 1740, Maria Geltrude 1741, **Luigi 1744** (resolved), Cattarina 1745, Domenica 1745, Giovanna 1746, Antonio 1748.
-
-**Second marriage (Laura Tori):** **Simone Sallustio 1751** (likely = brother “Simon Salustio” on [Luigi’s page](luigi-anzolo-alloisio-addobbati.md)), Francesco 1752, Giovanni Gregorio 1754, Angela Dorotea 1754, Antonia 1755, Palma 1755, **Laura 1756**, Giovanna 1758, Simeone 1760.
-
-**Other Addobbati marriage images (untranscribed):**
-
-- `Marriage Lorenzo Addobbati Campi Zara 1752.jpg` — likely brother Lorenzo’s (1705) marriage.
-- `Matrimonio Addobbati Rota Zara 1775.jpg` — unknown Addobbati; possibly a child of Daniele.
+The [family's collection of register scans](../media/collections/zerauschek/) has twenty-six Addobbati baptisms from these years, all now [transcribed](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md). Eleven are Daniele's children and fifteen his brother Lorenzo's. The same transcription covers two marriages: [Lorenzo and Anna Maria Campi, 1752](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Lorenzo%20Addobbati%20Campi%20Zara%201752.jpg), and [Addobbati and Rota, 1775](../media/collections/zerauschek/Zerauschek%20(1)/Matrimonio%20Addobbati%20Rota%20Zara%201775.jpg).
 
 ## Open questions
 
-- **Mother of Ioanes’ children** — not in current tree file; Zara books may recover her.
-- **Date of death** — not in structured tree; Zara parish registers may hold it.
-- **Identify all five sons** — Sabalich lists civic appointments; the twenty-five birth images supply raw names when transcribed.
-
+- Who was the mother of Daniele and his brothers?
+- Exactly when did he die, and which five of his six sons had certificates?
+- Where was he born? His family came from Bergamo, but no record gives his birthplace.

@@ -23,7 +23,7 @@ John Conyers, of Sockburne in County Durham, was born in 1550. He married [Agnes
 
 ## Evidence
 
-- Tree id: I477, union F194. The dates come from shared trees on FamilySearch (MWT1-QW4) and Geni.
+- The dates come from shared trees on FamilySearch (MWT1-QW4) and Geni.
 
 ## Open questions
 

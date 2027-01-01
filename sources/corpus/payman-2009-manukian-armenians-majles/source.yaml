@@ -1,0 +1,10 @@
+id: payman-2009-manukian-armenians-majles
+title: "Arpi Manukian, Armenians and the Majles, from the Constitution to the fall of the Qajars (Payman 48, summer 2009): the Saginian passage"
+remote:
+  webpage_url: "https://web.archive.org/web/20200920140832/https://www.paymanonline.com/%D8%A7%D8%B1%D9%85%D9%86%DB%8C%D8%A7%D9%86-%D9%88-%D9%85%D8%AC%D9%84%D8%B3%D8%9B%D8%A7%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B7%DB%8C%D8%AA-%D8%AA%D8%A7-%D8%B3%D9%82%D9%88%D8%B7-%D9%82%D8%A7%D8%AC%D8%A7/"
+fetches:
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "Read through the Wayback Machine. The Saginian passage is transcribed; the page is not mirrored."
+files:
+  reference: reference.md

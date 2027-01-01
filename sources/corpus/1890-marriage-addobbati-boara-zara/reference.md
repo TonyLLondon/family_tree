@@ -26,8 +26,7 @@ Marriage entry **N. 8** in the **Basilica Metropolitana** of **Zara** (cathedral
 | **Bride’s mother** | Carobbi Vittoria — da Zara, Catholic, *Civile, Vivente* (civilian, living) |
 | **Witness 1** | Mariano Rovaro Brizzi — Lieutenancy accountant (kin to Geralda Rovero Brizzi) |
 | **Witness 2** | Simeone Addobbati — k.k. captain in Vienna (groom’s brother) |
-| **Witness 3** | Francesco Kirschner — imperial councillor |
-| **Witness 4** | Opaludo of Zara |
+| **Witness 3** | Francesco Kirchmayer — imperial councillor, agriculture officer at the Lieutenancy, from Spalato, living in Zara (husband of the bride's sister Artemia) |
 | **Marginal note** | *† 8.4.1919* (groom’s death, in a later hand) |
 
 ## Cross-confirmation
@@ -36,7 +35,7 @@ Marriage entry **N. 8** in the **Basilica Metropolitana** of **Zara** (cathedral
 - **Marriage of groom’s parents, Sv. Šime, Zara, 26 Oct 1845:** [1845-marriage-addobbati-rovaro-brizzi-zara](../1845-marriage-addobbati-rovaro-brizzi-zara/).
 - **Marriage of bride’s parents, Sv. Šime, Zara, 8 Aug 1849:** [1849-marriage-boara-carobbi-zara](../1849-marriage-boara-carobbi-zara/).
 - **Birth of bride’s mother, Zara, 10 Oct 1828** — not yet imaged.
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 508** — Addobbati civic list, including Pietro Paolo (Geralda’s late husband) and the marriage alliances of the family. See [sabalich-guida-zara-addobbati](../sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), p. 508** — Addobbati civic list, including Pietro Paolo (Geralda’s late husband) and the marriage alliances of the family. See [the Sabalich text](../sabalich-guida-zara/).
 
 ## People
 
@@ -50,4 +49,4 @@ Marriage entry **N. 8** in the **Basilica Metropolitana** of **Zara** (cathedral
 
 ## Genealogical position
 
-This marriage produces [Ester Addobbati](../../../people/ester-addobbati.md), Fulvia Zerauschek’s mother — slot **18 × 19** on the Lewis ahnentafel. The four witnesses define the Addobbati civic milieu in late-Habsburg Zara: a Lieutenancy accountant kinsman, a serving k.k. officer in Vienna, an imperial councillor, and a local notable.
+This marriage produces [Ester Addobbati](../../../people/ester-addobbati.md), Fulvia Zerauschek’s mother — slot **18 × 19** on the Lewis ahnentafel. The three witnesses were all kin: a Lieutenancy accountant from the groom's mother's family, the groom's brother, and the husband of the bride's sister. An earlier reading, "Francesco Kirschner" with a fourth witness "Opaludo", was corrected from the scan on 31 December 2026.

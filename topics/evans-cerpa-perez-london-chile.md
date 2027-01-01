@@ -4,133 +4,103 @@ title: Evans · Cerpa Pérez — London & Chile
 
 # Evans · Cerpa Pérez — London & Chile
 
-**Scope:** The **London Evans** line from Holborn and Islington (via [Alfred Evans](../people/alfred-evans-i101.md) and his son [Joseph Evans (1940)](../people/joseph-evans-i18.md)) and the **Chilean Maule** ancestry of [Helia Cerpa-Pérez](../people/helia-cerpa-perez.md) — the union (**F9**, 1982) that brings the Americas into the same structured tree as the Welsh Lewis branch. **Master topology:** [Structured family tree](../family-tree.json).
+Two families, one from London and one from Chile, came together in 1982, when [Joseph Evans](../people/joseph-evans-i18.md) married [Helia Cerpa-Pérez](../people/helia-cerpa-perez.md). He came from generations of London tradespeople: painters, brass workers, a gas stoker, a costermonger, a plumber and chimney sweeps. She came from the farming towns of Chile's Maule region, and had reached London as a political exile.
 
-This page is the **working hub** for registers, civil records, and family media that are still thin compared with the Persia and Dalmatia corpora; it names the key JSON anchors so research can accumulate in one place. **Narratives:**
+Their daughter [Jacqueline Caroline Evans](../people/jacqueline-caroline-evans-i5.md) was born in Camden on 13 September 1983. She married [Anthony Lewis](../people/anthony-robert-lewis.md) on 25 June 2012, and so joined both families to the Lewises of Wales.
 
-| Story | Scope |
-|-------|-------|
-| [The Spencers and the Evans — Clerkenwell to Islington](../stories/evans-islington-clerkenwell.md) | Five London generations: Spencer, Fensom, Evans, Coolbear (1838–1972) |
-| [Chimney Sweep to the Founding of the RAF](../stories/coolbear-essex-gallipoli-raf.md) | Archibald Percy Coolbear: Essex, Gallipoli, Western Front, RFC/RAF |
-| [Parral to Camden — Helia Cerpa-Pérez](../stories/helia-cerpa-perez-chile-exile-camden.md) | Chile under Allende, the 1973 coup, Italian embassy, London exile, Ossulston housing advocacy, Valech lists |
-| [Helia — Estadio, prohibition](../stories/helia-estadio-prohibicion-piquete.md) | Scrapbook: Allende + Helia, coup, **two** distinct Estadio 1973 frames (bowl + wire), memory images, *Cartilla* (1985), ends with **Helia** — no euphemism on conditions |
+The London side can be followed through censuses and parish registers to the early nineteenth century, and in places further. In Chile the family is well known as far as Helia's parents and grandparents. Beyond them several links are still unproved, and this page says which.
 
----
+## The London side
 
-## London — Evans (Holborn → late 20th c.)
+![St John's Gate, Clerkenwell, in 1880, by Dixon](../media/context/london-clerkenwell/st-johns-gate-clerkenwell-1880-dixon.jpg)
 
-**[London address map](/map/london)** — street-level map of family addresses across Islington, Clerkenwell, Holloway, and St Pancras (1851–1926).
+For more than a century the family lived within a few streets of each other in Clerkenwell, Islington, Holloway and St Pancras. The [London address map](/map/london) shows their homes from 1851 to 1926.
 
-![St John’s Gate, Clerkenwell, 1880 — Dixon](../media/context/london-clerkenwell/st-johns-gate-clerkenwell-1880-dixon.jpg)
+### The Evanses and the Knechts
 
-| Person | Tree id | Notes |
-|--------|---------|--------|
-| [William Evans (London)](../people/william-evans-i289.md) | `I289` | Marriage to [Dorothea Knecht](../people/dorothea-knecht.md) **Q4 1878** (**F136**). Parents-in-law: [George Knecht](../people/george-knecht.md) (Germany) and [Eliza](../people/eliza-knecht.md) (Ireland). |
-| [Alfred Evans](../people/alfred-evans-i101.md) | `I101` | b. Holborn; m. [Annie Fensom](../people/annie-fensom-i291.md) **25 Dec 1912** (**F50**). |
-| [Annie Fensom](../people/annie-fensom-i291.md) | `I291` | Islington; wife of Alfred (**F50**). |
-| [Joseph Evans (c. 1914)](../people/joseph-evans-i99.md) | `I99` | Alfred & Annie’s son; m. [May Coolbear](../people/may-coolbear-i100.md) **~Aug 1940** (**F49**). |
-| [May Coolbear](../people/may-coolbear-i100.md) | `I100` | Daughter of [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md); m. Joseph **I99** (**F49**). |
-| [Joseph Evans (1940)](../people/joseph-evans-i18.md) | `I18` | b. 28 Aug 1940; spouse Helia (**F9**). |
-| [Rosina A Martin](../people/rosina-a-martin-i104.md) | `I104` | b. 1891 Orpington, Kent; daughter of [Peter Martin](../people/peter-martin-i596.md) and [Clara Webb](../people/clara-webb-i597.md); m. Archibald **28 Oct 1911** (**F51**); mother of May (**I100**). |
-| [Jacqueline Caroline Evans](../people/jacqueline-caroline-evans-i5.md) | `I5` | b. 13 Sep 1983 Camden; parents **F9**; m. Anthony Lewis **25 Jun 2012** (**F2**). |
+[Alfred Evans](../people/alfred-evans-i434.md), born in Shoreditch about 1821, was a house painter in Islington. He and [Catherine Burton](../people/catherine-burton-evans-i608.md) had a son William, born in Islington early in 1857. The tree takes him to be the [William Evans](../people/william-evans-i289.md) who worked in brass and whose family comes next. That is doubtful, because in the 1881 census the painter's son, a packing-case maker, is still at home while the brass worker is living with his wife.
 
-### London — Coolbear · Martin (Essex → Great War → Islington)
+In the last quarter of 1878 William married [Dorothea Knecht](../people/dorothea-knecht.md), who had been making artificial flowers since she was a child. Her father, [George Knecht](../people/george-knecht.md), was a Bavarian who stoked the furnaces at a gas works.
 
-| Person | Tree id | Notes |
-|--------|---------|--------|
-| [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md) | `I103` | b. **Mar 1892** Maldon; d. **1928** Hendon; RAF **125257**; medal and service dossier in `media/docs/`. |
-| [George Gridley Coolbear](../people/george-gridley-coolbear-i105.md) | `I105` | b. **1844** Hazeleigh; d. **1892**; m. Alma **1879** (**F52**). |
-| [Alma Newcomb](../people/alma-newcomb-i106.md) | `I106` | b. **~1854** Tolleshunt Knight; mother of Archibald. |
+Her mother, [Eliza](../people/eliza-knecht.md), was born in Ireland, and her maiden name is not known. The tree still carries an older identification of her as Eliza Glasscock of Bethnal Green. That is in doubt and marked as unconfirmed.
 
-Ascendants beyond **I105** (e.g. **COALBEAR** / **GRIDLEY** in JSON) are still **JSON-only** — add `people/` pages when parish or census images attach.
+William and Dorothea had twelve children, and one of them was called Alfred. The tree makes him the same person as our [Alfred Evans](../people/alfred-evans-i101.md), but he was probably someone else. Our Alfred was born in Clerkenwell on 2 February 1893, by the 1939 Register, and his father was entered at his wedding as William Evans, a horse dealer. Dorothea's Alfred was already 19 in April 1911, when he was a jeweller's assistant, and she had another son in May 1893.
 
-### Loose media docs (Evans-Spencer batch)
+The better candidate for our Alfred's parents is another couple, William Evans, an engraver, and Louisa Spencer, who married in Clerkenwell in 1891. Their son Alfred Edward William was born there on 25 December 1892. That is not proved either, and [Alfred's page](../people/alfred-evans-i101.md) sets out the case.
 
-Files that belong to the **Evans–Spencer** household but were not yet linked from person pages:
+Our Alfred was a carman, driving a horse and cart, when he married. By 1921 he was a costermonger, selling from a barrow.
 
-| File | Use |
-|------|-----|
-| [GRO birth index Evans children names Emma through Margaret England Wales.tif](../media/docs/GRO%20birth%20index%20Evans%20children%20names%20Emma%20through%20Margaret%20England%20Wales.tif) | Index capture for a run of **Evans** births — tie each line to **William** × **Louisa** children (or rule out) before quoting ages. |
-| [St Thomas Charterhouse marriage register 1865 pages 18-19 Norman French Spencer Evans.jpg](../media/docs/St%20Thomas%20Charterhouse%20marriage%20register%201865%20pages%2018-19%20Norman%20French%20Spencer%20Evans.jpg) | Parish register spread **1865**; **not** the **1891** civil marriage (**F136**) — read entry to see which **Spencer** / **Evans** couple it records, then link from the right person note. |
+### The Fensoms
 
-**Archibald Coolbear** has a dedicated evidence index on [his person page](../people/archibald-percy-coolbear.md) (core dossier + supplementary scans).
+On Christmas Day 1912 Alfred married [Annie Fensom](../people/annie-fensom-i291.md) at St David's, Islington. She had been born in Islington on 29 January 1893, the fourth of eleven children of [David William Fensom](../people/david-william-fensom-i292.md), a plumber, and [Minnie Flora Pope](../people/minnie-pope-i293.md), a shoemaker's daughter from Cranbrook in Kent. Annie made brushes at the Star Brush Company in Holloway. She died in Islington about February 1972.
 
-### London — Martin and Moran families outside the line
+Alfred and Annie's son [Joseph David Evans](../people/joseph-evans-i99.md) was born in Holborn about September 1914.
 
-[Thomas Martin](../people/thomas-martin-i229.md) (`I229`, son of [William Martin](../people/william-martin-i231.md)) and [Elizabeth Moran](../people/elizabeth-moran-i230.md) (`I230`, daughter of [William Moran](../people/william-moran-i232.md)) married on **25 May 1890** (**F113**). An older version of the tree made them Rosina’s parents, but the 1891 census places her in Orpington with Peter Martin and Clara Webb.
+### The Coolbears and the Martins
 
-A separate Moran household (**F116**) is that of [William Moran (St Neots)](../people/william-moran-i235.md) (`I235`) & [Hannah Walton](../people/hannah-walton-i234.md) — marriage **6 Sep 1868**. Children include [Elizabeth Moran (Holloway)](../people/elizabeth-moran-i233.md) (`I233`, not [Elizabeth `I230`](../people/elizabeth-moran-i230.md)), [William Walton](../people/william-walton-i241.md), [James Moran](../people/james-moran-i237.md), [Emma Moran](../people/emma-moran-i238.md), [Sarah Moran](../people/sarah-moran-i236.md), [Arthur Moran](../people/arthur-moran-i239.md), [Rose Moran](../people/rose-moran-i240.md).
+About August 1940 Joseph David married [May Coolbear](../people/may-coolbear-i100.md), born at Southend on 25 January 1916. Their son Joseph, who would marry Helia, was born in Holborn on 28 August 1940, days before the Blitz.
 
-**Civil registration and parish work:** London BMD indices, GRO ordering, and Islington/Holborn Catholic or Anglican registers should tie **I99** and **I100** to the same evidence style as the census and GRO records used to establish the [Dorothea Knecht](../people/dorothea-knecht.md) correction.
+May's father, [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md), was born at Maldon in Essex in March 1892. He was a chimney sweep who served at Gallipoli and in France, and became one of the first airmen of the Royal Air Force, number 125257. He died at Hendon in 1928. His page holds his medals and service papers.
 
----
+Archibald's parents were [George Gridley Coolbear](../people/george-gridley-coolbear-i105.md), born at Hazeleigh in 1844, and [Alma Newcomb](../people/alma-newcomb-i106.md), born at Tolleshunt Knights on 14 April 1855. They married in 1879, and George died in 1892, the year Archibald was born. George's own parents were [George Coolbear](../people/george-coolbear-i107.md), a carpenter whose name is also spelled Coalbear, and [Ann Gridley](../people/ann-gridley-i108.md). The generation before, [James Coolbear](../people/james-coolbear-i109.md) and [Elizabeth Rand](../people/elizabeth-rand-i110.md), is unconfirmed.
+
+May's mother was [Rosina Martin](../people/rosina-a-martin-i104.md), born at Orpington in Kent in about October 1890. She married Archibald at Prittlewell in Essex on 25 October 1911. She was the daughter of [Peter Martin](../people/peter-martin-i596.md), himself a master chimney sweep, and [Clara Webb](../people/clara-webb-i597.md).
+
+### Other families in the papers
+
+An older tree gave Rosina different parents: [Thomas Martin](../people/thomas-martin-i229.md), son of [William Martin](../people/william-martin-i231.md), and [Elizabeth Moran](../people/elizabeth-moran-i230.md), daughter of [William Moran](../people/william-moran-i232.md). They married on 25 May 1890. The 1891 census finds the baby Rosina at Orpington with Peter Martin and Clara Webb, so Thomas and Elizabeth were another family.
+
+A second Moran household also has pages here. [William Moran of St Neots](../people/william-moran-i235.md) married [Hannah Walton](../people/hannah-walton-i234.md) on 6 September 1868. Their children were [William Walton](../people/william-walton-i241.md), [another Elizabeth Moran](../people/elizabeth-moran-i233.md), born at Holloway, [James](../people/james-moran-i237.md), [Emma](../people/emma-moran-i238.md), [Sarah](../people/sarah-moran-i236.md), [Arthur](../people/arthur-moran-i239.md) and [Rose](../people/rose-moran-i240.md).
+
+Two scans were gathered while an older version of the tree had William Evans and Louisa Spencer as Alfred's parents, which now looks possible again:
+
+- [Marriage register of St Thomas Charterhouse, 1865](../media/docs/St%20Thomas%20Charterhouse%20marriage%20register%201865%20pages%2018-19%20Norman%20French%20Spencer%20Evans.jpg). It records Edward Spencer, a costermonger, marrying Eliza Thomas on 26 September, and Henry Evans, a railway clerk, marrying Eliza Harriet Cassidy on 18 October. Edward may have been Louisa's father.
+- [Page of a birth index for the surname Evans](../media/docs/GRO%20birth%20index%20Evans%20children%20names%20Emma%20through%20Margaret%20England%20Wales.tif), first names Emma to Margaret. None of the entries has been matched to our family.
+
+Papers on the Spencers are listed with the [Irish and Welsh sources](../sources/lewis-white-roche-ireland-corpus-cluster.md).
 
 ## Chile — Cerpa · Pérez (Región del Maule)
 
-![La Moneda Palace, Santiago](../media/context/chile-exile/la-moneda-palace-santiago.jpg)
+![La Moneda, the presidential palace in Santiago](../media/context/chile-exile/la-moneda-palace-santiago.jpg)
 
-Parents of [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md) (**F162**):
+Helia's family came from two parts of the Maule: Chanco, near the coast, on her father's side, and Parral and Linares, inland, on her mother's.
 
-| Person | Tree id | Vitals |
-|--------|---------|--------|
-| [Miguel Luis Cerpa González](../people/miguel-cerpa-gonzalez-i346.md) | `I346` | b. 1910 Chanco, Cauquenes; d. 1966 |
-| [Laurencia del Carmen Pérez Escobar](../people/laurencia-perez-escobar-i347.md) | `I347` | b. **16 Jul 1912** Parral, Linares (FamilySearch [GJ1B-GS3](https://www.familysearch.org/tree/person/details/GJ1B-GS3); an older pedigree gave 27 Mar 1910); d. **9 Dec 2002** Coquimbo |
-| [Miguel Antonio Cerpa Pérez](../people/miguel-cerpa-perez-i352.md) | `I352` | b. 1948; d. 2015-10-11 — **F162** with Helia |
-| [René Cerpa González](../people/rene-cerpa-gonzalez-i353.md) | `I353` | **F163** — brother of Miguel **`I346`** |
-| [Narciso Cerpa Gonzales](../people/narciso-cerpa-gonzales-i354.md) | `I354` | **F163**; b. 1912, d. 2009 |
-| [María Estela Pérez Escobar](../people/maria-perez-escobar-i382.md) | `I382` | b. 1915 — **F164**, sister of Laurencia |
-| Jorge Antonio Pérez Escobar | — | b. 1918 — **F164**, sibling (no person page yet) |
-| María Lucinda Pérez Escobar | — | b. 1919 — **F164**, sibling (no person page yet) |
+### Helia
 
-**Grandparents:** [Francisco Cerpa](../people/francisco-cerpa-i348.md) & [Ana González](../people/ana-gonzalez-i349.md) (**F163**); [Francisco Antonio Pérez Avejares](../people/francisco-antonio-perez-i350.md) (b. 1882) & [Soraida del Carmen Escobar Muñoz](../people/zoraida-escobar-i351.md) (b. 1885) (**F164**).
+[Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md) was born in Parral on 4 June 1943 and worked for the civil registry when Salvador Allende was president. After the coup of 1973 she was held in the national stadium in Santiago, where her name is on a [list of 405 women prisoners](../sources/estadio-nacional-mujeres-detenidas-2018.md). She found refuge in Rome and then in London.
 
-**Biographical context (2026):** [Helia's person page](../people/helia-cerpa-perez.md) now carries a full biographical narrative — Allende administration, **detention at the Estadio Nacional** (confirmed: "CERPA PEREZ HELIA DEL C" on the Corporación Estadio Nacional's list of 405 women prisoners, published *Cambio21* 31 Dec 2018; [source record](../sources/corpus/cambio21-405-mujeres-estadio-nacional-2018/source.yaml); [citation card](../sources/estadio-nacional-mujeres-detenidas-2018.md)), exile through Rome, resettlement in London, **formal prohibition from re-entering Chile** (confirmed: "Cerpa Pérez, Helia del Carmen" on page 12 of the *Sexto listado*, 15 July 1985, in *Cartilla del Retornado* Nº 3, Comité Pro-Retorno de Exiliados / Vicaría de la Solidaridad; [source record](../sources/corpus/cartilla-retornado-prohibicion-ingreso-1985/source.yaml); [citation card](../sources/corpus/cartilla-retornado-prohibicion-ingreso-1985/reference.md)), and decades of housing advocacy at the Ossulston Estate in Camden (documented in council minutes 2011–2023). **Story:** [Parral to Camden — Helia Cerpa-Pérez](../stories/helia-cerpa-perez-chile-exile-camden.md).
+In 1985 she was still on the [official list of people forbidden to enter Chile](../sources/corpus/cartilla-retornado-prohibicion-ingreso-1985/reference.md). By then she was married and living in London, where she went on to serve the tenants of the Ossulston Estate in Camden. She died in 2025. Her brother [Miguel Antonio](../people/miguel-cerpa-perez-i352.md) was born on 4 March 1948 and died on 11 October 2015.
 
-**Research direction:** Chilean **civil registration** (Registro Civil) for Maule and online finding aids for **Parral / Linares / Chanco / Cauquenes**; family photographs and obituaries under `media/` should be linked here when filed. No dedicated source record yet for the Maule civil line — when PDFs or scans land, ingest under `sources/corpus/<slug>/` and add a short citation card under `sources/`.
+### Her father's family, from Chanco
 
-**FamilySearch (2026):** Laurencia's tree person [GJ1B-GS3](https://www.familysearch.org/tree/person/details/GJ1B-GS3) yielded full names, corrected birth date, death date and place (Coquimbo), parent surnames (Avejares, Escobar Muñoz), and two additional siblings (Jorge Antonio, María Lucinda). Civil registration images are the next step — browse by **comuna** in FamilySearch catalog, match parents in civil or parish books, then order **certificados** from the correct oficina or use the historical civil archive where applicable.
+[Miguel Luis Cerpa González](../people/miguel-cerpa-gonzalez-i346.md) was born at Chanco, in Cauquenes, and died in 1966. The family gave his birth year as 1910. He is probably the Manuel Antonio Cerpa González in the Chanco birth index for 1912, though a second Cerpa and González couple married there at about the same time.
 
-### Chile FS priority (Nov 2026)
+His parents, [Francisco Cerpa](../people/francisco-cerpa-i348.md) and [Ana Delia González](../people/ana-gonzalez-i349.md), married at Chanco in [1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md). Their other children were [René](../people/rene-cerpa-gonzalez-i353.md), whose dates are unknown, and [Narciso](../people/narciso-cerpa-gonzales-i354.md), who died in 2009. Narciso's birth is given as 1912 too, which has still to be checked. [Juana de Dios](../people/juana-de-dios-cerpa-gonzalez.md), also in the index for 1912, may have been a daughter.
 
-| Line | Status | Next action |
-|------|--------|-------------|
-| **Cerpa (I348)** | [1909 index](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md); **two** **1887** homonyms [113](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md) / [119](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md) — [reference](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md). **F267** **unconfirmed** | **matrimonio 59** |
-| **González (I349)** | Marriage index **González Torres, Ana Delia**; **1889/267** off-index — FS film chain **missing** 1889 págs. **90–91** (only **1887** at ARK after pos **59**) · [audit](../research/chanco-acta-image-audit-2026.md) | **SRCEI** / **matrimonio 59**; **F251** via proved parents |
-| **Pérez (I350)** | Parish baptism [6DZ1-RX9Z](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md) — father **Manuel Jesús**, not tree “Tránsito” | Parral **Linares, Chile** civil/parish browse; disambiguate from FS “Parral, Peru” noise |
-| **Escobar (I351)** | **1886 Linares baptism** names **Sofanor Escobar** × **Lorenza Muñoz** ([corpus](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md)); not Felipe I708. Felipe line: 1786/1746 baptism indexes filed. | Parral **matrimonio** index for Francisco × Soraida; centre image for Linares baptism ARK |
+Francisco's parents are uncertain. He may have been a son of [Juan de Dios Cerpa](../people/juan-de-dios-cerpa-chanco.md) and [Rosa Mercedes Cancino](../people/rosa-mercedes-cancino-chanco.md). Two boys called Francisco Antonio Cerpa were also born at Chanco in 1887, to other parents ([first](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc113-candidate.en.md), [second](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-francisco-antonio-cerpa-birth-1887-insc119-candidate.en.md)), and neither has been tied to him.
 
-CLI: `python3 scripts/fs_search.py check` then `records` / `detail` / `fetch` (token in `scripts/fs_search.py`).
+Ana Delia appears in the marriage index as González Torres, which suggests that her mother was a Torres. The tree gives her parents as [Juan González Cárdenas](../people/juan-gonzalez-cardenas-1838.md) and [María Ynes Parra](../people/maria-ynes-parra.md). That is unconfirmed, and the name Torres does not fit it. The full record of the 1909 marriage should name both sets of parents.
 
-### Online research (Chile) — Maule & national
+### Her mother's family, from Parral and Linares
 
-| Resource | URL | Use |
-|----------|-----|-----|
-| FamilySearch — Chile online records hub | https://www.familysearch.org/en/wiki/Chile_Online_Genealogy_Records | Portal to civil, church, cemetery collections and wiki articles |
-| FamilySearch — Chile civil registration (how to + collections) | https://www.familysearch.org/en/wiki/Chile_Civil_Registration | Background from **1885**; locality catalog paths `CHILE, [PROVINCIA], [COMUNA] - CIVIL REGISTRATION` |
-| FamilySearch — collection **Chile, Civil Registration** | https://www.familysearch.org/search/collection/1630787 | Indexed images (coverage varies; some film **only at FamilySearch Center / affiliate library**) |
-| FamilySearch — Chile baptisms / marriages / deaths (indexes) | https://www.familysearch.org/search/collection/1520549 · https://www.familysearch.org/search/collection/1520558 · https://www.familysearch.org/search/collection/1520559 | **Index only** — use to find film references, then catalog |
-| FamilySearch — Chile cemetery records | https://www.familysearch.org/search/collection/1428897 | Burials; may help for **d. 1966** (Miguel) and **~2002** (Laurencia) if included |
-| FamilySearch wiki — **Parral** (Linares) | https://www.familysearch.org/es/wiki/Comuna_de_Parral,_Linares,_Chile_-_Genealog%C3%ADa | Local civil **1885–1932** (catalog), parish **1819–1920** (film); Pérez / Escobar events in **Parral** |
-| FamilySearch wiki — **Chanco** (Cauquenes) | https://www.familysearch.org/es/wiki/Comuna_de_Chanco,_Cauquenes,_Chile_-_Genealog%C3%ADa | Civil **1885–1932**, parish **1781–1908** (catalog); Cerpa **b. 1910 Chanco** |
-| FamilySearch wiki — **Cauquenes** (provincial city) | https://www.familysearch.org/en/wiki/Cauquenes,_Cauquenes,_Chile_Genealogy | Nearby parish civil jurisdictions if ancestors registered there |
-| Archivo Nacional — **Archivo Regional del Maule** (Talca) | https://www.archivonacional.gob.cl/archivo-regional-del-maule-arm | Regional state documentation; contact **archivoregionaldelmaule@archivonacional.gob.cl** for holdings that overlap family history |
-| Registro Civil — portal | https://www.registrocivil.gob.cl/ | Modern certificates; wiki notes **ClaveÚnica** / **RUN** for online genealogical extracts where policy allows |
-| Ministerio de las Culturas — **Archivo Histórico del Registro Civil** (1885–1981) | https://www.monumentos.gob.cl/monumentos/monumentos-historicos/documentos-emitidos-anos-1885-1981-contenidos-archivo-historico | National historical civil archive (monument; institutional pointer for deep civil series) |
-| **Chanco index — Cerpa / González marriages (1900, 1909)** | [source card](../sources/chanco-index-cerpa-gonzalez-marriages-1900-1909.md) · DGS 004702560 |
-| **Chile Maule research — without FamilySearch** | [research/chile-maule-civil-records-without-familysearch.md](../research/chile-maule-civil-records-without-familysearch.md) · local index + SRCEI orders |
+[Laurencia del Carmen Pérez Escobar](../people/laurencia-perez-escobar-i347.md) was born at Parral in 1912 and died at Coquimbo on 9 December 2002. The [birth index](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md) confirms the year. The day, 16 July, comes from a [shared online family tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md). An older family record had 27 March 1910.
 
-**Subscription mirrors (same civil 1885–1903 tranche as often republished):** [Ancestry Chile civil registration](https://www.ancestry.com/search/collections/9812), [MyHeritage Chile civil registration](https://www.myheritage.com/research/collection-30168/chile-civil-registration-1885-1903) — useful if you already subscribe; coverage is incomplete vs full municipal books.
+She had a sister, [María Estela](../people/maria-perez-escobar-i382.md), born in 1915. The same online tree adds Jorge Antonio, born in 1918, and María Lucinda, born in 1919.
 
----
+Her mother, [Soraida del Carmen Escobar Muñoz](../people/zoraida-escobar-i351.md), also written Zoraida, was born on 25 November 1885. She was baptised at Linares on 25 April 1886. The [baptism](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md) names her parents as [Sofanor Escobar](../people/sofanor-escobar-linares.md) and [Lorenza Muñoz](../people/lorenza-munoz-i749.md). An earlier version of the tree made her a daughter of [Felipe Escobar](../people/felipe-escobar-1810.md).
 
-### Surname studies
+Her father, [Francisco Antonio Pérez Avejares](../people/francisco-antonio-perez-i350.md), is harder to place. The online tree has him born in 1882. A Francisco Antonio Pérez was [baptised at Parral in 1879](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md), the son of a Manuel Jesús, and may or may not be the same man. The tree gives his parents as [Valentín Pérez](../people/valentin-perez-1827.md) and [Rosario González](../people/rosario-gonzalez-valentin-wife.md). No record names him as their son.
 
-- [Evans](surname-evans.md) — Welsh patronymic from *Ifan* (John); 2nd most common in Wales
-- [Coolbear](surname-coolbear.md) — Colbia → Coolbar → Colbear → Coolbear; hyper-local Essex cluster
-- [Lewis](surname-lewis.md) — Welsh patronymic from *Llywelyn*
+## Read more
 
----
+- [The Evans of Clerkenwell and Islington](../stories/evans-islington-clerkenwell.md): the London families, street by street
+- [Chimney Sweep to the Founding of the RAF](../stories/coolbear-essex-gallipoli-raf.md): Archibald Coolbear, from Essex to Gallipoli and the Western Front
+- [Parral to Camden](../stories/helia-cerpa-perez-chile-exile-camden.md): Helia's whole life
+- [Her Name on the List](../stories/helia-estadio-prohibicion-piquete.md): Helia's imprisonment, the ban on her return and the London picket of Pinochet
+- The surnames [Evans](surname-evans.md), a Welsh name from *Ifan* (John) and the second most common in Wales; [Coolbear](surname-coolbear.md), found in one corner of Essex, where Colbia became Coolbar, Colbear and Coolbear; and [Lewis](surname-lewis.md), from the Welsh *Llywelyn*
 
-## Related
+## Open questions
 
-- [Ireland / Roche / White cluster](../sources/lewis-white-roche-ireland-corpus-cluster.md) — Louisa Spencer context
+- Who were Francisco Cerpa's and Ana Delia González's parents?
+- Was the Francisco Antonio Pérez baptised in 1879 Laurencia's father, and where did he marry Soraida Escobar?
+- What was the maiden name of Dorothea Knecht's Irish mother?

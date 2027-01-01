@@ -16,23 +16,30 @@ children:
   - abraham-glasscock-i602
 ---
 
-# Abraham Glascock (~1703–~1738)
+# Abraham Glascock
 
-**Abraham Glascock** (early-18th-century spelling) married in **1733** at **Bishop’s Stortford**. He was the father of **[Abraham Glasscock](abraham-glasscock-i602.md)** (bapt. 1735), who in turn married **Mary Thompson** and fathered **[John Glasscock](john-glasscock-i600.md)**.
+Abraham Glascock lived and died at Bishop's Stortford in Hertfordshire in the first half of the 18th century. He was the father of the [Abraham Glasscock](abraham-glasscock-i602.md) who moved to London. The tree shows the family as forebears of Dorothea Knecht through [Eliza Sarah Glasscock](eliza-knecht.md), a link that is very doubtful.
+
+## Life
+
+He was probably the Abraham baptised at St Michael's, Bishop's Stortford, on 16 February 1703, the son of [Philip Glascock](philip-glascock-i767.md). The mother is not named in the index.
+
+On 4 June 1733 he married [Jane Bawcock](wife-of-abraham-glascock-i605.md). Their children were baptised at St Michael's. A first son called Abraham was baptised in the autumn of 1733 and buried on Christmas Day that year. The Abraham who grew up was baptised on 8 October 1735.
+
+An Abraham Glascock was buried at Bishop's Stortford on 17 November 1738. If this was the father, he was about 35.
 
 ## Family
 
-- Parents: [Philip Glascock](philip-glascock-i767.md), unconfirmed (the 1703 index baptism names him as father; the mother is not named in that entry).
-- Wife: [Jane Bawcock](wife-of-abraham-glascock-i605.md), married **4 June 1733** according to the index.
-- Son: [Abraham Glasscock](abraham-glasscock-i602.md).
+- Father: [Philip Glascock](philip-glascock-i767.md), unconfirmed
+- Wife: [Jane Bawcock](wife-of-abraham-glascock-i605.md), married 4 June 1733
+- Son: [Abraham Glasscock](abraham-glasscock-i602.md), whose page lists his brothers and sisters
 
 ## Evidence
 
-- **Baptism, St Michael's, Bishop's Stortford, 16 February 1703.** The FamilySearch index names Philip Glascock as father. The mother is not named in the index entry. The register image is held on site and has not been read. Corpus: [Glascock family, Bishop's Stortford 1703–1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md).
-- **Marriage to Jane Bawcock, 4 June 1733.** The index names the couple. The place is not shown in the index detail. The children's baptisms at St Michael's, 1733–1736, name Abraham and Jane as parents.
-- **Burial, Bishop's Stortford, 17 November 1738.** The index names an Abraham Glascock. The detail does not clearly tie the burial to this Abraham, so the death date is probable only. Same corpus bundle.
+- [Glascock baptisms, marriage and burials at Bishop's Stortford, 1703 to 1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md), from an index. The register pages have not been seen.
 
 ## Open questions
 
-- **Father (unconfirmed).** The 1703 baptism names Philip. A child Abraham baptised in 1724 names Philip and Sarah, which suggests Sarah was Philip's wife. That link is not confirmed for 1703.
-- **Identity of the 1733 groom.** He is probably this Abraham. The index does not name his parents in the marriage entry.
+- Was the man who married in 1733 the child baptised in 1703? He is the only Abraham Glascock of the right age found in the parish, but the marriage entry does not name his parents.
+- Who was his mother? An Abraham baptised in 1724 had parents called Philip and Sarah, so she may have been Sarah. That later baptism also raises a doubt, because it may mean the boy of 1703 had died.
+- Was the man buried in 1738 this Abraham? The index gives nothing to tie him to Jane or the children. A son Richard was baptised in 1739, which would have been after his father's death.

@@ -1,0 +1,25 @@
+id: saginashvili-kakheti-rising-1812
+title: "The Saginashvili of Kakheti and the rising of 1812: lists of rebels, exiles and men who fled, 1801-1820"
+remote:
+  webpage_url: "https://archive.org/details/aktysobrannyekavkazskojarheografichesko87"
+fetches:
+- kind: image
+  at: '2027-01-01T00:00:00Z'
+  note: "Akty, vol. 6 part 1 (Tiflis, 1874), pp. 97, 104, 115, archive.org aktysobrannyekavkazskojarheografichesko87. Vols 1, 2 and 5 read in machine text, with vol. 5 p. 466 checked on the page."
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Prince Bagrat, Akhali Motkhroba (New Story), ed. N. Berdzenishvili (Tbilisi, 1941), pp. 134 and 198, https://dspace.nplg.gov.ge/handle/1234/427780. PDF not kept."
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "Russian State Historical Archive catalogue, https://fgurgia.ru, file titles searched with scripts/rgia_search.py. Archive of the State Council, vol. 4: contents lists at runivers.ru."
+files:
+  reference: reference.md
+  images:
+  - akty-vol6-1-p097.jpg
+  - akty-vol6-1-p104.jpg
+  - akty-vol6-1-p115.jpg
+  - bagrat-1941-p134.jpg
+  - law8-p088-dimitri-1791.jpg
+  - law8-p737-dimitri-1801.jpg
+  - law5-p137-gogia-isak-1781.jpg
+  - law5-p138-gogia-isak-1781.jpg

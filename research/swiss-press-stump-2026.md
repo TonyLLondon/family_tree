@@ -37,6 +37,17 @@ Romandie newspapers and directories; many hits are address-book noise — filter
 - https://www.scriptorium.ch/zoom/360940/view — *Journal de Morges*, 1900-10-16
 - https://www.scriptorium.ch/zoom/170205/view — *Indicateur vaudois* 1901 (large directory; verify in-document match)
 
+## Marriage notice, 1908–1910 (searched 31 December 2026)
+
+No notice of the marriage of Étienne Stump and Henriette Bottin was found.
+
+- **Scriptorium:** `Stump Bottin`, `Henriette Bottin`, `Bottin Téhéran`, `Stump Téhéran`, `Etienne Stump`, `Stump dentiste Perse`, `Stump mariage Aubonne`, 1907–1912. Only the three family notices already held: 7 April 1908, March 1910 and November 1911 (son Théodore's birth, also printed at Aubonne, Bière and in *L'ami de Morges*). `Stump` alone in 1909 gives 30 or more hits, which were not opened.
+- **Le Temps:** `Stump Bottin` and `Stump Téhéran`. The 1909 hits are the Interlaken newspaper seller.
+- **Gallica:** `"Mlle Bottin" Téhéran` gave nothing relevant on the first page. A search with both surnames failed to load, so Gallica is not a full negative.
+- **DIGAR (Reval):** two searches returned only the site's empty page. Not a negative.
+
+**When they married.** The Yverdon notice of April 1908 names "Monsieur Etienne Stump, à Téhéran" alone. The Reval papers' notice for Louise Stump, March 1910, names Dr Etienne Stump **and wife** in Tehran ([2005 report](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)). That is contemporary support for the family's date of 1909.
+
 ## e-newspaperarchives.ch
 
 Still blocked until `cf_clearance` on profile `enewspaper` or working CapSolver `AntiCloudflareTask` proxy string.

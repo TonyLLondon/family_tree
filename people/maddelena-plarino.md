@@ -2,7 +2,7 @@
 name: Maddelena Plarino
 treeId: I124
 gedcom: "@I124@"
-born: 1736
+born: 1736-09-04
 birth_place: Zara, Dalmatia
 died: BEF 1811
 sex: female
@@ -17,17 +17,21 @@ mother: margherita-canova
 
 # Maddelena Plarino
 
-Maddelena Plarinò was born in Zara, Dalmatia, in 1736. The register gives her birth as 4 June, though the month is uncertain. She was baptised at the Duomo a few days later. Her father was Don Pietro Plarinò and her mother was Margherita Canova, the daughter of the late Giovanni Maria Canova. She was named Maddalena, probably after one of her godmothers, whose surname is unclear. Her other godparent was Tomaso Franceschi, of a family of standing in Zara.
+Maddalena Plarinò of Zara was the wife of the lawyer [Luigi Addobbati](luigi-anzolo-alloisio-addobbati.md) and the mother of [Dr Pietro](dr-pietro-addobbati.md) and [Vincenzo Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md). Later records write her surname Plavino or Plavina.
 
-On 4 April 1766 she married [Luigi Anzolo Alloisio Addobbati](luigi-anzolo-alloisio-addobbati.md) at Zara. The wedding took place in the bride's house, with a dispensation from banns. She was about thirty.
+## Life
 
-She had died before 1811. In the entry for her son Vincenzo's marriage that year she is called the late *fù* Maddalena Plavina, the spelling used by that register.
+She was [born in Zara on 4 September 1736](../sources/corpus/1736-birth-maddalena-plarino-zara/reference.md), the second daughter of [Pietro Plarinò](pietro-plarino.md) and [Margherita Canova](margherita-canova.md). Don Giovanni Marinovich baptised her in the cathedral on 28 October. Her godparents were Tomaso Franceschi and a Signora Maddalena Tipaldi, whose first surname is hard to read.
 
-Her parents' family papers are kept in the Dalmatian archive, where the inventory calls her Maddalena Canona. That name takes her mother's surname, Canova, rather than her father's.
+Her father made his will when she was ten, and he was dead by November 1751.
+
+On 26 April 1766 she [married Luigi Addobbati](../sources/corpus/1766-marriage-addobbati-plarino-zara/reference.md) in her own house, without banns. She was twenty-nine and he was twenty-one. The witnesses were two physicians.
+
+She was dead by 25 February 1811, when [her son Vincenzo's marriage entry](../sources/corpus/1811-marriage-addobbati-coltelli-zara/reference.md) calls her "fù Maddalena Plavina", the late Maddalena.
 
 ## The family house
 
-An 1897 guide to Zara records a "house of the Plavinò, then of the Addobbati" at civic number 18, the second on the left in the Calle del Paradiso, today's Ulica Federica Grisogona. The two names follow Maddalena's own path from her father's family into her husband's. No record found so far says that she lived in this house, or that her wedding in "the bride's house" took place there.
+An 1897 guide to Zara records a "house of the Plavinò, then of the Addobbati" at number 18, the second on the left in the Calle del Paradiso, today's Ulica Federica Grisogona. The two names follow Maddalena's path from her father's family into her husband's. No record found so far says that she lived in this house, or that her wedding took place there.
 
 ![The Calle del Paradiso on the 1911 Baedeker plan of Zara, with the approximate place of the house circled](../media/context/zara-town-plan/baedeker-1911-zara-plavino-house.jpg)
 
@@ -35,15 +39,16 @@ The likely site today is the yellow house numbered 3, judged by its place in the
 
 ## Family
 
-Her husband was Luigi Anzolo Alloisio Addobbati. Her father, Pietro Plarinò, was styled Don in her baptism. Her mother was [Margherita Canova](margherita-canova.md). Her older sister was Maria Domenica Plarinò, born in 1734. Her children were [Vincenzo Giovanni Domenico Valentino Addobbati](vincenzo-giovanni-domenico-valentino-addobbati.md), [Dr. Pietro Addobbati](dr-pietro-addobbati.md) and a daughter, Margarita, named in the family inventory.
-
-## Open questions
-
-Who was the godmother named Maddalena, and what was her surname? The register also does not make clear which curate baptised her.
+- Parents: [Pietro Plarinò](pietro-plarino.md) and [Margherita Canova](margherita-canova.md)
+- Sister: Maria Domenica, [born on 25 September 1734](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Maria%20Domenica%20Plarin%C3%B2%20Zara%201734.jpg). As Domenica she signed a marriage contract with Lorenzo Scarpi on 14 July 1752. Her heirs divided her property on 23 December 1811.
+- Husband: [Luigi Addobbati](luigi-anzolo-alloisio-addobbati.md)
+- Children: [Dr Pietro](dr-pietro-addobbati.md), born 1769; [Vincenzo](vincenzo-giovanni-domenico-valentino-addobbati.md), born 1776; and Margherita, who married Matteo Tironi
 
 ## Evidence
 
-- Baptism register, Duomo di Zara, June 1736 ([reference](../sources/corpus/1736-birth-maddalena-plarino-zara/reference.md)).
-- Marriage register, page 163, 4 April 1766 ([reference](../sources/corpus/1766-marriage-addobbati-plarino-zara/reference.md)).
-- Baptism of her older sister Maria Domenica Plarinò, Zara, 1734, which is an untranscribed image ([image](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Maria%20Domenica%20Plarin%C3%B2%20Zara%201734.jpg)).
-- Dalmatian family papers, HR-DAZD-342 ([corpus](../sources/corpus/dazd-addobbati-family-fonds/)).
+- Her baptism, her marriage and her son's marriage: linked above
+- [The Addobbati family papers](../sources/corpus/dazd-addobbati-family-fonds/), with her parents' marriage contract, her father's will and her sister's contract. The inventory calls her Maddalena Canona, after her mother.
+
+## Open questions
+
+- When did she die? It was after 30 January 1776, when Vincenzo was born.

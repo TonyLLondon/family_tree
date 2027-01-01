@@ -25,3 +25,7 @@ Working notes moved off [the person page](../../people/robert-roche.md). They ha
 **Contradictions noticed (not resolved):**
 - The 1631 birth is paired with a 1631 claim about John Roche sitting in the Confederate Parliament, which did not meet until 1642 (see above).
 - Robert's marriage is dated "~1660s", while his son Stephen is dated "~1660" (see the [Stephen O'Moore Roche notes](stephen-omoore-roche.md)).
+
+## Added 31 December 2026
+
+The page now puts the marriage around 1660, because Stephen's birth is estimated at about 1660. The earlier "around the 1660s" could not be right with that birth date. Both are estimates.

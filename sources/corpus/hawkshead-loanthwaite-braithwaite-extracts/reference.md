@@ -73,9 +73,31 @@ Source: *A List of the Lancashire Wills Proved within the Archdeaconry of Richmo
 - "Brathwaite, George, of Loanthwayte in Claife, F, 1726"
 - "Brathwayte, William, of Loanthwaite, F, 1739" (p. 40)
 
-"F" is the deanery of Furness. The earlier volume (vol. 10, to 1680) has no Braithwaite of Loanthwaite. The wills are on FamilySearch film DGS 8226792 (Furness, B, 1681–1748). The film refused access on 30 December 2026 and the wills have not been read.
+"F" is the deanery of Furness. The earlier volume (vol. 10, 1457–1680, p. 45) has "Bratwhat, Bryan, of Lounthwaite, parish Haukeshead, F, 1613" and "Brathwayt, Reynold, of Louthwait, F, 1623". Volume 13 also has "Brathwayte, George, of Highwray, parish of Hawkshead, F, 1709". No Mathew Braithwaite appears in either volume's lines for the surname as far as the machine text can be read. The wills are on FamilySearch film DGS 8226792 (Furness, B, 1681–1748). The film refused access on 30 December 2026 and the wills have not been read.
 
 FamilySearch indexes one 1698 Quaker burial in several copies: George Brathwaite, died 10 and buried 11 July (6D7L-P1GC, JDCC-HY6), or the same days of "May" (6X86-1SDL, 6XJM-VRHV), the "fifth month" misreading again. One copy, 6XJM-VRHV, links him to another George as parent or child.
+
+## Lancashire Archives catalogue
+
+[LANCAT](https://archivecat.lancashire.gov.uk/), read on 30 December 2026. These are catalogue entries. None of the documents has been read.
+
+| Reference | Date | Entry |
+|---|---|---|
+| WRW/F/R315E/8 | 28 July 1613 | Bryan Braithwaite, "Lonnthwait/Lonnthwaite", Hawkshead: will, inventory |
+| WRW/F/R316C/51 | 1622 | Reynold Brathwayt, Lonthwait, Hawkshead: will |
+| WRW/F/R319B/22 | 30 July 1698 | George Brathwayte or Brathwaite, yeoman, Loanthwayte: will, codicil, inventory, administration bond |
+| ARR/4/2/2/P81 | 1698 | George Braithwaite, yeoman, Loanthwaite: registered copy of the will |
+| WRW/F/R321C/8 | 21 November 1726 | George Braithwaite, yeoman, Loanthwayte in Claife: will, inventory, administration bond |
+| WRW/F/R321C/34 | 11 February 1739 | William Brathwayte, Loanthwaite: will, inventory, administration bond |
+| DDX 369/18 | 6 June 1676 | Arbitration between James Braithwaite of Loanethwaite and Edward Keane, over land in Hawkshead |
+| DDMC 22/24 | 28 September 1690 | Quitclaim: James Braithwaite of Loanthwaite and others, land in Kirkby Ireleth and Dalton |
+| DDSA 31/11 | 1734 | Bloomsmithy rents of Wrayes, Tockhow and Lonethwaite |
+| QSP/592/23 | 1684/5 | Conventicle in the house of George Braithwaite of High Wray, husbandman |
+
+- George's will is dated nineteen days after the Quaker burial of 11 July 1698. That settles him as the man buried, by name and date.
+- Bryan's will follows his burial of 23 May 1613.
+- The parish register buries a "Regnald" Braithwaite on 12 January 1622/3, which fits Reynold's will. Reynold, son of Bryan, was baptised in February 1584/5. Two likely sons of Bryan at Loanthwaite, Mathew and Reynold, support reading the Bryan of the 1580s baptisms as Bryan of Loanthwaite. Other Reynold Braithwaites lived in the parish.
+- No deed naming George, Agnes, Mathew or Bryan of Loanthwaite was found. The National Archives catalogue gives two wills from the parish in the 1650s, Agnes, widow (PROB 11/235/420, 1654) and James (PROB 11/252/136, 1656), with no hamlet named. It also lists a survey or rental group of 1560–1561 covering "Lonthwaite" (DL 30/80/1086).
 
 ## FamilySearch index
 
@@ -104,8 +126,14 @@ FamilySearch indexes one 1698 Quaker burial in several copies: George Brathwaite
 - **John and Mary as Ann's brother and sister: probable.** Their parents' names match, but the index gives no residence.
 - **The Agnes buried in 1679: probably [Agnes Benson](../../../people/agnes-benson.md).** Agnes of Loanthwaite was alive until 1694. Other Georges in the meeting could have had a wife Agnes.
 
+## Published accounts checked
+
+- The [Braithwaite Family Organization](https://www.braithwaiteclan.com/histories/early-history) quotes G. E. Braithwaite's 1965 family history, which mentions Braithwaites "who lived for generations at Loanthwaite" but does not trace them. Its published line is a different one, from Ambleside.
+- The same page quotes E. J. Satterthwaite, *Records of the Friends' Burial Ground at Colthouse* (1914). George Braithwaite of Townend sold the first ground there and was probably the George buried in 1681/2. That separates the 1682 burial from George of Loanthwaite and George of High Wray. The book itself has not been read: HathiTrust gives limited view only, and its search returned nothing readable.
+- No published abstract of the wills of Bryan, Reynold or George was found.
+
 ## Open gaps
 
 - Baptism and parents of George of Loanthwaite.
-- Whether the George buried in July 1698 was the testator of 1698, or a son of the same name.
+- The contents of the wills of Bryan (1613), Reynold (1622) and George (1698), which may name Mathew, Agnes and Ann.
 - Agnes's own parents. She was a Braithwaite before marriage if the 1650 entry is hers. Agnes, daughter of Mathew of Loanthwaite, baptised in 1622, is the best candidate, by name, hamlet and age only. The tree links [Mathew](../../../people/mathew-braithwaite-of-loanthwaite.md) and [Margaret](../../../people/margaret-wife-of-mathew-braithwaite.md) as her likely parents, marked unconfirmed.

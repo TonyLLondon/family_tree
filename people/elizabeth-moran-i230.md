@@ -22,4 +22,3 @@ Another [Elizabeth Moran](elizabeth-moran-i233.md), born in the same year at Hol
 
 - [1891 census, Orpington](../sources/corpus/1891-census-martin-orpington/reference.md): Rosina as an infant with Peter and Clara Martin.
 - Her birth, father and marriage come from the family tree, and no register entry for them is held.
-- Tree id: I230; marriage F113, parents' union F115.

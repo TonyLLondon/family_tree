@@ -36,3 +36,22 @@ Working notes moved off [the person page](../../people/david-griffiths-llywel.md
 - David's parents — a baptism record at Llywel parish (~1774–1778) would name his father and push back to Gen 8. No indexed christening found in FamilySearch. Register images are restricted to FamilySearch Centers. See [wishlist](../../sources/wishlist/griffiths-davies-welsh-line.md).
 - Son John (1816) — no further trace. Did he die young, or leave Llywell?
 - Burial confirmation — the 1857 burial record `KCVB-F2X` needs parish confirmation via a FamilySearch Center visit.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+- Who were David's parents? A christening at Llywel around 1774 to 1778 would name his father, but no indexed christening has been found. It would also push the line back to Generation 8. Register images are restricted to FamilySearch Centers. See the [wishlist](../../sources/wishlist/griffiths-davies-welsh-line.md).
+- What became of John, christened at Llywel in 1816? No further trace has been found. Did he die young, or leave Llywell?
+- Which parish holds David's burial of 12 December 1857? The register image is restricted, so the parish has not been confirmed.
+
+### Evidence
+
+- [Marriage of David Griffiths and Margaret Davies, Llywell, 1815](../../sources/corpus/1815-marriage-david-griffiths-margaret-davies-llywell/transcription.md) (Llywel parish register, Church of England; FamilySearch KCV1-ND7; image 3:1:S3HY-6WN9-MKB, restricted to FamilySearch Centers)
+- [Christening of John Griffiths, Llywel, 1816](../../sources/corpus/1816-christening-john-griffiths-llywel/transcription.md) (Wales Births and Baptisms; FamilySearch FM9R-44Q)
+- [Non-conformist baptisms at Saron Independent, Llywell, 1828 and 1830](../../sources/corpus/1830-baptism-thomas-griffiths-saron-llywell/transcription.md) (TNA RG4/1725; father David, mother Margaret)
+- [1841 census, Tresgob, Llywell](../../sources/corpus/1841-census-griffiths-household-llywell/transcription.md)
+- [1851 census, Bishop Town, Llywell](../../sources/corpus/1851-census-griffiths-household-llywell/transcription.md)
+- Burial, 12 December 1857, Brecknockshire registers (probable)

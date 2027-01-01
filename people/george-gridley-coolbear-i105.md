@@ -14,61 +14,55 @@ children:
 
 # George Gridley Coolbear
 
-George Gridley Coolbear—earlier registers spell the cluster Coalbear or Colbear—is the Essex grandfather who connects Hazeleigh to [Archibald](archibald-percy-coolbear.md)'s Great War dossier and, downstream, [May](may-coolbear-i100.md) and the Evans line. Born in 1844 in Hazeleigh, he married [Alma Newcomb](alma-newcomb-i106.md) in 1879 and died in 1892, still on the cusp of seeing his son grow to enlist.
+George Coolbear pasted bills and hawked fruit in the Essex town of Maldon. His sight was poor and so was he, yet the local papers show him pulling two children out of the tide and putting out a house fire. He was the father of [Archibald Percy Coolbear](archibald-percy-coolbear.md) and the grandfather of [May Coolbear](may-coolbear-i100.md), who married into the Evans family of London. Older records also spell the surname Coalbear or Colbear.
 
-His parents were George Coolbear (earlier spelled "Coalbear"), a journeyman carpenter from Hazeleigh, and Ann Gridley from Tillingham on the Dengie Peninsula. The 1851 census captures the family at Butt Lane, Maldon, with George Gridley (age 6), his brother Samuel Olonzo, and infant sister Elizabeth Ann.
+## Early life
 
-## Life
+He was born at Hazeleigh, near Maldon, in 1844. His father, [George](george-coolbear-i107.md), was a journeyman carpenter from that village. His mother, [Ann Gridley](ann-gridley-i108.md), came from Tillingham, and he had her surname as his second name. In 1841 his parents, both 15, had been living in the same hamlet, Bicknacre in Danbury. George was learning carpentry and Ann was a farm servant.
 
-George was born at Hazeleigh, Essex, in 1844. His father George was a journeyman carpenter.
+In the [1851 census](../media/docs/1851-census-coolbear-household-butt-lane-maldon-ho107-1778.jpg) the family was in Butt Lane, Maldon. George was 6, his brother Samuel Olonzo was 4 and his sister Elizabeth Ann was a baby.
 
-In 1851, aged 6, he was living with his parents and siblings at Butt Lane, St Peter, Maldon. His brother Samuel Olonzo (4) and infant sister Elizabeth Ann were also in the household.
+By 2 April 1871 he was already a widower, at 26. The [1871 census](../media/docs/1871-census-coolbear-lodger-wantz-road-maldon-rg10-1674.jpg) has him as a bill poster, lodging at the Star inn at Maldon with no family beside him. The name of his first wife is not known. Two children who were with him ten years later, Ellen Alice, born about 1868, and Charles, born about 1871, were most likely hers.
 
-By 1881 he was living at Fambridge Road, All Saints, Maldon, working as a bill poster and hawker, an itinerant tradesman pasting advertisements and selling goods. Alma assisted in the trade.
+## The rescue
 
-In September 1877 he rescued two children, five-year-old Charles Brewster and his 14-year-old sister, from drowning near the Beeleigh butts, despite his poor eyesight. The *Essex Newsman* reported the rescue and suggested he deserved "something more substantial than the honour of so good a deed." Two weeks later George wrote a letter to the editor defending his role after the elder child contested his account. He offered to produce "seven or eight witnesses."
+One day in late August 1877 some children were playing by the water near the Beeleigh butts. Charles Brewster, aged 5, got out of his depth as the tide came up the dyke, and stuck in the mud. His sister, 14, went in after him and was caught as well. George came up and, although "the weakness of his vision" slowed him, brought both to shore. The *Essex Newsman* of 1 September ran the story as a ["Gallant Rescue from Drowning"](../media/docs/1877-essex-newsman-george-coolbear-drowning-rescue.png). As he was very poor, it passed on a suggestion that he should be given "something more substantial than the honour of so good a deed".
 
-In July 1883 he discovered a fire at a cottage in Church-walk near the Bell Inn, Silver-street. Described as a "fruit hawker," he entered the building, raised the alarm, and helped extinguish the flames with buckets of water before Superintendent Smith arrived with a hand pump. Children left home alone had set light to shavings.
+The elder child told it differently. On 15 September the paper printed [George's reply](../media/docs/1877-essex-newsman-george-coolbear-contradiction-letter.png). Her statement was false, he wrote, and he could "bring seven or eight witnesses" to prove that he had been there.
 
-By 1891 he was trading as a general dealer and greengrocer. In June he appeared in Maldon County Court as a witness in a dispute over a field of greens he had bought from a Woodham Walter farmer for resale through White and Co. of Covent Garden. The judge found against the commission agents, but the case reveals George was unable to pay the remaining £5 of the £20 purchase price.
+## Alma and the Maldon years
 
-He died in 1892. The place of death and the register entry are still to be traced. His son Archibald Percy was born the same year, in March 1892.
+His marriage to [Alma Newcomb](alma-newcomb-i106.md), a labourer's daughter from Tolleshunt Knights, was registered between April and June 1879. In the [1881 census](../media/docs/1881-census-coolbear-household-bambridge-road-maldon-rg11-1775.jpg) they were in Fambridge Road with five children. He was a bill poster and hawker, and Alma is listed as the wife of one.
+
+On Wednesday 25 July 1883 he was selling fruit when he noticed an unusual light in a cottage in Church-walk, near the Bell Inn in Silver-street. A Mrs Saville had left two small children at home, and they had probably set fire to some shavings. George went in, raised the alarm and had the flames down with buckets of water before Superintendent Smith arrived with a hand pump. The [*Chelmsford Chronicle*](../media/docs/1883-chelmsford-chronicle-coolbear-fire-bell-inn.png) noted that the cottages were of lath and plaster, and that All Saints' Church stood next to them.
+
+By the [1891 census](../media/docs/1891-census-coolbear-household-maldon-rg12-1398.jpg) he was a general dealer in St Peter's parish, with Alma and seven children. That June he was a witness in [a case at Maldon County Court](../media/docs/1891-chelmsford-chronicle-coolbear-maldon-county-court.png). In February he and a Mr Jeffreys had bought a field of greens for £20 from Daniel Mead, a farmer at Woodham Walter. The greens went to White and Co. of Covent Garden. Mead had been paid £15, of which £10 came from George, and he sued White and Co. for the rest. George told the court that he had bought the greens himself, that he owed the last £5, and that he had many times promised to pay it. The judge found against White and Co. all the same, saying that they had acted wrongly throughout.
+
+George died in 1892, aged 47 or 48. Archibald, his youngest child, had been born that March.
 
 ## Family
 
-George's wife was [Alma Newcomb](alma-newcomb-i106.md), born about 1854 at Tolleshunt Knights, Essex. The marriage is recorded as 1879, but some children predate this (see the note below).
-
-His parents were [George Coolbear](george-coolbear-i107.md), born about 1823 at Hazeleigh, a carpenter, and [Ann Gridley](ann-gridley-i108.md), born about 1825 at Tillingham, Essex. They met as teenagers in the Hamlet of Bicknacre, Danbury. The 1841 census has George (15, apprentice carpenter) and Ann (15, farm servant) on consecutive pages of the same enumeration book.
-
-His siblings were Samuel Olonzo Coolbear, born about 1847 at Purleigh, and Elizabeth Ann Coolbear, born about 1851 at Purleigh.
-
-The known children were Ellen Alice Coolbear (about 1868, Maldon), possibly from a prior relationship; Charles Coolbear (about 1871, Witham, Essex), possibly from a prior relationship; George Coolbear Jr (about 1876, Maldon); Kate Alma Coolbear (about 1877, Maldon); Florence Ann Coolbear (about 1880, Maldon); Harold A Coolbear (about 1882, Maldon); Alice E Coolbear (about 1884, Maldon); Lily R Coolbear (about 1886, Maldon); Jubilee Victoria Coolbear (about 1888, Maldon), named for Queen Victoria's Golden Jubilee; Ernest W Coolbear (about 1890, Maldon); and [Archibald Percy Coolbear](archibald-percy-coolbear.md) (March 1892, Maldon), born the year George died.
-
-Note on marriage and children: the marriage is dated 1879. The 1871 census records George as a widower, so Ellen Alice (born about 1868) and Charles (born about 1871), who appear as his children in 1881, are most likely from an earlier marriage. That marriage has not been found yet.
-
-## British Newspaper Archive
-
-On 1 September 1877 the *Essex Newsman* reported "Gallant Rescue from Drowning": George Coolbear rescued two children from drowning near the Beeleigh butts, despite his poor eyesight. [Transcription](../sources/corpus/1877-essex-newsman-coolbear-drowning-rescue/transcription.md) · [image](../media/docs/1877-essex-newsman-george-coolbear-drowning-rescue.png).
-
-On 15 September 1877 the same paper printed "A Contradiction": George Coolbear's letter to the editor defending his role in the rescue, and offering seven or eight witnesses. [Transcription](../sources/corpus/1877-essex-newsman-coolbear-contradiction-letter/transcription.md) · [image](../media/docs/1877-essex-newsman-george-coolbear-contradiction-letter.png).
-
-On 27 July 1883 the *Chelmsford Chronicle* reported "Fire": George Coolbear, a fruit hawker, discovered a fire at Church-walk near the Bell Inn, Silver-street, and helped extinguish it. [Transcription](../sources/corpus/1883-chelmsford-chronicle-coolbear-fire-bell-inn/transcription.md) · [image](../media/docs/1883-chelmsford-chronicle-coolbear-fire-bell-inn.png).
-
-On 19 June 1891 the *Chelmsford Chronicle* reported "Maldon County Court": George Coolbear, a Maldon greengrocer, appeared in a county court case over the purchase of a field of greens. [Transcription](../sources/corpus/1891-chelmsford-chronicle-coolbear-maldon-county-court/transcription.md) · [image](../media/docs/1891-chelmsford-chronicle-coolbear-maldon-county-court.png).
+- Parents: [George Coolbear](george-coolbear-i107.md), born about 1823 at Hazeleigh, and [Ann Gridley](ann-gridley-i108.md), born about 1825 at Tillingham
+- Brother and sister: Samuel Olonzo (about 1847) and Elizabeth Ann (about 1851), both born at Purleigh
+- Children, probably of his first marriage: Ellen Alice (about 1868, Maldon) and Charles (about 1871, Witham). Charles is probably the Joseph Charles George Coolbear, son of George Gridley Coolbear, who [married Susan Alice Hume in 1889](../sources/corpus/coolbear-marriage-1889-joseph-charles-george-hume/reference.md).
+- Second wife: [Alma Newcomb](alma-newcomb-i106.md), born 14 April 1855 at Tolleshunt Knights
+- Children born at Maldon before the marriage of 1879: George (about 1876) and Kate Alma (about 1877). Alma was probably their mother.
+- Children born at Maldon after it: Florence Ann (about 1880), Harold A. (about 1882), Alice E. (about 1884), Lily R. (about 1886), Jubilee Victoria (about 1888), named for Queen Victoria's Golden Jubilee, Ernest W. (about 1890) and [Archibald Percy](archibald-percy-coolbear.md) (March 1892)
 
 ## Evidence
 
-- 1871 census, the Star inn, St Peter, Maldon: George G Coolbear, lodger, 26, widower, bill poster, born Hazeleigh. No wife or children with him. [Source card](../sources/corpus/1871-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1871-census-coolbear-maldon/transcription.md).
-- 1881 census, Fambridge Road, All Saints, Maldon: George Gridley Coolbear (head, 36, bill poster & hawker, born Hazeleigh), Alma (wife, 27, born Tolleshunt Knights), and five children. [Source card](../sources/corpus/1881-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1881-census-coolbear-maldon/transcription.md).
-- 1891 census, St Peter, Maldon: George G Coolbear (head, 46, general dealer, born Hazeleigh), Alma (wife, 37, born Tolleshunt Knights, Essex), and seven children. Five new children since 1881; three eldest have left home. George's last census before death in 1892. [Source card](../sources/corpus/1891-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1891-census-coolbear-maldon/transcription.md).
-- Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
-- 1841 census, Hamlet of Bicknacre, Danbury: George Coolbear, 15, apprentice carpenter, living with William and Hannah Stebbing. Ann Gridley (his future wife) is on the next page as a farm servant with the Chapmans. [Source card](../sources/corpus/1841-census-coolbear-bicknacre/reference.md) · [transcription](../sources/corpus/1841-census-coolbear-bicknacre/transcription.md). Also: [Ann Gridley transcription](../sources/corpus/1841-census-gridley-bicknacre/transcription.md).
-- 1851 census, Butt Lane, St Peter, Maldon: George Coolbear (head, 28, journeyman carpenter, born Hazeleigh), Ann (wife, 26, born Tillingham), George Gridley (son, 6, born Hazeleigh), Samuel Olonzo (son, 4, born Purleigh), Elizabeth Ann (daughter, infant, born Purleigh). [Source card](../sources/corpus/1851-census-coolbear-maldon/reference.md) · [transcription](../sources/corpus/1851-census-coolbear-maldon/transcription.md).
+- 1841 census, Bicknacre: [his father](../sources/corpus/1841-census-coolbear-bicknacre/reference.md) ([transcription](../sources/corpus/1841-census-coolbear-bicknacre/transcription.md)), lodging with William and Hannah Stebbing, and on the next page [his mother](../sources/corpus/1841-census-gridley-bicknacre/transcription.md), with the Chapmans.
+- [1851 census, Butt Lane, Maldon](../sources/corpus/1851-census-coolbear-maldon/reference.md) and [transcription](../sources/corpus/1851-census-coolbear-maldon/transcription.md).
+- [1871 census, the Star inn, Maldon](../sources/corpus/1871-census-coolbear-maldon/reference.md) and [transcription](../sources/corpus/1871-census-coolbear-maldon/transcription.md).
+- *Essex Newsman*, [1 September 1877](../sources/corpus/1877-essex-newsman-coolbear-drowning-rescue/transcription.md) and [15 September 1877](../sources/corpus/1877-essex-newsman-coolbear-contradiction-letter/transcription.md).
+- [1881 census, Fambridge Road, Maldon](../sources/corpus/1881-census-coolbear-maldon/reference.md) and [transcription](../sources/corpus/1881-census-coolbear-maldon/transcription.md).
+- *Chelmsford Chronicle*, [27 July 1883](../sources/corpus/1883-chelmsford-chronicle-coolbear-fire-bell-inn/transcription.md) and [19 June 1891](../sources/corpus/1891-chelmsford-chronicle-coolbear-maldon-county-court/transcription.md).
+- [1891 census, St Peter, Maldon](../sources/corpus/1891-census-coolbear-maldon/reference.md) and [transcription](../sources/corpus/1891-census-coolbear-maldon/transcription.md).
+- [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md)
 
 ## Open questions
 
-- Death registration and burial for 1892.
-- Ellen Alice and Charles: the 1871 census records George as a widower. His first marriage and first wife are still to be found. An [1889 marriage record](../sources/corpus/coolbear-marriage-1889-joseph-charles-george-hume/reference.md) names George as the father of Joseph Charles George Coolbear, probably the Charles of 1881.
-- 1861 census: George Gridley would be about 17. Not yet found. He may have been working away from the family, just as his father was at the same age (apprenticed in Bicknacre in 1841).
-- Siblings' fates: Samuel Olonzo Coolbear (about 1847) and Elizabeth Ann Coolbear (about 1851). No records traced yet.
-- Alma's parents: [James Newcomb](james-newcomb-i184.md) (born about 1823, labourer) and [Susannah South](susannah-south-i185.md) (born about 1824). Both vanished from the record between 1857 and 1861. See [Alma's page](alma-newcomb-i106.md) for the full Newcomb–South–Cousins reconstruction.
+- Who was his first wife? They would have married by about 1868, and she had died by April 1871.
+- Where did he die in 1892, and of what?
+- Where was he in 1861, at about 16? He may have been away learning a trade, as his father was at that age.
+- What became of Samuel Olonzo and Elizabeth Ann?

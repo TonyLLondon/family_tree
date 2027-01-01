@@ -9,20 +9,22 @@
 
 | # | Name | Relation | Condition | Sex | Age | Occupation | Birthplace |
 |---|------|----------|-----------|-----|-----|-----------|------------|
-| 1 | William Newcomb | Head | Married | M | 58 | Labourer | Essex |
+| 1 | William Newcomb | Head | Married | M | 58 | Labourer | Tolleshunt Knights, Essex |
 | 2 | Elizabeth Newcomb | Wife | Married | F | 57 | — | Layer Breton, Essex |
-| 3 | James Newcomb | Son | Married | M | 28 | Labourer | Essex |
-| 4 | Susannah Newcomb | Daughter-in-law | Married | F | 27 | — | Essex |
-| 5 | Charles Newcomb | Son | Unmarried | M | 21 | Labourer | Essex |
-| 6 | Charles Newcomb | Son [grandson] | — | M | 7 | — | Essex |
-| 7 | James Newcomb | Son [grandson] | — | M | 5 | — | Essex |
-| 8 | Sarah A Newcomb | Daughter [granddaughter] | — | F | 2 | — | Essex |
+| 3 | James Newcomb | Son | Married | M | 28 | Labourer | Tolleshunt Knights, Essex |
+| 4 | Susannah Newcomb | Daughter-in-law | Married | F | 27 | — | Great Wigborough, Essex |
+| 5 | Charles Newcomb | Son | Unmarried | M | 21 | Labourer | Tolleshunt Knights, Essex |
+| 6 | Charles Newcomb | Son [grandson] | — | M | 7 | — | Tolleshunt Knights, Essex |
+| 7 | James Newcomb | Son [grandson] | — | M | 5 | — | Tolleshunt Knights, Essex |
+| 8 | Sarah A Newcomb | Daughter [granddaughter] | — | F | 2 | — | Tolleshunt Knights, Essex |
+
+Birthplaces were read from the page on 1 January 2027. It writes "T Knights" for the village, "do" for a repeat, and "Gt Wigborough" for Susannah.
 
 ## Notes
 
-- **James Newcomb** — age 28, labourer, Alma's father. Confirmed in the GEDCOM as parent of Alma Newcomb (I106). Born ~1823, Essex. Living with his parents at Tolleshunt Knights — a multi-generational labourer household.
-- **Susannah Newcomb** née **South** — age 27, daughter-in-law (James's wife). Born ~1824, Essex. The GEDCOM gives her maiden name as **South**. Her daughter Alma later remarried **Reuben South** (1901 census) — possibly a connection back into Susannah's natal family.
-- **William Newcomb** — head, 58, labourer. Alma's paternal grandfather. Born ~1793, Essex.
+- **James Newcomb** — age 28, labourer, Alma's father. Confirmed in the GEDCOM as parent of Alma Newcomb (I106). Born ~1823, Tolleshunt Knights. Living with his parents at Tolleshunt Knights — a multi-generational labourer household.
+- **Susannah Newcomb** née **South** — age 27, daughter-in-law (James's wife). Born ~1824, Great Wigborough. The GEDCOM gives her maiden name as **South**. Her daughter Alma later remarried **Reuben South** (1901 census) — possibly a connection back into Susannah's natal family.
+- **William Newcomb** — head, 58, labourer. Alma's paternal grandfather. Born ~1793, Tolleshunt Knights.
 - **Elizabeth Newcomb** — wife, 57, born **Layer Breton**, Essex. Alma's paternal grandmother. Layer Breton is ~4 miles west of Tolleshunt Knights.
 - **Charles Newcomb** (21, unmarried, labourer) — James's brother.
 - **James and Susannah's children:** Charles (7, ~1844), James Jr (5, ~1846), Sarah A (2, ~1849). Alma would be born ~1855–56 — she has at least three older siblings.

@@ -38,7 +38,7 @@ Also: [images/santiago-cerpa-birth-1874-ark.jpg](images/santiago-cerpa-birth-187
 | Event | Index entry | Source |
 |-------|-------------|--------|
 | Marriage **1900** | Santiago Cerpa × Imperatriz Garrido, **8** | [page-0385 crop](../../../media/docs/chile-chanco/page-0385-santiago-cerpa-garrido-marriage-1900-crop.jpg) · [corpus](../chanco-index-cerpa-gonzalez-marriages-1900-1909/) |
-| Marriage **1909** | Francisco Cerpa × Ana Delia González / Rosalía González Torres, **59** | [page-0365](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) · [page-0384](../../../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg) |
+| Marriage **1909** | Francisco Cerpa × Ana Delia González / Rosalía González Torres, **59** | [index page 365](../../../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) · [index page 384](../../../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg) |
 
 ## Working hypothesis
 

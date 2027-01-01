@@ -1,89 +1,102 @@
 {
   "hero": {
     "title": "Réveil de l'Iran",
-    "subtitle": "Bidâri-ye Irân — freemasonry in Qajar Tehran, and Julien Bottin among the founders",
-    "era": "1857 – 1908"
+    "subtitle": "Julien Bottin and the Freemasons of Tehran",
+    "era": "1857 – 1910",
+    "image": "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg",
+    "focal": [
+      0.65,
+      0.35
+    ]
   },
   "scrollyStepCount": 10,
   "steps": [
     {
-      "era": "1857 – 1870",
+      "era": "1857 – 1898",
       "media": {
         "src": "media/context/qajar-persia/benjamin-1887-norooz-audience-pavilion.png",
-        "alt": "Engraving of a Qajar royal audience pavilion",
-        "caption": "Before Bidâri-ye Irân — faramoushkhâneh and the road to a chartered lodge"
+        "alt": "Engraving of the royal pavilion used for New Year audiences",
+        "caption": "The royal pavilion for New Year audiences in Tehran, from a book of 1887"
       }
     },
     {
-      "era": "October 1906",
+      "era": "1905 – 1906",
       "media": {
         "src": "media/context/qajar-persia/benjamin-1887-marble-throne-shah.png",
-        "alt": "The Marble Throne, Takht-e Marmar, Tehran",
-        "caption": "The first Majles meets as the constitutional crisis deepens"
+        "alt": "Engraving of the Marble Throne in Tehran",
+        "caption": "The Marble Throne of the Shahs in Tehran, from a book of 1887"
       }
     },
     {
-      "era": "1889 – 1900s",
+      "era": "1889 – 1891",
       "media": {
         "src": "media/docs/onnerfors-freemasonry/onnerfors-pdf-p130.png",
-        "alt": "Onnerfors page 130 — Alliance Française committee",
-        "caption": "Alliance Française committee — Julien Bottin named among the French core"
+        "alt": "Printed page naming the committee of the Alliance Française in Tehran",
+        "caption": "A history of the lodge names Julien Bottin, “a French engineer”, on the school committee"
       }
     },
     {
       "era": "1898",
       "media": {
         "src": "media/docs/onnerfors-freemasonry/onnerfors-pdf-p135.png",
-        "alt": "Onnerfors page 135 — Orient de Tehran footnote",
-        "caption": "Orient de Tehran (Spanish rite) — Bottin and Entezam al-Saltaneh from 1898"
+        "alt": "Printed page with a footnote on the Orient de Tehran",
+        "caption": "The footnote on this page lists Julien as a Mason in Tehran from 1898"
       }
     },
     {
-      "era": "29 Nov 1906",
+      "era": "29 November 1906",
       "media": {
         "src": "media/docs/onnerfors-freemasonry/onnerfors-pdf-p134.png",
-        "alt": "Onnerfors page 134 — Lemaire founding meeting",
-        "caption": "Ten masons at Lemaire's house — Bottin and Morel in the founding ten"
+        "alt": "Printed page describing the meeting at Lemaire's house",
+        "caption": "The page that tells of the meeting at Lemaire's house"
       }
     },
     {
-      "era": "23 Dec 1906",
+      "era": "December 1906 – November 1907",
       "media": {
         "src": "media/docs/onnerfors-freemasonry/onnerfors-pdf-p137.png",
-        "alt": "Onnerfors page 137 — Morel and the lodge under obligation to act",
-        "caption": "Réveil de l'Iran / Bidâri-ye Irân constituted — Morel appeals to Paris"
+        "alt": "Printed page quoting Morel's letter of March 1907",
+        "caption": "Morel's letter to Paris, quoted in the same history"
       }
     },
     {
-      "era": "1906 – 1907",
+      "era": "1853 – 1916",
       "media": {
         "src": "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg",
-        "alt": "Julien Bottin with his daughter Henriette",
-        "caption": "Julien Bottin — Premier Surveillant; War Ministry engineer and Alliance mason"
+        "alt": "Julien Bottin with his daughter Henriette in a large hat",
+        "caption": "Julien Bottin with his daughter Henriette",
+        "focal": [
+          0.5,
+          0.35
+        ]
       }
     },
     {
-      "era": "1908",
+      "era": "1908 – 1912",
       "media": {
         "src": "media/context/qajar-persia/dieulafoy-1887-mujtahid-of-tabriz-and-vicars.png",
-        "alt": "Engraving of a mujtahid and vicars",
-        "caption": "Lodges read as tarikat — clerics and constitutionalists in the same city"
+        "alt": "Engraving of a senior cleric of Tabriz with his deputies",
+        "caption": "A senior cleric of Tabriz with his deputies, from a book of 1887. He was not a member of the lodge"
       }
     },
     {
-      "era": "June 1908",
+      "era": "June 1908 – 1910",
       "media": {
         "src": "media/docs/onnerfors-freemasonry/onnerfors-pdf-p138.png",
-        "alt": "Onnerfors page 138 — lodge membership and Paris file",
-        "caption": "After the Majles bombardment — the lodge en sommeil, brothers in exile"
+        "alt": "Printed page on the members of the lodge",
+        "caption": "The members, “from the radicals to the moderates”, described in the same history"
       }
     },
     {
-      "era": "1896 – 1910s",
+      "era": "1896 – 1938",
       "media": {
         "src": "media/albums/henderson/Teheran 1896 Fanny, Julien & Family.jpg",
-        "alt": "The Bottin family in Tehran, 1896",
-        "caption": "The same man — lodge founder and Tehran father of five"
+        "alt": "Fanny and Julien Bottin with their five children in Tehran, 1896",
+        "caption": "Fanny, Julien and their children in Tehran, 1896",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     }
   ]

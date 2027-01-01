@@ -36,7 +36,24 @@ Per-bundle backlog in **`reference.md`** belongs under **Follow-on searches**, *
 | `savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367` | PNG + MD | Daneshvar *Savushun* — Ghanoonparvar English trans., pp. 366–367 (**Dr. Schtomp**, false teeth); PNG + `transcription.en.md` + Tesseract `ocr-tesseract-en.txt` in `media/docs/` |
 | `ebtehaj-khatirat-abolhassan` | PDF | Abolhassan Ebtehaj memoirs (IA `ebtehaj`); printed pp. 6–7, 9 — boarding house of Dr Clarke and Miss Cappes; Swiss **دکتر «استومپ»** |
 | `iranica-dentistry-article` | Web | Encyclopaedia Iranica — DENTISTRY; names Stump alongside Melczarski |
-| `addobbati-simeone-oesta-kriegsarchiv-excerpts` | PNG + MD | KA/ÖStA typescript excerpts, 1926 Zara letter, 1968 reply, grave — images in `media/docs/addobbati-simeone-gilberto/` |
+| `addobbati-simeone-oesta-kriegsarchiv-excerpts` | PNG + MD | Kriegsarchiv letter of 20 Dec 1968 (3 pp.) on Simeone Addobbati, transcribed and translated; grave — images in `media/docs/addobbati-simeone-gilberto/` |
+| `addobbati-simeon-landwehr-lists-1887-1909` | JPG + MD | Landwehr lists and Svoboda's academy register naming Simeone Addobbati |
+| `addobbati-reggimento-reale-dalmata-1899` | JPG + MD | Diary of the Royal Dalmatian Regiment 1806–1814, published by Simeone Addobbati; complete 1935–36 reprint, transcribed and translated in full |
+| `zkzd-addobbati-manuscript-cards` | PNG + MD | Zadar library cards for the diary manuscript and the Addobbati papers |
+| `1776-birth-vincenzo-addobbati-zara` | Pages | Baptism of Vincenzo Addobbati, born 30 January 1776; daughter Luigia's marriage, 1856 |
+| `1707-baptism-pietro-plarino-zara` | Pages | Pietro Plarinò: baptism 1707, parents' marriage 1699, sister Angela 1705, death 1747 |
+| `1717-baptism-antonio-coltelli-zara` | Pages | Baptism of Antonio Coltelli, born 3 March 1717; his parents' marriage, 1710; Coltelli and Missinese children, 1707–1726; deaths 1750–1752 |
+| `1750-baptism-pietro-paolo-coltelli-zara` | Pages | Baptism of Pietro Paolo Coltelli, born 23 October 1750, his parents' marriage, 1750, and his marriage to Perina Sandri, 1777 |
+| `1752-marriage-sandri-grandis-zara` | Pages | Captain Giacomo Sandri: marriages of 1734 and 1752; baptisms of Cattarina, 1753, and Perina, 1755 |
+| `zara-national-guard-1810-1813` | Pages | National guard of Zara: Pisani's account and where rolls may survive |
+| `zara-civil-registers-1812-1814` | Pages | Zara civil registers: Addobbati entries 1812–1814 and the siege weeks of 1813 |
+| `zara-san-simeone-deaths-1839-1851` | Pages | Deaths of Vincenzo Addobbati (1839) and Vincenza Coltelli (1851), San Simeone, Zara |
+| `almanacco-provinciale-dalmazia-1825-1834` | Pages | Yearbooks of Dalmatian officials: Vincenzo Addobbati, clerk of the Court of Appeal |
+| `zara-almanac-1813-gazzetta-1839` | Pages | Zara almanac for 1813 (judges, notaries, national guard) and the court clerk's vacancy of February 1839 |
+| `dazd-court-of-appeal-zara-papers` | Archive guide | Court of Appeal at Zara: where staff papers survive; the Coltelli notaries |
+| `addobbati-simeone-historian-1893-1904` | Pages | Pisani (1893) and Hubka (1904) on Simeone Addobbati as historian; list of his works |
+| `pericic-2000-dalmatinci-generali` | PDF | Peričić — Dalmatian generals; life of Simeone Addobbati, pp. 213–214 |
+| `garbin-devidovich-2012-dalmazia-nazione` | PDF | *Dalmazia Nazione* — entry for Simeone Addobbati |
 | `oesta-kuk-generale-1816-1918` | PDF | ÖStA list k.k./k.u.k. Generale 1816–1918 (remote) |
 | `hazu-dizbi-nin-nobles-list-1817` | PDF | HAZU DIZBI — Nin nobles list 1817 (register scan) |
 | `oesta-ka-personenforschung-merkblatt-1868-1918` | PDF | ÖStA/KA — Personenforschung Merkblatt 1868–1918 |

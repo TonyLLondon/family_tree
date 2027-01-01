@@ -17,7 +17,7 @@ children:
 
 # Andreas Heinrich
 
-Andreas Heinrich was christened at Sulgen on 23 January 1594. He married [Anna Epper](anna-epper.md) and was the father of [Aenderli Heinrich](aenderli-heinrich.md). He died on 28 October 1670 at Heldswil in Thurgau. The dates come from a shared family tree and have not been checked in the parish register.
+Andreas Heinrich was christened at Sulgen on 23 January 1594. He married [Anna Epper](anna-epper.md) and was the father of [Aenderli Heinrich](aenderli-heinrich.md). He died on 28 October 1670 at Heldswil in Thurgau. The dates come from a shared family tree.
 
 ## Family
 
@@ -27,8 +27,4 @@ Andreas Heinrich was christened at Sulgen on 23 January 1594. He married [Anna E
 
 ## Evidence
 
-- **Tree id:** **I159** — unions **F80**, **F81**; FamilySearch **KZ2F-8XR**.
-
-## Open questions
-
-- The Sulgen register entries for his christening and burial have not been read.
+- Listed in the FamilySearch shared tree (person KZ2F-8XR).

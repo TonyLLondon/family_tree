@@ -26,7 +26,6 @@ Who William's own parents were is not settled. His 1614 baptism names only a fat
 ## Open questions
 
 - Which William Braithwait was his father?
-- Was his burial also recorded in 1688? A search index lists both 1688 and 1689 for entries that may relate to him, and it also lists 25 October 1689 from a second register copy, RG6/1250. That second page has not been seen.
 - Other Braithwait baptisms at Hawkshead, with a father "Wm." or "Will.", include Dorathie (1627), Edward (1628), Agnes (1635) and Edward (1647). Several William Braithwaites were active at Hawkshead at the same time, so these cannot be attributed to him with certainty.
 
 ## Ancestry (unproven)

@@ -1,5 +1,7 @@
 # Chilean CERPA Line Extension — Major Genealogical Breakthrough, April 2026
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **Research:** Tony Lewis  
 **Date:** 11 April 2026  
 **Method:** Systematic FamilySearch Chilean civil records analysis via `fs_search.py`  

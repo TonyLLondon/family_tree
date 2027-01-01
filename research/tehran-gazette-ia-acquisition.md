@@ -12,7 +12,7 @@ The former **9 local PDFs** were **not** missing from IA — they live inside on
 
 | Query | `numFound` | Notes |
 |--------|------------|--------|
-| `title:(وقایع اتفاقیه)` | **1** | [`20191220_20191220_2247`](https://archive.org/details/20191220_20191220_2247) |
+| `title:(وقایع اتفاقیه)` | **1** | [Internet Archive copy](https://archive.org/details/20191220_20191220_2247) |
 | `title:(Ettefaqiye)` | 0 | — |
 | `nlir1373` | 0 | — |
 | `vagaye` (identifier/title) | 0 | Filename not indexed |
@@ -21,7 +21,7 @@ The former **9 local PDFs** were **not** missing from IA — they live inside on
 | `creator:("National Library" Iran)` | 2 | Unrelated NLIR music records (2026 uploads) |
 | `subject:Tehran + subject:newspaper + language:Persian` | 0 | — |
 
-### Item [`20191220_20191220_2247`](https://archive.org/details/20191220_20191220_2247)
+### Item [Internet Archive copy](https://archive.org/details/20191220_20191220_2247)
 
 | Asset | Size | Verdict |
 |--------|------|---------|

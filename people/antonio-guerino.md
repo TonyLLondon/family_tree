@@ -12,22 +12,22 @@ children:
 
 # Antonio Guerino
 
-Antonio Guerino was a Venetian sailor in the Austrian Imperial Navy who settled in Zadar (Zara), Dalmatia. He married [Maria Zuajetto](maria-zuajetto.md), also from Venice, and their daughter [Antonia Maria Guerino](antonia-maria-guerino.md) was born in Zadar on 1 February 1825. Both Antonio and Maria were dead by the time Antonia Maria married in 1850.
+Antonio Guerino was a Venetian who served as a sailor in the Austrian navy and settled in Zara, in Dalmatia.
 
-The 1850 marriage register of his daughter records him as **"Guerino Antonio, padre defunto, di Venezia, fu Marinajo dell'I.R. marina Austriaca"** — a deceased former sailor from Venice who had served in the Austrian Imperial & Royal Navy.
+He and his wife [Maria Zuajetto](maria-zuajetto.md), a seamstress who was also from Venice, were in Zara by 1 February 1825, when their daughter [Antonia Maria](antonia-maria-guerino.md) was born there. He had died by the time she married, on 24 August 1850. The [marriage register](../sources/corpus/1850-marriage-zerauschek-guerino-zara/reference.md) calls him "Guerino Antonio, *padre defunto*, di Venezia, fu Marinajo dell'I.R. Marina Austriaca": of Venice, deceased, formerly a sailor of the Imperial and Royal Austrian Navy.
 
 ## Family
 
-- Wife: [Maria Zuajetto](maria-zuajetto.md) (from Venice, seamstress).
-- Children include [Antonia Maria Guerino](antonia-maria-guerino.md).
+- Wife: [Maria Zuajetto](maria-zuajetto.md)
+- Daughter: [Antonia Maria Guerino](antonia-maria-guerino.md)
+- Perhaps another daughter or a relation: Luigia Guerino, seamstress, godmother to Antonia's son in 1850
 
 ## Evidence
 
-- **Tree id:** **I389** — union **F183**.
-- **Marriage register of daughter Antonia Maria, Entry 30, 24 Aug 1850 (Zara):** "Guerino Antonio padre deff. ... di Venezia, fu Marinajo dell'... marina Austriaca" — [local image](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Zerauschek%20Guerino%20Zara%201850.jpg) · [reference](../sources/corpus/1850-marriage-zerauschek-guerino-zara/reference.md) · FamilySearch image ARK 3:1:3QSQ-G99X-26RK.
+- Marriage register of Zara, 24 August 1850: [image](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Zerauschek%20Guerino%20Zara%201850.jpg) and [transcription](../sources/corpus/1850-marriage-zerauschek-guerino-zara/reference.md)
 
 ## Open questions
 
-- **Venice birth and baptism:** Records at the Archivio di Stato di Venezia or Venetian parish archives may hold his birth/baptism entry and confirm the family's parish.
-- **Austrian Navy service records:** The Kriegsarchiv (War Archive) in Vienna holds Austrian military personnel records that could document his service period and rank.
-- **Death record:** Deceased before 1850. Death registers in Zadar or, if he died while in service, Austrian military hospital records (FamilySearch catalog 495129, 509375) may contain his burial.
+- In which parish of Venice was he born?
+- When did he serve, and in what ship or rank? The War Archive in Vienna holds the navy's personnel records.
+- When did he die? It may have been in service.

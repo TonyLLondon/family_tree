@@ -1,95 +1,105 @@
-# Persia narrative — Saginian → Burgess → Bottin → Stump
+# From Tabriz to Tehran
 
-**Canonical structured tree:** [Structured family tree](../family-tree.json). **Narrative hub:** [topics/persia.md](../topics/persia.md). **Legacy exports catalog:** [archive/index.md](../archive/index.md).
+## The wrestling leave
 
----
+In February 1811, at the Armenian carnival of Barekendan, two young officers of the Russian army asked for a few days' leave. Their superior thought that they wanted to go to the wrestling, and told them to keep out of the fights.
 
-## 1. Qajar military origins (early 19th century)
+One was a Georgian, [Daoud Khan Saginian](../people/daoud-khan-saginian.md), then called David. The other was his friend Solomon, who was in debt for his mother's funeral. A rumour was going round that the Georgian soldiers would be moved to Russia and made to change their faith.
 
-In early 1811, two brothers deserted the Russian army.
+The next night they rode for Persia with David's younger brother Zaal, who knew the secret roads, and Solomon's brother Gurgen. They went by Akhalkalaki and Gyumri to Yerevan, and on to Tabriz.
 
-[Daoud Khan Saginian](../people/daoud-khan-saginian.md) and his younger brother **Zaal** — Georgian officers born under the surname **Saginskilli** (Armenian *Saginean*) — faced a rumour of relocation and conversion, or flight. They chose flight. Solomon, in debt for his mother’s funeral, asked his heart-companion David because Zaal knew the secret roads. At **Barekendan** the two of them obtained leave as if for **koshti** wrestling, then all four rode **Tiflis → Akhalkalaki → Gyumri → Yerevan → Tabriz**. Abbas Mirza granted Solomon and David the rank of **sultan (captain)** in the artillery. They never went back. The Armenian telling is Galust Shermazanean, *Nivter* (Rostov, 1890), pp. 377–380 ([English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md)). Full visual: [The wrestling leave](saginian-1811-koshti-flight.md).
+The crown prince, Abbas Mirza, made the two friends captains of artillery. David never went back. He rose to be a general, and in 1834 led a division in the fighting at Isfahan. A missionary who met him in 1844 called him *"a genuine Georgian"*, and a few pages later *"Daoud Khan the Armenian"*. Both were true. He had married an Armenian wife, and he prayed in her church.
 
-Daoud Khan rose fast. He served under Fath-Ali Shah Qajar and his sons, commanded troops under **Sayf ol-Dowleh**, and led a division during the **1834 Isfahan conflict**. Armenian military literature calls him "head of the Isfahan army." Over the following decades he integrated fully into the Armenian community in Iran. The surname shifted to the Armenian form **Saginian**. He married an Armenian woman. His daughters, Anna and Tamar, were raised Armenian. Georgia became an origin story, not an identity.
+[The whole ride is told here](saginian-1811-koshti-flight.md).
 
-A British missionary, Dr. Joseph Wolff, met him in Tabriz in 1845 and called him "a genuine Georgian… Colonel in the Russian service." Four pages later, at departure, Wolff wrote "Daoud Khan the Armenian" — both entries in [*Narrative of a Mission to Bokhara*](../sources/narrative-mission-bokhara.md) (1845), Ch. XXVI. Shermazanean still saw David and Zaal at the Armenian church in his own lifetime; their sons were baptized as Armenians. Maeda 2019 is the scholarly reading of those pages ([Maeda](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md)).
+## The general's eldest daughter
 
-The **Saginian** surname on Daoud Khan himself — not only on his daughters — is confirmed in French mission scholarship: footnote **(125)** in *Proche-Orient chrétien* (1972) names **Daoud (ou David) Khan Saginian (ou Séguinoff)** de Tabriz and lists **Anna** as his daughter. That closes the loop on Anna’s 1880 NYPL appendix, where the interviewer wrote **Seguinoff** for the same name. [source card](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md) · [topic — Was Anna a Saginian?](../topics/was-anna-saginian.md)
+Daoud Khan had four daughters. The eldest, [Anna](../people/anna-saginian.md), was thirty-six or so when an Englishman came to ask for her hand in the Armenian manner. *"Edward Burgess asked for me of my father,"* she remembered. *"I loved him even before we were married."* They married in the autumn of 1851.
 
----
+[Edward](../people/edward-burgess.md) had come to Tabriz twenty years earlier with his brother Charles, to sell £6,000 worth of English goods. Charles went home and left him with the debts. Edward governed two villages for a prince, became the Shah's chief interpreter, and edited the state newspaper.
 
-## 2. The two sisters: court and diplomatic circles (1830s–1850s)
+Their first child, John, died at eighteen months. A daughter, Fanny, was born in Tehran on 9 June 1854.
 
-Daoud Khan's two daughters married into the foreign circles that orbited the Qajar court — and in doing so anchored the family at the intersection of Persian power and European influence for the next century.
+By the next spring Edward was very ill. The Shah gave him leave to go home to England, and Anna took him north in a litter slung between two mules. He got as far as Tabriz. He lived six weeks in his own house there, and died in June 1855, when Fanny was just one.
 
-[Anna Saginian](../people/anna-saginian.md) married [Edward Burgess](../people/edward-burgess.md) (1810–1855), a British merchant and translator who had arrived in Persia in **1831** with his brother Charles's **£6,000** northern-route venture — the same enterprise Charles documented in the ***Brief Notice*** as intending Edward as Tabriz **commission merchant**. By 1844 Burgess was magistrate near Tabriz and translator for Prince Bahman Mirza, moving in royal and intellectual circles. They married in **1851** at her father's house — Edward had asked Daoud Khan's permission in the Armenian manner. Anna's 1880 Leicester interview names her father **Daoud Khan Seguinoff**; *Proche-Orient chrétien* (1972) records the same man as **Daoud Khan Saginian (ou Séguinoff)** and names **Anna** explicitly as his daughter. He died in **1855**, on the road between Tehran and Tabriz, leaving behind his wife and their infant daughter Fanny.
+[Edward's own story](edward-burgess-persia.md) tells the rest.
 
-Anna's sister [Tamar Saginian](../people/tamar-saginian.md) married [Dr. William Cormick](../people/william-cormick.md) (1822–1877), an Irish-Armenian physician born in Tabriz. Cormick served as personal physician first to Mohammad Shah Qajar and then to Crown Prince Naser al-Din Shah — direct access to the innermost circle of the monarchy. He was part of the generation that began modernizing Persian medicine from inside the court itself.
+## The doctor's wife
+
+Anna's youngest sister, [Tamar](../people/tamar-saginian.md), had married a year before her. She was twenty. Her husband was [Dr William Cormick](../people/william-cormick.md), born in Tabriz to an Irish father and an Armenian mother.
+
+His father had been a doctor at the Persian court, and William followed him. He was physician to Mohammad Shah and to the crown prince, Naser al-Din. When the prince became Shah in 1848 he made him King's Physician. Cormick was among the doctors who brought modern medicine to Persia.
+
+He rode out eight days from Tabriz to meet the litter that carried his dying brother-in-law, and he looked after Edward to the end.
+
+This is the Cormick family in about 1867. They had twelve children, and seven died young. Fanny Burgess and her mother lived with them in Tabriz from about 1865, when Fanny was eleven, until the Cormicks left for London in 1873. William died there on 30 December 1877. Tamar died in London on 21 May 1899.
+
+## Fanny and the engineer
+
+Edward had wanted [Fanny](../people/fanny-burgess.md) brought up in England. Anna took her to London in 1857, to his father, Henry Burgess. He could not support them, and they went back to Persia. Fanny learned her English at Urmia, from American missionaries.
+
+In 1880 mother and daughter visited England again, and saw the Burgess cousins in London, Bedford and Dundee. At Leicester somebody wrote down Anna's memories. Fanny was home in Tehran by the summer of 1882.
+
+On 19 April 1884 she married a Frenchman, [Julien Bottin](../people/julien-bottin.md), who had been born in Nice. The Ministry of War had hired him as engineer to its arsenal and factories. [His contract](../sources/corpus/bottin-government-contract/reference.md) gave him 2,400 tomans. For two years he was to attend each day at the arsenal, the powder factory and the cartridge works, and teach applied mechanics to thirty students.
+
+They had five children in Tehran: Henriette, Alice, Edward, René and George. This photograph was taken there in 1896, four years after Anna died.
+
+## Paris, and home again
+
+Fanny wanted the children to go to school in Europe. From 1901 to 1903 she had them with her in London. Then they moved to France, first to Melun and afterwards to Paris. Julien found them the house, and went back to his work in Tehran.
+
+He had a full life there. He sat on the committee of the Alliance Française, and had joined the Freemasons' lodge Orient de Tehran in 1898. On 29 November 1906 he was one of ten men who met to found a new one, the [Reveil de l'Iran](freemasonry-tehran-bidari-julien-bottin.md), "the Awakening of Iran".
+
+In 1912 or 1913 Fanny went to Tabriz to see her father's grave for the last time.
+
+By 1919 she and Julien were divorced, and she was living alone in Tehran. He married again at Marseille in July 1921, at sixty-eight. His new wife was Rose Lafont. Her sons had fought in the First World War and stayed in France. She died in Tehran on 6 November 1938, aged 84, in the city where she was born. Her stone in the Protestant Cemetery reads: *"In the ever loving memory of our beloved mother Mrs Fanny Burgess Bottin."*
+
+## The dentist
+
+In 1909 the eldest girl, [Henriette](../people/henriette-bottin.md), married [Étienne Stump](../people/etienne-stump.md), a Swiss dentist who had come a long way round.
+
+He was born on 7 March 1880 at Tallinn, on the Baltic. His father, [Marc François](../people/marc-francois-stump.md), had come from Switzerland to teach French there, and had married [Olga Erbe](../people/olga-caroline-erbe.md), a Baltic German born in St Petersburg. Étienne trained in Chicago, at a college that turned out to be a fraud. By 1908 he was in Tehran.
+
+He became dentist to Ahmad Shah, the last of the Qajar kings. He was one of the first modern dentists in the country and helped to teach the next ones. He grew rich, and bought an estate in the hills north of the city.
+
+He and Henriette had five children. In about 1920 she took them to Switzerland, and he stayed. He died in Tehran in 1951, and was buried in the same cemetery as Fanny.
+
+[From Reval to Tehran](etienne-stump-reval-to-tehran.md) is his story.
+
+## A hundred and forty years
+
+Here is Julien Bottin with his daughter Henriette: the arsenal engineer, and the girl who would marry the dentist.
+
+From the night ride of 1811 to Étienne's death in 1951 was a hundred and forty years. In every generation somebody in the family worked for the Persian court or its army, as soldier, interpreter, doctor, engineer or dentist.
+
+Most of them had come from somewhere else: a Georgian from Tiflis, an Englishman, an Irish doctor's son, a Frenchman from Nice, a Swiss from the Baltic. In each generation the newcomer married a daughter of the family that was already there.
+
+So the surname changed three times, from Saginian to Burgess to Bottin to Stump, and the thread ran through the women: Anna, Fanny, Henriette.
+
+## Evidence
+
+The page for each person gives the sources for that life. [The family in Persia](../topics/persia.md) brings them together, with a diagram of the family. These are the main ones.
+
+**Daoud Khan.** The flight is in Galust Shermazanean's [*Nivter*](../sources/shermazanean-1890-nivter.md) (Rostov, 1890), pp. 377–380 ([English](../sources/corpus/shermazanean-1890-nivter/translation-pp377-380-suleyman-saginean.en.md)). He saw David and Zaal at the Armenian church himself, and says that their sons were baptised as Armenians. [Hirotake Maeda](../sources/corpus/maeda-2019-enikolopians-saginian-flight/reference.md) studied those pages in 2019. The missionary was Dr Joseph Wolff, in [*Narrative of a Mission to Bokhara*](../sources/narrative-mission-bokhara.md) (1845), chapter XXVI. He also calls him a colonel "in the Russian service".
+
+**The surname.** It is Saginashvili in Georgian and Saginean in Armenian. Anna's interviewer wrote Seguinoff. A French article of 1972 in [*Proche-Orient chrétien*](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md), footnote 125, names Daoud (or David) Khan Saginian "ou Séguinoff" of Tabriz, with Anna as his daughter. [Was Anna a Saginian?](../topics/was-anna-saginian.md) goes into it.
+
+**Anna and Edward.** [The Burgess papers](../sources/nypl-burgess-papers.md) are in the [New York Public Library](https://archives.nypl.org/mss/431). Charles Burgess's [*Brief Notice*](../sources/corpus/brief-notice-trade-northern-provinces-persia-villiers/reference.md) speaks of Edward as a "commission merchant" at Tabriz ([introduction by Ervand Abrahamian](../sources/corpus/early-trade-northern-provinces-persia-document/reference.md)). [Denis Wright](../sources/corpus/denis-wright-english-amongst-persians-burgess/reference.md) writes about both brothers.
+
+**The Cormicks.** [Anna, Tamar and Daoud Khan](../sources/connectionsbmc-saginian-interview.md) ([online](https://connectionsbmc.wordpress.com/2013/01/14/134/)); [the Cormick family](../sources/corpus/william-cormick-connections/extracted.pdf.md); [Dr Cormick and the Báb](../sources/corpus/cormick-man-who-met-bab-connections/extracted.pdf.md); the [*Medical Times and Gazette*, 1878](../sources/corpus/medical-times-gazette-1878-vol2-july-december/extracted.pdf.md); and Wikipedia ([saved copy](../sources/corpus/wikipedia-william-cormick/reference.md) · [online](https://en.wikipedia.org/wiki/William_Cormick)).
 
 ![William and Tamar Cormick and family, c. 1867](../media/docs/cormick-saginian/cormick-saginian-family-group-c1867.jpg)
 
-Between them, the two Saginian sisters connected the family to British commercial networks, the diplomatic community, and the royal medical establishment — all within a single generation.
+**Fanny and Julien.** The dates of Fanny's journeys come from [a timeline made from family papers](../sources/henderson-fbb-timeline.md). She left Bedford on 4 July 1881 and reached Tehran on 29 June 1882, and her last surviving letter was sent from Tehran in 1929. The contract calls Julien *Ingénieur mécanicien de l'Arsenal et des manufactures militaires* ([scan](../media/albums/henderson/Bottin%20Contract.pdf) · [French and English](../sources/corpus/bottin-government-contract/transcription-translation.en.md)).
 
-Sources: [NYPL Burgess papers](../sources/nypl-burgess-papers.md) · [*Proche-Orient* 1972 — Daoud Khan Saginian / Séguinoff](../sources/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff.md) · [Charles Burgess — *Brief Notice*](../sources/corpus/brief-notice-trade-northern-provinces-persia-villiers/reference.md) · [Abrahamian intro](../sources/corpus/early-trade-northern-provinces-persia-document/reference.md) · [Denis Wright — Burgess brothers](../sources/corpus/denis-wright-english-amongst-persians-burgess/reference.md) · [Cormick / Saginian interview](../sources/connectionsbmc-saginian-interview.md) · [Wikipedia — William Cormick](../sources/corpus/wikipedia-william-cormick/reference.md) · [Cormick Connections ingest](../sources/corpus/william-cormick-connections/extracted.pdf.md) · [*Báb* articles](../sources/corpus/cormick-man-who-met-bab-connections/extracted.pdf.md) · [Medical Times 1878](../sources/corpus/medical-times-gazette-1878-vol2-july-december/extracted.pdf.md)
+His fellow members of the Alliance Française committee included Dr Feuvrier and Jean-Baptiste Lemaire, and Entezam al-Saltaneh belonged to the lodge. The Grand Orient de France recognised the Reveil de l'Iran (Bidari-ye Iran) in November 1907. It was the first lodge in Iran formally joined to it ([Önnerfors](../sources/onnerfors-freemasonry-fraternalism-middle-east.md), pp. 130–135 · [extract](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/) · [PDF](https://www.levantineheritage.com/pdf/Freemasonry_and_fraternalism_in_the_Middle_East.pdf)).
 
----
+When Ambassador de Balloy built the French Residence in 1894–96 he had the help of "un ingénieur français, en poste à la direction de l'arsenal de Téhéran", [almost certainly Julien](../sources/ambassade-france-iran-residence.md).
 
-## 3. Second generation: Fanny Burgess → Bottin (late Qajar)
+**The children's birth dates.** Alice was born in 1889, Edward in 1891, René in 1892 and George in 1895. Henriette's passport says 2 June 1886, and the family papers say 1888.
 
-[Fanny Burgess](../people/fanny-burgess.md) was born in Tehran on 9 June **1854**. Her father died the following year. Anna took the infant to London to seek support from Edward's father, Henry Burgess — but he could not provide it, and mother and daughter returned to Persia. Fanny spent part of her childhood in Urmia, learning English from American missionaries (1862–65), and part in Tabriz, living with her aunt Tamar and uncle Dr. Cormick. Tehran was home.
+**The Stumps.** [A report of 2005 from the Estonian Biographical Center](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) ([text](../sources/corpus/estonian-biographical-center-stump-report-2005/extracted.pdf.md)). Marc, from Thurgau, passed his examinations at Tartu in 1865, taught at the government gymnasium as *Oberlehrer*, or senior teacher, and married Olga on 22 June 1868. She was born in 1844 and died at Tallinn in 1894. When Étienne's aunt Louise died in 1910 the notice named "Dr Etienne Stump and wife in Teheran". [The Swiss and Baltic story](stump-thurgau-tallinn-baltic-line.md) has more.
 
-In 1880 Fanny and Anna travelled to England, visiting Burgess relatives in London and Bedford. Anna's interview was recorded in Leicester in March. The following year Fanny met cousins in Dundee, and on 4 July 1881 left Bedford for Persia. She arrived back in Tehran on 29 June 1882.
+The *Encyclopaedia Iranica* on dentistry ([notes](../sources/corpus/iranica-dentistry/reference.md) · [online](https://www.iranicaonline.org/articles/dentistry)) names Étienne beside a Polish colleague, Melczarski, and calls him Austrian. He was Swiss.
 
-On **19 April 1884** she married [Julien Bottin](../people/julien-bottin.md), a French mechanical engineer who had come to work for the Persian state. Bottin's [government contract](../sources/corpus/bottin-government-contract/reference.md) — preserved in the original French, with the ministry seal — appointed him *Ingénieur mécanicien de l'Arsenal et des manufactures militaires*: chief engineer of the arsenal and military factories. Two-year term, 2,400 tomans salary, daily attendance at the arsenal, powder factory, and cartridge works, with responsibility for training thirty students in applied mechanics. ([Contract scan](../media/albums/henderson/Bottin%20Contract.pdf) · [transcription](../sources/corpus/bottin-government-contract/transcription-translation.en.md))
-
-Bottin was deeply wired into Tehran's French community. He sat on the **Alliance Française** committee alongside Dr. Feuvrier and Jean-Baptiste Lemaire. In **1898** he joined the Lodge **Orient de Tehran** with Entezam al-Saltaneh. On **29 November 1906** he attended the founding meeting of what became the **Reveil de l'Iran** (Bidari-ye Iran), the first Masonic lodge formally affiliated with the Grand Orient de France — [recognized in November 1907](../sources/onnerfors-freemasonry-fraternalism-middle-east.md) (pp. 130–135 · [extract](../sources/corpus/onnerfors-freemasonry-fraternalism-middle-east/)). A French embassy brochure records that Ambassador de Balloy was assisted by "un ingénieur français, en poste à la direction de l'arsenal de Téhéran" when building the French Residence in 1894–1896 — [almost certainly Bottin](../sources/ambassade-france-iran-residence.md).
-
-Five children followed, all born in Tehran: Henriette (1888), Alice (1889), Edward (1891), René (1892), George (1895). The family spent 1901–1903 in England, then moved to France — first Melun, then Paris — for the children's education. Julien found the house but returned to Tehran; the marriage eventually ended in divorce. By 1919 Fanny was living alone in Tehran. Her sons had served in the First World War and stayed in France. Her last known letter was sent from Tehran in 1929.
-
-She died on **6 November 1938**, aged 84, and was buried in the Tehran Protestant Cemetery. She had lived in the city for most of her eighty-four years.
-
----
-
-## 4. Third generation: Henriette Bottin → Stump (Pahlavi transition)
-
-[Henriette Bottin](../people/henriette-bottin.md), the eldest daughter, married [Étienne Stump](../people/etienne-stump.md) — a Swiss dentist whose own background was as improbable as the family he married into.
-
-Étienne was born in **Tallinn** on **7 March 1880**, the son of [Marc François Stump](../people/marc-francois-stump.md), a Swiss-born French teacher who had spent his career as *Oberlehrer* at the Tallinn government gymnasium, and [Olga Caroline Erbe](../people/olga-caroline-erbe.md), a Baltic German woman born in St. Petersburg in 1844. Marc had arrived from Thurgau, sat his Tartu University exams in 1865, married Olga on 22 June 1868, and built a life in the Russian Baltic provinces. Olga died in Tallinn in 1894. ([Stump report](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) · [extract](../sources/corpus/estonian-biographical-center-stump-report-2005/extracted.pdf.md) · [Baltic line narrative](stump-thurgau-tallinn-baltic-line.md))
-
-Étienne left the Baltic for Iran around 1904 and stayed for the rest of his life. By 1910, a Tallinn obituary for his aunt Louise already noted "Dr Etienne Stump and wife in Teheran." He was among the first modern dentists in Iran, training Persian practitioners alongside a Polish colleague named Melczarski. The [*Encyclopaedia Iranica*](../sources/corpus/iranica-dentistry/reference.md) calls him Austrian — he was Swiss — but gets the significance right: Stump helped build modern dental practice in Iran from scratch.
-
-He died in **1951** and was buried in the Tehran Protestant Cemetery, a few rows from Fanny. The family's presence in Tehran had by then spanned nearly a century.
-
----
-
-## Big picture
-
-Four generations, each at a different pressure point of Iranian modernization:
-
-| Generation | Role | Figures |
-|------------|------|---------|
-| 1 — Qajar military | Army command | Daoud Khan |
-| 2 — Court & diplomacy | Translation, administration, royal medicine | Anna + Edward; Tamar + Cormick |
-| 3 — Industry | State engineering, military manufactures | Fanny + Julien |
-| 4 — Science / medicine | Modern dentistry | Henriette + Étienne |
-
----
-
-## All key links
-
-- [Shermazanean 1890 — *Nivter* pp. 377–380](../sources/shermazanean-1890-nivter.md) — 1811 flight, koshti leave, sultan/captain, Armenian church
-- [NYPL Burgess papers](https://archives.nypl.org/mss/431)
-- [Cormick + Anna / Tamar / Daoud](https://connectionsbmc.wordpress.com/2013/01/14/134/)
-- [William Cormick (Wikipedia)](https://en.wikipedia.org/wiki/William_Cormick)
-- [Freemasonry / Bottin (PDF)](https://www.levantineheritage.com/pdf/Freemasonry_and_fraternalism_in_the_Middle_East.pdf)
-- [Iranica — dentistry](https://www.iranicaonline.org/articles/dentistry)
-- Bottin contract: on disk via [bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md)
-- Stump Baltic generation: [estonian-biographical-center-stump-report-2005.md](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md)
-
-**Offline web captures:** see source cards — e.g. [nypl-burgess-papers.md](../sources/nypl-burgess-papers.md), [wikipedia-william-cormick.md](../sources/corpus/wikipedia-william-cormick/reference.md), [iranica-dentistry.md](../sources/corpus/iranica-dentistry/reference.md); Roche legacy curls [O'Brien–Roche captures](../sources/corpus/obrien-roche-url-offline-captures/).
-
----
-
-## Closing note
-
-Across roughly 120 years, one family moved from the Georgian-Armenian officer class of the Qajar army into royal administration and medicine, then into state engineering and military manufacturing, then into scientific practice under the Pahlavis — an unbroken chain at the centre of Iran's modernization.
+Saved copies of several older web pages about the family are kept [together](../sources/corpus/obrien-roche-url-offline-captures/).

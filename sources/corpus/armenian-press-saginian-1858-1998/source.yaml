@@ -1,0 +1,18 @@
+id: armenian-press-saginian-1858-1998
+title: "Notices of David Khan Saginian and his family in the Armenian press, 1853-1998"
+remote:
+  webpage_url: "https://search.nla.am/"
+fetches:
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "Machine text of scanned newspapers and journals, read page by page through scripts/nla_search.py. The 1853, 1878, 1895 and 1936 notices were compared with the page scans; the others were not."
+files:
+  reference: reference.md
+  transcription: transcription.hy.md
+  translation: translation.en.md
+  images:
+  - arshaluys-1853-no-442-p2.jpg
+  - arshaluys-1853-nikola-saginents.jpg
+  - ararat-1878-p277.jpg
+  - aptak-1895-no-2-p4.jpg
+  - alik-1936-no-184-p2.jpg

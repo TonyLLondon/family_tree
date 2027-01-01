@@ -12,16 +12,19 @@ children:
 
 # Catharia Dorothea Korber
 
-Catharia Dorothea Korber was the wife of [Georg Christian Erbe](georg-christian-erbe.md) and mother of [Sigmund Johann Bartholomaus Erbe](sigmund-johann-bartholomaus-erbe.md). The MyHeritage import used here records no birth or death events for her—only her link to that marriage and household.
+Catharia Dorothea Korber was the wife of [Georg Christian Erbe](georg-christian-erbe.md), who was born at Ohrdruf in Thuringia in 1714. Their son [Sigmund Johann Bartholomaus](sigmund-johann-bartholomaus-erbe.md) was born on 7 November 1746. Through him she is an ancestor of Olga Caroline Erbe, who married Marc François Stump.
+
+She is known only from an old family tree, which gives Germany as her birthplace and no dates. Her surname may have been spelt Körber.
 
 ## Family
 
-- Husband: [Georg Christian Erbe](georg-christian-erbe.md).
-- Children include [Sigmund Johann Bartholomaus Erbe](sigmund-johann-bartholomaus-erbe.md).
+- Husband: Georg Christian Erbe
+- Son: Sigmund Johann Bartholomaus Erbe
 
 ## Evidence
 
-- **Tree id:** **I317** — union **F150**.
+- [Notes on the Erbe ancestors](../research/unsourced-erbe-2026.md), which say where a record of her might be found
+
 ## Open questions
 
-- **Korber** family origin — Thuringian parish book entry when marriage to **Georg Christian** is imaged.
+- Where did she come from, and when did she marry? The marriage registers of St Michaelis at Ohrdruf may include her.

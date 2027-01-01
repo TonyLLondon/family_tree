@@ -30,7 +30,7 @@ The next schedule at the same page is Ann Burt, a widow of 44, and her son **Tho
 
 **Note on "William" (row 4):** [William Evans](../../people/william-evans-i289.md) is also enumerated at 3 Swinton Street, St Pancras with [Dorothea](../../people/dorothea-knecht.md) in this census. Whether he was counted twice or this is another man is not known.
 
-**Note on Catherine May (row 6):** she was born after the date of the held 1871 page.
+**Note on Catherine May (row 6):** at 12 she was born about 1869, so she should have been in the 1871 census. She is not on the page of it that is held.
 
 **Absent family members:** Jessie (b. ~1849) and Alfred Jr (b. ~1853) have left the household.
 

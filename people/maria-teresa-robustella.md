@@ -16,26 +16,25 @@ children:
 
 # Maria Teresa Robustella
 
-Maria Teresa Robustella was the wife of [Simeone Guiseppe Boara](simeone-guiseppe-boara.md) and mother of [Giovanni Battista Boara](giovanni-battista-boara.md). The structured tree gives her death before 1819—before her son’s marriage that year.
+Maria Teresa Robustella was the daughter of a Neapolitan who had settled at Zara, and the wife of [Simeone Giuseppe Boara](simeone-guiseppe-boara.md).
 
-## Life
+The family tree says that she was born in Zara on 4 September 1743. [Her brother Domenico's baptism](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md) shows that her parents were there in November 1741.
 
-- **4 Sep 1743** — Born **Zara, Dalmatia** (structured tree).
-- **29 Oct 1763** — Marriage **Zara**.
-- **BEF 1819** — Died (working tree only).
+She [married Simeone](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md) in the church of San Martino on 29 October 1763. She was twenty. The entry names her father, Marco Robustella of Naples.
+
+By the family tree she was dead before 1819, the year her son Giovanni Battista married.
 
 ## Family
 
-- Husband: [Simeone Guiseppe Boara](simeone-guiseppe-boara.md).
-- Parents: [Marco Robustella](marco-robustella.md); [Francesca Arcolin](francesca-arcolin.md).
-- Children include [Giovanni Battista Boara](giovanni-battista-boara.md).
+- Parents: [Marco Robustella](marco-robustella.md) and [Francesca Arcolin](francesca-arcolin.md)
+- Husband: [Simeone Giuseppe Boara](simeone-guiseppe-boara.md)
+- Son: [Giovanni Battista Boara](giovanni-battista-boara.md), born 15 September 1780
 
 ## Evidence
 
-- **Tree id:** **I126** — unions **F56**, **F63**; **@S12@**; FamilySearch **GW1S-KT3**.
-- **Marriage register, Zara, 29 Oct 1763:** [reference](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md) — her marriage to Simeone Guiseppe Boara (F56), naming her father. It names no mother; the link to Francesca Arcolin comes from the working tree.
+- The marriage of 1763 and the baptism of 1741: linked above
+- Listed in the FamilySearch shared tree (person GW1S-KT3)
 
 ## Open questions
 
-- Her father is named in the 1763 marriage entry. That Francesca Arcolin was her mother rests on the old family tree.
-- **Robustella** siblings — sibling list under her parents’ household not expanded in this vault yet.
+- Did she have brothers and sisters besides Domenico?

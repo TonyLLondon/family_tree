@@ -24,5 +24,5 @@ Three independent indexes confirm this burial:
 ## Cross-references
 
 - Sarah Morgan → [people/sarah-morgan.md](../../people/sarah-morgan.md) (I658)
-- 1881 census → [1881-census-griffiths-household-aberdare-rg11-5320](../1881-census-griffiths-household-aberdare-rg11-5320/transcription.md)
-- 1863 burial (granddaughter) → [1863-burial-margaret-griffiths-st-fagans-aberdare](../1863-burial-margaret-griffiths-st-fagans-aberdare/transcription.md)
+- 1881 census → [1881-census-griffiths-household-aberdare](../1881-census-griffiths-household-aberdare/transcription.md)
+- 1863 burial (granddaughter) → [1863-burial-margaret-griffiths-aberdare](../1863-burial-margaret-griffiths-aberdare/transcription.md)

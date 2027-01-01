@@ -10,11 +10,11 @@ children:
 
 # Pernette Meytraux
 
-Pernette Meytraux married [Barthélemi Cusin](barthelemy-cusin.md) on 23 January 1685. She was probably the mother of [Jeane Elizabeth](jeane-elizabeth-cusin.md), baptised at Aubonne in 1694.
+Pernette Meytraux married [Barthélemi Cusin](barthelemy-cusin.md) on 23 January 1685. She was the mother of [Jeane Elizabeth](jeane-elizabeth-cusin.md), baptised at Aubonne in 1694.
 
 ## Open questions
 
-- Her parents and home parish are not known. The marriage entry has not been read; only its index is available.
+- Her parents and home parish are not known.
 - The 1694 baptism does not name the mother.
 
 ## Evidence

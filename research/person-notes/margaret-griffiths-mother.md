@@ -31,3 +31,27 @@ Identifiers, record numbers, search leads and speculation from the earlier page,
 - [1841 census — Griffis household, Tresgob, Llywell](../../sources/corpus/1841-census-griffiths-household-llywell/transcription.md) — HO107/1367. Margaret Griffis, age 55.
 - [1851 census — Griffiths household, Bishop Town, Llywell](../../sources/corpus/1851-census-griffiths-household-llywell/transcription.md) — HO107/2489. Margaret Griffiths, age 65, born Cayo, Carmarthenshire.
 - [1861 census — Margaret Griffiths in Price household, Cwmdare, Aberdare](../../sources/corpus/1861-census-margaret-griffiths-price-household-aberdare/transcription.md) — RG09/4068, folio 64, page 10, schedule 41. Age 75, widow, born Cilycwm, Carmarthenshire. FMP `GBC/1861/0020462410`.
+
+## Corrected on 31 December 2026
+
+- The Battle burial of 30 August 1859 is ruled out: she was alive in the 1861 census.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+- When and where did Margaret die? She was a widow in 1861 and has not been found on the 1871 census. Possible entries have been found, but none is confirmed.
+- Was Sarah Price, née Griffiths, Margaret's daughter? Margaret living in Sarah's household in 1861 supports it, and a baptism record would confirm it.
+- Does the 1787 register name Margaret's mother? The Conwil-gaio christening fits well but is not independently confirmed. The register image is restricted and may give the mother's name. The [wishlist](../../sources/wishlist/griffiths-davies-welsh-line.md) sets out what would resolve each of these questions.
+
+### Evidence
+
+- [Christening, Conwil-gaio, 1787 (probable)](../../sources/corpus/1787-christening-margaret-david-conwil-gaio/transcription.md) — Margaret David, father David Conwil. The only Margaret David christened at this parish in the 1780s.
+- [Marriage to David Griffiths, Llywell, 1815](../../sources/corpus/1815-marriage-david-griffiths-margaret-davies-llywell/transcription.md) — Llywel parish register (Church of England).
+- [Christening of John Griffiths, Llywel, 1816](../../sources/corpus/1816-christening-john-griffiths-llywel/transcription.md)
+- [Non-conformist baptisms, Saron Independent, Llywell, 1828 and 1830](../../sources/corpus/1830-baptism-thomas-griffiths-saron-llywell/transcription.md) — TNA RG4/1725. Mother: Margaret.
+- [1841 census, Tresgob, Llywell](../../sources/corpus/1841-census-griffiths-household-llywell/transcription.md) — HO 107/1367, recorded as Margaret Griffis, age 55.
+- [1851 census, Bishop Town, Llywell](../../sources/corpus/1851-census-griffiths-household-llywell/transcription.md) — HO 107/2489, recorded as Margaret Griffiths, age 65, born Cayo, Carmarthenshire.
+- [1861 census, Cwmdare, Aberdare](../../sources/corpus/1861-census-margaret-griffiths-price-household-aberdare/transcription.md) — RG09/4068, folio 64, page 10, schedule 41; see also the [reference note](../../sources/corpus/1861-census-margaret-griffiths-price-household-aberdare/reference.md).

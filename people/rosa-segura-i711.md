@@ -12,16 +12,10 @@ children:
 
 # Rosa Segura
 
-**Rosa Segura** is named as mother of **Theodoro Escobar**, christened **30 April 1786** at **Petorca**. The baptism index names the father as **Pablo Escobar** ([baptism index](../sources/corpus/theodoro-escobar-baptism-1786/reference.md)).
+Rosa Segura was the mother of [Theodoro Escobar](teodoro-escobar-1786.md), who was baptised at Petorca, Chile, on 30 April 1786. The index names the father as Pablo Escobar. The family tree takes him to be [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md), baptised at Santiago in 1746, which is unproved.
 
-The published tree places that father as **[Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md)**. The 1786 index itself gives only the name Pablo Escobar, so that identification stays unconfirmed.
-
-## Family
-
-- Husband: [Pablo Thimoteo Escobar](pablo-thimoteo-escobar-1746.md), on the published tree.
-- Son: [Teodoro Escobar](teodoro-escobar-1786.md).
+She is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). This Escobar family was once placed in Helia's line. The baptism of Helia's grandmother [Soraida](zoraida-escobar-i351.md) names a different father.
 
 ## Evidence
 
-- Theodoro Escobar baptism, Petorca, 1786 — [corpus](../sources/corpus/theodoro-escobar-baptism-1786/reference.md).
-- Tree id **I711**.
+- [Baptism of Theodoro Escobar, Petorca, 1786](../sources/corpus/theodoro-escobar-baptism-1786/reference.md), seen in an index only

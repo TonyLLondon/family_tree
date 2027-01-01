@@ -1,0 +1,10 @@
+id: saginov-georgian-state-archive-inventories
+title: "Saginov files in the Georgian state archive, 1805-1849: inventory entries (fonds 1, 2, 3, 11 and 26)"
+remote:
+  webpage_url: "https://archive.org/details/russ-fond-26-description-1-1"
+fetches:
+- kind: image
+  at: '2026-12-31T00:00:00Z'
+  note: "Archive.org items russ-fond-1-description-1; russ-fond-2-description-1-2, -1-5, -2; russ-fond-3-description-1; russ-fond-11-description-1; russ-fond-26-description-1-1. Machine text of 36 inventories searched."
+files:
+  reference: reference.md

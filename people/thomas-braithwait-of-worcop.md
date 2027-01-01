@@ -27,7 +27,6 @@ Thomas was born about 1537, though that year is an estimate. The family was seat
 ## Evidence
 
 - *Dictionary of National Biography* (1885–1900), entry "Brathwaite, Richard". It identifies Thomas as a barrister, recorder of Kendal and purchaser of the manor of Warcop, who married Dorothy, daughter of Robert Bindloss of Haulston, and died in 1610.
-- Structured family tree, tree id I197.
 - Parents: [Alice Williamson](alice-williamson.md) is his mother.
 
 ## Open questions

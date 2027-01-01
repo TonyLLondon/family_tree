@@ -9,6 +9,8 @@
 
 **Acquisition wishlist:** [sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md](../../sources/wishlist/riccardo-zerauschek-iro-trieste-hnk.md).
 
+**Corrected 31 December 2026** from the scans: the address (earlier reading “Via 41 Brigata 1”), the date of the application (earlier “17 Jul – 17 Aug 1951”) and the move to Silba (earlier March 1944).
+
 ---
 
 ## Chronology from the IRO forms (authoritative for his account)
@@ -16,12 +18,12 @@
 | Approx. period | Place / activity | Source |
 |----------------|------------------|--------|
 | Re 1938 – Jan 1944 | Zara — *provveditore* / procurator for brother’s Ford, Firestone, Zenith agencies | Application + interview |
-| Jan 1944 – Mar 1944 | **Lošinj Grande** (Losinj) — hid from German mobilization | Interview |
-| Mar 1944 – Apr 1945 | **Silba** | Application table (handwritten months; interview agrees “when danger grew”) |
+| Jan 1944 – Feb 1945 | **Lošinj Grande** (Losinj) — hid from German mobilization | Interview |
+| Feb 1945 – Apr 1945 | **Silba** | Application table (“2.45” to “4.45”); interview: “When the danger grew up” |
 | **Apr 1945** | **Returned to Zara** | Application + interview |
 | Apr 1945 – Apr 1947 | **Singer**, employer “[Th]eater” / Opera **Split**; interview also names **Zagreb** | Application + interview |
 | **1 Apr 1947** | Entered **Trieste** (IRO: date of coming to Trieste); permit from Zara *Gradski narodni odbor* — pretext continuing singing studies in Italy | Interview |
-| 17 Jul – 17 Aug 1951 | **Trieste**, Via 41 Brigata 1 — IRO assistance application and political statement | File |
+| 17 Sep 1951 | **Trieste**, Via di Roiano 1 — IRO assistance application, interview and political statement; form stamped 19 Sep 1951 | File |
 
 **Gestational note:** One line lists Tatiana’s birth as **15 Mar 1912**; the ITS card uses **16 Mar 1912** — reconcile against a birth register when available.
 
@@ -35,7 +37,7 @@ Secondary journalism and regional histories describe liquidations of **Nicolò L
 - [Slobodna Dalmacija — Luxardo family, art restitution angle](https://www.zadarski.hr/kultura/slikarstvo/obitelj-luxardo-cije-su-pretke-u-zadru-1944-likvidirala-ozna-trazi-ukradene-umjetnine-zasto-mi-hrvatska-ne-vrati-sliku-naseg-michelangela-1024905)
 - English-language summary: [Wikipedia — Girolamo Luxardo](https://en.wikipedia.org/wiki/Girolamo_Luxardo) (Foibe context).
 
-**Timeline intersection:** Riccardo was on **Lošinj and Silba** from **early 1944 through April 1945** per his IRO narrative. The Luxardo brothers’ deaths in **Zadar city** fall in **September–November 1944**. So he was **not physically in Zara during those specific killings** — unless undocumented travel contradicts his filed story (no evidence of that in the vault).
+**Timeline intersection:** Riccardo was on **Lošinj** from **January 1944 to February 1945**, then on **Silba** until **April 1945**, per his IRO narrative. The Luxardo brothers’ deaths in **Zadar city** fall in **September–November 1944**. So he was **not physically in Zara during those specific killings** — unless undocumented travel contradicts his filed story (no evidence of that in the vault).
 
 **How to read Fulvia’s memoir** (“as a non-partner he escaped the fate of the Luxardo brothers”):
 
@@ -69,7 +71,7 @@ Riccardo’s dates (**singer from Apr 1945 to Apr 1947** with Split named) overl
 
 ## Acquisition paths (archives)
 
-1. **Arolsen Archives** — Any **follow-up IRO / resettlement** sheets for the same family after Aug 1951; **emigration case file** if USA/Canada application proceeded from Trieste.
+1. **Arolsen Archives** — Any **follow-up IRO / resettlement** sheets for the same family after September 1951; **emigration case file** if USA/Canada application proceeded from Trieste.
 2. **Archivio di Stato di Trieste** — **Stato civile** (residence, death) for **Riccardo Zerauschek** after 1947; **cittadinanza** files if Italian optioning generated a paper trail.
 3. **HNK Split archive** — Employment or ensemble lists **1945–1947**.
 4. **Zadar / Zara civil registers** — Marriage **Riccardo × Tatiana Machiedo** (memoir: before 1933 first child); Tatiana birth **1912**.

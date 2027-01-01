@@ -10,16 +10,15 @@ mother: annie-fensom-i291
 
 # Alfred Charles Evans
 
-**Alfred Charles** was the eldest child of [Alfred Evans](alfred-evans-i101.md) and [Annie Fensom](annie-fensom-i291.md), born about **April 1913** in **Islington** — ten months after his parents' Christmas Day wedding at St David's Church. The **1921 Census** found him aged eight at **4 Bratton Street, Islington**, attending school full-time alongside his younger brother [Joseph David](joseph-evans-i99.md) (6) and sister [Annie](annie-evans-i577.md) (4).
+Alfred Charles was the eldest child of [Alfred Evans](alfred-evans-i101.md) and [Annie Fensom](annie-fensom-i291.md). He was born in Islington about April 1913, four months after his parents' wedding on Christmas Day at St David's Church.
+
+In June 1921 he was eight and at school full-time. The family lived at 4 Bratton Street, Islington, with his younger brother [Joseph David](joseph-evans-i99.md), 6, and his sister [Annie](annie-evans-i577.md), 4.
 
 ## Evidence
 
-- [1921 Census, 4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md) — TNA RG 15/00915, schedule 243: Alfred Charles Evans, son, age 8 years 2 months, born Islington. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
-
-**Tree id:**
-- I576, parents' union F50.
+- [1921 census, 4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md) (RG 15/00915, schedule 243): Alfred Charles Evans, son, aged 8 years 2 months, born Islington. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
+- [Marriage of his parents, 25 December 1912](../sources/corpus/st-davids-islington-marriage-1912/reference.md).
 
 ## Open questions
 
-- GRO birth index entry (Q2 1913, Islington registration district).
-- Later life, marriage, death — no further records located.
+- Nothing is known of his later life, marriage or death.

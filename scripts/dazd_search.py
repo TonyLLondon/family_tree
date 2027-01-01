@@ -4,6 +4,7 @@
     scripts/dazd_search.py registers --mjesto zadar [--filter Sime]
     scripts/dazd_search.py pregled https://www.dazd.hr/en/pregled/invbr1529/...
     scripts/dazd_search.py fond dazd-0378
+    scripts/dazd_search.py page https://www.dazd.hr/en/pregled/invbr1797/... 100 -o page.jpg
 
 HTTP where the portal serves HTML; browser-fleet for pregled viewer metadata.
 See policies/automated-source-access.md § DAZD.
@@ -83,15 +84,46 @@ def cmd_registers(args: argparse.Namespace) -> None:
 
 def cmd_fond(args: argparse.Namespace) -> None:
     slug = args.fond_id.strip("/")
-    if not slug.startswith("dazd-"):
+    if re.fullmatch(r"\d+", slug):
         slug = f"dazd-{slug}"
     url = f"{VODIC}/{slug}/"
     body = http_get(url)
     title = strip_tags(re.search(r"<title>(.*?)</title>", body, re.S).group(1)) if "<title>" in body else slug
     print(title)
-    main = re.search(r"<main[^>]*>(.*?)</main>", body, re.S)
-    text = strip_tags(main.group(1) if main else body)
-    print(text[:5000])
+    body = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", body, flags=re.S | re.I)
+    main = re.search(r"<main[^>]*>(.*?)</main>|<article[^>]*>(.*?)</article>", body, re.S)
+    text = strip_tags((main.group(1) or main.group(2)) if main else body)
+    print(text)
+
+
+def cmd_page(args: argparse.Namespace) -> None:
+    """Save one page image of a digitised volume. The volume's page list is cached."""
+    url = args.url if args.url.startswith("http") else BASE + args.url
+    cache = os.path.expanduser(f"~/.cache/family_tree/dazd/{url.rstrip('/').split('/')[-1]}.html")
+    if os.path.exists(cache):
+        body = open(cache, encoding="utf-8").read()
+    else:
+        body = http_get(url)
+        os.makedirs(os.path.dirname(cache), exist_ok=True)
+        with open(cache, "w", encoding="utf-8") as fh:
+            fh.write(body)
+    found = re.findall(r"""["'](https?://[^"'<>]*/archives/[^"'<>]*?\.jpe?g)""", body, re.I)
+    pages = list(dict.fromkeys(html.unescape(u) for u in found))
+    if not 1 <= args.number <= len(pages):
+        raise SystemExit(f"{len(pages)} pages in this volume; no page {args.number}")
+    target = pages[args.number - 1]
+    pace_http()
+    req = urllib.request.Request(urllib.parse.quote(target, safe=":/,%"), headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            data = resp.read()
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(f"HTTP {exc.code} for {target}") from exc
+    if not data.startswith(b"\xff\xd8"):
+        raise SystemExit(f"Not an image: {target}")
+    with open(args.output, "wb") as fh:
+        fh.write(data)
+    print(f"page {args.number} of {len(pages)}: {target.split('/')[-1]} -> {args.output} ({len(data)} bytes)")
 
 
 JS_PREGLED = """() => {
@@ -118,12 +150,18 @@ def main() -> None:
     reg.set_defaults(func=lambda a: cmd_registers(a))
 
     fond = sub.add_parser("fond", help="Vodič fond inventory page")
-    fond.add_argument("fond_id", help="e.g. 0378 or dazd-0378")
+    fond.add_argument("fond_id", help="e.g. 0378, dazd-0378, or a page name such as 0577-biljeznici-zadra-1768-1847")
     fond.set_defaults(func=lambda a: cmd_fond(a))
 
     pre = sub.add_parser("pregled", help="Open digitised volume viewer (browser)")
     pre.add_argument("url")
     pre.set_defaults(func=cmd_pregled)
+
+    page = sub.add_parser("page", help="Save one page image of a digitised volume")
+    page.add_argument("url")
+    page.add_argument("number", type=int, help="1-based position in the volume viewer")
+    page.add_argument("-o", "--output", required=True)
+    page.set_defaults(func=lambda a: cmd_page(a))
 
     args = parser.parse_args()
     if args.command == "pregled":

@@ -14,11 +14,17 @@ research_status: hypothesis_parent
 
 # Juan de Dios Cerpa
 
-**Juan de Dios Cerpa** appears on the **1900 Chanco civil marriage acta** of [Santiago Cerpa](santiago-cerpa-1874-chanco.md) as groom’s father, with spouse **Rosa Mercedes Cancino** (church index: **María Mercedes Cancino**).
+Juan de Dios Cerpa is known from his son's wedding. When the farmer [Santiago Cerpa](santiago-cerpa-1874-chanco.md) married Emperatriz Garrido at Chanco in 1900, the civil register named his parents as Juan de Dios Cerpa and [Rosa Mercedes Cancino](rosa-mercedes-cancino-chanco.md). Santiago was 26, so the couple were together by about 1874. That July Santiago buried an infant son who had been given his grandfather's name.
 
-The structured tree places [Francisco Cerpa](francisco-cerpa-i348.md) (1909 marriage to [Ana Delia González](ana-gonzalez-i349.md)) as a **son of this union** — i.e. **brother of Santiago** — as a **working hypothesis** until **matrimonio inscripción 59/1909** names Francisco’s parents. Ages fit better than [Fabián Cerpa](fabian-cerpa-1808.md) (b. 1808) or Santiago (b. 1874) as Francisco’s father.
+The family tree also makes him the father of [Francisco Cerpa](francisco-cerpa-i348.md), Helia's grandfather. No record says so. Both men lived at Chanco and shared a surname, and the ages would fit. The full entry of Francisco's marriage in 1909 should settle it.
+
+## Family
+
+- Wife: [Rosa Mercedes Cancino](rosa-mercedes-cancino-chanco.md)
+- Son: [Santiago](santiago-cerpa-1874-chanco.md), born about 1874
+- Possible son, unproved: [Francisco](francisco-cerpa-i348.md), who married in 1909
 
 ## Evidence
 
-- [Chile Santiago Cerpa cluster](../sources/corpus/chile-santiago-cerpa-chanco-2026/reference.md)
-- [Francisco × Ana Delia index 1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md)
+- [Marriage of Santiago Cerpa, 1900, and death of his infant son](../sources/corpus/chile-santiago-cerpa-chanco-2026/transcription-translation.en.md), with [other records of the family](../sources/corpus/chile-santiago-cerpa-chanco-2026/reference.md)
+- [Marriage index entry for Francisco, 1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md), which names no parents

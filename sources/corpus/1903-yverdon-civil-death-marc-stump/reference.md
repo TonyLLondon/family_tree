@@ -20,7 +20,7 @@ The 1903 S-index lists **Stump Marc François** at **folio 141**. PDF page **144
 - Declared the same day by **his son Etienne Stump**, who signed.
 - Communicated to the civil registry of **Erlen**.
 
-This act settles the working death date. The Tallinn Dome digest’s **3 April 1903** and the *Journal d’Yverdon* notice’s printed **19 April 1903** both yield to **16 April 1903**. *Le Peuple* of 18 April printed the same 16 April date in the town death list ([death list](../1903-le-peuple-marc-stump-death-list/reference.md)).
+This act settles the working death date. The Tallinn Dome digest’s **3 April 1903** and the *Journal d’Yverdon* notice’s printed **19 April 1903** both yield to **16 April 1903**. The Tallinn date is the same day: 3 April in the Russian (Julian) calendar was 16 April in the Swiss one. *Le Peuple* of 18 April printed the same 16 April date in the town death list ([death list](../1903-le-peuple-marc-stump-death-list/reference.md)).
 
 ## Held files
 

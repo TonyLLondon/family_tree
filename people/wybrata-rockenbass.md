@@ -18,9 +18,6 @@ Wybrata Rockenbass was the wife of [Hans Rutishauser](hans-rutishauser.md) and m
 - Husband: [Hans Rutishauser](hans-rutishauser.md).
 - Children include [Barbara Rutershauer](barbara-rutershauer.md).
 
-## Evidence
-
-- **Tree id:** **I170** — union **F85**.
 ## Open questions
 
 - **Rockenbass** / **Rockenbach** variant.

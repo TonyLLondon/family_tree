@@ -16,21 +16,14 @@ children:
 
 # Juliana O'Moore
 
-**Juliana O'Moore** was the daughter of **Alexander O'Moore, of Ballina, in the county of Kildare**, wife of [Robert Roche](robert-roche.md) of Castletown-Roche, and mother of [Stephen O'Moore Roche](stephen-omoore-roche.md). Her son Stephen carried the **O'Moore** name as part of his surname — a Catholic Irish practice of acknowledging the maternal line.
+Juliana O'Moore was a daughter of [Alexander O'Moore](alexander-omoore.md) of Ballina in County Kildare. She married [Robert Roche](robert-roche.md) of Castletown-Roche, in County Cork, and lived through the wars that cost the Roches their land.
 
-The **O'Moore** (Ó Mórdha) were the ancient Gaelic lords of **Laois** (Leix/Queen's County). Their sept had been systematically dispossessed by the Tudor plantation of Laois-Offaly from the 1550s onwards — among the first plantations in Ireland. Alexander O'Moore's presence in **Ballina, County Kildare** (rather than Laois) reflects this displacement. The marriage of an O'Moore daughter into a Norman-Irish family like the Roches was characteristic of the alliances between Old English and Gaelic Catholic gentry under shared pressure from the Protestant New English.
+The O'Moores, or Ó Mórdha, were the old Gaelic lords of Laois, the county next to Kildare. In the 1550s the English government began to settle Laois with newcomers, in one of the first plantations in Ireland, and the O'Moores lost their lands there. The Roches were a different kind of Irish family. They had come over with the Normans, but by Juliana's time they were Catholics like the O'Moores.
 
-Burke's 1833:
-
-> His eldest son, Robert Roche, espoused **Juliana O'Moore, daughter of Alexander O'Moore, of Ballina, in the county of Kildare**.
-
-## Family
-
-- Husband: [Robert Roche](robert-roche.md) (~1631–~1690) of Castletown-Roche.
-- Father: Alexander O'Moore, of Ballina, Co. Kildare.
-- Son: [Stephen O'Moore Roche](stephen-omoore-roche.md) ("Dov", ~1660–aft. 1688).
+She was born about 1636 and married around 1660. Her eldest son, [Stephen](stephen-omoore-roche.md), was born about then. He was known as Dov, "the Black", and is called Stephen O'Moore Roche after her family. She died about 1689. Her son's estate was forfeited under William III, whose reign began that year.
 
 ## Evidence
 
-- [Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [ingest text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "Juliana O'Moore, daughter of Alexander O'Moore, of Ballina, in the county of Kildare."
-- **Tree id:** **I370** — unions **F173**, **F179**; FamilySearch **M17Q-CF3**.
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [full text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): "Robert Roche, espoused Juliana O'Moore, daughter of Alexander O'Moore, of Ballina, in the county of Kildare".
+- Her dates are estimates and do not come from Burke.
+- Listed in the FamilySearch shared tree (person M17Q-CF3).

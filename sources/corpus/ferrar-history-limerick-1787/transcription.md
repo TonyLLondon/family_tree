@@ -108,6 +108,6 @@ This is **John Lysaght Roche** (1688–1760), Stephen John Roche's father. He di
 - [pp. 352–353 (Roche family, No. XI)](../../media/docs/ferrar-history-limerick-1787-pp352-353-roche-family.png)
 - [pp. 486–487 (Ballynegall, Roche monastery)](../../media/docs/ferrar-history-limerick-1787-pp486-487-ballynegall-roche.png)
 
-**Source file:** [manual/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787_hocr_searchtext.txt](../../manual/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787_hocr_searchtext.txt)
+**Source file:** the Internet Archive search text of the [whole book](../../../media/publications/originals/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787.pdf)
 
 **Archive.org:** <https://archive.org/details/bim_eighteenth-century_the-history-of-limerick-_ferrar-john-of-limeric_1787>

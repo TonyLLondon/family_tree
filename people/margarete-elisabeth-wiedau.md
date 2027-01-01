@@ -24,11 +24,10 @@ Margarete died in 1819 at Kirrefer. Her husband outlived her by seven years and 
 ## Evidence
 
 - Marriage at Hageri, 1768, in the Estonian church books, recorded as "Margareta Elisabeth Widau" ([reference](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md))
-- treeId I305, with GEDCOM family F143.
 - Estonian archive references to the Kirbla family lists, with Carl Gustav: 1782 (EAA.1864.2.IV-8:391), 1795 (EAA.1864.2.V-67:227–228) and 1816 (EAA.1864.2.VII-149:155–157) ([reference](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md)), cited by Maris Lindau
 
 ## Open questions
 
 - Does the surname Wiedau come from a German settler family, or from an Estonian place-name ending in -au?
 - Were Christoph Wiedau and Helena Catharina Wiedau (née Graupner), who appear in the Järvamaa church books, relatives of Margarete?
-- Which burial entry at Kirrefer in 1819 would confirm her death? The Kirrefer burial register volume for 1819 has not been checked.
+- On what day in 1819 did she die?

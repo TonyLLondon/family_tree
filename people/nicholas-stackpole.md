@@ -25,8 +25,3 @@ Nicholas Stackpole was a merchant of Limerick, a son of [Bartholomew Stackpole](
 
 - [Stackpole family history](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md): summary of his will.
 - [Stacpoole pedigree](../sources/corpus/archer-family-stacpoole-pedigree/reference.md): his father, his wife’s surname, his children and the date the will was proved.
-- Tree id: I374, unions F176 and F313.
-
-## Open questions
-
-- The will itself has not been read, only summaries of it.

@@ -22,3 +22,9 @@ Record identifiers and open detail from the earlier page, kept verbatim.
 
 - Occupation — Thurgau tax lists or guild records may add context.
 - All three Swiss record images restricted to FamilySearch Centers (collections 1520585 / 4138674).
+
+## Rewrite, 31 December 2026
+
+- The page said all three record images were restricted to FamilySearch Centers. The baptism and marriage are index-only; the burial has a restricted image.
+- A second index entry for the baptism, FVFS-XD3, gives the place as Sulgen; a third, 66JD-DQTF, agrees with Riedt bei Erlen.
+- Duplicate entries: marriage FVJX-V5S; burial 66JN-HGN4, where the wife is "Haggen".

@@ -7,6 +7,16 @@ entry: "N. 8"
 
 # Marriage register — Antonio Zerauschek (sr.) & Anna Herenda, 26 January 1878, Pago
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+Celebrant Don Marco Faccini, with the archpriest's licence.
+
+- **Groom:** Antonio Zerauschek, carpenter; his birth is written **15 May 1850** at Zara, where his [birth entry](../1850-birth-antonio-zerauschek-sr-zara/reference.md) has 15 March. Father "Biaggio Zerauschek, **Cocchiere**, defunto"; mother Antonia Guerino, dead.
+- **Bride:** written and signed **Anna Erenda**, *negoziante*, born 14 February 1859. Father Giovanni Erenda of Pago, merchant, living. Mother Giuseppina Magassich "**da Trieste**", living.
+- **Witnesses:** Andrea Armiani, *civile*, of Pago, and Andrea **Devescovi**, merchant, of **Rovigno**, living at Pago.
+
 Marriage entry **N. 8** in the parish register of **Pago (Pag)**, Zara circle, Habsburg Dalmatia, on **26 January 1878**. Banns read on **1, 6, and 13 January 1878**.
 
 ## Register fields

@@ -19,7 +19,6 @@ She outlived her husband and was granted the administration of his estate on 22 
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I787** — union **F293**.
 
 ## Open questions
 

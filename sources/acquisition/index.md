@@ -5,7 +5,7 @@
 | Question | Go to |
 |----------|--------|
 | What is still outstanding? | [`queue.yaml`](queue.yaml) — `open` · `partial` · `blocked` |
-| How do I get a named source? | [`../wishlist/`](../wishlist/README.md) playbooks (`legacy_ref` on the queue row) |
+| How do I get a named source? | [Wishlist](../wishlist/README.md) playbooks (`legacy_ref` on the queue row) |
 | What is already held? | [`../master-source-list.md`](../master-source-list.md) · [`../corpus/`](../corpus/README.md) |
 | Where is a physical hold? | Queue `access.repository` / `access.site` · [BL sites](../../research/bl-catalogue-holds-2026.md) · [Kew FO / IOR](../../research/tna-kew-holds-2026.md) · [no-BL remote scout](../../research/no-bl-remote-scout-2026.md) |
 | Field names and upkeep | [`README.md`](README.md) · [policy](../../policies/acquisition-queue.md) |
@@ -22,6 +22,7 @@ Site registries are **views**, not second queues. [`research/acquisition-frontie
 .venv/bin/python scripts/acquisition_queue_report.py --repository tna
 .venv/bin/python scripts/acquisition_queue_report.py --repository bl
 .venv/bin/python scripts/acquisition_queue_report.py --repository familysearch
+.venv/bin/python scripts/acquisition_queue_report.py --repository familysearch-online
 .venv/bin/python scripts/acquisition_queue_report.py --repository dazd
 ```
 
@@ -36,7 +37,7 @@ The report prints counts, P1 rows, and groups by `access.repository`. It does **
 | **Kew** | TNA: FO, PROB, HO, CO, WO, … |
 | **BL searcharchives** | India Office Records (IOR) — same city as St Pancras, different catalogue |
 | **FamilySearch Centre** | Centre-only film images (Griffiths, Montagnon, Chile Mora, **Maule parish Pérez/Escobar**, probate) — [familysearch-centre.md](../wishlist/familysearch-centre.md) |
-| **FamilySearch home browse** | Indexed / digitized Chile civil films reachable from a home session |
+| **FamilySearch online** | Films and indexes open from a home session, listed under repository `familysearch-online`: Chanco parish registers, Zara registers, Blaenavon and Dowlais |
 | **Zadar** | DAZD portal / parchments; ZKZd Ms. 910 |
 | **Bern** | Swiss Federal Archives (BAR) — Tehran representation dossiers, e.g. Stump *Immatriculation* files |
 

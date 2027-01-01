@@ -27,4 +27,4 @@
 
 - William Morgan → [people/william-morgan-llanfairarybryn.md](../../people/william-morgan-llanfairarybryn.md) (I657)
 - Sarah Watkins/Morgan → [people/sarah-morgan.md](../../people/sarah-morgan.md) (I658)
-- 1841 census → [1841-census-morgan-household-llanfairarybryn-ho107-1386](../1841-census-morgan-household-llanfairarybryn-ho107-1386/transcription.md)
+- 1841 census → [1841-census-morgan-household-llanfairarybryn](../1841-census-morgan-household-llanfairarybryn/transcription.md)

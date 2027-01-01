@@ -34,7 +34,7 @@ function extractYear(dateStr: string | undefined): number | null {
   if (!dateStr) return null;
   for (const part of String(dateStr).replace(/-/g, " ").split(/\s+/)) {
     const y = parseInt(part, 10);
-    if (y >= 1000 && y <= 2100) return y;
+    if (y >= 500 && y <= 2100) return y;
   }
   return null;
 }

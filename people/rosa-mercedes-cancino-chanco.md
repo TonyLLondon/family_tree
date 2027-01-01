@@ -15,8 +15,10 @@ children:
 
 # Rosa Mercedes Cancino
 
-**Rosa Mercedes Cancino** is named on the **1900 Chanco civil marriage acta** of [Santiago Cerpa](santiago-cerpa-1874-chanco.md) as groom’s mother. A church index for the same event gives **María Mercedes Cancino**.
+Rosa Mercedes Cancino was the wife of [Juan de Dios Cerpa](juan-de-dios-cerpa-chanco.md) and the mother of [Santiago Cerpa](santiago-cerpa-1874-chanco.md), born about 1874. The civil register of Santiago's marriage at Chanco in 1900 names her. A church index of the same year calls her María Mercedes Cancino.
+
+The family tree makes her the mother of [Francisco Cerpa](francisco-cerpa-i348.md) too, and so a great-grandmother of [Helia](helia-cerpa-perez.md). That is unproved. No record yet names Francisco's mother.
 
 ## Evidence
 
-- [Chile Santiago Cerpa cluster](../sources/corpus/chile-santiago-cerpa-chanco-2026/transcription-translation.en.md)
+- [Marriage of Santiago Cerpa, 1900](../sources/corpus/chile-santiago-cerpa-chanco-2026/transcription-translation.en.md)

@@ -31,7 +31,3 @@ Her name appears across records with multiple spellings: Narphin, Narfin, Nerpin
 |--------|-------|--------|
 | 6NQL-M318 | Marriage register — Benjamin Chenevard × Christine Nerfin, 9 Mar 1720 | [reference](../sources/corpus/1720-marriage-register-chenevard-nerfin-celigny/reference.md) |
 | 6NQF-WB45 | Named as mother "Christiene Narphin" in daughter's baptism, 1732 | [reference](../sources/corpus/1732-baptism-jaqueline-suzanne-chenevard-celigny/reference.md) |
-
-## Open questions
-
-- Birth/baptism and death records not yet found.

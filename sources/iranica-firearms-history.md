@@ -19,7 +19,7 @@ Provides macro context for every generation of the family:
 
 | Period | Relevance |
 |--------|-----------|
-| Early Qajar (c. 1800) | "most of the cannoneers were Georgians" — directly contextualises Daoud Khan Saginskilli's integration into the Qajar artillery |
+| Early Qajar (c. 1800) | "most of the cannoneers were Georgians" — directly contextualises Daoud Khan Saginashvili's integration into the Qajar artillery |
 | 1838–51 | Arsenal of Tehran reinstituted after defeat at Herat; French specialists contracted; Dar al-Fonun military sciences dept. established — the institution Julien Bottin's contract fits |
 | 1858 | French contract including military specialists — same wave that created Bottin's *Ingénieur mécanicien de l'Arsenal* role |
 | Late 19th c. | Qajar arsenal run for private gain; Austrian-led reform attempt — backdrop to the arsenal culture Bottin navigated |

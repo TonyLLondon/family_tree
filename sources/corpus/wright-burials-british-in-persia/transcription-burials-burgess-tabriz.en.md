@@ -35,6 +35,6 @@ publication: "Denis Wright, Burials and Memorials of the British in Persia, Iran
 
 ## Reading
 
-- Burial church **Sourp Shoughakat** (not St. Mary’s). Death date **18 June 1855** supports vault vitals.
+- Wright gives the burial church as **Sourp Shoughakat**. This is very probably a mistake for Surb Astvatsatsin at Maralan ([Chiftchian 2014](../chiftchian-2014-greenfield-maralan-cemetery/reference.md)). Death date **18 June 1855** supports vault vitals.
 - Footnote ⁴⁶ → Schwartz ed., *Letters from Persia* (NYPL, 1942) pp. 123–4 (Mrs. Bonham funeral).
 - [Edward Burgess](../../../people/edward-burgess.md) · fuller vault notes in [transcription.md](transcription.md)

@@ -1,0 +1,12 @@
+id: metreveli-1982-georgian-society-saginian-portrait
+title: "Roin Metreveli — The Georgian Historical and Ethnographic Society: historical outline, materials (საქართველოს საისტორიო და საეთნოგრაფიო საზოგადოება), Tbilisi 1982"
+remote:
+  webpage_url: https://dspace.nplg.gov.ge/handle/1234/494226
+  primary_pdf_url: https://dspace.nplg.gov.ge/bitstream/1234/494226/1/Saqartvelos_Saistorio_Saetnografio_Sazogadoeba_1982.pdf
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  sha256: 42a7d47168bf2244e8445626d2ada536fbff62f4d7ae8a1448ba3bc5dae890c3
+  note: "National Parliamentary Library of Georgia, digital library. 375 pages, 45 MB, with text layer. PDF not kept; pp. 306-307 kept as images."
+files:
+  reference: reference.md

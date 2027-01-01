@@ -22,7 +22,7 @@ Anne Sandys was born about 1488 at Esthwaite in Lancashire. She married [Richard
 
 ## Evidence
 
-- **Tree id:** **I324** — union **F154**; FamilySearch **LZXJ-J8C**.
+- Listed in the FamilySearch shared tree (person LZXJ-J8C).
 
 ## Open questions
 

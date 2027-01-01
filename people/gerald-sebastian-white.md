@@ -20,73 +20,63 @@ portrait: "media/docs/White and Stump families Geneva c1953.jpg"
 
 # Gerald Sebastian White
 
-Gerald Sebastian White was an Officer of the Order of the British Empire (O.B.E.), a solicitor and the Registrar of the High Court of Madras, a post he held from about 1929 to 1937. He was born on 12 February 1878 at Jubbulpore, where his parents, [William O'Byrne White](william-obyrne-white.md) and [Catherine Mary Roche](catherine-mary-roche.md), were stationed with the 2nd Battalion, Royal Scots. The family's India connection spans two generations. William's AMD career (1865–1885) led to Gerald's Madras legal career, and Maureen, born in Madras in 1919, represents the third generation. He was the father of [Maureen Catherine Finbarr White](maureen-catherine-finbarr-white.md).
+Gerald White was born in an army station in India, trained as a solicitor in Ireland, and went back to India to make his career. He rose to be Registrar of the High Court of Madras, and was given the OBE for it.
 
-## Life
+![Gerald White, in the pale jacket, with his family in Geneva](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg)
 
-### Birth at Jubbulpore (1878)
+## A garrison childhood
 
-Gerald was born on 12 February 1878 at Jabalpur (Jubbulpore), Central Provinces, and was christened on 17 February 1878 in the same place. His parents, [William O'Byrne White](william-obyrne-white.md) and [Catherine Mary Roche](catherine-mary-roche.md), were both at the station. The birth notice reads *"Feb. 12, at Jubbulpore, wife of Surg.-Major W. O'Byrne White, son"* ([*Homeward Mail*, 11 March 1878](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md); *Cork Weekly Herald*, 16 March 1878). Catherine had married William in Bombay in 1869 and had already borne other children at Jubbulpore (1873, 1875).
+He was born on 12 February 1878 at Jubbulpore, now Jabalpur, and christened there five days later. His father, [William O'Byrne White](william-obyrne-white.md), was an army surgeon. His mother, [Catherine Mary Roche](catherine-mary-roche.md), was a solicitor's daughter from Dublin.
 
-William was regimental surgeon to the 2nd Battalion, Royal Scots, with brigade headquarters at Jubbulpore. He had been promoted Surgeon-Major eleven months earlier, on 31 March 1877 ([Monthly Army List, May 1877](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md)). The battalion had reached Jubbulpore on 1 March 1877 ([*Regimental Records of the Royal Scots*](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md); [FIBIS — Jubbulpore](../sources/fibis-jubbulpore.md)). Gerald's birth fell during a normal garrison posting, eight months before the Viceroy ordered the Royal Scots detained in India on 21 October 1878, when the Second Anglo-Afghan War cancelled their homeward embarkation. The family stayed in India while William served, until his retirement to Tralee in 1885.
+Gerald was very small when the family went back to Ireland. His brother Celsus was born in Tipperary about 1881, and his sister Kathleen about a year later. His father retired in 1885, and they settled in Denny Street, Tralee.
 
-### Madras career and later life
+## Solicitor
 
-In March 1906 Gerald was admitted as a Solicitor of the High Court of Madras. He had previously been a practising Solicitor in the Supreme Court of Ireland and Manager of the firm of Messrs. Haggard and Co., Solicitors ([*Madras Weekly Mail*, 29 March 1906](../sources/corpus/1906-madras-weekly-mail-gerald-white-new-solicitor/transcription.md)).
+Gerald became a solicitor, like his grandfather [William Roche](william-roche.md) and his eldest brother, William Xavier. He practised in Ireland, and was for some time manager of Haggard and Co., a firm of solicitors. The Tralee papers mention him at social events in the town in 1903.
 
-In May 1907 he was commissioned Second-Lieutenant in the Madras Volunteer Guards, gazetted as "Gerald Sebastian White, gentleman" ([*Civil & Military Gazette*, 14 May 1907](../sources/corpus/1907-civil-military-gazette-gerald-white-volunteer-guards/transcription.md)).
+By 1906 he was in Madras, now Chennai. The *Madras Weekly Mail* of 29 March that year announced "A New Solicitor" at the High Court. In May 1907 he joined the Madras Volunteer Guards, a part-time force of Europeans in the city, as a second lieutenant.
 
-By 1919 he was established in Madras, and his daughter Maureen was born there in June 1919.
+On 4 August 1918 he married [Mary O'Shea](mary-oshea.md), known as May, from Monkstown in County Cork. She was fifteen years younger. Their daughter [Maureen](maureen-catherine-finbarr-white.md), called Molly, was born in Madras on 2 June 1919.
 
-From about 1929 to 1937 he was Registrar of the High Court of Madras, under Chief Justice Sir H.O.C. Beasley (Chief Justice 1929–1937, knighted 1930). The printed court directory lists him as "Registrar — G. S. White". See [sources/madras-high-court-directory.md](../sources/madras-high-court-directory.md) and [sources/wikipedia-owen-beasley.md](../sources/wikipedia-owen-beasley.md).
+## Registrar of the High Court
 
-On 1 January 1938 he was appointed an Officer of the Order of the British Empire (OBE), Civil Division, in the New Year Honours, as "Registrar, High Court of Judicature at Fort St. George, Madras" ([London Gazette supplement, 1 January 1938](../media/docs/London%20Gazette%201%20Jan%201938%20Gerald%20Sebastian%20White%20OBE%20New%20Year%20Honours.pdf)). The same honour was reported in the [*Solicitors' Journal*](../sources/corpus/1938-solicitors-journal-gerald-white-obe/transcription.md), 8 January 1938.
+The Registrar was the court's chief administrator. He looked after its cases and its records, and ranked just below the judges. A court directory printed between 1930 and 1937, when Sir Owen Beasley was Chief Justice, lists "Registrar — G. S. White".
 
-![London Gazette, 1 January 1938 — Gerald Sebastian White appointed O.B.E.](../media/docs/London-Gazette-34469-supplement-p14-White-OBE.png)
+On 1 January 1938 he was made an Officer of the Order of the British Empire in the New Year Honours, as "Registrar, High Court of Judicature at Fort St. George, Madras".
 
-After 1947 he returned to England and settled at 6 Sheen Gate Gardens, London SW14. He died on 24 March 1953 in Wandsworth (civil registration district), London, aged 75. His funeral was held at East Sheen Cemetery, SW14, on 31 March 1953.
+![The London Gazette, 1 January 1938, with Gerald's OBE](../media/docs/London-Gazette-34469-supplement-p14-White-OBE.png)
 
-## Career
+## London
 
-Gerald's obituary identifies him as "Solicitor and former Registrar of the High Court of Madras." The two roles were distinct.
+Gerald had retired and come to England by the time war broke out. The national register of September 1939 lists him as "Registrar High Court Madras, retired". May and Molly were with him, at number 6 in a street that must be Sheen Gate Gardens, in East Sheen, his address for the rest of his life. Molly was a trained teacher, aged twenty. In 1944 she married the painter [Robert Stump](robert-marc-murard-stump.md).
 
-As a solicitor, he qualified in Ireland, where he was a practising Solicitor in the Supreme Court of Ireland and Manager of the firm of Messrs. Haggard and Co., Solicitors, before emigrating. He was admitted to the High Court of Madras in March 1906. The Madras Volunteer Guards, a territorial force for European civilians in the Presidency, commissioned him as Second-Lieutenant in May 1907.
+The photograph above shows him with the Stumps in Geneva. He is in the middle of the back row. Robert is on his right, and Molly on his left with her baby, Mongie. May is at the far right, next to an au pair, and Mary White at the far left. Gerald and May's grandchildren Susan, Kitty and Roland are in front. The copy is dated about 1953. It looks like summer, so it was probably taken the year before or earlier.
 
-As Registrar of the High Court he was the senior administrative law officer of the court, responsible for case management and court records, ranking directly below the judges. It was a high-status appointment that required legal expertise and institutional continuity. The 1938 O.B.E. recognised that tenure. Both the *London Gazette* and the [*Solicitors' Journal*](../sources/corpus/1938-solicitors-journal-gerald-white-obe/transcription.md) name him in full as Gerald Sebastian White, Esq., Registrar, High Court of Judicature at Fort St. George, Madras.
-
-This represents a coherent second-generation pattern. Where his father William used the meritocratic medical corps as the entry into imperial service, commissioned as recorded in the [1865 Monthly Army List](../sources/corpus/1865-monthly-army-list-obyrne-white-commission/transcription.md) and promoted Surgeon-Major in the [1877 list](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md), Gerald used the colonial bar.
-
-## Family
-
-His father was William O'Byrne White (Lt Col AMD, Carlow and Tralee). His mother was [Catherine Mary Roche](catherine-mary-roche.md), of Dublin, who married William in Bombay in 1869. His wife was [Mary O'Shea](mary-oshea.md), of Monkstown, Cork. Their daughter [Maureen Catherine Finbarr White](maureen-catherine-finbarr-white.md) was born in Madras in 1919. Gerald also had younger siblings, who have not yet been written up.
-
-## Open questions
-
-The exact dates of his tenure as Registrar within the Beasley years (1929–1937) are not known. It is also not yet known whether he continued under his successor, Leach, from 1937.
-
-Younger White siblings have not yet been written up. Short pages will follow when civil or army records surface.
-
-It is not yet known which Haggard and Co. firm Gerald trained with, or whether its office was in Dublin or London.
+He died "peacefully" on 24 March 1953 at Putney Hospital, aged seventy-five. He was buried at East Sheen after a funeral on 31 March. He left £3,080 to May.
 
 ## Evidence
 
-### Birth and India childhood
+### Birth and India
 
-- [Internet Archive facsimiles](../media/docs/internet-archive/obyrne-white/README.md).
-- [Homeward Mail, 11 March 1878 — birth at Jubbulpore](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md): "Feb. 12, at Jubbulpore, wife of Surg.-Major W. O'Byrne White, son"; also *Cork Weekly Herald*, 16 March 1878.
-- [Monthly Army List, May 1877 — William O'Byrne White, Surgeon-Major](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md) · [scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1877-may-p1014-obyrne-white-surgeon-major.png).
-- [*Regimental Records of the Royal Scots* — 2nd Bn at Jubbulpore from 1 March 1877](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md) · [source card](../sources/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore.md) · [scan](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png).
-- [FIBIwiki — Jubbulpore station context](../sources/fibis-jubbulpore.md).
-- Parents: [William O'Byrne White](william-obyrne-white.md) · [Catherine Mary Roche](catherine-mary-roche.md).
+- [*Homeward Mail*, 11 March 1878](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md): "Feb. 12, at Jubbulpore, wife of Surg.-Major W. O'Byrne White, son". Also in the *Cork Weekly Herald*, 16 March 1878.
+- [Army List, May 1877](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md) ([scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1877-may-p1014-obyrne-white-surgeon-major.png)): his father's promotion to surgeon-major on 31 March 1877. His first commission is in the [list of 1865](../sources/corpus/1865-monthly-army-list-obyrne-white-commission/transcription.md).
+- [*Regimental Records of the Royal Scots*](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md) ([about the book](../sources/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore.md), [scan](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png)): the 2nd Battalion at Jubbulpore from 1 March 1877 to 1 October 1880. It should have left in January 1879, but a telegram of 21 October 1878 kept it there because of the war in Afghanistan.
+- [Jubbulpore](../sources/fibis-jubbulpore.md), a guide to the station.
 
-### Madras career and death
+### Career
 
-- [Madras High Court directory — Registrar G. S. White](../sources/madras-high-court-directory.md) · [scan](../media/docs/Madras%20High%20Court%20directory%20Registrar%20Gerald%20S%20White%20judiciary%20officers%20~1930s.png).
-- [Obituary notices March 1953](../sources/gerald-white-obituary-1953.md) · [clipping 1](../media/docs/Gerald%20Sebastian%20White%20obituary%201953%20newspaper%20clipping%20on%20lined%20card.png) · [clipping 2](../media/docs/Gerald%20Sebastian%20White%20obituary%20notice%20March%201953%20Times%20clipping%20on%20card.jpg).
-- [FamilySearch death registration, Q1 1953, Wandsworth, London, age 75](../media/docs/FamilySearch%20Gerald%20S%20White%20death%20registration%20Q1%201953%20Wandsworth%20London%20age%2075.jpg).
-- [National Probate Calendar 1953](../media/docs/National%20Probate%20Calendar%201953%20pages%20302-303%20surname%20White.png).
-- [*Madras Weekly Mail*, 29 March 1906 — "A New Solicitor"](../sources/corpus/1906-madras-weekly-mail-gerald-white-new-solicitor/transcription.md): admission as Solicitor of the High Court; previously with Haggard and Co., Solicitors, Ireland.
-- [*Civil & Military Gazette*, 14 May 1907 — Madras Volunteer Guards](../sources/corpus/1907-civil-military-gazette-gerald-white-volunteer-guards/transcription.md): gazetted Second-Lieutenant; full name "Gerald Sebastian White, gentleman."
-- [London Gazette — New Year Honours 1938, O.B.E.](../sources/corpus/london-gazette-1938-white-obe/reference.md) · [scan](../media/docs/London%20Gazette%201%20Jan%201938%20Gerald%20Sebastian%20White%20OBE%20New%20Year%20Honours.pdf): supplement to the London Gazette, published 1 January 1938: "Gerald Sebastian White, Esq., Registrar, High Court of Judicature at Fort St. George, Madras" — Officer of the Civil Division of the Most Excellent Order of the British Empire.
-- Internet Archive — *Solicitors' Journal*, 8 January 1938: legal-press corroboration of O.B.E.; full name and Madras Registrar title ([source](../sources/1938-solicitors-journal-gerald-white-obe.md) · [transcription](../sources/corpus/1938-solicitors-journal-gerald-white-obe/transcription.md) · [scan](../media/docs/internet-archive/obyrne-white/solicitors-journal-1938-01-08-gerald-white-obe-p19.png)).
-- [White and Stump families, Geneva, about 1953](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg): Gerald centre of the back row with May, Robert and Molly Stump, and grandchildren. Source: Charlie Ginnane photocopy via Barbara Cantwell.
+- [*Madras Weekly Mail*, 29 March 1906](../sources/corpus/1906-madras-weekly-mail-gerald-white-new-solicitor/transcription.md): "Mr. White was a practising Solicitor in the Supreme Court of Ireland, and was for some time Manager of the firm of Messrs. Haggard and Co., Solicitors." It does not say where the firm was.
+- [*Civil & Military Gazette*, 14 May 1907](../sources/corpus/1907-civil-military-gazette-gerald-white-volunteer-guards/transcription.md): "Gerald Sebastian White, gentleman, to be Second-Lieutenant".
+- [Madras High Court directory](../sources/madras-high-court-directory.md) ([scan](../media/docs/Madras%20High%20Court%20directory%20Registrar%20Gerald%20S%20White%20judiciary%20officers%20~1930s.png)). [Beasley](../sources/wikipedia-owen-beasley.md) was Chief Justice from 1929 to 1937, and was knighted in 1930.
+- [*London Gazette*, 1 January 1938](../sources/corpus/london-gazette-1938-white-obe/reference.md) ([scan](../media/docs/London%20Gazette%201%20Jan%201938%20Gerald%20Sebastian%20White%20OBE%20New%20Year%20Honours.pdf)): the OBE.
+- [*Solicitors' Journal*, 8 January 1938](../sources/corpus/1938-solicitors-journal-gerald-white-obe/transcription.md): the same ([about the journal](../sources/1938-solicitors-journal-gerald-white-obe.md), [scan](../media/docs/internet-archive/obyrne-white/solicitors-journal-1938-01-08-gerald-white-obe-p19.png)).
+- [About the scanned books](../media/docs/internet-archive/obyrne-white/README.md).
+
+### London
+
+- [Register of September 1939](../sources/corpus/1939-register-white-household-east-sheen/reference.md) ([scan](../media/docs/1939%20Register%20style%20household%20page%20Prosser%20Stewart%20White%20Pallett%20closed%20records%20redactions.png)): Gerald, born 12 February 1878, with Mary and Maureen. The page shows the house number, and the name of the street is out of sight.
+- [Notices of his death, March 1953](../sources/gerald-white-obituary-1953.md) ([first cutting](../media/docs/Gerald%20Sebastian%20White%20obituary%201953%20newspaper%20clipping%20on%20lined%20card.png), [second cutting](../media/docs/Gerald%20Sebastian%20White%20obituary%20notice%20March%201953%20Times%20clipping%20on%20card.jpg)): "Solicitor and former Registrar of the High Court of Madras".
+- [Index of deaths, early 1953](../media/docs/FamilySearch%20Gerald%20S%20White%20death%20registration%20Q1%201953%20Wandsworth%20London%20age%2075.jpg): registered in Wandsworth, aged 75.
+- [National Probate Calendar, 1953](../media/docs/National%20Probate%20Calendar%201953%20pages%20302-303%20surname%20White.png): "of 6 Sheen Gate Gardens East Sheen Surrey died 24 March 1953 at Putney Hospital London S.W.15 Probate London 30 April to Mary White widow. Effects £3080 6s. 4d."
+- [The Whites and the Stumps in Geneva](../media/docs/White%20and%20Stump%20families%20Geneva%20c1953.jpg): from Charlie Ginnane's photocopy, by way of Barbara Cantwell.
+- The dates of his christening and his marriage come from the family tree.

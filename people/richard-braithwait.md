@@ -16,19 +16,21 @@ children:
 
 # Richard Braithwait
 
-**Richard Braithwait** of **Ambleside**, **Westmorland**, is placed about **1485**–**after 1537** in the graph. He married [Anne Sandys](anne-sandys.md) around **1510** at **Ambleside** and was father of [Robert Braithwait](robert-braithwait.md). His father in the working tree is [Thomas Braythwayte](thomas-braythwayte.md); no mother is named on that parental union in the MyHeritage extract used for this vault.
+Richard Braithwait was the "squire of Ambleside" in Westmorland, and the great-grandfather of the poet [Richard Braithwaite](richard-braithwaite-2.md). The *Dictionary of National Biography* names him so, and says that he had one son, [Robert](robert-braithwait.md).
+
+Everything else about him comes from compiled family trees. They put his birth about 1485 and his death after 1537, both at Ambleside. They say that he married [Anne Sandys](anne-sandys.md) there about 1510, and that his father was [Thomas Braythwayte](thomas-braythwayte.md). His mother is not named.
 
 ## Family
 
-- Wife: [Anne Sandys](anne-sandys.md).
-- Father: [Thomas Braythwayte](thomas-braythwayte.md).
-- Children: [Robert Braithwait](robert-braithwait.md).
+- Father in the tree: [Thomas Braythwayte](thomas-braythwayte.md).
+- Wife in the tree: [Anne Sandys](anne-sandys.md).
+- Son: [Robert Braithwait](robert-braithwait.md).
 
 ## Evidence
 
-- **Tree id:** **I323** — unions **F154** (with Anne), **F155** (father only).
-- FamilySearch **L6YD-3ZB**.
+- *Dictionary of National Biography* (1885–1900), "Brathwaite, Richard".
+- A MyHeritage family tree and the FamilySearch shared tree, for his dates, wife and father.
 
 ## Open questions
 
-- Mother on **F155**; **Braithwait** vs **Braythwayte** spellings across Lancashire and Westmorland records.
+- Is there a record of his father, his wife or his mother? The surname is spelled many ways in Lancashire and Westmorland, among them Braithwait, Brathwaite and Braythwayte.

@@ -24,7 +24,7 @@ transcribed_by: Findmypast index + human reading of census scan (Tony Lewis, Mar
 
 | # | Name | Relationship | Condition | Age | Sex | Occupation | Where born: County | Where born: Place |
 |---|------|-------------|-----------|-----|-----|------------|-------------------|------------------|
-| 1 | W. Evans | Head | Married | 24 | M | Brass Founder | Middlesex | [unclear] |
+| 1 | W. Evans | Head | Married | 24 | M | Brass Founder | Middlesex | Marylebone |
 | 2 | D. Evans | Wife | Married | 20 | F | Flower Maker | Middlesex | Islington |
 
 **Findmypast index note:** The Findmypast transcript lists both individuals as "Female" — this is an indexing error. The head (W. Evans) is male; the census form will have recorded "M" for him. The sex column is partially obscured in the scan.
@@ -38,7 +38,7 @@ transcribed_by: Findmypast index + human reading of census scan (Tony Lewis, Mar
 This is [William Evans](../../people/william-evans-i289.md) (I289) and [Dorothea Knecht](../../people/dorothea-knecht.md) (I578). Confirmed by:
 
 - **"D. Evans", Wife, age 20, born 1861, Islington** — matches Dorothea Knecht (b. Q1 1861, Islington), married William Evans Q4 1878.
-- **"W. Evans", Head, age 24, born 1857, Middlesex** — matches William Evans (b. ~1857, Clerkenwell, Middlesex).
+- **"W. Evans", Head, age 24, born 1857, Middlesex** — matches William Evans (b. ~1857).
 - **Occupation "Flower Maker"** — Dorothea was recorded as an "Artificial Flower Maker" at age 10 in the 1871 Census.
 - **Occupation "Brass Founder"** — William was recorded as "Brass Trimmer" (1901, 1921) and "Brass Finisher" (1911). Brass founding (casting) and brass finishing (trimming, polishing) are distinct but closely related trades within the same Clerkenwell workshop economy.
 - **Married couple, no children** — consistent with marriage Q4 1878 and first recorded child (daughter Dorothea) born ~1882.
@@ -49,7 +49,7 @@ This is [William Evans](../../people/william-evans-i289.md) (I289) and [Dorothea
 
 ### William's birthplace
 
-The Findmypast index records William's birthplace simply as "Middlesex, England" without a specific town — the original handwriting may be unclear. Later censuses consistently give **Clerkenwell** (1901, 1911), which was part of the Holborn registration district within Middlesex. The 1881 return may say "Clerkenwell" or a variant that the indexer could not read.
+The scan reads **"Middx, Marylebone"** (reread December 2026). The Findmypast index gives only "Middlesex, England". The 1901 census gives **Clerkenwell**, and 1911 and 1921 give only "London". The William Evans born to Alfred Evans and Catherine Burton was born in Islington, and is listed with them in this same census, so this may be a different man.
 
 ### Household of two
 
@@ -57,7 +57,7 @@ At 24 and 20, William and Dorothea had been married two to three years with no c
 
 ### Trade continuity — Dorothea
 
-Dorothea's occupation as **Flower Maker** at age 20 extends the record of the same trade first noted when she was ten years old (1871 Census: "Artificial Flower Maker"). By 1901 and later censuses she is recorded without an occupation, consistent with the demands of raising ten children.
+Dorothea's occupation as **Flower Maker** at age 20 extends the record of the same trade first noted when she was ten years old (1871 Census: "Artificial Flower Maker"). By 1901 and later censuses she is recorded without an occupation, consistent with the demands of raising her children (twelve born, nine living in 1911).
 
 ---
 

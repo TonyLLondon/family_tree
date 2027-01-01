@@ -1,17 +1,17 @@
 {
   "hero": {
     "title": "Parral to Camden",
-    "subtitle": "Helia Cerpa-Pérez — Allende, exile, and thirty years of housing advocacy on a London council estate",
+    "subtitle": "Helia Cerpa-Pérez, from a small city in Chile to a council estate in London",
     "era": "1943 – 2025"
   },
-  "scrollyStepCount": 11,
+  "scrollyStepCount": 12,
   "steps": [
     {
       "era": "1943 – 1970",
       "media": {
         "src": "media/context/chile-exile/parral-main-street-2013.jpg",
-        "alt": "Aníbal Pinto main avenue in Parral, Chile — the small agricultural city in the Maule region where Helia Cerpa-Pérez was born in 1943",
-        "caption": "Parral, Maule, Chile — birthplace of Pablo Neruda and of Helia Cerpa-Pérez. The town later housed a DINA intelligence headquarters"
+        "alt": "Aníbal Pinto, the main avenue in Parral, Chile",
+        "caption": "The main avenue of Parral, Helia's birthplace, in 2013"
       }
     },
     {
@@ -19,7 +19,7 @@
       "media": {
         "src": "media/context/chile-exile/allende-un-new-york-1970.jpg",
         "alt": "Salvador Allende, President of Chile, photographed at the United Nations in New York between 1970 and 1973",
-        "caption": "Salvador Allende at the United Nations, c. 1970–73. Photograph by Bernard Gotfryd, Library of Congress. Helia worked within the Allende government"
+        "caption": "Salvador Allende at the United Nations in New York, early 1970s. Photograph by Bernard Gotfryd, Library of Congress"
       }
     },
     {
@@ -27,7 +27,7 @@
       "media": {
         "src": "media/context/chile-exile/golpe-de-estado-la-moneda-1973.jpg",
         "alt": "The bombing of La Moneda presidential palace during the Chilean military coup of 11 September 1973",
-        "caption": "La Moneda under bombardment, 11 September 1973. Biblioteca del Congreso Nacional de Chile. Three of Helia's uncles later appeared on the Valech torture-victim lists"
+        "caption": "La Moneda under bombardment, 11 September 1973. Biblioteca del Congreso Nacional de Chile"
       }
     },
     {
@@ -35,7 +35,7 @@
       "media": {
         "src": "media/context/chile-exile/1973-estadio-nacional-detenidos-graderias-desde-cancha.png",
         "alt": "Estadio Nacional — detainees in the stands, soldiers on the track, September 1973",
-        "caption": "The national stadium as mass prison — the bowl from the track. Helia is listed as CERPA PEREZ HELIA DEL C among the 405 women prisoners registered by the Corporación"
+        "caption": "Prisoners in the stands of the Estadio Nacional, seen from the track. A photograph of the time; it is not known to show Helia"
       }
     },
     {
@@ -43,23 +43,23 @@
       "media": {
         "src": "media/context/chile-exile/1973-estadio-nacional-detenidos-alambrado-y-soldados.png",
         "alt": "Estadio Nacional — detainees behind the perimeter fence, soldiers on the field, September–November 1973",
-        "caption": "At the wire: the same enclosure, the guard up close. The Corporación’s register again names CERPA PEREZ HELIA DEL C"
+        "caption": "Prisoners behind the stadium fence, with soldiers in front. The women were held separately, in the changing rooms"
       }
     },
     {
-      "era": "1973 – 1978",
+      "era": "1973 – mid-1970s",
       "media": {
         "src": "media/context/chile-exile/la-moneda-palace-santiago.jpg",
-        "alt": "The Palacio de la Moneda, Santiago, rebuilt after the 1973 coup — a symbol of Chilean democratic restoration",
-        "caption": "La Moneda rebuilt. The Italian embassy in Santiago sheltered 700 people after the coup; Piero De Masi bought mattresses with his own money"
+        "alt": "The white front of the Palacio de la Moneda in Santiago",
+        "caption": "La Moneda, the presidential palace in Santiago, rebuilt after the bombing"
       }
     },
     {
-      "era": "1974 – 1982",
+      "era": "Mid-1970s – 1983",
       "media": {
         "src": "media/context/chile-exile/chile-solidarity-campaign-london-1979.jpg",
         "alt": "Chile Solidarity Campaign national demonstration at Trafalgar Square, London, 16 September 1979",
-        "caption": "Trafalgar Square, 16 September 1979. Photograph by Gillfoto. The Chile Solidarity Campaign had sixty local committees and thirty affiliated trade unions by 1976"
+        "caption": "The Chile Solidarity Campaign in Trafalgar Square, 16 September 1979. Photograph by Gillfoto"
       }
     },
     {
@@ -67,31 +67,39 @@
       "media": {
         "src": "media/docs/1985-cartilla-retornado-3-comite-pro-retorno-cover.jpg",
         "alt": "Cover of the Cartilla del Retornado Nº 3, November 1985, listing Chileans banned from re-entering their country — including Helia Cerpa Pérez on page 12",
-        "caption": "Cartilla del Retornado Nº 3, November 1985 — 'List of Persons Banned from Entry.' Published by the Comité Pro-Retorno de Exiliados with the Vicaría de la Solidaridad. Helia appears on page 12"
+        "caption": "The booklet that printed the list, Cartilla del Retornado Nº 3, November 1985. Helia is on page 12"
       }
     },
     {
-      "era": "1980s – 2023",
+      "era": "1993 – 2024",
       "media": {
         "src": "media/context/london-clerkenwell/ossulston-walker-house.jpg",
-        "alt": "Walker House, Ossulston Estate, Somers Town, Camden — the Grade II listed council estate where Helia settled after exile from Chile",
-        "caption": "Walker House, Ossulston Estate, Somers Town. Built 1929–31 by the LCC. Helia represented the Ossulston Tenants and Residents Association for over a decade"
+        "alt": "Walker House, a council block on the Ossulston Estate in Somers Town, Camden",
+        "caption": "Walker House on the Ossulston Estate, built by the London County Council in 1929–31. Helia lived in Levita House, on the same estate"
       }
     },
     {
       "era": "1998 – 2000",
       "media": {
         "src": "media/context/chile-exile/wentworth-dormy-house-portnall-park-2008.jpg",
-        "alt": "Portnall Park (Dormy House) on the Wentworth Estate, Surrey — the gated enclave where Pinochet was held at 28 Lindale Close, 1998–2000; photograph is not of Twin Pines or the picket",
-        "caption": "Wentworth Estate, Virginia Water. Dormy House / Portnall Park (2008). Pinochet’s house was 28 Lindale Close — not this building. Helia joined the 503-day piquete at the estate gates; no suitable CC-licensed gate photo is in the repo"
+        "alt": "Portnall Park (Dormy House) on the Wentworth Estate, Surrey",
+        "caption": "A building on the Wentworth Estate in Surrey, in 2008: Dormy House, at Portnall Park. Pinochet was held in another house on the estate, 28 Lindale Close"
       }
     },
     {
-      "era": "2004 – 2025",
+      "era": "1993 – 2011",
       "media": {
         "src": "media/context/chile-exile/museo-memoria-santiago-2019.jpg",
         "alt": "Museo de la Memoria y los Derechos Humanos, Santiago — the national museum commemorating victims of the Chilean dictatorship",
-        "caption": "Museo de la Memoria y los Derechos Humanos, Santiago, 2019. Photograph by Carlos Figueroa Rojas. The Valech commissions recognised over 40,000 victims"
+        "caption": "The Museum of Memory and Human Rights in Santiago, 2019. Photograph by Carlos Figueroa Rojas"
+      }
+    },
+    {
+      "era": "2012 – 2025",
+      "media": {
+        "src": "media/images/portraits/outdoor-wedding-trio-beaded-gown-champagne-hills.jpg",
+        "alt": "Joseph, Jacquie in her wedding dress and Helia, arm in arm in a field",
+        "caption": "Joseph, Jacquie and Helia at Jacquie's wedding, 25 June 2012"
       }
     }
   ]

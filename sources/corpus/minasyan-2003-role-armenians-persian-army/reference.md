@@ -24,7 +24,7 @@ Peyman 2001 is the citation given in the recovered register (pp. 132–139). The
 
 Names **David and Zaal Saginov (Shaginian)** as former Russian officers who fled during Tormasov’s command (1809–1811), together with **Solomon Enikolopov**, and places them among the Caucasian Armenian officers of Samson Khan’s regiment. That is independent of Maeda/Shermazanean on the same 1811 cluster, and it uses the Russian surname **Сагинов**.
 
-Footnote 19 cites **Matenadaran, fond Al. Yeritsyan, folder 153, document 127**. That is an archive pointer for the 1811 cluster, not a parent name. The article does not give a father or a Tiflis street.
+The Saginov sentence rests on footnote 20, [Berzhe 1876, p. 773](../berzhe-1876-samson-khan-russian-fugitives/reference.md), and repeats him closely, so it is not a separate witness. Footnote 19, on the sentence before, cites **Matenadaran, fond Al. Yeritsyan, folder 153, document 127** for the statement that the officers were mostly Caucasian Armenians who had served Russia. Whether that document names the brothers is unknown. (Until 31 December 2026 this page attached footnote 19 to the Saginovs by mistake.) The article does not give a father or a Tiflis street.
 
 ## Linked
 

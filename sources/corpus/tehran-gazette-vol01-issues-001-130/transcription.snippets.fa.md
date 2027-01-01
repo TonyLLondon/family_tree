@@ -82,7 +82,7 @@ Marker misread **ملا محمد علی** as «طاقم علی» and **پای ق
 
 **Section header:** اخبار دول خارجه — **انگلیس** (news of foreign states — England).
 
-Agent summary of lithograph content (not line-by-line OCR): provincial **Iran** reports (Mazandaran, Isfahan, Gilan) occupy the upper column; the **England** block summarises **London** diplomatic and commercial news — **East India Company** shipping, **Bombay** and **Calcutta** sailings, and related **Hindustan** items. This is the column type Edward describes as ~**40 pages Persian per month** of European news for the King and prime minister ([letter, 22 Apr 1851](../../burgess-persian-letters-full-volume/transcription.md)).
+Agent summary of lithograph content (not line-by-line OCR): provincial **Iran** reports (Mazandaran, Isfahan, Gilan) occupy the upper column; the **England** block summarises **London** diplomatic and commercial news — **East India Company** shipping, **Bombay** and **Calcutta** sailings, and related **Hindustan** items. This is the column type Edward describes as ~**40 pages Persian per month** of European news for the King and prime minister ([letter, 22 Apr 1851](../burgess-persian-letters-full-volume/transcription.md)).
 
 ## Edward’s voice (letters — use with this facsimile)
 

@@ -5,7 +5,7 @@ Follow-on from the BL catalogue pass in [bl-catalogue-holds-2026.md](bl-catalogu
 | Target | Internet Archive | Google Books | Notes |
 |--------|------------------|--------------|-------|
 | Ebtehaj, *Khāṭirāt* | **Held:** [ebtehaj](https://archive.org/details/ebtehaj) — ingested as [ebtehaj-khatirat-abolhassan](../sources/corpus/ebtehaj-khatirat-abolhassan/reference.md). Printed p. 7 names **استومپ**. | [kHPIAwAAQBAJ](https://books.google.com/books?id=kHPIAwAAQBAJ) — front cover only in the fetched listing | IA was the usable remote path. |
-| Mustawfi Persian | Vol. 1 already held as [dli.ernet.508037](https://archive.org/details/dli.ernet.508037) | — | BL holds the 3-vol. set at St Pancras |
+| Mustawfi Persian | Vol. 1 already held as [Internet Archive copy](https://archive.org/details/dli.ernet.508037) | — | BL holds the 3-vol. set at St Pancras |
 | Mustawfi English (Mazda 1997) | No IA hit | No matching Google Books listing in this pass | DocsLib hosts a vol. 3 text dump; not a vault source |
 | Kamareh'i diary | No IA hit | No Google Books hit | |
 | Yazdi dentistry history | No IA hit | No Google Books hit | Iranian retail PDFs exist; not pursued here |

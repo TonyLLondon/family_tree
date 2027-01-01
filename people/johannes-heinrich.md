@@ -23,7 +23,7 @@ Johannes Heinrich was the husband of [Anna Duenner](anna-duenner.md) and father 
 
 ## Evidence
 
-- **Tree id:** **I155** — unions **F78**, **F79**; FamilySearch **K4P5-2WB**.
+- Listed in the FamilySearch shared tree (person K4P5-2WB).
 
 ## Open questions
 

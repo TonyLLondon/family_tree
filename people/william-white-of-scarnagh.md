@@ -18,7 +18,6 @@ His brother John kept Ballyellis and was the ancestor of the Jervis-White-Jervis
 ## Evidence
 
 - [Burke's Landed Gentry, 1850, and later pedigrees](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md).
-- **Tree id:** **I807** — union **F304**.
 
 ## Open questions
 

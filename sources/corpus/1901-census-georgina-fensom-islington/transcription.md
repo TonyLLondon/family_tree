@@ -10,7 +10,7 @@ transcribed_by: Findmypast index + human reading of census scan (Tony Lewis, Mar
 **Census date:** 31 March 1901
 
 **Parish:** Islington
-**Ecclesiastical district:** St John
+**Ecclesiastical district:** St Stephen's
 **Ward:** Upper Holloway
 **Sub-district:** Upper Holloway
 **Parliamentary borough:** North Islington
@@ -31,6 +31,8 @@ transcribed_by: Findmypast index + human reading of census scan (Tony Lewis, Mar
 | Birthplace (county) | Middlesex (indexed as "London") |
 | Birthplace (town) | Barnsbury |
 
+The next line is **Holly Fensom**, female, 4 months, inmate, born in Islington, London. On this page four other women are each followed by a baby with their surname, so Holly was probably Georgina's daughter. The entry does not say so. (Added from the scan, 1 January 2027.)
+
 ---
 
 ## Notes
@@ -44,7 +46,7 @@ This is [Georgina Elizabeth Fensom](../../people/georgina-fensom-i205.md) (I205)
 
 ### Institution
 
-The schedule number **0** and the "Inmate" relationship confirm this is an institutional return, not a private household. The institution is in the **St John** ecclesiastical parish, **Upper Holloway** — within the wider Islington area where the Fensom family lived. The specific institution (workhouse, infirmary, or lodging house) is not named on this page but can be identified from the enumeration book cover sheets.
+The schedule number **0** and the "Inmate" relationship confirm this is an institutional return, not a private household. The institution is in the **St Stephen's** ecclesiastical parish, **Upper Holloway** — within the wider Islington area where the Fensom family lived. The specific institution (workhouse, infirmary, or lodging house) is not named on this page but can be identified from the enumeration book cover sheets.
 
 ### Barnsbury birthplace
 

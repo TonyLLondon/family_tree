@@ -9,16 +9,19 @@ translated_from: transcription.fa.md
 
 ## 1. `01M4X4QQSJX8CCFHT031FEWZTC` — *Eqdam*, page 1
 
-**IRDC record title:** `1321/04/22`; issue masthead: Monday 23 Tir **1331** (13 July 1942), no. 90.  
+**Issue:** Monday 22 Tir **1321**, 28 Jumada II 1361, 13 July 1942, no. 90 (IRDC record title `1321/04/22`).  
+**Date checked 31 December 2026.** An earlier version of this text gave 23 Tir 1331. The machine reading of the masthead has that, but on the same line it has 28 Jumada II 1361 and 13 July 1942, which is Monday 22 Tir 1321. Page 3 of the issue has items dated 21 Tir 1321 and 12 July 1942. The scan is too small to read the last digits of the masthead by eye.  
 **Section:** “Atrocities of Mokhtar” — arrest of Yessayi Yani and Mehdi Bamdad; Dr Eshtomp litigation.
 
 ### Arrest of Mr Yani and Mr Bamdad
 
 **Arrest** means deprivation of liberty.
 
-Mokhtar ordered the arrest of Yessayi Yani through Arabshahi, chief of police in Yani’s time — as the file shows. Yani had brought suit in the courts against **Dr Eshtomp**, which had resulted in judgment against him. The doctor appealed to Sarhang Mokhtar to have that matter “adjusted.” Mokhtar then instructed Arabshahi to summon and detain Yani. On **30/5/19**, Arabshahi brought him in and interrogated him — though no complaint had been filed against Yani and without a clear charge — taking six pages of testimony; until **20/5/13** Yani remained in detention, then was released. Arabshahi told him to see Sarhang Mokhtar; he was sent to adjutant **Radser**, who said Mokhtar wished the **Dr Eshtomp** case settled. Yani replied that the case had been heard in court and the Court of Cassation had upheld judgment in his favour: how could he waive his rights? He was told to say he would obey “for now, whatever happens next — otherwise there could be trouble…” He apparently accepted, given the changing political situation.
+Mokhtar himself gave the order to arrest Yessayi Yani to Arabshahi, the chief of detectives at the time. As the file shows, Yani had brought suit in the courts against **Dr Eshtomp** and won judgment against him. The doctor appealed to Sarpas Mokhtar to have that matter “adjusted.” Mokhtar then instructed Arabshahi to summon and detain Yani. On **30/5/19**, Arabshahi brought him in and interrogated him — though no complaint had been filed against Yani and without a clear charge — taking six pages of testimony; until **20/5/13** Yani remained in detention, then was released. Arabshahi told him to see Sarpas Mokhtar; he was sent to Sarpas **Radser**, who said Mokhtar wished the **Dr Eshtomp** case settled. Yani replied that the case had been heard in court and the Court of Cassation had upheld judgment in his favour: how could he waive his rights? He was told to say he would obey “for now, whatever happens next — otherwise there could be trouble…” He apparently accepted, given the changing political situation.
 
-Mokhtar claimed he had told Crown Prince Gholam Reza (via Radser) only to bring Yani and **Dr Eshtomp** together to make peace, and that he had never ordered arrest. His defence is rejected: he was not bound to carry out an unlawful order of the crown prince, and the former shah had already ruled that princes’ illegal orders were not to be enforced. Arabshahi’s and Radser’s testimony shows the detention order was carried out.
+Mokhtar said that on the order of His Highness Prince Alireza (شاهپور علیرضا) he had told Radser to send for Yani and have him make peace with **Dr Eshtomp**, and that he had never ordered the arrest. His defence is rejected: he was not bound to carry out an unlawful order of Prince Alireza, and the former shah is understood to have ruled already that princes’ illegal orders were not to be acted on. Arabshahi’s and Radser’s testimony shows the detention order was carried out.
+
+*Notes, 31 December 2026.* An earlier version named the prince as Crown Prince Gholam Reza. The machine reading has شاهپور علیرضا twice, and *shahpur* means prince. *Sarpas* (سرپاس) was a police rank; the earlier version had *Sarhang*, colonel. The two dates are printed in different orders. The likeliest reading is 30 Mordad 1319 (21 August 1940) for the arrest and 13 Mordad 1320 (4 August 1941) for the release.
 
 *(The column continues with Mehdi Bamdad’s arrest and press-closure law — omitted here.)*
 
@@ -26,11 +29,13 @@ Mokhtar claimed he had told Crown Prince Gholam Reza (via Radser) only to bring 
 
 ## 2. `01M4SWSYVMYQG4TH6XVNBY9A65` — *Ettelaʿat*, page 22
 
-**Issue date:** Tuesday 29 Esfand **1346**, no. 1254.
+**Issue date:** Tuesday 29 Esfand **1346** (19 March 1968), printed p. 14, no. 1254 as read by machine.
 
-### Official notice: suit against Ahmad Shah
+**Old news reprinted.** The item stands in a boxed column headed ۴۰ سال … در چنین روز, “40 years [ago] on such a day”. The column ends “reprinted from *Ettelaʿat* of 29 Esfand 13…”; the machine reads the year as “13.7” and the scan is too small to settle the last digit. Forty years before is 29 Esfand 1306, 20 March 1928. The claim was therefore brought in about March 1928, while Dr Eshtomp and Ahmad Shah were both alive. It is no estate suit. Another item in the column names Davar as minister of justice.
 
-*(Opening paragraph on rouble notes omitted.)*
+### Suit against Sultan Ahmad Mirza
+
+*(The items before it, on a debarred lawyer and on Soviet chervonets notes, are omitted. The debarred lawyer was Sheikh Hasan Forqani.)*
 
 An announcement has been published in the **Official Gazette of the Ministry of Justice** that **Dr Eshtomp** and **Haj Morteza Khan**, as cash claimants, have brought suit against **Sultan Ahmad Mirza** (the former shah) in branches 1 and 7 of the court of first instance. To avoid serving formal summons, and alleging that the defendant’s residence was unknown — apparently mis-stating the facts, the paper says — they had the court publish notice by the registry at the court’s suggestion.
 
@@ -42,17 +47,19 @@ Signed by **Moʿazzaz al-Saltaneh**:
 
 They are staying at the **Majestic Hotel, Paris**. He asks the competent courts to follow the Code of Civil Procedure, not to trust such persons’ statements without scrutiny, and to direct the defendant according to legal standards.
 
-*(Quoted from Ettelaʿat, 29 Esfand 1346.)*
+*(From the reprint in Ettelaʿat, 29 Esfand 1346.)*
 
 ---
 
 ## 3. `01M4SXKYKJTPD4JXGQJYQ5WEYJ` — *Iran*, page 2
 
-**Context:** 17 Ordibehesht **1306**; miscellaneous ministry news.
+**Issue:** Thursday 21 Ordibehesht **1306**, 10 Dhu al-Qaʿda 1345, 12 May 1927; among short items of home news.
 
 ### Flight notice (Junkers)
 
-**Aeroplane flight.** On 11 May the Junkers company is giving a sightseeing flight around Tehran in honour of Baron von Ribbentrop, head of the Eastern Department of the German Foreign Ministry. Professor Hertzfeld will accompany the party and provide information on ruins of the old city. The aircraft will **depart in the morning** and **return at 8 o’clock**. **Dr Eshtomp** and his wife will also be aboard. The notice does not give the wife’s given name. Pilot: Monsieur Sezzo; Monsieur Will, technical head of the department.
+**Aeroplane flight.** On 11 May the Junkers company is giving a sightseeing flight around Tehran in honour of Baron von Richthofen, head of the Eastern Department of the German Foreign Ministry. Professor Herzfeld will accompany the party and provide information on ruins of the old city. The aircraft will **depart in the morning** and **return at 8 o’clock**. **Dr Eshtomp** and his wife will also be aboard. The notice does not give the wife’s given name. Pilot: Monsieur Sezzo; Monsieur Will, technical head of the department.
+
+*Notes, 31 December 2026.* An earlier version named the guest as von Ribbentrop. The machine reading of the page is فن‌ریخت‌هوفن, von Richthofen. The scan held is 452 by 600 pixels; the shape of the word agrees with that reading, but it is too small to settle the name by eye. The paper came out on 12 May and speaks of the flight “on the eleventh of May” as still to come, so one of the two days may be a slip.
 
 ---
 
@@ -118,7 +125,7 @@ In the waiting room a patient complains that this foreign dentist charges fifty 
 
 ### National products exhibition and beer
 
-At the annual **national goods exhibition** on Sepah Avenue, the shah notices a large pavilion. It belongs to an **English dentist named Dr Eshtomp**, who had opened a **brewery in Hijdih, Shemiran**, and displayed bottled beer.
+At the annual **national goods exhibition** on Sepah Avenue, the shah notices a large pavilion. It belongs to an **English dentist named Dr Eshtomp**, who had opened a **brewery at Majidieh, Shemiran** (the machine reads هجیدیه; an earlier version had “Hijdih”), and displayed bottled beer.
 
 The courtier exclaims that the beer is excellent — he had lived years in Germany and never tasted better. The shah laughs and retorts: “Of course they wouldn’t have let you into the better beer shops,” to general amusement.
 
@@ -126,11 +133,11 @@ The courtier exclaims that the beer is excellent — he had lived years in Germa
 
 ## 9. `01M5ET1YVVC666K5GFQDD2R458` — *Shafq-e Sorukh*, page 2
 
-**Issue no. 391** — **17 October 1925** (masthead).
+**Issue no. 391** — Sunday 26 Mehr 1304, 29 Rabiʿ I 1344, **18 October 1925** (masthead on page 1; an earlier version had 17 October).
 
 ### Swimming meet (Jamshidiyeh)
 
-As scheduled, at three o’clock in the afternoon on **7 Shahrivar**, competition began at the **Jamshidiyeh pool**. Senior officers and several Europeans attended.
+As scheduled, at three o’clock in the afternoon on Friday (the machine reading is broken here; an earlier version had “7 Shahrivar”), competition began at the **Jamshidiyeh pool**. Senior officers and several Europeans attended.
 
 **Judges** included:
 
@@ -617,7 +624,7 @@ The joke is that people make easy things hard. A knot that fingers could untie g
 ## Editorial notes
 
 - **Eshtomp / Eshtim / Eshtop** spellings vary by newspaper; transcriptions normalise to **Eshtomp** except direct quotation from *Shafq-e Sorukh*.
-- IRDC index dates may not match issue mastheads (e.g. record `1321/04/22` vs *Eqdam* **1331**); both are recorded.
+- IRDC index dates may not match issue mastheads; both are recorded. The supposed mismatch for *Eqdam* (1331) was a misreading of 1321.
 - Raw OCR: `runner/out/<id>/ocr/page-NNN.txt`.
 - *Pahlavi* no. 39 pp. 12–16, nos. 40, 44, 46, 47, and 48 scans filed on 27 December 2026 are stitched from IRDC IIIF 256-pixel tiles at the original page size. The viewer canvas itself stayed on “Loading…”.
 - Issue 41 (`1303/09/16`) prints a sports essay, not the remaining results. Issues 42 and 43 continue military news; issue 43 still carries the sports essay.

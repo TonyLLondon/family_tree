@@ -20,47 +20,54 @@ children:
 portrait: "media/images/portraits/lily-cushen-studio-portrait-c1910s.jpg"
 ---
 
-# Elizabeth Lilian Cushen
+# Elizabeth Lilian Cushen, "Lily"
 
-Lily in family speech — Elizabeth Lilian Cushen in the registers — was born on 21 August 1886 at Dowlais, in the Merthyr Tydfil registration district, daughter of [David Cushen](david-cushen.md) and [Mary Morgan](mary-morgan.md).
+Lily Cushen (1886–1972) was a bricklayer's daughter from Dowlais, the ironworks town above Merthyr Tydfil. She was a farm servant at fourteen and a widow by thirty-one. With her second husband, [Samuel Lewis](samuel-lewis.md), she brought up [David John Lewis](david-john-lewis.md).
 
-By the age of fourteen she was in service: the 1901 census found her as a general servant on a farm at Pentrebach (Bynea Gurman), working for Thomas Kinsey, a farmer, alongside two carters. She was the only woman besides the farmer's wife on the holding.
+## Dowlais
 
-Between January and March 1908 Lily married James Lynch at Merthyr Tydfil — she was twenty-one. The 1911 census records her as Elizabeth Lynch with her husband James, just the two of them, still at Merthyr Tydfil. James Lynch died between 1911 and 1917; the circumstances and date of his death have not yet been found.
+She was born on 21 August 1886, the daughter of [David Cushen](david-cushen.md) and [Mary Morgan](mary-morgan.md). Her father's father, [Thomas Cushen](thomas-cushen.md), had come from Cork, and her mother's family were Welsh.
 
-Between October and December 1917 Lily married [Samuel Lewis](samuel-lewis.md) at Merthyr Tydfil, registered under her married name Lily Lynch. The GRO marriage index confirms the cross-reference: "Samuel Lewis married Lily Lynch." Samuel was the miner who would become assurance man and Carmel deacon. Together they raised [David John Lewis](david-john-lewis.md) — the 1918 boy who would earn a Silver Star — and [Brynmor Keith Lewis](brynmor-keith-lewis.md) in the long rhythm of Penydarren Street.
+In the [1891 census](../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg) she is "Elizabeth", aged four, at 15 Pond Street. Her Morgan grandmother lived next door.
 
-She died suddenly in Merthyr in November 1972, aged 86, a few years after Samuel. The news reached Florence through [Giuliana Zerauschek Rivolta](giuliana-zerauschek-rivolta.md), who passed it to [Mario Zerauschek](mario-zerauschek.md) and his wife; their condolence letter to David and Fulvia (12 November 1972) describes "l'improvvisa scomparsa della Signora Lewis."
+By [1901](../media/docs/1901-census-lily-cushen-servant-pentrebach-merthyr-rg13-5024.jpg) she had left home. She was fourteen, and a general servant at Bynea Gurman, a farm at Pentrebach, for Thomas Kinsey. Two carters lived in as well, and she was the only woman there besides the farmer's wife.
 
-## Life
+## James Lynch
 
-The [1891 census](../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg) lists her at four, a child in her father's household at Dowlais, with seven siblings. Her father, [David Cushen](david-cushen.md), had died at Merthyr between July and September 1907, aged 52. In 1921 she was listed as Lily Lewis, daughter-in-law, aged 34, at 41 Glan Road, Aberdare ([1921 census](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md)).
+Her father died in the summer of 1907. Early the next year, at twenty-one, Lily married James Lynch at Merthyr Tydfil. He was a fireman on the railway engines, like the husband of her sister Catherine. In [1911](../media/docs/1911-census-james-elizabeth-lynch-cwm-canal-dowlais-rg14-32453.jpg) the couple were at 4 Cwm Canal, Dowlais. They had been married three years and had no children.
+
+James died before the autumn of 1917. When and how is not known.
+
+## Samuel Lewis
+
+![Lily Cushen, studio portrait, 1910s](../media/images/portraits/lily-cushen-studio-portrait-c1910s.jpg)
+
+In the last months of 1917 she married Samuel, a coal miner from Aberdare, under the name Lily Lynch. David was born in October 1918. In [June 1921](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md) the three of them were living with Samuel's widowed father at 41 Glan Road, Aberdare.
+
+From about 1927 they had their own home at 32 Pendarren Street. They brought up a second son, [Brynmor Keith](brynmor-keith-lewis.md), born in 1934. The birth index gives his mother another name, and his own page explains.
+
+On 17 February 1936 she severed an artery in her finger. [David's diary](../sources/corpus/david-lewis-diaries-1934-1948/transcription.md) has her going to Dowlais every other day that spring to have it massaged.
+
+Lily helped at the teas of Carmel chapel, and she could crochet lace. In 1951 David gave the chapel [a communion cloth](../sources/corpus/1951-aberdare-leader-major-david-lewis-home-from-africa/transcription.md) edged with her work.
+
+About 1966 she and Samuel moved to Maesyffynnon, a home at Aberaman, where he died in 1967. She died suddenly at Merthyr in November 1972, aged 86. [Giuliana Zerauschek Rivolta](giuliana-zerauschek-rivolta.md), the sister of David's wife, passed the news to [Mario Zerauschek](mario-zerauschek.md) in Florence. He and his wife [wrote on 12 November](../media/docs/correspondence/mario-zerauschek/M%26GZ121172-01.jpg) about "l'improvvisa scomparsa della Signora Lewis", the sudden loss of Mrs Lewis.
 
 ## Family
 
-Her parents were [David Cushen](david-cushen.md), a bricklayer or mason, and [Mary Morgan](mary-morgan.md). Her paternal grandfather was [Thomas Cushen](thomas-cushen.md), born in 1821 in Cork, Ireland.
-
-Her siblings in the 1891 census were Hezekiah (about 1873), Margaret (about 1876), David T (about 1880), Catherine (about 1883, later married to William Richards, a loco fireman), Elizabeth/Lily (1886), and the twins Harriet and Ellen (about 1889).
-
-Her first husband was James Lynch (born about 1879 in Merthyr), a loco fireman, who married her between January and March 1908 and died before October 1917. Her sister Catherine also married a loco fireman — the two couples likely connected through the railway.
-
-Her second husband was [Samuel Lewis](samuel-lewis.md), whom she married between October and December 1917 at Merthyr Tydfil. Her children were [David John Lewis](david-john-lewis.md) and [Brynmor Keith Lewis](brynmor-keith-lewis.md).
-
-## Evidence
-
-- [1881 census, 24 George Street (Royal Oak Inn), Penydarren](../media/docs/1881-census-patrick-cushen-royal-oak-penydarren-rg11-5315.jpg): Patrick Cushen (70, widower, overman in iron works, born Ireland), father-in-law to Patrick Walsh (inn keeper). RG 11/5315. Patrick is likely a great-uncle (brother of Lily's grandfather [Thomas Cushen](thomas-cushen.md), 1821 Cork).
-- [1891 census, Dowlais](../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg): Elizabeth Cushen (4), daughter in David Cushen's household: David (34, bricklayer), Mary (36), Hezekiah (18), Margaret (15), David T (11), Catherine (8), Elizabeth (4), Harriet (2), Ellen (2). RG 12/4438, schedule 57.
-- [1901 census, Pentrebach, Merthyr Tydfil](../media/docs/1901-census-lily-cushen-servant-pentrebach-merthyr-rg13-5024.jpg): Lily Cushen (14), general servant at Bynea Gurman farm for Thomas Kinsey (farmer). RG 13/5024, p. 31.
-- [GRO marriage index, January to March 1908](../media/docs/gro-marriage-index-q1-1908-james-lynch-lily-cushen-merthyr-tydfil.jpg): Lily Cushen, Merthyr Tydfil. James Lynch's entry in the same quarter cross-references "Norah Browne, Lily Cushen." Vol 11A p. 992. The index gives "Lily Cushen married one of these people: Richard Salter, James Lynch."
-- [1911 census, 4 Cwm Canal, Dowlais](../media/docs/1911-census-james-elizabeth-lynch-cwm-canal-dowlais-rg14-32453.jpg): James Lynch (30, loco fireman, born Glamorgan Merthyr) and Elizabeth Lynch (24, born Glamorgan Merthyr). Married 3 years, no children. RG 14/32453.
-- [1911 census, 15 Pond Street, Dowlais](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg): Mary Cushen (58, widow, head). Lily absent — married and living at 4 Cwm Canal. Sister Catherine (28) married to William Richards (30, loco fireman, born Cardiff). RG 14/32453.
-- [GRO marriage index, October to December 1917](../media/docs/gro-marriage-index-q4-1917-samuel-lewis-lily-lynch-merthyr-tydfil.jpg): Samuel Lewis married Lily Lynch at Merthyr Tydfil. The spouse's surname is recorded as Lynch (Vol 11A p. 1378).
-- [1921 census, 41 Glan Road, Aberdare](../sources/corpus/1921-census-aberdare-david-john-lewis/reference.md): listed as Lily Lewis, daughter-in-law, age 34, birthplace Merthyr ([transcription](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md)).
-- [Mario and wife to David and Fulvia, 12 November 1972 (Florence)](../media/docs/correspondence/mario-zerauschek/M%26GZ121172-01.jpg): condolence on "l'improvvisa scomparsa della Signora Lewis."
-- Tree: I28. The 1891 child entry is RG 12, piece 4438, schedule 57. Marital union F7 with Samuel Lewis; parental union F88.
+- Parents: [David Cushen](david-cushen.md) and [Mary Morgan](mary-morgan.md).
+- Brothers and sisters: Margaret Ann (about 1876), Mary Jane (about 1878), David Thomas (1879), Ezekiel or Hezekiah (1881), Catherine (about 1883), the twins Harriet and Ellen (about 1889) and Theresa (about 1892). Six other children died.
+- First husband: James Lynch, born at Merthyr about 1880.
+- Second husband: [Samuel Lewis](samuel-lewis.md).
+- Sons: [David John Lewis](david-john-lewis.md) and [Brynmor Keith Lewis](brynmor-keith-lewis.md).
 
 ## Open questions
 
-- James Lynch's death. James Lynch (born about 1879, Merthyr), a loco fireman, has not been found in the GRO index for south Wales for 1911 to 1918, or in the WWI records. The best GRO candidate is a death in the third quarter of 1912 in Weardale, Durham (born about 1881). As a loco fireman he could have died in a railway accident away from home.
-- David Cushen's death. Confirmed in the third quarter of 1907 at Merthyr Tydfil, aged 52 (Vol 11A p. 341). Lily married James Lynch six months later.
-- Patrick Cushen and Thomas Cushen. Both came from Ireland and both lived in Merthyr. Patrick (born about 1811) and Thomas (born 1821, Cork) are likely brothers. Patrick was an overman and Thomas a labourer. Their family origins in Cork await further research.
+- What became of James Lynch? No death has been found for him in south Wales between 1911 and 1918, or in the war records. A James Lynch of about the right age died at Weardale in County Durham in the summer of 1912, but nothing connects the two.
+
+## Evidence
+
+- Marriage index, [first quarter of 1908](../media/docs/gro-marriage-index-q1-1908-james-lynch-lily-cushen-merthyr-tydfil.jpg). It leaves two possible husbands, James Lynch and Richard Salter, and two possible brides for James, Lily Cushen and Norah Browne. The 1911 census and the 1917 marriage show that Lily married James.
+- Marriage index, [last quarter of 1917](../media/docs/gro-marriage-index-q4-1917-samuel-lewis-lily-lynch-merthyr-tydfil.jpg): Samuel Lewis married Lily Lynch.
+- [1911 census, 15 Pond Street](../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg): her mother, and her sister Catherine with William Richards, a loco fireman born at Cardiff.
+- [1921 census](../sources/corpus/1921-census-aberdare-david-john-lewis/transcription.md): "Lily Lewis", daughter-in-law, 34, born at Merthyr.
+- [1881 census, Royal Oak Inn, Penydarren](../media/docs/1881-census-patrick-cushen-royal-oak-penydarren-rg11-5315.jpg): Patrick Cushen, probably her grandfather's brother.

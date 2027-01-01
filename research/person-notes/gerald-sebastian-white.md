@@ -22,3 +22,14 @@ Record references, tree identifiers and to-do lines moved out of the page during
 
 - Law Society solicitor admission roll entry (SRA archive, London).
 - Full text of the 1906 Madras Weekly Mail article (only OCR snippet available from FMP search).
+
+## Added 31 December 2026
+
+- Corrected: he did not return to England after 1947. The 1939 Register scan, long filed as "Register style household page", has Gerald S. White, born 12 February 1878, "Registrar High Court Madras Retired", at number 6, with Mary (19 February 1893) and Maureen C. ("Trained Teacher", single, Stump added later). A neighbour at number 8 was secretary to the Mortlake church council, which fits East Sheen.
+- Added from the Probate Calendar 1953, p. 381 (the file name says 302-303): died at Putney Hospital; probate 30 April to Mary White, widow; £3,080 6s 4d.
+- Corrected: the family did not stay in India until 1885.
+- Registrar: the directory is of 1930 to 1937. "About 1929" was Beasley's first year as Chief Justice and is no evidence for Gerald's. He still had the title on 1 January 1938.
+- Haggard and Co.: the notice does not say whether the firm was in Dublin, London or Madras.
+- The Geneva photograph is dated about 1953. He died on 24 March 1953 and the clothes are summer ones.
+- The notes on [the obituary card](../../sources/gerald-white-obituary-1953.md) still suggest that he came back after 1947.
+- Open: the exact dates of his registrarship; his admission as a solicitor in Ireland.

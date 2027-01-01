@@ -40,8 +40,10 @@ def fleet_call(tool: str, payload: dict) -> dict:
 
 def fleet_doctor_ok() -> None:
     doc = fleet_call("fleet_doctor", {})
-    if doc.get("ok") is False:
-        raise RuntimeError("fleet_doctor failed")
+    # Other projects' attached Chromes sit on reserved ports; that conflict is not ours.
+    conflicts = [c for c in doc.get("conflicts") or [] if "reserved port" not in str(c)]
+    if doc.get("ok") is False and (conflicts or not doc.get("conflicts")):
+        raise RuntimeError(f"fleet_doctor failed: {conflicts}")
     server = doc.get("server") or {}
     if server and not server.get("reachable"):
         raise RuntimeError("fleet server not reachable")

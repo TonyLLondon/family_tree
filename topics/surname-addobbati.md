@@ -1,84 +1,60 @@
 # Surname: Addobbati
 
-One of the rarest surnames in this tree — approximately **67 bearers** on Earth, with 84% concentrated in Tuscany — and one whose etymology no public surname database has bothered to list. The word behind it, though, is rich: it traces to the medieval ceremony of knighting.
+Addobbati was the name of [Ester Addobbati](../people/ester-addobbati.md), the mother of [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md). Her family were notaries in Bergamo, in northern Italy, and from about 1730 lawyers and officials in Zara, now Zadar in Croatia. The name probably comes from the Italian word *addobbare*, to adorn. It is very rare: one count found about 67 people who bear it.
 
 ![Bergamo, 1450 — the walled Venetian city where the Addobbati originated](../media/context/bergamo-venetian/bergamo-1450-codice-agiografico.jpg)
 
----
+## What the name means
 
-## Etymology
+Dubravka Kolić, the archivist who catalogued the family's papers in Zadar, traces the surname to the verb *addobbare*, "to decorate, to adorn". *Addobbati* would then mean "the adorned ones".
 
-The surname derives from the Italian verb **addobbare** — "to decorate, to adorn, to dress in finery." The verb itself was borrowed from Old French **adober**, which originally meant to arm or dress a knight at investiture. The deeper root passes through Old Provençal *adobar* and Old Spanish *adubar* to a Frankish original describing the specific blow given to a new knight during the dubbing ceremony; the meaning then broadened from "to arm" → "to dress ceremonially" → "to decorate."
+The verb has a longer history. It came from the Old French *adober*, to arm or dress a knight when he was made one. Old Provençal had *adobar* and Old Spanish *adubar*. Behind them there may be a Frankish word for the blow given to a new knight. The sense widened from arming, to dressing up, to decorating.
 
-**Addobbati** is the past-participle plural form: literally "the adorned ones" or "the decorated ones." Whether the original bearers were associated with ceremonial decoration, with the textile or furnishing trades, or whether the name began as an epithet for a family with conspicuous dress or civic standing is not documented. The connection to knightly investiture is etymological, not necessarily biographical — but for a family that later collected a papal knighthood ([Order of the Golden Spur](order-golden-spur.md)) and noble status at [Nin](nin-noble-council.md), the resonance is hard to ignore.
+Nobody knows why the first Addobbati was called this. He may have made or sold furnishings, or worn fine clothes, or the name may have been a joke. There is no sign that it had to do with a real knighthood. By chance, one of his descendants did become a knight, of the [Golden Spur](order-golden-spur.md).
 
-**Classification:** participial nickname (from a verb of status/decoration).
+## How it was spelled
 
----
+The earliest bearer in the family's papers is [Pietro de Adobatis](../people/pietro-addobbati.md), at Bergamo in 1495. That is the Latin form, "of the Adobati". In the papers in Zadar the name appears as Adobati, Addobati, Adobbati and Addobbati. The double *b* may have become fixed after the move to Dalmatia.
 
-## Variant spellings
+A count published on the website Forebears, with figures for 2014, gives an idea of the numbers today:
 
-| Form | Bearers (approx.) | Distribution |
+| Form | Bearers (approx.) | Where |
 |------|-------------------|--------------|
-| **Addobbati** | 67 | 84% Tuscany, also Brazil and US |
-| **Addobati** | 22 | Italy |
-| **Adobati** | 729 | Concentrated in Bergamo / Lombardy |
-| **Adobatti** | 6 | Italy |
-| **de Adobatis** | — | Latin form; earliest attested (Bergamo, 1495) |
+| Addobbati | 67 | Italy, Brazil, United States |
+| Addobati | 22 | Italy |
+| Adobati | 729 | Mostly Bergamo and Lombardy |
+| Adobatti | 6 | Italy |
 
-The most significant variant is **Adobati** (729 bearers, overwhelmingly in the province of Bergamo) — the single-*b* form that predominates in the family's place of origin on the Venetian Terraferma. The doubled *-bb-* appears to be a Dalmatian or post-migration orthographic development. The earliest documented form in this family's own records is **Pietro de Adobatis**, Bergamo, 1495, recorded in the Latin genitive plural — "of the Adobati."
+So the old home of the family still has the name, spelled Adobati.
 
-*Source: Forebears.io (2014 data); DAZD HR-DAZD-342; Bergamo testimonial of 1745.*
+## From Bergamo to the Adriatic
 
----
+A testimonial made in Bergamo in 1745 lists the line from 1495, with several notaries among them. Its members are called *cives originarios*, citizens by descent. [Giovanni](../people/d-ioanes-addobbati.md), in 1676, was a captain of cuirassiers, the armoured cavalry.
 
-## Geographic origin
+His sons [Daniele](../people/d-daniele-addobbati.md), Lorenzo and Giuseppe settled in Zara, then the capital of Venetian Dalmatia. Daniele married there in 1730. On 13 November 1733 the council of citizens, the *cittadini originari*, admitted Daniele and Lorenzo.
 
-The Addobbati came from **Bergamo**, one of the great walled cities of the Venetian Terraferma — the mainland territories that Venice ruled from the fifteenth century. Their 1745 genealogical testimonial, compiled by the Bergamo magistracy, traces the family to the fifteenth century and certifies their standing as *cives originarios* (hereditary citizens).
+The descendants went into the law, the Church and the post office. Two of them became nobles of the town of [Nin](nin-noble-council.md) in 1804. Another branch lived at Makarska, further down the coast. In the nineteenth century, when Dalmatia argued over its future, the Makarska Addobbati took the Croatian side, while those of Zara wanted a separate Dalmatia with Italian as its language.
 
-In the 1730s three brothers — **Daniele, Lorenzo, and Giuseppe**, sons of Giovanni (Ivan) Addobbati — crossed the Adriatic as **Venetian cavalry officers** and were admitted to the Zara *cittadini originari* council on **13 November 1733**. From that point the surname became anchored in Dalmatia. Over the next century the family accumulated civic standing through law, the Church, and the Habsburg postal service, culminating in a papal knighthood (1786) and noble inscription at Nin (1804).
+After the bombing of Zara in 1943 and 1944 most of the city's Italians left. Of the 67 people with the name today, 45 are in Italy, 21 in Brazil and one in the United States. Of those in Italy, 84% are in Tuscany and 7% in Friuli-Venezia Giulia. The Tuscan group may go back to exiles from Zara, but no one has traced it. Ester herself settled in Florence with her husband.
 
-Today the few remaining Addobbati are scattered: Tuscany (where the Zerauschek-Addobbati line resettled after the 1943–44 bombing of Zara), Brazil, and the United States. The Bergamo heartland retains the single-*b* form Adobati.
+## Our line
 
----
+Ester was the daughter of [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md) (1852–1919), an official of the Austrian post office, and [Ottilia Boara](../people/ottilia-anna-vincenza-boara.md). Her brother was a doctor, and among her sisters were teachers, a postal clerk and a nun. Her uncle [Simeone Gilberto](../people/simeone-gilberto-addobbati.md), a general, married Elisabetta Luxardo, of the maraschino family, in 1885.
 
-## Geographic distribution
+In 1920 Ester married the businessman [Antonio Zerauschek](../people/antonio-zerauschek.md). Their daughter Fulvia married [David John Lewis](../people/david-john-lewis.md).
 
-| Region | Incidence | Note |
-|--------|-----------|------|
-| Italy | 45 | 84% in Tuscany (post-exile resettlement); 7% Friuli-Venezia Giulia |
-| Brazil | 21 | Emigration |
-| United States | 1 | — |
+In Zara the name was a compliment. *Un vero Addobbati*, people said of a man they admired: a true Addobbati.
 
-The Tuscan concentration reflects the twentieth-century exile of the Zara Italians (*esuli dalmati*), not an ancient Tuscan presence. Before 1943 the surname was virtually exclusive to **Zara (Zadar)** and its immediate Dalmatian hinterland.
+## Sources
 
-*Source: Forebears.io (2,333,370th most common surname globally).*
-
----
-
-## In this tree
-
-The Addobbati are the civic backbone of the [Zara](zara-italy-dalmatia.md) side of the tree. **[Pietro Pio Addobbati](../people/pietro-pio-addobbati.md)** (1852–1919), a Habsburg postal official, married [Ottilia Boara](../people/ottilia-anna-vincenza-boara.md) and raised a large family of professionals — doctors, teachers, postal clerks, nuns. His daughter **[Ester Addobbati](../people/ester-addobbati.md)** married **[Antonio Zerauschek](../people/antonio-zerauschek.md)**, connecting the older Addobbati civic lineage to the Zerauschek commercial dynasty. Their daughter **[Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md)** carried the Dalmatian story into the Lewis line.
-
-In Zara it was said as a compliment: *un vero Addobbati* — a real Addobbati. (Fulvia memoir, 1996.)
-
-The Addobbati also bridged into the **[Luxardo](../people/simeone-gilberto-addobbati.md)** family (the maraschino dynasty) through Simeone Gilberto Addobbati's 1885 marriage to Elisabetta Luxardo.
-
----
+- [The Addobbati family papers](../sources/dazd-addobbati-family-fonds.md), State Archives in Zadar (HR-DAZD-342), with [the inventory in English](../sources/corpus/dazd-addobbati-family-fonds/transcription-translation.en.md): the spellings, the origin of the name and the testimonial of 1745.
+- [Granić's study of the nobles of Nin](../sources/granic-nin-noble-list-1817.md): the admission of 1733.
+- [Fulvia's memoir, 1996](../sources/famhist-nonna-memoir-1996.md): *un vero Addobbati*.
+- Forebears, for the numbers: [Addobbati](https://forebears.io/surnames/addobbati), the 2,333,370th most common surname in the world, and [Adobati](https://forebears.io/surnames/adobati).
+- For the verb: [Wiktionary](https://en.wiktionary.org/wiki/addobbare) and [Etimo.it](https://www.etimo.it/?term=addobbare).
 
 ## Related
 
-- [Zara — Italian Dalmatia](zara-italy-dalmatia.md)
-- [Nin — the noble council](nin-noble-council.md)
-- [Order of the Golden Spur](order-golden-spur.md)
-- Story: [Addobbati: Venetian-Dalmatian civic family](../stories/addobbati-dalmatian-habsburg.md)
-- Surname: [Zerauschek](surname-zerauschek.md) — the family they married into
-- Surname: [Lewis](surname-lewis.md) — the line Fulvia joined
-- Archive: [DAZD Addobbati fonds (HR-DAZD-342)](../sources/dazd-addobbati-family-fonds.md)
-
-### See also
-
-- [Forebears — Addobbati](https://forebears.io/surnames/addobbati)
-- [Forebears — Adobati](https://forebears.io/surnames/adobati) (Bergamo variant, 729 bearers)
-- [Wiktionary — addobbare](https://en.wiktionary.org/wiki/addobbare)
-- [Etimo.it — addobbare](https://www.etimo.it/?term=addobbare)
+- [From Bergamo to Zara](../stories/addobbati-dalmatian-habsburg.md), the family's story
+- [Zara, a guide to the city and the family](zara-italy-dalmatia.md)
+- Surnames: [Zerauschek](surname-zerauschek.md), [Boara](surname-boara.md), [Lewis](surname-lewis.md)

@@ -28,7 +28,7 @@ transcribed_by: human reading of census scan via Findmypast, corroborated agains
 | 5 | Thomas John Lewis | Son | 18 | M | Single | Glamorgan, Aberdare | Coal Miner | Bwllfa Coy (No 1); **Out of Work** |
 | 6 | David John Lewis | Son | 2 y 8 m | M | — | Glamorgan, Aberdare | — | — |
 
-**Schedule summary (bottom left):** 4 rooms; 2 families; 6 persons; 5 adults.
+**Schedule summary (bottom left):** 4 males; 2 females; 6 persons; 5 rooms.
 
 ---
 

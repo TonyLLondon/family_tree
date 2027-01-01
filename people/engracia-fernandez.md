@@ -8,25 +8,12 @@ spouses:
 
 # Engracia Fernandez
 
-**Spouse:** Fabián Cerpa (1808-1888)  
-**Children:** Francisco Cerpa (1859-1895), multiple others documented in Chilean civil records  
+Engracia Fernandez was the wife of [Fabián Cerpa](fabian-cerpa-1808.md), who died at Talca, in Chile's Maule region, in 1888. The deaths of three of their children name her: [Francisco](francisco-cerpa-1859.md) and Maria Dolores, who both died in 1895, and Froilan, who died in 1891. One entry calls her Maria Engracia.
 
-## Family
-
-- **Spouse:** Fabián Cerpa (1808-1888), patriarch of documented CERPA family  
-- **Children:** Francisco Cerpa → modern Chilean family, plus additional children in Talca region
-
-## Significance
-
-Engracia represents the **maternal line** connecting the documented CERPA lineage. Through her marriage to Fabián Cerpa, she links to the colonial ancestor **Justo Cerpa** (~1775) and the modern Chilean family.
+She is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). An earlier version of the family tree took her son Francisco for Helia's grandfather, who was a different man.
 
 ## Evidence
 
-**Multiple Chilean civil death records consistently show:**
-- Francisco Cerpa death 1895 (Q241-8HV9): parents "Fabian Cerpa + Engracia Fernandez"
-- Additional CERPA family records from Talca region confirm her role as mother
-
-## Sources
-
-- [Francisco Cerpa Death Registration (1895)](../sources/corpus/francisco-cerpa-death-1895/reference.md) - FamilySearch Q241-8HV9
-- [Fabián Cerpa Death Registration (1888)](../sources/corpus/fabian-cerpa-death-1888/reference.md) - FamilySearch Q241-CBB4
+- [Death of Fabián Cerpa, 1888](../sources/corpus/fabian-cerpa-death-1888/reference.md)
+- [Death of Francisco Cerpa Fernandez, 1895](../sources/corpus/francisco-cerpa-death-1895/reference.md)
+- [Deaths of Maria Dolores and Froilan](../sources/corpus/cerpa-fernandez-siblings-deaths-talca/reference.md), seen in an index only

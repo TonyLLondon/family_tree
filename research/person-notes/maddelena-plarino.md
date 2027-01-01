@@ -15,3 +15,12 @@ Moved from the rewritten page, verbatim where it is a record, identifier or sear
 - Original evidence: "**DAZD inventory (HR-DAZD-342):** The archivist calls her "Maddalena Canona" — using her mother's maiden surname (Canona = Canova) rather than her father's Plarinò. Sig. 45 (parents' marriage contract, 14 Feb 1732) and sig. 47 (father Pietro Plavino's will, 29 Feb 1747) are preserved in the fonds — [sources/dazd-addobbati-family-fonds/](../../sources/corpus/dazd-addobbati-family-fonds/)."
 - Original family line: "Children: Vincenzo Giovanni Domenico Valentino Addobbati; Dr. Pietro Addobbati; and **Margarita** (per DAZD inventory §2.2)."
 - Discrepancy: the front matter gives `died: 1811` with `death_place: before 1811`. The text says she had died before 1811. Front matter was left as it is.
+
+## Added 31 December 2026, second pass
+
+These corrections replace the older readings above.
+
+- Birth 4 September 1736 ("nata li 4 7bre p.p."); the old page had June, uncertain. Baptism 28 October, by its place between entries of 27 October and 5 November. Celebrant Don Giovanni Marinovich, not Michele Corsina. Her father has no *Don*. Godmother "Maddalena C…letti (?) Tipaldi". That she was named after her godmother is likely and is not stated.
+- Marriage 26 April 1766 (the second figure could be 8). The old family tree's 28 April was therefore nearer than the "4 April" that replaced it. Her father is "q.m", late.
+- Sister: family papers HR-DAZD-342, sig. 48 (14 July 1752, "Domenica Plavino, aunt of Pietro and Vincenzo Addobbati") and sig. 57 (23 December 1811, "Domenica Scarpi").
+- The front matter now has `died: BEF 1811`.

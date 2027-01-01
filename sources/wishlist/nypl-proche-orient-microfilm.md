@@ -8,7 +8,7 @@ When **Internet Archive** borrow is blocked and **British Library** shelfmark **
 
 | Field | Value |
 |-------|--------|
-| Bib | [b11150450](https://test.nypl.org/research/research-catalog/bib/b11150450) |
+| Bib | [New York Public Library catalogue](https://test.nypl.org/research/research-catalog/bib/b11150450) |
 | Title | *Proche-Orient chrétien* [microform] |
 | ISSN | 0032-9622 |
 | Microfilm call number | **\*ZAN-1540** |

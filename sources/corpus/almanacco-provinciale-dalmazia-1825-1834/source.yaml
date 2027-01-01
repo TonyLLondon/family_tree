@@ -1,0 +1,15 @@
+id: almanacco-provinciale-dalmazia-1825-1834
+title: "Almanacco provinciale della Dalmazia, 1825 and 1834 — Vincenzo Addobbati at the Court of Appeal"
+kind: pages
+repository: "Bayerische Staatsbibliothek, Munich, Austr. 5449 o-1825 and o-1834"
+remote:
+  webpage_url: https://www.digitale-sammlungen.de/en/view/bsb10012068
+  additional_urls:
+  - https://www.digitale-sammlungen.de/en/view/bsb10012069
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+  remote_url: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10012068/manifest
+files:
+  media_reference: media/docs/almanacco-provinciale-dalmazia-1825-1834/
+  reference: reference.md

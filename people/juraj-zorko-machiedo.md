@@ -25,7 +25,7 @@ Juraj-Zorko Machiedo was born in 1879 on Hvar, in Dalmatia, then part of Austria
 
 ## Family
 
-His parents were Lauro Machiedo (1851–1918) and Magdalena "Mandina" Novak, known as Bonaparte (1855–1920), who lived in Zadar and Arbanasi. His brothers and sisters were Jerko, Ružica and Kreuza. He married [Graziella Nakic d'Osljak](graziella-nakic-d-osljak.md). Their children were Maksim (1907–1917, Florence), [Sergije Makiedo](sergije-makiedo.md), [Tatjana-Tanja](tatiana-machiedo.md), who later became a Zerauschek and married into the family of [Riccardo Zerauschek](riccardo-zerauschek.md), and Isabella "Cinci", who later became Capanna.
+His parents were Lauro Machiedo (1851–1918) and Magdalena "Mandina" Novak, known as Bonaparte (1855–1920), who lived at Hvar, where his father was a schoolteacher. His brothers and sisters were Jerko, Ružica and Kreuza. He married [Graziella Nakic d'Osljak](graziella-nakic-d-osljak.md). Their children were Maksim (1907–1917, Florence), [Sergije Makiedo](sergije-makiedo.md), [Tatjana-Tanja](tatiana-machiedo.md), who later became a Zerauschek and married into the family of [Riccardo Zerauschek](riccardo-zerauschek.md), and Isabella "Cinci", who later became Capanna.
 
 ## Evidence
 

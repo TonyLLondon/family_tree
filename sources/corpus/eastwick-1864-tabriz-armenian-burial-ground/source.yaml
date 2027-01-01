@@ -1,0 +1,11 @@
+id: eastwick-1864-tabriz-armenian-burial-ground
+title: "Eastwick, Journal of a Diplomate's Three Years' Residence in Persia (1864), vol. 1 p. 193 — Armenian burial-ground, Tabriz"
+remote:
+  webpage_url: https://archive.org/details/journaladiploma00eastgoog
+fetches:
+- kind: image
+  at: '2026-12-30T23:25:00Z'
+  note: "Leaf n207 = printed p. 193. Cited page only."
+files:
+  page_image: images/eastwick-1864-vol1-p193.jpg
+  reference: reference.md

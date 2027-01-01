@@ -1,60 +1,123 @@
 {
   "hero": {
-    "title": "Daoud Khan — Governor of the Nestorians",
-    "subtitle": "From Georgian officer to Sartip of Shiraz and Isfahan; the 1845 mandate over the Nestorian Christians of Urumia at British, Russian, and royal instance; and the mission politics that turned his office into a battlefield between protection and extraction.",
-    "era": "1790 — 1865"
+    "title": "Daoud Khan, Governor of the Nestorians",
+    "subtitle": "A Georgian who fled the Russian army in 1811 became a general in Persia. In 1845 the Shah sent him to protect the Christian villagers of Urmia.",
+    "era": "1811 – about 1863",
+    "image": "media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg"
   },
-  "layout": "scrapbook",
-  "scrollyStepCount": 0,
-  "steps": [],
-  "pages": [
+  "scrollyStepCount": 14,
+  "steps": [
     {
-      "image": "media/context/tabriz-qajar/tabriz-flandin-panorama.jpg",
-      "alt": "19th-century lithograph — wide view of Tabriz with domes, minarets, and mountains on the horizon"
+      "era": "1811",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-city-gate-flandin.jpg",
+        "alt": "Lithograph of a city gate of Tabriz, with people in the street",
+        "caption": "A city gate of Tabriz, drawn by Eugène Flandin on his visit of 1839–1841."
+      }
     },
     {
-      "image": "media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg",
-      "alt": "Sartip Daoud Khan Saginian in Qajar military uniform — photograph of a printed portrait"
+      "era": "After 1811",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-hussein-khan-house-flandin.jpg",
+        "alt": "Lithograph of the courtyard house of Hussein Khan at Tabriz, with arcades and figures",
+        "caption": "The house of Hussein Khan at Tabriz, by Flandin, 1839–1841. A scene of the period; it was not David’s house."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/tabriz-city-gate-flandin.jpg",
-      "alt": "Lithograph — city gate of Tabriz, figures and architecture at the threshold of the walled town"
+      "era": "After 1811",
+      "media": {
+        "src": "media/context/tabriz-qajar/shoghakat-church-exterior-historic.jpg",
+        "alt": "Old photograph of the Armenian chapel of Shoghakat and its cemetery, Tabriz",
+        "caption": "The Armenian chapel of Shoghakat at Tabriz, built in 1940. It is not the church David knew."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/tabriz-hussein-khan-house-flandin.jpg",
-      "alt": "Lithograph — courtyard house of Hussein Khan, Tabriz, with arcades and figures"
+      "era": "1826 – 1834",
+      "media": {
+        "src": "media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg",
+        "alt": "Sartip Daoud Khan Saginian in Qajar military uniform",
+        "caption": "Daoud Khan in his general’s uniform, as printed in Esmail Ra’in’s book on the Armenians of Iran."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/takhtrawan-litter.jpg",
-      "alt": "19th-century print — Qajar grandee carried in an ornate litter (takhtrawan)"
+      "era": "1832 – 1834",
+      "media": {
+        "src": "media/context/tabriz-qajar/takhtrawan-litter.jpg",
+        "alt": "Nineteenth-century print of a Persian grandee carried in an ornate litter",
+        "caption": "A great man’s litter, or takhtrawan, in a nineteenth-century print. A scene of the period."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/shoghakat-church-exterior-historic.jpg",
-      "alt": "Historic photograph — Shoghakat Armenian church and cemetery grounds, Tabriz"
+      "era": "Late 1844",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-ruined-mosque-flandin.jpg",
+        "alt": "Lithograph of a ruined mosque at Tabriz in the snow, with three figures",
+        "caption": "A ruined mosque at Tabriz in winter, by Flandin, 1839–1841."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/tabriz-ruined-mosque-flandin.jpg",
-      "alt": "Lithograph — ruined mosque at Tabriz, broken arches and open sky"
+      "era": "Spring 1845",
+      "media": {
+        "src": "media/context/tabriz-qajar/mohammad-shah-qajar.jpg",
+        "alt": "Portrait of Mohammad Shah Qajar in court dress and jewelled turban",
+        "caption": "Mohammad Shah, who ruled Persia from 1834 to 1848 and made the appointment."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/mohammad-shah-qajar.jpg",
-      "alt": "Portrait of Mohammad Shah Qajar in court dress and jewelled turban"
+      "era": "Summer 1845",
+      "media": {
+        "src": "media/docs/daoud-khan-missionary-herald-1845-shepherd-quote.png",
+        "alt": "Printed page of the Missionary Herald reporting a visit to David Khan, Governor of the Nestorians",
+        "caption": "Perkins’s report of the visit, in the Missionary Herald of December 1845."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/shoghakat-church-exterior-2010.jpg",
-      "alt": "Shoghakat Armenian church and cemetery, Tabriz — exterior in daylight"
+      "era": "June 1847",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-palace-zobeideh-flandin.jpg",
+        "alt": "Lithograph of the remains of the Palace of Zobeideh, Tabriz, with figures and a rider among the walls",
+        "caption": "The remains of the Palace of Zobeideh at Tabriz, by Flandin, 1839–1841."
+      }
     },
     {
-      "image": "media/context/tabriz-qajar/tabriz-palace-zobeideh-flandin.jpg",
-      "alt": "Lithograph — remains of the Palace Zobeideh, Tabriz, with figures among broken walls"
+      "era": "1848",
+      "media": {
+        "src": "media/context/tabriz-qajar/tabriz-flandin-panorama.jpg",
+        "alt": "Lithograph of Tabriz from a distance, with domes, minarets and mountains",
+        "caption": "Tabriz, by Flandin, 1839–1841."
+      }
     },
     {
-      "image": "media/images/portraits/tamar-saginian-hovnatanian-portrait.png",
-      "alt": "Portrait of Tamar Saginian (Hovnatanian school style)"
+      "era": "October 1850",
+      "media": {
+        "src": "media/images/portraits/tamar-saginian-hovnatanian-portrait.png",
+        "alt": "Painted portrait of Tamar Saginian",
+        "caption": "Tamar Saginian, painted by Hakop Hovnatanian."
+      }
     },
     {
-      "image": "media/images/portraits/anna-saginian-fanny-burgess.jpg",
-      "alt": "Anna Saginian seated with her daughter Fanny Burgess — family photograph"
+      "era": "1851 – 1864",
+      "media": {
+        "src": "media/images/portraits/anna-saginian-fanny-burgess.jpg",
+        "alt": "Anna Saginian seated, with her daughter Fanny Burgess standing beside her",
+        "caption": "Anna, seated, and her daughter Fanny, photographed at Bedford in 1881."
+      }
+    },
+    {
+      "era": "About 1863",
+      "media": {
+        "src": "media/context/tabriz-qajar/maryam-nana-church-maralan-2002.jpg",
+        "alt": "The church of Maryam Nana at Maralan, Tabriz",
+        "caption": "The church of Surb Astvatsatsin, known locally as Maryam Nana, in 2002."
+      }
+    },
+    {
+      "era": "The 1890s",
+      "media": {
+        "src": "media/context/tabriz-qajar/shoghakat-church-exterior-2010.jpg",
+        "alt": "The Armenian chapel of Shoghakat and its cemetery, Tabriz, in daylight",
+        "caption": "Shoghakat, in the newer Armenian cemetery of Tabriz, in 2010. The land was bought in 1856."
+      }
     }
   ]
 }

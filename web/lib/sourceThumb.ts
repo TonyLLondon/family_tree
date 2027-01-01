@@ -26,3 +26,7 @@ export function sourceThumbPaths(): string[] {
   }
   return [...out];
 }
+
+export const GALLERY_KEY = "gallery";
+/** Pictures a browser can show and sharp can read. */
+export const GALLERY_IMAGE = /\.(jpe?g|jfif|png|webp|gif)$/i;

@@ -4,7 +4,7 @@
 
 **Target couple:** **Francisco Antonio Pérez** × **Soraida del Carmen Escobar Muñoz** (also **Zoraida**).
 
-**Corpus images:** [images/tree-lead-1908/](images/tree-lead-1908/) (**260+** frames: item **3** sweep **300–431**, item **1–2** band **23–298** and high **830–855**).
+**Images:** [images from the 1908 search](images/tree-lead-1908/) (**260+** frames: item **3** sweep **300–431**, item **1–2** band **23–298** and high **830–855**).
 
 ## Question
 

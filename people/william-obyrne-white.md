@@ -18,84 +18,87 @@ children:
 
 # William O'Byrne White
 
-William is the Irish medical-service pivot between the Roche paper trail (Dublin → Tralee) and the Anglo-Indian White generation ([Gerald Sebastian White](gerald-sebastian-white.md) born Jabalpur). His own life is unusually well structured: Carlow birth, 1865 commission, Royal Scots 2nd Battalion posted to the Central Provinces of India, 1885 retirement to Tralee, and death in 1931 still in Kerry.
+William White was a doctor's son from Carlow who became an army surgeon in India. He married in Bombay, had children at a garrison town in the middle of the country, and retired to Tralee. He lived to be eighty-seven.
 
-The O'Byrne string in his given name stack usually signals Leinster Catholic gentry or farming stock claiming Old Irish patronymic pride; whether that is documented in a will, marriage dispensation, or army file is still an open archival question.
+## Carlow
 
-## Life
+He was baptised at Carlow on [29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md), the son of [Matthew Esmond White](matthew-esmond-white.md) and [Catherine Byrne](catherine-byrne.md). His middle name was his mother's family name. The family lived in Chapel Lane. His sponsors were the Rev. Miles Murphy and Caroline White.
 
-### Origins and parents
+His father was physician to the Carlow Lunatic Asylum. [Five brothers and sisters](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptisms-white-children-1837-1845.md) were baptised in the town too: Mathew Laurence in 1837, Mary Anne Jane in 1838, Frances in 1840, a second Mary Anne in 1842 and Frederick John in 1845. His mother died when he was about twelve, and his father in 1866.
 
-He was baptised at Carlow on [29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md), the son of [Matthew Esmond White](matthew-esmond-white.md), physician to the Carlow Lunatic Asylum, and [Catherine Byrne](catherine-byrne.md), born in Wicklow. The family lived in Chapel Lane, and his sponsors were the Rev. Miles Murphy and Caroline White. [Five brothers and sisters](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptisms-white-children-1837-1845.md) were also baptised there: Mathew Laurence in 1837, Mary Anne Jane in 1838, Frances in 1840, a second Mary Anne in 1842 and Frederick John in 1845.
+## Army surgeon
 
-### Army career
+William qualified as a physician in Edinburgh and as a surgeon in Dublin. On 31 March 1865, at twenty-one, he was commissioned as an assistant surgeon in the Army Medical Department. That October he was at Aldershot.
 
-He was commissioned as Assistant Surgeon on 31 March 1865 ([Monthly Army List, October 1865](../sources/corpus/1865-monthly-army-list-obyrne-white-commission/transcription.md); half-pay register). By March 1870 he had been appointed to the 1st (Royal) Regiment of Foot ([London Gazette, 15 March 1870](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md)). He became Surgeon on 1 March 1873 (half-pay register), Surgeon Major on 31 March 1877 ([Monthly Army List, May 1877](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md); half-pay register), and retired as hon. Brigade-Surgeon / Lieutenant Colonel on 25 April 1885 (half-pay register; non-effective Army List). The Army List records him as: "White, William O'Byrne (hon. Brig.-Surg.) (Tralee) — First Commission 31 Mar 1865 — Retirement 25 Apr 1885."
+It was a road that many Irishmen took. In the sister service, the Indian Medical Service, about one doctor in four was Irish-born between 1855 and 1884. Places were won by examination in London, followed by four months at the military hospital at Netley. Most branches of the army had few Catholic officers, but the medical corps let them in. In 1926 a writer to the *Irish Times* recalled that "India was governed with a Cork accent".
 
-The October 1865 *Monthly Army List* (Internet Archive) prints his name in the Medical Department commission block with date 31 March 1865 and, later in the same volume, a home posting at Aldershot — the expected station after Netley training and before the Bombay marriage of February 1869. The May 1877 list records promotion to Surgeon-Major effective 31 March 1877, station Bengal, in the same block as a dozen contemporaries; Gerald was born at Jubbulpore ten months later, and the *Homeward Mail* birth notice already styles William "Surg.-Major."
+By 1869 he was in Bombay. In March 1870 he was appointed to the 1st Foot, the Royal Scots, the oldest regiment of the line. He became a surgeon on 1 March 1873 and a surgeon-major on 31 March 1877.
 
-The regiment was the 2nd Battalion, 1st (Royal) Regiment of Foot, the Royal Scots. The London Gazette (15 March 1870, issue 23598, p. 1738) records: "Assistant-Surgeon John Middleton, M.D., transferred from 1st Foot, *vice* William O'Byrne White, appointed to 1st Foot" — confirming his regimental assignment by that date. See [sources/london-gazette-1870-white-1st-foot.md](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md).
+An army doctor's rank gave him standing and pay, and no command over troops. A surgeon-major ranked with a lieutenant-colonel. When William retired on 25 April 1885, he was given the honorary rank of brigade surgeon.
 
-War Office station lists show the 2nd Bn/1st Foot at Jubbulpore (Jabalpur) from 1866 through at least 1879 — directly explaining Gerald's February 1878 birth there. Medical officers moved with their regiments; White's Jabalpur posting follows directly from the 1st Foot attachment. See [sources/fibis-jubbulpore.md](../sources/fibis-jubbulpore.md).
+## Marriage in Bombay
 
-The regimental history (*Regimental Records of the Royal Scots*, Internet Archive) pins the 2nd Battalion at Jubbulpore from 1 March 1877 (thirty days before White's Surgeon-Major promotion). During the Second Anglo-Afghan War (1878–1880) the battalion was twice under orders for England — embarkation 24 January 1879 on *Jumna*, then 31 January 1880 on *Euphrates* — but detained in India by Viceroy telegrams of 21 October 1878 and 26 December 1879 ("retain 2nd Battalion 1st Foot in India for another year"). The corps did not march to the frontier; it remained Central Provinces garrison while cholera struck the Saugor detachment in August 1878. White was therefore at Jubbulpore throughout Gerald's birth (February 1878) and the Afghan crisis, with no part in Roberts's columns at Ali Musjid or Charasia. See [1878–1880 Royal Scots detention — transcription](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md).
+On 8 February 1869 he married [Catherine Mary Roche](catherine-mary-roche.md) at Bombay. She was a solicitor's daughter from Dublin. Leo Meurin, a Jesuit and the Catholic bishop there, performed the ceremony. The papers at home called William the "third son of the late Mathew White, Esq., M.D., of Killoughter and Ballinaliitch". Killoughter, in County Wicklow, was his mother's family home.
 
-The Royal Scots were the senior line regiment of the British Army ("Primus in Indis"). Assignment to them within the AMD was a mark of professional standing. Officers in the Central Provinces faced malaria and cholera outbreaks alongside garrison duties.
+Their eldest son, William Xavier, was born in India in 1870. In January 1873 William was in Dublin, under orders to hold himself ready. By that autumn he was in India again.
 
-His qualifications were LRCP Ed. (Edinburgh) and LRCSI (Dublin), the Irish and Scottish Catholic medical licensing route, outside London. See [sources/army-medical-department-half-pay-register.md](../sources/corpus/army-medical-department-half-pay-register/reference.md).
+## Jubbulpore
 
-### The Irish Catholic pathway into the AMD
+Jubbulpore, now Jabalpur, lies in the middle of India. It was a railway junction with a large garrison, and was thought unhealthy for Europeans. William was the station's staff surgeon there by 1874. Malaria and cholera were part of the work.
 
-White's career follows a well-documented pattern. Irish Catholics comprised 26.2% of the Indian Medical Service between 1855–1884 — a share far exceeding Ireland's share of the UK population (a 1926 *Irish Times* correspondent remarked "India was governed with a Cork accent"). The IMS/AMD offered a meritocratic entry that the combat arms largely denied to Catholics: candidates sat a competitive exam in London and completed a 4-month practical course at the Royal Victoria Hospital, Netley, covering hygiene, clinical/military medicine, surgery and pathology.
+Tommie was born there about September 1873. He died at Marwarra on 8 September 1874, aged one. Another child was born in March 1875, Reginald on 2 November 1876, and [Gerald](gerald-sebastian-white.md), our ancestor, on 12 February 1878.
 
-Relative rank explains why White retired with the title "Lieutenant Colonel" without commanding troops. Under the 1873 Royal Warrant, the rank of assistant surgeon was abolished; surgeons held lieutenant rising to captain, and surgeon-majors held relative rank of lieutenant-colonel. The 1879 warrant introduced brigade-surgeon (relative rank Lt Col, requiring eight years abroad as surgeon-major) — the grade White held at retirement. This was a medical seniority and pay grade, and it carried no command. See [research/iran-qajar/irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md) for full context.
+The 2nd Battalion of the Royal Scots marched in from Agra on 1 March 1877. In August 1878 cholera broke out among the companies posted at Saugor. Thirteen people fell ill and nine died.
 
-### Bombay marriage and India phase
+The battalion was meant to sail for home from Bombay on 24 January 1879, in the troopship *Jumna*. Because of the war with Afghanistan, a telegram of 21 October 1878 kept it in India. A second sailing was fixed for 31 January 1880, in the *Euphrates*. On 26 December 1879 another telegram came: "Government has decided to retain 2nd Battalion 1st Foot in India for another year." The regiment never went to the front. It left Jubbulpore on 1 October 1880 and landed at Queenstown in Ireland on 4 December.
 
-He married [Catherine Mary Roche](catherine-mary-roche.md) on 8 February 1869 in Bombay, officiated by Bishop Leo Meurin SJ, Vicar Apostolic of Bombay. The marriage was announced in the *Wexford Independent* (13 March 1869) and *Cork Examiner* (19 March 1869), naming William as "third son of the late Mathew White, Esq., M.D., of Killoughter and Ballinaliitch" — confirming his father was already dead and had medical qualifications.
+No list has been found that names William with the battalion in these years. The family's own dates fit its journey home. Two more children, Celsus and Kathleen, were born in Tipperary in about 1881 and 1882.
 
-From that date the couple's paper trail belongs to India: Catherine lived at William's stations as the wife of a regimental surgeon, living at the station with him. War Office lists place the 2nd Battalion, Royal Scots at Jubbulpore from 1866; the regimental history records headquarters arriving 1 March 1877 after the march from Agra and Saugor ([Royal Scots records](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md)). William moved with the battalion as its station staff surgeon; Catherine's presence at the same garrison is documented by a run of birth notices naming "wife of … White" at Jubbulpore.
+## Tralee
 
-A child ("Tommie") was born at Jubbulpore around September 1873 (birth announced in *Irish Times*, 2 October 1873) and died at Marwarra on 8 September 1874, aged 1 year (*Allen's Indian Mail*, 10 October 1874) — "child of W. O'Byrne White, Station Staff Surgeon, Jubbulpore." Another child was born at Jubbulpore in March 1875 (*Indian Statesman*, 19 March 1875). Son [Gerald](gerald-sebastian-white.md) was born on 12 February 1878 at Jubbulpore — "wife of Surg.-Major W. O'Byrne White, son" ([*Homeward Mail*, 11 March 1878](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md); *Cork Weekly Herald*, 16 March 1878). By then William had held Surgeon-Major for nearly a year ([Army List, May 1877](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md)) and the Royal Scots had been at Jubbulpore for eleven months. Gerald's birth fell during ordinary garrison duty, before the later Afghan-war detention (Viceroy telegram 21 October 1878, eight months after the birth), when the battalion was twice prevented from sailing for England but kept at Jubbulpore until 1 October 1880. The White household remained in India through William's 1885 retirement to Tralee — longer than the regiment's final departure.
+After he retired, the family settled at Denny Street in Tralee, County Kerry. In the census of 1901 William is a "Physician & Surgeon" of fifty-seven, at home with Catherine, their daughter Kathleen and a servant, Ellen Sullivan. In 1911 the three were still there, with two servants, Teresa Hanlon and Margaret Sullivan. William and Catherine had been married for forty-two years. They had had eight children, and six were living.
 
-### Tralee decades
+By then Celsus was a dentist in the same street, with a wife and a baby son. The Tralee papers mentioned Gerald and Celsus at social events in 1903, and Kathleen's engagement in July 1915.
 
-In 1901 he was head of household at Denny Street, Tralee Urban, with four persons (William, Catherine, daughter Kathleen, and a servant). He was 57 and described himself as "Physician & Surgeon, LRCPI LRCSI" ([1901 census transcription](../sources/corpus/ireland-census-1901-34e603dc32/transcription.md)).
+William died in Tralee in 1931. The *Irish Independent* of 4 April gave his age as eighty-five, but by his baptism he was eighty-seven. He left £6,042. The notice of his will calls him "Col. Wm. O'Byrne White, late R.A.M.C., Denny St., Tralee". The Royal Army Medical Corps was the later name of his old department. Catherine lived until 1937.
 
-In 1911 the same Denny Street household had five persons (William, Katie, Kathleen, and two servants). He was 67, had been married 42 years, and had 8 children born alive, 6 still living ([1911 census transcription](../sources/corpus/census-for-whites-in-1911-in-ireland-20007ea92c/transcription.md)).
+## Children
 
-He died in Tralee, Kerry, aged 85 (*Irish Independent*, 4 April 1931). His estate was probated at £6,042 as "Col. Wm. O'Byrne White, late R.A.M.C., Denny St., Tralee" (*Irish Independent*, 6 August 1932).
+- William Xavier (1870–1954) was a solicitor in Maryborough, now Portlaoise.
+- Tommie (1873–1874).
+- A child born in March 1875, whose name is not known.
+- Reginald, born in 1876.
+- [Gerald Sebastian](gerald-sebastian-white.md) (1878–1953), our ancestor, was a solicitor, and Registrar of the High Court of Madras.
+- Celsus, born about 1881, was a dentist in Tralee.
+- Kathleen, born about 1882.
 
-## Family
-
-His parents were [Matthew Esmond White](matthew-esmond-white.md) and [Catherine Byrne](catherine-byrne.md). His wife was [Catherine Mary Roche](catherine-mary-roche.md). Their children were [Gerald Sebastian White](gerald-sebastian-white.md) and siblings, who do not yet have individual pages.
+That makes seven of the eight.
 
 ## Evidence
 
-- [Carlow baptism, 29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md) ([register entry](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptism-william-1843.md)): William, son of Mathew E White and Catherine Byrne, Chapel Lane.
-- [William O’Byrne White — regimental & India postings memo](../sources/william-obyrne-white-regimental-india-primary-sources-memo.md) — PDF and extract: [ingest text](../sources/corpus/william-obyrne-white-regimental-india-primary-sources-memo/extracted.pdf.md); pairs with [irish-catholics-army-medical-service-india.md](../research/iran-qajar/irish-catholics-army-medical-service-india.md).
-- London Gazette, 15 March 1870, issue 23598, p. 1738 — regimental appointment to 1st Foot: [sources/london-gazette-1870-white-1st-foot.md](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md) · [full record](../sources/corpus/london-gazette-1870-white-1st-foot/) · [scan](../media/docs/London%20Gazette%2015%20Mar%201870%20William%20O%27Byrne%20White%201st%20Foot.pdf)
-- [Army List — surgeon lieutenant-colonels](../sources/army-list-amd-surgeon-lt-colonels.md) · [scan](../media/docs/Army%20List%20non-effective%20surgeon%20lieutenant-colonels%20page%202056-7%20Adye-Curran%20to%20White.jpg)
-- [Army Medical Department half-pay register](../sources/corpus/army-medical-department-half-pay-register/reference.md) · [scan](../media/docs/Army%20Medical%20Department%20half%20pay%20register%20page%201080%20Lt%20Colonels%20and%20Surgeon%20Majors.jpg)
-- Internet Archive facsimiles — [README](../media/docs/internet-archive/obyrne-white/README.md) (Army Lists 1865/1877, Royal Scots records, *Solicitors' Journal* 1938 Gerald OBE).
-- Internet Archive — Monthly Army List, October 1865 — AMD commission 31 March 1865; posting Aldershot ([source](../sources/1865-monthly-army-list-obyrne-white-commission.md) · [transcription](../sources/corpus/1865-monthly-army-list-obyrne-white-commission/transcription.md) · [page scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p139.png) · [page scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p335.png) · [page scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p489.png)).
-- Internet Archive — Monthly Army List, May 1877 — promotion Surgeon-Major, 31 March 1877, Bengal ([source](../sources/1877-monthly-army-list-obyrne-white-surgeon-major.md) · [transcription](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md) · [scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1877-may-p1014-obyrne-white-surgeon-major.png)).
-- Internet Archive — *Regimental Records of the Royal Scots* — 2nd Bn at Jubbulpore from 1 March 1877; detained during Afghan War 1878–1880 ([source](../sources/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore.md) · [transcription](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md) · [scan](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png) · [scan](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png)).
-- [FIBIwiki — Jubbulpore](../sources/fibis-jubbulpore.md) — station context
-- **Tree id:** **I135**; unions **F67** (with Catherine Mary Roche) and **F157** (parents).
-- [O'Brien Roche offline captures](../sources/corpus/obrien-roche-url-offline-captures/)
+### Family
 
-### British & Irish Newspaper Archive
+- [Carlow baptism, 29 September 1843](../sources/corpus/1843-baptism-william-white-carlow/reference.md) ([register entry](../sources/corpus/1843-baptism-william-white-carlow/transcription-nli-baptism-william-1843.md)).
+- [*Wexford Independent*, 13 March 1869](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md): the marriage. Also in the *Cork Examiner*, 19 March 1869.
+- *Irish Times*, 2 October 1873, and *Indian Statesman*, 19 March 1875: births at Jubbulpore.
+- [*Allen's Indian Mail*, 10 October 1874](../sources/corpus/1874-allens-indian-mail-obyrne-white-child-death-jubbulpore/transcription.md): "Tommie, child of W. O'Byrne White, Station Staff Surgeon, Jubbulpore, aged 1 year".
+- [*Homeward Mail*, 11 March 1878](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md): "Feb. 12, at Jubbulpore, wife of Surg.-Major W. O'Byrne White, son". Also in the *Cork Weekly Herald*, 16 March 1878.
+- [Census of 1901](../sources/corpus/ireland-census-1901-34e603dc32/transcription.md) and [census of 1911](../sources/corpus/census-for-whites-in-1911-in-ireland-20007ea92c/transcription.md), Denny Street, Tralee.
+- [William Xavier's household, 1901](../sources/corpus/1901-census-william-xavier-white-household-maryborough/transcription.md), and [Celsus's household, 1911](../sources/corpus/1911-census-celsus-white-household-denny-street-tralee/transcription.md).
+- *Kerry Evening Star*, 16 February 1903, and *Kerry Evening Post*, 5 September 1903: Gerald and Celsus. *Kerry Reporter*, 3 July 1915: Kathleen's engagement.
+- [*Irish Independent*, 4 April 1931](../sources/corpus/1931-irish-independent-obyrne-white-obituary/transcription.md): his death. [The same paper, 6 August 1932](../sources/corpus/1932-irish-independent-obyrne-white-probate/transcription.md): his estate.
+- [Saved web pages about the O'Briens and Roches](../sources/corpus/obrien-roche-url-offline-captures/).
 
-- [Wexford Independent, 13 March 1869 — marriage at Bombay](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md) — "Wm. O'Byrne White, Esq., Royal Medical Staff, third son of the late Mathew White, Esq., M.D., of Killoughter and Ballinaliitch." Also in *Cork Examiner*, 19 March 1869. Officiant: Bishop Leo Meurin SJ, Vicar Apostolic of Bombay.
-- [Allen's Indian Mail, 10 October 1874 — death of child Tommie at Jubbulpore](../sources/corpus/1874-allens-indian-mail-obyrne-white-child-death-jubbulpore/transcription.md) — "Tommie, child of W. O'Byrne White, Station Staff Surgeon, Jubbulpore, aged 1 year." Died at Marwarra, 8 September 1874. Previously unknown infant death.
-- [Homeward Mail, 11 March 1878 — Gerald's birth at Jubbulpore](../sources/corpus/1878-homeward-mail-obyrne-white-gerald-birth-jubbulpore/transcription.md) — "Feb. 12, at Jubbulpore, wife of Surg.-Major W. O'Byrne White, son." Also *Cork Weekly Herald*, 16 March 1878.
-- [Irish Independent, 4 April 1931 — obituary](../sources/corpus/1931-irish-independent-obyrne-white-obituary/transcription.md) — "Dr. W. O'Byrne White, who died in Tralee aged 85, qua[lified …]"
-- [Irish Independent, 6 August 1932 — probate](../sources/corpus/1932-irish-independent-obyrne-white-probate/transcription.md) — "£6,042 — Col. Wm. O'Byrne White, late R.A.M.C., Denny St., Tralee."
+### Army
 
-Additional newspaper mentions not yet in corpus: *Homeward Mail* 12 Dec 1870 (military appointment to 1st Foot); *Saunders's News-Letter* 10 Jan 1873 (ordered to hold himself in readiness from Dublin); *Irish Times* 2 Oct 1873 (birth at Jubbulpore); *Indian Statesman* 19 Mar 1875 (birth at Jubbulpore); *Kerry Evening Post* 5 Sep 1903 and *Kerry Evening Star* 16 Feb 1903 (Tralee social events with Gerald and Celsus); *Kerry Reporter* 3 Jul 1915 (daughter Kathleen's engagement).
-
-## Open questions
-
-- **Campaign medals:** **Afghanistan 1878–80 unlikely.** The 2nd Bn/1st Foot was **detained at Jubbulpore** as garrison, not listed among frontier actions ([Royal Scots records](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md)). The remaining check is a named **medal roll** or **service file** (TNA WO 100 / India Office), if a sale or probate inventory surfaces.
-- Whether **"Esmond"** on Matthew's name is the same **Esmonde** line as [Mary Esmonde](mary-esmonde.md) (Matthew's mother).
+- [Army Medical Department half-pay register](../sources/corpus/army-medical-department-half-pay-register/reference.md) ([scan](../media/docs/Army%20Medical%20Department%20half%20pay%20register%20page%201080%20Lt%20Colonels%20and%20Surgeon%20Majors.jpg)): his qualifications, LRCP Ed. and LRCSI, and the date of each promotion.
+- [Army List, October 1865](../sources/corpus/1865-monthly-army-list-obyrne-white-commission/transcription.md): his commission, and Aldershot ([about the list](../sources/1865-monthly-army-list-obyrne-white-commission.md); scans [1](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p139.png), [2](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p335.png), [3](../media/docs/internet-archive/obyrne-white/monthly-army-list-1865-oct-p489.png)).
+- *Saunders's News-Letter*, 10 January 1873: his orders in Dublin.
+- [*London Gazette*, 15 March 1870](../sources/corpus/london-gazette-1870-white-1st-foot/reference.md): "William O'Byrne White, appointed to 1st Foot" ([scan](../media/docs/London%20Gazette%2015%20Mar%201870%20William%20O%27Byrne%20White%201st%20Foot.pdf), [all the files](../sources/corpus/london-gazette-1870-white-1st-foot/)). Also in the *Homeward Mail*, 12 December 1870.
+- [Army List, May 1877](../sources/corpus/1877-monthly-army-list-obyrne-white-surgeon-major/transcription.md): surgeon-major, stationed in Bengal ([about the list](../sources/1877-monthly-army-list-obyrne-white-surgeon-major.md), [scan](../media/docs/internet-archive/obyrne-white/monthly-army-list-1877-may-p1014-obyrne-white-surgeon-major.png)).
+- [Army List of retired surgeons](../sources/army-list-amd-surgeon-lt-colonels.md) ([scan](../media/docs/Army%20List%20non-effective%20surgeon%20lieutenant-colonels%20page%202056-7%20Adye-Curran%20to%20White.jpg)): "White, William O'Byrne (hon. Brig.-Surg.) (Tralee)".
+- [*Regimental Records of the Royal Scots*](../sources/corpus/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore/transcription.md): Jubbulpore, the cholera and the telegrams ([about the book](../sources/1878-1880-royal-scots-records-2nd-bn-afghan-detention-jubbulpore.md); scans [1](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p580.png), [2](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p581.png), [3](../media/docs/internet-archive/obyrne-white/records-royal-scots-2nd-bn-jubbulpore-afghan-detention-p582.png)). Station lists at the War Office seem to put the battalion at Jubbulpore as early as 1866, but the regiment's own history is followed here.
+- [Report on his army service](../sources/william-obyrne-white-regimental-india-primary-sources-memo.md) ([text](../sources/corpus/william-obyrne-white-regimental-india-primary-sources-memo/extracted.pdf.md)): his retirement in the *London Gazette*, 25 April 1885.
+- [Jubbulpore](../sources/fibis-jubbulpore.md), a guide to the station.
+- [Irish Catholics in the army's medical service](../research/iran-qajar/irish-catholics-army-medical-service-india.md): entry, numbers and ranks.
+- [About the scanned army books](../media/docs/internet-archive/obyrne-white/README.md).

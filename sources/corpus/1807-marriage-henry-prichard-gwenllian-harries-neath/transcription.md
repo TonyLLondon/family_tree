@@ -1,9 +1,9 @@
 # Banns of Henry Prichard and Gwenllian Harries — Neath St Thomas, 27 November 1807
 
 **Source:** Glamorganshire Marriages And Banns, p. 56
-**FMP record:** [GBPRS/M/859059044/1](https://www.findmypast.co.uk/transcript?id=GBPRS/M/859059044/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/M/859059044/1)
 **FMP image:** GBPRS/WAL/4378396/00132
-**Also:** Glamorgan Marriage Index Pre-1837 ([GBPRS/M/16041178/1](https://www.findmypast.co.uk/transcript?id=GBPRS/M/16041178/1))
+**Also:** Glamorgan Marriage Index Pre-1837 ([Findmypast transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/M/16041178/1))
 
 ## Transcription (from FMP index)
 

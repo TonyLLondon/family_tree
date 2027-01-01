@@ -15,23 +15,34 @@ children:
 
 # Francisco Antonio Pérez Avejares
 
-Francisco Antonio Pérez Avejares was born in 1882, according to FamilySearch's collaborative family record (tree person GW1Q-H7J), though a baptism at Parral in 1879 may be the same man. He married [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md), and they were the parents of [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md), [María Estela Pérez Escobar](maria-perez-escobar-i382.md), Jorge Antonio Pérez Escobar (born 1918) and María Lucinda Pérez Escobar (born 1919). When Laurencia was born in 1912, he was 30. The display name in the family-tree data is Francisco PEREZ, and the earlier form lacked the second surname Avejares, which FamilySearch supplies.
+Francisco Antonio Pérez was [Helia's](helia-cerpa-perez.md) grandfather on her mother's side. With [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md) he had a family at Parral, in Chile's Maule region, from about 1912. Very little else about him is certain.
 
-The family records place him as the son of Valentin Pérez and Rosario González (family-tree identifier F252). Valentín and Rosario had a son, Juan de la Cruz, born about 1863 ([death entry](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md)). No record yet names Francisco as their child, and a birth in 1882 would come late for both of them. A civil marriage between him and Zoraida Escobar has not been found: indexed Chilean civil marriages for 1909 to 1913 show no match for the couple in the Maule districts searched.
+A shared online family tree gives him the second surname Avejares, a birth in 1882, and San Javier as the place it was registered. It cites no record for any of them. If the dates are right he was about 30 when his daughter [Laurencia](laurencia-perez-escobar-i347.md) was born.
 
-## Open questions
+## Family
 
-- Who were his parents? The second surname Avejares would normally be his mother's, which does not fit Rosario González. Searches of the Chilean civil and parish indexes have found no marriage or death record for him that names parents.
-- Is the 1879 Parral baptism of a Francisco Antonio Pérez, whose father is named as Manuel Jesús, the same man? The answer decides whether he was born in 1882 or 1879, and whether the parents named in the family records are right. It should be settled from the parish image or the civil record before the family-tree data changes.
-- Where and when did he marry Zoraida Escobar? The full 1912 Parral register is not available to browse on FamilySearch. Laurencia's 1912 entry is in the index at Libro 1, inscription 532.
-- Person pages for Jorge Antonio (born 1918) and María Lucinda (born 1919) should follow once their tree identifiers exist.
+- Wife: [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md)
+- Children: [Laurencia del Carmen](laurencia-perez-escobar-i347.md) (1912–2002) and [María Estela](maria-perez-escobar-i382.md), born 1915
+- Also in the shared tree: Jorge Antonio, born 1918, and María Lucinda, born 1919
+
+## Who were his parents?
+
+Nobody has yet been shown to be. Three answers have been given:
+
+- The family tree has [Valentín Pérez](valentin-perez-1827.md) and [Rosario González](rosario-gonzalez-valentin-wife.md). No record names Francisco as their son. The surname Avejares would point to a different mother, and he would have come about nineteen years after their son Juan de la Cruz.
+- A Francisco Antonio Pérez was baptised at Parral on 15 November 1879. The index names his father as Manuel Jesús, without a surname, and his godfather as Baldomero Mesa. He may or may not be the same man.
+- A note on that baptism says the shared online tree once named his father as Tránsito Pérez.
 
 ## Evidence
 
-- Tree identifiers: I350, with the union with Zoraida.
-- [FamilySearch collaborative family record](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md), which gives the 1882 birth year (GJ1B-GS3)
-- [Indexed Chilean civil marriage search, 1909–1913](../sources/corpus/francisco-perez-soraida-fs-indexed-search-2026/reference.md) (collection 1630787) and [synthesis](../research/perez-escobar-marriage-fs-synthesis-2026.md)
-- [Parral baptism of 1879](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md)
-- [Parral birth index, 1912](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md) and [Parral register coverage](../sources/corpus/parral-fs-register-coverage-2026/reference.md)
-- A tree contributor on the mother's record (GWB4-RBJ) cites an unproved 1908 Parral register entry, Libro 1, inscription 138 ([research note](../research/perez-escobar-fs-tree-api-lead-2026.md)).
-- [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+- [Shared online family tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md)
+- [Baptism at Parral, 1879](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md), seen in an index only
+- [Parral birth index, 1912](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md) for Laurencia, and [the Parral registers that can be read](../sources/corpus/parral-fs-register-coverage-2026/reference.md)
+- [Death of Juan de la Cruz Pérez González, 1896](../sources/corpus/juan-de-la-cruz-perez-gonzalez-death-1896/reference.md)
+- [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+
+## Open questions
+
+- Where and when did he marry Soraida? The shared tree suggests Parral in 1908, entry 138, but [that number belongs to other people](../sources/corpus/parral-matrimonio-index-dgs-map-2026/transcription-tree-lead-1908.md) in the index pages read. The marriage entry should name his parents.
+- Is he the child baptised in 1879?
+- When did he die?

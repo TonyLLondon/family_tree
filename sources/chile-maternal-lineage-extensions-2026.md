@@ -1,106 +1,64 @@
-# Chilean Maternal Lineage Extensions — Major Genealogical Breakthrough
+# Wives and mothers in the Chilean lines: the April 2026 searches
 
 **Research:** Tony Lewis  
-**Date:** 11 April 2026  
-**Method:** Systematic FamilySearch maternal surname research  
-**Scope:** MENDEZ, LORCA, VÁSQUEZ, HERRERA, VILLANUEVA, MORA, CASTILLO families  
+**Date:** 11 April 2026, corrected 31 December 2026  
+**Method:** FamilySearch surname searches  
+**Families:** Mendez, Lorca, Vásquez, Herrera, Villanueva, Mora, Castillo
 
-## Major Discovery
+## Summary
 
-Successfully identified **extensive maternal lineage research opportunities** across all Chilean colonial families, with **confirmed extension** of the CERPA maternal line back to the **1750s** and **research foundations** for multiple other maternal ancestral lines.
+The April note announced one "confirmed extension", from Cerpa to Mendez to Castillo, and research openings for six other families. **The extension is withdrawn.** It joined a burial of 1826 to Justo Cerpa's wife by name alone. It also printed Rosario Mendez as Justo's mother, when she was his wife. Justo's family is not known to be Helia Cerpa-Pérez's.
 
-## Confirmed Maternal Extensions
+## Mendez and Castillo
 
-### **CERPA Maternal Line: MENDEZ → CASTILLO**
-**Rosario Mendez** (died 1826, Talca) ← **Juan Mendez** (~1750) + **Nieves Castillo**
+- **Record:** a Rosario Mendez, daughter of Juan Mendez and Nieves Castillo, was buried at the cathedral of San Agustín, Talca, on 11 May 1826 (62XX-M8W7, [record](corpus/rosario-mendez-death-1826/reference.md)).
+- **Limit:** the index names no husband. She may have been [Justo Cerpa's wife](../people/rosario-mendez.md), who had children in about 1808 and 1815, but this is unproved.
+- **Date:** Juan's birth about 1750 is an estimate.
 
-- **Primary Evidence:** FamilySearch 62XX-M8W7 (Rosario Mendez death 1826)
-- **Geographic Validation:** Catedral de San Agustín, Talca (matches CERPA territorial base)
-- **Genealogical Impact:** Extends CERPA maternal ancestry back **additional generation** to ~1750s
-- **Research Potential:** MENDEZ (31,172 records) and CASTILLO families offer further extension opportunities
+## The other families
 
-### **Lineage Chain Extended:**
-**Juan Mendez** (~1750) → **Rosario Mendez** → **Justo Cerpa** (~1775) → Fabián Cerpa (1808) → Francisco Cerpa → modern Chilean family
+### Lorca
 
-## Research Foundations Established
+- Juana Lorca was the wife of [José González](../people/jose-gonzalez-1780s.md) and the mother of the Pedro González buried at La Serena in 1842.
+- A separate search found Pedro Lorca and María Josefa Oteiza, parents of Ana Maria Lorca (1798–1888). Nothing connects them with Juana.
 
-### **LORCA Maternal Line (Juana Lorca connection)**
-- **Research Base:** 5,719 LORCA family records in Chile (1700s-1800s)
-- **Key Discovery:** Pedro Lorca + María Josefa Oteiza → Ana Maria Lorca (1798-1888)
-- **Potential Connection:** Colonial LORCA families in central Chilean regions
-- **Next Steps:** Research Juana Lorca relationship to documented LORCA families
+### Vásquez
 
-### **VÁSQUEZ Maternal Line (Catalina Vásquez - deepest ancestor's wife)**
-- **Research Base:** 18,933 VÁSQUEZ family records spanning 1700s-1800s
-- **Key Discoveries:** Multiple colonial VÁSQUEZ ancestors (1703-1760s) in Talca region
-- **Deepest Potential:** Catalina Vásquez (wife of Juan Perez ~1690s) - **deepest maternal line**
-- **Geographic Match:** Central Chilean regions consistent with PÉREZ family
+- [Catalina Vásquez](../people/catalina-vasquez.md) was entered as the wife of Juan Pérez, "~1690s". No record names her. Juan's only recorded wife is Maria Peña.
+- The search found people called Vásquez in the Talca area from 1703 to the 1760s. None has been connected with this family.
 
-### **HERRERA Maternal Line (María Antonia Herrera connection)**
-- **Research Base:** 106,246 HERRERA family records - **massive genealogical potential**
-- **Scope:** One of largest surname groups in colonial Chile
-- **Connection:** María Antonia Herrera (wife of Simon Perez 1763-1845)
-- **Research Opportunity:** Extensive colonial documentation available
+### Herrera
 
-## Additional Maternal Research Opportunities
+- The April note called María Antonia Herrera the wife of Simón Pérez (1763–1845). It cited no record. The index of his burial, and both records of his son Ignacio, name [Pascuala Villanueva](../people/pascuala-villanueva.md).
 
-### **VILLANUEVA Line**
-- **Connection:** Pascuala Villanueva (wife of Ignacio Perez 1806-1856)
-- **Research Potential:** Colonial VILLANUEVA families in central Chile
+### Villanueva
 
-### **MORA Line**  
-- **Connection:** Isabel Mora (wife of Valentin Perez 1827-1892)
-- **Significance:** Connects to deepest PÉREZ lineage (back to Juan Perez ~1690s)
+- Pascuala Villanueva was the wife of [Simón Pérez](../people/simon-perez-1763.md) and the mother of Ignacio Pérez. The April note called her Ignacio's wife, which was a mistake.
 
-## Research Impact
+### Mora
 
-**Immediate Extensions:**
-- **CERPA maternal lineage** extended back to Juan Mendez (~1750) + Nieves Castillo
-- **376 people with treeIds** (up from 375) - continued growth of documented ancestry
+- [Isabel Mora](../people/isabel-mora.md) was the wife of Ignacio Pérez and the mother of Valentín. The April note called her Valentín's wife, which was a mistake. His wife was Rosario González.
+- What is known of her own parents is in [the Mora evidence note](chile-mora-line-evidence-status-2026.md).
 
-**Research Foundations:**
-- **172,615 total maternal surname records** identified across 7 family names
-- **Colonial documentation** spanning 1700s-1800s across all major maternal lines  
-- **Geographic consistency** - central Chilean territorial patterns validate genealogical connections
+## Search counts
 
-## Next Research Priorities
+The searches returned these totals for each surname in Chile. They count everyone who shared the name, and say nothing about this family.
 
-### **High-Priority Extensions**
-1. **Juan Mendez baptismal/marriage records** (~1770s-1780s) to extend CERPA maternal line further
-2. **Nieves Castillo family research** - CASTILLO surname investigation  
-3. **Catalina Vásquez** specific research - wife of **deepest ancestor Juan Perez (~1690s)**
+| Surname | Index records |
+|---|---|
+| Herrera | 106,246 |
+| Mendez | 31,172 |
+| Vásquez | 18,933 |
+| Lorca | 5,719 |
 
-### **Systematic Maternal Research**
-4. **Pedro Lorca connection** to Juana Lorca (GONZÁLEZ maternal line)
-5. **HERRERA family network** investigation (106,246 records available)
-6. **VILLANUEVA and MORA** families for PÉREZ maternal extensions
+The April note gave a total of 172,615 for seven surnames, without separate figures for the other three.
 
-## Historical Significance
+## Indigenous descent
 
-The maternal lineage research reveals **extensive colonial family networks** across central Chilean regions, showing:
-- **Multi-generational territorial presence** of families (MENDEZ, LORCA, VÁSQUEZ, HERRERA)
-- **Intermarriage patterns** between established colonial families
-- **Geographic clustering** in Talca, Santiago, and Maule regions
-- **Documentary continuity** from colonial period through republican era
+The April note said that these women "likely" stood for a mixed Spanish and Indigenous heritage, because the Maule was Picunche country. No record describes the descent of any of them. See [Finding Helia's Indigenous Ancestry](../topics/finding-helias-indigenous-ancestry.md).
 
-**Cultural Context:** These maternal lines likely represent **Spanish-Chilean mestizo heritage** with potential indigenous connections, particularly in the Talca/Maule region which was **Picunche territory**.
+## Searches that could still help
 
-## Methodology Success
-
-**Systematic Surname Search Strategy:**
-1. **Identified primary maternal surnames** from existing colonial ancestors
-2. **Executed targeted FamilySearch searches** for each surname (1700s-1800s timeframe)  
-3. **Geographic filtering** by Chilean regions (Talca, Santiago, Maule)
-4. **Record validation** through cross-referencing and temporal analysis
-5. **Genealogical connection analysis** based on location, timeline, and naming patterns
-
-**Results:** One **confirmed extension** (CERPA → MENDEZ → CASTILLO) plus research foundations for **6 additional maternal lineages** totaling **172,615 potential research records**.
-
-## Future Research Methodology
-
-**Systematic Maternal Extension Approach:**
-1. **Prioritize by depth potential** - focus on wives of earliest colonial ancestors
-2. **Cross-reference family networks** - look for intermarriage patterns  
-3. **Geographic clustering analysis** - leverage territorial family presence
-4. **Church vs civil record integration** - combine colonial and republican documentation
-5. **Indigenous heritage investigation** - research Picunche connections in Talca/Maule region
+1. The marriage of Juan Mendez and Nieves Castillo, and that of Justo Cerpa and Rosario Mendez
+2. The marriage of José González and Juana Lorca
+3. The original page of Simón Pérez's burial, 1845, for his parents and wife

@@ -13,47 +13,59 @@ children:
 
 # Alma Newcomb
 
-**Alma Newcomb** was born on **14 April 1855** at **Tolleshunt Knights**, Essex. Her parents were [James Newcomb](james-newcomb-i184.md), a labourer, and [Susannah South](susannah-south-i185.md). In 1851 the young couple were living with James's parents, [William](william-newcomb-i186.md) and [Elizabeth Newcomb](elizabeth-newcomb-i187.md), at Tolleshunt Knights, already with three children — Charles, James Jr, and Sarah A. Alma was their fourth surviving child, born into a family that lost several infants through the 1850s.
+Alma Newcomb was a farm labourer's daughter from Tolleshunt Knights in Essex. She went into service as a girl, married a Maldon bill poster and hawker, and was left a widow with a houseful of children in 1892. Her youngest Coolbear son, [Archibald](archibald-percy-coolbear.md), was the father of [May Coolbear](may-coolbear-i100.md).
 
-In the **1861 census** five-year-old Alma was living with **John and Elizabeth Cousins** at **Tiptree Heath**, Great Wigborough, listed as their granddaughter. Her older brother James Jr (16) was a servant in an oyster-dredger's household at nearby Tollesbury. The paternal grandmother Elizabeth Newcomb was a widow, alone and destitute, working as a charwoman on King Street, Chelmsford. Her parents had not been found in that census, yet they had more children: Martha in 1858 and Oran in April 1861. On **8 July 1863** James and Susanna Newcomb of Tiptree Heath had Alma, then eight, baptised with those two at St Luke's.
+## Childhood
+
+She was born on 14 April 1855, the daughter of [James Newcomb](james-newcomb-i184.md), a labourer, and [Susannah South](susannah-south-i185.md). Four years earlier, in the [1851 census](../media/docs/1851-census-newcomb-household-tolleshunt-knights-ho107-1778.png), her parents had been living at Tolleshunt Knights with James's parents, [William](william-newcomb-i186.md) and [Elizabeth](elizabeth-newcomb-i187.md), and already had three children: Charles, James and Sarah A.
+
+At five Alma was away from home. The [1861 census](../media/docs/1861-census-cousins-newcomb-household-tiptree-heath-great-wigborough-rg9-1102.png) finds her at Tiptree Heath, in the parish of Great Wigborough, with John Cousins, a farm labourer of 57 from Norfolk, and his wife Elizabeth, who was 82 and came from Little Glemham in Suffolk. Alma was going to school and is called their granddaughter. How she was related to them is not known. Her brother James, 16, was a servant in an oyster dredger's household at Tollesbury nearby. Her grandmother Elizabeth was a widow, living alone in King Street, Chelmsford. Her parents have not been found in that census.
+
+On 8 July 1863 James and Susanna Newcomb, of Tiptree Heath, had three children baptised together at St Luke's. Alma was eight, Martha was five and Oran was two.
 
 ![Alma, Martha and Oran Newcomb in the St Luke's baptism register](../sources/corpus/1863-baptism-alma-newcomb-tiptree-heath/images/entry.jpg)
 
-By sixteen Alma was a **servant** on Park Farm in Tolleshunt Knights, working for John Tanner, a farmer of 117 acres. She married [George Gridley Coolbear](george-gridley-coolbear-i105.md) in **1879** (GRO, Maldon Vol. 4a p. 403) and had at least eleven children. After George's death in 1892 she remarried **Reuben South** — almost certainly a relative of her own mother's family, since the Souths and Newcombs were neighbours in Tolleshunt Knights in 1851. She was living in Little Totham by 1901.
+In the [1871 census](../media/docs/1871-census-newcomb-servant-park-farm-tolleshunt-knights-rg10-1675.jpg) Alma, aged 16, was the servant at Park Farm, Tolleshunt Knights. John Tanner farmed 117 acres there and had two small daughters.
+
+## Maldon
+
+Her marriage to [George Gridley Coolbear](george-gridley-coolbear-i105.md) was registered at Maldon between April and June 1879. He was a widower about ten years older than she was, and had two children, Ellen Alice and Charles. Another boy, George, and a girl, Kate Alma, had been born at Maldon about 1876 and 1877, before the wedding. Kate's second name suggests that she was Alma's daughter.
+
+The [1881 census](../media/docs/1881-census-coolbear-household-bambridge-road-maldon-rg11-1775.jpg) shows them in Fambridge Road with five children. Alma was 27 and is entered as "bill poster and hawker wife", so she may have worked at the trade too. By the [1891 census](../media/docs/1891-census-coolbear-household-maldon-rg12-1398.jpg) they were in St Peter's parish with seven children at home, the youngest a year old.
+
+Archibald was born in March 1892. George died the same year.
+
+## Little Totham
+
+Alma then married Reuben South, a farm worker from Tolleshunt Knights. Their son Henry was born at Tollesbury about 1895. In the [1901 census](../media/docs/1901-census-south-coolbear-household-little-totham-rg13-1693.jpg) Alma was 47 and living with Reuben, 48, at Little Totham, with Henry, 6, and three Coolbear boys: Harold, 19, who worked on a farm, Ernest, 11, and Archibald, 9. She gave her birthplace as Tiptree, the place where she had lived as a child. Nothing later is known of her.
+
+South was also her mother's maiden name, and there were Souths living near the Newcombs at Tolleshunt Knights in 1851. Reuben may have been a relation of her mother's.
 
 ## Family
 
-- Husband: [George Gridley Coolbear](george-gridley-coolbear-i105.md) (m. 1879).
-- Second husband: **Reuben South** (by 1901).
-- Son: [Archibald Percy Coolbear](archibald-percy-coolbear.md).
-- Father: [James Newcomb](james-newcomb-i184.md) (b. ~1823, Essex; labourer; m. Q1 1844, Maldon).
-- Mother: [Susannah South](susannah-south-i185.md) (b. ~1824, Essex).
-- Paternal grandparents: [William Newcomb](william-newcomb-i186.md) (b. ~1793, Essex) and [Elizabeth](elizabeth-newcomb-i187.md) (b. ~1792, Witham / Layer Breton, Essex).
-- Older siblings: Charles (~1844), James Jr (~1846), Sarah A (~1849). Younger siblings born and died in infancy: William (×2), Arthur, Emily, and others. Later siblings: Mary Ann (b. Q2 1857), Martha (b. 1858) and Oran (b. 1861).
-
-## The South connection
-
-The Newcombs and Souths were neighbours in Tolleshunt Knights. The 1851 census puts them on consecutive enumeration pages: William Newcomb's household (including James and Susannah) at schedule 47, with James South's household and Reuben South's household just a few schedules away. Both South families' wives came from **Layer Marney** — adjacent to Layer Breton, where grandmother Elizabeth Newcomb was born. The Souths trace back to **Abraham South** (b. ~1786) at Layer de la Haye in 1841.
-
-When Alma married **Reuben South** after George Coolbear's death, she married back into her mother Susannah's natal family. Whether Reuben was Susannah's brother, nephew, or cousin remains to be confirmed.
+- Parents: [James Newcomb](james-newcomb-i184.md) and [Susannah South](susannah-south-i185.md)
+- Grandparents: [William Newcomb](william-newcomb-i186.md) and [Elizabeth](elizabeth-newcomb-i187.md)
+- Brothers and sisters: Charles (about 1844), James (1846), Sarah A. (about 1849), Arthur (1851), Emily (1852), William and a twin sister (1854), Mary Ann (1857), Martha (13 February 1858) and Oran (17 April 1861). William died soon after birth. An earlier note lists another William, born about 1849. Their [father's page](james-newcomb-i184.md) says how each is known.
+- First husband: [George Gridley Coolbear](george-gridley-coolbear-i105.md), married 1879, died 1892
+- Children at Maldon: George (about 1876), Kate Alma (about 1877), Florence Ann (about 1880), Harold A. (about 1882), Alice E. (about 1884), Lily R. (about 1886), Jubilee Victoria (about 1888), Ernest W. (about 1890) and [Archibald Percy](archibald-percy-coolbear.md) (March 1892)
+- Second husband: Reuben South, born about 1853
+- Child: Henry South (about 1895)
 
 ## Evidence
 
-- **Baptism, 8 July 1863** — [baptism at St Luke's, Tiptree Heath](../sources/corpus/1863-baptism-alma-newcomb-tiptree-heath/reference.md): born 14 April 1855, daughter of James and Susanna Newcomb, labourer.
-- **GRO birth index** — Alma Newcomb, Q2 1855, Maldon Vol. 4a p. 186.
-- **GRO marriage index** — Alma Newcomb, Q2 1879, Maldon Vol. 4a p. 403 (marriage to George Gridley Coolbear).
-- **1851 Census** — Tolleshunt Knights (HO 107/1778): William Newcomb (head, 58, labourer), Elizabeth (wife, 57, born Layer Breton), son James (28, labourer), daughter-in-law Susannah (27), and three grandchildren Charles (7), James Jr (5), Sarah A (2). Alma not yet born. The South families of James South and Reuben South appear on nearby pages.
-- **1861 Census** — Tiptree Heath, Great Wigborough (RG 9/1102, p. 4, schedule 23): Alma Newcomb, granddaughter, 5, scholar, born Tolleshunt Knights. Living with John Cousins (ag. lab.) and Elizabeth Cousins. [Source card](../sources/corpus/1861-census-newcomb-tiptree-heath/reference.md) · [transcription](../sources/corpus/1861-census-newcomb-tiptree-heath/transcription.md).
-- **1871 Census** — Park Farm, Tolleshunt Knights (RG 10/1675, p. 14, schedule 82): Alma Newcomb, servant, 16, born Tolleshunt Knights. [Source card](../sources/corpus/1871-census-newcomb-tolleshunt-knights/reference.md) · [transcription](../sources/corpus/1871-census-newcomb-tolleshunt-knights/transcription.md).
-- **1881 Census** — Fambridge Road, Maldon: Alma Coolbear, wife, 27, born Tolleshunt Knights. [Source card](../sources/corpus/1881-census-coolbear-maldon/reference.md).
-- **1891 Census** — St Peter, Maldon: Alma Coolbear, wife, 37, born Tolleshunt Knights, Essex. [Source card](../sources/corpus/1891-census-coolbear-maldon/reference.md).
-- **1901 Census** — Little Totham: Alma South, wife of Reuben South, born Tiptree, Essex. [Source card](../sources/corpus/1901-census-south-coolbear-little-totham/reference.md).
-- Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
+- [Baptism at St Luke's, Tiptree Heath, 1863](../sources/corpus/1863-baptism-alma-newcomb-tiptree-heath/reference.md), which gives her date of birth and her parents.
+- The civil birth index for April to June 1855 and the marriage index for April to June 1879, both at Maldon. The certificates have not been seen.
+- [1851 census, Tolleshunt Knights](../sources/corpus/1851-census-newcomb-tolleshunt-knights/reference.md), before she was born.
+- [1861 census, Tiptree Heath](../sources/corpus/1861-census-newcomb-tiptree-heath/reference.md) and [transcription](../sources/corpus/1861-census-newcomb-tiptree-heath/transcription.md).
+- [1871 census, Park Farm](../sources/corpus/1871-census-newcomb-tolleshunt-knights/reference.md) and [transcription](../sources/corpus/1871-census-newcomb-tolleshunt-knights/transcription.md).
+- [1881 census, Maldon](../sources/corpus/1881-census-coolbear-maldon/reference.md).
+- [1891 census, Maldon](../sources/corpus/1891-census-coolbear-maldon/reference.md).
+- [1901 census, Little Totham](../sources/corpus/1901-census-south-coolbear-little-totham/reference.md).
+- [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md)
 
 ## Open questions
 
-- **James and Susannah in 1861:** neither has been found in the census that April, although they were having children then and were at Tiptree Heath in 1863.
-- **Cousins connection:** Alma is a "granddaughter" of the Cousins. John Cousins (57, Norfolk) and Elizabeth Cousins (82, Suffolk) don't match as Susannah's parents by age or geography. The Cousins connection may run through Susannah's mother's maiden name, or through a more complex family arrangement.
-- **Reuben South identification:** Which Reuben South did Alma marry? The elder Reuben (b. ~1817, Tolleshunt Knights) or a younger one (b. ~1850, Great Totham)?
-- **Siblings' fates in 1861:** Charles (~17), Sarah A (~12), Arthur (~10), Emily (~9) — none found in the 1861 census under Newcomb in Essex. They may have been placed with different families or their names were recorded differently.
-- Birthplace: "Tolleshunt Knights" (1871, 1891) vs "Tiptree" (1901) — resolved: Tiptree Heath is the hamlet where she grew up with the Cousins, straddling the Tolleshunt Knights / Great Wigborough parish boundary.
+- How were John and Elizabeth Cousins her grandparents? Her mother was born in their parish, Great Wigborough. John was old enough to be Susannah's father or stepfather. Elizabeth would have been about 45 when Susannah was born.
+- Who was Reuben South? His age in 1901 puts his birth about 1853, so he was not the Reuben South, born about 1817, who lived near the Newcombs in 1851. He may have been that man's son. Their marriage, between 1892 and 1901, would name his father. A Reuben South born at Great Totham about 1850 is another possibility.
+- Where were Charles, Sarah A., Arthur and Emily in 1861? No Newcomb entry has been found for them in Essex.
+- When did Alma die?

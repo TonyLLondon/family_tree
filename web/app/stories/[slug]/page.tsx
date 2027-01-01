@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { PageShell } from "@/components/PageShell";
 import {
   StoryNarrative,
@@ -14,6 +14,8 @@ import {
   splitMarkdownSections,
 } from "@/lib/scrollytelling";
 import { repoPath } from "@/lib/paths";
+import { readerMarkdown } from "@/lib/siteTargets.mjs";
+import { photoPublicPath } from "@/lib/photos";
 import fs from "fs";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -28,9 +30,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (sidecar) {
     const heroSrc =
-      sidecar.layout === "scrapbook" && sidecar.pages?.[0]
+      sidecar.hero.image ??
+      (sidecar.layout === "scrapbook" && sidecar.pages?.[0]
         ? sidecar.pages[0].image
-        : sidecar.steps[0]?.media.src;
+        : sidecar.steps[0]?.media.src);
 
     return {
       title: sidecar.hero.title,
@@ -65,7 +68,7 @@ export default async function StoryPage({ params }: Props) {
   const sidecar = readScrollySidecar(slug);
 
   if (sidecar) {
-    const { sections } = splitMarkdownSections(parsed.content);
+    const { sections } = splitMarkdownSections(readerMarkdown(parsed.content, parsed.filePath));
 
     let storyPages: StoryPage[];
     let pagedSections: typeof sections;
@@ -89,7 +92,10 @@ export default async function StoryPage({ params }: Props) {
     return (
       <div id="main-content" tabIndex={-1} className="min-h-dvh outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-inset">
         <StoryNarrative
-          hero={sidecar.hero}
+          hero={{
+            ...sidecar.hero,
+            image: sidecar.hero.image && photoPublicPath(sidecar.hero.image),
+          }}
           sections={pagedSections}
           pages={storyPages}
           appendixSections={appendixSections}
@@ -108,7 +114,7 @@ export default async function StoryPage({ params }: Props) {
   return (
     <PageShell title={title}>
       <article className="mx-auto min-w-0 max-w-prose">
-        <MarkdownContent content={content} filePath={parsed.filePath} />
+        <VaultMarkdown content={content} filePath={parsed.filePath} />
       </article>
     </PageShell>
   );

@@ -11,23 +11,11 @@ spouses:
 
 # Thomas Stephen
 
-**Thomas Stephen** lived at **Llandybie**, a rural parish in north-east Carmarthenshire. He is known from the baptism of his son [William Stephen](william-stephen-llandybie.md), baptised **9 May 1790** at Llandybie parish church — the register names the father as Thomas Stephen.
+Thomas Stephen lived at Llandybie, a country parish in Carmarthenshire. He is known from the [baptism of his son](../sources/corpus/1790-baptism-william-stephen-llandybie/transcription.md) [William](william-stephen-llandybie.md) there on 9 May 1790. The entry names his wife as [Jane](jane-stephen-i616.md).
 
-William went on to farm at nearby Llanarthne, where his daughter [Rachel](rachel-james.md) was baptised in 1825. Rachel married [Lewis Lewis](lewis-lewis.md) of Briton Ferry in 1856.
-
-## Family
-
-- Son: [William Stephen](william-stephen-llandybie.md) (bapt. 9 May 1790, Llandybie; farmer at Llanarthne).
-
-## Evidence
-
-- [Baptism of William Stephen, 1790](../sources/corpus/1790-baptism-william-stephen-llandybie/transcription.md).
-- **Baptism of William Stephen, 9 May 1790, Llandybie** — father Thomas Stephen.
-- **Tree id:** **I615** — union **F221**.
+William became a farmer at Llanarthne, not far away. He was probably the father of [Rachel Stephen](rachel-james.md), who married [Lewis Lewis](lewis-lewis.md) of Aberavon.
 
 ## Open questions
 
-- Wife's name — not recorded on William's baptism entry as found so far.
-- Baptism, death, census appearances — not searched.
-- Other children besides William.
-- Occupation — presumably farming in the Llandybie area.
+- Who were his parents? A Thomas Stephen was baptised on 8 October 1769 at Llandeilo Fawr, three miles from Llandybie, the son of David John and Elizabeth. The place and date fit, but nothing yet connects him.
+- What was his work, did he have other children, and when did he die?

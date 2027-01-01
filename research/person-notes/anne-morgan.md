@@ -26,3 +26,20 @@ Reader page: [Anne Morgan (Griffiths)](../../people/anne-morgan.md). Record refe
 - Which **Llanfair** in Carmarthenshire — certificate or parish record needed.
 - Thomas × Anne marriage — parish record pre-1860.
 - Death date and place.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+- Which Llanfair in Carmarthenshire was she born in? A certificate or parish record would settle it.
+- Where and when did she marry Thomas? A parish record from before 1860 would be needed.
+- When and where did she die?
+
+### Evidence
+
+- [1841 census, Coedevan, Llanfairarybryn](../../sources/corpus/1841-census-morgan-household-llanfairarybryn/transcription.md) — her parents' household.
+- [1861 census, Aberdare](../../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md).
+- [1871 census, Aberdare](../../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md).
+- [1881 census, Aberdare](../../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md) — gives her mother's name and birthplace.

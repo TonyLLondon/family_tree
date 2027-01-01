@@ -19,11 +19,12 @@
 
 ---
 
-## P1 — Saginian / Tabriz register
+## P1 — Saginian / Tabriz
 
 | Queue `id` | Ref | Description | Discovery | Digitised? |
 |------------|-----|-------------|-----------|------------|
-| `tna-fo-749-34-cormick-tamar-marriage-1850` | **FO 749/34** | Tabriz marriage register f.1 — Cormick × Tamar, 1850 | _Order via Discovery_ | Usually **no** |
+| `tna-fo-451-8-cormick-tamar-marriage-1850` | **FO 451/8** | Tabriz marriage register f.1 — Cormick × Tamar, 1850 | C1839110 | Usually **no** |
+| `tna-fo-249-34-daoud-khan-nestorian-appointment-1845` | **FO 249/34** | Persia letter book 1843–45, ff. 759–762 — Daoud Khan's appointment over the Nestorians, April 1845 | _Order via Discovery_ | Usually **no** |
 
 Playbook: [saginian.md](../sources/wishlist/saginian.md)
 
@@ -130,12 +131,12 @@ Searcharchives pass **2026-12-27**. Catalogue: [searcharchives.bl.uk](https://se
 
 | Queue `id` | Ref | Date | Description | Record | Digitised? |
 |------------|-----|------|-------------|--------|------------|
-| `dr-john-cormick-ior-political-secret` | IOR/L/PS/9/69/241 | 23 Oct 1824 | Cormick to Willock, 4 folios | [041-003356938](https://searcharchives.bl.uk/catalog/041-003356938) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000285) |
-| | IOR/L/PS/9/69/227 | 16 Oct 1824 | Willock to Cormick, 5 folios | [041-003356924](https://searcharchives.bl.uk/catalog/041-003356924) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000277) |
-| | IOR/L/PS/9/70/137 | 1826 | Abbas Mirza asks for Cormick in Karabakh, 2 folios | [041-003357085](https://searcharchives.bl.uk/catalog/041-003357085) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000318) |
-| | IOR/L/PS/9/70/110 | 17 Aug 1826 | Menshikov diamond ring to Cormick, 2 folios | [041-003357058](https://searcharchives.bl.uk/catalog/041-003357058) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x0002fd) |
-| `ior-l-mil-9-142-edward-burgess-cadet` | IOR/L/MIL/9/142/51–54 | 1820–1821 | Cadet papers, **Burgess, Edward** | [041-000638203](https://searcharchives.bl.uk/catalog/041-000638203) | **No** — request the physical item |
-| `white-bombay-marriage-1869-roche` | **IOR/N/3/43** | 1869 | Bombay baptisms, marriages, burials, 1 vol. | [040-000116617](https://searcharchives.bl.uk/catalog/040-000116617) | **No** QDL hit for this shelfmark |
+| `dr-john-cormick-ior-political-secret` | IOR/L/PS/9/69/241 | 23 Oct 1824 | Cormick to Willock, 4 folios | [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003356938) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000285) |
+| | IOR/L/PS/9/69/227 | 16 Oct 1824 | Willock to Cormick, 5 folios | [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003356924) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000277) |
+| | IOR/L/PS/9/70/137 | 1826 | Abbas Mirza asks for Cormick in Karabakh, 2 folios | [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003357085) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x000318) |
+| | IOR/L/PS/9/70/110 | 17 Aug 1826 | Menshikov diamond ring to Cormick, 2 folios | [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003357058) | **Yes** — [QDL](https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x0002fd) |
+| `ior-l-mil-9-142-edward-burgess-cadet` | IOR/L/MIL/9/142/51–54 | 1820–1821 | Cadet papers, **Burgess, Edward** | [British Library catalogue](https://searcharchives.bl.uk/catalog/041-000638203) | **No** — request the physical item |
+| `white-bombay-marriage-1869-roche` | **IOR/N/3/43** | 1869 | Bombay baptisms, marriages, burials, 1 vol. | [British Library catalogue](https://searcharchives.bl.uk/catalog/040-000116617) | **No** QDL hit for this shelfmark |
 
 Partial QDL overlap already held: [qdl-ior-l-ps-5-451-daood-khan-1847](../sources/corpus/qdl-ior-l-ps-5-451-daood-khan-1847/). Undigitised items: order via searcharchives; allow stack lead time.
 

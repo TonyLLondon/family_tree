@@ -18,62 +18,69 @@ portrait: "media/docs/Cornelius O'Shea.jpg"
 
 # Cornelius O'Shea
 
-Cornelius O'Shea was born in **1856** at **Inchigeelagh**, a remote parish in the Muskerry Gaeltacht west of Macroom, County Cork, and was baptised there on **19 September 1856** in the Roman Catholic church. He became a **National Teacher** at **Monkstown**, on the western shore of Cork Harbour — recorded under that title on the civil birth certificate of his eldest daughter [Mary](mary-oshea.md) on 19 February 1893, giving his address as **Castle Terrace, Monkstown**, in the Carrigaline No. 2 registration district.
+Cornelius O'Shea was a schoolteacher from the Irish-speaking hills of west Cork. He taught in the national schools, married at Monkstown on Cork Harbour, and had three daughters. He ended his life in the city, apart from his family. His eldest girl, [May](mary-oshea.md), was the mother of Molly White.
 
-## National Teacher
+He came from Inchigeelagh, a remote parish west of Macroom, and was baptised there on 19 September 1856. His father, [Michael Shea](michael-shea-i574.md), was a tailor. His mother was [Norry Buckley](norry-buckley-i575.md).
 
-On Mary's 1893 birth certificate the column *"Rank or Profession of Father"* reads **"National Teacher"**. In Ireland this was not a generic description; it was a formal, state-regulated position within the **National School system** established by the Stanley Letter of 1831 — one of the first centrally funded primary-education systems in the English-speaking world.
+It was a large family. His brothers were Daniel (1842–1903), Patrick (born 1843), Timothy (1846), Thomas (1849) and Jeremiah (1863). His sisters were Mary (1850), Joanna, known as Hannah (1853–1930), and Catherine (1859).
 
-National schools were administered by the **Commissioners of National Education** and managed locally — usually by the parish priest in Catholic areas. Teachers were appointed through this framework, classified into grades (third, second, and first class, each with subdivisions) under the **National School Teachers (Ireland) Act 1879**, and paid directly from the Board's funds. The post-nominal letters **N.T.** (National Teacher) were used by holders of the position.
+## Marriage
 
-By the 1890s the system enrolled roughly a million pupils across nearly 7,000 schools. Teachers were bound by strict codes of conduct: they were expected to avoid fairs, markets, and political meetings, and to promote cleanliness, neatness, and decency. The parish clergyman, acting as school manager, could dismiss a teacher at a quarter of an hour's notice. In return, national teachers occupied a respected, if closely scrutinised, place in their communities — described in contemporary accounts as "a conspicuous figure in society" and seen as guardians of literacy and order in rural Ireland.
+On 2 June 1892, aged thirty-five, he married [Catherine Enright](catherine-enright.md) in the Catholic chapel at Monkstown. The priest was Canon John MacNamara. The witnesses were Edmond Fitzpatrick and the bride's sister Ellie. Cornelius gave his occupation as school teacher, and called his father a "Tradesman & Trader".
 
-Catholic teacher training had been a contentious issue. Archbishop Paul Cullen's 1863 boycott of the inter-denominational "model schools" left the majority of Catholic teachers without formal training for a generation; as late as 1874 only 27 per cent of Catholic teachers were trained (compared with 52 per cent of Protestants). Denominational training colleges were sanctioned from 1883 — at Drumcondra and Carysfort — so by the time Cornelius was teaching in the early 1890s, a new generation of Catholic N.T.s with training-college certification was entering the profession.
+They lived at Castle Terrace, Monkstown. Mary, known as May, was born there in February 1893. Teresa Rose, known as Rose, followed in 1894, and Madeline, known as Maddy, in 1897.
 
-Cornelius was teaching during a period of rapid change in Irish elementary education: compulsory attendance for children aged 6–14 was introduced in **1892** (the year before Mary's birth), and the controversial **payment-by-results** system — in which a teacher's income partly depended on pupils' examination scores — was still in force (it ran 1872–1899). Irish could be taught only outside school hours until 1900, so Cornelius's classroom instruction would have been conducted entirely through English.
+## The national teacher
 
-### 1905 Teachers' Census — absence
+May's birth certificate calls Cornelius a "National Teacher". That was a definite rank. Ireland had had state-funded elementary schools since 1831, run by the Commissioners of National Education. They graded the teachers and paid them. Those who qualified could put N.T. after their names.
 
-The **[List of Teachers Employed by the Commissioners of National Education on 31 March 1905](../sources/corpus/teachers-census-1905/)** (NAI/ED/PCO/10/1/29, covering O'Keane–O'Sullivan) lists every national teacher then serving in Ireland. The O'Shea entries span three pages and include dozens of teachers — Anne, Brigid, Daniel, Denis, Eliza, Elizabeth, Ellen, Helena, Honoria, Johanna, John, Joseph, Julia, Katie, Margaret, Mary, Michael, Mortimer, Patrick, Roger, Timothy, William — but **no Cornelius**. He had left the profession, retired, or died before March 1905, roughly twelve years after the 1893 birth certificate recorded him as a serving N.T.
+It was a respected job, and a closely watched one. Teachers were told to stay away from fairs, markets and political meetings. The manager of the school was usually the parish priest, and he could dismiss a teacher at a quarter of an hour's notice.
 
-## Life
+When Cornelius was teaching at the start of the 1890s, part of a teacher's pay still depended on how pupils did in examinations. School had just become compulsory for children between six and fourteen. Irish, which he spoke, could be taught only outside school hours.
 
-Cornelius was the son of **Michael Shea** (1811–1881) and **Norry Buckley** (1821–1893), and grew up in Inchigeelagh among a large family: brothers Daniel (1842–1903), Patrick (b. 1843), Timothy (b. 1846), Thomas (b. 1849), and Jeremiah (b. 1863); sisters Mary (b. 1850), Joanna — known as Hannah — (1853–1930), and Catherine (b. 1859).
+Which school was his is not recorded. May appears in a [photograph of Monkstown National School](../media/docs/Monkstown%20National%20School%20c1900%20including%20May%20O%27Shea.jpg) in about 1900, so it may have been that one.
 
-He married [Catherine Enright](catherine-enright.md) on **2 June 1892** at **Monkstown, Carrigaline**, County Cork. The witnesses were **Edmond Fitzpatrick** and **Ellie Enright**, Catherine's sister. The [1892 marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md) gives Cornelius's father as **Michael O'Shea**, tradesman and trader. Mary's birth certificate names the informant as **Catherine Enright** (her mark), described as "Grandmother, Present at Birth, Castle Terrace, Monkstown" — indicating that Catherine's mother was living with or very near the couple when the first child arrived.
+He had left the service by 1905. A list of every national teacher in Ireland on 31 March that year fills three pages with O'Sheas, and Cornelius is not among them.
 
-The surviving portrait shows Cornelius in later life: an older man with a long grey beard, wearing a flat cap and a heavy double-breasted overcoat, standing on stone steps in front of a Gothic arched doorway — possibly a church.
+## Apart from the family
 
-By the **1911 census** Cornelius was living as a **lodger** at **4 James Street, Cork City** — separate from the family household in Monkstown — suggesting he may have taken work or lodging in the city after leaving teaching.
+Cornelius was away from home on the night of the 1901 census. His wife and their three girls were in her stepmother's house at Monkstown.
 
-Cornelius died on **12 June 1929** at the **Little Sisters of the Poor**, Cork City — a home for the aged poor run by the order. The [death register](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md) records him as a married teacher of **Inchigeela, Co. Cork**, aged 66. He was buried at **St. Joseph's Cemetery, Cork City**.
+In April 1911 he was in Cork City, at 4 James Street. This was a lodging house run by Robert John Rice, a harness merchant, with about twenty men in it. Most of those listed beside him were labourers. He still called himself a "School Master". He said that he had been married for nineteen years and had three children, all living, and that he spoke Irish and English. His wife, at Monkstown, gave the same answers about the marriage and the children.
+
+No record explains why they lived apart.
+
+A photograph from his later years shows him on some stone steps in front of a Gothic doorway, perhaps that of a church. He has a long grey beard, a flat cap and a heavy double-breasted overcoat.
+
+## Last years
+
+He died on 12 June 1929 in the home for the aged poor kept by the Little Sisters of the Poor in Cork. The cause was heart failure. A fellow resident, John O'Driscoll, reported the death. The register calls him a married man and a teacher, of Inchigeela. He was seventy-two, though it says sixty-six. He is said to be buried in St Joseph's Cemetery in Cork.
 
 ![The Little Sisters of the Poor home, Cork](../media/context/cork-little-sisters/little-sisters-of-the-poor-cork-postcard.png)
 
 *The Little Sisters of the Poor, Cork, from an undated postcard by Wilkie and Son, King Street. Copy watermarked © The Irish Historical Picture Company.*
 
+His name is on the Ginnane family gravestone, with those of his wife, his daughters Rose and Madeline, Madeline's husband Charles Ginnane, and their son Charles, who died in 2018.
+
+![The Ginnane family gravestone](../media/docs/Charles%20Ginnane%20O%27Shea%20Grave.jpg)
+
 ## Family
 
-- Parents: Michael Shea (1811–1881); Norry Buckley (1821–1893).
-- Wife: [Catherine Enright](catherine-enright.md) (c. 1871–1956).
-- Daughter: [Mary O'Shea](mary-oshea.md) (1893–1968).
-- Daughter: Teresa Rose O'Shea (1894–1974).
-- Daughter: Madeline "Maddy" O'Shea (1897–1977).
+- Parents: [Michael Shea](michael-shea-i574.md) and [Norry Buckley](norry-buckley-i575.md).
+- Wife: [Catherine Enright](catherine-enright.md) (1865–1956).
+- Daughters: [Mary, known as May](mary-oshea.md) (1893–1968), Teresa Rose (1894–1974) and Madeline (1897–1977).
 
 ## Evidence
 
-- [Death register, Cork, 1929](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md): places him at Inchigeela.
-- [Baptism register, Iveleary, 19 September 1856](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md): son of Michael Shea and Norry Buckley of Inchigeela.
-- [Cornelius O'Shea.jpg](../media/docs/Cornelius%20O%27Shea.jpg) — portrait photograph (later life).
-- [Monkstown National School, c. 1900](../media/docs/Monkstown%20National%20School%20c1900%20including%20May%20O%27Shea.jpg) — school group outside the parish church; handwritten caption identifies daughter May as "third from left at back." This is the school Cornelius taught at as National Teacher.
-- [Mary's birth certificate](../media/docs/Ireland%20birth%20certificate%20Mary%20O%27Shea%201893-02-19%20Monkstown%20parents%20Cornelius%20O%27Shea%20Catherine%20Enright%20copy%201967.jpg) — civil registration naming **Cornelius O'Shea, National Teacher, Castle Terrace, Monkstown** and **Catherine O'Shea, formerly Enright**; informant Catherine Enright (grandmother); copy certified 12 April 1967.
-- **[1905 Teachers' Census](../sources/corpus/teachers-census-1905/)** — NAI/ED/PCO/10/1/29 (O'Keane–O'Sullivan); Cornelius is **absent** from the O'Shea entries (pages 15–17), confirming he was no longer a serving national teacher by March 1905.
-- [Ancestry profile printout — Cornelius O'Shea, 1856–1929](../media/docs/Cornelius%20O%27Shea%20Ancestry%20profile%201856-1929.jpg) — Ancestry.com profile page listing birth, baptism, marriage, 1911 residence, death, burial, parents, siblings, spouse, and children. Source: printed screenshot scanned July 2021.
-- **treeId** **I118** — family unions **F59**, **F60**.
-
-## Open questions
-
-- Which **national school** did he teach at? The National Education Board **salary books** (1834–1919), held at the National Archives of Ireland, would name every N.T. by school; a search for "O'Shea" in the Carrigaline / Monkstown area could identify the specific school.
-- **1901 Irish census** — Cornelius is **absent** from the [grandmother's household (Form B 7)](../sources/corpus/1901-census-enright-oshea-household-monkstown-cork/transcription.md), where his wife Catherine and daughters Mary and Madeline appear under Catherine Enright Sr as head. His own 1901 return has not been located — he may appear on a separate schedule in the Monkstown / Passage West area, or may already be lodging elsewhere.
-- **1911 Irish census** — Cornelius is **absent** from the [Monkstown household (Form B 34)](../sources/corpus/catherine-enright-1911-30da5b22af/transcription.md). His own return: [lodger at 4 James Street, Cork City](../sources/corpus/1911-census-cornelius-oshea-lodger-james-street-cork/transcription.md) — a common lodging house run by Robert John Rice with 20 male lodgers. Cornelius, age 52, records his occupation as **School Master**, marital status **Married**, 19 years, 3 children born, 3 living (matching Catherine's return exactly). He speaks **Irish and English**.
-- **Why absent from the 1905 Teachers' Census?** — He lived until 1929, so this was retirement or a change of profession rather than death. By 1911 he was lodging in Cork City.
+- [Baptism register, Iveleary](../sources/corpus/1856-baptism-cornelius-shea-iveleary/transcription-nli-baptism-1856.md), 19 September 1856: son of Michael Shea and Norry Buckley of Inchigeela.
+- [Register entries for the Sheas and Buckleys of Inchigeela](../sources/corpus/shea-buckley-inchigeela-1824-1893/reference.md): his parents' marriage and deaths, and his father's trade.
+- [Marriage register, Monkstown](../sources/corpus/enright-catherine-1871-search-2026/reference.md), 1892.
+- [May's birth certificate](../media/docs/Ireland%20birth%20certificate%20Mary%20O%27Shea%201893-02-19%20Monkstown%20parents%20Cornelius%20O%27Shea%20Catherine%20Enright%20copy%201967.jpg), 1893: "National Teacher", Castle Terrace, Monkstown.
+- [List of national teachers, 31 March 1905](../sources/corpus/teachers-census-1905/): he is not among the O'Sheas.
+- [Census of 1901](../sources/corpus/1901-census-enright-oshea-household-monkstown-cork/transcription.md): his wife and daughters at Monkstown, without him. His own entry has not been found.
+- [Census of 1911, Cork City](../sources/corpus/1911-census-cornelius-oshea-lodger-james-street-cork/transcription.md): his entry at the lodging house. It gives his age as 52; he was 54.
+- [Census of 1911, Monkstown](../sources/corpus/catherine-enright-1911-30da5b22af/transcription.md): his wife's household.
+- [Death register, Cork](../sources/corpus/1929-death-cornelius-oshea-cork/reference.md), 12 June 1929.
+- [Gravestone of the Ginnane and O'Shea family](../media/docs/Charles%20Ginnane%20O%27Shea%20Grave.jpg).
+- [Ancestry profile](../media/docs/Cornelius%20O%27Shea%20Ancestry%20profile%201856-1929.jpg), printed and scanned in July 2021: his brothers and sisters, and his burial.
+- [Portrait](../media/docs/Cornelius%20O%27Shea.jpg), in later life.

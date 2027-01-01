@@ -30,3 +30,12 @@ Tomas's presence alongside Blaesi, Augustin, and other STUMP patriarchs in late 
 **Historical context, as the page had it:** Tomas's generation (c. 1560) established the STUMP families during the post-Reformation period in Swiss Reformed territories, agricultural expansion in the Thurgau region, and population growth before Thirty Years' War disruptions.
 
 **Generation label:** the page's notes used "Generation 17" for Tomas and Blaesi.
+
+## Rewrite, 31 December 2026
+
+- **All dates removed from the front matter.** Born c. 1560 at Sulgen and died c. 1629 were built on an age of "about 24" for Ulrich. The burial entry gives no age, so Ulrich could have been a child or an adult.
+- **"Direct ancestor" removed.** It rested on Hanssen being our ancestor and Tomas being his father. Neither is shown.
+- **Ulrich's was not the first Stump burial of 1629.** Hanss Stumper (23 June) and Barbel Stuempin (3 July) came earlier.
+- **Augustin Stumpp "born about 1560, who lived to 1679" is impossible.** The burial of 27 February 1679 is of an Augustin whose age is not given. The Augustin with children from 1595 to 1602 is a different, older man.
+- **Langrickenbach burial** (66JB-6M52): the old page cited the Sulgen reference for it, which does not contain it. It is known only from these notes.
+- **Dropped as conjecture:** families fleeing the epidemic, property in several places, the founding generation, his line "ending" with Ulrich.

@@ -1,81 +1,97 @@
 {
   "hero": {
     "title": "The Evans of Clerkenwell and Islington",
-    "subtitle": "German, Irish, and London roots — costermongers, brass finishers, and the Blitz",
-    "era": "1856 – 1972"
+    "subtitle": "A gas stoker, a brass finisher, a street seller and the London streets their families shared",
+    "era": "1827 – 2025"
   },
-  "scrollyStepCount": 9,
+  "scrollyStepCount": 11,
   "steps": [
     {
-      "era": "1838 – 1881",
+      "era": "Clerkenwell",
       "media": {
         "src": "media/context/london-clerkenwell/st-johns-gate-clerkenwell-1880-dixon.jpg",
-        "alt": "St John's Gate, Clerkenwell, photographed by Henry Dixon in 1880 — the medieval gateway to the Priory of St John of Jerusalem",
-        "caption": "St John's Gate, Clerkenwell, 1880. Photograph by Henry Dixon. The gate stood at the heart of the neighbourhood where William Evans was born and worked as a brass finisher"
+        "alt": "St John's Gate, Clerkenwell, photographed by Henry Dixon in 1880: the medieval gateway to the Priory of St John of Jerusalem",
+        "caption": "St John's Gate, Clerkenwell, in 1880, a landmark of the district in William Evans's day. Photograph by Henry Dixon"
       }
     },
     {
-      "era": "1856 – 1871",
+      "era": "1827 – 1871",
       "media": {
         "src": "media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg",
-        "alt": "1871 Census page showing the Knecht household at Pembroke Street, Islington — George Knecht from Germany, wife Eliza from Ireland, and six children including Dorothea age 10",
-        "caption": "1871 Census — the Knecht household on Pembroke Street, Islington. George Knecht, gas worker from Germany; wife Eliza, born Ireland. Daughter Dorothea, age 10, was already working as an artificial flower maker"
+        "alt": "1871 census page with the Knecht household at Upper Pembroke Street, Islington: George from Germany, Eliza from Ireland, and six children including Dorothea, 10",
+        "caption": "The Knechts in the 1871 census. George was a gas stoker from Germany and Eliza was born in Ireland. Dorothea, 10, was already making artificial flowers"
       }
     },
     {
-      "era": "1864 – 1929",
+      "era": "1878 – 1901",
       "media": {
         "src": "media/docs/1901-census-evans-household-pembroke-street-islington-rg13-182.jpg",
-        "alt": "1901 Census showing the Evans household at 77 Pembroke Street, Islington — William Evans, wife Dorothea, and nine children including Alfred age 9",
-        "caption": "1901 Census — William Evans (43, brass trimmer) and Dorothea (40) with nine children at 77 Pembroke Street. The same street where Dorothea had grown up in the Knecht household thirty years earlier"
+        "alt": "1901 census page with the Evans household at 77 Pembroke Street, Islington: William, Dorothea and nine children including Alfred, 9",
+        "caption": "The 1901 census: William Evans, 44, a brass trimmer, and Dorothea, 40, with nine children at 77 Pembroke Street, where Dorothea had lived as a girl"
       }
     },
     {
-      "era": "1878 – 1911",
+      "era": "1911",
       "media": {
         "src": "media/docs/1911-census-evans-household-barnsbury-road-islington-rg14-878.jpg",
-        "alt": "1911 Census showing the Evans household at 124 Barnsbury Road, Islington — William Evans age 54, wife Dorothea age 50, married 32 years",
-        "caption": "1911 Census — William Evans (54, brass finisher) and Dorothea (50), married 32 years, signed by William himself. Alfred (19) is a jewellers assistant; eight children at home"
+        "alt": "1911 census form for the Evans household at 124 Barnsbury Road, Islington: William, 54, and Dorothea, 50, married 32 years",
+        "caption": "The 1911 census form, signed by William Evans. He was a brass finisher of 54, married to Dorothea, 50, for 32 years. Alfred, 19, was a jeweller's assistant, one of eight children at home"
       }
     },
     {
-      "era": "1893 – 1939",
+      "era": "1921 – 1939",
+      "media": {
+        "src": "media/docs/1939-register-dorothea-evans-islington.jpg",
+        "alt": "1939 Register page showing Dorothea Evans, widowed, with her sons Ernest and Francis in Islington",
+        "caption": "The 1939 Register: Dorothea Evans, a widow of 78, with her sons Ernest, an electrician, and Francis, a bus conductor"
+      }
+    },
+    {
+      "era": "1836 – 1929",
+      "media": {
+        "src": "media/docs/1911-census-fenson-household-hope-street-holloway-rg14-860.jpg",
+        "alt": "1911 census form for the Fensom household at 9 Hope Street, Lower Holloway",
+        "caption": "The Fensoms at 9 Hope Street, Lower Holloway, in 1911. David William, 46, was a plumber. Annie had left home and was boarding near the cattle market"
+      }
+    },
+    {
+      "era": "25 December 1912",
+      "media": {
+        "src": "media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg",
+        "alt": "Marriage register pages 6 and 7 from St David's Church, Islington: Alfred Evans and Annie Fensom, Christmas Day 1912",
+        "caption": "The marriage register of St David's, Islington, 25 December 1912: Alfred Evans, 19, carman, and Annie Fensom, 19. His father William is entered as a horse dealer"
+      }
+    },
+    {
+      "era": "1921 – 1939",
       "media": {
         "src": "media/context/london-clerkenwell/costermonger-street-life-london-1877-thomson.jpg",
         "alt": "A London costermonger with his barrow, photographed by John Thomson for Street Life in London, 1877",
-        "caption": "A London costermonger, 1877. Photograph by John Thomson. The 1921 Census recorded Alfred Evans as a Costermonger at 28 — already on the barrows, self-employed, at 4 Bratton Street, Islington"
+        "caption": "A London costermonger in 1877, a generation before Alfred. Photograph by John Thomson. Alfred was selling from the streets by 1921, when he was 28"
       }
     },
     {
-      "era": "1891 – 1940",
+      "era": "1891 – 1939",
       "media": {
-        "src": "media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg",
-        "alt": "Marriage register pages 6–7 from St David's Church, Islington — Alfred Evans and Annie Fensom, Christmas Day 1912",
-        "caption": "St David's Church, Islington — marriage register, 25 December 1912. Alfred Evans (19, barman) married Annie Fensom (19). Father: William Evans, horse dealer"
+        "src": "media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg",
+        "alt": "1921 census form for the Coolbear household at Southend, including May, aged 5",
+        "caption": "The Coolbears at Southend in 1921. Archibald was a chimney sweep and May was 5"
       }
     },
     {
       "era": "1940 – 1945",
       "media": {
         "src": "media/context/london-clerkenwell/london-blitz-bomb-damage-1940.jpg",
-        "alt": "Bomb damage in London during the Blitz, 1940 — Holborn suffered the highest rate of damage per capita in the country",
-        "caption": "London Blitz, 1940. Joseph Evans was born on 28 August 1940 — ten days before the bombing began. Holborn suffered the highest bomb damage per capita in the entire country"
+        "alt": "Bomb damage in Hallam Street, London, during the Blitz, 1940",
+        "caption": "Hallam Street, in the West End, after a raid in 1940. Joseph Evans was born ten days before the bombing began"
       }
     },
     {
-      "era": "1945 – 1982",
+      "era": "1954 – 2025",
       "media": {
         "src": "media/context/london-clerkenwell/ossulston-walker-house.jpg",
-        "alt": "Walker House, Ossulston Estate, Somers Town — the Grade II listed council estate where the next generation of the Evans family settled",
-        "caption": "Walker House, Ossulston Estate, Somers Town. Built 1929–37 by the LCC to replace slums. Helia Cerpa-Pérez settled here after exile from Chile"
-      }
-    },
-    {
-      "era": "1939 – present",
-      "media": {
-        "src": "media/docs/1939-register-dorothea-evans-islington.jpg",
-        "alt": "1939 National Register showing Dorothea Evans, widowed, living with sons Ernest and Francis in Islington",
-        "caption": "1939 Register — Dorothea Evans, widowed at approximately 78, living with sons Ernest (electrician) and Francis (bus conductor). William had died between 1921 and 1939"
+        "alt": "Walker House on the Ossulston Estate, Somers Town, a listed council estate",
+        "caption": "Walker House, on the Ossulston Estate in Somers Town, built by the London County Council to replace slums. Helia lived in Levita House, on the same estate"
       }
     }
   ]

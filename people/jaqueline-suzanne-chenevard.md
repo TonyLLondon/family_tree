@@ -20,29 +20,34 @@ children:
 
 # Jaqueline Suzanne Chenevard
 
-Jaqueline Suzanne Chenevard, usually called *Susanne*, was baptised on **26 October 1732** at Céligny, a Geneva enclave on the north shore of Lake Geneva, to [Benjamin Chenevard](benjamin-chenevard.md) and [Christine Nerfin](christine-nerfin.md).
+Jaqueline Suzanne Chenevard, usually called Susanne, came from Céligny, a small piece of Geneva's territory on the north shore of Lake Geneva, surrounded by Vaud. She was the mother of [Louis Montagnon](louis-montagnon.md), from whom we descend.
 
-She married [Jean François Louis Montagnon](jean-francois-louis-montagnon.md) in 1761 and settled with him at Aubonne. Their son [Louis Montagnon](louis-montagnon.md) was born there in 1776.
+## Life
+
+She was baptised at Céligny on 26 October 1732, the daughter of [Benjamin Chenevard](benjamin-chenevard.md) and [Christine Nerfin](christine-nerfin.md).
+
+In 1761 she married [Jean François Louis Montagnon](jean-francois-louis-montagnon.md). They had a child baptised at Céligny in 1762 and then settled at Aubonne. A son, [Henri Samuel](../sources/corpus/1764-baptism-henri-samuel-montagnon-aubonne/reference.md), was baptised there in October 1764. Louis was born in April 1776, when she was 43.
 
 ![Aubonne baptism register, 1776](../sources/corpus/1776-baptism-louis-montagnon-aubonne/images/entry.jpg)
 
-She died on **18 January 1786**, aged 54. The register records her as the wife of J. Louis Montagnon, who died two weeks later.
+She died on 18 January 1786 and was buried two days later. The register does not give her name. It calls her the wife of J. Louis Montagnon, who died two weeks after her.
 
 ![Aubonne burial register, 1786](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/images/entry-wife.jpg)
 
 ## Family
 
-- Father: [Benjamin Chenevard](benjamin-chenevard.md)
-- Mother: [Christine Nerfin](christine-nerfin.md)
-- Husband: [Jean François Louis Montagnon](jean-francois-louis-montagnon.md)
-- Son: [Louis Montagnon](louis-montagnon.md)
+- Parents: Benjamin Chenevard and Christine Nerfin.
+- Husband: Jean François Louis Montagnon.
+- Children include Henri Samuel (1764) and Louis (1776).
 
 ## Evidence
 
-| Record | Event | Source |
-|---|---|---|
-| Céligny baptism 6NQF-WB45 | Baptised 26 Oct 1732 | [reference](../sources/corpus/1732-baptism-jaqueline-suzanne-chenevard-celigny/reference.md) |
-| Family register 6NQL-FNTW | Marriage, 1761 | [reference](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) |
-| ACV Eb 8/9 p. 120 | Son Louis, 1776 | [reference](../sources/corpus/1776-baptism-louis-montagnon-aubonne/reference.md) |
-| ACV Ed 8/9 p. 232 | Named at son Louis's death, 1833 | [reference](../sources/corpus/1833-death-louis-montagnon/reference.md) |
-| ACV Eb 8/8 p. 301 | Died 18 Jan 1786 | [reference](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/reference.md) |
+The references marked Eb and Ed are to registers in the cantonal archives of Vaud.
+
+- [Baptism, 1732](../sources/corpus/1732-baptism-jaqueline-suzanne-chenevard-celigny/reference.md) (FamilySearch 6NQF-WB45), known from an index.
+- [Family register at Céligny, 1761](../sources/corpus/1761-family-register-montagnon-chenevard/reference.md) (6NQL-FNTW), naming both sets of parents.
+- [Baptism of Louis, 1776](../sources/corpus/1776-baptism-louis-montagnon-aubonne/reference.md) (Eb 8/9, p. 120).
+- [Deaths of the couple, 1786](../sources/corpus/1786-burial-j-louis-montagnon-aubonne/reference.md) (Eb 8/8, p. 301). The register gives her age as 54. By her baptism she was 53.
+- [Death of Louis, 1833](../sources/corpus/1833-death-louis-montagnon/reference.md) (Ed 8/9, p. 232), naming her as Susanne Chenevard.
+
+Her surname is also written Cheneveau and Chanevaz.

@@ -34,5 +34,5 @@ A burial entry in Tallinn on 22 March 1757 records a "Georg Buse" who had died t
 ## Open questions
 
 - How was Ernst Gottlieb raised after 1757, and did Margaretha Elisabeth marry again?
-- Is the 1757 burial his, or that of his father, George Busse the elder? The original register entry might give the age or father's name.
+- Is the 1757 burial his, or that of his father, George Busse the elder?
 - Would the Tallinn guild records for tailors show him?

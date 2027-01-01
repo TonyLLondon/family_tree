@@ -1,7 +1,7 @@
 # Marriage of David Lewis and Ann Davies — Briton Ferry, 23 May 1812
 
 **Source:** Glamorganshire Marriages And Banns, P/70/CW/8, p. 23
-**FMP record:** [GBPRS/M/WAL566331/1](https://www.findmypast.co.uk/transcript?id=GBPRS/M/WAL566331/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/M/WAL566331/1)
 **FMP image:** GBPRS/WAL/4378247/00016
 
 ## Transcription (from FMP index)

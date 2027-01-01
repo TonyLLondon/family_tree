@@ -1,0 +1,13 @@
+id: david-lewis-war-diaries-1940-1942
+title: "David Lewis's war diaries, 1940 and 1942"
+date: "1940/1942"
+place: "Shrewsbury; Brecon; Alexandria; Khartoum; Kufra; Asmara"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  papers: "papers-1943-1946.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/war-diaries/"
+  originals_checksums: "originals.sha256"

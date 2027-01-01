@@ -4,7 +4,15 @@ parish: "Sv. Stošija (St. Anastasia), Zadar — Metropolitan Church"
 register: "Duomo di Zara — Deaths 1749"
 ---
 
-# Death register — Margherita Lanfranchi (Addobbati), early 1749, Zadar
+# Death register — Margherita Lanfranchi (Addobbati), 9 January 1749, Zadar
+
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+Margherita, wife of Sig. Daniel Adobatti, citizen, died at home on **9 January 1749**, aged **33**. Don Gio. Frangipani gave her the sacraments, and she was buried in the church of San Francesco.
+
+Daniele married Laura Tori on 22 March 1749 (earlier reading: 12 March), ten weeks later. Margherita's age puts her birth about 1715; the baptism of 26 December 1715 is that of [another child](../1715-birth-margherita-lanfranchi-zara/reference.md).
 
 Death record of **Margherita (Regina Margaritta) Lanfranchi**, wife of D. Daniele Addobbati, in **Zara**, **early 1749**. The widowed Daniele remarried within weeks: on **12 March 1749**, in the same parish, he wed **Laura Tori**, daughter of the late Salustio Tori (*nobile senese*) — fixing the death-and-remarriage interval at days or a small number of weeks.
 

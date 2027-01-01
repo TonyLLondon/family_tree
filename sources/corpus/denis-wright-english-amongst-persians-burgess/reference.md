@@ -15,7 +15,7 @@ verified: false
 
 - **Work:** Denis Wright, *The English Amongst the Persians*
 - **Excerpt:** seven consecutive pages opening with chapter 7 “The World of Business” (trade context) and continuing into the narrative on Charles and Edward Burgess (see reference body for relationship to pp. 94–100)
-- **Facsimiles:** [`pages-png/`](pages-png/)
+- **Facsimiles:** [page images](pages-png/)
 - **Transcript:** [`transcription.md`](transcription.md)
 - **Machine extract (OCR):** [`extracted.pdf.md`](extracted.pdf.md) — pymupdf4llm + Tesseract; provisional.
 - **Canonical scan:** [`media/docs/manual-scans-2026-05/denis-wright-english-amongst-the-persians-excerpt-scan.pdf`](../../../media/docs/manual-scans-2026-05/denis-wright-english-amongst-the-persians-excerpt-scan.pdf)
@@ -48,7 +48,7 @@ Key claims relevant to Edward:
 
 - The commercial route context supports the Trebizond / Erzerum / Tabriz route in Charles Burgess's *Brief Notice*: [`../brief-notice-trade-northern-provinces-persia-villiers/transcription.md`](../brief-notice-trade-northern-provinces-persia-villiers/reference.md).
 - Abrahamian's introduction to the *Brief Notice* frames Charles as the likely first Englishman to trade with Iran through the Black Sea and describes Edward as stranded when Charles returned to Britain: [`../early-trade-northern-provinces-persia-document/extracted.pdf.md`](../early-trade-northern-provinces-persia-document/extracted.pdf.md).
-- Edward's own letters and Anna's interview remain the primary source base in the Burgess Persian Letters bundle: [`../burgess-persian-letters-full-volume/`](../burgess-persian-letters-full-volume/).
+- Edward's own letters and Anna's interview remain the primary source base: [Burgess Persian Letters, full volume](../burgess-persian-letters-full-volume/).
 - Wright's summary independently matches the Edward Burgess person-page narrative on detention for Charles's debts, Persian service, newspaper editorship, and death at Tabriz.
 
 ## Research Notes

@@ -20,7 +20,7 @@ verified: false
 - **Extract:** [`extracted.pdf.md`](extracted.pdf.md)
 - **Canonical scan:** [`media/docs/persia-trade/abrahamian-1983-early-trade-northern-provinces-persia.pdf`](../../../media/docs/persia-trade/abrahamian-1983-early-trade-northern-provinces-persia.pdf)
 
-The *Brief Notice* text itself — Charles Burgess's memorandum — is in the companion source folder: [`../brief-notice-trade-northern-provinces-persia-villiers/`](../brief-notice-trade-northern-provinces-persia-villiers/).
+The *Brief Notice* text itself — Charles Burgess's memorandum — is in the companion source folder: [Charles Burgess, *Brief Notice*](../brief-notice-trade-northern-provinces-persia-villiers/).
 
 ## What this note establishes
 
@@ -35,7 +35,7 @@ This two-page editorial preface by Abrahamian frames the *Brief Notice* historic
 
 ## Cross-reference: date discrepancy on Charles
 
-Abrahamian gives Charles's lifespan as **1808–1853**. Denis Wright (*The English Amongst the Persians*, Ch. 7) says Charles died "at about the same time" as Edward (June 1855), living "for some years at **Aix-la-Chapelle**" from "advanced stages of syphilis." The vault's earlier note gave **1806–1854**. All three are secondary; no primary death record is filed here — see [`people/edward-burgess.md`](../../../people/edward-burgess.md) open questions.
+Abrahamian gives Charles's lifespan as **1808–1853**. Denis Wright (*The English Amongst the Persians*, Ch. 7) says Charles died "at about the same time" as Edward (June 1855), living "for some years at **Aix-la-Chapelle**" from "advanced stages of syphilis." The vault's earlier note gave **1806–1854**. All three are secondary; no primary death record is filed here — see [Edward Burgess](../../../people/edward-burgess.md) open questions.
 
 ## People linked
 

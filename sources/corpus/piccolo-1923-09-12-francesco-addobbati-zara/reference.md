@@ -1,6 +1,6 @@
 # Il Piccolo (Trieste) — Dott. Francesco Addobbati, Zara (1923)
 
-**Date:** 12 September 1923 · **IA:** [Piccolo_1923-09-12](https://archive.org/details/Piccolo_1923-09-12)
+**Date:** 12 September 1923 · **IA:** [Internet Archive copy](https://archive.org/details/Piccolo_1923-09-12)
 
 Internet Archive **full-text OCR** (p. 6) reports:
 

@@ -7,7 +7,7 @@
 | `family-tree.json` | **Single source of truth** for structured tree (web app). **Schema 2:** topology + rich optional fields (vitals, `alsoKnownAs`, `personPage`, `birthLinkStatus`, etc.). **Master workflow:** edit JSON for topology and published vitals; `people/*.md` (`treeId`) may fill empty JSON fields via `scripts/sync_family_tree_json.py`. Sync does not overwrite a JSON vital that is already set, and does not move parents. Validate: `scripts/validate_family_tree_json.py` and `scripts/validate_vault_identity.py`. |
 | `people/*.md` | One file per person; YAML frontmatter + prose + links. Planning: `ancestor-coverage-list.md`, `person-pages-extension-plan.md`. |
 | `ancestor-tracker.md` | **Ahnentafel ancestor chart** rooted at Archer/Sloan Lewis. Tracks every known direct-ancestor slot using standard genealogical numbering (father = 2n, mother = 2n+1). Generated from the JSON ancestor walk by `scripts/generate_ancestor_tracker.py`. Dead-end commentary and research notes stay hand-kept. Unconfirmed parent links are marked 🔗⚠. See **Research approach** below. |
-| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). A person page's **`portrait:`** front matter names their chart + sidebar image (repo-relative); **`web/photo-map.json`** holds only the hand-chosen crop (`focal`, `zoom`) per tree id. Residences go in `family-tree.json` as `residences: [{place, period}]`. Dev: `scripts/web_dev.sh start` ([local-dev-server](policies/local-dev-server.md)). **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
+| `web/` | **Family history site** (Next.js): static browsing for `index.md`, `people/`, `stories/`, `topics/`, `sources/`, corpus indexes, `research/`, `manual/`; **`/chart`** ancestor fan from `family-tree.json`; **`/files/...`** serves `media/`, `sources/corpus/`, and `family-tree.json` (local dev: filesystem read; Vercel: static CDN via prebuild copy to `public/files/`). A person page's **`portrait:`** front matter names their chart + sidebar image (repo-relative); optional **`portrait_note:`** says what the picture is when it is not a photograph or a likeness from life; **`web/photo-map.json`** holds only the hand-chosen crop (`focal`, `zoom`) per tree id. Residences go in `family-tree.json` as `residences: [{place, period}]`. Dev: `scripts/web_dev.sh start` ([local-dev-server](policies/local-dev-server.md)). **Before push:** `make preflight` from repo root (see **Deployment (Vercel)**). See `web/README.md`. |
 | `projects/` | **Per-project operational folders.** Each is a self-contained workflow with its own `AGENTS.md` (playbook), `state.md` (live dashboard), `inbox/` (gitignored raw drops), `runner/` (scripts), `history/logs.md` (project changelog). Outputs land in canonical repo paths (`sources/corpus/`, `media/`, …). [`projects/ingest_source/`](projects/ingest_source/AGENTS.md) — source intake + transcription pipeline. [`projects/platform_sessions/`](projects/platform_sessions/AGENTS.md) — FamilySearch / BL (and future FMP) browser-fleet session harvest; search CLIs stay in `scripts/`. [`projects/irdc_harvest/`](projects/irdc_harvest/AGENTS.md) — Iran Press Archive login + harvest. [`projects/scriptorium/`](projects/scriptorium/AGENTS.md) — Scriptorium Vaud press search and page stitch. |
 | `policies/` | **Approved operating policies.** One markdown file per policy: `policies/<slug>.md`. See **Policies** below. |
 
@@ -26,6 +26,7 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `json-vitals` | [policies/json-vitals.md](policies/json-vitals.md) | Published vitals live in JSON; YAML only fills blanks. |
 | `generated-coverage` | [policies/generated-coverage.md](policies/generated-coverage.md) | Coverage list is the JSON ancestor walk, not the GEDCOM. |
 | `identity-validator` | [policies/identity-validator.md](policies/identity-validator.md) | Vault check fails on identity, topology, vitals, tracker, or coverage drift. |
+| `family-evidence` | [policies/family-evidence.md](policies/family-evidence.md) | One good family source settles a fact; no “only evidence” or “not yet checked” caveats; open questions are for readers. |
 | `published-confidence` | [policies/published-confidence.md](policies/published-confidence.md) | JSON may hold an unconfirmed parent link; the mark must stay visible. |
 | `platform-sessions` | [policies/platform-sessions.md](policies/platform-sessions.md) | Hub: `projects/platform_sessions/` + shims `scripts/*_session_*`; links per-provider session policies. |
 | `familysearch-session-harvest` | [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) | FS bearer harvest; **which tool**: CLI for catalog/`fetch`, **browser-fleet** for indexed record search when `records` WAF-blocks; image rules. |
@@ -43,7 +44,10 @@ Approved policies live in [`policies/`](policies/). Each policy has a **slug**; 
 | `agent-next-steps` | [policies/agent-next-steps.md](policies/agent-next-steps.md) | **Proposed next steps** = agent tasks only; no user actions (visits, purchases, **`manual/` drops**, uploads, or **user lookups**). Agents run catalogs / searches and write results to the vault. **`research/` memo headings** (not chat closings): see that policy § Research memos. |
 | `no-manual-handoff` | [policies/no-manual-handoff.md](policies/no-manual-handoff.md) | Never tell the user to do a task manually. |
 | `automated-source-access` | [policies/automated-source-access.md](policies/automated-source-access.md) | Automate only by permitted routes; stop at the first refusal; on-site-only items go to the acquisition queue and work continues; FamilySearch use is paced. |
-| `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. PDFs stay out of git. |
+| `new-source-targets` | [policies/new-source-targets.md](policies/new-source-targets.md) | FamilySearch is allowed again, paced; new sites worth a script go to the Script Builder thread and research carries on. |
+| `browser-checks` | [policies/browser-checks.md](policies/browser-checks.md) | A browser check goes to the Script Builder thread, which works out an automated step; research carries on. |
+| `originals-retention` | [policies/originals-retention.md](policies/originals-retention.md) | Keep whole authored works; for registers keep the page and crop only. Raw family scans stay in `media/originals/` (local, out of git); `manual/` is only an inbox. PDFs stay out of git. |
+| `site-image-copies` | [policies/site-image-copies.md](policies/site-image-copies.md) | Shrink family scans as they are copied into `media/docs/`; full size stays in `media/originals/`. |
 | `direct-ancestor-focus` | [policies/direct-ancestor-focus.md](policies/direct-ancestor-focus.md) | Research direct ancestors, their timelines and key events; no work on cousins, siblings or other descendants. |
 | `agent-threads` | [policies/agent-threads.md](policies/agent-threads.md) | Delegate tasks to Claude Ultra Haiku threads in the Family Tree Workers group; no worktrees; verify child results. |
 | `keep-recorded-facts` | [policies/keep-recorded-facts.md](policies/keep-recorded-facts.md) | Never remove or withhold recorded facts on privacy grounds; the user decides. |
@@ -114,6 +118,7 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `validate_family_tree_json.py` — validate `family-tree.json` (schema 1 or 2).
 - `validate_vault_identity.py` — fail on slug `treeId`s, YAML/JSON parent or vital disagreement, tracker drift, or coverage-list drift.
 - `sync_family_tree_json.py` — fill empty JSON vitals from `people/*.md` (`treeId`); JSON wins when a field is already set. Does not move topology or overwrite display names. Vault-only (no GEDCOM). `merge_gedcom_vitals_into_family_tree.py` is a backward-compatible wrapper.
+- `shrink_site_copies.py` — shrink `media/docs/` scans whose full-size original is in `media/originals/` (`--check` lists them; skips committed images). Run on each batch copied to the site.
 - `geocode_places.py` — add OpenStreetMap coordinates and country to `web/place-geo.json` for direct-ancestor places and all birthplaces that are missing (the country colours the charts); `--check` lists them. Run after adding places. Do not type coordinates by hand when the lookup can find them.
 - `generate_ancestor_tracker.py` — rebuild ancestor slot tables in `ancestor-tracker.md` from the JSON walk; preserve dead-end commentary.
 - `ingest_source.py` — corpus PDF/web ingest + provenance (`--no-page-markers` to skip `<!-- page N -->` breaks). **Web:** optional `--public-url` when `--url` is a fetch-only endpoint (e.g. MediaWiki REST HTML); **403** from Wikimedia falls back to **curl** for the same URL.
@@ -130,25 +135,58 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 - `davel.py` — Archives cantonales vaudoises (`davel-vd.ch`): Vaud parish and civil registers. `harvest` the browser-check cookie, then `search`, `volume`, `download` (into `~/.cache/family_tree/davel/`), `pages` (thumbnail sheets or full pages, run with `.venv/bin/python`) and `get URL -o FILE`. Aubonne is `eb-8-*`. Limits: [automated-source-access.md](policies/automated-source-access.md).
 - `noorlib.py` — save named page images from a Noor Digital Library book (`pages BOOK_ID N… -o DIR`) through browser-fleet, 10 s apart. Limits: [automated-source-access.md](policies/automated-source-access.md).
 - `bmdregisters_search.py` — free name index of TNA non-parochial registers (RG 4–8, including Quakers) at bmdregisters.co.uk; no login; one page per run, 10 s apart. Never requests paid details or images. Searching a parent's name lists children as `[Father: …]`.
+- `gda_bayern.py` — Bavarian State Archives finding aids (`gda.bayern.de`): `search "Knecht Wasserlos" … [--archive StAWü]` through browser-fleet profile `gda-bayern`, 10 s apart; no login.
+- `freereg_search.py` — FreeREG UK parish register index (`freereg.org.uk`): `search` with `--last-name`, optional `--first-name`, years, `-c` county codes, `--inclusive` / `--fuzzy`; `record URL` opens one result; profile `freereg`, 10 s apart. Finding aid only ([automated-source-access.md](policies/automated-source-access.md)).
+- `freecen_search.py` — FreeCEN UK census index (`freecen.org.uk`): `search` (optional `--census-year`, `--county` code list, `--place` with `--nearby`, `--sex`, `--age` or `--birth-from`/`--birth-to`, `--birth-county` with `OVF` for overseas, `--occupation`) and `record` on `/search_records/…`; profile `freecen`, 10 s apart. Finding aid only.
+- `bna_search.py` — British Newspaper Archive (`britishnewspaperarchive.com`): `check`, `search` (`--page`, `--newspaper` / `--place` via filter drawer `#publication-title`), `viewer`; profile `bna`, 10 s apart ([automated-source-access.md](policies/automated-source-access.md)).
+- `fmg_search.py` — FMG Medieval Lands (`fmg.ac/Projects/MedLands/`): `check`, `contents`, `chapter`, `find`; profile `fmg`, 10 s apart (curl often 406).
+- `medievalgenealogy_search.py` — medievalgenealogy.org.uk: `check`, `search`, `page`; profile `medievalgenealogy`, 10 s apart (FreeFind via browser).
+- `gro_search.py` — GRO online index: `check` (login gate); `search` explains no automation (account + terms).
+- `deceasedonline_search.py` — Deceased Online UK burials: `check`, `search`; profile `deceasedonline`, optional `.env` login, 10 s apart.
+- `findagrave_search.py` — Find a Grave memorial search; profile `findagrave`, 10 s apart.
+- `billiongraves_search.py` — BillionGraves person search; profile `billiongraves`, 10 s apart.
+- `arar_search.py` — Pan-Armenian Digital Library / dLibra (`arar.sci.am`): `check`, `search`, `record`, `pdf`; profile `arar`, 10 s apart; browser-check retry via `fleet_challenges.settle_page` ([browser-checks.md](policies/browser-checks.md)).
+- `nla_haygirk.py` — NLA Armenian Book Koha (`haygirk.nla.am`): `check`, `search`, `record`, `pdf`; profile `nla-haygirk`, Cloudflare settle, 10 s apart; `fleet_browser_retry` (fresh tab after failed settle).
+- `nla_tert.py` — NLA Armenian periodicals Koha (`tert.nla.am`): `check`, `search`, `record`, `archive`, `pdf`; same profile **`nla-haygirk`**; `/archive/…` scan folders; 10 s apart.
+- `nla_search.py` — National Library of Armenia full-text search (`search.nla.am`) of about 800,000 scanned periodical issues: `search` (several queries a run, `--from`/`--to` years, `--save`), `page DOC_ID N…` (machine text), `pdf DOC_ID -o FILE` (often HTTP 503; stop at the first). Profile **`nla-haygirk`**, 10 s apart. Try classical and reformed spellings, and both Սողոմոն and Սոլոմոն; check numbers on the image.
+- `nplg_search.py` — NPLG Iverieli DSpace (`dspace.nplg.gov.ge`): `check`, `search`, `item`, `download`; `envfv` from homepage `sourcefv` (user-approved 31 Dec 2026), 10 s apart.
+- `irandoc_search.py` — IranDoc Ganj theses (`ganj.irandoc.ac.ir`): `check`, `search`, `record`; profile `irandoc` when reachable; 10 s apart.
+- `hungaricana_search.py` — Hungaricana (`library.hungaricana.hu`): `check`, `search`, `view`; profile `hungaricana`, 10 s apart (curl often 403).
+- `bodiam_mill.py` — Bodiam Mill local history (`www.bodiam-mill.net`): `check`, `page`, `batch`; profile `bodiam-mill`, aMember verify + CDP `outerWidth` init shim, **10 s** apart ([browser-checks.md](policies/browser-checks.md)).
+- `dalmaziaeu_search.py` — Fondazione Rustia Traine (`dalmaziaeu.it`): `check`, `page`; profile `dalmaziaeu`, 10 s apart (Cloudflare; run `check` first).
+- `matricula.py` — Matricula parish registers (`data.matricula-online.eu`): `pages wuerzburg/alzenau/00110 178 … -o DIR` saves named viewer pages through browser-fleet profile `matricula`, 10 s apart. Only volumes the user has approved: [automated-source-access.md](policies/automated-source-access.md).
+- `rgia_search.py` — Russian State Historical Archive catalogue (`fgurgia.ru`): `search "Сагинов" … [--max N]` lists file titles and person cards (first page, 20 files), `page URL` opens one; profile `rgia`, 10 s apart; no login. Word endings matter: try several cases.
 - `thurgau.py` — Thurgau archive portal (`archivportal.tg.ch`, which replaced `query-staatsarchiv.tg.ch`): `search` the catalogue and read a `record` through browser-fleet (`fleet_browser.py`).
 - `scriptorium_search.py` — BCU Lausanne Scriptorium (`scriptorium.ch`) full-text search, highlight crops, and page stitch. No login. Playbook: [`projects/scriptorium/`](projects/scriptorium/AGENTS.md).
 - `irish_genealogy.py` — [IrishGenealogy.ie](https://www.irishgenealogy.ie) civil/church index search (`search`), record `view`, civil register `pdf` download; paced GET. Church index gaps vary by parish.
+- `nai_census.py` — National Archives of Ireland 1901/1911 census (`nationalarchives.ie`): `check`, `search`, `record`, `image`; profile `nai-census`, hash SPA + curl PDFs, 10 s apart.
 - `nli_registers.py` — NLI Catholic parish registers (`registers.nli.ie`): `parishes`, `parish`, `pages`, `capture`, `scan` via browser-fleet profile `family-tree` (not curl; plain HTTP user agents blocked). **10 s** between pages across runs; block/CAPTCHA handling per [automated-source-access.md](policies/automated-source-access.md). `capture ID --page N… -o "p{page}.jpg"` saves each whole page at full zoom (about 4,000 px) and refuses if anything is missing. Direct-ancestor folios only.
 - `dodis_search.py` — Dodis (`dodis.ch`): `search`, `doc` via browser-fleet.
 - `digar_search.py` / `enewspaper_search.py` — Veridian newspapers (`dea.digar.ee`, `e-newspaperarchives.ch`): `search`, `pdf`; shared `_veridian.py`. **e-newspaper often blocked** (no `cf_clearance`) — optional; use Le Temps / Scriptorium instead ([research/e-newspaper-cloudflare.md](research/e-newspaper-cloudflare.md)).
-- `qdl_search.py` — Qatar Digital Library: `search`, `archive` via browser-fleet.
+- `hathitrust_search.py` — HathiTrust (`catalog.hathitrust.org`): `check`, `search` (profile `hathitrust`, Firebird SPA), `volumes` (Bibliographic API by ISBN/LCCN/OCLC/record number — plain HTTP, not keyword search); **10 s** apart. Catalog UI is Cloudflare **managed** on curl; OAI at `oai.hathitrust.org` is open.
+- `worldcat_search.py` — WorldCat (`search.worldcat.org`): `check`, `search`, `title` (profile `worldcat`; accept Terms modal; SSR shell on curl); **10 s** apart.
+- `glac_search.py` — Glendale Library BiblioCommons (`glac.bibliocommons.com`): `check`, `search` (profile `glac`; curl often **202**); **10 s** apart.
+- `umich_search.py` — U-M library catalog (`search.lib.umich.edu`): `check`, `search`; profile **`umich`**; curl **403** (Cloudflare); 10 s apart.
+- `qdl_search.py` — Qatar Digital Library (`qdl.qa`): `check`, `search`, `archive`, `pages`, `pdf`; profile `qdl`, Cloudflare retry + IIIF manifests, 10 s apart.
 - `gallica_search.py` — Gallica (BnF): `search`, `ark` via browser-fleet.
+- `bsb_search.py` — Munich Digital Collections (`digitale-sammlungen.de`): `search` titles and full texts via browser-fleet, 10 s apart; `inside` one volume and `page` images through the public IIIF API, 5 s apart.
+- `dikaz.py` — Research Library of Zadar (`dikaz.zkzd.hr`), Zara almanacs and newspapers: `info`, `page` by item number, plain HTTP, 10 s apart. Only items the user has approved: [automated-source-access.md](policies/automated-source-access.md).
 - `bonn_ulb.py` — ULB Bonn: `search` (`/search/quick`), `periodicals` (topic 3080607); profile `bonn-ulb`.
 - `bar_search.py` — Swiss Federal Archives (`www.recherche.bar.admin.ch/recherche/`): `search`, `unit`; profile `bar`.
 - `ais_ra_search.py` — Estonian AIS (`ais.ra.ee`): `units`, `view`, `family` via paced GET.
+- `tna_search.py` — National Archives Discovery API: `search`, `detail`, `children`, `download`. Discovery also lists older snapshots of county archives (e.g. Kendal Quaker `WDFCF` on TNA). Its Chancery entries name parties and places.
+- `cascat.py` — Cumbria Archives CASCAT (`archiveweb.cumbria.gov.uk/CalmView`): `search`, `record` via browser-fleet profile `cascat`; 10 s apart. Fuller or newer catalogue text than TNA; see [automated-source-access.md](policies/automated-source-access.md).
+- `lancat.py` — Lancashire Archives catalogue (`archivecat.lancashire.gov.uk`): `search`, `record` via browser-fleet; 5 s apart. Old spellings matter: try several.
 - `letemps_search.py` — *Le Temps* archives: `search`, `harvest` (IIIF page); profile `letemps`.
-- `dazd_search.py` — DAZD Zadar (`dazd.hr`, `vodic.dazd.hr`): `registers`, `fond`, `pregled`.
+- `dazd_search.py` — DAZD Zadar (`dazd.hr`, `vodic.dazd.hr`): `registers`, `fond`, `pregled`, `page` (saves one register page: `page <viewer URL> <n> -o out.jpg`).
+- `sjas_search.py` — Archives of Slovenia catalogue (`vac.sjas.gov.si`): `search`, `page` via browser-fleet, 10 s apart; no login. Use Slovenian titles.
 - `arhinet_search.py` — ARHiNET / HAIS (`arhinet.arhiv.hr`): `search`, `record`, `hais` via browser-fleet.
 - `zurich_archives.py` — Zürich State Archives search: `search`, `detail` via browser-fleet.
 - `bbld_search.py` — BBLD Baltic biographies (`bbld.de`): `gnd` via browser-fleet.
 - `fleet_challenges.py` — Cloudflare settle + CapSolver Turnstile/reCAPTCHA; used by `fleet_browser.Browser.navigate()` / `read(settle=True)`.
+- `fleet_browser.py` — paced `Browser` context manager; exclusive **per-profile** `flock` under `~/.cache/family_tree/fleet_locks/` so concurrent scripts queue instead of invalidating leases; helpers `snapshot`, `click_dom`, `type_ref`, `press_key`.
 
-**Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (corpus `reference.md` links), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
+**Web prebuild (Vercel):** `web/scripts/check-markdown-links.mjs` (links in all hand-written pages), `web/scripts/copy-static-files.mjs` (static mirror). Invoked via `make preflight` / `make build` at repo root — see **Pre-deploy preflight** under Deployment.
 
 ## Deployment (Vercel)
 
@@ -160,7 +198,7 @@ Optional tooling—not a substitute for reading corpus files and editing prose.
 
 Vercel runs `web/package.json` **`build`** in order:
 
-1. `web/scripts/check-markdown-links.mjs` — every `sources/corpus/<slug>/reference.md` internal link must resolve (same rules as `web/lib/vaultLinks.ts`); path-like link text ending in `.md` fails the build.
+1. `web/scripts/check-markdown-links.mjs` — every internal link in `people/`, `stories/`, `topics/`, `sources/` and `research/` markdown (machine extracts excepted) must resolve (same rules as the site: `web/lib/vaultHref.mjs`, `web/lib/siteTargets.mjs`). A link to a folder opens its `/folder/…` picture page, so give it a name as link text; a folder of PDFs only fails. Links to unpublished files show as plain text; path-like link text ending in `.md` fails the build. It also fails when a `people/`, `topics/` or `stories/` page shows a code to readers: a tree number (`I101`, `F50`), a Findmypast reference, a repo path or a script name (`codeInProse` in `web/lib/fileCaption.mjs`), or when a file in a linked picture folder would be captioned with its scan code (add a caption to `READ` in the same file). Exact copies of a file in one folder show once. Tree numbers belong in `treeId` front matter; record references belong in the corpus `reference.md` or `sources/findmypast-record-references.md`.
 2. `web/scripts/copy-static-files.mjs` — copies `media/`, `sources/corpus/`, and repo-root `family-tree.json` into `web/public/files/`.
 3. `next build`
 
@@ -173,7 +211,7 @@ From the **repository root** (not `web/`):
 | `make preflight` | Steps **1–2** only — Vercel-aligned, usually tens of seconds |
 | `make preflight-full` | `preflight` + `scripts/validate_family_tree_json.py` (needs `.venv`) |
 | `make build` | Full steps **1–3** — local production build (`cd web && npm run build`) |
-| `make check-links` | Corpus link check only |
+| `make check-links` | Link check only |
 | `make check-copy` | Static file mirror only |
 | `make help` | Lists targets |
 
@@ -215,7 +253,7 @@ Stories are **side-by-side image + text pages** on the web app — each section 
 | File | Purpose |
 |------|---------|
 | `<slug>.md` | Vault markdown. Structured as `# Title` then `## Section` headings. Each `##` section becomes one page (side-by-side image + text). Sections after `scrollyStepCount` render as a scrollable appendix. `###` subsections within a `##` render inside the same text panel. |
-| `<slug>.scrolly.json` | Sidecar controlling the visual layout: `hero` (title, subtitle, era), `scrollyStepCount` (how many `##` sections are paged vs appendix), and `steps[]` (one per paged section, each with `era` string and `media: { src, alt, caption? }`). |
+| `<slug>.scrolly.json` | Sidecar controlling the visual layout: `hero` (title, subtitle, era, optional `image` + `focal` for the card and cover when the first step's picture is not the right one), `scrollyStepCount` (how many `##` sections are paged vs appendix), and `steps[]` (one per paged section, each with `era` string and `media: { src, alt, caption? }`). |
 
 **Sidecar shape (standard story):**
 
@@ -274,6 +312,8 @@ The project works **generation by generation, parent by parent**, pushing each d
 
 **Priorities:** Shallow dead ends first — lines that stop earliest offer the most generational gain per research effort. The tracker's "Dead ends" section ranks these. Currently the shallowest lines are the Chilean (Cerpa/Pérez/González/Escobar, Gen 4–5) and French (Bottin/Baudouin, Gen 6).
 
+**FamilySearch** is in use again from 31 December 2026, within the [paced limits](policies/automated-source-access.md#familysearch).
+
 **Tools:** `scripts/fs_search.py` for catalog, `films`, `fetch`, `browse`, `detail`, `image`, and **`records`** (try CLI first). **When `records` personas API stalls (WAF):** **browser-fleet** profile **`familysearch`** — policy [§ Indexed record search (browser)](policies/familysearch-session-harvest.md#indexed-record-search-browser) — same query params for any event type; use UI **`f.recordType`** to disambiguate vitals (separate from WAF). Session: [policies/familysearch-session-harvest.md](policies/familysearch-session-harvest.md) — `make fs-check` or `eval "$(scripts/fs_session_env.sh)"`; re-login on the **active fleet lease** via `.env` when the tab is logged out. Do not commit live tokens. See **FS blocking matrix** before bulk `fetch`. Center-only films need a browser relay; evidence lands in `sources/corpus/<slug>/reference.md`.
 
 ## Editorial voice
@@ -287,7 +327,7 @@ Treat **reader-facing genealogy** as distinct from **working vault** material.
 
 **Banned in reader-facing prose (`people/`, `topics/`, `stories/`):** corrective “It is **X**, not **Y**” / “This is **A**, not **B**” sentences (and close variants). State what the evidence shows; avoid preachy negation and AI-style contrast framing.
 
-When **people/topics/stories** need machine or export identifiers (`treeId`, FamilySearch IDs), keep them in YAML frontmatter and/or a compact **Evidence** / **Sources & identifiers** section so the main body reads like an article, not a database dump.
+Machine and export identifiers do not appear on **people/topics/stories** pages. Tree numbers stay in YAML frontmatter (`treeId`); record references go in the corpus `reference.md`, or in `sources/findmypast-record-references.md` when the record has no corpus folder. A FamilySearch shared-tree person number may stand in **Evidence** as a citation. The link check fails the build on the rest.
 
 **No direct FamilySearch or other platform links in people/topics/stories pages.** All FamilySearch record data must first be transcribed into `sources/corpus/<slug>/reference.md` (with record IDs, dates, names, image ARKs). People pages then cite the **corpus reference** or **source card** — never a raw `familysearch.org` URL. This keeps the vault self-contained: if FamilySearch changes URLs or access, the evidence is already captured locally.
 

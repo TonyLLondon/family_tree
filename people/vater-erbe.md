@@ -9,15 +9,18 @@ children:
 
 # Vater Erbe
 
-This **tree placeholder** treats **given name** literally as **“Vater”** (German for *father*) with surname **ERBE**, **treeId** **I322** as a parent in union **F153** with child [Hanns Erbe](hanns-erbe.md). The true first name was probably **unknown** when older desktop imports were merged in.
+This page stands for the father of [Hanns Erbe](hanns-erbe.md), whose first name has been lost. *Vater* is simply the German word for father, which someone once entered in a family tree in place of a name.
+
+Hanns was born in about 1680 at Schweinau, a village that is now part of Nuremberg, so his father was probably living there at the time. Nothing else is known of him.
 
 ## Family
 
-- Children include [Hanns Erbe](hanns-erbe.md) per **F153**.
+- Son: Hanns Erbe
 
 ## Evidence
 
-- **treeId** **I322** — union **F153** only ([Structured family tree](../family-tree.json)).
+- [Notes on the Erbe ancestors](../research/unsourced-erbe-2026.md)
+
 ## Open questions
 
-- **Replace placeholder** — identify **Hanns**’s father from **Schweinau** baptism; then map **treeId** **I322** to a real person in the structured tree.
+- What was his name? Hanns's baptism should give it. The registers of St Leonhard at Nuremberg, which cover 1623 to 1685, may be the right ones, if Schweinau belonged to that parish.

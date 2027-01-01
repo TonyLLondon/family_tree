@@ -30,3 +30,7 @@ The Carobbi trajectory — Senj (birth) → Kotor (marriage 1820) → Zara (sett
 - **Senj ↔ Zara** move — trade or military family path before **1820** Kotor marriage.
 - **Casimiro's birth date** — not recorded in the working tree; Senj baptism registers would resolve this.
 - **Other Carobbi children** — are there siblings of Vittoria Elisa born in Zara?
+
+## Added 31 December 2026, second pass
+
+- The background on Senj and its noble families, kept above, had no source on the old page and is off it now.

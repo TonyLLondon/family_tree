@@ -21,7 +21,7 @@ Chronological life outline for **Fanny Burgess Bottin** compiled from family pap
 
 ## Source record
 - Original: [1854 - 1938 FBB Timeline.xls](corpus/henderson-fbb-timeline/1854%20-%201938%20FBB%20Timeline.xls)
-- CSV extract: [extracted.csv](corpus/henderson-fbb-timeline/extracted.csv)
+- [Timeline as a table (CSV)](corpus/henderson-fbb-timeline/extracted.csv)
 
 ## People
 

@@ -26,7 +26,7 @@ Russian Orientalist historian and archaeographer specialising in the Caucasus. S
 
 **Wikipedia:** [Adolf Berzhe](https://en.wikipedia.org/wiki/Adolf_Berzhe)
 
-**British Library (2026-12-27):** Caucasian Archaeographical Commission *Akty*, vols 1–12, [alma990036373200109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990036373200109251) · **1712.a.1** · St Pancras. Archive Editions reprint + microfilm: [alma990114038390109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990114038390109251) · **YC.2001.b.481** · **Mic.F.786**. Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md).
+**British Library (2026-12-27):** Caucasian Archaeographical Commission *Akty*, vols 1–12, [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990036373200109251) · **1712.a.1** · St Pancras. Archive Editions reprint + microfilm: [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990114038390109251) · **YC.2001.b.481** · **Mic.F.786**. Site table: [bl-catalogue-holds-2026.md](../../research/bl-catalogue-holds-2026.md).
 
 ---
 
@@ -34,7 +34,7 @@ Russian Orientalist historian and archaeographer specialising in the Caucasus. S
 
 | Search term / topic | Why |
 |----------------------|-----|
-| Saginian / Saginean / Saginskilli | Berzhe's Commission documented Georgian-Armenian families who moved into Persian territory — the Saginian flight to Tabriz (1811) may appear in contemporary Tiflis reporting |
+| Saginian / Saginean / Saginashvili / Saginov | Berzhe's Commission documented Georgian-Armenian families who moved into Persian territory — the Saginian flight to Tabriz (1811) may appear in contemporary Tiflis reporting |
 | Burgess / English doctor / Tabriz | Edward Burgess practised in Tabriz and interacted with Russian-Caucasian networks; British residents in the Caucasus occasionally featured in *Kavkaz* |
 | Daoud Khan / داود خان | Sartip Daoud Khan Saginian's military rank and movements between Georgia and Iran may have generated Russian-language press |
 | Northern provinces of Persia / trade | Matches another British Library note; *Kavkaz* regularly covered Russo-Persian commerce, frontier trade, and consular affairs |

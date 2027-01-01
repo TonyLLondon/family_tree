@@ -20,25 +20,33 @@ children:
 
 # Hans Ulrich Stump
 
-Hans Ulrich Stump was christened on 25 October 1767 at Riedt bei Erlen, Thurgau, the son of [Hs. Konrad Stump](hs-konrad-stump.md) and [Anna Margaretha Jung](anna-margaretha-jung.md). On 26 April 1792 he married [Anna Margaretha Hagg](anna-margaretha-hagg.md) at the Reformed church in Sulgen, and he was buried there on 18 December 1807, aged about forty, leaving a son, [Hans Jacob Stump](hans-jacob-stump-1800.md), who was seven. He is the link in the Thurgau line that leads down to [Robert Marc Murard Stump](robert-marc-murard-stump.md).
+Hans Ulrich Stump was the last of our direct Stump ancestors to spend his life in Thurgau, in north-eastern Switzerland. His son [Hans Jacob](hans-jacob-stump-1800.md) moved to French-speaking Yverdon, and from there the family went on to Tallinn and Tehran.
+
+## Life
+
+He was christened on 25 October 1767 at Riedt bei Erlen, near Sulgen, the eldest child of [Hs. Konrad Stump](hs-konrad-stump.md) and [Anna Margaretha Jung](anna-margaretha-jung.md). Two brothers followed, Hans Conrad in 1769 and Hans Jacob in 1770. His father died in about 1774, when he was a small boy.
+
+On 26 April 1792 he married [Anna Margaretha Hagg](anna-margaretha-hagg.md) at the Reformed church in Sulgen. Their son Hans Jacob was christened on 15 June 1800.
+
+Hans Ulrich was buried at Sulgen on 18 December 1807, aged 40, leaving Hans Jacob aged seven. His mother, who was 72, was buried there [on the same day](../sources/corpus/1807-burial-margaretha-jung-sulgen/reference.md). The entries do not say why.
 
 ## Family
 
-- Parents: [Hs. Konrad Stump](hs-konrad-stump.md) and [Anna Margaretha Jung](anna-margaretha-jung.md).
-- Wife: [Anna Margaretha Hagg](anna-margaretha-hagg.md).
-- Child: [Hans Jacob Stump](hans-jacob-stump-1800.md), born 1800.
-
-He had two younger brothers, Hans Conrad, baptised in 1769, and Hans Jacob, baptised in 1770.
-
-## Open questions
-
-- What work did he do? Thurgau tax lists or guild records may add context.
-- All three Swiss record images are restricted to FamilySearch Centers.
+- Parents: Hs. Konrad Stump and Anna Margaretha Jung.
+- Wife: Anna Margaretha Hagg, also written Haag, Hagen and Haggen.
+- Son: Hans Jacob Stump, great-grandfather of [Robert Marc Murard Stump](robert-marc-murard-stump.md).
 
 ## Evidence
 
-- **Tree id:** I144. Family unions F72 and F73.
-- [Source card: Erlen Stump parish records](../sources/swiss-erlen-stump-parish-records.md)
-- Baptism, Riedt bei Erlen, 25 October 1767 (record FVFK-CVL): [reference](../sources/corpus/1767-baptism-hans-ulrich-stump-erlen/reference.md)
-- Marriage, Sulgen, 26 April 1792 (record FVJR-RYX): [reference](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md)
-- Burial, Sulgen, 18 December 1807 (record 6FZL-NLQ8): [reference](../sources/corpus/1807-burial-hans-ulrich-stump-sulgen/reference.md)
+- [Christening, 25 October 1767](../sources/corpus/1767-baptism-hans-ulrich-stump-erlen/reference.md) (FamilySearch FVFK-CVL). Another index entry for the same day gives the place as Sulgen.
+- [Marriage, 26 April 1792](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md) (FVJR-RYX).
+- [Burial, 18 December 1807](../sources/corpus/1807-burial-hans-ulrich-stump-sulgen/reference.md) (6FZL-NLQ8), giving his birth year as 1767 and naming his wife.
+- [Summary of the Erlen and Sulgen records](../sources/swiss-erlen-stump-parish-records.md).
+
+These entries are known from an index. The burial page can be viewed only at a FamilySearch Center, and the other two have no picture online.
+
+## Open questions
+
+- What work did he do? Thurgau tax lists or guild records may show it.
+- Why were he and his mother buried on the same day?
+- Did he and Anna Margaretha have other children?

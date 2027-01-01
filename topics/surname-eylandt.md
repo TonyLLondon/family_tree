@@ -1,54 +1,34 @@
 # Surname: Eylandt
 
-The largest uncovered surname cluster in this tree — twenty-three people across several spelling variants — and a name that means, simply, "island." A Baltic German family anchored in Tallinn and its hinterland, embedded in the same institutional world of pastors, guild masters, and civic administrators that produced the [Erbe](surname-erbe.md) family they married into.
+Eylandt is an old German spelling of a word for "island". The family who carried it in our tree were Baltic Germans in what is now Estonia: a blacksmith from Riga, his son, and a master tailor in Tallinn. The name reaches us through the tailor's daughter, [Emilie Ida Eylandt](../people/emilie-ida-eylandt.md), who married [Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md) in 1839.
 
 ![Reval (Tallinn), 1845 — Ivan Aivazovsky](../media/context/reval-tallinn/aivazovsky-reval-1845.jpg)
 
----
+## What it means
 
-## Etymology
+The word comes from Middle High German *eilant* or *einlant(d)*, "land lying by itself". The first part, *ein-*, means "alone", as in *Einsiedler*, a hermit. Modern German still has the poetic word *Eiland*, though the everyday word is *Insel*.
 
-From Middle High German **eilant** or **einlant(d)** — "land lying by itself," i.e. an island. The prefix *ein-* means "solitary" or "alone" (the same root as *Einsiedler*, hermit). The word is a direct cognate of English *island* and modern German *Eiland* (a poetic/archaic term for island, now largely replaced by *Insel*).
+As a surname it probably described someone who came from an island or lived near one. That would suit Estonia, with its long western coast and the islands of Saaremaa, Hiiumaa and Muhu. The Swedish-speaking settlers there used *ey-* or *ö-*, "island", in place names, and this may have played a part. Our earliest known Eylandt, however, is said to have come from Riga.
 
-In the Baltic context the name may also reflect Swedish-Estonian coastal geography, where the prefix *ey-* / *ö-* (Swedish for island) was used for settlements along the Estonian archipelago coast. The surname would then describe someone from or near an island — a topographic label that makes particular sense in Estonia, where the western coast and its islands (Saaremaa, Hiiumaa, Muhu) were a defining feature of the landscape.
+## Spelling and spread
 
-**Classification:** topographic (Middle High German / Baltic German).
+The family appears under three spellings, sometimes for the same person. Of the 23 people of the name in our tree, 15 are listed as Eylandt, seven as Eiland and one as Eyland. The [church books of Hageri](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md) use Eiland in the 1740s, and those of Tallinn use Eylandt and Eyland after 1800.
 
----
+The name is rare, and its highest density is reported to be in Estonia. Eylandt, with the old *-dt* ending, seems to belong almost entirely to the Baltic Germans. Forebears finds Eiland mainly in the United States and South Africa, where it probably has other origins.
 
-## Variant spellings
+## Our line
 
-| Form | People in tree | Note |
-|------|---------------|------|
-| **Eylandt** | 15 | Principal form in this family's records |
-| **Eiland** | 7 | Simplified spelling |
-| **Eyland** | 1 | Intermediate form |
+[Caspar Martin Eylandt](../people/caspar-martin-i-eylandt.md) was born about 1713, it is said in Riga. He is described as a blacksmith at Veltsa manor in the 1750s, and died in western Estonia in 1766.
 
-The spellings reflect the usual Germanic orthographic drift: *ey* → *ei*, *dt* → *d*. All three forms appear in the same family across different register entries and census records, and should be treated as the same surname.
+His son [Carl Gustav](../people/carl-gustav-eylandt.md) was born at Hageri, south of Tallinn, in 1743. He raised twelve children around Lihula and Kirbla, near the west coast, and died at Viljandi in 1826.
 
----
+Carl Gustav's son [Johan Jacob](../people/johan-jacob-eylandt.md), born in 1774, became a master tailor in Tallinn. He married [Maria Elisabeth Busse](../people/maria-elisabeth-busse.md) in her home town of Viljandi on 27 December 1799, and they had a large family. These two big households account for nearly all the Eylandts in the tree.
 
-## Geographic distribution
-
-The surname (across all spellings) has its highest density in **Estonia**, consistent with the Baltic German community. In the broader world it is rare — Forebears lists *Eiland* as a surname found primarily in the United States and South Africa (likely different origin families), but the *Eylandt* form with the archaic *-dt* ending is essentially exclusive to the Baltic German population.
-
----
-
-## In this tree
-
-The Eylandt family connects to the main line through **[Emilie Ida Eylandt](../people/emilie-ida-eylandt.md)**, who was born and died in Tallinn. She married **[Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md)** (the Domschloßvogt), and their daughter [Olga Caroline Erbe](../people/olga-caroline-erbe.md) married [Marc Francois Stump](../people/marc-francois-stump.md). The Eylandt–Busse parents (Emilie's parents) married in **Viljandi** in 1799.
-
-With twenty-three people in the tree, the Eylandt/Eiland cluster is one of the densest surname groups outside the core patrilines — a reflection of the tight, endogamous nature of Baltic German civic society, where the same families intermarried across generations within the Tallinn Dome congregation and the guild system.
-
----
+Their daughter Emilie was born in Tallinn in 1812 and died there in 1872. Her marriage took her from a craftsman's family into the educated professional world of the [Erbes](surname-erbe.md). Emilie's daughter [Olga Caroline Erbe](../people/olga-caroline-erbe.md) married the Swiss teacher [Marc François Stump](../people/marc-francois-stump.md), and their son Étienne became a dentist in Tehran.
 
 ## Related
 
-- Story: [Stump — Thurgau & Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md)
-- Surname: [Erbe](surname-erbe.md) — the family the Eylandts married into
-- Surname: [Stump](surname-stump.md) — the Swiss family connected through the Erbe marriage
+- [The Swiss and Baltic story](../stories/stump-thurgau-tallinn-baltic-line.md)
+- Surnames: [Erbe](surname-erbe.md) and [Stump](surname-stump.md)
 
-### See also
-
-- [Forebears — Eiland](https://forebears.io/surnames/eiland)
-- [Wikisource — Etymological Dictionary of the German Language: Eiland](https://en.wikisource.org/wiki/An_Etymological_Dictionary_of_the_German_Language/Annotated/Eiland)
+On the name itself: [Forebears](https://forebears.io/surnames/eiland) and an [etymological dictionary of German](https://en.wikisource.org/wiki/An_Etymological_Dictionary_of_the_German_Language/Annotated/Eiland).

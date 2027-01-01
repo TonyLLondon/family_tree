@@ -28,7 +28,7 @@ transcribed_by: FMP transcript (Tony Lewis, April 2026)
 
 ## Notes
 
-Margaret Griffiths was the eldest child of [Thomas Griffiths](../../people/thomas-griffiths.md) and [Anne Morgan](../../people/anne-morgan.md). She appeared on the [1861 census](../1861-census-griffiths-household-aberdare-rg09-4068/transcription.md) aged 6, a scholar, living at Clive Place, Cwmdare, Aberdare. She died at age 8 and was buried at the parish church of St Fagan's.
+Margaret Griffiths was the eldest child of [Thomas Griffiths](../../people/thomas-griffiths.md) and [Anne Morgan](../../people/anne-morgan.md). She appeared on the [1861 census](../1861-census-griffiths-household-aberdare/transcription.md) aged 6, a scholar, living at Clive Place, Cwmdare, Aberdare. She died at age 8 and was buried at the parish church of St Fagan's.
 
 Her residence is given as **"Clive St, Mile St"** — confirming the family was still at the same Clive Street address.
 

@@ -108,7 +108,7 @@
       "dateLabel": "16 April 1903",
       "place": "Yverdon, Switzerland",
       "title": "Father Marc dies",
-      "summary": "Marc François Stump died at 1.30 a.m. on 16 April 1903 at rue Haldimand in Yverdon, aged 69, of kidney cancer. Étienne declared the death the same day and signed the civil act. Le Peuple of 18 April printed the same 16 April date in the town death list. The Tallinn digest’s 3 April and the Journal d'Yverdon notice’s printed 19 April both yield to the register.",
+      "summary": "Marc François Stump died at half past one in the morning at rue Haldimand 36 in Yverdon, aged 69, of kidney cancer. Étienne reported the death the same day and signed the register. Le Peuple gave the same date. The Tallinn parish book has 3 April, which is the same day in the old Russian calendar. The Journal d'Yverdon printed 19 April by mistake.",
       "status": "confirmed",
       "href": "/sources/1903-yverdon-civil-death-marc-stump",
       "hrefLabel": "Yverdon civil death act"
@@ -119,7 +119,7 @@
       "dateLabel": "18 April 1903",
       "place": "Yverdon, Switzerland",
       "title": "Named in Yverdon for his father’s funeral",
-      "summary": "The Journal d'Yverdon listed M. Etienne Stump, à Yverdon, with his brother Roger in Moscow and the Trey-Stump household in Wolmar. Family memory later placed the first news of a Persian dental post at a Swiss railway station; that story remains oral.",
+      "summary": "The Journal d'Yverdon listed Mr Etienne Stump, in Yverdon, with his brother Roger in Moscow and his sister's household at Wolmar. Family memory says he first heard of a dental post in Persia at a Swiss railway station; no document records it.",
       "status": "confirmed",
       "href": "/sources/1903-journal-yverdon-marc-stump-death-notice",
       "hrefLabel": "Yverdon death notice"
@@ -129,10 +129,10 @@
       "date": "1904-01-29",
       "dateLabel": "Late January 1904",
       "place": "New York",
-      "title": "Hired as Atabak’s dentist",
-      "summary": "Mohsen Sayyah, citing Mahmoud Najm-Abadi, wrote that Atabak hired Dr Eshtomp in New York as his personal dentist while travelling in America with Mokhber al-Saltaneh Hedayat. The held America-chapter pages put the party in Honolulu on 16 January, in San Francisco on 5 Dhu al-Qaʿda, on the rails from 24 January, and arriving in New York at night, about the end of January, and sailing for Europe the next day; Hedayat says their New York tour was only the drive from hotel to port. Those pages do not name a dentist.",
+      "title": "Said to have been hired in New York",
+      "summary": "Mohsen Sayyah, citing Mahmoud Najm-Abadi, wrote that the former grand vizier Atabak hired Dr Eshtomp in New York while touring America with Mokhber al-Saltaneh Hedayat. Hedayat's travel book puts the party in Honolulu on 16 January and San Francisco on 5 Dhu al-Qaʿda, then on the railway from 24 January. They reached New York one night at about the end of the month and sailed the next day. He names no dentist.",
       "status": "reported",
-      "href": "/sources/corpus/hedayat-safarnameh-makkeh-1904-america-chapter/translation-america-chapter.en.md",
+      "href": "/sources/hedayat-safarnameh-makkeh-1904-america-chapter",
       "hrefLabel": "Hedayat America chapter"
     },
     {
@@ -152,7 +152,7 @@
       "dateLabel": "22 September 1909",
       "place": "Tehran",
       "title": "Advertising in Tehran as court dentist",
-      "summary": "A later dental-history article quotes an Iran-e Now advertisement of 6 Ramadan 1327 in which Dr Stump, back from the summer quarters, offered hours on Qazakhaneh Street near the late Atabak’s stable. Harvard’s clipping of that issue dates it 22 September 1909.",
+      "summary": "A later article quotes an advertisement in Iran-e Now of 6 Ramadan 1327. Dr Stump, back from the summer quarters, offered hours on Qazakhaneh Street near the late Atabak’s stable. Harvard’s clipping of that issue is dated 22 September 1909.",
       "status": "reported",
       "href": "/sources/dandane-mirsaeedi-eshtomp",
       "hrefLabel": "Dandane dental-history notes"
@@ -163,7 +163,7 @@
       "dateLabel": "1909",
       "place": "Tehran",
       "title": "Marries Henriette Bottin",
-      "summary": "The family chart and a 1909 album page place the first marriage, to Henriette Louise Bottin, in 1909. FamilySearch, the Iran Press Archive, and the online French consular finding aids hold no marriage act for the couple.",
+      "summary": "The family chart and an album page marked 1909 give the year of his marriage to Henriette Louise Bottin, and a family tree gives the place. No marriage register has been found.",
       "status": "reported",
       "href": "/sources/etienne-stump-henriette-bottin-fs-marriage-search-2026",
       "hrefLabel": "Marriage-register search"
@@ -194,9 +194,9 @@
       "id": "arrest-1915",
       "date": "1916-02-10",
       "dateLabel": "February 1916",
-      "place": "Vardavard, Karaj–Tehran road",
-      "title": "Detained by Russian forces",
-      "summary": "Russian patrols seized Stump with the Ottoman ambassador and the Austrian military attaché. He was sent toward Qazvin and soon released.",
+      "place": "Near Karaj, west of Tehran",
+      "title": "Seized by Russian soldiers",
+      "summary": "Russian soldiers seized Étienne at the hunting lodge of Captain Halter, the Austrian military attaché, with the Ottoman ambassador and a German professor. One account puts the arrest at Vardavard, on the road to Tehran. One history says he was taken to Qazvin and soon released as a Swiss citizen; another account has him marched north with the ambassador.",
       "status": "reported",
       "href": "/sources/irdc-eshtomp-wwi-arrest-1915-1351",
       "hrefLabel": "Arrest transcripts"
@@ -218,7 +218,7 @@
       "dateLabel": "c. 1917",
       "place": "Tehran",
       "title": "Daughter Irene born",
-      "summary": "Irene Stump, Loulou in family speech, was born about 1917. The vault has the year only.",
+      "summary": "Irene Stump, called Loulou in the family, was born about 1917. Only the year is known.",
       "status": "reported",
       "href": "/people/irene-stump",
       "hrefLabel": "Irene Stump"
@@ -229,7 +229,7 @@
       "dateLabel": "26 September 1918",
       "place": "Tehran",
       "title": "Cabinet contracts him for a dental-school building",
-      "summary": "The Council of Ministers approved 1,300 tomans for Dr Eshtomp, dentist, to finish rebuilding the ruined guardhouse opposite the British Embassy as a dental school.",
+      "summary": "The Council of Ministers approved a contract of 1,300 tomans for Dr Eshtomp to finish rebuilding a ruined state guardhouse opposite the British Embassy as a school of dentistry.",
       "status": "confirmed",
       "href": "/sources/davoudabadi-1297-eshtomp-dental-school",
       "hrefLabel": "Cabinet minute"
@@ -273,7 +273,7 @@
       "dateLabel": "5 November 1924",
       "place": "Tehran",
       "title": "Third prize in a Pahlavi horse race",
-      "summary": "Pahlavi page 10 printed Dr Eshtomp as third in round 14, the spring banner for broodmares. The masthead on that page is issue 39, the same issue as the athletics report. IRDC catalogues the hit as 2 Ordibehesht 1303.",
+      "summary": "Dr Eshtomp's horse was third in round 14, the spring banner for broodmares. The result is on page 10 of Pahlavi no. 39, the issue that also reports the athletics.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Pahlavi racing notice"
@@ -291,22 +291,22 @@
     },
     {
       "id": "fisherabad-fifth",
-      "date": "1925-08-13",
-      "dateLabel": "13 August 1925",
+      "date": "1925-10-14",
+      "dateLabel": "14 October 1925",
       "place": "Fisherabad, Tehran",
       "title": "Named on a Fisherabad boundary notice",
-      "summary": "Iran printed the fifth publication of a registration notice whose western boundary was the garden and mansion of Dr Eshtomp.",
+      "summary": "The newspaper Iran printed the fifth notice of a neighbour's property registration. It gives the western boundary as the garden and mansion of Dr Eshtomp.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329",
       "hrefLabel": "Fisherabad notices"
     },
     {
       "id": "jamshidiyeh-swim-1925",
-      "date": "1925-10-17",
-      "dateLabel": "17 October 1925",
+      "date": "1925-10-18",
+      "dateLabel": "18 October 1925",
       "place": "Jamshidiyeh, Tehran",
       "title": "Named as a swimming judge again",
-      "summary": "Shafaq-e Sorkh no. 391 listed Dr Eshtomp and Wahrenkampf among the judges for the Jamshidiyeh swimming meet.",
+      "summary": "Shafaq-e Sorkh no. 391 listed Dr Eshtomp and Wahrenkampf among the judges of a swimming contest at the Jamshidiyeh pool.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Shafaq-e Sorkh swimming notice"
@@ -317,7 +317,7 @@
       "dateLabel": "13 November 1925",
       "place": "Fisherabad, Tehran",
       "title": "Named on the sixth Fisherabad notice",
-      "summary": "Iran reprinted the same Fisherabad registration notice, again placing Dr Eshtomp’s garden and mansion on the western boundary.",
+      "summary": "Iran printed the sixth notice of the same registration, with Dr Eshtomp’s garden and mansion again on the western boundary.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-boundaries-mahmoudieh-1304-1329",
       "hrefLabel": "Fisherabad notices"
@@ -339,7 +339,7 @@
       "dateLabel": "11 May 1927",
       "place": "Tehran",
       "title": "Booked on a Junkers sightseeing flight",
-      "summary": "Iran announced a Junkers flight around Tehran in honour of Baron von Ribbentrop. Dr Eshtomp and his wife were listed among the passengers. The Persian line is دکتر اشتمپ و خانم ایشان; the paper gives no given name for the wife.",
+      "summary": "Iran announced a Junkers flight around Tehran in honour of a German diplomat, Baron von Richthofen. Dr Eshtomp and his wife were to be aboard. An earlier reading made the baron von Ribbentrop; the copy of the page is too small to be certain. The Persian line is دکتر اشتمپ و خانم ایشان, and the paper gives no name for the wife.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Iran flight notice"
@@ -354,6 +354,17 @@
       "status": "reported",
       "href": "/sources/irdc-etienne-stump-dental-magazine-1344",
       "hrefLabel": "Sayyah memoir"
+    },
+    {
+      "id": "ettelaat-ahmadshah-1968",
+      "date": "1928-03-20",
+      "dateLabel": "About March 1928",
+      "place": "Tehran",
+      "title": "Sues the former Shah",
+      "summary": "Dr Eshtomp and Haj Morteza Khan claimed money from the deposed Ahmad Shah, called Sultan Ahmad Mirza. They said his address was unknown. Moʿazzaz al-Saltaneh answered that he was at the Majestic Hotel in Paris. Ettelaʿat reprinted the story on 19 March 1968, in its column of news from forty years before.",
+      "status": "confirmed",
+      "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
+      "hrefLabel": "Ettelaʿat, reprinted 1968"
     },
     {
       "id": "afshir-boundary",
@@ -372,7 +383,7 @@
       "dateLabel": "c. 1929",
       "place": "Tehran",
       "title": "Son Jean born",
-      "summary": "Jean Stump was born about 1929, the last child on the Henriette household chart. The year is marked with a query on that chart.",
+      "summary": "Jean Stump, the youngest child, was born about 1929. The family chart puts a question mark beside the year.",
       "status": "reported",
       "href": "/people/jean-stump",
       "hrefLabel": "Jean Stump"
@@ -383,7 +394,7 @@
       "dateLabel": "8 November 1929",
       "place": "Tehran",
       "title": "International College of Dentists fellowship",
-      "summary": "The faculty-journal facsimile is made out to E. M. Stump, Teheran, and dated 8 November 1929, which agrees with the 1308 given in later Persian summaries.",
+      "summary": "The certificate, printed in the dental faculty's journal, is made out to E. M. Stump, Teheran, Persia, and dated 8 November 1929.",
       "status": "confirmed",
       "href": "/sources/irdc-etienne-stump-dental-magazine-1344",
       "hrefLabel": "Diploma facsimile"
@@ -426,8 +437,8 @@
       "date": "1942-07-13",
       "dateLabel": "13 July 1942",
       "place": "Tehran",
-      "title": "Named in the Mokhtar–Yani litigation report",
-      "summary": "Eqdam reported that Yessayi Yani had won a suit against Dr Eshtomp, and that Mokhtar’s circle pressed Yani to abandon the judgment.",
+      "title": "Named in the Mokhtar affair",
+      "summary": "Eqdam reported that Yessayi Yani had won a lawsuit against Dr Eshtomp. The police commander Mokhtar then had Yani arrested, and he was pressed to make peace with the dentist.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Eqdam report"
@@ -460,7 +471,7 @@
       "dateLabel": "1 November 1951",
       "place": "Tehran",
       "title": "Dies",
-      "summary": "Aged 71. The service is held at the Protestant church in Tehran and the family announces the death in Geneva on 7 November. Iranian notices settle the estate the following spring.",
+      "summary": "He died aged 71. The service was held at the Protestant church in Tehran, and the family announced the death in Geneva on 7 November.",
       "status": "confirmed",
       "href": "/people/etienne-stump",
       "hrefLabel": "Person page"
@@ -471,21 +482,10 @@
       "dateLabel": "8 March–11 May 1952",
       "place": "Tehran",
       "title": "Estate notices name Irene Margaret Doré as sole heir",
-      "summary": "Heirship notices in Asr, the official gazette, and Iran named Banu Irene Margaret Doré Eshtomp as the deceased’s daughter and only heir.",
+      "summary": "Court notices in Asr, the official gazette and Iran named Banu Irene Margaret Doré Eshtomp as the late doctor’s daughter and only heir.",
       "status": "confirmed",
       "href": "/sources/irdc-eshtomp-estate-notices-1330-1331",
       "hrefLabel": "Heirship notices"
-    },
-    {
-      "id": "ettelaat-ahmadshah-1968",
-      "date": "1968-03-19",
-      "dateLabel": "19 March 1968",
-      "place": "Tehran",
-      "title": "Named in a reprinted Ahmad Shah cash suit",
-      "summary": "Ettelaʿat of 29 Esfand 1346 reprinted a notice that Dr Eshtomp and Haj Morteza Khan had sued Sultan Ahmad Mirza for cash. Moʿazzaz al-Saltaneh answered that the former shah was living at the Majestic Hotel in Paris.",
-      "status": "confirmed",
-      "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
-      "hrefLabel": "Ettelaʿat suit notice"
     },
     {
       "id": "sepid-o-siah-1972",
@@ -504,7 +504,7 @@
       "dateLabel": "5 June 1974",
       "place": "Tehran",
       "title": "Remembered as a brewer at a national exhibition",
-      "summary": "Vahid no. 32 printed court memoirs in which an English dentist named Dr Eshtomp displayed bottled beer from a brewery in Hijdih, Shemiran, at the national goods exhibition on Sepah Avenue.",
+      "summary": "Court memoirs in Vahid no. 32 tell how a dentist named Dr Eshtomp, there called English, showed bottled beer at the national goods exhibition on Sepah Avenue. His brewery was at Majidieh in Shemiran.",
       "status": "reported",
       "href": "/sources/irdc-eshtomp-press-notices-1303-1353",
       "hrefLabel": "Vahid beer memoir"

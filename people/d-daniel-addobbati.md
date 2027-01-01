@@ -2,7 +2,7 @@
 name: D. Daniel Addobbati
 treeId: I33
 gedcom: "@I33@"
-born: 1651
+born: BEF 1651
 sex: male
 father: d-ivanes-baptista-addobbati
 children:
@@ -11,20 +11,20 @@ children:
 
 # D. Daniel Addobbati
 
-**D. Daniel Addobbati**, born about 1651, is the bridge in Sabalich’s précis between a Bergamo notary’s line and the *capitano dei corrazieri* who will father the Adriatic trio. The 1745 testimonial lists him plainly—“D. Daniel (1651)”—as one bead on a string read aloud in the Major church in September 1745.
+Daniel Addobbati of Bergamo comes between a line of notaries and the cavalry captain whose sons settled at Zara. All that is known of him is his place in [a pedigree read at Bergamo on 6 September 1745](../sources/corpus/sabalich-guida-zara/reference.md). Giuseppe Sabalich, who printed a summary in 1897, gives him one line: "D. Daniel (1651)".
 
-His son was Ioanes. The name of his wife has not been found, and the parish books of Bergamo are the place to look for it.
+The year is probably that of a record that named him. The same list gives his father as a notary in 1630, so Daniel may have been born well before 1651.
 
 ## Family
 
-- Father: [D. Ivanes Baptista Addobbati](d-ivanes-baptista-addobbati.md).
-- Children: [D. Ioanes Addobbati](d-ioanes-addobbati.md).
+- Father: [D. Ivanes Baptista Addobbati](d-ivanes-baptista-addobbati.md)
+- Son: [D. Ioanes Addobbati](d-ioanes-addobbati.md)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 503:** “D. Daniel (1651)” — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Tree id:** **I33**, union F18; [FamilySearch collaborative tree](../sources/corpus/fs-tree-addobbati-zadar/reference.md) (GW5D-Y6X); [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Sabalich, *Guida archeologica di Zara* (1897), p. 503: [text](../sources/corpus/sabalich-guida-zara/)
+- Other researchers' trees: [FamilySearch](../sources/corpus/fs-tree-addobbati-zadar/reference.md) and [Meazza](../sources/corpus/geneanet-meazza-addobbati/reference.md)
 
 ## Open questions
 
-- Who was his wife?
+- Who was his wife? The parish registers of Bergamo are the place to look for her.

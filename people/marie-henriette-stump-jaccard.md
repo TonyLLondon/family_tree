@@ -43,7 +43,6 @@ Marie died at Yverdon on 5 April 1908, aged 66, after a short illness. Her death
 - Apartment to let, rue des Remparts 6, *Journal d'Yverdon*, March 1890 (Scriptorium item `312821`).
 - [Deaths posted at Yverdon, April 1908](../sources/corpus/1908-journal-yverdon-deces-april/reference.md).
 - Born 13 February 1842 and baptised at Erlen on 10 April 1842, to Jacob Stump and Jeanne Bénigne (FamilySearch record `66JD-K2HK`, noted on [Marc's page](marc-francois-stump.md)).
-- **Tree id:** **I750**.
 
 ## Open questions
 

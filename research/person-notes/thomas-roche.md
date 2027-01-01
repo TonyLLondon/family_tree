@@ -60,3 +60,11 @@ Working notes moved from the [person page](../../people/thomas-roche.md) during 
 - **Thomas's birth year:** the Life section gives about 1769; the siblings table gives ~1768.
 - **Philip Roche:** the Open questions mention a brother Philip Roche interred in 1797, who is not in the siblings list.
 - **Wife's name:** the 1796 marriage index gives "Catherine," while the page uses "Hellen" throughout.
+
+## Added 31 December 2026
+
+- The page listed John and Richard as Thomas's full brothers. Burke puts them with the first marriage. The five sisters the 2018 article leaves unnamed are Anne, Mary, Sarah, Hellen and Anastasia.
+- The birth of a child in July 1828 is off the page. Hellen was then about 56, so it was not hers.
+- William M.P.: Burke 1833 has him unmarried, and the 2018 article says he died unmarried and childless. Burke 1912 has "m. the dau. of Dillon, and d. in Limerick 1850, having by her had issue", with descendants at Great Yarmouth and Detroit. Not resolved.
+- The marriage index gives Dingle as the residence. The old open question said Limerick.
+- The *Wexford Independent* of 1867 on "the late Thomas Roche, Esq." is about another man.

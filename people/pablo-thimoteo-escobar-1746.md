@@ -15,23 +15,17 @@ children:
 
 # Pablo Thimoteo Escobar
 
-**Pablo Thimoteo Escobar** was christened on **25 January 1746** at **El Sagrario**, Santiago. The baptism index names his parents as **[Pablo Escobar](pablo-escobar-1746.md)** and **[Antonia Oruna](antonia-oruna-i713.md)** ([baptism index](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md)).
+Pablo Thimoteo Escobar was baptised at El Sagrario, in the centre of Santiago, Chile, on 25 January 1746. The index names his parents as [Pablo Escobar](pablo-escobar-1746.md) and [Antonia Oruna](antonia-oruna-i713.md).
 
-The 1786 Petorca baptism of **[Teodoro Escobar](teodoro-escobar-1786.md)** names the father only as **Pablo Escobar**. The published tree places this 1746 man in that father’s slot, with the link marked unconfirmed.
+The family tree makes him the husband of [Rosa Segura](rosa-segura-i711.md) and the father of [Teodoro Escobar](teodoro-escobar-1786.md), baptised at Petorca in 1786. That baptism calls the father only Pablo Escobar, so he may have been another man.
 
-## Family
-
-- Father: [Pablo Escobar](pablo-escobar-1746.md).
-- Mother: [Antonia Oruna](antonia-oruna-i713.md).
-- Wife: [Rosa Segura](rosa-segura-i711.md), on the published tree.
-- Son: [Teodoro Escobar](teodoro-escobar-1786.md), unconfirmed identification.
+He is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). This Escobar family was once placed in her line. The baptism of her grandmother [Soraida](zoraida-escobar-i351.md) names a different father.
 
 ## Evidence
 
-- Baptism, El Sagrario, Santiago, 25 January 1746 — [corpus](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md).
-- Tree id **I746**.
+- [Baptism at El Sagrario, Santiago, 1746](../sources/corpus/pablo-thimoteo-escobar-baptism-1746/reference.md), seen in an index only
+- [Baptism of Theodoro Escobar, Petorca, 1786](../sources/corpus/theodoro-escobar-baptism-1786/reference.md), seen in an index only
 
 ## Open questions
 
-- A marriage or later record joining Pablo Thimoteo to Rosa Segura.
-- Parish images for both baptisms.
+- Is there a marriage or other record that joins Pablo Thimoteo with Rosa Segura?

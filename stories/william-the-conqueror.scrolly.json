@@ -2,10 +2,23 @@
   "hero": {
     "title": "From the Conqueror to Los Gatos",
     "subtitle": "Twenty-nine generations from William of Normandy to Archer and Sloan Lewis",
-    "era": "1066 – today"
+    "era": "885 – today",
+    "image": "media/context/conqueror-line/william-lifts-helmet-bayeux.jpg",
+    "focal": [
+      0.5,
+      0.05
+    ]
   },
-  "scrollyStepCount": 11,
+  "scrollyStepCount": 12,
   "steps": [
+    {
+      "era": "885 – 1035",
+      "media": {
+        "src": "media/context/conqueror-line/rollo-roll-of-dukes.jpg",
+        "alt": "A bearded man in a hat, in a round frame with his name",
+        "caption": "Rollo, \"first duke of Normandy\", from a medieval roll of the dukes"
+      }
+    },
     {
       "era": "1028 – 1087",
       "media": {

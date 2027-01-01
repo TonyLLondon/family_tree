@@ -9,10 +9,15 @@ children:
 
 # Philip Glascock
 
-**Philip Glascock** of **Bishop's Stortford**, Hertfordshire, is named as the father of the [Abraham Glascock](abraham-glascock-i604.md) baptised there on **16 February 1703**. His own birth, marriage and death are not yet known.
+Philip Glascock of Bishop's Stortford, Hertfordshire, is known as the father of an [Abraham Glascock](abraham-glascock-i604.md) baptised at St Michael's there on 16 February 1703. His own birth, marriage and death have not been found.
 
-That the 1703 child is the Abraham who married in 1733 is inferred from the name and place, so the link is marked unconfirmed. A second Abraham was baptised in 1724 to a Philip and Sarah. A family rarely reused a living child's name, so the 1724 baptism may belong to a different Philip, or the 1703 child may have died young.
+A second Abraham, the son of Philip and Sarah, was baptised in the town on 26 February 1724 and buried in 1725. Parents rarely gave a child the name of a living brother. Either the boy of 1703 had died by then, or the father of 1724 was another Philip.
+
+## Open questions
+
+- Did the Abraham of 1703 grow up to marry Jane Bawcock in 1733? The name, age and place fit, but the marriage entry does not name his father.
+- Was Sarah his wife in 1703? That baptism does not name the mother.
 
 ## Evidence
 
-- Index entry for the baptism, 16 February 1703, St Michael's, Bishop's Stortford; the register image has not been read — [Glascock family, Bishop's Stortford 1703–1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md).
+- [Glascock baptisms at Bishop's Stortford, 1703 to 1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md), from an index. The register pages have not been seen.

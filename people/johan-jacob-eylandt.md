@@ -27,17 +27,16 @@ He became a *Schneidermeister* (master tailor) and settled in Tallinn. There he 
 
 Maria Elisabeth died in February 1823, leaving him with children from toddlers to young adults. He survived her by eight years and died in Tallinn (Reval) on 7 August 1831. The parish where he was buried is not identified. It may have been St Nicholas, the Holy Spirit church or a suburban chapel.
 
-Their children, all baptised in Tallinn, were Carolina Helena (born 10 December 1800), Henrietta (23 April 1802), Elisabeth Antoinetta (29 June 1804), Paulina Amalia (16 August 1806), Carl Gottlieb (21 April 1808), [Emilie Ida](emilie-ida-eylandt.md) (20 March 1812), Therese Constana (17 December 1813), a second Carl Gottlieb (born 1816, died 14 March 1818), and Jakob (born 14 March 1820, died about 1865 at Dorogobuzh). Emilie Ida married [Hermann Eberhard Erbe](hermann-eberhard-erbe.md). A son, Johann Emil, is also listed, without dates, in tree family F142.
+Their children, all baptised in Tallinn, were Carolina Helena (born 10 December 1800), Henrietta (23 April 1802), Elisabeth Antoinetta (29 June 1804), Paulina Amalia (16 August 1806), Carl Gottlieb (21 April 1808), [Emilie Ida](emilie-ida-eylandt.md) (20 March 1812), Therese Constana (17 December 1813), a second Carl Gottlieb (born 1816, died 14 March 1818), and Jakob (born 14 March 1820, died about 1865 at Dorogobuzh). Emilie Ida married [Hermann Eberhard Erbe](hermann-eberhard-erbe.md). A son, Johann Emil, is also listed, without dates, in the family tree.
 
 ## Open questions
 
 - Guild records might show whether he trained as an apprentice in Lihula and when he was admitted as a master tailor in Tallinn.
 - Which Lutheran parish recorded his burial in 1831: St Nicholas, the Holy Spirit church or a suburban chapel?
-- Was Helene Pauline Eylandt (1819 to 1871, died 12 January 1871) another daughter? She may have been born after Therese Constana and before Maria Elisabeth died in 1823. See the [corpus reference](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md#helene-pauline-eÿlandt--burial).
+- Was Helene Pauline Eylandt (1819 to 1871, died 12 January 1871) another daughter? She may have been born after Therese Constana and before Maria Elisabeth died in 1823. See the [source notes](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md#helene-pauline-eÿlandt--burial).
 
 ## Evidence
 
 - [Marriage and children's baptisms, Estonia church books](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md)
 - [Archival references, Estonian National Archives](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md)
 - An online family profile, a secondary source, for dates, parentage and archival citations
-- Tree ids: I302, with families F142 and F143.

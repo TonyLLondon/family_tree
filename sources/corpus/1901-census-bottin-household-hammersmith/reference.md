@@ -8,7 +8,7 @@ page: "1"
 
 # 1901 Census — Bottin household, Hammersmith, London
 
-Enumeration **31 March 1901**. Household at **Blomfield Road**, **Hammersmith**, London (piece **RG 13/42**, page **1** on the local scan). The schedule shows **Fanny Bottin** (née Burgess) as head with her children; **Julien Bottin** is absent (documented in Tehran on arsenal work).
+Enumeration **31 March 1901**. Household at **11 Bloemfontein Road**, **Shepherd's Bush**, **Hammersmith** (the scan's file name says Blomfield Road; the page and the electoral register read Bloemfontein), London (piece **RG 13/42**, page **1** on the local scan). The schedule shows **Fanny Bottin** (née Burgess) as head with her children; **Julien Bottin** is absent (documented in Tehran on arsenal work).
 
 **Local scan:** [1901 census London Hammersmith Blomfield Road RG13-42 page 1 Bottin household.png](../../../media/docs/1901%20census%20London%20Hammersmith%20Blomfield%20Road%20RG13-42%20page%201%20Bottin%20household.png)
 

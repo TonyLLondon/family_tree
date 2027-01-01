@@ -28,11 +28,10 @@ The Jung surname was well established in Sulgen during the early eighteenth cent
 
 - Johannes Jung, baptised 1667 and died 1726, Sulgen: [reference](../sources/corpus/johannes-jung-baptism-1667/reference.md)
 - Baptism of Anna Margreth Jung, 5 April 1731, Sulgen, to Hanss Ulrich Jung and Margreth Mockh: [reference](../sources/corpus/anna-margaretha-jung-baptism-1731/reference.md)
-- Marriage of Hans Ulrich Jung and Margreth Mockh, naming Johannes Jung as his father and Johannes Mockh as her father. No corpus reference yet covers this marriage record.
+- Marriage of Hans Ulrich Jung and Margreth Mockh, naming Johannes Jung as his father and Johannes Mockh as her father. The record itself has not been filed here yet.
 
 ## Open questions
 
-- Is there a baptism record for Hans Ulrich that confirms his birth date and parents?
 - Where is his marriage to Margreth Mockh recorded, and on what date?
 - Did he have children besides Anna Margaretha?
 - When and where did he die, and where is he buried?

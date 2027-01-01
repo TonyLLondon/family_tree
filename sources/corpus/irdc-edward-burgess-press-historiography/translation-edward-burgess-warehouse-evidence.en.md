@@ -36,7 +36,7 @@ Only in ***Yadgar* 1324 p12** in the vault (not in *Kāveh* no. 6):
 
 **Primary gap:** The published **NYPL Burgess Persian Letters** transcript in corpus does **not** quote the boycott or night-warehouse episode. Wright’s “Shah forbade… Burgess imports” (citing Edward ~**1833**) is a **lighter** version — treat as related memory, not proof of the three-princes tableau.
 
-**Korf (Dec 2026):** RGO scan + excerpt bundle — [translation-tabriz-merchants-1834.en.md](../../korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md) · [reference](../../korf-vospominanie-o-persii-1834-1835-rgo/reference.md). **No** boycott / Ellis / night **анبار**; **printed pp. 122–123** list Tabriz English merchants **Борджесъ, Бономъ, Бикъ** with **1834** import turnover **790k** rub. Surname **Борджесъ** = **Burgess** (merchant context); does not confirm *Yadgar*’s Mohammad Shah tableau.
+**Korf (Dec 2026):** RGO scan + excerpt bundle — [translation-tabriz-merchants-1834.en.md](../korf-vospominanie-o-persii-1834-1835-rgo/translation-tabriz-merchants-1834.en.md) · [reference](../korf-vospominanie-o-persii-1834-1835-rgo/reference.md). **No** boycott / Ellis / night **анبار**; **printed pp. 122–123** list Tabriz English merchants **Борджесъ, Бономъ, Бикъ** with **1834** import turnover **790k** rub. Surname **Борджесъ** = **Burgess** (merchant context); does not confirm *Yadgar*’s Mohammad Shah tableau.
 
 ---
 
@@ -68,7 +68,7 @@ Raw JSON: `projects/irdc_harvest/runner/out/warehouse-*.json`.
 ## E. Priority acquisitions
 
 1. ~~***Kāveh*** no. 6 (new series)~~ — **Done** ([bundle](../kaveh-1921-ns-y2-no6-schindler/reference.md)): warehouse **legend** not in issue; only ***Yadgar***.
-2. ~~**Korf 1838**~~ — **Done** ([reference](../../korf-vospominanie-o-persii-1834-1835-rgo/reference.md)): merchant **Борджесъ** + **Bonham** + **Beck**, Tabriz **1834**; no warehouse episode.
+2. ~~**Korf 1838**~~ — **Done** ([reference](../korf-vospominanie-o-persii-1834-1835-rgo/reference.md)): merchant **Борджесъ** + **Bonham** + **Beck**, Tabriz **1834**; no warehouse episode.
 3. **FO / Ellis 1251** congratulatory mission — consular material naming Burgess at Tabriz ([wishlist/burgess-tna-persia.md](../../../sources/wishlist/burgess-tna-persia.md)).
 4. **NYPL Mss 431** — unread letters 1834–1836 for boycott/warehouse wording Wright may have used.
 5. **Unpublished Schindler → Taqizadeh** papers (if any survive in Berlin/Leipzig collections) — only path to prove whether *Yadgar* fairly extended Schindler or invented the princes scene.

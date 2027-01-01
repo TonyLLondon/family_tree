@@ -9,16 +9,8 @@ children:
   - morgan-morgans-llywel
 ---
 
-# Morgan (placeholder root)
+# Morgan, father of Morgan Morgans
 
-**Morgan** appears in the structured tree as husband of **Rachel** (`F244`) with **no dates or parish link** — a **placeholder** for the Welsh root couple behind several Aberdare **Morgan** lines. He is the same slot used for **pedigree collapse** with **[Lettice / Lettice Llywel](lettuce-llywel.md)** in the Lewis fan (see [ancestor tracker](../ancestor-tracker.md) and [the Centimorgan Morgans](../topics/the-centimorgan-morgans.md)).
+Morgan is known from one line in the register of Llywel in Breconshire. On [27 December 1776](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md) he and his wife [Rachel](rachel-i662.md) had a son baptised [Morgan Morgans](morgan-morgans-llywel.md). The boy's surname came from his father's first name, as was still usual in rural Wales.
 
-Treat every statement here as **provisional** until primary baptism or marriage records replace the GEDCOM stub.
-
-## Family
-
-- Wife: [Rachel](rachel-i662.md).
-
-## Evidence
-
-- [Baptism of his son Morgan Morgans, Llywel, 1776](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md): names the parents as Morgan and Rachel
+That son was probably the Morgan Morgans who had children of his own at Llywel in the 1790s, and from whom the [Lewises](samuel-lewis.md) of Aberdare probably descend. Neither step is proved, as [the story of the two Morgan lines](../topics/the-centimorgan-morgans.md) explains. Morgan's own surname, his age and his marriage are not known.

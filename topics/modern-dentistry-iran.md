@@ -1,79 +1,67 @@
 # Modern dentistry in Iran
 
-European-trained dentists introduced Western dental practice to Iran in the second half of the nineteenth century. **Dr Étienne Stump** — Swiss-born, American-trained, recruited in New York — became Ahmad Shah's personal dentist and one of the first to teach Iranian practitioners. He spent nearly half a century in Tehran, accumulating land, a medical practice, and a complicated legacy.
+European dentists brought Western dental practice to Iran in the second half of the nineteenth century. By the 1930s Tehran had a dental college, a licensing law and its first Iranian professors.
+
+One of ours was in the middle of this. [Étienne Stump](../people/etienne-stump.md) (1880–1951), a Swiss born in Tallinn and trained in Chicago, was dentist to Ahmad Shah and is named as the first teacher of dentistry at Tehran's first modern college. Two early plans for a dental school had his name on them. When a school opened at last, his rival was in charge.
 
 ![Étienne Stump, Henriette Bottin Burgess, and family](../media/images/portraits/etienne-stump-henriette-bottin-burgess-family.jpg)
 
----
+## The first European dentists
 
-## Three generations of foreign dentists
+For most people in nineteenth-century Persia a toothache meant a visit to the barber, the goldsmith or the druggist. The change began at court. In August 1856 the grand vizier asked the Persian envoy in Europe to engage a "reliable doctor for making substitute teeth". In 1860 the shah's physician, Dr Joseph Tolozan, brought a dental technician from Paris. The Persian sources call this man "Sāpīvafor". He stayed for many years, made dentures, taught others to make them, and was given the title Mosannen al-Saltana ([*Encyclopaedia Iranica*](../sources/corpus/iranica-dentistry/extracted.web.md)).
 
-Persian dental history typically identifies three waves of European dentists:
+Naser al-Din Shah also had a Swedish dentist, Dr Bertrand Hybenette. Persian writers count Étienne Stump, the Pole Dr Melczarski and the Armenian Dr Stepanian as the second generation, after Hybenette ([Persian article in English, section 1](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md)).
 
-| Generation | Dentist | Origin | Patron / Period |
-|------------|---------|--------|-----------------|
-| First | **Dr Hybenette** | Swedish | **Naser al-Din Shah** (mid-19th c.) |
-| First | **Tolozan** / **"Sāpīvafor"** (Mosannen al-Saltana) | French technician | Brought by grand vizier's envoy, **1856–1860**; dentures and teaching in Tehran |
-| Second | **Dr Étienne Stump** | Swiss (often misprinted as Austrian) | **Atabak-e A'zam**, then **Ahmad Shah** |
-| Second | **Dr Melczarski** | Polish | Contemporary and rival of Stump |
-| Second | **Dr Stepanian** | Armenian-Iranian | Trained locally; licensed 1921 |
+## Three qualified men
 
-The **Encyclopaedia Iranica** article on dentistry records: "Drs. Melczarski, a Pole, and Stump, an Austrian, arrived in Persia to treat patients and to train Persian dentists." The vault corrects the nationality: Stump was born in **[Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md)** (then Reval, Russian Empire) on **7 March 1880** to a Swiss family and held **Swiss** citizenship throughout his life. The "Austrian" label likely arose from confusion with his Baltic German milieu.
+When Dr Mohsen Sayyah returned to Tehran in 1306 (1927–28) and set up as a dentist, he found many people pulling teeth but judged only three to be properly qualified: Stump, Melczarski and Stepanian ([his memoir](../sources/corpus/irdc-etienne-stump-dental-magazine-1345/translation.en.md)).
 
-## Stump's arrival and career
+**Dr Harutiun Stepanian** was the first to arrive. He was born in Istanbul to an Armenian family, took his diploma in Philadelphia, and came to Iran in 1278 (1899–1900). He worked in Tabriz and then in Tehran, where he was [advertising "American style" dentistry in 1907](../sources/1907-habl-al-matin-tehran-dentist-notices.md). He died in 1333 (1954–55).
 
-The **Beytoote/Sayyah** synthesis and **Najm-Abadi** provide the clearest account of Stump's recruitment:
+**Dr Melczarski** was dentist to Reza Shah. Sayyah remembered a short, rather stout man of about fifty, a brilliant maker of dentures, who spoke Russian and German and struggled with a few words of Persian.
 
-- **1900–1902**: Stump writes that he came to Chicago late in 1900 and entered the **German-American Dental College**; he graduates in April 1902; the Illinois State Board **refuses a license** (30 April 1902); mandamus **dismissed**; on 21 August 1902 he accepts the ruling and seeks restitution from the college ([letter](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription-stump-letter.en.md); [*Dental Digest*](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription.md); [Tribune reprint](../sources/corpus/dental-register-stump-mandamus-1902/transcription.en.md)).
-- **1904**: **Atabak-e A'zam** (Amin al-Soltan) and **Mokhbar al-Saltaneh Hedayat** travel to New York; they hire Stump.
-- Stump arrives in Tehran and becomes **Atabak's personal dentist**. After the **assassination of Atabak** in **1907**, he stays on and transitions to serving **Ahmad Shah**.
-- His clinic stood at the intersection of **Manuchehri** and **Ferdowsi** streets; he maintained a garden at **Fisherabad–Iranshahr**.
-- **1916–1919**: Abolhassan Ebtehaj, boarding with two American women on Ala al-Dowleh Street, names the Swiss **Dr “Stump”**, Ahmad Shah’s dentist, among the visitors, and says he also went to Stump’s house for talk about science ([Ebtehaj pp. 6–7, 9](../sources/corpus/ebtehaj-khatirat-abolhassan/reference.md)).
-- **26 September 1918** (3 Mehr 1297): the Council of Ministers approved **1,300 tomans** for **Dr Eshtomp, dentist**, to finish rebuilding the ruined state guardhouse opposite the British Embassy as a dental school ([cabinet minute](../sources/davoudabadi-1297-eshtomp-dental-school.md)).
-- **August 1931**: James E. Baum, in *The Atlantic*, was sent by the Tehran legations to “a Swiss doctor, Stump,” in Persia almost thirty years and still in practice ([Baum](../sources/atlantic-1931-baum-stump-wild-ass.md)).
-- Press boundaries: *Iran*, Mordad and Aban **1304**, “garden and mansion of Dr Eshtomp” west of Monsieur Varne’s garden; *Majalleh-ye rasmi*, Khordad **1310**, “Eshtomp’s arch” north of Ala al-Dowleh ([Iran Press Archive](../sources/irdc-eshtomp-press-search-2026.md)).
+**Étienne Stump** came between the spring of 1903 and the spring of 1908.
 
-**Elgood** credits Stump as the **first dentistry teacher at the Dar al-Fonun** — though the exact dates and curriculum are not well documented.
+## Étienne's career
 
-## The rivalry with Melczarski
+Étienne reached Chicago late in 1900 and entered the German-American Dental College, which graduated him in April 1902. On 30 April the Illinois State Board refused him a licence, because it did not trust the college. He went to court to compel the Board and lost. On 21 August 1902 he wrote that he accepted the ruling and wanted his money back from the college ([his letter](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription-stump-letter.en.md); [the court papers](../sources/corpus/1902-dental-digest-etienne-stump-mandamus/transcription.md); [the *Tribune* report](../sources/corpus/dental-register-stump-mandamus-1902/transcription.en.md)).
 
-**Dr Mohsen Sayyah**, in a memoir printed in 1965–66, recalls finding only **three qualified dentists** in Tehran when he returned there in 1306 (1927–28), Stump among them. The others were Melczarski and Stepanian. The relationship with **Melczarski** was competitive:
+In the story told in Tehran, the former grand vizier Atabak-e A'zam (Amin al-Soltan) hired him in New York in 1904, while travelling with the statesman Mokhber al-Saltaneh Hedayat, and made him his personal dentist. The tour was real, but [Hedayat's account of it](../sources/corpus/hedayat-safarnameh-makkeh-1904-america-chapter/translation-america-chapter.en.md) names no dentist. After Atabak was assassinated in 1907 Étienne stayed on, and became dentist to Ahmad Shah.
 
-- **1916 (1334 AH)**: Stump and Stepanian jointly proposed a dental school to the **Ministry of Education** — a proposal that predates the founding of the school eventually established under Melczarski's leadership. Secondary syntheses cite National Archives file **297/34821** for that paper; the file has not been read here ([Dandane card](../sources/dandane-mirsaeedi-eshtomp.md)). In January 1924 a Ministry of Education notice in the press said it had not yet managed to found a dental school, and called unlicensed dentists to an examination instead. The **1918** cabinet minute above is a separate, read decision: money to rebuild a guardhouse as a school.
-- Sayyah records that after a law of **1310** (1931) the Minister of Education invited Melczarski, Stump and Sayyah to form an examining board. Because of the bad feeling between Stump and Melczarski, Stump asked to be excused from the sittings, and Dr Musa Feyz took his place ([memoir](../sources/corpus/irdc-etienne-stump-dental-magazine-1345/translation.en.md)).
+His surgery stood on Ala al-Dowleh Street, now Ferdowsi Street, at the corner of Manuchehri and near the end of Lalezar. The politician Seyyed Mohammad Kamareh'i went there often between 1917 and 1920, walking past the house of Moshir al-Dowleh, and always found it packed. Étienne's assistant, Monsieur Gol, offered him a set of the new porcelain teeth for 35 tomans ([Persian article, section 5](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md)).
 
-The **TUMS Faculty of Dentistry** historical booklet acknowledges Stump's role in the institutional narrative.
+Abolhassan Ebtehaj, later a banker, lodged with two American women between 1916 and 1919, met him there, and went to his house to hear talk of science ([Ebtehaj's memoirs, pp. 6–7 and 9](../sources/corpus/ebtehaj-khatirat-abolhassan/reference.md)).
 
-## The Kamareh'i account (1917–1920)
+In February 1916 Russian soldiers arrested him with the Ottoman ambassador and the Austrian military attaché. One account places this at Vardavard, on the road to Karaj, and says that he was taken to Qazvin and soon freed because he was Swiss ([the accounts in English](../sources/corpus/irdc-eshtomp-wwi-arrest-1915-1351/translation.en.md)).
 
-**Kamareh'i** records Stump in this period as running a busy practice at the end of **Lalezar** street, near **Moshir al-Dowleh**. He employed an assistant named **Monsieur Gol**. A full set of porcelain teeth cost **35 tomans**.
+He was still at work in August 1931, when *The Atlantic* described "a Swiss doctor, Stump", who had lived in Persia for almost thirty years ([James E. Baum's article](../sources/atlantic-1931-baum-stump-wild-ass.md)). By then he was rich. He had a large garden between Fisherabad and Iranshahr streets, which neighbours' property notices of 1925 used as a landmark. A gazette of June 1931 mentions "Eshtomp's arch" on Ala al-Dowleh Street ([press notices](../sources/irdc-eshtomp-press-search-2026.md)). He later owned the old royal garden of [Mahmoudieh](mahmoudieh-house.md), north of the city, where he lived in a grand villa and farmed.
 
-## World War I incident
+## The struggle for a dental school
 
-In **February 1916**, Stump was **arrested** alongside the Ottoman ambassador and an Austrian military attaché at **Vardavard** and taken to **Qazvin**. He was released after establishing his **Swiss** nationality — a distinction that saved him from internment.
+The historian Cyril Elgood wrote that Étienne came as the shah's dentist and was chosen as the first teacher of dentistry in the medical school of the Dar al-Fonun, Tehran's first modern college. The passage, [quoted in the same article](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md), gives no dates.
 
-## The Mahmoudieh connection
+Later histories say that in 1334 of the Islamic calendar (about 1916) Étienne and Stepanian sent the Ministry of Education a plan for a dental school, with a curriculum and a site. They cite file 297/34821 in the National Archives of Iran, which [has not been read](../sources/dandane-mirsaeedi-eshtomp.md). Nothing came of the plan.
 
-Sayyah also records that Stump built a "magnificent villa in old [Mahmoudieh](mahmoudieh-house.md) between Tajrish and Evin," with valuable antiques and carpets. He purchased a large portion of the estate from **Mohammad Hossein Amin al-Zarb** and farmed the land. After his death in **1951**, the heirs subdivided the property into the modern Mahmoudieh neighbourhood.
+A second attempt got further. On 26 September 1918 (3 Mehr 1297) the cabinet approved 1,300 tomans for "Dr Eshtomp, dentist" (his name is usually written اشتمپ in Persian) to finish rebuilding a ruined state guardhouse opposite the British Embassy as a school of dentistry ([cabinet minute](../sources/davoudabadi-1297-eshtomp-dental-school.md)). Yet in January 1924 the ministry announced that it had still not managed to found one, and called unlicensed dentists to an examination instead ([notes on the notice](../sources/dandane-mirsaeedi-eshtomp.md)).
+
+The law was tightening meanwhile. From 1921 only people licensed by the Ministry of Education could practise. The college itself opened in 1930, attached to the medical college, with fifteen students and a five-year course. Melczarski was its first director and Sayyah his deputy. Sayyah took over in 1934, the year it became part of the new Tehran University, and in 1956 he was first dean of a separate dental faculty (*Encyclopaedia Iranica*).
+
+## The quarrel with Melczarski
+
+Étienne and Melczarski did not get on, and it cost Étienne his place in all this. After a law of 1310 (1931) the Minister of Education asked Melczarski, Stump and Sayyah to examine dentists who had no diploma. Étienne asked to be excused from the sittings, and Dr Musa Feyz took his place. By October the examiners were Melczarski, Sayyah, Stepanian and a Dr Griaev ([press report](../sources/dandane-mirsaeedi-eshtomp.md)).
+
+He did not miss much. Sayyah recalled that the examinations became a farce: every candidate claimed more than ten years' experience, and he could not remember one who failed.
 
 ## Family
 
-- **[Étienne Stump](../people/etienne-stump.md)** (1880–1951)
-- First wife: **[Henriette Bottin](../people/henriette-bottin.md)**, daughter of **[Julien Bottin](../people/julien-bottin.md)** and **[Fanny Burgess](../people/fanny-burgess.md)**
-- Second wife: **[Vera Obolensky](../people/vera-obolensky.md)** (née Nemtchinova), Russian émigré
+Étienne's first wife was [Henriette Bottin](../people/henriette-bottin.md), daughter of [Julien Bottin](../people/julien-bottin.md) and [Fanny Burgess](../people/fanny-burgess.md). His second was [Vera Obolensky](../people/vera-obolensky.md), born Nemtchinova, a Russian émigrée. The family's story is told in [Saginian, Burgess, Bottin and Stump](../stories/saginian-burgess-bottin-stump.md).
 
-## Sources
+## Evidence
 
-| Source | Location |
-|--------|----------|
-| Encyclopaedia Iranica — "Dentistry" | [full record](../sources/corpus/iranica-dentistry/) |
-| Beytoote / Sayyah / Najm-Abadi synthesis | [Beytoote source record](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/) · [translation](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/translation.en.md) |
-| Hamshahri — Mahmoudieh / Stump (2022) | [source card](../sources/hamshahri-mahmoudieh-stump.md) · [translation](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md) |
-| Cabinet minute, 3 Mehr 1297 | [source card](../sources/davoudabadi-1297-eshtomp-dental-school.md) |
-| Iran Press Archive — اشتمپ | [source card](../sources/irdc-eshtomp-press-search-2026.md) |
-| Baum, *The Atlantic*, August 1931 | [source card](../sources/atlantic-1931-baum-stump-wild-ass.md) |
-| TUMS Faculty of Dentistry history booklet | [PDF](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf) |
-
-## Narrative
-
-- [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md) — §4
+- **Étienne's nationality.** *Encyclopaedia Iranica* says that "Drs. Melczarski, a Pole, and Stump, an Austrian, arrived in Persia to treat patients and to train Persian dentists." Étienne was born on 7 March 1880 at [Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md), then Reval in the Russian Empire, to a Swiss father. He told Sayyah that he was a Swiss subject.
+- **When Sayyah came home.** *Iranica* gives 1921. Sayyah's own memoir gives 1306, which is 1927–28.
+- [*Encyclopaedia Iranica* on dentistry](../sources/corpus/iranica-dentistry/).
+- [Persian article on the dentist of Atabak and Ahmad Shah](../sources/corpus/beytoote-stump-dentist-atabak-ahmadshah/), which quotes Elgood, Kamareh'i and the medical historian Mahmoud Najm-Abadi.
+- Sayyah's memoir, [first part, 1965](../sources/corpus/irdc-etienne-stump-dental-magazine-1344/translation.en.md) and second part, 1966.
+- *Hamshahri* on Mahmoudieh, 2022 ([about the source](../sources/hamshahri-mahmoudieh-stump.md); [English](../sources/corpus/hamshahri-mahmoudieh-stump/translation.en.md)).
+- [History booklet of the Tehran dental faculty](https://dentistry.tums.ac.ir/uploads/438/2024/Oct/19/new%20booklet.pdf).

@@ -17,64 +17,74 @@ children:
 
 # Annie Fensom
 
-**Annie** lived almost her whole life inside **Islington**—born **29 January 1893** in the borough where her **Fensom** ancestors had put down roots from **Hertfordshire** soil. She married [Alfred Evans](alfred-evans-i101.md) on **Christmas Day 1912**, a join of **printing-trade** Clerkenwell and **Fensom** Holloway; their children [Alfred Charles](alfred-charles-evans-i576.md), [Joseph](joseph-evans-i99.md), and [Annie](annie-evans-i577.md) continued the Evans name toward the **1940** generation.
+Annie Fensom was a plumber's daughter from Lower Holloway who made brushes in the street where her family had lived. She married the street seller [Alfred Evans](alfred-evans-i101.md), brought up three children, and lived nearly eighty years in Islington.
 
-By the **1911 Census** Annie had already left home at **eighteen**, boarding on the second floor of **17 North Road, Holloway** with her friend **Rose Elizabeth Maud Watts** — also eighteen, also a brush maker at the **Star Brush Factory** on Eden Grove. Rose would stand as witness at Annie's wedding twenty months later. The Star Brush factory sat on the same Eden Grove where Annie's father and grandparents had lived.
+## Life
 
-The **1921 Census** (19 June) found her at **4 Bratton Street, Islington** with Alfred and three children — Alfred Charles (8), Joseph David (6), and Annie (4). She was a **brush maker** at the **Star Brush Company**, Eden Grove, Holloway — her workplace within walking distance of the Fensom family's Lower Holloway streets.
+Annie was born in Islington on 29 January 1893, the fourth of eleven children. Her father, [David William Fensom](david-william-fensom-i292.md), was a plumber, and her grandfather, [David Fensom](david-fensom-i202.md), had come to London from Hertfordshire. Her mother, [Minnie Flora Pope](minnie-pope-i293.md), was born at Cranbrook in Kent in 1865.
 
-The **1939 Register** found her with Alfred at **37 Oldershaw Road, Lower Holloway** — just north of the Holloway Road, back in the Fensom family's home territory. Her occupation was **printers maker** — fashioning parts for presses in an industry that had fed **Exmouth Market** and **Clerkenwell** for generations. She died about **February 1972**, still in Islington, nearly **eighty** years a Londoner within a few Islington streets.
+In 1901, at 8, she was with her parents and six brothers and sisters at [65 Georges Road](../sources/corpus/1901-census-fensom-georges-road/reference.md).
 
-**Line narrative:** [The Spencers and the Evans](../stories/evans-islington-clerkenwell.md).
+By 1911 she had left home. At 18 she was boarding on the second floor of [17 North Road, Holloway](../sources/corpus/1911-census-annie-fensom-holloway/reference.md), with her friend Rose Elizabeth Maud Watts and Rose's father. Both girls were brush makers at the Star Brush Factory in Eden Grove, the street where Annie's father and grandparents had lived.
+
+She married Alfred on Christmas Day 1912 at [St David's Church, Islington](../sources/corpus/st-davids-islington-marriage-1912/reference.md). They were both 19. Rose was a witness.
+
+In June 1921 the family was at [4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md). Annie had three children, Alfred Charles, 8, Joseph David, 6, and Annie, 4, and was still making brushes for the Star Brush Company.
+
+By 29 September 1939 she and Alfred were at [37 Oldershaw Road, Lower Holloway](../sources/corpus/1939-register-evans-alfred-islington/reference.md). The Register calls her a "printers maker". It does not say what she made.
+
+She died in Islington about February 1972, aged 79.
+
+The family's story is told in [The Evans of Clerkenwell and Islington](../stories/evans-islington-clerkenwell.md).
 
 ## Family
 
-- Husband: [Alfred Evans](alfred-evans-i101.md).
-- Children: [Alfred Charles Evans (~1913)](alfred-charles-evans-i576.md), [Joseph Evans (c. 1914)](joseph-evans-i99.md), [Annie Evans (~1917)](annie-evans-i577.md).
-- Parents (structured tree): David William Fensom (**plumber**) and **Minnie Flora Pope** (born 1865, Cranbrook, Kent). David witnessed the 1912 marriage alongside **Rose Elizabeth Maud Watts**.
-- Annie was the fourth of **eleven children** — see sibling table below.
+- Husband: [Alfred Evans](alfred-evans-i101.md)
+- Children: [Alfred Charles](alfred-charles-evans-i576.md) (about 1913), [Joseph David](joseph-evans-i99.md) (about 1914) and [Annie](annie-evans-i577.md) (about 1917)
+- Parents: David William Fensom, plumber, and Minnie Flora Pope
+
+### Her brothers and sisters
+
+David William and Minnie had eleven children born alive. The table shows where each was found.
+
+| | Name | Born | 1891 | 1901 | 1911 |
+|---|------|------|------|------|------|
+| 1 | David | about 1887 | age 4 | age 14 | left home |
+| 2 | Minnie | about 1889 | age 2 | age 12 | left home |
+| 3 | Fred | about 1890 | infant | age 10 | age 20, painter |
+| 4 | Annie | 29 January 1893 | | age 8 | boarding, 17 North Road |
+| 5 | Gertie | about 1895 | | age 6 | age 15 |
+| 6 | William | about 1898 | | age 3 | age 13, as "Bell" |
+| 7 | Gwynne | about 1900 | | age 1 | age 11, as "Millie" |
+| 8 | Lilly | about 1902 | | | age 9 |
+| 9 | Rose | about 1904 | | | age 7 |
+| 10 | Elsie | about 1906 | | | age 5 |
+| 11 | Allie | about 1908 | | | age 3 |
+
+All eleven were alive in 1911. The index to that census gives Lilly, Elsie and Allie as Telly, Ellisie and Allen. William's "Bell" is probably Bill.
+
+### Her father's brothers and sisters
+
+David Fensom the elder's children in the [1881 census](../sources/corpus/1881-census-fensom-milton-place/reference.md) were Georgina Elizabeth (born about 1862), David William (October 1864), Annie (about 1870), Ellen (about 1875) and Fanny (about 1877).
+
+### Her mother's family
+
+Minnie's parents were [George Pope](george-pope-i296.md), a master shoemaker born at Cranbrook about 1825, and [Sarah Ann Quaife](sarah-ann-quaife-i297.md), a dressmaker born there about 1828. A George Pope and Sarah Anne Quaife were married at Cranbrook in the last quarter of 1847. The 1871 census shows the family at Cranbrook, with Minnie's brothers and sister George (about 1854), Frank (about 1859), Arthur (about 1864) and Gertrude (about 1868).
+
+An older family tree gave Minnie's parents as Edward Pope and Emma Day, of Hammersmith. They belong to a different family.
 
 ## Evidence
 
-- [1939 Register — Alfred and Annie Evans, 37 Oldershaw Road, Holloway](../sources/corpus/1939-register-evans-alfred-islington/reference.md)
-- [1891 Census, 11 Eden Grove, Islington](../sources/corpus/1891-census-fensom-eden-grove/reference.md) — RG 12/163, schedule 15: father David Fensom (26, lime worker) and mother Minnie (25) with three older siblings. Annie not yet born. [Transcription](../sources/corpus/1891-census-fensom-eden-grove/transcription.md).
-- [1901 Census, 65 Georges Road, Islington](../sources/corpus/1901-census-fensom-georges-road/reference.md) — RG 13/173, schedule 165 (indexed as "Fenson"): Annie (8) with parents and six siblings. Minnie's birthplace recorded as **Kent**. [Transcription](../sources/corpus/1901-census-fensom-georges-road/transcription.md).
-- [1911 Census, 9 Hope Street, Holloway](../sources/corpus/1911-census-fensom-hope-street/reference.md) — RG 14/860, schedule 164 (indexed as "Fenson"): parents with eight children at home; Annie has left. Minnie's birthplace: **Cranbrook, Kent**. 11 children born alive. [Transcription](../sources/corpus/1911-census-fensom-hope-street/transcription.md).
-- [1911 Census, 17 North Road, Holloway](../sources/corpus/1911-census-annie-fensom-holloway/reference.md) — RG 14/845, schedule 154: Annie Fensom (18, single, brush maker, Star Brush Factory) boarding with Rose Elizabeth M Watts (18, brush maker) and her father John Jas Watts (64, widower). [Transcription](../sources/corpus/1911-census-annie-fensom-holloway/transcription.md).
-- [Marriage register, St David's Church, Islington](../media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg) — pages 6–7, entry 13: **25 Dec 1912**, Annie Fensom (19, Spinster) and Alfred Evans (19, Bachelor); father David William Fensom witnessed. [Source card](../sources/corpus/st-davids-islington-marriage-1912/reference.md) · [transcription](../sources/corpus/st-davids-islington-marriage-1912/transcription.md).
-- [1921 Census, 4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md) — TNA RG 15/00915, schedule 243: Annie Evans, wife, 28, brush maker, Star Brush Company, Eden Grove, Holloway. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
-- **1939 Register:** RG101/0291F/005, schedule 61 — 37 Oldershaw Road, Lower Holloway: Annie Evans (printers maker), with Alfred (costermonger) and daughter Annie F.
-- **Death index:** Vol 5C, p. 1822 — ~Feb 1972, Islington.
-- **Tree id:** **I291**. Marriage to Alfred **F50**; parental union **F137**.
-
-### David William & Minnie's children (11 born alive)
-
-| # | Name | Born | 1891 | 1901 | 1911 |
-|---|------|------|------|------|------|
-| 1 | David Fensom Jr (I581) | ~1887 | age 4 | age 14 | left home |
-| 2 | Minnie Fensom (I582) | ~1889 | age 2 | age 12 | left home |
-| 3 | Fred Fensom (I583) | ~1891 | infant | age 10 | age 20, Painter |
-| 4 | **Annie Fensom (I291)** | 29 Jan 1893 | — | age 8 | boarding, 17 North Rd |
-| 5 | Gertie Fensom (I584) | ~1895 | — | age 6 | age 15 |
-| 6 | William Fensom (I585) | ~1898 | — | age 3 | age 13 ("Bell") |
-| 7 | Gwynne Fensom (I586) | ~1900 | — | age 1 | age 11 ("Millie") |
-| 8 | Telly Fensom (I587) | ~1902 | — | — | age 9 |
-| 9 | Rose Fensom (I588) | ~1904 | — | — | age 7 |
-| 10 | Ellisie Fensom (I589) | ~1906 | — | — | age 5 |
-| 11 | Allen Fensom (I590) | ~1908 | — | — | age 3 |
-
-### David Fensom Sr's children (Annie's father's siblings)
-
-| Name | Born | Source |
-|------|------|--------|
-| Georgina Elizabeth Fensom | ~1862 | 1881 Census |
-| David William Fensom | Oct 1864 | 1881 Census |
-| Annie Fensom | ~1870 | 1881 Census (not in the working tree) |
-| Ellen Fensom | ~1875 | 1881 Census |
-| Fanny Fensom | ~1877 | 1881 Census |
+- [1891 census, 11 Eden Grove](../sources/corpus/1891-census-fensom-eden-grove/reference.md) (RG 12/163, schedule 15): David Fensom, 26, lime worker, and Minnie, 25, with three children. Annie was not yet born. [Transcription](../sources/corpus/1891-census-fensom-eden-grove/transcription.md).
+- [1901 census, 65 Georges Road](../sources/corpus/1901-census-fensom-georges-road/reference.md) (RG 13/173, schedule 165, indexed as "Fenson"): Annie, 8. Minnie was born in Kent. [Transcription](../sources/corpus/1901-census-fensom-georges-road/transcription.md).
+- [1911 census, 9 Hope Street, Holloway](../sources/corpus/1911-census-fensom-hope-street/reference.md) (RG 14/860, schedule 264, indexed as "Fenson"): her parents with eight children at home, and eleven born alive. Minnie was born at Cranbrook, Kent. [Transcription](../sources/corpus/1911-census-fensom-hope-street/transcription.md).
+- [1911 census, 17 North Road](../sources/corpus/1911-census-annie-fensom-holloway/reference.md) (RG 14/845, schedule 154): Annie, 18, single, brush maker, boarding with Rose Elizabeth M Watts, 18, and John Jas Watts, 64, widower. [Transcription](../sources/corpus/1911-census-annie-fensom-holloway/transcription.md).
+- [Marriage register, St David's, Islington](../media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg), pages 6–7, entry 13, 25 December 1912: Annie Fensom, 19, spinster, and Alfred Evans, 19, bachelor. Her father, David William Fensom, was a witness with David Fensom junior and Rose Elizabeth Maud Watts. [Transcription](../sources/corpus/st-davids-islington-marriage-1912/transcription.md).
+- [1921 census, 4 Bratton Street](../sources/corpus/1921-census-evans-islington/reference.md) (RG 15/00915, schedule 243): Annie Evans, wife, 28, brush maker, Star Brush Company, Eden Grove, Holloway. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md).
+- 1939 Register (RG101/0291F/005, schedule 61): Annie, printers maker, with Alfred, costermonger, and Annie F. Known from an index; the page has not been seen.
+- Marriage index, last quarter of 1847, Cranbrook, Vol 5, p. 163: George Pope and Sarah Anne Quaife.
+- Death index, Vol 5C, p. 1822: about February 1972, Islington.
 
 ## Open questions
 
-- **Minnie's parents identified:** GRO marriage index confirms George Pope married **Sarah Anne Quaife** (Q4 1847, Cranbrook, Vol 5, p. 163). 1871 Census, Cranbrook, Kent confirms: father **George Pope** (b. ~1825, Cranbrook, shoemaker master), mother **Sarah Ann Quaife** (b. ~1828, Cranbrook, dressmaker). Siblings: George (~1854), Frank (~1859), Arthur (~1864), Gertrude (~1868). Parents named as **Edward Pope** and **Emma Day** (Hammersmith) in an working tree belong to a **different** family than Minnie’s.
-- The family was indexed as **"Fenson"** (not Fensom) in 1901 and 1911, which is why earlier searches failed.
-- Trace the older siblings (David Jr, Minnie Jr) and younger children through later records.
+- What became of her elder brother David and sister Minnie, and of the younger children?

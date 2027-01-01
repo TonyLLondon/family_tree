@@ -1,0 +1,10 @@
+id: pavel-saginov-1762-1807
+title: "Pavel Saginov at St Petersburg and Tiflis (1762-1807), and Papua with his nephew Dimitri at Abulmugi (1801)"
+remote:
+  webpage_url: "https://archive.org/details/akak-1"
+fetches:
+- kind: image
+  at: '2026-12-31T00:00:00Z'
+  note: "Archive.org page images and machine text: akak-1; stavropolskiegubernskievedomostistavro1; sbornikstarinnyk06shch; 1806mesjatsoslovsrospisjuchinovnyhosob37; book_1801-1809. NPLG 1234/461590 read as text."
+files:
+  reference: reference.md

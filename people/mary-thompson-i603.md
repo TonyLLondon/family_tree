@@ -11,15 +11,17 @@ children:
 
 # Mary Thompson
 
-**Mary Thompson** married **[Abraham Glasscock](abraham-glasscock-i602.md)** at **St Botolph Aldgate** on **17 January 1768** (`F215` in the structured tree). They were parents of **[John Glasscock](john-glasscock-i600.md)** (bapt. 1773, Whitechapel).
+Mary Thompson married [Abraham Glasscock](abraham-glasscock-i602.md) by banns at St Botolph Aldgate, London, on 17 January 1768. They settled in Whitechapel, where their first child was christened on Christmas Day 1768 and named Ann Thompson Glascock, after her mother's family.
+
+The couple lived in Colchester Street in 1773, when their son [John](john-glasscock-i600.md) was baptised. Three younger children, Abraham, Hannah and Mary Perry, followed by about 1779. Mary's birth, parents and death are not known.
+
+## Open questions
+
+- Was she John's mother? The index to his baptism on 14 February 1773 calls his mother Ann. Another transcription of the Whitechapel register reads Mary, the wife named in 1768.
+- Where did she come from? Boyd's Marriage Index also lists the couple at Enfield in 1768, with her name spelled Tomson.
 
 ## Evidence
 
-- **Marriage, 17 January 1768.** The FamilySearch index confirms Abraham Glasscock and Mary Thompson as a couple on that date. The index does not name the church. Corpus: [Whitechapel 1768–1773](../sources/corpus/fs-glascock-thompson-whitechapel-1768-1773/reference.md).
-- **Christening of Ann Thompson Glascock, 25 December 1768** (St Mary Matfelon, Stepney, the parish of St Mary, Whitechapel). Two index entries name the mother as Mary. Corpus: the same bundle.
-
-## Open question: the mother's name in 1773
-
-The FamilySearch index for John Glasscock's baptism of 14 February 1773 names the mother as **Ann**. The vault's own transcription of the Whitechapel register reads Mary. The register image is held on site and has not been read, so the question is open. Both readings are kept. Mary is the wife named in the 1768 index.
-
-See **[Eliza Sarah Glasscock](eliza-knecht.md)** for the full Glasscock pedigree narrative.
+- [The marriage of 1768, and the baptisms of Ann and John](../sources/corpus/fs-glascock-thompson-whitechapel-1768-1773/reference.md), from an index. It does not name the church where they married.
+- St Botolph Aldgate comes from a second index ([record references](../sources/findmypast-record-references.md)).
+- The family's doubtful link to Dorothea Knecht is explained on the page of [Eliza Sarah Glasscock](eliza-knecht.md).

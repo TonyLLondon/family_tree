@@ -29,7 +29,6 @@ Maria was buried at Sulgen on 22 March 1772, five days after her husband. She wa
 - [Marriage to Hans Jacob Jung, 1724](../sources/corpus/hans-jacob-jung-maria-keller-marriage-1724/reference.md), naming her father
 - [Daughter Margreth's baptism, 1735](../sources/corpus/1735-baptism-margaretha-jung-sulgen/reference.md)
 - [Burials of the couple, 1772](../sources/corpus/jung-keller-burials-1772-sulgen/reference.md)
-- Tree id I632; unions F75 and F285.
 
 ## Open questions
 

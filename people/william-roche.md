@@ -4,7 +4,7 @@ treeId: I137
 gedcom: "@I137@"
 born: ~1806
 birth_place: Limerick, Ireland
-died: 1894-04-14
+died: 1894-04-12
 death_place: Dublin, Ireland
 sex: male
 role: Crown Solicitor for the County and City of Limerick; senior partner, William Roche & Sons, Solicitors, 72 Harcourt Street, Dublin
@@ -18,76 +18,55 @@ children:
 
 # William Roche
 
-Crown Solicitor for the County and City of Limerick and senior partner of William Roche & Sons, Solicitors, 72 Harcourt Street, Dublin. A son of the [Roche of Limerick](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) Catholic merchant-gentry family documented in Burke's 1833, William built one of Dublin's prominent Catholic legal practices and held his Crown appointment from 1861 until retirement. He married [Eliza Knight](eliza-knight.md), co-heiress daughter of "— Knight, Esq." Their children married into the legal and medical professions across Ireland and the Empire: one daughter ([Catherine Mary](catherine-mary-roche.md)) married military surgeon [William O'Byrne White](william-obyrne-white.md); another married the Crown Solicitor for Galway; another married a County Court Judge; a son became Professor of Medical Jurisprudence at the Catholic University.
+William Roche was a Limerick banker's son who became one of Dublin's leading solicitors. He was Crown Solicitor for the County and City of Limerick, which meant that he prepared the government's prosecutions there. He practised for more than sixty years. When he died in 1894, aged 88, a newspaper called him "one of the oldest practising solicitors in the three kingdoms".
+
+His uncle, also William Roche, was the M.P. for Limerick.
 
 ## Life
 
-William was born about 1806 in Limerick. His obituary records that he died "at the ripe age of 88" in April 1894, which places his birth about 1806. The family-tree data gives a birth before 1794, which the obituary's age contradicts.
+William was born in Limerick about 1806, a son of [Thomas Roche](thomas-roche.md) and [Hellen Ankettle](hellen-ankettle.md). He began in the law in 1828, and was admitted as a solicitor in Trinity term, 1829.
 
-He married [Eliza Knight](eliza-knight.md) at St Andrew's, Westland Row, Dublin, on 1 March 1832.
+On 1 March 1832 he married [Eliza Knight](eliza-knight.md) at St Andrew's, Westland Row, in Dublin. She and her sister Catherine were daughters and co-heiresses of [Christopher Knight](christopher-knight.md) of County Limerick. Catherine married William's brother Stephen.
 
-By 1833 Burke's *History of Commoners* described him as "William, a solicitor in Dublin, married Eliza, another daughter and co-heir of — Knight, esq."
+He worked in Dublin but kept his ties with home, and in 1838 was acting in the Dublin courts for a Limerick client. In 1850 the family lived in Upper Pembroke Street. By 1861 he was in Harcourt Street, and by 1864 the firm was at No. 72, which was also the family's home. The firm was William Roche and Son by 1877, and later William Roche and Sons. It also had an office at 4 Stephen's Green North.
 
-In 1838 he appeared in Dublin court records on behalf of a Limerick client, still connected to his home city.
+He was already Clerk of the Crown for the city of Limerick when Sir Matthew Barrington died in 1861. Barrington had been Crown Solicitor for the whole Munster circuit. The work was divided by county, and William was given Limerick. He was described as "long and intimately connected with the City of Limerick".
 
-In 1850 his address was Upper Pembroke Street, Dublin, where a son was born; the birth was announced in the *Tipperary Free Press* on 19 June 1850.
+He was also Solicitor for the War Department in Ireland, President of the Incorporated Law Society, and for many years Chairman of the Solicitors' Benevolent Association.
 
-In 1861 he was appointed Crown Solicitor for the County and City of Limerick when the Munster Circuit role was divided after the death of Sir Matthew Barrington, Bart. (*Cork Examiner*, 19 April 1861; *Cork Daily Herald*, 20 April 1861). He was described as "long and intimately connected with the city of Limerick, for which he is Clerk of the Crown."
+William died at 72 Harcourt Street in April 1894. The *Limerick Chronicle* reported it on 14 April. A summary of his probate gives the date of death as 12 April. The same summary says that he left £4,027, and names two solicitors, Thomas Knight Roche and George Roche, as his executors. They are thought to have been his sons. "During his very long professional life," the *Chronicle* said, "he won the highest esteem of his legal brethren, and very many private friends."
 
-By 1864 the firm was operating from 72 Harcourt Street, Dublin (property sale notices). By 1877 it was styled "William Roche and Son", later "William Roche and Sons", and also had an office at 4 Stephen's Green North, Dublin.
+## His children
 
-He died at 72 Harcourt Street, Dublin, on 14 April 1894, aged 88. His obituary in the *Limerick Chronicle* ("Death of Mr. William Roche, Ex-Crown Solicitor") says he was admitted as a solicitor in Trinity term 1829, and that he was President of the Incorporated Law Society, Chairman of the Solicitors' Benevolent Association, and Solicitor for the War Department in Ireland. "During his very long professional life he won the highest esteem of his legal brethren."
+- Mary was baptised at St Andrew's on 5 June 1838.
+- Hellen was baptised there on 12 July 1839.
+- [Catherine Mary](catherine-mary-roche.md), our ancestor, was born in 1841. She married [William O'Byrne White](william-obyrne-white.md), an army surgeon, at Bombay on 8 February 1869. The notice of her marriage calls her the third daughter.
+- Lizzie Mary married Michael D'Alton of Woodpark, County Clare, on 2 June 1877 at St Kevin's, Dublin.
+- Maria Josephine married Dr Thomas O'Farrell, a surgeon-major in the army, on 22 August 1883 at St Columkille's, Bray. His father, Thomas D. O'Farrell of Loughrea, was Crown Solicitor for Galway.
+- Claire married Ralph Brereton Barry, a barrister, on 28 January 1884 at St Kevin's. He became a professor of law, a King's Counsel and, in 1902, a County Court Judge. He died in 1920.
+- Lucie Mary married Edward Roche-Kelly, J.P., of Johnstown House, County Cork, on 8 September 1884 at St Kevin's.
+- Antony became Professor of Medical Jurisprudence and Hygiene at the Catholic University Medical School in 1890, and lived at 72 Harcourt Street.
+- A son was born at Upper Pembroke Street in 1850. He may have been Antony.
 
-## Children
+So two of the daughters married army surgeons.
 
-His daughter [Catherine Mary Roche](catherine-mary-roche.md) was born in 1841 in Dublin and married William O'Byrne White at Bombay on 8 February 1869 ([Wexford Independent, 13 March 1869](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md)). A son, unnamed, was born in June 1850 at Upper Pembroke Street, Dublin ([Tipperary Free Press, 19 June 1850](../sources/corpus/1850-tipperary-free-press-roche-birth/transcription.md)).
+## Still to be explained
 
-Lizzie Mary Roche married Michael D'Alton, Esq., of Woodpark, Co. Clare, on 2 June 1877 at the Church of St Kevin, Dublin ([Wexford Independent, 6 June 1877](../sources/corpus/1877-wexford-independent-lizzie-roche-dalton-marriage/transcription.md); Nenagh Guardian the same date).
-
-Maria Josephine Roche married Thomas D. O'Farrell, Crown Solicitor for Galway, on 23 August 1883 in Dublin ([Limerick Reporter, 24 August 1883](../sources/corpus/1883-limerick-reporter-maria-roche-ofarrell-marriage/transcription.md); Dublin Evening Telegraph; Tablet).
-
-Claire Roche married R.W. Brereton Barry (later KC, County Court Judge) in January 1884 ([Cork Examiner, 29 January 1884](../sources/corpus/1884-cork-examiner-claire-roche-brereton-barry-marriage/transcription.md)).
-
-Lucie Mary Roche married Edward Roche-Kelly, J.P., of Johnstown House, Co. Cork, on 8 September 1884 at St Kevin's, Dublin ([Waterford Citizen, 12 September 1884](../sources/corpus/1884-waterford-citizen-lucie-roche-roche-kelly-marriage/transcription.md); Limerick Chronicle).
-
-Dr Antony Roche became Professor of Medical Jurisprudence & Hygiene at the Catholic University Medical School in 1890, with an address at 72 Harcourt Street ([Limerick Reporter, 17 October 1890](../sources/corpus/1890-limerick-reporter-antony-roche-professorship/transcription.md)).
-
-The pattern is striking: Crown Solicitor father, Crown Solicitor son-in-law (O'Farrell), County Court Judge son-in-law (Brereton Barry), medical professor son (Antony), J.P. son-in-law (Roche-Kelly), military surgeon son-in-law (O'Byrne White). A Catholic professional dynasty at the heart of Victorian Ireland's legal establishment.
-
-## Family
-
-His parents were [Thomas Roche](thomas-roche.md) and [Hellen Ankettle](hellen-ankettle.md); the 1883 marriage notice describes Maria Josephine as "granddaughter of the late Thomas Roche, Esq., of this city [Limerick]." His wife was [Eliza Knight](eliza-knight.md). His children are listed above.
+A notice in the *Roscommon Herald* in 1904 calls the firm "Sir William Roche and Sons". Either a son had been knighted, or the paper made a mistake.
 
 ## Evidence
 
-### Burke's 1833
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with [the whole entry](../sources/corpus/roche-of-limerick-forgotten-victorians/): "William, a solicitor in Dublin, married Eliza, another daughter and co-heir of — Knight, esq." [Burke's *Landed Gentry* (1912)](../sources/corpus/roche-of-granagh-blg-1912-forgotten-victorians/reference.md) gives her father's name.
+- [Report on Catherine Mary Roche's parents](../sources/corpus/catherine-mary-roche-parentage-genealogical-report/extracted.pdf.md): the baptisms, the notice of the Bombay marriage and the summary of the probate.
+- [*Cork Examiner*, 19 April 1861](../sources/corpus/1861-cork-examiner-crown-solicitors-munster/transcription.md) ([scan](../media/docs/1861-cork-examiner-crown-solicitors-munster-circuit.png)): his appointment. Also in the *Cork Daily Herald*, 20 April 1861.
+- Obituaries, April 1894: [*Limerick Chronicle*, 14 April](../sources/corpus/1894-limerick-chronicle-william-roche-obituary/transcription.md) ([scan](../media/docs/1894-limerick-chronicle-william-roche-obituary-ex-crown-solicitor.png)); [an unnamed paper](../sources/corpus/1894-obituary-william-roche-commenced-1828/transcription.md), which dates his career from 1828 ([scan](../media/docs/1894-obituary-william-roche-solicitor-commenced-1828.png)); and [another](../sources/corpus/1894-obituary-william-m-roche-three-kingdoms/transcription.md), which calls him William M. Roche ([scan](../media/docs/1894-obituary-william-m-roche-oldest-solicitor-three-kingdoms.png)).
+- [*Tipperary Free Press*, 1850](../sources/corpus/1850-tipperary-free-press-roche-birth/transcription.md): the birth of a son ([scan](../media/docs/1850-tipperary-free-press-william-roche-birth-of-son.png)).
+- [*Wexford Independent*, 13 March 1869](../sources/corpus/1869-wexford-independent-obyrne-white-marriage-bombay/transcription.md): Catherine's marriage.
+- [*Wexford Independent*, 6 June 1877](../sources/corpus/1877-wexford-independent-lizzie-roche-dalton-marriage/transcription.md): Lizzie's marriage, also in the *Nenagh Guardian*.
+- [*Limerick Reporter*, 28 August 1883](../sources/corpus/1883-limerick-reporter-maria-roche-ofarrell-marriage/transcription.md): Maria's marriage ([scan](../media/docs/1883-limerick-reporter-ofarrell-roche-marriage.png)), also in the *Dublin Evening Telegraph* and the *Tablet*.
+- [*Cork Examiner*, 30 January 1884](../sources/corpus/1884-cork-examiner-claire-roche-brereton-barry-marriage/transcription.md): Claire's marriage ([scan](../media/docs/1884-cork-examiner-barry-roche-marriage.png)); and [*Irish Independent*, about August 1920](../sources/corpus/1920-irish-independent-brereton-barry-obituary/transcription.md): Judge Barry's obituary ([scan](../media/docs/1920-irish-independent-county-court-judge-brereton-barry.png)).
+- [*Waterford Citizen*, September 1884](../sources/corpus/1884-waterford-citizen-lucie-roche-roche-kelly-marriage/transcription.md): Lucie's marriage ([scan](../media/docs/1884-waterford-citizen-roche-kelly-roche-marriage.png)), also in the *Limerick Chronicle*.
+- [*Limerick Reporter*, 17 October 1890](../sources/corpus/1890-limerick-reporter-antony-roche-professorship/transcription.md): Antony, "the son of our old and esteemed townsman, Wm. Roche, Crown Solicitor".
+- [Saved web pages about the O'Briens and Roches](../sources/corpus/obrien-roche-url-offline-captures/reference.md) ([folder](../sources/corpus/obrien-roche-url-offline-captures/)).
 
-[Roche of Limerick — Forgotten Victorians](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) · [full record](../sources/corpus/roche-of-limerick-forgotten-victorians/): "3. William, a solicitor in Dublin, married Eliza, another daughter and co-heir of — Knight, esq."
-
-### British & Irish Newspaper Archive
-
-- [Limerick Chronicle, 14 April 1894 — "Death of Mr. William Roche, Ex-Crown Solicitor"](../sources/corpus/1894-limerick-chronicle-william-roche-obituary/transcription.md) ([scan](../media/docs/1894-limerick-chronicle-william-roche-obituary-ex-crown-solicitor.png)) — obituary. Died aged 88, 72 Harcourt Street. President of the Incorporated Law Society; Chairman of the Solicitors' Benevolent Association; Solicitor for the War Department in Ireland.
-- [Cork Examiner, 19 April 1861 — "Crown Solicitors for Munster Circuit"](../sources/corpus/1861-cork-examiner-crown-solicitors-munster/transcription.md) ([scan](../media/docs/1861-cork-examiner-crown-solicitors-munster-circuit.png)) — appointment of William Roche as Crown Solicitor for Limerick, resigning Clerk of the Crown.
-- [Limerick Reporter, 28 August 1883 — Maria Josephine Roche m. O'Farrell](../sources/corpus/1883-limerick-reporter-maria-roche-ofarrell-marriage/transcription.md) ([scan](../media/docs/1883-limerick-reporter-ofarrell-roche-marriage.png)) — "daughter of William Roche, Esq., 72 Harcourt-st., Crown Solicitor, Limerick, and granddaughter of the late Thomas Roche, Esq., of this city."
-- [Wexford Independent, 6 June 1877 — Lizzie Mary Roche marriage](../sources/corpus/1877-wexford-independent-lizzie-roche-dalton-marriage/transcription.md) — "daughter of William Roche, Esq., 72, Harcourt-street, Crown Solicitor for Limerick."
-- [Limerick Reporter, 17 October 1890 — Dr Antony Roche](../sources/corpus/1890-limerick-reporter-antony-roche-professorship/transcription.md) — "the son of our old and esteemed townsman, Wm. Roche, Crown Solicitor."
-- [Waterford Citizen, September 1884 — Lucie Mary Roche m. Roche-Kelly](../sources/corpus/1884-waterford-citizen-lucie-roche-roche-kelly-marriage/transcription.md) ([scan](../media/docs/1884-waterford-citizen-roche-kelly-roche-marriage.png)) — "daughter of William Roche, 72, Harcourt-street, Crown Solicitor for Limerick."
-- [Cork Examiner, 30 January 1884 — Claire Roche m. Brereton Barry](../sources/corpus/1884-cork-examiner-claire-roche-brereton-barry-marriage/transcription.md) ([scan](../media/docs/1884-cork-examiner-barry-roche-marriage.png)) — "daughter of William Roche Esq, Crown Solicitor for Limerick."
-- [Irish Independent, around August 1920 — Judge Brereton Barry obituary](../sources/corpus/1920-irish-independent-brereton-barry-obituary/transcription.md) ([scan](../media/docs/1920-irish-independent-county-court-judge-brereton-barry.png)) — "married to a daughter of the late Mr. Roche, Crown Solicitor, Limerick."
-- [Tipperary Free Press, June 1850 — Birth of a son to William Roche, Esq., Solicitor](../sources/corpus/1850-tipperary-free-press-roche-birth/transcription.md) ([scan](../media/docs/1850-tipperary-free-press-william-roche-birth-of-son.png)) — At Upper Pembroke-street, Dublin.
-- [Unknown newspaper, April 1894 — "Death of Mr William Roche, Solicitor"](../sources/corpus/1894-obituary-william-roche-commenced-1828/transcription.md) ([scan](../media/docs/1894-obituary-william-roche-solicitor-commenced-1828.png)) — career "commenced in the year 1828"; confirms all four offices.
-- [Unknown newspaper, April 1894 — "Death of Mr. W. Roche, Solicitor"](../sources/corpus/1894-obituary-william-m-roche-three-kingdoms/transcription.md) ([scan](../media/docs/1894-obituary-william-m-roche-oldest-solicitor-three-kingdoms.png)) — names him William M. Roche; "one of the oldest practising solicitors in the three kingdoms."
-
-### Other evidence
-
-- Tree identifiers: I137, with unions F68 and F160.
-- [O'Brien Roche offline captures](../sources/corpus/obrien-roche-url-offline-captures/) — legacy Roche/Limerick web captures (see [reference.md](../sources/corpus/obrien-roche-url-offline-captures/reference.md)).
-
-## Open questions
-
-- The marriage image for the 1832 Dublin union with [Eliza Knight](eliza-knight.md) at St Andrew's, Westland Row, has not been captured.
-- It is not yet known whether William held offices beyond Crown Solicitor, Solicitor for the War Department, President of the Incorporated Law Society and Chairman of the Solicitors' Benevolent Association.
-- A 1904 Roscommon Herald notice styles the firm "Sir William Roche and Sons". Either a son was knighted, or the title is an error.
-- Newspaper scans for the Wexford Independent of 6 June 1877 and the Limerick Reporter of 17 October 1890 have not yet been captured.
-
-Points still unsettled are set out in the [research notes](../research/person-notes/william-roche.md).
+The marriage date of 1 March 1832 comes from the family tree. The original entry has not been seen.

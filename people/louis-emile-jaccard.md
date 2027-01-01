@@ -27,4 +27,3 @@ He made watch dials, and died at Yverdon on 9 May 1876 at the age of 32.
 
 - [Marriage, August 1871](../sources/corpus/1871-sainte-croix-jaccard-stump-marriage/reference.md).
 - [Death notice, May 1876](../sources/corpus/1876-sainte-croix-emile-jaccard-stump-death/reference.md).
-- **Tree id:** **I751**.

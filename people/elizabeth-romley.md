@@ -3,6 +3,7 @@ name: Elizabeth Romley
 treeId: I288
 gedcom: "@I288@"
 birth_place: England
+died: 1786-05-25
 sex: female
 spouses:
   - edward-ridsdale
@@ -13,20 +14,14 @@ children:
 
 # Elizabeth Romley
 
-Elizabeth Romley was the wife of [Edward Ridsdale](edward-ridsdale.md) and mother of [Frances Ridsdale](frances-ridsdale.md). Her date of death is not known.
+Elizabeth Romley was the daughter of the Rev. [William Romley](william-romley-i762.md), curate of Whitgift, a riverside parish in the marshes of Yorkshire. She was baptised there on 11 June 1746 as Eliza.
 
-She is held, unconfirmed, to be the Eliza christened at Whitgift on **11 June 1746**, daughter of [William Romley](william-romley-i762.md).
+On 28 July 1772 she married [Edward Ridsdale](edward-ridsdale.md), a widowed Wakefield mercer. They had nine children: Edward, William Romley, George, Susan, Elizabeth, Susanna Maria, Emma, [Frances](frances-ridsdale.md) and Jane. Three of them died in May 1779.
 
-## Family
-
-- Husband: [Edward Ridsdale](edward-ridsdale.md).
-- Children include [Frances Ridsdale](frances-ridsdale.md).
+Elizabeth died on 25 May 1786, when Frances was not yet two. Her youngest child, Jane, died three weeks later.
 
 ## Evidence
 
-- [Baptism index, Whitgift, 1746](../sources/corpus/1746-baptism-eliza-romley-whitgift/reference.md): identification unconfirmed.
-- [Marriage register, 28 July 1772](../sources/corpus/1772-marriage-ridsdale-romley-whitgift/reference.md): of the parish where the marriage took place; signs her name.
-- **Tree id:** **I288** — union **F135**.
-## Open questions
-
-- Is she the Eliza christened in 1746? The Whitgift registers may also spell the name Rumley or Romiley.
+- [Monument in Wakefield church](../sources/corpus/wakefield-ridsdale-wheatley-monuments/reference.md): "Elizabeth, his second wife, daughter of the Rev. William Romley, of Whitgift".
+- [Marriage register, 28 July 1772](../sources/corpus/1772-marriage-ridsdale-romley-whitgift/reference.md): signs her name.
+- [Baptism index, Whitgift, 1746](../sources/corpus/1746-baptism-eliza-romley-whitgift/reference.md).

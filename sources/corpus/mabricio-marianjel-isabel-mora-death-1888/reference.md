@@ -5,6 +5,30 @@
 **Image ARK (API):** `3:1:939K-PDSQ-3D`  
 **Open record:** https://www.familysearch.org/ark:/61903/1:1:Q2SG-D46H  
 
+## Corrected reading, 31 December 2026
+
+Read again at full size from `Q2SG-D46H-death-1888.jpg` and the entry crop. **This replaces the readings further down**, which are kept as a record of the earlier work.
+
+| Field | Reading |
+|---|---|
+| Entry | **129**, page 44, Ránquil, department of Coelemu |
+| Registered | *Diesisiete de Octubre* 1888 (**17 October**) |
+| Name | *Mora Ysabel* |
+| Sex, status | *Mujer*, *casada con **Mabricio Marianjel*** |
+| Nationality | *Chilena* |
+| Age | *Treinta años* (**30**, born about 1858) |
+| Residence | *Agua buena* |
+| Parents | **left blank** |
+| Death | *Diesiseis de Octubre* 1888, *a las ocho de la mañana*, at *Agua buena* |
+| Cause | ***Parto*** (childbirth) |
+| Cemetery | *Cementerio de Ránquil* |
+| Informant | *Clemente Gajardo*, *cuarenta años*, *gañán*, of *Coleral* (?); *no firmó por no saber* |
+
+- The husband's name is faint but legible, and agrees with the index. There is no index error to report.
+- The names Valentín Pérez, Agustín Mora and María Flores do not appear in the entry.
+- Entry 132 on page 45 is a woman called Figueroa Fuentes, aged 40. The "Valentín Pérez Fuentes" described below is not on this spread.
+- This Isabel is a different woman from the mother of Valentín Pérez, and nothing connects her with Helia Cerpa-Pérez.
+
 ---
 
 ## Images on file

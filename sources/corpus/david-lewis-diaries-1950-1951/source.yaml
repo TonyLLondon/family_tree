@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1950-1951
+title: "David Lewis's diaries, 1950 and 1951"
+date: "1950/1951"
+place: "Sabratha and Zavia, Tripolitania; Florence; Aberdare"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage, petrol, pay sums and court case numbers are summarised, not copied.

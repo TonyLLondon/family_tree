@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "title": "The General and the Diary",
+    "subtitle": "Simeone Addobbati of Zara, and the Dalmatians who marched to Moscow",
+    "era": "1809 – 1926",
+    "image": "media/context/simeone-diary/moscow-burning-adam-1841.jpg"
+  },
+  "scrollyStepCount": 18,
+  "steps": [
+    {
+      "era": "1851",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/zara-views/Land004.jpg",
+        "alt": "A stone city gate with columns and a carved lion, people walking through",
+        "caption": "The land gate of Zara on an old postcard"
+      }
+    },
+    {
+      "era": "1866 – 1870",
+      "media": {
+        "src": "media/context/simeone-diary/wiener-neustadt-academy-1904.jpg",
+        "alt": "Album cover showing the arched gateway of the academy",
+        "caption": "The gate of the academy at Wiener Neustadt, from an album of 1904"
+      }
+    },
+    {
+      "era": "1878",
+      "media": {
+        "src": "media/context/simeone-diary/sarajevo-castle-flag-1878.jpg",
+        "alt": "Engraving of soldiers cheering as a flag goes up on a fort",
+        "caption": "The flag goes up on the castle of Sarajevo, in an engraving of about 1888"
+      }
+    },
+    {
+      "era": "1885 – 1895",
+      "media": {
+        "src": "media/context/simeone-diary/cattaro-photochrom.jpg",
+        "alt": "A red-roofed port under steep bare mountains",
+        "caption": "Cattaro, now Kotor, in the 1890s"
+      }
+    },
+    {
+      "era": "1899",
+      "media": {
+        "src": "media/context/simeone-diary/regiment-eagle-1935.jpg",
+        "alt": "An eagle with spread wings holding a branch, above the words Reggimento Reale Dalmata",
+        "caption": "The eagle at the head of the diary, from the reprint of 1935"
+      }
+    },
+    {
+      "era": "May 1809",
+      "media": {
+        "src": "media/context/simeone-diary/malborghetto-1809-adam.jpg",
+        "alt": "Soldiers storm a rocky hill below a blockhouse in the Alps",
+        "caption": "The fort at Malborghetto, a few miles from Tarvisio, stormed on 17 May 1809. Painted by Albrecht Adam"
+      }
+    },
+    {
+      "era": "May – June 1809",
+      "media": {
+        "src": "media/context/simeone-diary/regiment-route-1809-raab.png",
+        "alt": "Map of the two battalions' roads from Venice over the Alps to Raab in Hungary, with dates",
+        "caption": "The two battalions' roads to Raab, from the places named in the diary"
+      }
+    },
+    {
+      "era": "July 1809 – March 1810",
+      "media": {
+        "src": "media/context/simeone-diary/regiment-route-1809-tyrol.png",
+        "alt": "Map of the route from Raab to Pressburg, back to the Tyrol and home to Venice, with dates",
+        "caption": "From Raab to the Tyrol and back to Venice"
+      }
+    },
+    {
+      "era": "March 1810",
+      "media": {
+        "src": "media/context/simeone-diary/venice-molo-canaletto.jpg",
+        "alt": "The Doge's Palace and waterfront in Venice",
+        "caption": "The landing place in Venice, painted by Canaletto in the century before"
+      }
+    },
+    {
+      "era": "February – June 1812",
+      "media": {
+        "src": "media/context/simeone-diary/regiment-route-1812-overview.png",
+        "alt": "Map of Europe with the regiment's route from Bassano to Moscow in red and back in blue",
+        "caption": "The regiment's route, from the places named in the diary"
+      }
+    },
+    {
+      "era": "Summer 1812",
+      "media": {
+        "src": "media/context/simeone-diary/dnieper-crossing-adam.png",
+        "alt": "Drawing of troops and wagons crossing a river beside a half-built bridge",
+        "caption": "Prince Eugène's corps, to which the Dalmatians belonged, at the Dnieper. Drawn by Albrecht Adam, who went with it"
+      }
+    },
+    {
+      "era": "September 1812",
+      "media": {
+        "src": "media/context/simeone-diary/moscow-burning-adam-1841.jpg",
+        "alt": "Napoleon on a white horse with his officers, Moscow in smoke behind",
+        "caption": "Napoleon in burning Moscow, painted by Albrecht Adam in 1841"
+      }
+    },
+    {
+      "era": "24 October 1812",
+      "media": {
+        "src": "media/context/simeone-diary/maloyaroslavets-hess.jpg",
+        "alt": "A battle in smoke below a white church on a hill",
+        "caption": "The battle of Maloyaroslavets, painted by Peter von Hess"
+      }
+    },
+    {
+      "era": "November – December 1812",
+      "media": {
+        "src": "media/context/simeone-diary/retreat-from-moscow-northen.jpg",
+        "alt": "Napoleon rides through snow past exhausted and fallen soldiers",
+        "caption": "The retreat from Moscow, painted by Adolph Northen"
+      }
+    },
+    {
+      "era": "October 1812 – March 1813",
+      "media": {
+        "src": "media/context/simeone-diary/regiment-route-1812-russia.png",
+        "alt": "Two maps: the advance from the Niemen to Moscow, and the retreat from Moscow to Kovno, with dates",
+        "caption": "The march through Russia, with the diary's dates"
+      }
+    },
+    {
+      "era": "1900 – 1910",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/SAddobbati03.jpg",
+        "alt": "Portrait of a grey-haired officer with medals and a cross at his collar",
+        "caption": "Simeone in general's uniform, after 1910"
+      }
+    },
+    {
+      "era": "1914 – 1926",
+      "media": {
+        "src": "media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02.jpg",
+        "alt": "Two old photographs: two men in bowler hats, and a young officer seated beside an older man",
+        "caption": "Simeone with his nephew Pietro. The note is Fulvia's"
+      }
+    },
+    {
+      "era": "1926",
+      "media": {
+        "src": "media/docs/addobbati-simeone-gilberto/grave-generale-addobbati-1926.png",
+        "alt": "A stone tomb with the name Generale Simeone Gilberto Addobbati",
+        "caption": "His grave"
+      }
+    }
+  ]
+}

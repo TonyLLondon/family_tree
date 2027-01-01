@@ -1,5 +1,5 @@
 ---
-name: Mary Stephen
+name: Margaret Stephen
 treeId: I614
 sex: female
 birth_place: Carmarthenshire, Wales
@@ -10,25 +10,17 @@ children:
   - rachel-james
 ---
 
-# Mary Stephen
+# Margaret Stephen (listed as Mary)
 
-**Mary** (surname unknown) was the wife of **William Stephen** (b. 1790, Llandybie, Carmarthenshire), a farmer at **Llanarthne**. She appears on the baptism register of their daughter [Rachel](rachel-james.md), baptised **9 October 1825** at **Llanarthne** — recorded as "Rachel, daughter of William and Mary Stephen."
+Margaret was the wife of [William Stephen](william-stephen-llandybie.md), a farmer at Llanarthne in Carmarthenshire. The family tree calls her Mary, from a misreading of one abbreviated word.
 
-William married **Margaret Hopkins** at Llanarthne on 18 November 1814, then **Rachel Morley** at Llanarthne on 27 January 1826. Since Mary does not match either of these names, she may have been a wife between them, or the parish clerk may have recorded a variant name. Rachel (the daughter) was born before the second marriage, placing Mary as mother in the period between the two known marriages.
+When her daughter Rachel was [baptised](../media/docs/1825-baptism-rachel-stephen-llanarthne-carmarthenshire.png) on 9 October 1825, the curate wrote the mother's name as "Marg.t", with a small raised *t*. That is short for Margaret. He wrote other mothers on the page as plain "Mary", and the difference is clear. An [index to the register](../sources/corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/reference.md) reads it as Margaret too.
 
-## Family
+She was almost certainly Margaret Hopkins, who married William at Llanarthne on 18 November 1814. A William Stephen of the parish married Rachel Morley on 27 January 1826, so Margaret probably died soon after the baptism.
 
-- Husband: William Stephen (bapt. 9 May 1790, Llandybie; farmer at Llanarthne).
-- Children: [Rachel Stephen](rachel-james.md) (bapt. 9 Oct 1825, Llanarthne).
-
-## Evidence
-
-- **Baptism of Rachel Stephen, 9 Oct 1825, Llanarthne** — Rachel, daughter of William and Mary Stephen. Father: farmer. Parish register, p. 81, No. 648 ([image](../media/docs/1825-baptism-rachel-stephen-llanarthne-carmarthenshire.png)).
-- **FamilySearch index, same baptism** — the mother is read as **Margt.** (Margaret). ([index bundle](../sources/corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/reference.md))
+Her daughter is thought to be the [Rachel Stephen](rachel-james.md) who married [Lewis Lewis](lewis-lewis.md), though that is not certain.
 
 ## Open questions
 
-- **Mother's name in the baptism** — the register image reads Mary; the index reads Margt. (Margaret). If the index is right, the mother may be William's wife Margaret Hopkins.
-- **Maiden name** — unknown. She does not correspond to either of William Stephen's two documented marriages (Margaret Hopkins 1814, Rachel Morley 1826).
-- **Dates** — no birth, death, or burial date known.
-- **Identity** — possibly Margaret Hopkins using a middle or pet name, or a separate unrecorded wife.
+- Is there a burial for Margaret Stephen at Llanarthne between October 1825 and January 1826?
+- Where was she born, and who were her parents?

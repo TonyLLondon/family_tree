@@ -16,3 +16,10 @@ Working notes moved off [the person page](../../people/dr-pietro-addobbati.md) d
 - **Brothers (not in same tree slice):** **Simon Salustio** (Capo e Procurator, Secretary/Chancellor Šibenik 1798); **Antonio** (*Sardaro* at Bilibrigh); **Don Giovanni** (Canon of the Metropolitan Cathedral, 1797).
 - Narrative: [addobbati-dalmatian-habsburg.md](../../stories/addobbati-dalmatian-habsburg.md).
 - [Meazza Geneanet tree](../../sources/corpus/geneanet-meazza-addobbati/reference.md).
+
+## Corrections, 31 December 2026
+
+- The note under the portrait photograph reads "Holder of The Order of The Holy Spur / 100 holders at any one Time." The page had "Holy Spear" twice.
+- The page called the memoir "his niece's". Its author, Fulvia Zerauschek (1923–2000), descends from his brother Vincenzo.
+- The limit of a hundred knights came with the reform by Pius X on 7 February 1905.
+- Taken off the page as ornament: "His afterlife is mostly paper ... the cathedral fabric committee knew his signature, and the family memoir describes a small gold disk."

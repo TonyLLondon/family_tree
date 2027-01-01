@@ -20,7 +20,6 @@ Jennett, whose surname is not known, married [John Grave](john-grave.md) and was
 
 ## Evidence
 
-- **Tree id:** **I134** — union **F46**.
 - **Searched, no record found:** no record of Jennett's surname, birth or marriage to John Grave in the free index, the Nicolson and Burn history of Westmorland, or the printed-register searches. See the [search log](../research/westmorland-four-search-log-2026.md).
 
 ## Open questions

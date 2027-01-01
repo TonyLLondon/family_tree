@@ -38,7 +38,6 @@ His parents were Thomas Braithwait of Warcop and Dorothy Bindlose. His first wif
 - *Oxford Dictionary of National Biography* (2004, revised 2009), "Brathwaite, Richard (1587/8–1673)", by Julie Sanders.
 - Portrait inscription "An° 1626, Æt. 38", which places his birth around 1588.
 - Anthony à Wood, who records that he entered Oriel College in 1604, aged sixteen.
-- Tree id **I195**, with unions F99, F100 and F205 in family-tree.json.
 
 ## Open questions
 

@@ -12,24 +12,24 @@ children:
 
 # William Fensom
 
-**William Fensom** was born about **1801** at **Caddington**, on the Hertfordshire and Bedfordshire border near Luton. He married [Ann Brown](ann-brown-i211.md) on **14 June 1821**, and by 1851 the family was living at Harpenden. He is the earliest Fensom in the tree.
+William Fensom is the earliest Fensom known in the family. He was born about 1801 at Caddington, on the border of Hertfordshire and Bedfordshire near Luton, and brought up his children at Harpenden.
 
-## Marriage
+He married [Ann Brown](ann-brown-i211.md) of Luton on 14 June 1821. A family tree places the wedding at Luton. By the mid-1830s they were at Harpenden, where Maria, [David](david-fensom-i202.md) and Samuel were born. All three were at home in 1851. David later moved to Islington and worked as a house decorator.
 
-The [marriage index, 14 June 1821](../sources/corpus/1821-marriage-fensom-brown/reference.md) names the couple. It gives no parish; a compiled tree places the wedding at Luton.
+## Family
 
-## Children
-
-The [1851 census, Harpenden](../sources/corpus/1851-census-fensom-harpenden/reference.md) shows [David Fensom](david-fensom-i202.md), Maria and Samuel at home, all born at Harpenden. A compiled tree also gives Mary (born 1823), Fanny (about 1826) and Thomas (about 1832), who have no pages.
+- Wife: [Ann Brown](ann-brown-i211.md)
+- Children at home in 1851: Maria (born about 1835), [David](david-fensom-i202.md) (about 1837 in this census) and Samuel (about 1839)
+- Other children, from the family tree only: Mary (1823), Fanny (about 1826) and Thomas (about 1832)
 
 ## Evidence
 
-- [1851 census, Harpenden](../sources/corpus/1851-census-fensom-harpenden/reference.md): born about 1801 at Caddington; wife Ann born about 1802 at Luton.
-- [marriage index, 14 June 1821](../sources/corpus/1821-marriage-fensom-brown/reference.md).
-- [Birthplaces card](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md): an indexed baptism at St Michael, St Albans, on 19 October 1803, once read as his. The Caddington birthplace points to a different William.
+- [1851 census, Harpenden](../sources/corpus/1851-census-fensom-harpenden/reference.md), from an index
+- [Marriage of William Fensom and Ann Brown, 1821](../sources/corpus/1821-marriage-fensom-brown/reference.md), from an index that does not name the parish
+- [Notes on the Fensom birthplaces](../sources/corpus/birthplaces-grindlay-fensom-brown-2026/reference.md), covering two William Fensoms baptised at St Albans. One, the son of Samuel and Ann, was baptised on 19 September 1802. The other, the son of William and Ann, was baptised at St Michael's on 19 October 1803 and was once taken for this man. His birthplace in the 1851 census is against both.
 
 ## Open questions
 
-- His baptism, to be looked for at Caddington about 1801.
-- The image of the 1821 marriage entry, for the parish and witnesses.
-- Date and place of death.
+- Was he baptised at Caddington, and who were his parents?
+- Where did he marry, and who were the witnesses?
+- When and where did he die?

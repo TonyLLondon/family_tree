@@ -1,58 +1,50 @@
 # Surname: Bottin
 
-A French surname that crossed into the Italian-speaking world of nineteenth-century Tehran — carried by the man who built the Shah's arsenal and married into the Anglo-Armenian Burgess family. The name sits at the hinge point of the [Persia line](persia.md): the generation that connected British diplomacy and Armenian court life to French technical expertise, before the Stump dentistry chapter that followed.
+Bottin came into the family with [Julien Bottin](../people/julien-bottin.md), an engineer from Nice who worked at the shah's arsenal in Tehran. In 1884 he married [Fanny Burgess](../people/fanny-burgess.md), whose father was English and whose mother was Armenian. Their daughter [Henriette](../people/henriette-bottin.md) carried the line on to the Stump family.
 
-![Julien Bottin and Henriette Bottin (née Burgess)](../media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg)
+![Julien Bottin and his daughter Henriette](../media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg)
 
----
+## The Bottins of Nice
 
-## Etymology
+Julien's family belonged to the parish of Saint-Barthélemy in Nice. The town was not yet French when he was born, and its church registers were kept in Latin and Italian. So first names change with the language:
 
-From Old French **botte** or **botine** — a small boot, legging, or gaiter. The suffix **-in** is a French diminutive. The surname was an occupational name for a maker or seller of boots and leggings, or possibly a nickname for someone known for wearing them. The related Italian form **Bottini** derives from **botte** (barrel, cask), an occupational name for a cooper — but the French form *Bottin* is consistently associated with footwear rather than cooperage.
+- Julien was baptised Giuliano in 1853. His father [Charles](../people/charles-bottin.md), a carpenter, signed as Bottin Carlo ([baptism](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)).
 
-A secondary derivation connects some Bottin bearers to the Venetian Terraferma, where the name appears in Lucca, Tuscany, from at least 1500. The French and Italian lines may be distinct in origin despite the shared spelling.
+Charles is the earliest Bottin known in our line, and his parents have not been found. Other Bottins lived in the parish, among them [Joanne Battista](../people/joanne-baptiste-bottin-pere-nice.md), who had children there in 1816 and 1825. A boy named Carolus, baptised in 1829, was once taken for Charles, but his family were [Bottau](../people/jean-baptiste-bottin-nice.md), a separate surname in the same registers ([baptism](../sources/corpus/nice-bottin-carlo-baptism-1829/reference.md)).
 
-**Classification:** occupational (French: bootmaker / seller).
+## What the name may mean
 
----
+In French, Bottin is usually explained from Old French *botte* or *botine*, a small boot, legging or gaiter, with the diminutive ending *-in*. It would have been a name for a man who made or sold boots, or a nickname for one who wore them.
 
-## Variant spellings
+Italian has the similar name Bottini, from *botte*, a barrel or cask, and so a name for a cooper. Some reference works also report the name in the Venetian mainland and at Lucca in Tuscany from about 1500. The French and Italian names may have separate origins.
 
-| Form | Context |
-|------|---------|
-| **Bottin** | Standard French form; the form used in this family |
-| **Bottini** | Italian variant (different root: *botte* = barrel); common in Tuscany and Lombardy |
-| **Botin** | Older French; documented in Normandy from 1180–1195 |
-| **Botti** | Italian shortened form |
-| **Bottari** / **Bottaro** | Italian agent forms (barrel-related) |
+These are general explanations from surname websites. Nice lay between the two languages, and nothing found so far shows which origin applies to our family.
 
----
+## Similar names
 
-## Geographic distribution
+| Form | Usual explanation |
+|------|-------------------|
+| Bottin | The French form, used by our family |
+| Bottau | A separate family in the same parish at Nice |
+| Bottini | Italian, from *botte*, a barrel; common in Tuscany and Lombardy |
+| Botin | Older French, recorded in Normandy from 1180–1195 |
+| Botti | A short Italian form |
+| Bottari, Bottaro | Italian, for a maker of barrels |
 
-The surname is most concentrated in **Italy** (38% of bearers) and **France**, with a significant population in **Brazil** (emigration). In France it ranks approximately 6,789th, with an estimated 1,000–1,500 bearers. The name is also associated with the famous **Bottin** directory — the French equivalent of Who's Who — founded by Sébastien Bottin in 1796, which became synonymous with commercial directories in the Francophone world.
+## Where it is found
 
----
+Italy has the largest share of people called Bottin, 38 per cent by one count. France follows, with an estimated 1,000 to 1,500, which makes it about the 6,789th commonest name there. Many also live in Brazil, through emigration.
 
-## In this tree
+French speakers know the word from the *Bottin*, the commercial directory named after Sébastien Bottin, who founded it in 1796. It has been compared to *Who's Who*. No connection with our family is known.
 
-**[Julien Bottin](../people/julien-bottin.md)** was a French engineer who arrived in Qajar Iran as part of the wave of European technical advisors modernizing the Persian military-industrial apparatus. He secured a contract as **arsenal engineer** at the War Ministry in Tehran — 2,400 tomans salary, 30 students to train, responsibility for a powder factory and cartridge works. He was also active in Tehran's nascent Freemasonry, helping found the lodge *Réveil de l'Iran* in 1906 during the Constitutional Revolution.
+## Julien in Persia
 
-Julien married **[Fanny Burgess](../people/fanny-burgess.md)**, granddaughter of [Daoud Khan Saginian](../people/daoud-khan-saginian.md) and daughter of [Edward Burgess](../people/edward-burgess.md) — connecting French technical expertise to the Anglo-Armenian court family that had been embedded in Persian power since the 1830s. Their daughter **Louise Bottin** married **[Étienne Stump](../people/etienne-stump.md)**, completing the chain that the Persia hub carries in its title: [Saginian](surname-saginian.md) → Burgess → Bottin → [Stump](surname-stump.md).
+Julien was in Tehran by 1884. The Persian Ministry of War employed him as engineer to its [arsenal](war-ministry-arsenal-tehran.md), powder mill and cartridge factory. His contract of 1916 gave him 2,400 tomans a year and thirty pupils to teach. In 1906, during the Constitutional Revolution, he helped to found the [masonic lodge Réveil de l'Iran](freemasonry-orient-de-tehran.md).
 
----
+Fanny was the daughter of [Edward Burgess](../people/edward-burgess.md), who had come to Persia in 1831, and a granddaughter of the general [Daoud Khan Saginian](../people/daoud-khan-saginian.md). She and Julien had five children. Henriette, whose full name was Henriette Louise, married the Swiss dentist [Étienne Stump](../people/etienne-stump.md) in 1909.
 
 ## Related
 
-- [Persia — Saginian → Burgess → Bottin → Stump](persia.md)
-- [War Ministry arsenal, Tehran](war-ministry-arsenal-tehran.md)
-- [Freemasonry — Orient de Téhéran](freemasonry-orient-de-tehran.md)
-- Story: [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md)
-- Surname: [Saginian](surname-saginian.md) — the Armenian family Fanny descended from
-- Surname: [Stump](surname-stump.md) — the Swiss family their daughter married into
-
-### See also
-
-- [Forebears — Bottin](https://forebears.io/surnames/bottin)
-- [House of Names — Bottin (Italian)](https://www.houseofnames.com/bottin-family-crest/italian)
-- [Wikipedia — Bottin (surname)](https://en.wikipedia.org/wiki/Bottin_(surname))
+- [Persia](persia.md) and [the story of the four families](../stories/saginian-burgess-bottin-stump.md)
+- Surnames before and after it in the same line: [Saginian](surname-saginian.md) and [Stump](surname-stump.md)
+- On the name in general: [Forebears](https://forebears.io/surnames/bottin), [House of Names](https://www.houseofnames.com/bottin-family-crest/italian) and [Wikipedia](https://en.wikipedia.org/wiki/Bottin_(surname))

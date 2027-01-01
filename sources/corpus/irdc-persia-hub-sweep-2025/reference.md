@@ -14,11 +14,11 @@
 
 | IRDC issue (SH) | Record | Topic | Vault |
 |-----------------|--------|--------|--------|
-| (long run) | [01M59G4984NXGPHRAPNR3BKXQ9](https://archive.irdc.ir/records/01M59G4984NXGPHRAPNR3BKXQ9) | Press history: **Abbas Mirza** first to trust European doctors; hired **English Dr Cormick** for his family | [FA](transcription-cormick-press.fa.md) · [EN](translation-cormick-press.en.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-abbas-mirza-press-history-p25.jpg) |
-| *Rahnama-ye ketab* vol. 15 | [01M5EVW1QQ7P44WXNA3RY3Z5HJ](https://archive.irdc.ir/records/01M5EVW1QQ7P44WXNA3RY3Z5HJ) | **John Cormick** d. **1833** typhus; **23 years** in crown-prince service; father + son physicians to **Abbas Mirza**; property in Iran | same transcript §2 |
-| (Herat siege) | [01M57ZTY73X72A7KAZRKDWSF3F](https://archive.irdc.ir/records/01M57ZTY73X72A7KAZRKDWSF3F) | **Dr Cormick** went to **Tabriz** for medicines while **Abbas Mirza** besieged Herat | same transcript §3 |
-| **1352/03/01** | [01M5587G6Q4PF9G3NVYB49F90M](https://archive.irdc.ir/records/01M5587G6Q4PF9G3NVYB49F90M) | First printed health book (smallpox); **John Cormick**, son of **Richard Cormick**, author; **1830** Tabriz print | [FA §4](transcription-cormick-press.fa.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-first-health-book-john-richard-p63.jpg) |
-| **1357/06/01** | [01M5EMKZJ2HPEWNJ5RN1ZMR50G](https://archive.irdc.ir/records/01M5EMKZJ2HPEWNJ5RN1ZMR50G) | **Dr Cormick** at Tabriz dinner with EIC officers (**Melkin** / Moutis circle), British chargé, Dr Campbell | [FA §5](transcription-cormick-press.fa.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-tabriz-dining-melkin-p166.jpg) |
+| (long run) | [Iran Press Archive record](https://archive.irdc.ir/records/01M59G4984NXGPHRAPNR3BKXQ9) | Press history: **Abbas Mirza** first to trust European doctors; hired **English Dr Cormick** for his family | [FA](transcription-cormick-press.fa.md) · [EN](translation-cormick-press.en.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-abbas-mirza-press-history-p25.jpg) |
+| *Rahnama-ye ketab* vol. 15 | [Iran Press Archive record](https://archive.irdc.ir/records/01M5EVW1QQ7P44WXNA3RY3Z5HJ) | **John Cormick** d. **1833** typhus; **23 years** in crown-prince service; father + son physicians to **Abbas Mirza**; property in Iran | same transcript §2 |
+| (Herat siege) | [Iran Press Archive record](https://archive.irdc.ir/records/01M57ZTY73X72A7KAZRKDWSF3F) | **Dr Cormick** went to **Tabriz** for medicines while **Abbas Mirza** besieged Herat | same transcript §3 |
+| **1352/03/01** | [Iran Press Archive record](https://archive.irdc.ir/records/01M5587G6Q4PF9G3NVYB49F90M) | First printed health book (smallpox); **John Cormick**, son of **Richard Cormick**, author; **1830** Tabriz print | [FA §4](transcription-cormick-press.fa.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-first-health-book-john-richard-p63.jpg) |
+| **1357/06/01** | [Iran Press Archive record](https://archive.irdc.ir/records/01M5EMKZJ2HPEWNJ5RN1ZMR50G) | **Dr Cormick** at Tabriz dinner with EIC officers (**Melkin** / Moutis circle), British chargé, Dr Campbell | [FA §5](transcription-cormick-press.fa.md) · [facsimile](../../../media/docs/irdc-persia-sweep/cormick-tabriz-dining-melkin-p166.jpg) |
 
 **Person:** [Dr William Cormick](../../../people/william-cormick.md) (son of the Tabriz royal physician line described here).
 
@@ -32,7 +32,7 @@ Raw: `persia-sweep-0323e0deff.json`. **Four** court-medicine snippets (table abo
 
 | IRDC | Record | Vault |
 |------|--------|--------|
-| **1329/06/22** | [01M46C73MDFFFVNRDA7PP4C4Z6](https://archive.irdc.ir/records/01M46C73MDFFFVNRDA7PP4C4Z6) | [FA](transcription-kashan-sulayman-burgess.fa.md) · [EN](translation-kashan-sulayman-burgess.en.md) · [facsimile](../../../media/docs/irdc-persia-sweep/kashan-sulayman-burgess-heirs-1329-p8.jpg) |
+| **1329/06/22** | [Iran Press Archive record](https://archive.irdc.ir/records/01M46C73MDFFFVNRDA7PP4C4Z6) | [FA](transcription-kashan-sulayman-burgess.fa.md) · [EN](translation-kashan-sulayman-burgess.en.md) · [facsimile](../../../media/docs/irdc-persia-sweep/kashan-sulayman-burgess-heirs-1329-p8.jpg) |
 
 ### Modern `ساگینیان` (secondary)
 

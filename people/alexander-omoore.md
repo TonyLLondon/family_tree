@@ -9,18 +9,10 @@ children:
 
 # Alexander O'Moore
 
-Alexander O'Moore, of Ballina in County Kildare, was the father of [Juliana O'Moore](juliana-omoore.md), who married Robert Roche. He is known only from Burke's account of the Roche family, which gives no dates for him and does not name his wife.
+Alexander O'Moore lived at Ballina in County Kildare in the first half of the 1600s. He is known only as the father of [Juliana O'Moore](juliana-omoore.md), who married [Robert Roche](robert-roche.md) of Castletown-Roche around 1660.
 
-## Family
-
-- Children: [Juliana O'Moore](juliana-omoore.md).
+He bore the name of the old Gaelic lords of Laois, the next county. How he was related to them is not recorded. His dates and his wife's name are not known either.
 
 ## Evidence
 
-- Burke's *History of Commoners* (1833), Roche of Limerick entry: "Juliana O’Moore, daughter of Alexander O’Moore, of Ballina, in the county of Kildare." This is a secondary, printed pedigree, not a primary record. See [corpus entry](../sources/corpus/alexander-omoore-juliana-roche-burke-1833-1912/reference.md).
-- Burke's *Landed Gentry* (1912), Roche of Granagh entry: "ROBERT ROCHE, m. Juliana O’Moore, dau. of Alexander O’Moore." Also secondary; gives no place. Same [corpus entry](../sources/corpus/alexander-omoore-juliana-roche-burke-1833-1912/reference.md).
-- **Tree id:** **I379** — union **F179**.
-
-## Open questions
-
-- Who was his wife, and when did he live?
+- [Burke's *History of Commoners* (1833) and *Landed Gentry* (1912)](../sources/corpus/alexander-omoore-juliana-roche-burke-1833-1912/reference.md): the first calls Juliana "daughter of Alexander O'Moore, of Ballina, in the county of Kildare". The second names him without a place.

@@ -1,6 +1,6 @@
 # IRDC — Press notices naming Dr Eshtomp (1303–1353)
 
-Satire, Majles cars story, swimming meets, beer fair, Mokhtar litigation, disbarment line — human transcriptions from harvest.
+Satire, Majles cars story, swimming meets, beer fair, Mokhtar litigation, the claim against Ahmad Shah — human transcriptions from harvest.
 
 | SH date | Paper | Record | Topic |
 |---------|-------|--------|--------|
@@ -12,13 +12,13 @@ Satire, Majles cars story, swimming meets, beer fair, Mokhtar litigation, disbar
 | 1303/12/29 | *Pahlavi* | `01M57YS4…` p.20 | Issue **46**: wrestling winners and a football photograph |
 | 1304/03/02 | *Pahlavi* | `01M5AT5D…` pp.1, 20 | Issue **47**: 110-metre hurdles winners; autumn 2000-metre cycling winners |
 | 1304/03/24 | *Pahlavi* | `01M4SYS4YC…` p.20 | Issue **48**: club-swinging contest photograph |
-| 1304/07/26 | *Shafaq-e surkh* | `01M5ET1Y…` | Swimming judges |
+| 1304/07/26 | *Shafaq-e surkh* | `01M5ET1Y…` | Swimming judges; no. 391, 18 October 1925 |
 | 1305/07/09 | *Nahid* | `01M5F09M…` p.3 | Dental joke: knots, ruined teeth, Milcharski or Stump |
-| 1306/02/21 | *Iran* | `01M4SXKY…` | Junkers sightseeing flight (Ribbentrop) |
+| 1306/02/21 | *Iran* | `01M4SXKY…` | Junkers sightseeing flight (von Richthofen in the machine reading; earlier read as von Ribbentrop) |
 | 1309/10/20 | *Tashviq* | `01M59FV2…` | «شاخ در آوردم» satire |
-| 1321/04/22 | *Eqdam* | `01M4X4QQ…` | Mokhtar / Yani vs Eshtomp |
+| 1321/04/22 | *Eqdam* | `01M4X4QQ…` | Mokhtar / Yani vs Eshtomp; masthead 22 Tir 1321, 13 July 1942 |
 | 1327/03/10 | *Rasmi* | `01M52ZT5…` | Two cars in 1912 |
-| 1346/12/29 | *Ettelaʿat* | `01M4SWSY…` | Ahmad Shah cash suit (+ ممنوع‌الوکالت column head) |
+| 1346/12/29 | *Ettelaʿat* | `01M4SWSY…` | Ahmad Shah cash suit, reprinted from March 1928 in a “40 years ago” column. The debarred lawyer (ممنوع‌الوکالت) in the same column is Sheikh Hasan Forqani |
 | 1351/07/19 | *Sepid o Siah* | `01M53059…` | Dentist quip |
 | 1353/03/15 | *Vahid* | `01M5F5Q5…` | Beer exhibition (calls him “English”) |
 

@@ -1,75 +1,70 @@
 # NYPL — Burgess family papers (MSS 431)
 
-The **New York Public Library** holds the **Burgess Family Papers**, **4.25 linear feet** of correspondence, Persian-language letters, watercolours, and genealogical material spanning **1794–1929**. The collection is the single richest primary source for the family's century in Persia, and it contains the only surviving first-person account of **Anna Saginian's** life — an 1880 interview that is extraordinary for its emotional detail and its portrait of mid-nineteenth-century Tabriz.
+The New York Public Library keeps the letters and papers of the Burgess family, from 1794 to 1929. They are the richest record we have of the family's years in Persia. They hold the letters of [Edward Burgess](../people/edward-burgess.md), who lived there from 1831 until his death, the life story his widow [Anna Saginian](../people/anna-saginian.md) told in 1880, and the letters of their daughter [Fanny](../people/fanny-burgess.md).
 
 ![Anna Saginian and her daughter Fanny Burgess](../media/images/portraits/anna-saginian-fanny-burgess.jpg)
 
----
+## How the papers reached New York
 
-## The collection
+Edward's younger brother George settled in America in 1840 and became an importer of linen and thread. The papers came down to the family of his son Thomas. Mrs Thomas F. Burgess gave them to the library in 1938 and between 1956 and 1958. They fill nine boxes and two volumes, or 4.25 linear feet, under the call number MSS 431 ([the library's guide](https://archives.nypl.org/mss/431)).
 
-| Detail | |
-|--------|---|
-| **Call number** | MSS 431 |
-| **Extent** | 4.25 linear feet |
-| **Dates** | 1794–1929 |
-| **Donor** | Mrs Thomas F. Burgess (gifts 1938, 1956–58) |
-| **Finding aid** | [archives.nypl.org/mss/431](https://archives.nypl.org/mss/431) |
+Benjamin Schwartz edited the letters that Edward and his brother Charles wrote from Persia, and the library printed them in volume 45 of its *Bulletin*. They are known as *The Burgess Persian Letters*, though the brothers wrote them in English ([full text](../sources/corpus/burgess-persian-letters-full-volume/transcription.md)). The originals can also be read on microfilm.
 
-The papers include:
+## What is in the collection
 
-- **Persian letters** (Boxes 5–6, available on microfilm) — correspondence in Persian script, likely relating to Edward Burgess's work as translator and gazette editor.
-- **Series VII: ~70 watercolours and sketches** — unexamined in this project; may include portraits or topographical views.
-- **Genealogical material** — family trees and notes compiled by later Burgess descendants.
-- **Correspondence through 1929** — the last letters are from **Fanny Burgess Bottin**, writing from Tehran.
-- **Schwartz appendix** — an interview with Anna Saginian conducted in Leicester in 1880, published in the *NYPL Bulletin* vol. 45.
+| Whose papers | What they hold |
+|--------------|----------------|
+| [Henry Burgess](../people/henry-burgess.md), father of the family | Letters of 1794–1858, business papers, a portrait photograph |
+| Frances Ridsdale Burgess, his wife | Letters of 1827–1847 and notes, among them a "Scheme for Flying" |
+| Charles Burgess | Letters of 1828–1850, passports, and letters and documents in Persian |
+| Edward Burgess | Letters of 1820–1855, a school holiday diary of 1823–24, his will of 1831, the order giving him the Lion and Star in 1847, and Persian poems with English versions |
+| Anna and Fanny | Anna's interview of 1880, three letters she wrote in 1859 and 1877, and Fanny's letters of 1876–1929 |
+| Joseph and George Burgess | School letters, business papers, a diary, and letters from the widow of the bird painter John James Audubon |
+| The family together | Photographs, about seventy watercolours and sketches, and a family tree |
 
-## Anna Saginian's interview (1880)
+The last letters are Fanny's. She wrote from Tehran as Fanny Burgess Bottin, the latest in 1929, and died there in 1938.
 
-The most remarkable document in the collection is the interview with **[Anna Saginian](../people/anna-saginian.md)** (Mrs Edward Burgess), recorded at **C. Belmont Villas, Leicester** in **March 1880** by Schwartz and preserved as an appendix to the Burgess papers.
+## Anna's own story
 
-Anna describes her father **[Daoud Khan Saginian](../people/daoud-khan-saginian.md)** as having been "always in the Shah's military service." Her mother died before her father. She had six siblings; her sister **[Tamar](../people/tamar-saginian.md)** was the widow of **Dr Cormick**, the Irish physician to the Crown Prince.
+In March 1880 Anna was staying at Belmont Villas, Leicester, when someone wrote down her account of her life. The interviewer's name is not given. Part of it was printed as an appendix to the *Persian Letters* ([extracts](../sources/corpus/nypl-burgess-appendix-anna-interview/transcription.md) · [printed text](../sources/corpus/nypl-burgess-appendix-anna-interview/extracted.pdf.md)). The library's guide warns that her timing is not always accurate.
 
-She married **[Edward Burgess](../people/edward-burgess.md)** at her father's house. Edward was superintending the printing of a government newspaper in Tehran. Their son **John** — godfather **Ronald Thompson** — died at eighteen months and was buried in the **Armenian graveyard in Tehran**. Their daughter **[Fanny](../people/fanny-burgess.md)** was born next.
+### Her family
 
-The most vivid passage describes the journey from Tehran to Tabriz as Edward's health failed:
+Her father, [Daoud Khan](../people/daoud-khan-saginian.md), "was always in the military service of the Shah of Persia". Her mother had died before him. "We were six in family—two brothers and four sisters," she said. Her sister [Tamar](../people/tamar-saginian.md) was the widow of Dr William Cormick, of an Irish family, who had been physician to the crown prince.
 
-- The family travelled by **takhteravan** (sedan litter); the journey took roughly **three months**.
-- Anna feared burial in Muslim villages along the road, where she worried about dogs disturbing graves.
-- **Daoud Khan**, uncles, and **Dr Cormick** met them **eight days** from Tabriz.
-- Edward spent **six weeks** in Tabriz. His last instructions were that Fanny must learn English.
-- Fanny was **three days past her first birthday** when Edward died. They had been married **five years**.
+Edward asked her father for her, and they were married at her father's house. He was then appointed to superintend the printing of the government newspaper in Tehran. Their son John was born there, with Ronald Thompson of the British mission as his godfather. He died at eighteen months and was buried in the Armenian graveyard in Tehran. Fanny was born next.
 
-Edward was buried in the **green Armenian cemetery outside the Tabriz walls**, by his uncle. Anna later replaced a small English stone with a **marble** marker inscribed in English and Armenian, costing about **3 tomans** for the stone and **5 tomans** for the shaping. Her father's grave was **four or five yards** away. The Cormicks and other Europeans were buried there too. "The trees very beautiful."
+### The journey to Tabriz
 
-## Key people in the collection
+Edward's health failed, and in 1855 they set out for England. He travelled in a *takhteravan*, a litter slung between two mules. The road from Tehran to Tabriz took nearly three months. Anna dreaded that he would die in one of the villages on the way and be buried outside it, where the dogs would get at the grave.
 
-| Person | Role in papers |
-|--------|----------------|
-| **[Edward Burgess](../people/edward-burgess.md)** | Central figure; merchant, translator, gazette editor under Nasir al-Din Shah; d. 18 Jun 1855, age 45 |
-| **[Anna Saginian](../people/anna-saginian.md)** | Edward's wife; 1880 interview; daughter of Daoud Khan |
-| **[Fanny Burgess Bottin](../people/fanny-burgess.md)** | Daughter; last correspondent (letters to 1929); d. Tehran 1938 |
-| **Charles Burgess** | Edward's brother; first direct England–Persia exporter; Edward briefly held hostage for Charles's debts (1836) |
+Eight days short of Tabriz her father, her brother, her two uncles and Dr Cormick came out to meet them. Edward lived six weeks more. He told her to take Fanny to his father, "and be sure she is put to learn the English so soon as she can speak".
+
+"When Fanny was three days past one year old, he died," Anna said. "We had been married just five years." By Edward's own letters the wedding was in the autumn of 1851, so it was less than four. His gravestone gave the date as 18 June 1855, and his age as 45.
+
+### The grave
+
+Edward was buried "in the little lovely green Armenian cemetery just outside the walls of Tabriz", beside Anna's uncle, under a small stone with English letters. Many years later she and Fanny replaced it with a piece of fine marble, inscribed in English and Armenian. The marble cost about three tomans, and the shaping and lettering about five.
+
+Her father's grave was four or five yards away, and old Mr and Mrs Cormick and the Europeans lay there too. "The trees are very beautiful." [Cemeteries in Iran](iran-cemeteries.md) describes the place.
+
+## Charles and Edward
+
+The library's guide calls Charles the first British subject to export goods directly from England to Persia. He left in 1836 with money that belonged to princes and officials, and never came back. Edward was held in Persia, "more or less as a hostage", for his brother's debts. He became a translator, and the editor of Naser al-Din Shah's government newspaper.
 
 ![Charles Burgess — portrait painted in Persia](../media/context/tabriz-qajar/charles-burgess-portrait.jpg)
 
-## Unexamined material
+## What has not been seen
 
-**Box 9** may contain photographic images — no portrait of Edward Burgess is currently known. The **~70 watercolours** in Series VII have not been examined by this project. The Persian letters (Boxes 5–6) are on microfilm but untranscribed.
+Most of what is known here comes from the printed letters and the library's guide. The seventy watercolours and sketches have not been looked at for this history. Most are unsigned, and some may show Persia or the family. The photographs include small portraits of Henry, Anna and Fanny. No portrait of Edward is known, and the guide lists none. Fanny's letters, Anna's three letters, the unprinted part of the interview and the documents in Persian are also unread.
 
-## Related scans in the vault
+## Related
 
-![Persian-language letter from the Burgess collection](../media/collections/burgess-persian-letters/farsi-pages/page-01.jpg)
+- [The library's guide to the papers, 2003 version](../media/albums/henderson/BurgessNYPL.pdf) ([text](../sources/corpus/nypl-burgess-bulletin-pdf/extracted.pdf.md))
+- [Scans of the printed letters and related books](../media/collections/burgess-persian-letters/)
+- [About the Burgess papers](../sources/nypl-burgess-papers.md)
+- [Saginian, Burgess, Bottin and Stump](../stories/saginian-burgess-bottin-stump.md)
 
-- [media/collections/burgess-persian-letters/](../media/collections/burgess-persian-letters/) — letter images and PDFs
-- Henderson: [media/albums/henderson/BurgessNYPL.pdf](../media/albums/henderson/BurgessNYPL.pdf)
-- Anna interview extract: [Anna interview (ingest text)](../sources/corpus/nypl-burgess-appendix-anna-interview/extracted.pdf.md)
-- Bulletin extract: [Schwartz bulletin (ingest text)](../sources/corpus/nypl-burgess-bulletin-pdf/extracted.pdf.md)
+The scans include pages from a Persian book used for the family's history, Esmail Ra'in's *Iranian Armenians*, which prints the portrait of Daoud Khan.
 
-## Citation card
-
-- [sources/nypl-burgess-papers.md](../sources/nypl-burgess-papers.md)
-
-## Narrative
-
-- [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md)
+![Title page of Esmail Ra'in's book on the Armenians of Iran, in Persian](../media/collections/burgess-persian-letters/farsi-pages/page-01.jpg)

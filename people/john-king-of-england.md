@@ -1,6 +1,8 @@
 ---
 name: "John, King of England"
 treeId: I863
+portrait: "media/context/royal-portraits/john.jpg"
+portrait_note: "An engraving of the figure on his tomb in Worcester Cathedral."
 born: 24 DEC 1166
 died: 19 OCT 1216
 sex: male

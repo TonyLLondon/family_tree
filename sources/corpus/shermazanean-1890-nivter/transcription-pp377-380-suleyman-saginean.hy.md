@@ -15,7 +15,7 @@ verified: false
 
 Working transcription of the sentences that name **David and Zaal Saginean**, from native-resolution IIIF region tiles of British Library EAP180/1/3/225 (openings 191–193). Western Armenian, Rostov 1890. Uncertain letters marked `[?]`. Full English of the chapter stretch: [`translation-pp377-380-suleyman-saginean.en.md`](translation-pp377-380-suleyman-saginean.en.md).
 
-Facsimiles: [`pages-detail/`](pages-detail/). Full openings: [`pages-jpg/p191.jpg`](pages-jpg/p191.jpg) (376–377) · [`p192.jpg`](pages-jpg/p192.jpg) (378–379) · [`p193.jpg`](pages-jpg/p193.jpg) (380–381).
+Facsimiles: [page details](pages-detail/). Full openings: [`pages-jpg/p191.jpg`](pages-jpg/p191.jpg) (376–377) · [`p192.jpg`](pages-jpg/p192.jpg) (378–379) · [`p193.jpg`](pages-jpg/p193.jpg) (380–381).
 
 ## Heading (p. 377)
 

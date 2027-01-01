@@ -15,7 +15,6 @@ children:
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I795** — union **F297**.
 
 ## Open questions
 

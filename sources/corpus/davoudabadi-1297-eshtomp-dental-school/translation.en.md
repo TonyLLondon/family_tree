@@ -1,6 +1,6 @@
 # English — cabinet minute, 3 Mehr 1297
 
-**Source:** [davoudabadi.ir/page/46927405](https://davoudabadi.ir/page/46927405) · [Persian extract](extracted.web.md) · [reference](reference.md)
+**Source:** [Mehdi Davoudabadi’s site](https://davoudabadi.ir/page/46927405) · [Persian extract](extracted.web.md) · [reference](reference.md)
 
 **Date:** 3 Mehr 1297 / 3 Mizan 1297 = 19 Dhu al-Hijja 1336 = **26 September 1918**.
 

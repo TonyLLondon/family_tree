@@ -30,8 +30,8 @@ Two newspaper clippings mounted on lined card, both transcribing the same notice
 
 ## Notes
 
-- "Former Registrar" confirms the Madras appointment predates 1953 and that he returned to England after Indian independence (1947) or court reorganisation.
-- "Solicitor" means he held an English solicitor's qualification — distinct from an ICS or IMS appointment.
+- "Former Registrar" confirms the Madras appointment predates 1953. He was already in England by September 1939, when the [national register](../media/docs/1939%20Register%20style%20household%20page%20Prosser%20Stewart%20White%20Pallett%20closed%20records%20redactions.png) lists him at number 6 as "Registrar High Court Madras, retired".
+- "Solicitor" means he held a solicitor's qualification. He had practised in the Supreme Court of Ireland before 1906.
 - East Sheen Cemetery (SW14) = Richmond/East Sheen, Surrey, near his home address.
 - The obituary does not include "O.B.E." post-nominals, though Gerald was appointed O.B.E. in the 1938 New Year Honours ([London Gazette, issue 34469](corpus/london-gazette-1938-white-obe/reference.md)). Paid death notices occasionally omit honours — the Gazette record is the definitive source.
 

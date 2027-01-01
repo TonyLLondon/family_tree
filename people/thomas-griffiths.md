@@ -13,30 +13,30 @@ children:
 
 # Thomas Griffiths
 
-Thomas Griffiths was born on 16 June 1830 in the parish of Llywel in Breconshire, in the upper Usk valley, a parish that includes the village of Trecastle. He gave Trecastle as his birthplace on every census. He was the son of [David Griffiths](david-griffiths-llywel.md) and [Margaret](margaret-griffiths-mother.md), and he was baptised on 18 July 1830 at Saron Independent Chapel, a Welsh Congregationalist meeting house in Llywell. An older brother of the same name had been baptised at Saron on 20 July 1828 but presumably died in infancy.
+Thomas Griffiths left a Breconshire hamlet for the ironworks of Aberdare, and brought up his family there. His daughter [Catherine](catherine-griffiths.md) married [David John Lewis](david-john-lewis-1857.md), and was the mother of [Samuel Lewis](samuel-lewis.md).
 
-In 1841, aged eleven, Thomas was living with his parents at Tresgob in Llywel, their only child at home. The census transcribes his name as Thomas Griffis. By the mid-1850s he had moved south to the Aberdare coalfield. He married [Anne Morgan](anne-morgan.md) of Llanfair, Carmarthenshire, probably in the Merthyr Tydfil registration district, about 1854.
+## Life
 
-Their first child, Margaret, was born about 1855 in Aberdare. She died at eight and was buried at St Fagan's, Aberdare, on 2 December 1863. The four children who survived, Elizabeth (Eliza), [Catherine](catherine-griffiths.md), Margaret A and David, were all born in Aberdare between about 1860 and 1869.
+He was born on 16 June 1830 in the parish of Llywel, which takes in the village of Trecastle. His parents, [David Griffiths](david-griffiths-llywel.md) and [Margaret Davies](margaret-griffiths-mother.md), had him [baptised](../sources/corpus/1830-baptism-thomas-griffiths-saron-llywell/transcription.md) on 18 July at Saron, a Welsh Independent chapel. They had given the same name to a boy born two years earlier, who must have died.
 
-In 1861 Thomas, then thirty, was head of the household at Clive Place in Cwmdare, Aberdare, and worked as a labourer in the iron works. His wife Ann was 31, his daughter Margaret 6 and a scholar, and his daughter Elizabeth 1. A boarder, Thomas Thomas, a 29-year-old blocklayer also from Llywel, lived with them, likely an acquaintance from home. In 1871 the family was at Clive Street in Cwmdare, and Thomas, now forty, was still an iron-works labourer. His wife Anne was 41, and their children were Elizabeth (11), Catherine (9), Margaret (5) and David (2).
+In [1841](../sources/corpus/1841-census-griffiths-household-llywell/transcription.md) he was eleven, and the only child at home, at Tresgob in Llywel.
 
-By 1881 the iron trade was giving way to coal. Thomas, aged fifty-one, was a colliery labourer at 11 Clive Street. His wife Ann was 52. Their daughters Eliza (21), Catherine (18) and Margaret A (15) were all tin workers, and their son David (12) was a scholar. The household had grown to ten: the couple and their children, Anne's widowed mother Sarah Morgan (75, a widow with house property, born at Builth, Brecknockshire), a nephew David Morgan (16, coal miner), a niece Margaret Griffiths (16, brick worker) and Anne's cousin John Morgan (34, coal miner, born at Llanfair, Carmarthenshire).
+He had left by 1851. About 1854 he married [Anne Morgan](anne-morgan.md), from Carmarthenshire. In [1861](../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md) he was a labourer in the ironworks, living at Clive Place, Cwmdare, near Aberdare. A block layer from Llywel, Thomas Thomas, 29, boarded with them. His widowed mother was in the same hamlet, with the family of John Price.
 
-Thomas's parents were David Griffiths and Margaret Davies of Llywel, who married on 22 December 1815 at Llywell parish church. His wife Anne was born about 1829 at Llanfair, Carmarthenshire, and her mother Sarah, born about 1806, was a widow by 1881. Their children were Margaret (about 1855, died 1863), Elizabeth or Eliza (about 1860), [Catherine Griffiths](catherine-griffiths.md) (about 1862), Margaret A (about 1866) and David (about 1869), all born in Aberdare.
+Ten years later, in [1871](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md), he had the same work in the same street, now called Clive Street. By [1881](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md) iron was giving way to coal, and he was a colliery labourer of 51. Ten people lived at 11 Clive Street:
+
+- Thomas and Anne, and their children Eliza, 21, Catherine, 18, and Margaret A., 15, all tin workers, and David, 12, at school
+- Anne's mother, [Sarah Morgan](sarah-morgan.md), 75, a widow with house property
+- a nephew, David Morgan, 16, a coal miner, and a niece, Margaret Griffiths, 16, who worked at a brickworks
+- a cousin, John Morgan, 34, a coal miner from Llanfair in Carmarthenshire
+
+## Family
+
+- Parents: [David Griffiths](david-griffiths-llywel.md) and [Margaret Davies](margaret-griffiths-mother.md).
+- Wife: [Anne Morgan](anne-morgan.md), born about 1829.
+- Children, all born at Aberdare: Margaret, who died at eight and was [buried](../sources/corpus/1863-burial-margaret-griffiths-aberdare/transcription.md) at St Fagan's on 2 December 1863; Elizabeth or Eliza (about 1860); [Catherine](catherine-griffiths.md) (about 1862); Margaret A. (about 1866); and David (about 1869).
 
 ## Open questions
 
-- When and where did Thomas die? He may have died after his daughter Catherine's marriage in 1884, and a burial record in Aberdare or Breconshire would settle it.
-- Where and when did Thomas and Anne marry? A parish or registrar record from before 1855 would be needed, since their first child was born about then.
-- Was Thomas still alive in 1891, when he would have been about 61?
-
-## Evidence
-
-- [1830 baptism, Saron Independent Chapel, Llywell](../sources/corpus/1830-baptism-thomas-griffiths-saron-llywell/transcription.md) — non-conformist register, TNA RG4/1725.
-- [1841 census, Tresgob, Llywell](../sources/corpus/1841-census-griffiths-household-llywell/transcription.md): HO107/1367, folio 13, page 7, schedule 600. Transcribed as Thomas Griffis, age 11.
-- [1861 census, Aberdare](../sources/corpus/1861-census-griffiths-household-aberdare/transcription.md): RG09/4068, folio 71, page 24, schedule 114.
-- [1871 census, Aberdare](../sources/corpus/1871-census-griffiths-household-aberdare/transcription.md): RG10/5405, folio 12, page 17, schedule 76.
-- [1881 census, Aberdare](../sources/corpus/1881-census-griffiths-household-aberdare/transcription.md): RG11/5320, folio 50, page 6, schedule 409.
-- [1863 burial of Margaret Griffiths, St Fagan's, Aberdare](../sources/corpus/1863-burial-margaret-griffiths-aberdare/transcription.md): Glamorgan Archives P/139/CW/3/2, page 85; age 8, residence Clive Street.
-- Tree: I422; union F188; parents' union F241.
+- Where and when did he marry Anne? Their first child was born about 1855.
+- When did he die? He was alive in April 1881, and has not been looked for in the census of 1891.

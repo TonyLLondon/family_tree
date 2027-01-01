@@ -11,7 +11,7 @@ Excerpt from *Proche Orient chrétien*, vol. 22 (1972), footnote **(125)** and a
 | Internet Archive identifier | `proche-orient-chretien_1972_22` |
 | Item page | https://archive.org/details/proche-orient-chretien_1972_22 |
 | Full PDF (IA, restricted) | https://archive.org/download/proche-orient-chretien_1972_22/proche-orient-chretien_1972_22.pdf |
-| Local LCPDF | [proche-orient-chretien_1972_22.lcpdf](../../../media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf) — user drop 2026-12-26; 26,517,044 bytes; sha256 `e70f3ce719254fece011414b0d79650519c439232049ed12d720f9edeaa40ef0` |
+| Local LCPDF | [Proche-Orient chrétien, vol. 22, 1972](../../../media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf) — user drop 2026-12-26; 26,517,044 bytes; sha256 `e70f3ce719254fece011414b0d79650519c439232049ed12d720f9edeaa40ef0` |
 | Local PDF | **Not held.** Inner ZIP member `proche-orient-chretien_1972_22.pdf` is Readium LCP (`http://readium.org/2014/01/lcp`, AES-256-CBC). File magic is ciphertext, not `%PDF`. No `.lcpl` licence found on this Mac. Anonymous IA download still **401**; BookReader interior leaves show **Limited preview** / **Borrow Unavailable**. |
 | Cover | [proche-orient-chretien-1972-22-cover.jpg](../../../media/docs/internet-archive/saginian/proche-orient-chretien-1972-22-cover.jpg) — *PROCHE-ORIENT CHRÉTIEN*, **TOME XXII**, **1972**, Sainte-Anne, Jérusalem |
 | LCP manifest | [lcpdf-manifest.json](lcpdf-manifest.json) |

@@ -10,26 +10,10 @@ children:
 
 # Nieves Castillo
 
-**Spouse:** Juan Mendez (~1750)  
-**Children:** Rosario Mendez (wife of Justo Cerpa)  
+Nieves Castillo was the wife of [Juan Mendez](juan-mendez-1750s.md) and the mother of a Rosario Mendez who was buried at the cathedral of San Agustín in Talca, Chile, on 11 May 1826. That burial index is the only record of her.
 
-## Family
-
-- **Spouse:** Juan Mendez (~1750)
-- **Children:** Rosario Mendez → **MATERNAL LINE** connecting to colonial CERPA lineage
-
-## Significance
-
-Nieves represents the **CASTILLO maternal ancestry** merging with the MENDEZ family line. Through her daughter Rosario Mendez's marriage to Justo Cerpa, she connects to the colonial Chilean family network.
-
-**Potential CASTILLO Family Research:** The CASTILLO surname offers additional maternal lineage research opportunities in colonial Chilean records.
+Her daughter may have been [Rosario Mendez](rosario-mendez.md), the wife of [Justo Cerpa](justo-cerpa.md), though the index names no husband. Nieves is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). The Cerpas of Talca were once placed in her line by mistake.
 
 ## Evidence
 
-**From Rosario Mendez death record 62XX-M8W7 (1826):**
-- Listed as mother of Rosario Mendez
-- Talca region, consistent with colonial Chilean settlement patterns
-
-## Sources
-
-- [Chilean CERPA Maternal Line Discovery](../sources/corpus/rosario-mendez-death-1826/) - FamilySearch 62XX-M8W7
+- [Burial of Rosario Mendez, Talca, 1826](../sources/corpus/rosario-mendez-death-1826/reference.md), seen in an index only

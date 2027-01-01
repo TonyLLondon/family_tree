@@ -11,14 +11,20 @@ children:
 
 # Margherita Canova
 
-**Margherita Canova** of Zara was the daughter of [Giovanni Maria Canova](giovanni-maria-canova.md), who had died by the time she married. She married [Pietro Plarino](pietro-plarino.md) on **19 October 1732**, at home, with the three customary banns dispensed by Archbishop Vincenzo Zmajević. A marriage contract between the couple, dated 14 February 1732, is listed among the Addobbati family papers in the Zadar archive.
+Margherita Canova of Zara was the wife of [Pietro Plarinò](pietro-plarino.md) and the mother of [Maddalena](maddelena-plarino.md), who married Luigi Addobbati. Her father was [Giovanni Maria Canova](giovanni-maria-canova.md).
 
-The couple had two daughters: Maria Domenica, baptised in 1734, and [Maddalena](maddelena-plarino.md), born in 1736, who married Luigi Addobbati. The archive inventory also writes her surname as Canona, and it names a brother, Alberto.
+A Margarita Canova stood as godmother at Zara [on 7 January 1732](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Francesco%20Giovanni%20Addobbati%20Zara%201731.jpg), and she is probably the same woman. The next month Margherita and Pietro signed a marriage contract, on 14 February. They [married on 19 February](../sources/corpus/1732-marriage-plarino-canova-zara/reference.md), at home, with the banns dispensed by Archbishop Vincenzo Zmajević.
 
-Her dates of birth and death are not yet known.
+They had two daughters: Maria Domenica, born on 25 September 1734, and [Maddalena](../sources/corpus/1736-birth-maddalena-plarino-zara/reference.md), born on 4 September 1736. Margherita was a widow by [7 November 1751](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Simone%20Sallustio%20Addobbati%20Zara%201751.jpg), when she stood as godmother with Lorenzo Addobbati.
+
+The family papers also write her surname Canona. They name a brother, Alberto. He had died by 4 July 1769, when his daughters appointed Donato Mascheri, a canon of Nin, to act for them. An Alberto Canova was godfather to Addobbati children in 1734 and 1737.
 
 ## Evidence
 
-- [Marriage register, Zara, 19 October 1732](../sources/corpus/1732-marriage-plarino-canova-zara/reference.md)
-- [Baptism of Maddalena, Zara, 1736](../sources/corpus/1736-birth-maddalena-plarino-zara/reference.md), naming her as the mother
-- [Addobbati family papers in the Zadar archive](../sources/corpus/dazd-addobbati-family-fonds/transcription-translation.en.md), inventory of the contract and of Alberto's daughters
+- Her marriage and Maddalena's baptism: linked above
+- [Addobbati family papers in the Zadar archive](../sources/corpus/dazd-addobbati-family-fonds/transcription-translation.en.md): the marriage contract and the act of Alberto's daughters
+- [The Addobbati baptisms](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md), for Alberto as godfather
+
+## Open questions
+
+- When was she born, and when did she die?

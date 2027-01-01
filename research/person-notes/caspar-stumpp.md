@@ -38,3 +38,9 @@ Caspar represents the crucial link between confirmed ancestor Blaesi STUMP and t
 - **Wife's death:** Date and circumstances of Anna Schuemperli's death
 
 **Settled:** the 1628 child had other parents; this couple's son is the Augustin christened in 1640. The earlier worry read: Augustin Stumpf is treated here as this couple's son, and a Sulgen baptism of 1628 is linked to an Augustin Stump (see [Augustin Stump (b. 1628)](../../people/augustin-stump-1628.md)). The marriage on this page is dated around 1630-1631, after that 1628 baptism.
+
+## Rewrite, 31 December 2026
+
+- The wedding day, 12 June 1631 at the Evangelisch-Reformierte Kirche Sulgen, is from the older family tree file (2020). The index entry FVN4-VJ7 has no date. Sulgen marriages of 1623-1635 are on the first film of the register, so it can be checked.
+- The older file gave Caspar's birthplace as Buchackern. The index gives only the Sulgen christening.
+- The older page cited his union numbers as F82 and F83; his parents are now union F281 (Blaesi and Helena).

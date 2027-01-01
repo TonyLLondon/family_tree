@@ -14,15 +14,16 @@ siblings:
 
 # María Estela Pérez Escobar
 
-Born **1915** (FamilySearch). Daughter of [Francisco Antonio Pérez Avejares](francisco-antonio-perez-i350.md) (b. 1882) and [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md) (b. 1885) — **F164**. Sister of [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md) (1912–2002), Jorge Antonio Pérez Escobar (b. 1918), and María Lucinda Pérez Escobar (b. 1919). Graph label uses **"María Estela"**; tree JSON has the shorter form **"María Pérez Escobar"**.
+María Estela Pérez Escobar was an aunt of [Helia Cerpa-Pérez](helia-cerpa-perez.md). She was the daughter of [Francisco Antonio Pérez](francisco-antonio-perez-i350.md) and [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md). The birth index of Parral, in Chile's Maule region, has her as entry 25 of 1915. She is no longer living, but the date of her death is not known.
+
+Her elder sister [Laurencia](laurencia-perez-escobar-i347.md) (1912–2002) was Helia's mother. A shared online tree adds a brother, Jorge Antonio, born in 1918, and a sister, María Lucinda, born in 1919.
 
 ## Evidence
 
-- FamilySearch tree (via **GJ1B-GS3**) — "María Estela Pérez Escobar", b. 1915.
-- **Tree id:** — **treeId** **I382**, household **F164** with parents linked above.
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
-- Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
+- [Parral birth index, 1910–1925](../sources/corpus/parral-index-nacimientos-1910-1925/reference.md), with [her page of it](../sources/corpus/parral-index-nacimientos-1910-1925/images/page-00263.jpg).
+- [Shared online family tree](../sources/corpus/fs-tree-perez-cerpa-chile/reference.md).
+- [Evans and Cerpa Pérez, London and Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
 ## Open questions
 
-- Full vitals and civil citations; death date unknown.
+- On what day was she born, and when did she die?

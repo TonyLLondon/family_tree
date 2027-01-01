@@ -23,4 +23,4 @@ Article gives **24 November 1877 – 10 February 1962**, medicine Graz 1901, mun
 
 ## Cross-check
 
-**Hrvatski biografski leksikon — Sergije Makiedo** ([`hbl.lzmk.hr/clanak/makiedo-sergije`](https://hbl.lzmk.hr/clanak/makiedo-sergije)): birth **18 April 1910** Zadar; nephew of **J. Machiedo** (physician-politician Jerko); literature line cites **Kovačić** *Prilozi* 12(2014) p. **238**.
+**Hrvatski biografski leksikon — Sergije Makiedo** ([online entry](https://hbl.lzmk.hr/clanak/makiedo-sergije)): birth **18 April 1910** Zadar; nephew of **J. Machiedo** (physician-politician Jerko); literature line cites **Kovačić** *Prilozi* 12(2014) p. **238**.

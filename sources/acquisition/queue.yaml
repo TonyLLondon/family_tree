@@ -53,11 +53,22 @@ items:
     notes: "The held page ends after the head and wife; Samuel Lewis (direct ancestor) rests on the index."
 
   # —— Saginian / Persia ——
-  - id: tna-fo-749-34-cormick-tamar-marriage-1850
-    title: TNA FO 749/34 — Tabriz marriage register f.1 (Cormick × Tamar, 1850)
+  - id: tna-fo-451-8-cormick-tamar-marriage-1850
+    title: TNA FO 451/8 — Tabriz marriage register f.1 (Cormick × Tamar, 1850)
     status: open
     priority: P1
     legacy_ref: sources/wishlist/saginian.md
+    notes: "Reference from Uffindell vol. 2, p. 77, n. 4."
+    access:
+      repository: tna
+      site: Kew
+
+  - id: tna-fo-249-34-daoud-khan-nestorian-appointment-1845
+    title: "TNA FO 249/34 — Persia letter book 1843–45, ff. 759–762 (Daoud Khan put in charge of the Nestorians, April 1845)"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Reference from Uffindell vol. 2, p. 77, n. 5. Direct ancestor."
     access:
       repository: tna
       site: Kew
@@ -88,9 +99,33 @@ items:
     status: partial
     corpus_slug: armen-saginian-2022-thank-you-america-dawood-khan-chapter
     legacy_ref: sources/wishlist/saginian.md
-    notes: "BL catalogue 2026-12-27: no local holding."
+    notes: "BL catalogue 2026-12-27 and 2026-12-31: no local holding. 2026-12-31 open-web / IA / Open Library / HathiTrust / LoC / NYPL / Google Books: no downloadable PDF. Retail ebook is Kindle/EPUB with DRM. Search memo: research/armen-saginian-2022-full-pdf-search-2026.md."
     signals:
       requires_pdf: true
+
+  - id: zora-saginian-novels
+    title: Zora Saginian — The Spectators (1994) and Our Tabriz (1997), Armenian novels
+    status: open
+    priority: P1
+    corpus_slug: zora-saginian-novels
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Author is David Khan's great-grandson. 2027-01-01: The Spectators at UC Berkeley (PK8548.S144 H36 1994) and the National Library of Armenia; Our Tabriz at Glendale Public Library (Arm FIC SAGINEAN,ZOR) and Columbia. No scan."
+
+  - id: lazarian-2012-iranian-armenians-encyclopaedia
+    title: Lazarian — Encyclopaedia of Iranian Armenians, Armenian edition (Yerevan, 2012), pp. 156–157
+    status: open
+    priority: P1
+    corpus_slug: payman-2009-manukian-armenians-majles
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Entry on General David Khan Saginian, p. 156; Gorgin and Solayman, p. 157. Glendale Public Library (Arm 920 IRA); UC Berkeley (DS269.A75 I73 2012). No scan."
+
+  - id: raffi-yearbook-1970-zora-saginian
+    title: Raffi yearbook, Tehran, 1970, p. 657 — life of Zora Saginian
+    status: open
+    priority: P1
+    corpus_slug: payman-2009-manukian-armenians-majles
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Cited by Payman 48 beside Zora's own Life; that article gives David Khan two brothers. WorldCat 50281500 and 12197323. tert.nla.am, where a scan might be, has a browser check (with Script Builder)."
 
   - id: enikolopian-1811-russian-military-records
     title: Russian records — 1810–1811 Caucasus transfers / conversion rumour
@@ -153,6 +188,89 @@ items:
       repository: bl
       site: searcharchives / St Pancras
       practical: "QDL digitised; physical IOR at St Pancras if images fail"
+
+  - id: wright-1999-iran-37-plates-tabriz-gravestones
+    title: "Wright, Further Notes and Photographs, Iran 37 (1999) — plates XXXIV–XXXV (Edward Burgess gravestone, Tabriz)"
+    status: partial
+    priority: P1
+    corpus_slug: wright-burials-british-in-persia
+    notes: "Text of pp. 173–174 held; plates missing. Pl. XXXIVc is Edward Burgess's bilingual stone, photographed 1998. JSTOR / Taylor & Francis doi 10.1080/05786967.1999.11834605."
+
+  - id: ahmadi-1996-churches-east-azerbaijan-thesis
+    title: "Soheila Ahmadi, Tarikh-e kelisaha-ye ostan-e Azarbayjan-e Sharqi (MA thesis, University of Tabriz, 1375) — with Hakopian's record of ~60 gravestones at Maryam Nana"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Best chance of a Saginian grave list and the name of Daoud Khan's wife."
+
+  - id: qdl-willock-macdonald-tabriz-1827
+    title: "George Willock, occurrences at Tabreez, 24 October to 5 November 1827, and John Macdonald's private journals, October 1827 to March 1828"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "IOR/L/PS/9/71/100, /108 and /261, Qatar Digital Library. Read for David Khan during the Russian occupation. Willock (/100) read in full 31 Dec 2026, no mention. Macdonald /261 read in full the same day, filed as sources/corpus/macdonald-1828-tabriz-journal. Still to read: /108 (15 Oct-14 Dec 1827, 68 images); its PDF was refused with HTTP 403 on 31 Dec 2026, so QDL work stopped there."
+
+  - id: naa-fond-124-tabriz-settlers-1828
+    title: "Papers on the move of the Armenians from Persia, 1828, with lists of families from Tabriz"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "National Archives of Armenia, Yerevan, fond 124; file 34 holds the rules for the move. The lists themselves are not confirmed there. Wanted: families from the city of Tabriz, moved by Ensign Shakhnazarov under Prince Argutinsky-Dolgorukov, March 1828. Evidence: sources/corpus/glinka-1831-armenian-resettlement/reference.md"
+
+  - id: tbilisi-fond-1683-anchiskhati-1806
+    title: "Anchiskhati church, Tbilisi: registers and papers from 1806"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/saginashvili-georgian-archives.md
+    notes: "National Archives of Georgia, Central Historical Archive, fond 1683, 1806-1921; reading room. Wanted: a Saginashvili household with David and Zaal, 1806-1811. Not in the FamilySearch inventory of Tbilisi church books. Evidence: sources/corpus/tiflis-church-records-1796-1917/reference.md"
+
+  - id: rgvia-1832-saginov-sons-bezak-report
+    title: "War Ministry file of 1832 on the Russian deserters in Persia, with consul Bezak's report naming Davud Saginov's two officer sons"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/enikolopian-1811-conversion-rumour-russian-records.md
+    notes: "Expected at RGVIA, Moscow (Chernyshev to Rosen, 7 July 1832, no. 4456; Rosen to Chernyshev, 3 March 1832, no. 208), with a Foreign Ministry counterpart at AVPRI. File number not known. Also wanted at RGVIA: any case on the flight of David and Zaal Saginov and Solomon Enikolopov, early 1811; fond 446 item 360 (Albrant on the deserters). Evidence: sources/corpus/krugov-nechitailov-persian-army-saginov/reference.md"
+
+  - id: tabriz-cathedral-register-1848-1886
+    title: "Register of sacraments, cathedral of Surb Astvatsatsin (Ghala), Tabriz, 1848-1886, kept by the priest Hovsep Hovsepian"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Held at the Armenian diocesan office, Tabriz; not online. Entries wanted: Tamar and William Cormick 1850; Anna and Edward Burgess 1851; burials of Edward 1855, Daoud Khan 1864-1867 and his wife. No earlier Tabriz register, film or index located (searched 31 Dec 2026). Evidence: sources/corpus/chiftchian-2014-greenfield-maralan-cemetery/reference.md"
+
+  - id: hakopian-2013-artaz-atrpatakan-diocese
+    title: "Emil Hakopian, Artazi kam Atrpatakani Hayots' T'eme (The Armenian Diocese of Artaz or Atrpatakan), Tehran, Nairi, 2013"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "ISBN 9786005307214, OCLC 1013209199. 96 pages with maps, portraits and a DVD, so a full gravestone list in it is doubtful. Very probably by the engineer who recorded about 60 gravestones at Maralan. Not at the British Library (searched 30 Dec 2026). No online copy found."
+    access:
+      repository: harvard
+      site: Widener Library
+      practical: Widener BX124.I7 H356 2013
+
+  - id: demirchian-1966-divan-atrpatakan-armenians
+    title: "Vardan Demirchian (ed.), Divan Atrpatakani Hayots Patmutian, 4 vols, Tabriz, 1966-78"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Documents on the Armenians of Azerbaijan; check for Saginian marriages and burials. Volumes 1 (Tehran, 1966, 263 pages) and 2 (Beirut, 1974, 294 pages) hold the documents; the later parts are a manuscript catalogue and maps. Volume 1 is at the British Library in its 2nd edition (Beirut, 1980), viii + 287 pages; no other numbered volume is catalogued there. No online copy found."
+    access:
+      repository: bl
+      site: St Pancras
+      catalogue_id: alma990200899030109251
+      practical: St Pancras 17031.dd.26(1), about 70 minutes; catalogued as Temirchean, Diwan Atrpatakan hayots' patmut'ean
+
+  - id: chiftchian-2017-atrpatakan-monuments-vol1
+    title: "Grigor Chiftchian, Ugheworutiwn Atrpatakani hayots temum (Journey through the Armenian Diocese of Atrpatakan), vol. 1, Tabriz, 2017"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/saginian.md
+    notes: "Covers 98 churches of Tabriz, Urmia, Ardabil and their villages; the series has an index of personal names. May print the Maralan gravestone inscriptions. 545 pages, with illustrations, maps and an index. Not at the British Library (searched 30 Dec 2026). No online copy found."
+    access:
+      repository: harvard
+      site: Widener Library
+      practical: Widener BX124.I7 U44 2017
 
   - id: wright-1977-burials-british-persia-complete
     title: Wright (1977) — complete book beyond burial excerpt
@@ -353,6 +471,7 @@ items:
     title: Charles Knecht — identity / parish linkage
     status: open
     legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    notes: "FreeCEN has a Charles Knecht b. c.1833 Stuttgart, Württemberg: Leamington Priors 1861, Sunderland 1871; son b. Bloomsbury c.1858. Probably the photographer at 26 Norfolk Street, Sunderland (London Gazette, Feb 1875). Possibly the man naturalised in 1869; no link to George shown. See research/two-george-knechts.md."
 
   - id: dorodea-knecht-birth-1861-mother-maiden-name
     title: "Birth of Dorodea Knecht, Islington, Q1 1861 (1B, 242) — mother's maiden name"
@@ -362,7 +481,27 @@ items:
     access:
       repository: gro
       site: General Register Office
-    notes: "Decides whether the Glasscock line belongs in the tree. See research/two-george-knechts.md."
+      practical: "Index is free but needs an account, and the terms forbid searching by automated means (read 30 Dec 2026)"
+    notes: "Decides whether the Glasscock line belongs in the tree. The index covers births 1837-1934; the entries for her brothers and sisters would serve as well. See research/two-george-knechts.md."
+
+  - id: knecht-glasscock-marriage-1856-islington
+    title: "Marriage of George Knecht and Eliza Sarah Glasscock, Islington, Q3 1856 (1B, 267) — groom's trade, bride's father"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Expected to show the Paddington George and a father William Glasscock, police. See research/two-george-knechts.md."
+
+  - id: william-glasscock-police-pension-mepo-21-2-990
+    title: "William Glasscock, Metropolitan Police retirement, 1853-1855 (MEPO 21/2/990)"
+    status: open
+    priority: P3
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: tna
+      site: Kew
 
   - id: george-knacht-marriage-1855-st-giles
     title: "Marriage of George Knacht, St Giles, Q4 1855 — bride and father's name"
@@ -373,6 +512,128 @@ items:
       repository: fmp
       site: Findmypast
       practical: "BMD/M/1855/4/KZ/000020/026"
+    notes: "FamilySearch searched 31 December 2026: not indexed there. See research/two-george-knechts.md, search log."
+
+  - id: knecht-catholic-lincolns-inn-fields-1855-1861
+    title: "SS Anselm and Caecilia, Lincoln's Inn Fields: marriages 1850-1856 and baptisms 1855-1861 — George and Eliza Knecht"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: fmp
+      site: Findmypast (Westminster Roman Catholic registers)
+      practical: "Originals at Westminster Diocesan Archives; the diocese says Findmypast has digital copies"
+    notes: "First choice for a marriage about 1855 and the first two baptisms. Assumes the family was Catholic. See research/two-george-knechts.md."
+
+  - id: knecht-catholic-st-patrick-soho-1855-1861
+    title: "St Patrick, Soho: marriages 1838-1856 and baptisms 1855-1861 — George and Eliza Knecht"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: fmp
+      site: Findmypast (Westminster Roman Catholic registers)
+      practical: "Originals at Westminster Diocesan Archives; the diocese says Findmypast has digital copies"
+    notes: "Near St Giles and Bloomsbury, where the first children were born. See research/two-george-knechts.md."
+
+  - id: knecht-catholic-st-john-islington-1861-1876
+    title: "St John, Islington: baptisms 1851-1871 — Dorothea Knecht and siblings"
+    status: open
+    priority: P1
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: fmp
+      site: Findmypast (Westminster Roman Catholic registers)
+      practical: "Originals at Westminster Diocesan Archives; the diocese says Findmypast has digital copies"
+    notes: "Dorothea was born in Islington early in 1861; a Catholic baptism would name her mother's maiden name. Best register to try: her brother George W. was secretary of the St John's League of the Cross branch in 1889. Findmypast lists the parish 1840-1916, 20,404 records. No free index found, 30 Dec 2026. See research/two-george-knechts.md."
+
+  - id: knecht-catholic-holloway-eden-grove-1861-1876
+    title: "Guardian Angels / Sacred Heart, Eden Grove, Holloway: baptisms 1855-1876 — Knecht children"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: parish
+      site: Sacred Heart of Jesus, Eden Grove, Holloway
+      practical: "Not in the Westminster Diocesan Archives list; register location not established"
+    notes: "The other Catholic chapel in Islington when the children were born. See research/two-george-knechts.md."
+
+  - id: knecht-catholic-marriage-index-1855
+    title: "Catholic Marriage Index, London 1837-1870 — George Knecht, about 1855"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: ihgs
+      site: Institute of Heraldic and Genealogical Studies
+      practical: "Searched by the institute for a fee; churches covered not established"
+    notes: "Would name George's wife if they married in a Catholic church north of the Thames. See research/two-george-knechts.md."
+
+  - id: knecht-burials-islington-cemetery-1893-1907
+    title: "Islington Cemetery, East Finchley: burials of George Knecht (1893) and Eliza Knecht (1907)"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: deceased-online
+      site: Deceased Online
+      practical: "Terms forbid robots and extraction tools; name search free, entries paid"
+    notes: "Likeliest cemetery. Not searched. See research/two-george-knechts.md."
+
+  - id: knecht-burials-catholic-cemeteries-1893-1907
+    title: "St Mary's, Kensal Green, and St Patrick's, Leytonstone: burials of George Knecht (1893) and Eliza Knecht (1907)"
+    status: open
+    priority: P3
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: catholic-cemeteries-london
+      site: Cemetery offices
+      practical: "No online register index found for these years"
+    notes: "The family was probably Catholic. The Knecht buried at Kensal Green in 1898 is the Paddington man. See research/two-george-knechts.md."
+
+  - id: knecht-st-boniface-german-mission-1850s
+    title: "St Boniface German Catholic mission, London: marriages and baptisms 1850s — Knecht"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: agfhs
+      site: Anglo-German Family History Society index
+      practical: "Index known from the society's listing; dates and online access not established"
+    notes: "German clergy often noted a home village. See research/two-george-knechts.md."
+
+  - id: knecht-german-evangelical-islington-1854
+    title: "German Evangelical Church, Islington: registers 1854-1915 — Knecht"
+    status: open
+    priority: P3
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: tla
+      site: The London Archives, LMA 4288
+      practical: "Catalogue site closes to automated agents (robots.txt)"
+    notes: "Only if the family was Protestant. See research/two-george-knechts.md."
+
+  - id: knecht-islington-newspapers-1855-1907
+    title: "Islington newspapers, 1855-1907: Knecht (also Knacht, Knight)"
+    status: open
+    priority: P3
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: bna
+      site: British Newspaper Archive
+      practical: "scripts/bna_search.py (profile bna); intermittent Cloudflare security check; images need subscription"
+    notes: "Islington Gazette and Holloway Press first; George d. 1893, Eliza d. 1907. See research/two-george-knechts.md."
+
+  - id: 1861-1891-census-knecht-islington
+    title: "1861 and 1891 censuses: George and Eliza Knecht household, Islington"
+    status: open
+    priority: P2
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
+      repository: familysearch
+      site: FamilySearch
+      practical: "FamilySearch is paused; FreeCEN has not transcribed Islington for either year"
+    notes: "Look for George's birthplace, trade and the household in 1861. See research/two-george-knechts.md."
 
   - id: 1881-census-knecht-islington-image
     title: "1881 census image: George Knecht household, Islington (3:1:3Q9M-CS31-T3KF-M)"
@@ -384,15 +645,27 @@ items:
       site: FamilySearch Centre
     notes: "Index entry filed; image viewable only at a FamilySearch Centre or affiliate library."
 
-  - id: wasserlos-catholic-baptisms-1823-1834
-    title: "Wasserlos Catholic baptisms 1823-1834 (Pfarrmatrikel 95) — Knecht entries"
+  - id: wenigumstadt-baptisms-1826-1829
+    title: "Wenigumstadt Catholic baptisms, about 1826-1829 — Georg Knecht"
     status: open
     priority: P2
     legacy_ref: sources/wishlist/glasscock-knecht-line.md
     access:
+      repository: matricula
+      site: Matricula Online
+      practical: "Not in the Wuerzburg diocese list on 2026-12-30 (list stops at Untererthal); reading approved by the user for when it appears"
+    notes: "Largest Knecht group near Aschaffenburg. Pflaumheim 1825-1831 is done: one Georg, ruled out. Wasserlos 1823-March 1831 is done: only the Paddington namesake (sources/corpus/wasserlos-baptism-johann-georg-knecht-1825). See research/knecht-wasserlos-bavaria.md."
+
+  - id: knecht-wasserlos-estate-files
+    title: "Knecht estate files, Wasserlos: Johann 1832 (109), Adam 1839-43 (285), Johann 1860-79 (813); Obernburg: Adam and wife 1862 (583)"
+    status: open
+    priority: P3
+    legacy_ref: sources/wishlist/glasscock-knecht-line.md
+    access:
       repository: staatsarchiv-kitzingen
       site: Staatsarchiv Kitzingen
-    notes: "No online scans linked. Paddington namesake came from Wasserlos; tests whether the Islington George did too."
+      practical: "StAWü, Landgericht ä.O. Alzenau, Justiz Verlassenschaften 109, 285, 813; Landgericht ä.O. Obernburg, Justiz Verlassenschaften 583"
+    notes: "Wasserlos is the Paddington namesake's village; the ancestor was not baptised there, so low value for his line. File 583 may be Adam Knecht, smith of Eisenbach (dead by December 1860); no link with George is known. See research/knecht-wasserlos-bavaria.md."
 
   - id: german-baptism-candidate-knecht
     title: German baptism candidate (Knecht hypothesis)
@@ -516,7 +789,7 @@ items:
     priority: P1
     corpus_slug: boara-carobbi-sv-sime-marriage-1849
     legacy_ref: sources/wishlist/boara-carobbi-zara.md
-    notes: Marriage 1849 ingested (INV.1529 MKV); baptisms + deaths still outstanding.
+    notes: Registers 1846-1902 read and filed 31 Dec 2026. Outstanding - 1819 marriage and 1780/1820 baptisms (not online), deaths of Giovanni Battista Boara and Giovanna Grabar before Aug 1846.
     access:
       repository: dazd
       site: Zadar
@@ -606,6 +879,34 @@ items:
       site: Tallinn
       practical: RA.EE Saaga portal
 
+  - id: eylandt-1750-census-interviews
+    title: "1750 census, interviews with foreigners and free people — Caspar Eylandt, pages 171 and 190 (EAA.3.1.491)"
+    status: open
+    priority: P1
+    corpus_slug: saaga-eaa-erbe-eylandt-archival-refs
+    access:
+      repository: saaga
+      site: Estonian National Archives, scans behind a VAU sign-in
+    notes: "May state where Caspar came from. Browser session signed out, 31 Dec 2026."
+
+  - id: eylandt-toerne-genealogy-file
+    title: "Törne archive genealogical file: Eyklundt, Eiklund, Eylandt (EAA.4918.1.456)"
+    status: open
+    priority: P1
+    access:
+      repository: saaga
+      site: Estonian National Archives, scans behind a VAU sign-in
+
+  - id: finckenstein-stammtafel-eylandt
+    title: "Liselotte Finckenstein, Stammtafel der Familie Eylandt aus Estland von 1701-1990 (Giessen, c. 1990)"
+    status: open
+    priority: P1
+    access:
+      repository: national-archives-estonia-library
+      site: National Archives of Estonia library, Tartu, call number Ks-450 (reading room only; 2 volumes, 149 leaves)
+      practical: Geneanet subscription library also has it; ESTER record b4736399 offers a paid digital copy request
+    notes: "OCLC 866007844. No Google Books preview; no hit in the German National Library online catalogue; Geneanet and WeRelate refuse automated reading (31 Dec 2026)."
+
   - id: erbe-germany-schweinau-ohrdruf-parish
     title: Germany — Schweinau / Ohrdruf parish (Vater Erbe chain)
     status: open
@@ -693,7 +994,9 @@ items:
 
   - id: berzhe-caucasian-archaeographical-commission
     title: Berzhe / Caucasian Archaeographical Commission — Saginian search
-    status: open
+    status: partial
+    corpus_slug: akak-berzhe-davud-saginov
+    notes: "All 12 volumes searched on the Internet Archive 2026-12-30 (item 09_20210923_202109 is the complete set). Wanted: vol. 5 with its plate of Prince Alexander, missing from three scans."
     legacy_ref: sources/wishlist/kavkaz-berzhe.md
     access:
       repository: bl
@@ -872,16 +1175,6 @@ items:
       practical: Record 4VCL-P2W2, image 3:1:3QS7-9964-6F42; FamilySearch Centre or affiliate library only
 
   # —— Ireland ——
-  - id: shea-buckley-marriage-1841-fsc
-    title: Shea × Buckley — marriage register image, County Cork, 23 February 1841
-    status: open
-    priority: P2
-    corpus_slug: 1841-marriage-shea-buckley-cork
-    access:
-      repository: familysearch
-      site: FamilySearch Centre
-      practical: Record X3MX-C1Z4, image 3:1:3Q9M-CSR6-9HYD-T; FamilySearch Centre or affiliate library only
-
   - id: ridsdale-romley-allegation-1772-fsc
     title: Ridsdale × Romley — marriage allegation image, Yorkshire, 1772 (may state ages)
     status: open
@@ -1171,7 +1464,7 @@ items:
     status: open
     priority: P2
     legacy_ref: sources/corpus/addobbati-1803-genealogies-search/reference.md
-    notes: "Cited by Granić (2014) n. 42 and by Sabalich as 'Bibl. com. Carte Addobbati' (library identity inferred). No online catalogue entry or digital copy found on 29 Dec 2026. Check the library's manuscript catalogue for copies of the 1803 trees."
+    notes: "Cited by Granić (2014) n. 42 and by Sabalich as 'Bibl. com. Carte Addobbati' (library identity inferred). No online catalogue entry or digital copy found on 29 Dec 2026. Card for Ms. 205 read 31 Dec 2026 (inv. 11213, 451 leaves, 17th-19th c., plans and family trees): corpus/zkzd-addobbati-manuscript-cards."
     access:
       repository: zkzd
       site: Zadar
@@ -1481,4 +1774,632 @@ items:
     access:
       repository: familysearch
       site: FamilySearch Centre
-    notes: "FamilySearch catalogue 344961, film DGS 8226792 (Furness, B, 1681-1748); 403 on 30 December 2026. Originals at Lancashire Archives. To see whether it names Ann Ayrey, and who his kin were."
+    notes: "FamilySearch catalogue 344961, film DGS 8226792 (Furness, B, 1681-1748); 403 on 30 December 2026. Originals at Lancashire Archives, WRW/F/R319B/22 (1698, registered copy ARR/4/2/2/P81) and WRW/F/R321C/8 (1726). To see whether it names Ann Ayrey, and who his kin were."
+
+  - id: braithwaite-bryan-reynold-loanthwaite-wills
+    title: "Wills of Bryan Braithwaite (1613, with inventory) and Reynold Brathwayt (1622) of Loanthwaite, Hawkshead"
+    status: open
+    priority: P1
+    corpus_slug: hawkshead-loanthwaite-braithwaite-extracts
+    access:
+      repository: lancashire-archives
+      site: Lancashire Archives, Preston
+    notes: "WRW/F/R315E/8 and WRW/F/R316C/51. To see whether they name Mathew as son or brother. Also on FamilySearch film DGS 8042704 (Furness, B, 1526-1615) and 8042705 (1616-1680), not tried."
+
+  - id: ayrey-thomas-birkfield-will-1679
+    title: "Wills of Thomas Ayrey (1679) and Edwin Ayrey (1684) of Birkfield, Firbank"
+    status: open
+    priority: P1
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    access:
+      repository: lancashire-archives
+      site: Lancashire Archives, Preston
+    notes: "WRW/L/R541B/50 (will, inventory, curation bond) and WRW/L/R541B/51. To see whether Thomas names a son Joseph and a wife Emma."
+
+  - id: satterthwaite-colthouse-burial-ground-1914
+    title: "E. J. Satterthwaite, Records of the Friends' Burial Ground at Colthouse (1914)"
+    status: open
+    priority: P2
+    corpus_slug: hawkshead-loanthwaite-braithwaite-extracts
+    notes: "HathiTrust uc1.a0000933309 and mdp.39015058350292, full view in the US only. Burials from 1658 with family sketches; should separate the George Braithwaites. Not on the Internet Archive on 30 December 2026."
+
+  - id: kendal-kirkby-lonsdale-registers-ayrey-1630-1665
+    title: "Kendal and Kirkby Lonsdale parish registers, 1630-1665: Ayrey marriages and baptisms"
+    status: open
+    priority: P2
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    access:
+      repository: cumbria-archives
+      site: Cumbria Archive Centre, Kendal
+    notes: "Kirkby Lonsdale is WPR 19. For Thomas Ayrey's marriage (wife perhaps Emma) and a Joseph baptised about 1655-1662, son of Thomas or of Robert of Dillicar. No open transcript found on 30 December 2026. FamilySearch indexes both parishes; not used that day."
+
+  - id: kendal-quaker-marriage-intentions-1670-1713
+    title: "Kendal Quarterly Meeting book, 1669-1726 (WDFCF 1/12): marriage intentions and the denial of Thomas Ayrey, 1674"
+    status: open
+    priority: P1
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    access:
+      repository: cumbria-archives
+      site: Cumbria Archive Centre, Kendal
+    notes: "To see whether the 1684 and 1692 intentions name Joseph Ayrey's parents. Also covers Joseph Grave and Sarah Beck, 1698. Not digitised."
+
+  - id: ayrey-chancery-firbank-1709-1713
+    title: "Chancery: Ayrey v Baines, 1709 (C 6/363/53), and Ayrey v Nealson, 1713 (C 10/413/2)"
+    status: open
+    priority: P1
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    access:
+      repository: tna
+      site: The National Archives, Kew
+    notes: "To see how Joseph and John Ayrey of Firbank were related, and how the Firbank property descended. Not digitised."
+
+  - id: birkfield-firbank-deeds-1610-1722
+    title: "Three deeds of Birkfield in Firbank, about 1610 to 1722 (WPR 93/E 14)"
+    status: open
+    priority: P2
+    corpus_slug: kendal-friends-ayrey-braithwaite-index
+    access:
+      repository: cumbria-archives
+      site: Cumbria Archive Centre, Kendal
+    notes: "To see whether they name the Ayreys of Birkfield. Not digitised."
+
+  - id: grave-chancery-hugill-1706
+    title: "Chancery: Grave v Grave, 1706 (C 8/366/32), and Salkald v Grave, 1691 (C 5/183/52)"
+    status: open
+    priority: P1
+    corpus_slug: hugill-grave-probate-chancery
+    access:
+      repository: tna
+      site: The National Archives, Kew
+    notes: "To see how Thomas Grave was related to William Grave of Hugill. Not digitised."
+
+  - id: grave-elizabeth-hugill-probate-1670
+    title: "Administration bond and inventory of Elizabeth Grave, widow, Broadgate in Hugill, 1670 (WRW/K/R434C/7)"
+    status: open
+    priority: P1
+    corpus_slug: hugill-grave-probate-chancery
+    access:
+      repository: lancashire-archives
+      site: Lancashire Archives, Preston
+    notes: "To see who administered her estate. Also the will of William Grave of Broadgate, 1712 (WRW/K/R436B/30)."
+
+  - id: burgess-joseph-will-1807
+    title: "Will of Joseph Burgess, grazier of Leicester, 29 October 1807 (PROB 11/1468/249)"
+    status: open
+    priority: P1
+    corpus_slug: groby-lodge-burgess-deeds
+    access:
+      repository: tna
+      site: The National Archives (digitised)
+    notes: "To confirm that he is the Quaker Joseph of Groby Lodge, and to name his children."
+
+  - id: burgess-john-will-1758
+    title: "Will and codicil of John Burgess of Groby Lodge, 1758 and 1763 (16 D 66/87), with bond of Joseph and Sarah Burgess, 1779 (16 D 66/91)"
+    status: open
+    priority: P1
+    corpus_slug: groby-lodge-burgess-deeds
+    access:
+      repository: leicestershire-record-office
+      site: Record Office for Leicestershire, Leicester and Rutland, Wigston
+    notes: "To confirm that Joseph was his son and to name his wife. Not digitised."
+
+  - id: burgess-groby-lodge-deeds-1711-1728
+    title: "Groby Lodge deeds, 1711 and 1728 (DE311/46/1, DE311/29/2, DE311/29/3)"
+    status: open
+    priority: P2
+    corpus_slug: groby-lodge-burgess-deeds
+    access:
+      repository: leicestershire-record-office
+      site: Record Office for Leicestershire, Leicester and Rutland, Wigston
+    notes: "To show that John Burgess of Whitwick was father of John junior. Not digitised."
+
+  - id: doulab-cemetery-georgians-book
+    title: "Georgians on the Doulab Christian Cemetery of Tehran (Nakhutsrishvili, Sanikidze and others)"
+    status: open
+    priority: P2
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/472045. May list graves of the Saginian family in Tehran."
+
+  - id: chkheidze-2011-prince-alexander-life
+    title: "Rostom Chkheidze, Mzis raindi: chronicle of the life of Prince Alexander (Tbilisi, 2011)"
+    status: open
+    priority: P3
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/585523. May reproduce the painting of the prince with a horse that the Saginovs kept in Tabriz."
+
+  - id: koshoridze-2011-georgia-iran-art
+    title: "From the history of Georgian-Iranian cultural relations: architecture and fine art, 16th-19th centuries (Koshoridze, Nadaraia and others, 2011)"
+    status: open
+    priority: P3
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/448649. May reproduce Janjughazov's portrait of Prince Alexander, given by the Saginians of Tabriz in 1912, and say which museum holds it."
+
+  - id: arsenishvili-2017-georgian-easel-painting
+    title: "Georgian Easel Painting, late 18th to early 20th century (Arsenishvili, Khundadze, Nadaraia and others, 2017)"
+    status: open
+    priority: P3
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/419741. May list Janjughazov's portrait of Prince Alexander and its museum number."
+
+  - id: koshoridze-2012-islamic-art
+    title: "Islamic Art: architecture, fine and decorative art, 7th-19th centuries (Koshoridze, Simonishvili, Beradze, 2012)"
+    status: open
+    priority: P3
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/466587. Lower chance of showing the Saginians' portrait of Prince Alexander."
+
+  - id: topchishvili-2021-georgian-noble-surnames
+    title: "History of the surnames of Georgia's princes and nobles (Topchishvili, Khidureli, Taktakishvili, 2021)"
+    status: open
+    priority: P2
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/490532. Check the untitled Saginashvili house for brothers David and Zaal, born about 1790, who left for Persia in 1811."
+
+  - id: nobility-of-georgia-2010-vol1
+    title: "The Nobility of Georgia, vol. 1 (Andronikashvili, Gagoshidze, Ratiani, Shervashidze, 2010)"
+    status: open
+    priority: P2
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia, Tbilisi (on-site reading only)
+    notes: "dspace.nplg.gov.ge handle 1234/548860. Check the untitled Saginashvili house for brothers David and Zaal, born about 1790, who left for Persia in 1811."
+
+  - id: berdzenishvili-1940-1953-social-history-documents
+    title: "N. Berdzenishvili (ed.), Documents for the Social History of Georgia, books I (1940) and II (1953)"
+    status: open
+    priority: P1
+    access:
+      repository: no-open-copy-found
+      site: https://dspace.nplg.gov.ge/
+    notes: "Book I has 676 documents, nos 1-501 from Kartli, with indexes of persons and places. Law IV no. 229 (Papua Saginashvili, Bogvi) is dated from book I p. 165. Searched in the national library's open collection 31 December 2026 under both forms of the title: not there. Look up Saginashvili, Bogvi, Khopi, Tsrisi, Abulmugi, Chkhikvta."
+  - id: rgvia-zakhar-pavlovich-saginov-service-record
+    title: "Service record (formulyarny spisok) of Lt Col Zakhar Pavlovich Saginov, Apsheron and Tenginsky regiments, c. 1819-1828"
+    status: open
+    priority: P1
+    access:
+      repository: rgvia-moscow
+      site: https://rgvia.com/
+    notes: "Fond 489, inventory 1 (regimental service lists); card index by name in fond 395. No file number known. Searched online 31 December 2026 without result; the archive's online inventories did not answer from this network. Should give his age, estate and religion, and may help name his family. See sources/corpus/zakhar-pavlovich-saginov-officer/reference.md."
+  - id: georgian-state-archive-saginov-files-1806-1840
+    title: "Georgian state archive, Saginov files: fond 26 inv. 1 no. 1113 (Ninia, 1810); fond 1 inv. 1 nos 87, 396, 443, 496, 572 (nobility, 1806-1827); fond 2 inv. 1 no. 2719 (Lt Col Z. P., 1831); fond 11 inv. 1 no. 638 (R., 1836-1840); fond 26 inv. 1 nos 2053 (Zurab, 1819) and 2683 (Maria, 1824); fond 26 inv. 1 nos 7558 and 7570 (estates seized from people who fled abroad, 1810 and 1813); fond 2 inv. 1 nos 308, 276 (flight cases, 1811)"
+    status: open
+    priority: P1
+    access:
+      repository: georgian-archives
+      site: https://archive.gov.ge/
+    notes: "Exact file numbers from the inventories on archive.org. The named files are short; fond 2 nos 308 and 276 are thick bundles. Start with fond 26 no. 7570. Look for the fathers of I. Z. and I. D. Saginov, Ninia's family, and any David or Zaal. See sources/corpus/saginov-georgian-state-archive-inventories/reference.md."
+  - id: weidenbaum-card-index-saginov
+    title: "E. Weidenbaum, card index on Caucasian families: Saginov entry (NPLG 1234/363086)"
+    status: open
+    priority: P2
+    access:
+      repository: national-parliamentary-library-georgia
+      site: National Parliamentary Library of Georgia (reading room only)
+    notes: "The online copy asks for a login. Not read."
+  - id: makhlayuk-1900-georgian-grenadiers-officer-list
+    title: "Makhlayuk, Грузинцы в Закавказьи (Tiflis, 1900): list of officers of the Georgian Grenadier Regiment, 1800-1900"
+    status: open
+    priority: P1
+    access:
+      repository: presidential-library-russia
+      site: Presidential Library, St Petersburg (electronic reading rooms only)
+    notes: "prlib.ru item 958933. Look for Saginov 1st and 2nd with first names and fathers' names, David or Zaal Saginov, and Solomon Enikolopov, struck off in 1811."
+
+  - id: addobbati-simeone-dazd-342-sig-41-43
+    title: "DAZD HR-DAZD-342 sig. 41–43 — notes of Simeone Addobbati (37 leaves), obituary (21 June 1926), funeral accounts (June 1926)"
+    status: open
+    priority: P2
+    corpus_slug: dazd-addobbati-family-fonds
+    access:
+      repository: dazd
+      site: Zadar
+    notes: "Would name the cemetery and may hold his research on the Dalmatian regiment. Not digitised or microfilmed."
+
+  - id: zkzd-ms-382-130-regiment-diary-and-1799-report
+    title: "Znanstvena knjižnica Zadar — Ms. 382 (original diary of the Royal Dalmatian Regiment, 70 written pp.) and Ms. 130 (Pietro Addobbati, report on Borgo Erizzo, 26 May 1799, 13 pp.)"
+    status: open
+    priority: P3
+    corpus_slug: zkzd-addobbati-manuscript-cards
+    access:
+      repository: zkzd
+      site: Zadar
+      practical: "Manuscripts; cards online, contents not."
+    notes: "The diary's text is held complete in the 1935-36 reprint (addobbati-reggimento-reale-dalmata-1899). The manuscript may carry a gift inscription."
+
+  - id: zara-national-guard-rolls-1812-1813
+    title: "State Archives in Zadar — HR-DAZD-73, Intendancy of Dalmatia: national guard rolls of Zara, 1812–1813"
+    status: open
+    priority: P2
+    corpus_slug: zara-national-guard-1810-1813
+    access:
+      repository: dazd
+      site: Zadar
+      practical: "Four-volume index first; then bundles 48-55, 75, 99-135, 138-169."
+    notes: "Would show whether Vincenzo Addobbati served, probably in the elite company of property owners and officials."
+
+  - id: slovenia-as27-national-guard-dalmatia
+    title: "Archives of Slovenia, SI AS 27 Chief Intendant of the Illyrian Provinces, bundle 54: national guard, Dalmatia, 1809-1813"
+    status: open
+    priority: P2
+    corpus_slug: zara-national-guard-1810-1813
+    access:
+      repository: ars
+      site: Ljubljana
+      practical: "Bundle 54, heading Nacionalna garda, division Dalmacija (inventory 1973, p. 56). Open to readers."
+    notes: "May hold correspondence only; the inventory does not mention rolls."
+
+  - id: dazd-349-corponese-national-guard-1811-1813
+    title: "HR-DAZD-349 Corponese family: Marin Corponese's national guard papers, Zara, 1811-1813"
+    status: open
+    priority: P2
+    corpus_slug: zara-national-guard-1810-1813
+    access:
+      repository: dazd
+      site: State Archives in Zadar
+      practical: "Box 1 no. 7; box 2 nos. 31, 32, 33-36 and 46. Not online."
+    notes: "Letters and drafts of the guard battalion's commander; may name Vincenzo Addobbati among the guardsmen."
+
+  - id: dazd-88-court-of-appeal-clerk-appointment-1814-1825
+    title: "HR-DAZD-88 Government of Dalmatia: appointment of Vincenzo Addobbati as clerk of the Court of Appeal, 1814-1825"
+    status: open
+    priority: P2
+    corpus_slug: dazd-court-of-appeal-zara-papers
+    access:
+      repository: dazd
+      site: State Archives in Zadar
+      practical: "Not online. Start with the yearly name indexes, letter A (units 639-661), then classes XIV, VIII/3 and XIII/2; box 14 has salaries of court officials, 1815. Also HR-DAZD-217 bundles 146-147."
+    notes: "1839: class XIII/1, box 489, for the widow's pension; class XIV, old number 634, for the vacancy. Bundle numbers by year are in the corpus reference."
+
+  - id: dazd-31-coltelli-notaries-1722-1817
+    title: "HR-DAZD-31/577 Notaries of Zara: Paolo, Giovanni Filippo and Pietro Paolo Coltelli, 1722-1817"
+    status: open
+    priority: P2
+    corpus_slug: dazd-court-of-appeal-zara-papers
+    access:
+      repository: dazd
+      site: State Archives in Zadar
+      practical: "Not online. Inventory sections 119, 125 and 132."
+    notes: "Wills, marriage contracts and family deeds. Antonio's parents are proved (baptism of 1717); still wanted: a deed naming the father of his wife, Elena Missinese (probably Girolamo), and proof that the notary Giovanni Filippo was Antonio's brother."
+
+  - id: brunelli-giornale-assedio-zara-1880
+    title: "Vitaliano Brunelli, Giornale dell'assedio di Zara (25 ottobre - 8 dicembre 1813), Zara, Woditzka, 1880, 35 pp.; reprint Gorizia 1963"
+    status: open
+    priority: P2
+    corpus_slug: zara-national-guard-1810-1813
+    access:
+      repository: sbn
+      site: Library copy not yet located
+    notes: "Siege diary from a contemporary's notes; Pisani's local source. Not found online on 31 Dec 2026. Google Books search quota was used up."
+
+  - id: rivista-dalmatica-1985-addobbati
+    title: "La Rivista Dalmatica, vol. LXV (1994), fasc. 4, pp. 256-258 (cited by Peričić as 1985) — life of Simeone Gilberto Addobbati"
+    status: open
+    priority: P2
+    corpus_slug: pericic-2000-dalmatinci-generali
+    access:
+      repository: sbn
+      site: Library copy not yet located
+    notes: "Peričić's source for the 1909 resignation and the help given to Paul Pisani. May draw on the 1968 Kriegsarchiv letter and Luxardo family papers. Year corrected from the journal index (LXV, 1994, 4, p. 256) and Il Piccolo, 12 Feb 1995. Not found online on 31 Dec 2026."
+
+  - id: addobbati-simeone-qualifikationsliste-italy
+    title: "Qualifikationsliste of Feldmarschalleutnant Simeon Addobbati, handed to the Italian legation in Vienna in 1926"
+    status: open
+    priority: P2
+    corpus_slug: addobbati-simeone-oesta-kriegsarchiv-excerpts
+    access:
+      repository: italy-unlocated
+      site: Italian state or military archive not yet identified
+    notes: "Candidates: Archivio Storico Diplomatico (legation in Vienna), Archivio dell'Ufficio Storico SME, Archivio Centrale dello Stato."
+
+  - id: hungaricana-landwehr-schematismus-follow-on
+    title: "Hungaricana — further k.k. Landwehr / Schematismus list pages for Simeone Addobbati (1871–1908 beyond local exports)"
+    status: open
+    priority: P3
+    corpus_slug: addobbati-simeon-landwehr-lists-1887-1909
+    access:
+      repository: hungaricana
+      site: https://library.hungaricana.hu/
+    notes: "Agent path: hungaricana_search.py view (not search loops — 403 on second search 31 Dec 2026). Alternates: research/addobbati/ir46-sarajevo-1878-and-alternate-lists.md. 1887 and 1909 exports in media/docs/hungaricana-schematismus/."
+
+  - id: dalmaziaeu-portal
+    title: "dalmaziaeu.it — on-line Dalmazia Nazione updates and foundation PDFs"
+    status: partial
+    priority: P3
+    corpus_slug: garbin-devidovich-2012-dalmazia-nazione
+    access:
+      repository: web
+      site: https://www.dalmaziaeu.it/
+    notes: "scripts/dalmaziaeu_search.py check; Cloudflare may hard-block datacenter IPs. Mirror held: garbin-devidovich-2012-dalmazia-nazione."
+
+  # —— Morgan / Thomas, Dowlais ——
+  - id: morgan-thomas-marriage-dowlais-1853-image
+    title: "Marriage register page: Hezekiah Morgan and Jane Thomas, Dowlais, 4 July 1853"
+    status: partial
+    priority: P2
+    corpus_slug: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+    notes: "Record JV3N-K6Y, image 3:1:S3HY-DC59-FS (image 6). Index held. Wanted: both fathers' names and occupations, addresses, witnesses."
+
+  - id: morgan-thomas-census-images-1851-1881
+    title: "Census images: Thomas household 1851, Morgan household 1861 and 1881, Merthyr Tydfil"
+    status: partial
+    priority: P3
+    corpus_slug: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+    access:
+      repository: familysearch
+      site: FamilySearch Centre
+    notes: "1851 3:1:3Q9M-CSQ7-DS83-4 (image 104); 1861 3:1:3Q9M-CSQZ-59SF-8 (image 47); 1881 3:1:3Q9M-CSQM-QQD3-Y and 3:1:3Q9M-CSQM-QQDB-2 (images 629-630). 1871 and 1891 scans are held."
+
+  # —— Islington: Fensom and Evans ——
+  - id: fensom-grindlay-marriage-certificate-1861
+    title: "Marriage of David Fensom and Georgiana Talbot Grindlay, 18 June 1861"
+    status: open
+    priority: P2
+    corpus_slug: birthplaces-grindlay-fensom-brown-2026
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Names both fathers: would prove or disprove William Fensom and William Grindley."
+
+  - id: fensom-holly-birth-1900
+    title: "Birth of Holly Fensom, Islington, about November or December 1900"
+    status: open
+    priority: P3
+    corpus_slug: 1901-census-georgina-fensom-islington
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Aged 4 months with Georgina Fensom in the 1901 census. Registration would name the mother."
+
+  - id: newcomb-south-marriage-certificate-1844
+    title: "Marriage of James Newcomb and Susannah South, Maldon district, January to March 1844"
+    status: open
+    priority: P2
+    corpus_slug: 1851-census-newcomb-tolleshunt-knights
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Names both fathers: would extend the South and Newcomb lines by a generation."
+
+  - id: pope-quaife-marriage-certificate-1847
+    title: "Marriage of George Pope and Sarah Ann Quaife, Cranbrook, October to December 1847, Vol 5 p. 163"
+    status: open
+    priority: P2
+    corpus_slug: 1841-census-pope-cranbrook
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Names both fathers: would confirm or correct William Pope, and gives the first Quaife parent."
+
+  - id: george-pope-baptism-cranbrook-1825
+    title: "Baptism of George Pope, Cranbrook, Kent, about 1825"
+    status: open
+    priority: P2
+    corpus_slug: 1841-census-pope-cranbrook
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Would name both parents; they rest on the 1841 household only."
+
+  - id: alma-newcomb-reuben-south-marriage-1890s
+    title: "Marriage of Alma Coolbear (Newcomb) and Reuben South, Essex, between 1892 and 1901"
+    status: open
+    priority: P3
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Would name Reuben's father, and so show whether he was of her mother's family."
+
+  - id: george-gridley-coolbear-death-1892
+    title: "Death of George Gridley Coolbear, Maldon district, 1892"
+    status: open
+    priority: P3
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Known from an index. Certificate gives cause and date."
+
+  - id: elizabeth-newcomb-1861-census-chelmsford-image
+    title: "1861 census page, King Street, Chelmsford: Elizabeth Newcomb, widow, 69"
+    status: open
+    priority: P3
+    corpus_slug: 1851-census-newcomb-tolleshunt-knights
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Index gives her birthplace as Witham, against Layer Breton in 1851. Page not held."
+
+  - id: grave-beck-airey-friends-register-pages
+    title: "TNA RG6/1246 and RG6/1384: Grave, Beck and Airey entries, Grayrigg and Kendal, 1657-1741"
+    status: open
+    priority: P3
+    corpus_slug: kendal-friends-beck-grave-index
+    access:
+      repository: tna
+      site: The National Archives
+    notes: "Joseph Grave birth 1671 (mother?), Jane Grave burial 1686, Beck and Garnett marriage 1673, Mary Whitehead marriage 1657, Sarah Airey birth 1741 (or early 1742)."
+
+  - id: brynmor-keith-lewis-birth-certificate-1934
+    title: "Birth certificate of Brynmor Keith Lewis, Merthyr Tydfil, January to March 1934"
+    status: open
+    priority: P2
+    access:
+      repository: gro
+      site: General Register Office
+    notes: "Shows who was named as the father."
+
+  - id: bottin-lafont-marriage-marseille-1921
+    title: "Marriage of Julien Bottin and Rose Lafont, Marseille, 5 July 1921"
+    status: open
+    priority: P1
+    corpus_slug: nice-bottin-giuliano-baptism-1853
+    access:
+      repository: ad13
+      site: Archives départementales des Bouches-du-Rhône
+    notes: "From the margin stamp on his baptism. Should give his address, occupation, parents' full names, and the divorce from Fanny Burgess. Arrondissement unknown: start with the ten-year tables for 1913-1922."
+
+  - id: bottin-baudouin-marriage-nice-before-1853
+    title: "Marriage of Charles (Carlo) Bottin and Josèphe (Giuseppa) Baudouin, Nice area, before July 1853"
+    status: open
+    priority: P1
+    corpus_slug: nice-bottin-giuliano-baptism-1853
+    access:
+      repository: ad06
+      site: Archives départementales des Alpes-Maritimes
+    notes: "Would name both sets of parents, both unknown. Most likely place is still S. Bartolomeo, DGS 9101673: all of 1850, 1851 nos. 1-13, 1852 nos. 1, 4-7, 10, 11, 14 on, 1853 nos. 1 and 6 on are unread (the old claim that 1850-1853 was negative was wrong). Then Saint-Jacques 9103114 and Sainte-Reparate 9102908."
+
+  - id: fs-online-nice-rosa-bottin-birth-1852
+    title: "Birth and baptism of Rosa Bottin, S. Bartolomeo, Nice, 12 February 1852, act 4"
+    status: open
+    priority: P1
+    corpus_slug: nice-baudoin-giuseppa-search-2026
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "DGS 9101673. In the 1852 index only. If her parents are Carlo Bottin and Giuseppa Baudoin, they married before mid-1851."
+
+  - id: fs-online-nice-josepha-francisca-baudoin-baptism-1822
+    title: "Baptism of Josepha Francisca Baudoin, Saint-Jacques, Nice, 12 June 1822"
+    status: open
+    priority: P2
+    corpus_slug: nice-baudoin-giuseppa-search-2026
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Daughter of Aloysio Baudoin and Josepha Icart, in the typed index. Look for a marginal note of marriage."
+
+  - id: fs-online-nice-carolus-bottin-simon-marriage
+    title: "Marriage of Carolus Bottin and Felicita Simon, Nice, before January 1829"
+    status: open
+    priority: P2
+    corpus_slug: nice-gilli-baudouin-followup-2026
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Older Carolus Bottin of S. Bartolomeo, possible father of Charles. Not in the S. Bartolomeo marriages read; try Saint-Jacques and Sainte-Reparate."
+
+
+  # —— FamilySearch online: home browse or index, no centre needed ——
+  # Held here while FamilySearch use is limited (1 Jan 2027). Filter: acquisition_queue_report.py --repository familysearch-online
+  - id: fs-online-chanco-ana-delia-gonzalez-baptism
+    title: "Baptism of Ana Delia González Torres, Chanco, about 1883–1895"
+    status: open
+    priority: P1
+    corpus_slug: chanco-fs-register-coverage-2026
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "San Ambrosio baptisms: DGS 7848206 (1881–1888), 7846620 (1888–1895). Look for González with mother Torres; lead is 8 Oct 1889, Alejandro González and Toribia Torres. No index hit: search for children of that couple at Chanco gave 0 on 1 Jan 2027, so read the volumes' own indexes."
+
+  - id: fs-online-chanco-francisco-cerpa-baptism
+    title: "Baptism of Francisco Cerpa, Chanco, about 1880–1892"
+    status: open
+    priority: P1
+    corpus_slug: chanco-cerpa-birth-actas-2026
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Same volumes, 7848206 and 7846620. Two boys named Francisco Antonio were born in May and June 1887 (parents José María and María Estanislada Torres; Adolfo and Dolores Castillo). A marriage note in the margin would identify the bridegroom of 1909."
+
+  - id: fs-online-morgan-john-blaenavon-1841-1851
+    title: "John Morgan's household, Blaenavon, 1841 and 1851, with a son Hezekiah born about 1827"
+    status: open
+    priority: P2
+    corpus_slug: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Blaenavon lay in Llanover, Llanfoist and Llanwenarth parishes. 1841 index (collection 1493745): Hezekiah Morgan at Llanover gave no match, 1 Jan 2027; John Morgan alone is too common. Try 1851 (collection 2563939) and Llanfoist, Llanwenarth, Trevethin."
+
+  - id: fs-online-thomas-evan-mary-dowlais-1841
+    title: "Evan and Mary Thomas with Jane and Samuel, Dowlais, 1841; Samuel's baptism about 1832"
+    status: open
+    priority: P2
+    corpus_slug: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "1841 census collection 1493745. A Samuel baptised at Dowlais to Evan and Mary would tie the 1851 household to Jane's baptism of 1828."
+
+  - id: fs-online-morgan-hezekiah-jane-deaths-merthyr
+    title: "Burials of Hezekiah Morgan (1881–1891) and Jane Morgan (after March 1901), Dowlais"
+    status: open
+    priority: P3
+    corpus_slug: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Glamorgan parish registers, collections 2075047 and 1783957."
+
+  - id: fs-online-zara-radetich-veneranda-baptism
+    title: "Baptism of Veneranda Radetich, Zara, before 1695"
+    status: open
+    priority: P2
+    corpus_slug: 1717-baptism-antonio-coltelli-zara
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Cathedral births 1685–1707 or earlier, catalogue 664761. Father Filippo."
+
+  - id: fs-online-zara-coltelli-deaths
+    title: "Deaths of Paolo, Veneranda, Antonio (1758–1777) and Elena Coltelli, Zara"
+    status: open
+    priority: P3
+    corpus_slug: 1750-baptism-pietro-paolo-coltelli-zara
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Deaths 1730–1754 are film 005494415, without an index; later deaths follow in catalogue 664761."
+
+  - id: fs-online-zara-missinese-zanchi-marriage
+    title: "Marriage of Girolamo Missinese and Elisabetta Zanchi, before 1707"
+    status: open
+    priority: P3
+    corpus_slug: 1717-baptism-antonio-coltelli-zara
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Not in the index of 1706–1739; needs the volume before it, catalogue 664761."
+
+  - id: fs-online-zara-grandis-margarita-baptism
+    title: "Baptism of Margarita Oliva Grandis, Zara, probably before 1727"
+    status: open
+    priority: P3
+    corpus_slug: 1752-marriage-sandri-grandis-zara
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Births 1707–1727. Index film 005494402 image 25 (first part of letter G) has not been read."
+
+  - id: fs-online-zara-sandri-burials
+    title: "Burial of Perina, widow Brunetti (1734–1752), and of Giacomo Sandri (1755–1777), Zara"
+    status: open
+    priority: P3
+    corpus_slug: 1752-marriage-sandri-grandis-zara
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "Film 005494415, about images 350–483 for 1734 to April 1750. May 1750 to September 1752 has been read."
+
+  - id: fs-online-zara-boara-grabar-marriage-1819
+    title: "Marriage of Boara and Grabar, Zara, 2 October 1819"
+    status: open
+    priority: P3
+    access:
+      repository: familysearch-online
+      site: FamilySearch online
+    notes: "The older tree's date; the register entry has not been found."

@@ -10,16 +10,14 @@ children:
 
 # Pasquale Arcolin
 
-Pasquale Arcolin was father of [Francesca Arcolin](francesca-arcolin.md). The working tree’s household record should be read in full for any wife line and for the exact parent–child linkage. The death year **1740** carried there (may be burial or an index artifact) needs spot-checking against the registers.
+Pasquale Arcolin is named in the family tree as the father of [Francesca Arcolin](francesca-arcolin.md), who was married to [Marco Robustella](marco-robustella.md) at Zara by 1741. The tree says that he died in 1740.
+
+No record naming him has been found, so both the link and the date are unconfirmed.
 
 ## Family
 
-- Children include [Francesca Arcolin](francesca-arcolin.md).
+- Daughter (unconfirmed): [Francesca Arcolin](francesca-arcolin.md)
 
-## Evidence
-
-- **Tree id:** **I340** — union **F159**.
 ## Open questions
 
-- **1740** death vs daughter’s later marriage — if **1740** is correct, **Francesca** cannot be biological child without merge error; reconcile the parental household in the working tree against images.
-- No record naming Pasquale Arcolin is held. The 1763 Boara–Robustella marriage names no mother for the bride, so it does not confirm Francesca’s mother. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).
+- Francesca's marriage at Zara, before November 1741, would name her father and say whether he was living.

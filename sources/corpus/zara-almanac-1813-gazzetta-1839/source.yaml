@@ -1,0 +1,15 @@
+id: zara-almanac-1813-gazzetta-1839
+title: "Zara almanac for 1813 and Gazzetta di Zara, February 1839 — officials, notaries, and the vacant clerk's post"
+kind: pages
+repository: "DIKAZ, digital library of the Research Library of Zadar (dikaz.zkzd.hr), items 170-172, 175, 176 and 11845-11853"
+remote:
+  webpage_url: http://dikaz.zkzd.hr/?pub=1&p=176&s=publ
+  additional_urls:
+  - http://dikaz.zkzd.hr/?pub=1&p=11847&s=publ
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+  remote_url: http://dikaz.zkzd.hr/?pub=1&p=176&s=publ
+files:
+  media_reference: media/docs/zara-almanac-1813-gazzetta-1839/
+  reference: reference.md

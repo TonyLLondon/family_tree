@@ -5,7 +5,20 @@ register: "Duomo di Zara — Marriages 1766"
 page: "163"
 ---
 
-# Marriage register — Luigi Addobbati & Maddalena Plarinò, 4 April 1766, Zadar
+# Marriage register — Luigi Addobbati & Maddalena Plarinò, 26 April 1766, Zadar
+
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+- **Date:** "A di 26. Aprile 1766" (the second figure could be an 8). The entry before it is of 22 April and the one after it of 4 May. The earlier reading was 4 April.
+- **Groom:** "il Sig.r Luiggi Addobbati figlio del Sig.r Daniele". Daniele is not called late.
+- **Bride:** "la Sig.ra Maddalena figlia del q.m Sig.r Pietro Plarinò". Her father was dead.
+- **Celebrant:** Don Simeone Tatovich, in the bride's house. **Witnesses:** Dr Giacomo and Dr Antonio Danieli, *Medici Fisici*. Entered by Don Michele Cettina, curate.
+
+### Another entry on the same opening
+
+12 April 1766, church of San Donato: Antonio, son of the late Angelo Silvestrini of Venice, and **Pasqua, "figlia di Giuseppe Boara pur da Venezia"**. Celebrant the archpriest Don Gio. Armani. Witnesses Giacomo Azzalin and Master Simon Fiorantini. [Giuseppe Boara](../../../people/giuseppe-boara.md) is not called late.
 
 Marriage on **4 April 1766** in the parish of **Sv. Stošija**, Zara, **in the bride's house** with dispensation from banns. Officiant: **Don Simeone Tatovich**. Both witnesses are physicians of Zara — **Dr. Giacomo Danieli** and **Dr. Antonio Danieli** — a marker of the social standing the household carried in the city.
 
@@ -30,7 +43,7 @@ Marriage on **4 April 1766** in the parish of **Sv. Stošija**, Zara, **in the b
 - **Baptism of bride, Duomo di Zara, 1736:** [1736-birth-maddalena-plarino-zara](../1736-birth-maddalena-plarino-zara/).
 - **Son Vincenzo's marriage register, Zara, 25 February 1811:** [1811-marriage-addobbati-coltelli-zara](../1811-marriage-addobbati-coltelli-zara/) — by which date both Luigi and Maddalena are *fù* (deceased).
 - **DAZD HR-DAZD-342 (Obitelj Addobbati):** sig. 47 (father-in-law Pietro Plavino's will, 29 Feb 1747); sig. 19 (sons' Nin nobility 1804). See [dazd-addobbati-family-fonds](../dazd-addobbati-family-fonds/).
-- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–506:** Luigi's civic résumé, including the 1762 citizen oath and the 1797 sea mission. See [sabalich-guida-zara-addobbati](../sabalich-guida-zara/).
+- **Sabalich, *Guida archeologica di Zara* (1897), pp. 504–506:** Luigi's civic résumé, including the 1762 citizen oath and the 1797 sea mission. See [the Sabalich text](../sabalich-guida-zara/).
 
 ## People
 

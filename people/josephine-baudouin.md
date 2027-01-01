@@ -15,30 +15,29 @@ children:
 
 # Josèphe Baudouin
 
-Josèphe Baudouin was the wife of [Charles Bottin](charles-bottin.md) and the mother of [Julien Bottin](julien-bottin.md). On Julien's baptism act of 1853 she is entered as Baudoin Giuseppa, signorile, of S. Bartolomeo. The AGAM index spells her name Josèphe Baudoin, which matches the same person.
+Josèphe Baudouin was the wife of a carpenter in Nice, [Charles Bottin](charles-bottin.md), and the mother of [Julien Bottin](julien-bottin.md), who became engineer to the Shah of Persia's arsenal.
 
-By 1853 she was living in Saint-Barthélemy, Nice, about 30 km west of Menton along the coast. Her own birth has not yet been identified. The Menton civil birth registers for 1828 hold the closest leads. The strongest Baudoin matches are a girl named Josephe, born 24 February 1828 and entered as act N°18, daughter of Jean Baptiste Baudoin and Marie Françoise Aimée ([frame 685](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00685.jpg)), and a girl named Josephe, born 25 March 1828 and entered as act N°28, daughter of [Honoré?] Baudoin and Anne Marie Gastaldi ([frame 690](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00690.jpg)). On [frame 688](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00688-context.jpg), act 23 is a Gastaldi birth (Felicité Gastaldi, child Marie Josephine) and names no Baudoin child. That is where the false Felicité parent pair came from. Frame 685 also carries a court extract that names Charles Bottin and Josephe, which still needs a full transcript. A Saint-Jacques baptism index entry gives Josepha Francisca, baptised 12 June 1822 to Aloysio and Icart Josepha. Her age fits, but the parish register is not on FamilySearch and is held at AD06. None of these candidates has yet been tied to Charles Bottin by a marriage or a second primary record.
+Only one record of her is known. Julien was born on 29 June 1853 and baptised on 1 July in the parish of Saint-Barthélemy, where his parents lived. Nice then belonged to the Kingdom of Sardinia, and the priest wrote in Italian. He called her Giuseppa Baudoin, and where the form asks for her occupation he put *signorile*, a lady.
+
+She is Josèphe or Josephine in French. Where and when she was born is not known. The family tree says France, but there is no record behind it, and she may have come from Nice itself or from the Italian-speaking country nearby.
+
+One possible record is the baptism of Josepha Francisca Baudoin, daughter of Aloysio Baudoin and Josepha Icart, in the parish of Saint-Jacques in Nice on 12 June 1822. That girl would have been 31 when Julien was born. Nothing yet connects her with Charles.
 
 ## Family
 
-Her husband was Charles Bottin. Their son Julien Bottin was born on 29 June 1853 and baptised on 1 July in the Saint-Barthélemy parish of Nice.
-
-## Open questions
-
-- When did she marry Charles Bottin, and where?
-- Where and when was she born, and who were her parents?
-- Which spelling is correct, Josèphe or Josephine? The original register image would settle it.
-
-## Research leads
-
-- **Broad geography (Italy / Menton / La Roquette):** [nice-giuseppa-baudoin-broad-search-strategy.md](../research/nice-giuseppa-baudoin-broad-search-strategy.md). The birth place on the tree is not evidenced. Giuseppa on the 1853 act fits Italo-Nissard origins inside or outside modern France (Menton, Rocchetta, Liguria).
-- **FamilySearch catalog 173771**, the Saint-Barthélemy état civil registers for 1814 to 1860 (see the [1853 baptism reference](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md#familysearch-film-map-catalog-173771)). Browse for the Bottin–Baudouin marriage and Josèphe's own birth, if she was born in the same parish.
-- **Archives départementales des Alpes-Maritimes.** The original registers are held here. The online portal may yield better results than FamilySearch for pre-1860 Nice.
+- Husband: Charles Bottin
+- Son: Julien Bottin
 
 ## Evidence
 
-- [1853 baptism of Julien, naming Giuseppa as mother](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)
-- [Baudoin surname cluster, 2026 (Menton 1828 entries, transcribed from [frame 688 with acts 22 to 24](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00688-context.jpg), with the [frame 685 rectification](../sources/corpus/nice-baudoin-giuseppa-search-2026/transcription-menton-1828-births-vision.md))](../sources/corpus/nice-baudoin-giuseppa-search-2026/reference.md). The identification with I139 on act 23 is not confirmed.
-- [Vision transcription of the Menton 1828 births](../sources/corpus/nice-baudoin-giuseppa-search-2026/transcription-menton-1828-births-vision.md)
-- [AGAM index 1853 (Ancestry)](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png)
-- Tree id: I139.
+- [Julien's baptism, 1853](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md), which names her as Baudoin Giuseppa. The same page lists [the other registers of the parish](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md#familysearch-film-map-catalog-173771).
+- [Index entry for the same baptism](../media/docs/Ancestry%20Julien%20Bottin%20birth%201853%20Nice%20Charles%20Bottin%20Josephine%20Baudoin%20Alpes-Maritimes.png), which spells her name Josèphe Baudoin
+- [Index to the baptisms of Saint-Jacques, 1822](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj1620/sj-bapt-idx-B-00744.jpg), with the entry for Josepha Francisca
+- [Notes on the Baudoin families of Nice and Menton](../sources/corpus/nice-baudoin-giuseppa-search-2026/reference.md), and on [where else she might have come from](../research/nice-giuseppa-baudoin-broad-search-strategy.md)
+- Three pages of the 1828 birth register of Menton, further along the coast, were once thought to include her. The births are in other families, among them [Boyer](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00685.jpg), [Morro and Faraldo](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00688-context.jpg) and [Raspaldo](../sources/corpus/nice-baudoin-giuseppa-search-2026/images/menton-civil/nai-00690.jpg), and no Baudoin appears in them. An earlier reading had the names wrong, and there is [a new one](../sources/corpus/nice-baudoin-giuseppa-search-2026/transcription-menton-1828-births-vision.md).
+
+## Open questions
+
+- When and where did she marry Charles? Most of the marriage entries of Saint-Barthélemy for 1850 to 1853 are still to be read.
+- Was she the Josepha Francisca baptised in 1822?
+- When and where did she die?

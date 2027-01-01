@@ -10,15 +10,21 @@ mother: henriette-bottin
 
 # Jean Stump
 
-**Jean** closes the **Henriette–Étienne** sibling set in the Henderson chart—born about **1929**, the baby evoked with a cautious **“?”** beside the year in ink that knew how often **Persian** births slipped their **Swiss** paper twins. Brother to **[Robert](robert-marc-murard-stump.md)**, **[Theo](theodore-stump.md)**, **[Jacques](jacques-stump.md)**, and **[Loulou](irene-stump.md)**.
+Jean Stump was the youngest of the five children of [Étienne Stump](etienne-stump.md), the Shah's Swiss dentist, and [Henriette Bottin](henriette-bottin.md). A family chart gives his birth as "1929 ?", so the year is a guess. Where he was born is not known. His father was working in Tehran, and his mother had settled in Switzerland and was living in Geneva by 1930.
+
+He was living in November 1951, when his father died. The notice in the *Journal de Genève* names "Monsieur Jean Stump" among the mourners, after his brothers Robert, Théo and Jacques. Nothing later is recorded of him.
 
 ## Family
 
-- Parents: [Étienne Stump](etienne-stump.md); [Henriette Bottin](henriette-bottin.md).
-- Siblings: [Robert Marc Murard Stump](robert-marc-murard-stump.md), [Theodore Stump](theodore-stump.md), [Jacques Stump](jacques-stump.md), [Irene Stump](irene-stump.md).
+- Parents: Étienne Stump and Henriette Bottin
+- Brothers and sister: [Robert](robert-marc-murard-stump.md), [Theodore](theodore-stump.md), [Irene, called Loulou](irene-stump.md), and [Jacques](jacques-stump.md)
 
 ## Evidence
 
-- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
-- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier titled for Jean ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
-- **Tree id:** **I396**. Child of **F6**.
+- [Stump family chart](../sources/corpus/stump-family-tree-chart/reference.md)
+- [Notice of his father's death, *Journal de Genève*, 7 November 1951](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/reference.md)
+- [Notes on the Swiss consular files from Tehran](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md), which have no file under his name
+
+## Open questions
+
+- When and where was he born, and what became of him after 1951?

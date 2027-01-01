@@ -9,12 +9,8 @@ children:
   - morgan-morgans-llywel
 ---
 
-# Rachel (placeholder root)
+# Rachel, mother of Morgan Morgans
 
-**Rachel** is the paired placeholder spouse of **[Morgan](morgan-i661.md)** in `F244`. Like Morgan, she represents an **unresolved root** duplicated in the Lewis pedigree; consolidate with parish evidence when recovered.
+Rachel was the wife of [Morgan](morgan-i661.md) of Llywel in Breconshire. She is known only from the [baptism of their son](../sources/corpus/1776-baptism-morgan-morgans-llywel/transcription.md), [Morgan Morgans](morgan-morgans-llywel.md), on 27 December 1776. Her maiden name, her age and her marriage are not known.
 
-See [the Centimorgan Morgans](../topics/the-centimorgan-morgans.md).
-
-## Family
-
-- Husband: [Morgan](morgan-i661.md).
+Her son was probably the man of that name who had children baptised at Llywel in the 1790s, and an ancestor of the [Lewises](samuel-lewis.md) of Aberdare.

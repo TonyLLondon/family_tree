@@ -14,14 +14,31 @@ children:
 
 # Anna Margaretha Hagg
 
-Anna Margaretha Hagg married [Hans Ulrich Stump](hans-ulrich-stump.md) on 26 April 1792 at the Evangelical church in Sulgen, Thurgau, and was the mother of [Hans Jacob Stump](hans-jacob-stump-1800.md), born in 1800. Her christening is recorded on 1 January 1769 as "Huettevilen, Thurgan, Switz.", almost certainly Hüttwilen on the Untersee, east of Sulgen. Her birth and death are not yet recorded, and her parents were [Hans Conrad Haag](hans-conrad-haag.md) and [Margaretha Freyenmuth](margaretha-freyenmuth.md) of Wigoltingen.
+Anna Margaretha Hagg came from Hüttwilen, in the west of the Swiss canton of Thurgau. She married into the Stump family of Sulgen, some 23 kilometres to the east. Her son [Hans Jacob Stump](hans-jacob-stump-1800.md) later took the family to Yverdon.
 
-## Open questions
+## Life
 
-- What is her full birth date? So far only the christening date of 1 January 1769 is known, and the Hüttwilen baptism book may give the full date.
-- Who were Margaretha Freyenmuth's parents, and where was she baptised? The Wigoltingen area is the lead.
+She was christened on 1 January 1769. Her parents were [Hans Conrad Haag](hans-conrad-haag.md) of Hüttwilen and [Margaretha Freyenmuth](margaretha-freyenmuth.md) of Wigoltingen.
+
+On 26 April 1792, aged 23, she married [Hans Ulrich Stump](hans-ulrich-stump.md) at the Reformed church in Sulgen. Hans Jacob, their one known child, was christened on 15 June 1800.
+
+Her husband was buried on 18 December 1807, when their son was seven. The entry names her as his wife. Nothing later is known of her.
+
+## Family
+
+- Parents: Hans Conrad Haag and Margaretha Freyenmuth.
+- Husband: Hans Ulrich Stump.
+- Son: Hans Jacob Stump, born in 1800.
 
 ## Evidence
 
-- [Marriage to Hans Ulrich Stump, Sulgen, 1792](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md)
-- Her father's Swiss records: [baptism, Hüttwilen, 1742](../sources/corpus/1742-baptism-hans-conrad-haag-hüttwilen/reference.md); [marriage to Margaretha Freyenmuth, 1765](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md); [burial, Hüttwilen, 1803](../sources/corpus/1803-burial-hans-conrad-haag-hüttwilen/reference.md)
+- [Marriage at Sulgen, 1792](../sources/corpus/1792-marriage-ulrich-stump-margaretha-hagg/reference.md), where her name is written Haag or Hagg.
+- [Christening of her son, 1800](../sources/corpus/1800-baptism-jakob-stump-erlen/reference.md).
+- [Burial of her husband, 1807](../sources/corpus/1807-burial-hans-ulrich-stump-sulgen/reference.md), where she is A Margreth Hagen or Haggen.
+- Her father's [baptism in 1742](../sources/corpus/1742-baptism-hans-conrad-haag-huettwilen/reference.md), [marriage in 1765](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md) and [burial in 1803](../sources/corpus/1803-burial-hans-conrad-haag-huettwilen/reference.md).
+- Her christening and her parents' names come from the family tree, which writes the place as "Huettevilen, Thurgan, Switz." The register entry has not been read.
+
+## Open questions
+
+- Who were her parents?
+- When and where did she die, and did she have other children?

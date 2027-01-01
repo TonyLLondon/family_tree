@@ -1,0 +1,10 @@
+id: khantadze-1999-kakheti-rising-documents
+title: "Sh. Khantadze, Documents for the History of the Kakheti Rising of 1812 (Tbilisi, 1999): what it contains, from later studies"
+remote:
+  webpage_url: "https://opac.sciencelib.ge/cgi-bin/koha/opac-detail.pl?biblionumber=3048"
+fetches:
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "Catalogue record. Book itself not seen. Described from Gogolashvili and Qandashvili 2020 (ice.tsu.ge) and Kobiashvili 2018 (tesau.edu.ge); PDFs not kept."
+files:
+  reference: reference.md

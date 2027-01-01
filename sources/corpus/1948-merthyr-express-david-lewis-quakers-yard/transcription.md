@@ -10,6 +10,6 @@
 
 ## Notes
 
-This confirms David's brief teaching career between completing his BA at Bristol (1948) and joining the Colonial Administrative Service (also 1948). He was appointed **history teacher at Quakers' Yard Grammar School** by the Merthyr Education Committee, still living at the family home at **Pendarren Street, Aberdare**. Quakers' Yard is about 8 miles south of Aberdare, in the Taff Valley between Merthyr Tydfil and Pontypridd.
+This confirms David's brief teaching career between completing his BA at Bristol (June 1947) and joining the Colonial Administrative Service (also 1948). He was appointed **history teacher at Quakers' Yard Grammar School** by the Merthyr Education Committee, still living at the family home at **Pendarren Street, Aberdare**. Quakers' Yard is about 8 miles south of Aberdare, in the Taff Valley between Merthyr Tydfil and Pontypridd.
 
 David's 1968 CV lists "Post-Graduate Certificate in Education" from Bristol alongside his BA — this appointment is the immediate result of that qualification. The teaching post was short-lived; by late 1948 he was appointed to the Colonial Administrative Service and posted to Tripolitania.

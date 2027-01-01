@@ -29,7 +29,7 @@ Outstanding sources for [Helia Cerpa-Pérez](../../people/helia-cerpa-perez.md) 
 | Luis Omar Pérez Escobar | 6.495.935-2 | II (2011), #6696 | — |
 | Hugo Amado Cerpa González | 5.080.925-0 | II (2011), #1932 | — |
 
-**Why it matters:** These men are almost certainly Helia's uncles (Laurencia's brothers and Miguel's brother). Their case files contain detention testimony — dates, locations, treatment — and would document what happened to Helia's extended family under the dictatorship.
+**Why it matters:** These men share both surnames with one of Helia's parents, so they may be relatives; no record yet connects them. Their case files hold detention testimony (dates, locations, treatment) and may name their parents, which would settle it.
 
 **Access:** INDH (Instituto Nacional de Derechos Humanos). Families can request files: [crm.indh.cl/cms](https://crm.indh.cl/cms), phone +56 2 2887 8888. Maule regional office: 6 Norte 952, Talca, tel. 228878625. Over 15,982 files released as of Feb 2026.
 

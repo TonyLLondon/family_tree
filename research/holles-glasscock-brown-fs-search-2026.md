@@ -1,5 +1,7 @@
 # Holles, Glasscock and Brown: FamilySearch search log (29 December 2026)
 
+> **Filter error, noted 31 December 2026.** The searches here that used `f.recordType=3` or `--record-type marriage` did not search marriages. Tests of the search service show 0 = birth, 1 = marriage, 2 = death, 3 = census. A result of 0 from them does not count as a negative; they need repeating with code 1.
+
 Scope: direct ancestors I599 Sarah Ann Holles, I601 Sarah Glasscock, I227 William Brown and I228 Ann. Each FamilySearch request was made one at a time, at least 15 seconds apart, under [automated-source-access](../policies/automated-source-access.md). No 429, block page or terms notice was met.
 
 ## Found

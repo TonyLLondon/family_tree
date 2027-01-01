@@ -17,26 +17,29 @@ children:
 
 # Caroline Sophie Heimberger
 
-**Caroline Sophie Heimberger** married [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md) and was grandmother of [Olga Caroline Erbe](olga-caroline-erbe.md). She shares **Gotha** as a birthplace with her husband—often a sign of an **endogamous Thuringian marriage** before the couple relocated to the **Baltic provinces**.
+Caroline Sophie Heimberger was born in the German town of Gotha and spent her married life in the Baltic provinces of the Russian empire, as the wife of a school inspector. She was the grandmother of [Olga Caroline Erbe](olga-caroline-erbe.md), who married Marc François Stump.
 
-## Life
+She was born on 14 June 1781. Her husband, [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md), came from Gotha too and was ten years older. They married on 1 November 1804, when she was 23, and the marriage is recorded in the Estonian church books. The entry calls her "Soph Doroth Caroline" and the index to it gives no surname.
 
-- **14 June 1781** — Born **Gotha**, **Thüringen**.
-- **29 August 1850** — Died **Riga** (Vidzeme). Riga was the **administrative and mercantile capital** of Baltic Livonia; dying there while the husband’s career centered on **Pärnu** may indicate retirement, widowhood in a daughter’s household, or medical travel.
+Her surname appears four years later. Carl Wilhelm Sigimund, born on 29 August 1808, was baptised at Simuna in northern Estonia on 6 September, and his mother is named as Caroline Heimberger.
 
-A shared online tree lists five children who grew up: Karl Wilhelm, Mathilde Ulrike (later Petersenn), Carl Ferdinand, Hermann Eberhard and Alexander Georg.
+Ulrich Johan, born in about 1809, was buried on 5 July 1814. Mathilde Ulrike was born on 17 September 1810 and Carl Ferdinand on 30 May 1812. [Hermann Eberhard](hermann-eberhard-erbe.md), Olga's father, was born at Rakvere on 3 September 1814, two months after Ulrich's burial. Alexander Georg was born at Pärnu, then called Pernau, on 15 September 1818.
+
+Her husband was school inspector at Pärnu, and died there on 28 October 1841. Caroline was a widow for almost nine years. She died in Riga on 29 August 1850, aged 69.
 
 ## Family
 
-- Husband: [Johann Georg Sigismund Erbe](johann-georg-sigismund-erbe.md).
-- Children: [Hermann Eberhard Erbe](hermann-eberhard-erbe.md); his brothers and sister are named above.
+- Husband: Johann Georg Sigismund Erbe
+- Children: Carl Wilhelm Sigimund, Ulrich Johan, Mathilde Ulrike (later Petersenn), Carl Ferdinand, Hermann Eberhard and Alexander Georg
 
 ## Evidence
 
-- [Estonian church books: Eylandt, Busse and Erbe](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): names her as mother in a child's baptism
-- **Tree id:** **I301** — union **F141**.
+- [Erbe entries in the Estonian church books](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): the marriage of 1804, the baptism of 1808 and the burial of Ulrich Johan
+- [Biography of her son Hermann](../sources/corpus/eadb-erbe-hermann-memorial-65373/extracted.web.md) in an Estonian database, which names his mother as "Karol. Heimberger"
+- [References to the Estonian National Archives](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md), including Hermann's baptism
+- A family tree on the website Geni, which gives her birth and the other children. For her death it cites a notice in a Riga newspaper and a Lutheran register in Riga, neither of which has been read.
 
 ## Open questions
 
-- **Heimberger** parents and parish in Gotha.
-- Burial location in Riga (St. Peter’s, Great Cemetery, etc.).
+- Who were her parents, and in which church at Gotha was she baptised?
+- What took her to Riga, and where was she buried?

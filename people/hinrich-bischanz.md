@@ -15,11 +15,6 @@ Hinrich Bischanz, also spelt Bischantz, was the father of [Margaretha Elisabeth 
 
 - Children: [Margaretha Elisabeth Bischanz](margaretha-elisabeth-bischanz.md).
 
-## Evidence
-
-- **Tree id:** **I310** — union **F146**.
-
 ## Open questions
 
-- No record has been found yet. Searches and catalogue locations are in the [search notes](../research/schultz-bischanz-search-2026.md).
 - Who was his wife?

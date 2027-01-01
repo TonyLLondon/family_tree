@@ -22,7 +22,6 @@ James Moran, born in 1877, was a son of [William Moran](william-moran-i235.md) a
 
 ## Evidence
 
-- Tree id: I237, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions

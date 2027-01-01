@@ -26,7 +26,6 @@ Her daughter Caroline returned to Portmarnock in 1849 as the wife of a cousin, J
 ## Evidence
 
 - [Burke's Landed Gentry, 1850, and later pedigrees](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md).
-- **Tree id:** **I785** — unions **F303** (parents), **F292** (with Lawrence).
 
 ## Open questions
 

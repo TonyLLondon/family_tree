@@ -21,7 +21,7 @@ agent_locked: false
 
 ## Identification
 
-Lessona met **Daud kan** in Tabriz in **June 1862**: a grande dignitario, fluent in French, not ignorant of English or Arabic, who discussed tyranny, religious debate, and the Babi rising. The vault death years for Daoud Khan are late 1864/early 1865 (Uffindell / Anna) or 1867 (Yaghoubian). A June 1862 visit in Tabriz is chronologically possible.
+Lessona met **Daud kan** in Tabriz in **June 1862**: a grande dignitario, fluent in French, not ignorant of English or Arabic, who discussed tyranny, religious debate, and the Babi rising. The vault death years for Daoud Khan are about 1863–64 (Uffindell / Anna) or 1867 (Yaghoubian). A June 1862 visit in Tabriz is chronologically possible.
 
 Lessona gives **no surname**. Identification with [Daoud Khan Saginian](../../../people/daoud-khan-saginian.md) is **probable**, from office, city, and date, and remains short of a patronymic.
 

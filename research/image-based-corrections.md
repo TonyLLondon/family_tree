@@ -1,5 +1,7 @@
 # Image-based corrections — Zerauschek (1) collection
 
+> **Read again on 31 December 2026.** Several readings below have been replaced from enlarged scans: the marriages of 1707, 1730, 1732 and 1766, the baptisms of 1715, 1736, 1744 and 1799, the death of 1749, and the marriages of 1776, 1796 and 1821. The current readings are under "Corrected reading" in each record's page in [the source folders](../sources/corpus/README.md), and the Addobbati entries of 1731–1775 are [together here](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md).
+
 Working document: 64 parish/civil-register scans in `media/collections/zerauschek/Zerauschek (1)/`.
 Images read directly (no OCR script); ordered most-recent to oldest.
 Confidence tags: **HIGH** (clear handwriting, structured grid), **MEDIUM** (legible but some characters uncertain), **LOW** (faded, tight binding, or narrative cursive).
@@ -463,7 +465,7 @@ Every name matches the legacy export exactly (Biagio `@I387@`, Maria Schinkouz F
 | Field | Extracted | Vault / legacy export | Verdict |
 |-------|-----------|----------------|---------|
 | Marriage date | **25 Feb 1811** | None (F14 had no date) | **NEW** |
-| Vincenzo's age | **~34 circa** (re-read 29 Dec 2026; earlier read as 30) | Born 1776 (Sabalich) or 1781 (DAZD) | **Open** — age 34 agrees with 1776–77 |
+| Vincenzo's age | **~34 circa** (re-read 29 Dec 2026; earlier read as 30) | Born 1776 (Sabalich) or 1781 (DAZD) | **RESOLVED** 31 Dec 2026 — baptism register: born 30 Jan 1776 |
 | Luigi Addobbati | **"fù"** (deceased) | No death info | **NEW** — dead before Feb 1811 |
 | Luigi's wife | **"fù" Maddalena Plavina** | "Plarino" (legacy export) / "Canona" (DAZD) | **Third variant** — "Plavina" = feminine of "Plavinò" (Sabalich's spelling); likely all the same person |
 | Bride's parents | **Paolo Coltelli** (Pub. Notary) + **Perina Sandri** | None recorded | **NEW** — fills Vincenza's parentage |
@@ -926,6 +928,8 @@ Separate audit of the **DAZD Addobbati family fonds analytical inventory** ([`so
 |-------------|----------------|----------------|
 | [`vincenzo-giovanni-domenico-valentino-addobbati.md`](../people/vincenzo-giovanni-domenico-valentino-addobbati.md) | Born **30 Jan 1776** (Zara); cites Sabalich "nato 1776". | Born **24 Mar 1781**, with footnote to Archbishop's **baptism book 1778–1791**. |
 
+**Resolved 31 December 2026:** the [baptism register](../sources/corpus/1776-birth-vincenzo-addobbati-zara/reference.md) gives birth 30 January 1776 and ceremonies 24 March 1781.
+
 One must be wrong or they refer to two different people. The inventory is explicit and sourced to matricula. **Cross-reference with image #16** (Matrimonio Addobbati Coltelli 1811): the marriage entry should give Vincenzo's age or birthdate, which would break the tie.
 
 **Cross-reference with image collection:** The 23 Addobbati birth records in `Zerauschek (1)/` span **1731–1760** and do NOT cover 1776 or 1781. The birth record for Vincenzo is not in this scan collection — it would need a separate image from the Archbishop's baptism book 1778–1791 cited by DAZD.
@@ -1010,7 +1014,7 @@ Several findings from the two sources reinforce or constrain each other:
 
 | Image | DAZD finding | Convergence |
 |-------|-------------|-------------|
-| **#16 — Matrimonio Addobbati Coltelli 1811** | DAZD-1: Vincenzo birth date clash (1776 vs 1781) | **Open** — re-read gives "d'anni 34 c.a", which agrees with 1776–77. Marriage date **25 Feb 1811** fills F14. |
+| **#16 — Matrimonio Addobbati Coltelli 1811** | DAZD-1: Vincenzo birth date clash (1776 vs 1781) | **RESOLVED** — baptism register: born 30 Jan 1776. Marriage date **25 Feb 1811** fills F14. |
 | **#21 — Marriage Luigi Addobbati Plarinò 1766** | DAZD-2: Wife surname Plarino vs Canona | **RESOLVED** — register says **"Maddalena figlia del Sig.r Pietro Plarinò"**. DAZD's "Canona" is wrong. |
 | **#25 — Marriage Daniele Addobbati Lanfranchi 1730** | DAZD-5: 1730 date predates 1733 *cittadini* | The image is independent primary confirmation of the DAZD inventory's pre-1733 dating. |
 | **#27 — Marriage Plarinò Canova 1732** | DAZD-2: Canona surname question | If Plarinò and Canova intermarried in 1732, that explains why the two surnames might be conflated one generation later for Luigi's wife. |
@@ -1025,7 +1029,7 @@ Several findings from the two sources reinforce or constrain each other:
 1. ~~**Re-examine Birth Antonio Zerauschek Sr. 1850** (image #11)~~ — **RESOLVED** (Mar 2026). Father is **Giuseppe [di Biagio] Zerauschek**; "Biagio" is the patronymic. Desktop export chain confirmed. Child's full name: **Antonio Giacomo Vincenzo**. "Illegitimo" crossed out confirms premarital birth + subsequent legitimization. Mother: **Guarino Antonia** = Antonia Maria Guerino.
 2. ~~**Confirm bride's birth year in Marriage Zerauschek Herenda Pago 1878** (image #4)~~ — **RESOLVED** (Mar 2026). Tony confirms **14 February 1859** — matches legacy export exactly.
 3. ~~**Identify entry in Marriage Zerauschek Guerino 1850** (image #9)~~ — **No longer critical** now that the birth record confirms Giuseppe. Still worth extracting for Giuseppe's full vitals and witnesses.
-4. **Read Vincenzo's baptism entry** to settle 1776 against 1781; the 1811 age re-reads as "d'anni 34 c.a".
+4. ~~Read Vincenzo's baptism entry~~ — done 31 December 2026: born 30 January 1776.
 
 ### Additional Zerauschek clarifications (Mar 2026)
 

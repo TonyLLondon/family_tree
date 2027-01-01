@@ -31,3 +31,8 @@ Open questions as they stood before the rewrite, verbatim:
 - "Straub family background in Sulgen/Thurgau area"
 - "Siblings and extended Straub family connections"
 - "Additional children beyond Hans Konrad (if any)"
+
+## Rewrite, 31 December 2026
+
+- "Her husband had children with other women" is dropped: the christenings of 1729 to 1737 show more than one Hans Conrad Stump. See the [notes on Hans Conrad](hans-conrad-stump-1697.md).
+- Dropped as conjecture: the union of "two local families" and the remarks on Straub ancestry.

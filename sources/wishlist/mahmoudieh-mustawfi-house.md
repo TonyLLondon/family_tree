@@ -43,7 +43,7 @@ Entry **«محمدیه، قصر»** (*Mohammadieh, Palace*) by **Golareh Moradi*
 | Goal | Action |
 |------|--------|
 | **Hard cite for royal seat** | Obtain **Vol. 2 (Shemiranat)** of the encyclopedia, or access via CGIE electronic reader |
-| **British Library** | [alma990167736500109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990167736500109251) · **YP.2015.b.20** and **YP.2021.b.303** · **Boston Spa** (~48 h to London). Confirm vol. 2 is in the held set. |
+| **British Library** | [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&docid=alma990167736500109251) · **YP.2015.b.20** and **YP.2021.b.303** · **Boston Spa** (~48 h to London). Confirm vol. 2 is in the held set. |
 | **Pointer** | [CGIE publication index](https://www.cgie.org.ir/fa/publication/entryview/29088) ([Wayback](https://web.archive.org/web/20171222052659/https://www.cgie.org.ir/fa/publication/entryview/29088)) — page confirmed; full text behind reader |
 
 ### 4. Archived “official neighborhood” page (optional)

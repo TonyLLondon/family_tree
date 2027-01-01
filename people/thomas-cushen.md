@@ -13,81 +13,65 @@ children:
   - david-cushen
 ---
 
-# Thomas Cushen (c. 1821–1889)
+# Thomas Cushen
 
-Thomas Cushen was born about 1821 in Cork, Ireland. He emigrated to south Wales with his older brother Patrick Cushen (born about 1811, Cork), arriving at Trevethin near Pontypool by about 1839. The [1841 census](../media/docs/1841-census-cushen-household-trevethin-pontypool-ho107-744.jpg) found them together in a cluster of Irish families: Patrick with his wife Helen and two young children, and Thomas listed as 15 (the 1841 census rounded ages). Patrick's eldest son Michael had been born in Cork about 1838; the family's first Welsh-born child arrived about 1840, dating their crossing.
+Thomas Cushen came from Cork as a young man and settled at Dowlais, above Merthyr Tydfil, where he fed the furnaces of the great ironworks. He is the earliest Cushen in the family who can be named, and the great-grandfather of [David John Lewis](david-john-lewis.md).
 
-By 1847 Thomas had married [Anne Mainwaring](ann-mainwaring.md), a Welsh woman from Llansamlet near Swansea. Their first child, Mary, was born at Abersychan (near Trevethin), showing that Thomas was still in the Pontypool area. But by 1851 he had moved thirty miles west to Dowlais, the great ironworks town on the northern rim of Merthyr Tydfil. The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) records him as a filler, the man who charged blast furnaces with ore and coke, with Irish lodgers from Cork and Tipperary sharing his house. Dowlais was then the largest ironworks in the world, drawing labour from across Ireland and rural Wales.
+## From Cork to Pontypool
 
-Thomas spent the rest of his life at Dowlais. The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) shows him as a fireman (tending the furnace fire) with four sons, including [David](david-cushen.md), aged 5. By [1871](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) he was 50, still a blast furnace filler, with six sons, three of the eldest already working as labourers. Anne died between 1871 and 1881. Thomas appears on the [1881 census](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg) as a widower at 60, living with his eldest son Thomas Jr and described as born "Cork, Cork, Ireland".
+He was born at Cork about 1821. By [June 1841](../media/docs/1841-census-cushen-household-trevethin-pontypool-ho107-744.jpg) he was at Abersychan, in the parish of Trevethin near Pontypool, in a house full of Irish people. With him were Patrick Cushen, 30, probably his elder brother, Patrick's wife Helen or Ellen, and their children Michael, 3, and Mary, 1. Michael was born in Ireland and Mary in Monmouthshire, so Patrick's family had crossed about 1839 or 1840.
 
-He died in the third quarter of 1889 at Merthyr Tydfil, aged about 70, and was buried at Dowlais, nearly fifty years after he left Cork.
+About 1846 Thomas married [Ann Mainwaring](ann-mainwaring.md), a mason's daughter from Swansea. Their first child, Mary, was born at Abersychan.
 
-## Life
+## Dowlais
 
-Thomas was born in Cork, Ireland, about 1821. About 1839, at about 18, he emigrated to Trevethin, Pontypool, with his brother Patrick.
+By [1851](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) they had moved to Dowlais, then one of the greatest ironworks in the world. Thomas was a filler, who fed the blast furnaces with ore and coke. Four lodgers from Cork and Tipperary shared the house.
 
-In 1841, at about 20, he was recorded at Trevethin in Patrick's household cluster, as Irish-born.
+In [1861](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) he was a fireman, tending the furnace. In [1871](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) he was fifty and a filler again, at 14 Back of Caeharris, with six sons. The three eldest were labourers.
 
-About 1847, at about 26, he married Anne Mainwaring at Llansamlet, Glamorgan. Their daughter Mary was born at Abersychan.
+Ann died in 1875. In [1881](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg) Thomas was a widower and labourer of 60, at 8 Pond Street with his son Thomas. The census gives his birthplace as "Cork, Cork, Ireland". His married daughter Mary Collins was there too, with a son born at Middlesbrough.
 
-The [1851 census](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png) recorded him at Caeharris, Merthyr Tydfil, as a filler, aged 26, with his wife Anne, two children and lodgers from Cork and Tipperary.
-
-The [1861 census](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg) recorded him at Dowlais as a fireman, aged 35, with four sons, including David, aged 5.
-
-The [1871 census](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg) recorded him at Dowlais Ward, at about 50, as a blast furnace filler, with six sons, three of them working.
-
-Anne died between 1871 and 1881.
-
-The [1881 census](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg) recorded him at 8 Pond Street, Caeharris, at about 60, as a widower living with his son Thomas Jr and described as born "Cork, Cork, Ireland".
-
-He died in Merthyr Tydfil in the third quarter of 1889, at about 70, and was buried at Dowlais.
+He died at Merthyr between July and September 1889, and was buried at Dowlais.
 
 ## Family
 
-His brother Patrick Cushen (born about 1811, Cork) was an overman in the iron works and died after 1881. Patrick married Ellen (born about 1816, Cork), who died in the fourth quarter of 1855 at Merthyr Tydfil, registered as "Ellen Cushan" (Vol 11A p. 190; [death index](../media/docs/gro-death-index-q4-1855-ellen-cushan-merthyr-tydfil.jpg)).
+He and Ann had seven children who are known:
 
-Patrick and Ellen had seven children: Michael (born about 1837, Cork), John (about 1842, Trevethin), Thomas (about 1844), Patrick (about 1846), Ellen (about 1848), Ann (about 1851, Trevethin), who married Patrick Walsh, innkeeper, of the Royal Oak, Penydarren, and Catherine (about 1854). Ellen died when Catherine was barely a year old. Patrick stayed at Trevethin until after her death. By 1861 he was at Merthyr with Michael Walsh (born in Ireland) boarding in his house, possibly the father of son-in-law Patrick Walsh.
+- Mary, born about 1846 at Abersychan. She married a Mr Collins. Their son James was born at Middlesbrough about 1871.
+- Thomas, born about 1851, a labourer. He and his wife Mary, born at Dowlais about 1852, had a daughter, Ann.
+- [David](david-cushen.md), born about 1855, the father of Lily.
+- Edward, born about 1858, a labourer at thirteen.
+- Patrick M., born about 1861.
+- William, born about 1864, a labourer at sixteen.
+- John, born about 1867, a labourer at fourteen.
 
-His wife was [Ann Mainwaring](ann-mainwaring.md), born 10 June 1826 in Swansea or Llansamlet, who died in July 1875 at Merthyr and was buried at Dowlais. She was the daughter of Evan Mainwaring, a mason, and Margaret.
+## Patrick Cushen
 
-Thomas and Ann had seven children. Mary was born about 1847 at Abersychan, Monmouthshire. She married Collins, and their son James Collins was born at Middlesbrough about 1871. Thomas Jr was born about 1851 at Dowlais, was head of household in 1881, and married Mary (about 1852, Dowlais). [David](david-cushen.md) was born at Dowlais about 1853/56, worked as a bricklayer and mason, married Mary Morgan, and died in the third quarter of 1907. Edward was born about 1858 at Dowlais and was a labourer in 1871. Patrick M was born about 1861 at Dowlais. William was born about 1864 at Dowlais and was a labourer in 1881. John was born about 1867 at Dowlais and was a labourer in 1881.
+Patrick, born at Cork about 1811, was a labourer at Trevethin until at least [1851](../media/docs/1851-census-patrick-cushion-household-trevethin-ho107-2449.jpg). His wife Ellen died at Merthyr Tydfil in the last quarter of [1855](../media/docs/gro-death-index-q4-1855-ellen-cushan-merthyr-tydfil.jpg). Their children were Michael (about 1837), Mary (about 1840, not seen again), John (about 1842), Thomas (about 1844), Patrick (about 1846), Ellen (about 1848), Ann (about 1851) and Catherine (about 1854).
+
+In [1861](../media/docs/1861-census-patrick-cuskin-household-merthyr-rg9-4056.jpg) he was at Dowlais, with a boarder named Michael Walsh, 45. Ann married a Patrick Walsh, who may have been Michael's son, and by [1871](../media/docs/1871-census-pat-cushion-boarder-dowlais-rg10-5398.jpg) Patrick was boarding with them. In [1881](../media/docs/1881-census-patrick-cushen-royal-oak-penydarren-rg11-5315.jpg) Walsh kept the Royal Oak Inn at Penydarren, and Patrick, 70, was an overman at the ironworks.
+
+No record says outright that Patrick and Thomas were brothers. They came from the same city and lived in the same house in 1841.
 
 ## The surname
 
-The name was transcribed differently at every census: Cushan in 1841, Cushin in 1851, Cashin in 1861, Cushing in 1871, Cushin in 1881, and Cushen at his death in 1889.
+Clerks wrote the name as they heard it: Cushan, Cushin, Cashin, Cushing, Cushion, Cuskin and Cushen. It is an English form of an Irish name, Coisín or Cuisín. Cushen, used at Thomas's death in 1889, became the family's spelling.
 
-All are phonetic renderings of the Irish surname Coisín or Cuisín, anglicised as Cushen, Cushion, Cashin or Cushing. The GRO death record uses Cushen, which became the family's settled spelling by David's generation.
+## In the *Merthyr Express*
 
-## British Newspaper Archive
+On 14 June 1884 the paper reported that "Thos. Cushen, a tramping labourer" had pleaded guilty to stealing two jackets, worth 21s. and 10s. He was given 14 days' hard labour for each. This may have been Thomas, who was about 63, or his son Thomas, about 33, or neither ([cutting](../media/docs/1884-merthyr-express-thomas-cushen-larceny.png), [transcription](../sources/corpus/1884-merthyr-express-thomas-cushen-larceny/transcription.md)).
 
-On 14 June 1884 the *Merthyr Express* reported a case of larceny: "Thos. Cushen, a tramping labourer" was convicted of stealing two jackets (21s. and 10s.) and sentenced to 14 days hard labour for each offence. This was likely Thomas Sr (about 63) or Thomas Jr (about 33) during the 1880s Dowlais contraction. [Transcription](../sources/corpus/1884-merthyr-express-thomas-cushen-larceny/transcription.md) · [image](../media/docs/1884-merthyr-express-thomas-cushen-larceny.png).
-
-On 29 September 1906 the *Merthyr Express* reported "A Couple of Deserters": Thomas Cushen and John Keefe were charged with desertion from the Welsh Regiment and arrested at Dowlais. This was a younger-generation Thomas, a grandson or nephew of Thomas Sr. [Transcription](../sources/corpus/1906-merthyr-express-thomas-cushen-deserter/transcription.md) · [image](../media/docs/1906-merthyr-express-thomas-cushen-deserter.png).
+On 29 September 1906 another Thomas Cushen was arrested at Dowlais with John Keefe as a deserter from the Welsh Regiment. He was perhaps a grandson or a grand-nephew ([cutting](../media/docs/1906-merthyr-express-thomas-cushen-deserter.png), [transcription](../sources/corpus/1906-merthyr-express-thomas-cushen-deserter/transcription.md)).
 
 ## Open questions
 
-- Which parish in Cork did the family come from? Both Thomas and Patrick are from Cork. The 1881 census specifies "Cork, Cork" (city of Cork, County Cork). Pre-1864 Irish civil records do not exist, so a Catholic parish baptism register might anchor the birth about 1821.
-- Ann Mainwaring's death: the GRO death index confirms July 1875, Vol 11A p. 227. Buried at Dowlais.
-- When did Patrick Cushen die? It was after 1881, and no death has yet been identified. A GRO search for Patrick Cushen or Cushion in Merthyr, 1882 to 1900, is the next step.
+- Which parish of Cork did he come from, and who were his parents? A Catholic baptism register might tell.
+- Where and when did he marry Ann?
+- When did Patrick die? It was after 1881.
 
 ## Evidence
 
-- 1841 census, Trevethin, Pontypool: Thomas Cushan (15), in household with brother Patrick Cushan (30) and Irish families. HO 107/744. [Image](../media/docs/1841-census-cushen-household-trevethin-pontypool-ho107-744.jpg).
-- 1851 census, Caeharris, Merthyr Tydfil: Thomas Cushin (26, filler, Cork), wife Anne (25, Llansamlet), daughter Mary (4, Abersychan), son Thomas (0, Dowlais). HO 107/2459. [Image](../media/docs/1851-census-thomas-cushin-household-dowlais-ho107-2459.png).
-- 1861 census, Dowlais: Thomas Cashin (35, fireman, Ireland), wife Ann (34, Llansamlet), children including David (5, Dowlais). RG 9/4056. [Image](../media/docs/1861-census-thomas-cashin-household-dowlais-rg9-4056.jpg).
-- 1871 census, Dowlais Ward: Thomas Cushing (50, blast furnace filler, Ireland), wife Anne (47, Llansamlet), 6 sons including David (15, labourer). RG 10/5397. [Image](../media/docs/1871-census-thomas-cushing-household-dowlais-rg10-5397.jpg).
-- 1881 census, 8 Pond Street, Caeharris: Thomas Cushin (60, father, widower, labourer, Cork). Living with son Thomas Jr (30, head), daughter Mary Collins (33, Abersychan), brothers William (16) and John (14). [Image](../media/docs/1881-census-thomas-cushin-household-pond-street-caeharris-rg11-5314.jpg). RG 11/5314. Next door at no. 7: William Lewis (63, miner).
-- GRO death index, Q3 1889: Thomas Cushen, male, born about 1819, aged 70, Merthyr Tydfil, Vol 11A p. 283. National Burial Index: Dowlais.
+His recorded ages do not agree. Those of 1871, 1881 and 1889 put his birth between 1819 and 1821, and those of 1851 and 1861 about 1825 or 1826.
 
-Patrick Cushen's census trail:
-
-- 1851, Trevethin, Pontypool: Patrick Cushion (35, labourer, Cork), wife Ellen (33, Cork), 6 children. HO 107/2449. [Image](../media/docs/1851-census-patrick-cushion-household-trevethin-ho107-2449.jpg).
-- GRO death index, Q4 1855: Ellen Cushan, Merthyr Tydfil. [Reference](../sources/corpus/1855-death-ellen-cushan-merthyr/transcription.md) · [index image](../media/docs/gro-death-index-q4-1855-ellen-cushan-merthyr-tydfil.jpg). Patrick must have moved from Trevethin to Merthyr by late 1855.
-- 1861, Merthyr Tydfil: Patrick Cuskin (48, labourer, Ireland); Ellen dead since 1855. Michael Walsh (45, Ireland) boarding, possibly father of son-in-law Patrick Walsh. RG 9/4056. [Image](../media/docs/1861-census-patrick-cuskin-household-merthyr-rg9-4056.jpg).
-- 1871, Dowlais: Pat Cushion (60, boarder, labourer, Ireland), living in son-in-law Pat Welsh's household with daughter Ann (21). RG 10/5398. [Image](../media/docs/1871-census-pat-cushion-boarder-dowlais-rg10-5398.jpg).
-- 1881, Royal Oak Inn, Penydarren: Patrick Cushen (70, father-in-law, widower, overman, Ireland). RG 11/5315. [Image](../media/docs/1881-census-patrick-cushen-royal-oak-penydarren-rg11-5315.jpg).
-
-## Tree identifiers
-
-- Tree id I177; union F89.
+- Thomas: censuses of [1841](../sources/corpus/1841-census-cushen-household-trevethin-pontypool/transcription.md), [1851](../sources/corpus/1851-census-thomas-cushin-household-dowlais/transcription.md), [1861](../sources/corpus/1861-census-thomas-cashin-household-dowlais/transcription.md), [1871](../sources/corpus/1871-census-thomas-cushing-household-dowlais/transcription.md) and [1881](../sources/corpus/1881-census-thomas-cushin-pond-street-caeharris/transcription.md); [death index, 1889](../sources/corpus/1889-death-thomas-cushen-merthyr/transcription.md).
+- Patrick: censuses of [1851](../sources/corpus/1851-census-patrick-cushion-household-trevethin/transcription.md), [1861](../sources/corpus/1861-census-patrick-cuskin-household-merthyr/transcription.md), [1871](../sources/corpus/1871-census-pat-cushion-boarder-dowlais/transcription.md) and [1881](../sources/corpus/1881-census-patrick-cushen-royal-oak-penydarren/transcription.md); [Ellen's death, 1855](../sources/corpus/1855-death-ellen-cushan-merthyr/transcription.md).

@@ -13,39 +13,52 @@ published: false
 
 # Brynmor Keith Lewis
 
-**Keith** grew up as the younger brother of [David John Lewis](david-john-lewis.md) in the household of [Samuel](samuel-lewis.md) and [Elizabeth Lilian Lewis](elizabeth-lilian-cushen.md) at **Aberdare**. The family presented him as Samuel and Elizabeth's son throughout his life, and the working tree records him as such (I73). David's 1943 letter from Sicily addresses "Dear Parents and Keith," calling the nine-year-old "the improvement on the other red you had about the house."
+Keith Lewis grew up at Aberdare as the younger son of [Samuel](samuel-lewis.md) and [Lily Lewis](elizabeth-lilian-cushen.md), and the brother of [David John Lewis](david-john-lewis.md), who was fifteen years older. The family always presented him as their son. The records of his birth name other parents, and a family tradition says that David was his father.
 
-The GRO birth index tells a different story. **Brynmor Lewis** was registered in **Q1 1934** at **Merthyr Tydfil** with the mother's maiden name **Macefield** — not Cushen. The mother was **Sarah Ann Griffin** (b. 5 November 1906, Old Tredegar, Monmouthshire), stepdaughter of Henry Macefield, who used her stepfather's surname. Sarah had married **Arthur Haydn Lewis** (b. 16 May 1905, Merthyr Tydfil; mother's maiden name Rees), a colliery hewer at Aberdare, in Q2 1928. Arthur is unrelated to Samuel's family — the matching surname is coincidental.
+## At Aberdare
 
-The **1939 Register** places Keith in **Arthur and Sarah's household** at Aberdare (schedule 290: Arthur, Sarah, Henry S born 1929, and two closed records — one of them almost certainly Brynmor, aged 5). Samuel's household at the same date comprised only three people: Samuel, Elizabeth, and David John. Keith moved to Samuel and Elizabeth's home at some point between 1939 and 1943.
+By the summer of 1942 Keith was living with Samuel and Lily. That July they sent three postcards to David, who was with the army in the Middle East, signed "Mam, Dad, & Keith".
 
-**Family oral tradition holds that Keith was in fact David's biological son**, conceived when David was 14–15 and Sarah was 26–27. Since Sarah was legally married to Arthur Lewis, the child was registered under the Lewis surname with Macefield as the mother's maiden name. Only the full birth certificate (naming the father) could confirm whether Arthur or David was recorded as father — but legal presumption of paternity within marriage means Arthur would ordinarily appear regardless.
+On 16 August 1943 David typed [a letter from Sicily](../media/docs/david-john-lewis-war/letters/Army-Dj160843-01.jpg) to "My Dear Parents and Keith". Keith was nine. "The more I hear of Keith the more interesting and attractive he becomes," David wrote. "He seems to have been a great improvement on the other red you had about the house." The other red was David himself, who had red hair.
+
+In July 1946 David sent Keith a postcard of the villa on Lake Garda where he had spent the summer. "Have you learnt to swim yet?" he asked. In October 1949 "Master Keith Lewis" [sang a solo](../sources/corpus/1949-aberdare-leader-carmel-trecynon-yps-tea/transcription.md) at a tea at Carmel chapel, Trecynon, with Samuel accompanying him.
+
+When Samuel died in August 1967, the death notice called him the father of David John and Brynmor Keith, and both sons were among the mourners. A daughter-in-law, Jeanette Lewis, stayed with Lily that day. She was Keith's wife, known as Jan. "Keith + Jan" sent [a card with all their love](../media/docs/david-john-lewis-personal/condolence-letters/fulvia/2000-12-25-keith-and-jan-lewis.jpg) to Fulvia and the family for Christmas 2000, four months after David died.
+
+## His birth
+
+The [birth index for January to March 1934](../media/docs/gro-birth-index-q1-1934-brynmor-lewis-merthyr-tydfil.jpg) lists a Brynmor Lewis at Merthyr Tydfil, and gives his mother's maiden name as Macefield. Lily's was Cushen.
+
+His mother was Sarah Ann Griffin, born at Old Tredegar in Monmouthshire on 5 November 1906. She used the surname of her stepfather, Henry Macefield, a miner from Beckbury in Shropshire. In 1921 she was fourteen, and living at Aberdare with him and her mother, Edith. In the spring of 1928 she married Arthur Haydn Lewis, a colliery hewer at Aberdare. He had been born at Merthyr Tydfil on 16 May 1905, and his mother's maiden name was Rees. No connection has been found between his family and Samuel's, and the shared surname appears to be chance.
+
+In the register of households made in September 1939, Arthur and Sarah were living at Aberdare with Henry S. Lewis, born on 13 March 1929, and two people whose entries are closed. One of the two was almost certainly Keith, aged five. Samuel's household had only three people in it: himself, Lily and David. So Keith moved to Samuel and Lily's home at some time between the autumn of 1939 and the summer of 1942.
+
+## The family tradition
+
+The family says that Keith was David's own son. David would have been fourteen when the child was conceived, and Sarah twenty-six. She was married to Arthur Lewis, so the child would have been registered as a Lewis in any case, with Macefield as the mother's maiden name.
+
+No record read so far proves the story or disproves it. The full birth certificate would show who was named as the father. The law presumed that a married woman's husband was the father of her child, so it might well name Arthur whatever the truth.
 
 ## Family
 
-**Raised by:**
-- [Samuel Lewis](samuel-lewis.md) and [Elizabeth Lilian Cushen](elizabeth-lilian-cushen.md) — from c. 1940 onwards.
-
-**Birth parents (per GRO index):**
-- Mother: **Sarah Ann Lewis** (née Griffin, using stepfather's name Macefield; b. 5 Nov 1906, Old Tredegar).
-- Legal father: **Arthur Haydn Lewis** (b. 16 May 1905, Merthyr Tydfil; colliery hewer).
-- Biological father (family tradition): [David John Lewis](david-john-lewis.md) (b. 2 Oct 1918).
-
-**Raised as brother of:** [David John Lewis](david-john-lewis.md).
+- Brought up by: [Samuel Lewis](samuel-lewis.md) and [Elizabeth Lilian Cushen](elizabeth-lilian-cushen.md)
+- Mother in the birth index: Sarah Ann Lewis, born Griffin, also known as Macefield
+- Her husband, and so his legal father: Arthur Haydn Lewis
+- Father by family tradition: [David John Lewis](david-john-lewis.md), born 2 October 1918, who grew up as his brother
+- Wife: Jeanette, called Jan
 
 ## Evidence
 
-- **GRO birth index, Q1 1934** — Brynmor Lewis, Merthyr Tydfil, Vol 11A p. 1051, mother's maiden name **Macefield** ([image](../media/docs/gro-birth-index-q1-1934-brynmor-lewis-merthyr-tydfil.jpg)).
-- **1939 Register** — Arthur H Lewis (b. 16 May 1905), Sarah A Lewis (b. 5 Nov 1906), Henry S Lewis (b. 13 Mar 1929), plus two closed records, at Aberdare U.D. (schedule 290). Keith was in this household, not Samuel's.
-- **1939 Register** — Samuel Lewis (b. ~1887), Elizabeth L, David John — household of 3 at Aberdare U.D. Keith absent.
-- **1921 census** — Henry Macefield (40, miner, Beckbury, Shropshire), wife Edith (43, Old Tredegar), stepdaughter Sarah Ann Griffin (14, Old Tredegar). Aberdare.
-- **GRO marriage index, Q2 1928** — Sarah A Macefield married Arthur H Lewis, Merthyr Tydfil, Vol 11A p. 1481.
-- **GRO birth index, Q2 1905** — Arthur Haydn Lewis, Merthyr Tydfil, Vol 11A p. 887, mother's maiden name **Rees**. No family connection to Samuel Lewis (mother Catherine Griffiths).
-- **Wartime letter (16 Aug 1943)** — David to "Dear Parents and Keith" from Sicily: Keith (age 9) described as "a great improvement on the other red you had about the house" ([letter](../media/docs/david-john-lewis-war/letters/Army-Dj160843-01.jpg)).
-- Line narrative: [Lewis in Aberdare and Merthyr — coalfield labour and child mortality](../stories/lewis-aberdare-merthyr-coalfield.md).
-- **Tree id:** **I73**.
+- Birth index, 1934, shown above, and the birth index for Arthur Haydn Lewis, April to June 1905, both at Merthyr Tydfil.
+- Marriage index, April to June 1928, Merthyr Tydfil: Sarah A. Macefield and Arthur H. Lewis.
+- 1921 census, Aberdare: Henry Macefield, 40, his wife Edith, 43, born at Old Tredegar, and his stepdaughter Sarah Ann Griffin, 14.
+- 1939 Register, Aberdare, for the households of Arthur and of Samuel Lewis.
+- [Notices of Samuel's death, 1967](../sources/corpus/samuel-lewis-obituary-1967/transcription-translation.en.md).
+- The postcards of 1942 and 1946 are on [David's page](david-john-lewis.md).
+- Story: [From the Coalface to the Surface](../stories/lewis-aberdare-merthyr-coalfield.md).
 
 ## Open questions
 
-- **Full birth certificate** — ordering from GRO (ref: Q1 1934, Merthyr Tydfil, Vol 11A p. 1051) would name the father and the mother's full name, settling whether David or Arthur is recorded.
-- Education, marriage, career, and death — to be documented.
+- Whom does his full birth certificate name as his father?
+- Where did he go to school, and what work did he do?
+- When did he die, if he is no longer living?

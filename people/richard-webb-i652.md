@@ -12,26 +12,30 @@ children:
 
 # Richard Webb
 
-**Richard Webb** was an **agricultural labourer** born about **1827** in **Eynsford**, a village in the Darent valley, north-west Kent. On **7 June 1851** he married **[Charlotte Willoughby](charlotte-willoughby-i653.md)** at **St Paul's Cray**, a parish about 8 miles east of Eynsford. Their daughter [Clara](clara-webb-i597.md) was born in the same quarter — Clara may have arrived just before the wedding.
+Richard Webb was a farm labourer from Eynsford, a village in the Darent valley in north-west Kent. He was the father of [Clara Webb](clara-webb-i597.md), who settled with the chimney sweep Peter Martin at Orpington.
 
-In the **1851 Census** (taken 30 March, before the marriage) Richard was still living as a "Son" with his parents at **Mandy Cottages, Crockenhill** (a hamlet within Eynsford parish). The household also included members surnamed Spire, suggesting his mother may have remarried. His father's name was **William Webb**, recorded on the marriage register.
+## Life
 
-By **1861** the family had settled at **Crocker Hill Road, Crockenhill**, in the ecclesiastical parish of All Souls. Richard (34, ag. labourer) and Charlotte (29) had one child at home: Clara (9), born St Paul's Cray.
+Richard was born about 1827. At the census of 30 March 1851 he was a farm labourer of 26, living at Mandy Cottages, Crockenhill, a hamlet in Eynsford parish. He is listed as a son. Others in the household were called Spire, so his mother may have married again.
+
+On 7 June 1851 he married [Charlotte Willoughby](charlotte-willoughby-i653.md) at St Paul's Cray, a few miles to the west. The entry names his father as William Webb. Clara's birth was registered between April and June that year, so she arrived within a few weeks of the wedding.
+
+In 1861 Richard, 34, Charlotte, 29, and Clara, 9, were at Crocker Hill Road, Crockenhill, in the church parish of All Souls. He was still a farm labourer.
 
 ## Family
 
-- Wife: [Charlotte Willoughby](charlotte-willoughby-i653.md) (b. ~1832, St Paul's Cray, Kent). Married 7 Jun 1851, St Paul's Cray.
-- Daughter: [Clara Webb](clara-webb-i597.md) (b. ~1851, St Paul's Cray).
-- Father: **William Webb**.
+- Father: William Webb
+- Wife: [Charlotte Willoughby](charlotte-willoughby-i653.md)
+- Daughter: [Clara](clara-webb-i597.md)
 
 ## Evidence
 
-- **Marriage record** — Richard Webb married Charlotte Willoughby, 7 Jun 1851, St Paul's Cray, Kent. Groom's father: William Webb. Bride's father: Richard Willoughby. [Reference](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md), which gives the record ID.
-- **1851 Census** — Mandy Cottages, Crockenhill, Eynsford (HO 107/1607, folio 782, p. 12, schedule 44): Richard Webb, son, 26, ag. lab., born Eynsford. No copy of this census entry is held yet.
-- **1861 Census** — Crocker Hill Road, Crockenhill, Eynsford (RG 9/469, folio 73, p. 3, schedule 13): Richard Webb, head, 34, ag. labourer, born Eynsford. [Reference](../sources/corpus/1861-census-webb-household-crockenhill/reference.md).
+- [Marriage at St Paul's Cray, 1851](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md)
+- 1851 census, Mandy Cottages, Crockenhill, from an index. The page has not been seen.
+- [1861 census, Crockenhill](../sources/corpus/1861-census-webb-household-crockenhill/reference.md), from an index
 
 ## Open questions
 
-- Parents: father is William Webb; mother unknown (the 1851 census household includes the surname Spire — she may have remarried).
-- Death date and place.
-- Whether Clara was their only child, or others died in infancy or left home before 1861.
+- Who was his mother, and who were the Spires?
+- Did he and Charlotte have other children? Clara was the only one at home in 1861.
+- When and where did he die?

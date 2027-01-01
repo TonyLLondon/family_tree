@@ -31,4 +31,4 @@ Her mother, [Anna Christina](anna-christina.md), was born about 1730 in Tallinn.
 ## Open questions
 
 - Where did the Schittmar family come from before Viljandi?
-- When exactly did she die? A Viljandi burial entry would confirm the date of about 1790.
+- When exactly did she die? It was in about 1790.

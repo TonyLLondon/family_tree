@@ -1,54 +1,85 @@
 {
   "hero": {
     "title": "From Tabriz to Tehran",
-    "subtitle": "Four generations of intermediaries across three empires",
-    "era": "c. 1800 – 1950"
+    "subtitle": "Four generations of one family in Persia",
+    "era": "1811 – 1951"
   },
-  "scrollyStepCount": 5,
+  "scrollyStepCount": 7,
   "steps": [
     {
-      "era": "Early 19th century",
+      "era": "1811 – 1844",
       "media": {
         "src": "media/images/portraits/sartip-davoud-khan-saginian-qajar-uniform-rain-p47.jpg",
-        "alt": "Book page showing Sartip Davoud Khan Saginian in Qajar military context",
-        "caption": "Daoud Khan Saginian — Georgian-born commander in the Qajar army",
-        "focal": [0.5, 0.15]
+        "alt": "Daoud Khan Saginian in the uniform of a Persian general",
+        "caption": "Daoud Khan Saginian, who left the Russian army and became a general in Persia",
+        "focal": [
+          0.5,
+          0.15
+        ]
       }
     },
     {
-      "era": "1830s – 1850s",
+      "era": "1851 – 1855",
       "media": {
         "src": "media/images/portraits/anna-saginian-fanny-burgess.jpg",
         "alt": "Anna Saginian with her daughter Fanny Burgess",
-        "caption": "Anna Saginian and daughter Fanny — court and diplomatic circles",
-        "focal": [0.5, 0.25]
+        "caption": "Anna Saginian and her daughter Fanny, in 1881",
+        "focal": [
+          0.5,
+          0.25
+        ]
       }
     },
     {
-      "era": "Late Qajar era",
+      "era": "1850 – 1899",
+      "media": {
+        "src": "media/docs/cormick-saginian/cormick-saginian-family-group-c1867.jpg",
+        "alt": "Dr William Cormick and Tamar with their children",
+        "caption": "William and Tamar Cormick and their family, about 1867"
+      }
+    },
+    {
+      "era": "1857 – 1896",
       "media": {
         "src": "media/albums/henderson/Teheran 1896 Fanny, Julien & Family.jpg",
-        "alt": "Fanny and Julien Bottin with their family in Tehran, 1896",
-        "caption": "The Bottin family — Tehran, 1896",
-        "focal": [0.5, 0.3]
+        "alt": "Fanny and Julien Bottin with their family in Tehran in 1896",
+        "caption": "The Bottin family in Tehran, 1896",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     },
     {
-      "era": "Pahlavi transition",
+      "era": "1901 – 1938",
+      "media": {
+        "src": "media/docs/Grave marker Fanny Burgess Bottin died 1938 aged 84.jpg",
+        "alt": "The gravestone of Fanny Burgess Bottin in the Tehran Protestant Cemetery",
+        "caption": "Fanny’s gravestone in the Protestant Cemetery, Tehran"
+      }
+    },
+    {
+      "era": "1880 – 1951",
       "media": {
         "src": "media/images/portraits/etienne-stump-henriette-bottin-burgess-family.jpg",
-        "alt": "Étienne Stump and Henriette Bottin Burgess with their family",
-        "caption": "The Stump family — Tehran, early 20th century",
-        "focal": [0.45, 0.2]
+        "alt": "Étienne Stump and Henriette Bottin with two of their children",
+        "caption": "Étienne and Henriette Stump with two of their children",
+        "focal": [
+          0.45,
+          0.2
+        ]
       }
     },
     {
-      "era": "c. 1800 – 1950",
+      "era": "1811 – 1951",
       "media": {
         "src": "media/images/portraits/julien-bottin-henriette-bottin-burgess.jpg",
-        "alt": "Julien Bottin with daughter Henriette",
-        "caption": "An unbroken chain — military, diplomatic, industrial, scientific",
-        "focal": [0.5, 0.3]
+        "alt": "Julien Bottin with his daughter Henriette",
+        "caption": "Julien Bottin and his daughter Henriette",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     }
   ]

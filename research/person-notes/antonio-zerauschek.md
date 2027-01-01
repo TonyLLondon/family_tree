@@ -35,3 +35,21 @@ The letter and card links on the page keep their original targets; only the visi
 - The Gazzetta Ufficiale of 1932–1933 still records Peristeridis as proprietor, while the page dates Zerauschek's acquisition of the factory to 27 May 1928. The page says the GU "still records" him; the acquisition date is not reconciled with that. Not resolved here.
 - Anna Herenda's origin is "married at Pag in 1878" in the Life section and "from Pago" in the birth register entry. These are probably the same place under two spellings; not resolved here.
 - "No chocolate was produced in Zadar again for 82 years" cannot be checked against a closure date given on the page. The Ausonia closure date is not stated. Not resolved here.
+
+## Page rewrite, 31 December 2026
+
+- **Villa at Sirmione.** The old page said "before the war". Fulvia's album says seen, bought and paid for in one day, "Luglio 43". The house was still theirs on 7 April 1948, when Carlo Enrico wrote from it.
+- **The Caffè Centrale.** The old page had him demolish "an older building on Široka ulica" for the new hotel. That building was the Caffè Centrale. The new hotel was known as the Hotel Zerauschek.
+- **"rag. Vincenzo"** is rag. Vincenzo Crassi.
+- **Il Signor Max.** Lauretta notices the packet; De Sica takes the cigarette at a table, and his secret is never revealed. The old page called the packet a "plot-critical prop" and had her "unmask the dual identity".
+- **The foot in plaster**, February 1943, was Antonio's own. He was going to the mainland the next week to be seen by the doctor who had plastered it.
+- **"i merli"** in November 1940 are the boys at Montecassino.
+- **After the armistice.** He did not retreat from Zara. He was in Trieste on his way home.
+- ***Difesa Adriatica* issue number.** The scan reads "A. XXVII - N. 8 - 25 marzo-3 aprile 1973". The English translation file has No. 3, which is a slip.
+- **"82 years".** The 2011 article counts from 1929 to 2011. It is not a closing date.
+- **Slobodna Dalmacija**, part 2 of the history of Zadar's cafés: the [saved copy](../../sources/corpus/slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror/) is only a block page from the site, so nothing rests on it. Web address: https://slobodnadalmacija.hr/dalmacija/zadar/zadar-plus/povijest-kavana-u-zadru-2-dio-do-drugog-svjetskog-rata-neke-su-se-zadrzale-neke-su-promijenile-naziv-a-neke-su-postale-barovi-1516476
+- **Marco Faccini.** The priest who baptised him was probably the same canon who delegated the Addobbati–Boara wedding in 1890, where the name is read "[S/Z]accini". The old page also mentioned masons and carpenters among the witnesses of the baptism; the transcription does not have them.
+- **The ulcer.** The old page said that it began after Ester's death. The letter of 6 November 1971 says only that it goes on tormenting him.
+- **Villa Borromeo**, Sancasciano Val di Pesa: the scrapbook notes call it the family's home near Florence. The only document is the card and the menu of the Galatelli-Zerauschek wedding there on 9 September 1961, which may simply be the place of the party. Left off the page.
+- **Reading of the memoir on his death.** "Antonio (?) died of lung cancer having chain smoked all his life and so did Zia Vittorie. The nun who had shared an office with him for 25years." The query is the transcriber's; the office shared with Vittoria makes it Antonio.
+- Film leads and the sorting of parish images are listed higher up in this file.

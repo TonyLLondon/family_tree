@@ -11,14 +11,23 @@ spouses:
 
 # Lorenza Muñoz
 
-Lorenza Muñoz is named as the mother of [Soraida del Carmen Escobar Muñoz](zoraida-escobar-i351.md) in her 1886 baptism at Linares, and she is recorded as the wife of [Sofanor Escobar](sofanor-escobar-linares.md). The indexed transcript also shows a "del Valle" line on her side, which the parish image would clarify. Soraida's later records give the second surname Muñoz, which is consistent with this baptism.
+Lorenza Muñoz was a great-grandmother of [Helia](helia-cerpa-perez.md). She is named once, as the mother of [Soraida del Carmen Escobar](zoraida-escobar-i351.md), who was born on 25 November 1885 and baptised at Linares, in Chile's Maule region, the following April. The father was [Sofanor Escobar](sofanor-escobar-linares.md).
 
-## Open questions
+A shared online family tree calls the daughter Escobar Muñoz, in the Chilean manner, taking her mother's surname second.
 
-- What does "del Valle" mean on the 1886 register: a second surname, a godparent, or a clerk's abbreviation?
-- When and where was Lorenza born, and who were her parents?
-- When and where did she marry Sofanor Escobar?
+An earlier note reported the words "del Valle" beside Lorenza's name in the index. They do not appear in the copy of the index held here, and the original page has not been seen.
+
+## Family
+
+- Husband or partner: [Sofanor Escobar](sofanor-escobar-linares.md)
+- Daughter: [Soraida del Carmen](zoraida-escobar-i351.md), born 1885
 
 ## Evidence
 
-- [Baptism of Soraida del Carmen Escobar, Linares, 1886](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md) — the record that names Lorenza as her mother.
+- [Baptism of Soraida, Linares, 1886](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md), seen in an index only
+
+## Open questions
+
+- When and where was she born, and who were her parents?
+- Did she and Sofanor marry, and where?
+- Does the original page say "del Valle", and what does it mean?

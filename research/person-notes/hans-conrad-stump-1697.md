@@ -29,3 +29,15 @@ Open questions as they stood before the rewrite, verbatim:
 - "Survival status of other Hans Conrad sons (1729 births)"
 - "Additional children beyond those documented"
 - "Social and economic status of Hans Conrad in Sulgen community"
+
+## Rewrite, 31 December 2026: two or three men called Hans Conrad
+
+- **The conflict.** Children christened 12 May 1729 (mother Barbel Kreys) and 3 July 1729 (mother Anna Barbel Kaegi) cannot share a father in the ordinary way. The old page's "sequential marriages" does not work.
+- **Kaegi was still bearing Stump children in 1737.** The 2020 family tree file cites "Anna Barbel Kaegi in entry for Anna Margreth Stump, 1737" (FamilySearch FVXG-JY7, read 9 February 2020). The father's name is not in the citation. So the Kaegi husband was not free to marry Elssbeth Straub in 1730, and did not die about 1735.
+- **What the tree had before April 2026.** I148 was a Hans Conrad born 1702 (FamilySearch K67V-HSP), son of Hans Jacob (b. 1674) and Anna Heinrich (m. 4 December 1701), husband of Kaegi (m. 28 September 1728) and father of the 1730 child. In April 2026 the 1697 baptism was put in his place under the same id. The Kaegi marriage stayed attached, although it had belonged to the man of 1702. The 1730 baptism names Elssbeth Straub, so the old tree was wrong about the child's mother.
+- **Candidates for the father of the 1730 child:** the man of 1697 (son of Caspar), another unknown Hans Conrad, or, less likely, the husband of Kreys. The Kaegi husband is excluded if the 1737 entry is right.
+- **Either way back to Augustin.** Caspar (1662) and Hans Jacob (1674) were brothers. The Yverdon register of 1883 calls Jean Jacob Stump "de Buchackern", which supports a descent from that household.
+- Barbel Kreys was removed from the front matter; the tree does not give her as his wife.
+- The death "about 1735" is said to rest on wives appearing as widows (old page) or on Elssbeth's later records showing widowhood (baptism notes). No such record is held.
+- "Only the 1730 son survived" was a guess.
+- The old page also dated the Kaegi marriage "about 1725" and the Straub marriage "about 1730".

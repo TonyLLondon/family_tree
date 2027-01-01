@@ -19,7 +19,6 @@ Burke's Peerage takes the family back further, to Walter's parents Laurence Esmo
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
 - His son Laurence: Dictionary of National Biography, vol. 18.
 - Burke's Peerage (2003) gives a less likely alternative, placing a Patrick Esmonde and Katherine Gough between this couple and Lord Esmonde. The dates fit badly: that Patrick was sheriff of Carlow in 1627, when Lord Esmonde was about 57 ([both accounts](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md)).
-- **Tree id:** **I801** — union **F301**.
 
 ## Open questions
 

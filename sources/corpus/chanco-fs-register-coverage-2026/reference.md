@@ -46,3 +46,20 @@ Parents on the **1912 child actas** (confirm Francisco × Ana Delia filiation an
 Latest **Matrimonios** row on catalog **14290** (Dec 2026 scout): **1902–1903** (ítems 4–5; DGS **4702852** family). **No** *Matrimonios* item for **1904–1909** — **1909** inscrip. **59** (Francisco Cerpa × Ana Delia) is **index-only** on FS until SRCEI / regional archive or a new film upload.
 
 **Agent:** re-run `fs_search.py films 14290` periodically; do not expect home browse for **matrimonio 59/1909**.
+
+## Checked again, 31 December 2026
+
+The catalogue list for 14290 is unchanged: the last civil marriages are 1902–1903, so entry 59 of 1909 is still not online.
+
+**Parish registers of San Ambrosio, Chanco, 1781–1908** (catalogue 59045) are a second route that had not been used. They stop short of 1909 for marriages, but the baptisms cover the years when both spouses were probably born.
+
+| Volume | DGS |
+|---|---|
+| Baptisms 1881–1888 | 7848206 |
+| Baptisms 1888–1895 | 7846620 |
+| Baptisms 1895–1904 | 7848207 (items 1–3) |
+| Marriages 1872–1903 | 7848209 |
+| Marriages 1903–1906 | 7848210 (item 1) |
+| Marriage papers, in volumes to 1896–1899 | 7846829–7846846 |
+
+Index searches for the marriage, for Ana Delia González at Chanco (1883–1895) and for a Francisco Cerpa baptised there gave no match for either spouse. One near miss is Francisco Javier, son of Francisco Cerpa and Betsabé, born in October 1894 and baptised on 30 June 1895 (`6DH4-VF58`). He would have been 14 in 1909. A search for children of Alejandro González and Toribia Torres at Chanco, repeated on 1 January 2027, gave none.

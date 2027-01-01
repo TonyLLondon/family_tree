@@ -22,4 +22,3 @@ mother: marie-henriette-stump-jaccard
 - [Death of Jeanne, 1895](../sources/corpus/1895-journal-yverdon-jeanne-jaccard-death/reference.md).
 - [Death of Marie, 1908](../sources/corpus/1908-journal-yverdon-jaccard-stump-death-notice/reference.md).
 - [Death of Louise Stump, 1910](../sources/corpus/1910-journal-morges-louise-stump-death/reference.md).
-- **Tree id:** **I752**.

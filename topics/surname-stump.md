@@ -1,64 +1,45 @@
 # Surname: Stump
 
-A Swiss-German topographic surname rooted in the Reformed parishes of northeastern Thurgau, where church scribes recorded it in three different spellings across two centuries — and never settled on one.
+Stump is the surname of a Swiss family from the parish of Sulgen, in the canton of Thurgau. Our line can be followed there from [Blaesi Stump](../people/blaesi-stump.md), born about 1565, to [Marc François Stump](../people/marc-francois-stump.md), born in 1834. Marc took the name to Tallinn, and his son [Étienne](../people/etienne-stump.md) took it to Tehran.
 
 ![Thurgau landscape, northeastern Switzerland — the Stump family's home canton](../media/context/thurgau-switzerland/thurgau-landscape.jpg)
 
----
+## What it means
 
-## Etymology
+The name comes from the German for a tree stump: *stumpf* in Middle High German, *stump* in Middle Low German. It probably described someone who lived beside a notable stump or in a clearing. It may also have been a nickname for a short, stocky person, because *stumpf* could mean blunt or cut short. A third suggestion, that it was a name for a woodcutter, has less support. Nothing shows which of these applied to our family.
 
-From Middle High German **stumpf** or Middle Low German **stump** — a tree stump. The name was given to someone who lived by a prominent stump or in a clearing. An alternative derivation treats it as a nickname for a short, stocky person (Middle High German *stumpf* also carried the sense of "blunt" or "truncated"). The occupational possibility — a woodcutter — is occasionally proposed but less well attested.
+## How it was spelled
 
-**Classification:** topographic / nickname.
+The clerks of Sulgen wrote what they heard, and the same family appears under several spellings.
 
----
+| Spelling | Where it is found |
+|---|---|
+| Stump | The usual modern Swiss form, also found in the registers |
+| Stumpp | Sulgen christenings of the 1590s, including [Caspar's](../people/caspar-stumpp.md) in 1596 |
+| Stumpe, Stumper, Stuempen, Stuempin | Sulgen [burials of 1629](stump-family-1629-plague-survival.md); *Stuempin* is a daughter |
+| Stumpf | A common variant with the southern German *-pf*; used on [Augustin's page](../people/augustin-stumpf.md), and for Étienne's wife in the Lausanne directories of 1921 and 1922 |
+| Stümpert | A rare longer form, not found in our line |
 
-## Variant spellings
+Persian had no settled spelling at all. Étienne was Eshtomp, Ashtump or Stemp in Tehran, and his [own page](../people/etienne-stump.md) lists the forms.
 
-| Form | Context |
-|------|---------|
-| **Stump** | Standard modern Swiss-German form |
-| **Stumpf** | Common variant; the *-pf* ending reflects southern German pronunciation |
-| **Stumpp** | Doubled *-pp*; appears in Thurgau parish registers |
-| **Stümpert** | Extended diminutive form (rare) |
+## Where it is found
 
-In this family's own records, the three principal spellings alternate freely. The Reformed church books of northeastern Thurgau — Sulgen, Erlen, Buchackern — record **[Augustin Stumpf](../people/augustin-stumpf.md)** in the seventeenth century, **[Hans Jacob Stump](../people/hans-jacob-stump-1674.md)** in the same generation, and **Stumpp** on other entries. The scribes standardised nothing; the spellings reflect the clerk's ear on the day the register was written.
+About 20,960 people have the name today, according to Forebears, which ranks it 25,697th in the world. The largest number live in the United States, where German and Swiss emigrants took it in the nineteenth century. It is most concentrated in Switzerland. It is also found in Germany, mainly in the south and south-west, and in Austria, France and other parts of the Americas.
 
----
+Within Switzerland there were Stumps in Zürich, Basel and St Gallen by the 1530s and 1540s. No link between them and our family [has been shown](stump-early-swiss-origins-1500s.md).
 
-## Geographic distribution
+## Our line
 
-Approximately **20,960** bearers worldwide. Most prevalent in the **United States** (through nineteenth-century emigration), but the highest density is in **Switzerland** — consistent with the family's documented Thurgau origin. Also found in Germany, Austria, France, and across the Americas.
+Nine generations of the family appear in the church books of [Sulgen](stump-origins-sulgen-1560s.md) and of nearby Erlen, which once belonged to the same parish. Augustin Stumpf settled at Buchackern, where his sons [Caspar](../people/caspar-stump-1662.md) and [Hans Jacob](../people/hans-jacob-stump-1674.md) were born in 1662 and 1674. We probably descend from Caspar. Two links are not yet proved: that Augustin was the son of Caspar Stumpp and Anna Schuemperli, and [which Hans Conrad Stump](../people/hans-conrad-stump-1697.md) was the father of the Hans Konrad christened in 1730.
 
-| Region | Note |
-|--------|------|
-| Switzerland | Highest density; Thurgau is the documented canton for this line |
-| United States | Largest count (German-Swiss emigration) |
-| Germany | Southern and southwestern concentration |
+[Hans Jacob Stump](../people/hans-jacob-stump-1800.md), born in 1800, left Thurgau and was a master shoemaker at Yverdon, in French-speaking Switzerland, by 1835. His son Marc passed his examinations at the University of Tartu and became *Oberlehrer*, senior teacher, of French at the government gymnasium in Tallinn, then the capital of the Russian province of Estonia. In 1868 he married [Olga Caroline Erbe](../people/olga-caroline-erbe.md), from a [Baltic German family](surname-erbe.md).
 
-*Source: Forebears.io (25,697th most common surname globally).*
-
----
-
-## In this tree
-
-The Stump patriline is traced through the Reformed church books of **Sulgen, Erlen, and Buchackern** in northeastern Thurgau across roughly two centuries, from [Augustin Stumpf](../people/augustin-stumpf.md) to [Marc Francois Stump](../people/marc-francois-stump.md) (b. 1834). Marc left Switzerland, passed his examinations at the University of Tartu, and became *Oberlehrer* of French at the Tallinn government gymnasium — a Swiss Protestant teaching French to Baltic German and Russian students in the capital of the Estonian governorate. He married [Olga Caroline Erbe](../people/olga-caroline-erbe.md) in 1868, joining a Swiss immigrant household to the [Baltic German Erbe](surname-erbe.md) civic world.
-
-His son **[Étienne Stump](../people/etienne-stump.md)** carried the name to Tehran, where he practised dentistry for the Qajar and Pahlavi courts — the final leg of a journey from Swiss parish to Persian palace.
-
----
+Étienne, their youngest son, trained as a dentist in Chicago and spent more than forty years in Tehran, where he treated Ahmad Shah, the last of the Qajar kings.
 
 ## Related
 
-- [Persia — Saginian → Burgess → Bottin → Stump](persia.md)
-- Story: [Stump — Thurgau & Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md)
-- Story: [From Reval to Tehran — Étienne Stump](../stories/etienne-stump-reval-to-tehran.md)
-- Surname: [Erbe](surname-erbe.md) — the Baltic German family Marc married into
-- Surname: [Eylandt](surname-eylandt.md) — Olga Erbe's mother's family
-- Surname: [Saginian](surname-saginian.md) — the Armenian line that married into the Stump household via [Bottin](surname-bottin.md) and Burgess
+- [The Swiss and Baltic story](../stories/stump-thurgau-tallinn-baltic-line.md) and [From Reval to Tehran](../stories/etienne-stump-reval-to-tehran.md)
+- [Persia](persia.md): the Saginian, Burgess, Bottin and Stump families
+- Other surnames: [Erbe](surname-erbe.md), [Eylandt](surname-eylandt.md), the family of Olga's mother, [Bottin](surname-bottin.md) and [Saginian](surname-saginian.md)
 
-### See also
-
-- [Forebears — Stump](https://forebears.io/surnames/stump)
-- [Ancestry — Stump](https://www.ancestry.com/last-name-meaning/stump)
+On the name itself: [Forebears](https://forebears.io/surnames/stump) and [Ancestry](https://www.ancestry.com/last-name-meaning/stump).

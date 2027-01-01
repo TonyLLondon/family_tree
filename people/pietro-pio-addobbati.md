@@ -19,33 +19,39 @@ children:
 
 # Pietro Pio Addobbati
 
-Pietro Pio was the father of [Ester Addobbati](ester-addobbati.md) and Fulvia's maternal grandfather. He worked as a Habsburg postal official (I.R. Assistente alla Direzione delle Poste) in [Zara](../topics/zara-italy-dalmatia.md). Born in 1852, he died on 8 April 1919, four years before Fulvia's birth — she never knew him, but his children fill her memoir: a doctor, teachers, a piano teacher, nuns, and postal clerks.
+Pietro Pio Addobbati was a senior official of the Austrian post office in [Zara](../topics/zara-italy-dalmatia.md), now Zadar in Croatia, and the father of [Ester Addobbati](ester-addobbati.md). He died four years before his granddaughter [Fulvia](fulvia-ottilia-antonia-zerauschek.md) was born, but she wrote down the family's stories of him and his children.
 
 ## Life
 
-5 May 1852 — Zara. He grew up in a family that took its *cittadini* standing seriously. They first aimed him at the seminary; Fulvia passes down the story that he left after putting a rat on a visiting bishop's plate — "considered unsuitable and luckily released (or we wouldn't be here)." After that he became a lawyer's secretary, though money was always tight. [Ottilia](ottilia-anna-vincenza-boara.md) borrowed regularly from her Boara relations — Zio Casimiro and Zia Carmela — and sent the sums back through a daughter's hands each month; Casimiro always forgave the debt (Fulvia, 1996).
+Pietro Pio was born in Zara on 5 May 1852, into a family that had been citizens (*cittadini*) for more than a century. As the second son he was meant for the Church. In Fulvia's story he put a rat on the plate of a visiting bishop, and was "considered unsuitable and luckily released (or we wouldn't be here)." He became a lawyer's secretary, and by 1890 he was an assistant at the Directorate of Posts, *I.R. Assistente alla Direzione delle Poste*.
 
-12 February 1890 — marriage at the Basilica Metropolitana, Zara. He married [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md) under Monsignor Stefano Franc[avieri?], delegated by Dr. Marco [S/Z]accini. Pietro Pio was 37, listed as Imperial Assistant at the Directorate of Posts, Catholic, bachelor; Ottilia was 24, listed as civile. The banns are dated 19 and 26 January and 2 February 1890. Witnesses included Mariano Rovaro Brizzi (Lieutenancy accountant, kin to [Geralda Rovero Brizzi](geralda-rovero-brizzi.md)); [Simeone Addobbati](simeone-gilberto-addobbati.md), captain in Vienna; Francesco Kirschner, imperial councillor; and Opaludo of Zara. A later hand noted in the margin the date of his death, 8 April 1919.
+On 12 February 1890 he married [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md) at the Basilica Metropolitana, the cathedral of Zara. He was 37 and she was 24. Monsignor Stefano Franc[avieri?] married them, delegated by Dr. Marco [S/Z]accini, after banns on 19 and 26 January and 2 February.
 
-8 April 1919 — death in Zara, months after the collapse of the empire he had served his whole career.
+There were [three witnesses](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md), all relations. Mariano Rovaro Brizzi, an accountant at the Lieutenancy, came from his mother's family. [Simeone Addobbati](simeone-gilberto-addobbati.md), a captain in Vienna, was his elder brother. Francesco Kirchmayer, an imperial councillor from Spalato who was agriculture officer at the Lieutenancy, was the husband of the bride's sister Artemia.
 
-The Addobbati, despite their civic standing, broke the gentry convention of not working. Pietro Pio's children all had professions: the eldest son became a doctor (qualified in Vienna); Noemi worked at the Poste & Telegraphs; Else was a piano teacher; Irma and "Bill" were teachers; Villosie (later Suor Daniela Addobbati, born Zara 22 November 1903) served 25 years as [Antonio Zerauschek](antonio-zerauschek.md)'s secretary and administrator before entering religious life at the Istituto "B.V. Maria" (the Dame Inglesi / English Ladies) in Rovereto, rising to Sister Superior; she died there on 17 August 1972; Bice married and settled in Rome. In Zara it was said as a compliment: *un vero Addobbati*. (Fulvia memoir, 1996.)
+Money was always short. Ottilia borrowed every month from her Boara relations, Zio Casimiro and Zia Carmela, and sent the money back by one of her daughters. Casimiro always forgave the debt.
+
+Families of their standing thought that they should not work for a living, Fulvia wrote. The Addobbati did. The eldest son, Pietro, qualified as a doctor in Vienna. Noemi worked at the Poste & Telegraphs, Elsa taught the piano, and Irma was a teacher, as was someone the memoir calls "Bill".
+
+Vittoria, called Villosie, was secretary and administrator to [Antonio Zerauschek](antonio-zerauschek.md), her brother-in-law, for 25 years. Then she entered the convent of the English Ladies (*Dame Inglesi*) at Rovereto as Suor Daniela, and rose to be Sister Superior. In Zara people said it as a compliment: *un vero Addobbati*, a true Addobbati.
+
+Pietro Pio died in Zara on 8 April 1919, months after the fall of the empire he had served. A later hand wrote the date in the margin of his marriage entry.
 
 ## Family
 
-Pietro Pio's parents were [Pietro Paolo Addobbati](pietro-paolo-addobbati.md), who appears in the 1890 register as a retired resident accountant and deceased, and [Geralda Rovero Brizzi](geralda-rovero-brizzi.md), a pensioner who was living. His brother was [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md), a witness in 1890 and a Habsburg captain in Vienna. His wife was [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md).
+Pietro Pio's parents were [Pietro Paolo Addobbati](pietro-paolo-addobbati.md), who appears in the 1890 register as a retired resident accountant and deceased, and [Geralda Rovero Brizzi](geralda-rovero-brizzi.md), a pensioner who was living. His elder brother was [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md), an officer in the Austrian army. His wife was [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md).
 
-Fulvia's memoir speaks of a wife and seven children. The children it names are Pietro, a doctor who died at about the age of 30 in Trieste; Noemi, who worked for the Poste & Telegraphs; [Ester Addobbati](ester-addobbati.md), who married Antonio Zerauschek; Irma, a teacher; Elsa (Else), a piano teacher; Vittoria (Villosie), born in Zara on 22 November 1903, who took the religious name Suor Daniela and died at Rovereto on 17 August 1972; and Beatrice (Bice), who married and lived in Rome. Of the sisters, only Bice and Ester married. The handwritten tree (NTree01) names seven daughters plus the eldest son, and shows a name that reads as Rosatina among the daughters.
+Fulvia's memoir speaks of a wife and seven children. The children it names are Pietro, a doctor who died at about the age of 30 in Trieste; Noemi, who worked for the Poste & Telegraphs; [Ester Addobbati](ester-addobbati.md), who married Antonio Zerauschek; Irma, a teacher; Elsa (Else), a piano teacher; Vittoria (Villosie), born in Zara on 22 November 1903, who took the religious name Suor Daniela and died at Rovereto on 17 August 1972; and Beatrice (Bice), who married and lived in Rome. Of the sisters, only Bice and Ester married. The [handwritten tree](../media/docs/fulvia-family-tree-file/NTree01.jpg) names seven daughters plus the eldest son, and shows a name that reads as Rosatina among the daughters.
 
 The eldest son, Pietro Addobbati, served in the Austrian army during WWI; in the Officers' mess he slapped a superior officer and was saved from court martial only by [Simeone Gilberto Addobbati](simeone-gilberto-addobbati.md)'s position and influence. He later practised medicine in Trieste and died within 24 hours of blood poisoning, aged about 30. A copy of his medical degree, made in 1915 and preserved in the DAZD archive, describes it as belonging to "Pietro Addobbati, nephew of Simeone."
 
 ## Context
 
-The wider family story is told in [Addobbati: Venetian-Dalmatian civic family and the Habsburg postal service](../stories/addobbati-dalmatian-habsburg.md), which covers the family's origins in Bergamo, its *cittadini* status in Zara, and the postal hierarchy under the Habsburgs.
+The wider family story is told in [The Addobbati, from Bergamo to Zara](../stories/addobbati-dalmatian-habsburg.md).
 
-- Nin nobility list (1817): Granić (2014) register scan. The canonical PDF is [media/publications/zadar/Granic-2014-Popis-plemenica-Nina-1817.pdf](../media/publications/zadar/Granic-2014-Popis-plemenica-Nina-1817.pdf), with an [extract](../sources/corpus/granic-2014-popis-plemenica-nina/). Use it when checking Addobbati, and allied Zara families, against the published Nin noble census.
-- Archive: DAZD HR-DAZD-342 *Obitelj Addobbati* (1732–1930), in [dazd-addobbati-family-fonds/](../sources/corpus/dazd-addobbati-family-fonds/).
-- Notarial records: Angelo Daniele Addobbati, notary 1806–1831, in [dazd-notaries-zadar/](../sources/corpus/dazd-notaries-zadar/).
+- Nin nobility list (1817): Granić (2014) register scan. The article is [Granić 2014, *Popis plemenica Nina 1817*](../media/publications/zadar/Granic-2014-Popis-plemenica-Nina-1817.pdf), with an [extract](../sources/corpus/granic-2014-popis-plemenica-nina/).
+- Archive: DAZD HR-DAZD-342 *Obitelj Addobbati* (1732–1930), in [Addobbati family papers](../sources/corpus/dazd-addobbati-family-fonds/).
+- Notarial records: Angelo Daniele Addobbati, notary 1806–1831, in [Notaries of Zara](../sources/corpus/dazd-notaries-zadar/).
 
 ## Photographs
 
@@ -59,22 +65,21 @@ On Ottilia's side, an ID-card photograph with a stamp is captioned "El zio Casim
 
 A school photograph, "Zara — Liceo e Convitto S. Demetrio", is annotated "Nonna's Convent school under the 'English Sisters' / My daily school under Dominican Sisters." It refers to Ester's education at the convent; "my" is Fulvia ([photograph](../media/docs/fulvia-lewis-photos/zara-album-01/zara-views/Sch-01.jpg)).
 
-A composite portrait shows Dr. Pietro ("Zio Pieretto, Nonna Ester's elder brother") and Simeone Addobbati ("Zio Mime, Field Marshal") in civilian dress at the top, and young Simeone in Austro-Hungarian uniform beside an unidentified older civilian at the bottom ([composite](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02.jpg)). The two halves are also kept as separate files ([first half](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02A.jpg) and [second half](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02B.jpg)).
+A composite portrait shows Dr. Pietro ("Zio Pieretto, Nonna Ester's elder brother") and Simeone Addobbati ("Zio Mime, Field Marshal") in civilian dress at the top, and at the bottom a young man in Austro-Hungarian wartime uniform beside an older civilian, evidently the same uncle and nephew ([composite](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02.jpg)). The two halves are also kept as separate files ([first half](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02A.jpg) and [second half](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddobbati02B.jpg)).
 
 A photograph dated 1916 shows "Nonno Antonio" ([photograph](../media/docs/fulvia-lewis-photos/zara-album-01/dated-photos/1916/Nonno-Antonio1916.jpg)). A photograph dated 14 April 1917 shows I. Addobbati, likely Irma, two years before Pietro Pio's death ([photograph](../media/docs/fulvia-lewis-photos/zara-album-01/dated-photos/1917/IAddobbati140417.jpg)).
 
 ## Evidence
 
-- Tree id: I20; FamilySearch source block @S12@ in the working tree. Parental marriage F12; union with Ottilia F10.
 - [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
-- Marriage register, Entry N. 8, 12 February 1890 (Basilica Metropolitana, Zara): full details of both spouses, parents' occupations and vital status, four witnesses — [reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
-- Fulvia memoir (1996): [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) → [famhist-nonna-memoir-1996/](../sources/corpus/famhist-nonna-memoir-1996/).
+- Marriage register, Entry N. 8, 12 February 1890 (Basilica Metropolitana, Zara): full details of both spouses, their parents and the three witnesses — [reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
+- Fulvia memoir (1996): [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md).
 - [Handwritten family tree](../media/docs/fulvia-family-tree-file/NTree01.jpg) — names all children of Ottilia & Pietro Pio.
-- DAZD sig. 59 (29 May 1915), copy of a certificate of completion of medical studies: "Pietro Addobbati, nephew of Simeone Addobbati" — 2 leaves, Latin. Identifies the eldest son (doctor who died in Trieste) as Pietro Addobbati — [dazd-addobbati-family-fonds/](../sources/corpus/dazd-addobbati-family-fonds/).
+- DAZD sig. 59 (29 May 1915), copy of a certificate of completion of medical studies: "Pietro Addobbati, nephew of Simeone Addobbati" — 2 leaves, Latin. Identifies the eldest son (doctor who died in Trieste) as Pietro Addobbati — [Addobbati family papers](../sources/corpus/dazd-addobbati-family-fonds/).
 - [Funeral card](../media/docs/zerauschek-family/EZ%20family/D%20Addobbati-170872.jpg) — portrait photograph. The printed card reads "Suor Daniela Addobbati / dell'Istituto 'B.V. Maria'", with Zara 22 November 1903 and Rovereto 17 August 1972. It confirms Vittoria/Villosie's religious name, institution, and exact vital dates.
 - [Addobbati aunts group photo](../media/docs/zerauschek-family/EZ%20family/ZieAdd-ND-003.jpg): seven figures — four women standing (likely Ester and her sisters), Suor Daniela/Vittoria seated in the centre in her habit, and two children. Probably at the convent in Rovereto.
 
 ## Open questions
 
-- Full child list for the Ottilia marriage: the memoir names eight children but in places says "seven". Reconcile with parish registers.
-- ~~Identify the eldest son (doctor) by name~~: likely Pietro Addobbati, per DAZD sig. 59 (1915 medical degree copy, "nephew of Simeone"). Confirm from Zara parish or Trieste records.
+- How many children were there? The memoir says seven, and the handwritten tree has seven daughters and a son.
+- Who was "Bill", the teacher?

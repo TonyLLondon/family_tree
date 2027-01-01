@@ -37,5 +37,5 @@ Dated **Chicago, August 21, 1902**, and signed **ETIENNE STUMP**. He says he cam
 ## Notes
 
 - **Spelling:** Caption, Board record, and letter signature use **Etienne Stump** — matches parish Tallinn (**Étienne Marc Theodore Stump**, b. 7 March 1880).
-- Same proceeding as [Chicago Tribune, 10 Aug 1902](../dental-register-stump-mandamus-1902/transcription.en.md) / [*Dental Register* reprint](../../dental-register-stump-mandamus-1902/extracted.pdf.md); this IA volume adds the **full Digest layout**, editorial framing, and Stump’s letter.
+- Same proceeding as [Chicago Tribune, 10 Aug 1902](../dental-register-stump-mandamus-1902/transcription.en.md) / [*Dental Register* reprint](../dental-register-stump-mandamus-1902/extracted.pdf.md); this IA volume adds the **full Digest layout**, editorial framing, and Stump’s letter.
 - License refusal (**April 1902**) precedes the **~1904 New York hire** with **Atabak** and departure for Iran ([Beytoote translation](../beytoote-stump-dentist-atabak-ahmadshah/translation.en.md)).

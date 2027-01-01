@@ -346,9 +346,9 @@ def capture_page(browser: Browser, page: int, dest: str) -> tuple[str, str]:
         for down in range(0, m["h"], m["paneH"]):
             for along in range(0, m["w"], m["paneW"]):
                 call(browser, SCROLL_JS, m["top"] + down, m["left"] + along)
-                for attempt in range(30):
+                for attempt in range(90):
                     browser.wait(0.7)
-                    if attempt in (10, 20):
+                    if attempt and attempt % 15 == 0:
                         browser.evaluate(RETRY_TILES_JS)
                     v = call(browser, VIEW_JS, index)
                     if v["ok"]:

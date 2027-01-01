@@ -35,7 +35,7 @@ William O'Byrne White × Catherine Mary Roche, 8 February 1869.
 A possible second "Cork marriage notice 18 Mar 1869" may be a newspaper announcement rather than a second ceremony — the Bombay civil register would settle this.
 Available on Findmypast and FamilySearch (partial).
 
-**BL searcharchives (2026-12-27):** [IOR/N/3/43](https://searcharchives.bl.uk/catalog/040-000116617) — *Bombay: Baptisms, Marriages, Burials*, **1869**, 1 volume. No QDL digitisation found. Registry: [tna-kew-holds-2026.md](../../research/tna-kew-holds-2026.md).
+**BL searcharchives (2026-12-27):** [British Library, IOR/N/3/43](https://searcharchives.bl.uk/catalog/040-000116617) — *Bombay: Baptisms, Marriages, Burials*, **1869**, 1 volume. No QDL digitisation found. Registry: [tna-kew-holds-2026.md](../../research/tna-kew-holds-2026.md).
 
 ## Priority 5 — CO 762/110/12 — Matthew O'Byrne White, Irish Grants Committee (TNA)
 

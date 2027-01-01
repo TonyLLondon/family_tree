@@ -2,7 +2,7 @@
 name: D. Joannes Aloysious Addobbati
 treeId: I37
 gedcom: "@I37@"
-born: 1511
+born: BEF 1511
 sex: male
 father: pietro-addobbati
 children:
@@ -11,16 +11,20 @@ children:
 
 # D. Joannes Aloysious Addobbati
 
-**D. Joannes Aloysious Addobbati** is the sixteenth-century notary who, in Sabalich’s digest of the 1745 Bergamo genealogical testimonial, receives his brevet in 1511. The Latinized *Aloysius* ties him to the same onomastic world as the “Alloisio” that will surface in Zara baptisms three centuries later—names travelling like heirlooms even when careers diverge.
+Joannes Aloysius Addobbati was made a notary at Bergamo in 1511. He is the first of four notaries in the family's direct line. [A pedigree read at Bergamo on 6 September 1745](../sources/corpus/sabalich-guida-zara/reference.md) records him, and Giuseppe Sabalich summarised it in 1897: "D. Joanes Aloysius creato notajo (1511)".
 
-His son was [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md). The name of his wife has not been found.
+The year is that of his appointment, so he was born well before it. His second name, Aloysius, came back in the family in 1744, when [Luigi Addobbati](luigi-anzolo-alloisio-addobbati.md) was baptised Anzolo Alloisio at Zara.
 
 ## Family
 
-- Father: [Pietro Addobbati](pietro-addobbati.md).
-- Children: [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md).
+- Father: [Pietro Addobbati](pietro-addobbati.md)
+- Son: [D. Joanes Baptista Addobbati](d-joanes-baptista-addobbati.md)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 503:** “D. Joanes Aloysius creato notajo (1511)” — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **Tree id:** **I37**, families F22 / F23; [FamilySearch collaborative tree](../sources/corpus/fs-tree-addobbati-zadar/reference.md) (GW1S-H7M); [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Sabalich, *Guida archeologica di Zara* (1897), p. 503: [text](../sources/corpus/sabalich-guida-zara/)
+- Other researchers' trees: [FamilySearch](../sources/corpus/fs-tree-addobbati-zadar/reference.md) and [Meazza](../sources/corpus/geneanet-meazza-addobbati/reference.md)
+
+## Open questions
+
+- Who was his wife? No source names her.

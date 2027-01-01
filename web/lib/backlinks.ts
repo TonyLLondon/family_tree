@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { repoPath } from "./paths";
+import { siteTargetExists } from "./siteTargets.mjs";
 
 export interface Backlink {
   /** Display label, e.g. "David John Lewis" */
@@ -180,7 +181,7 @@ export function getSourceBacklinks(
   const seen = new Set<string>();
   const out: Backlink[] = [];
   const add = (bl: Backlink) => {
-    if (seen.has(bl.href)) return;
+    if (seen.has(bl.href) || !siteTargetExists(bl.href)) return;
     seen.add(bl.href);
     out.push(bl);
   };

@@ -13,19 +13,24 @@ children:
 
 # Francesca Arcolin
 
-Francesca Arcolin was the wife of [Marco Robustella](marco-robustella.md) and the mother of [Maria Teresa Robustella](maria-teresa-robustella.md), who was born in 1743. The family tree gives her father as [Pasquale Arcolin](pasquale-arcolin.md), a link that remains unconfirmed.
+Francesca Arcolin was the wife of [Marco Robustella](marco-robustella.md), a Neapolitan who settled at Zara, and the mother of [Maria Teresa Robustella](maria-teresa-robustella.md).
+
+[A baptism of 12 November 1741](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md) in the cathedral of Zara names Marco's lawful wife as Francesca. The child was a boy, Domenico Steffano Pietro, born on the 5th. Maria Teresa was born less than two years later, on 4 September 1743.
+
+The surname Arcolin, and her father [Pasquale](pasquale-arcolin.md), come from the family tree. No record read so far gives either.
 
 ## Family
 
-- Husband: [Marco Robustella](marco-robustella.md).
-- Father (unconfirmed): [Pasquale Arcolin](pasquale-arcolin.md).
-- Children include [Maria Teresa Robustella](maria-teresa-robustella.md).
+- Father (unconfirmed): [Pasquale Arcolin](pasquale-arcolin.md)
+- Husband: [Marco Robustella](marco-robustella.md)
+- Children: Domenico Steffano Pietro, born 1741, and [Maria Teresa](maria-teresa-robustella.md), born 1743
 
 ## Evidence
 
-- [Daughter's marriage, Zadar, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md): names Maria Teresa's father, Marco Robustella, and no mother. That Francesca was her mother comes from the family tree, and no record of it has been read.
-- **Tree id:** **I339** — unions **F63**, **F159**.
+- The baptism of 1741: linked above
+- [Her daughter's marriage, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md), which names Marco and no mother
+
 ## Open questions
 
-- No record read so far names Pasquale Arcolin as her father; the link rests on the old family tree.
+- Her marriage, or Maria Teresa's baptism in September 1743, would give her surname.
 - When was she born? The Zara registers have not been searched for the Arcolin family.

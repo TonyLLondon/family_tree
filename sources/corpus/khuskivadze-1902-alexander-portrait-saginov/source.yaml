@@ -1,0 +1,13 @@
+id: khuskivadze-1902-alexander-portrait-saginov
+title: "The Saginov portrait of Prince Alexander in Iveria, 1902, no. 268, and in Khantadze, 1961"
+remote:
+  webpage_url: "https://dspace.nplg.gov.ge/handle/1234/27525"
+fetches:
+- kind: pdf
+  at: '2027-01-01T00:00:00Z'
+  note: "Iveria 1902 no. 268 (1234/27525), p. 3; Moambe of the State Museum of Georgia XXII-B, 1961 (1234/418540), p. 274. Both passages checked on the page. Cited pages kept; PDFs not kept."
+files:
+  reference: reference.md
+  images:
+  - iveria-1902-268-p3-saginov.jpg
+  - khantadze-1961-p274.jpg

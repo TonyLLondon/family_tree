@@ -11,12 +11,15 @@ children:
 
 # Sarah Glasscock
 
-**Sarah Glasscock** is recorded as wife of **[John Glasscock](john-glasscock-i600.md)** and mother of **[James Glasscock](james-glasscock-i598.md)** in the structured tree. Her surname and dates are not yet known, and await parish extraction (see [Abraham Glasscock](abraham-glasscock-i602.md) for the wider Glasscock cluster).
+Sarah was the first wife of [John Glasscock](john-glasscock-i600.md) and the mother of [James](james-glasscock-i598.md), who became a painter in east London. James was born on 15 November 1794 and baptised on 4 January 1795 at St George in the East, Stepney. Glasscock was her married name. Her maiden name is not known.
+
+She had presumably died by 28 June 1824, when John married Rebecca Haley at Stepney. John's own family is described on the page of his father, [Abraham Glasscock](abraham-glasscock-i602.md).
 
 ## Evidence
 
-- [James Glasscock baptism, 4 January 1795 (index)](../sources/corpus/fs-zgx4-y1pz-james-glasscock-baptism-1795/reference.md): names Jno Glasscock and Sarah as parents of James. The index gives the mother's first name only. The register image is restricted to FamilySearch Centres and is on the acquisition queue.
+- [Baptism of her son James, 1795](../sources/corpus/fs-zgx4-y1pz-james-glasscock-baptism-1795/reference.md), from an index that gives only her first name. The register page has not been seen.
 
 ## Open questions
 
-- Her surname and dates, and a marriage of John Glasscock and Sarah before 1795.
+- What was her maiden name?
+- When was she born, and when did she die?

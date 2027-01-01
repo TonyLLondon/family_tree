@@ -24,9 +24,6 @@ Catharina Elisabeth Nabgten was the wife of [Hanns Erbe](hanns-erbe.md) and the 
 - Husband: [Hanns Erbe](hanns-erbe.md).
 - Children include [Georg Christian Erbe](georg-christian-erbe.md).
 
-## Evidence
-
-- **Tree id:** **I321** — union **F152**.
 ## Open questions
 
-- How was her surname written? The record of her marriage would settle it.
+- How was her surname written?

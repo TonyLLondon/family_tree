@@ -1,49 +1,24 @@
----
-source: "Zerauschek family scan collection (Sv. Šime, Zadar — Marriages 1849)"
-parish: "Sv. Šime (San Simeone), Zadar — Collegiate Parish Church"
-register: "Sv. Šime — Marriages 1849"
----
+# Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Sv. Šime, Zadar (Zara)
 
-# Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Zadar
+Entry **no. 6** of 1849, folio 45, in the marriage register of S. Simeone, 1832–1857 (DAZD, HR-DAZD-378, INV.BR.1529). The family's own scan and the archive's online image show the same page; the archive copy is filed [here](../boara-carobbi-sv-sime-marriage-1849/reference.md).
 
-Marriage in the **Collegiate Parish Church of Sv. Šime** (San Simeone), **Zara**, **8 August 1849** — the union from which descend the Boara children of late-Habsburg Zara: Evelina, Artemia, Riccardo, Bate (Battista), Casimiro, Carmela, Alfonso, and Ottilia (the youngest, born 1865, who married Pietro Pio Addobbati in 1890).
+| Field | Reading |
+|---|---|
+| Groom | **Simeone Boara** (written Buara), born Zara **23 July 1820**, **widower of Lucia Boxich**, landowner, of the cathedral parish |
+| Bride | **Vittoria Carobbi**, born Zara **10 October 1828**, unmarried, *civile*, of this parish |
+| Groom's parents | **Giovanni Battista Boara** and **Giovanna Grabar**, of Zara, landowners |
+| Bride's parents | **Casimiro Carobbi**, of **Segna** (Senj), Imperial-Royal registrar at the Government of Zara, and **Marianna Billicich**, of **Cattaro** (Kotor), *civile* |
+| Witnesses | Alessandro de Battisti; Giovanni Giampieri; Antonio Carobbi, of Veglia (Krk) |
+| Priest | Morovich, parish priest |
 
-## Register fields (cross-attested)
+Three years earlier the cathedral register had called the groom's parents former [shopkeepers, both dead](../1846-marriage-boara-bozich-zara/reference.md). This entry calls them landowners and does not say they were dead.
 
-These facts are documented in the family papers and on the parish marriage register of the couple's daughter Ottilia (1890 entry N. 8, [see Ottilia's marriage record](../1890-marriage-addobbati-boara-zara/)). Field-level transcription of the 1849 register entry itself remains to be made from the scan.
-
-| Field | Value |
-|-------|-------|
-| **Marriage date** | 8 August 1849 |
-| **Parish** | Sv. Šime (San Simeone), Zadar — Collegiate Parish Church |
-| **Groom** | Simeone Vincenzo Boara (Croatian: Šimun) — born **23 July 1820, Zara** |
-| **Groom’s father** | Giovanni Battista [Maria] Boara — *bottegaio di commestibili* (grocer), Zara; married 2 Oct 1819 Zara |
-| **Groom’s mother** | Giovanna Grabar |
-| **Bride** | Vittoria Elisa Carobbi — born **10 October 1828, Zara** |
-| **Bride’s father** | Casimiro Carobbi — born Senj (Segna); married 5 May 1820 Kotor |
-| **Bride’s mother** | Marianna Billicich |
-
-## Cross-confirmation
-
-- **Daughter Ottilia's marriage register, Sv. Stošija, Zara, 12 Feb 1890** — names "Boara Simeone, da Zara, Cattolico, Possidente, Civile, Vivente" and "Carobbi Vittoria, da Zara, Cattolica, Civile, Vivente"; both still living when their daughter married in 1890. See [1890-marriage-addobbati-boara-zara](../1890-marriage-addobbati-boara-zara/).
-- **Death of Simeone**, 3 April 1896, Zara (working tree).
-- **Death of Vittoria**, 11 December 1902, Zara (working tree).
-- **Fulvia Zerauschek memoir (1996)** describes the Boara as "landowners and intellectuals, very much Italians" — see [famhist-nonna-memoir-1996](../famhist-nonna-memoir-1996/).
+An earlier transcription kept in this vault gave other birth dates, a mother "Natur" and a bride's mother "Pillibich". Those were misreadings, corrected on 31 December 2026.
 
 ## People
 
-- [Simeone Vincenzo Boara](../../../people/simeone-vincenzo-boara.md) — groom (b. 23 Jul 1820, d. 3 Apr 1896)
-- [Vittoria Elisa Carobbi](../../../people/vittoria-elisa-carobbi.md) — bride (b. 10 Oct 1828, d. 11 Dec 1902)
-- [Giovanni Battista Boara](../../../people/giovanni-battista-boara.md) — groom’s father (b. 15 Sep 1780)
-- [Giovanna Grabar](../../../people/giovanna-grabar.md) — groom’s mother
-- [Casimiro Carobbi](../../../people/casimiro-carobbi.md) — bride’s father (b. Senj; d. 5 Apr 1866 Zara)
-- [Marianna Billicich](../../../people/marianna-billicich.md) — bride’s mother
+- [Simeone Vincenzo Boara](../../../people/simeone-vincenzo-boara.md) and [Vittoria Elisa Carobbi](../../../people/vittoria-elisa-carobbi.md)
+- His parents: [Giovanni Battista Boara](../../../people/giovanni-battista-boara.md) and [Giovanna Grabar](../../../people/giovanna-grabar.md)
+- Her parents: [Casimiro Carobbi](../../../people/casimiro-carobbi.md) and [Marianna Billicich](../../../people/marianna-billicich.md)
 
-## Genealogical position
-
-Slot **78 × 79** on the Lewis ahnentafel. This marriage produces [Ottilia Anna Vincenza Boara](../../../people/ottilia-anna-vincenza-boara.md), Tony's 2×g-grandmother on the Addobbati line.
-
-## Open questions
-
-- **Lucia Bozich** — the working-tree note F11 / F204 records a possibly earlier wife (Lucia "Bozich") for Simeone; resolution requires the Sv. Šime pre-1849 marriage registers.
-- **Witnesses, banns, age statements, occupations as recorded in the 1849 register** — to be added once the scan is read line-by-line.
+[Transcription](transcription.md) · [Translation](translation.en.md)

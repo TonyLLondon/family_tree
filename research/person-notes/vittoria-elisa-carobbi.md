@@ -48,3 +48,14 @@ Italian noble families in Senj were inscribed in the city's "Golden Book" and re
 
 - The mother's surname appears as "Billicich" on the page and as "Pillibich" in the 1849 marriage entry.
 - `@S12@` is also cited on the [Geralda Rovero Brizzi](../../people/geralda-rovero-brizzi.md) page.
+
+## Settled on 31 December 2026
+
+The Zara registers were read from the images: Lucia Bozich was a first wife (married 16 August 1846, died 12 September 1847); the mother's name in 1849 is Grabar, and the readings "Natur", "Pillibich" and "navigation agent" were mistakes. See [the 1846 bundle](../../sources/corpus/1846-marriage-boara-bozich-zara/reference.md) and [the 1849 bundle](../../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md).
+
+## Added 31 December 2026, second pass
+
+- General history taken off the page, for which it gave no source: Italian families settled at Senj from the 15th century, drawn by sea trade and military service, and their nobles were inscribed in the city's Golden Book with coats of arms. The church of San Simeone holds the silver sarcophagus of Saint Simeon, commissioned in 1380 by Queen Elizabeth of Hungary. The Lega Nazionale was founded in 1891 in Trieste and set up Italian schools and cultural circles across Habsburg Dalmatia, Istria and the Littoral.
+- "It was part of a wider web of intermarriage among the city's Italian-speaking elite, which also took in the Addobbati, Coltelli and Sandri families" was the old page's summary.
+- The memoir says "a will that left the family money to the men in the family and to none of the girls". It does not say whose will it was.
+- 1911 in the memoir may be Alfonso's year of death (20 October 1911); the old page thought it a misremembered year.

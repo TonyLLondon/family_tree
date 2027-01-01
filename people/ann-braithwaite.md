@@ -31,9 +31,7 @@ The family tree used to give the other couple, [George Brathwaite](george-brathw
 - [Quaker burial register, 1694](../sources/corpus/1694-quaker-burial-agnes-brathwaite-swarthmoor/transcription.md): Agnes, wife of George Brathwaite of Lanethwaite.
 - [Hawkshead register and index extracts](../sources/corpus/hawkshead-loanthwaite-braithwaite-extracts/reference.md): her parents' probable marriage in 1650, and the parish certificate for her mother's burial.
 - [Friends' register index](../sources/corpus/kendal-friends-ayrey-braithwaite-index/reference.md): Joseph Ayrey and Ann Braithwaite, 1692 (RG6/1246). A copy in RG6/1384, for Grayrigg, is indexed under 1698. An earlier note gave the day as 6 October 1692. A daughter Mary was born to Joseph Ayrey in 1696, which favours 1692.
-- Tree id: I191.
 
 ## Open questions
 
-- Is the 1698 entry a copy of the 1692 marriage? The two register pages would show it.
 - Is the Ann who married in 1692 the Ann born in 1663? No page yet read names the bride's parents.

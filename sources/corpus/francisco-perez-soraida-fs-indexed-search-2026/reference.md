@@ -1,5 +1,7 @@
 # Francisco Pérez × Soraida Escobar — indexed civil search (collection **1630787**)
 
+> **Filter error, noted 31 December 2026.** The searches here that used `f.recordType=3` or `--record-type marriage` did not search marriages. Tests of the search service show 0 = birth, 1 = marriage, 2 = death, 3 = census. A result of 0 from them does not count as a negative; they need repeating with code 1. A repeat was planned on 31 December 2026 but did not run, because FamilySearch was refusing requests (HTTP 429).
+
 **Date:** 27 Dec 2026 · **Method:** browser-fleet profile **`familysearch`** (re-login via vault `.env`; account **TonyLewis6**). CLI `fs_search.py records` to `hr/v2/personas` **timed out / WAF**; UI search used instead.
 
 **Collection:** Chile, Civil Registration, 1880-1933 (**1630787**).

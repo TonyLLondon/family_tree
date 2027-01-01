@@ -1,0 +1,23 @@
+id: 1707-baptism-pietro-plarino-zara
+title: "Pietro Plarinò of Zara — baptism 1707, parents' marriage 1699, sister Angela 1705, death 1747"
+date: "1707-05-17"
+place: "Cathedral of St Anastasia (Sv. Stošija), Zara"
+kind: pages
+register: "Sv. Stošija — births 1696–1707; marriages to 1706; deaths 1730–1754"
+repository: "Archdiocese of Zadar; filmed by FamilySearch"
+remote:
+  collection: "Croatia, Church Books, 1516-1994 (2040054)"
+  catalog: 664761
+  dgs: "005494403"
+  image: 356
+  sister_1705_image: 301
+  marriage_1699_dgs: "005494419"
+  marriage_1699_image: 520
+  death_1747_dgs: "005494415"
+  death_1747_image: 467
+fetches:
+- kind: page-images
+  at: '2027-01-01'
+files:
+  media_reference: media/docs/zara-plarino/baptism-pietro-valentino-plarino-1707-05-17-page.jpg
+  reference: reference.md

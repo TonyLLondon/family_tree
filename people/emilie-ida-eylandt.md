@@ -35,7 +35,6 @@ Her parents were Johan Jacob Eylandt and Maria Elisabeth Busse. Her husband was 
 
 ## Evidence
 
-- treeId I299, with GEDCOM families F140 and F142.
 - [Estonian National Archives references (Saaga)](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md): Tallinn baptism (TLA.31.1.34:171), naming her parents Johann Jakob Eylandt and Marie Elisabeth Busse. This gives the exact archival shelf mark for the indexed record.
 - [Estonia church books](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): baptism of 2 April 1812 (record 6DQP-5GFZ, parents named); marriage to Hermann Erbe, 27 March 1839 (record 6XXJ-B453); burial, 18 July 1872 (record 6DQJ-KBDL).
 - Geni profile, by Elle Kiiker: secondary source for dates, parentage and archival citations. See the [Saaga archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).

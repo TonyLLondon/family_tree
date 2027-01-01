@@ -23,7 +23,7 @@ Hans Rutishauser was the husband of [Wybrata Rockenbass](wybrata-rockenbass.md) 
 
 ## Evidence
 
-- **Tree id:** **I169** — unions **F85**, **F86**; FamilySearch **KHV5-V2K**.
+- Listed in the FamilySearch shared tree (person KHV5-V2K).
 
 ## Open questions
 

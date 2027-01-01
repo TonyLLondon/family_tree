@@ -4,6 +4,8 @@
 
 **Later verdict (29 December 2026): accepted.** The [1929 death register](../1929-death-cornelius-oshea-cork/reference.md), read after this check, gives Cornelius as of Inchigeela. The check below was made without it.
 
+**Strengthened, 31 December 2026.** Michael Shea's [death entry of 1881](../shea-buckley-inchigeela-1824-1893/reference.md) calls him a tailor of Inchigeela, which agrees with "Tradesman & Trader" in 1892. This answers points 5 and 6 below.
+
 **Verdict of the first check: doubtful.** The link is unproven. The name, county and approximate year fit, but the 1892 marriage names a different father-name form, the ages in the records disagree with each other and with the 1856 date, and at least two other Cork baptisms of a Cornelius Shea with a Michael Shea as father exist for 1856. No record yet ties Michael Shea and Norry Buckley of Inchigeelagh to Monkstown.
 
 ## Evidence for the link

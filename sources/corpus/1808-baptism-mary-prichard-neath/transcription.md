@@ -1,7 +1,7 @@
 # Baptism of Mary Prichard — Neath St Thomas, 4 July 1808
 
 **Source:** Glamorganshire Baptisms, p. 30
-**FMP record:** [GBPRS/B/855425673/1](https://www.findmypast.co.uk/transcript?id=GBPRS/B/855425673/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/B/855425673/1)
 **FMP image:** GBPRS/WAL/4378386/00030
 
 ## Transcription (from FMP index)

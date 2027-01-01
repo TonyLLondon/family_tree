@@ -38,5 +38,6 @@ The same blog captions two further images as Cormick's gravestone at **Kensal
 Green, London** (not reproduced here). This conflicts with the *Iran* journal
 burial survey (Wright, 1998), which records "Dr. William Cormick died at Tabriz
 on 30.12.1877 … and not in Shepherd's Bush," and with Encyclopaedia Iranica,
-which places his grave in the Tabriz Armenian cemetery beside his father. The
-discrepancy is unresolved and recorded here rather than reconciled.
+which places his grave in the Tabriz Armenian cemetery beside his father. He was
+in fact buried at Kensal Green, in grave 26270, after dying at Shepherd's Bush
+(*The Times*, 3 January 1878; Uffindell, vol. 2, p. 94).

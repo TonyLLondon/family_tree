@@ -12,17 +12,21 @@ children:
 
 # Pedro González
 
-Pedro González was born in Chile in 1782 and died there in 1842. He married [Prudencia Arancibia](prudencia-arancibia-i696.md), and their son was [Pablo González](pablo-gonzalez-1798.md). His father is recorded as José González (1780s, colonial era), and his mother is not known. Pedro stands at the transition from the colonial to the republican era in the González lineage: his father is a colonial-era ancestor, and the republican-era descendants run through his son Pablo (1798).
+Two burials name a Pedro González, and the family tree has treated them as one man. The dates make that unlikely.
 
-The burial of Pablo González at Illapel in 1878 names Pedro González as his father and Prudencia Arancibia as his mother, which is how the family link is held for now.
+## The man buried at La Serena
 
-## Open questions
+Pedro González was born in August 1782 and buried at La Merced, La Serena, on 9 August 1842. His burial index names his parents as [José González](jose-gonzalez-1780s.md) and Juana Lorca, and his wife as Maria Laguna.
 
-Who was Pedro's mother, and does anything survive to name her?
+## The father of Pablo
 
-Pedro's own burial index for 1842 has not yet been read, so the death date rests on the family compilation.
+[Pablo González](pablo-gonzalez-1798.md), buried at Illapel in 1878, was the son of Pedro González and [Prudencia Arancibia](prudencia-arancibia-i696.md). Pablo was born about 1798, when the Pedro of La Serena was only about 16. The wives have different names as well. Beyond his name, wife and son, nothing is known of Pablo's father.
+
+## Is he Helia's ancestor?
+
+He is not known to be, and is no longer shown as one. The chain from Pablo down to [Ana Delia González](ana-gonzalez-i349.md), Helia's grandmother, has two more unproved links.
 
 ## Evidence
 
-- Illapel burial of Pablo González, 1878, which names Pedro as father ([reference](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)).
-- Chilean González line extension, 2026, a reconstruction built from Pablo González's records ([corpus](../sources/corpus/chile-gonzalez-lineage-extension-2026/)).
+- [Burial at La Serena, 1842](../sources/corpus/chile-gonzalez-lineage-extension-2026/reference.md), seen in an index only
+- [Burial of Pablo González, Illapel, 1878](../sources/corpus/pablo-gonzalez-burial-1878/reference.md), seen in an index only

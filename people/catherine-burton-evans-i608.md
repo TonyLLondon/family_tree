@@ -10,34 +10,38 @@ children:
   - william-evans-i289
 ---
 
-# Catherine Burton (Evans)
+# Catherine Burton
 
-**Catherine Burton** was born about **1824** in **Clapton**, a hamlet straddling the boundary of Hackney parish and the Middlesex/Essex border. Census enumerators recorded her birthplace variously as "Clapton, Middlesex" (1851), "Hackney, Middlesex" (1861), and "Clapton, Essex" (1871) — all referring to the same place. She married [Alfred Evans](alfred-evans-i434.md) (b. ~1821, Shoreditch, house painter) before 1849 — their eldest known child, Jessie, was born that year. Her maiden name is confirmed as **Burton** by the GRO birth registration of her son [William Evans](william-evans-i289.md) (Q1 1857, Islington, mother's maiden name Burton).
+Catherine Burton was a needlewoman in Islington, the wife of the house painter [Alfred Evans](alfred-evans-i434.md) and the mother of at least seven children. The tree shows her son [William](william-evans-i289.md) as the brass worker who married Dorothea Knecht. That is doubtful, and William's page gives the reasons.
 
-In 1851 she was described as a **Needle Woman** and in 1861 as doing **Needle Work** — domestic sewing or piecework, a common occupation for wives in artisan households. She raised at least seven children across three decades in the Islington East sub-district, from Windsor Street (1851) to Paradise Place (1871–1881).
+## Life
 
-**Hub:** [Evans · Cerpa Pérez](../topics/evans-cerpa-perez-london-chile.md).
+Catherine was born about 1824 at Clapton, in the parish of Hackney. The census takers wrote this as Clapton, Middlesex, in 1851 and 1881, Hackney in 1861, and Clapton, Essex, in 1871. Clapton lies close to the old border with Essex.
+
+She had married Alfred by about 1849, when their daughter Jessie was born in the parish of St Luke's. In 1851 the three of them were at 12 Windsor Street, Islington, and Catherine, 27, was a needlewoman. She was still taking in needlework in 1861, at 1 Clarks Place, Anglers Gardens, with four children at home.
+
+By 1871 the family was at Paradise Place, and in 1881 at number 6. Catherine was 58 by then, and four grown or growing children were with her: Arthur, William, Reuben and Catherine May, who was 12. All these homes were on the eastern side of Islington.
 
 ## Family
 
-**Husband:** [Alfred Evans](alfred-evans-i434.md) (b. ~1821, Shoreditch, house painter).
+- Husband: [Alfred Evans](alfred-evans-i434.md), born about 1821 at Shoreditch
+- Children: Jessie (about 1849), Alfred (about 1853), Arthur (about 1855), [William](william-evans-i289.md) (early 1857), Reuben (about 1864), Walter (about 1864) and Catherine May (about 1869)
 
-**Children:** Jessie (~1849), Alfred Jr (~1853), Arthur (~1855), **[William](william-evans-i289.md)** (Q1 1857), Reuben (~1864), Walter (~1864, in the 1871 census but not the 1881) and Catherine May (~1869).
+Walter is in the 1871 census but not in that of 1881. Reuben's age does not agree between the two, which put his birth about 1861 and about 1864.
+
+Their history is part of [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Evidence
 
-- [1851 Census](../sources/corpus/1851-census-alfred-evans-household-islington/transcription.md) — HO107/1501: recorded as "Cathe" Evans, wife, 27, Needle Woman, born **Clapton, Middlesex**.
-- [1861 Census](../sources/corpus/1861-census-alfred-evans-household-islington/transcription.md) — RG9/146: Catherine Evans, wife, 37, Needle Work, born **Hackney, Middlesex**.
-- [1871 Census](../sources/corpus/1871-census-alfred-evans-household-islington/transcription.md) — RG10/285: Catharine Evans, wife, 48, born **Clapton, Essex**.
-- [1881 Census](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md) — RG11/265: Catherine Evans, wife, 58.
-- GRO Birth Index: son William Evans, Q1 1857, Islington, Vol 1B, p. 253 — mother's maiden name **Burton**.
-
-**Tree id:**
-- I608, marriage union F190.
+- [1851 census, Windsor Street](../sources/corpus/1851-census-alfred-evans-household-islington/transcription.md), where she is "Cathe"
+- [1861 census, Anglers Gardens](../sources/corpus/1861-census-alfred-evans-household-islington/transcription.md)
+- [1871 census, Paradise Place](../sources/corpus/1871-census-alfred-evans-household-islington/transcription.md), where she is "Catharine", 48
+- [1881 census, 6 Paradise Place](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md)
+- Birth index, January to March 1857, Islington: William Evans, mother's maiden name Burton
 
 ## Open questions
 
-- Marriage to Alfred Evans — date and parish not yet confirmed.
-- Death date — not yet traced.
-- Parents (Burton family in Clapton/Hackney) — not yet researched.
-- Catherine May Evans (b. ~1869) — absent from 1871 census; why?
+- When and where did she marry Alfred?
+- Who were her parents?
+- Why is Catherine May missing from the 1871 census, when she should have been about two?
+- When did Catherine die?

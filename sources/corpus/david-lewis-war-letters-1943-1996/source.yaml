@@ -1,0 +1,13 @@
+id: david-lewis-war-letters-1943-1996
+title: "Letters about David Lewis's war, 1943-1996"
+date: "1943/1996"
+place: "Sicily; Sirmione; London; Hove"
+repository: "David John Lewis papers"
+languages: [en, fr]
+files:
+  transcription: "transcription.md"
+  translation: "translation.en.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-war/letters/"
+  originals_local: "media/originals/david-john-lewis/war-letters/"
+  originals_checksums: "originals.sha256"

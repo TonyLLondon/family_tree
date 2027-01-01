@@ -11,25 +11,25 @@ children:
 
 # D. Ioanes Addobbati
 
-Giovanni in Italian, Ivan in Slavic orbit, **D. Ioanes Addobbati** closes the gap between a Bergamo line and the Adriatic generation that would settle Zara. Sabalich calls him *capitano dei corrazieri*—captain of cuirassiers—heavy cavalry in Venetian service, a gloss that gives human weight to the terse “Captain” found beside his name elsewhere.
+Ioanes Addobbati, Giovanni in Italian, was a captain of cuirassiers, or heavy cavalry. His three sons left Bergamo, in northern Italy, for Zara on the Dalmatian coast, and the family stayed there for two hundred years.
 
-Born about 1676, he fathered three sons whose baptisms read like a march into Dalmatia: Daniele (1702), Laurentius (1705), Iosephus (1709). By 1728 an Addobbati surname turns up in Turanj parish registers; by 1730 Daniele is marrying in Zara itself; on 13 November 1733 the brothers appear among the *cittadini originari* in the capital’s book of citizens. The 1745 Bergamo testimonial in the family fonds names Giovanni as the father of that trio—the documentary spine of six generations from an earlier Pietro de Adobatis (1495).
+He is known from [a pedigree read at Bergamo on 6 September 1745](../sources/corpus/sabalich-guida-zara/reference.md), which Giuseppe Sabalich summarised in 1897: "D. Ioanes (1676) capitano dei corrazieri il quale ebbe tre figli: D. Daniele (1702), D. Laurentius (1705), D. Iosephus (1709) e questi tre si trasferirono a Zara". For the earlier generations the years are those of an office or a record, and 1676 may be one too.
 
-His wife’s name has not been found; parish books in Bergamo may still hold her name.
+[The family papers in Zadar](../sources/dazd-addobbati-family-fonds.md) also name Giovanni as the father of the three brothers. An Addobbati is recorded at Turanj, near Zara, in 1728. [Daniele](d-daniele-addobbati.md) married at Zara in 1730. He and Lorenzo were admitted as citizens of Zara on 13 November 1733.
 
 ## Family
 
-- Father: [D. Daniel Addobbati](d-daniel-addobbati.md).
-- Children: [D. Daniele Addobbati](d-daniele-addobbati.md) (1702); **D. Laurentius** (1705; married Anzola Plavino; son Zuanne b. Zara 1731 per DAZD §2.2); **D. Iosephus** (1709).
+- Father: [D. Daniel Addobbati](d-daniel-addobbati.md)
+- Sons: [Daniele](d-daniele-addobbati.md) (1702); Lorenzo, or Laurentius (1705), who had [fifteen children baptised at Zara](../sources/corpus/addobbati-zara-registers-1731-1775/reference.md) by Angela Plarinò and Anna Maria Campi; and Giuseppe, or Iosephus (1709)
 
 ## Evidence
 
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 503:** “D. Ioanes (1676) capitano dei corrazieri il quale ebbe tre figli: D. Daniele (1702), D. Laurentius (1705), D. Iosephus (1709) e questi tre si trasferirono a Zara” — [sources/sabalich-guida-zara.md](../sources/corpus/sabalich-guida-zara/reference.md) · [full record](../sources/corpus/sabalich-guida-zara/).
-- **DAZD family fonds (HR-DAZD-342):** sig. 46 — 1745 Bergamo testimonial names Giovanni (Ivan) as father of the three brothers; analytical inventory records 1728 Turanj and 1730–1731 Zara — [sources/dazd-addobbati-family-fonds.md](../sources/dazd-addobbati-family-fonds.md) · [full record](../sources/corpus/dazd-addobbati-family-fonds/).
-- Narrative: [addobbati-dalmatian-habsburg.md](../stories/addobbati-dalmatian-habsburg.md).
-- [Certi Ricordi supplement](../sources/certi-ricordi-zerauschek-addobbati.md), page 3: Photocopy of Sabalich p. 503 pasted in Nonna's scrapbook — full Addobbati genealogy from Petrus de Adobatis (1495) through D. Ioanes (1676), captain of cuirassiers, to his three sons who transferred to Zara.
-- **Tree id:** **I32**, families F17 / F18; [FamilySearch collaborative tree](../sources/corpus/fs-tree-addobbati-zadar/reference.md) (GW1S-43Z); [Meazza Geneanet tree](../sources/corpus/geneanet-meazza-addobbati/reference.md).
+- Sabalich, *Guida archeologica di Zara* (1897), p. 503: [text](../sources/corpus/sabalich-guida-zara/). Fulvia Zerauschek pasted [a photocopy of the page](../sources/certi-ricordi-zerauschek-addobbati.md) in her scrapbook.
+- The Addobbati family papers: [inventory](../sources/corpus/dazd-addobbati-family-fonds/)
+- [The Addobbati of Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md), the family's story
+- Other researchers' trees: [FamilySearch](../sources/corpus/fs-tree-addobbati-zadar/reference.md) and [Meazza](../sources/corpus/geneanet-meazza-addobbati/reference.md)
 
 ## Open questions
 
-- Who was his wife? Bergamo parish records may name her.
+- Who was his wife? The parish registers of Bergamo may name her.
+- Which army did he serve in? Bergamo belonged to Venice, and no source names his regiment.

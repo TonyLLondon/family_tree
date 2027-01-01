@@ -30,7 +30,7 @@ Georg Christian Erbe was born at Ohrdruf in Thuringia on 28 October 1714, accord
 
 ## Evidence
 
-- **Tree id:** **I316** — unions **F150**, **F152**; FamilySearch **GW13-KV7**.
+- Listed in the FamilySearch shared tree (person GW13-KV7).
 - Searches of Baltic German biographies found nothing on him: [web references](../sources/erbe-baltic-german-web-references.md).
 
 ## Open questions

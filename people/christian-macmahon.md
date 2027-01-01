@@ -28,7 +28,7 @@ Her son's wife is also called Christian in Burke's account. She was a different 
 
 ## Evidence
 
-- **Tree id:** **I373** — unions **F175**, **F177**; FamilySearch **LRH7-JW8**.
+- Listed in the FamilySearch shared tree (person LRH7-JW8).
 - [Burke's *Commoners*, vol. 1 (1836), p. 669](../sources/corpus/burke-commoners-vol1-1836-roche-of-limerick/reference.md): names her, her father, her husband and her son Philip.
 - [Sarah Atkinson's life of Mary Aikenhead (1879), pp. 80–81](../sources/corpus/atkinson-mary-aikenhead-1879/reference.md): gives the same account in nearly the same words.
 - A less likely alternative: Everett Stackpole wrote that a pedigree registered at Dublin does not agree with Burke about Philip's parents. He did not say whom it names, and he added that the correctness of the Dublin pedigrees is doubted ([his account](../sources/corpus/stackpole-history-genealogy-everett-stackpole/reference.md)).

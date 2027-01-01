@@ -1,6 +1,6 @@
 # James E. Baum — “Hunting the Wild Ass,” *The Atlantic*, August 1931
 
-**URL:** [theatlantic.com/magazine/archive/1931/08/hunting-the-wild-ass/650224/](https://www.theatlantic.com/magazine/archive/1931/08/hunting-the-wild-ass/650224/)
+**URL:** [The Atlantic, August 1931](https://www.theatlantic.com/magazine/archive/1931/08/hunting-the-wild-ass/650224/)
 
 **Author:** James E. Baum, collecting a Persian wild ass (onager) for the Field Museum.
 

@@ -1,181 +1,226 @@
 # The Evans of Clerkenwell and Islington
 
-## The triangle
+## A few streets in London
 
-Three Victorian registration districts — Clerkenwell, Holborn, and Islington — once carved up a few square miles of working London north of the City wall. The boundaries mattered for bureaucracy but not for the people who lived there: a woman could cross from one district to another in the time it took to walk to the market. Clerkenwell bled into Finsbury, Finsbury into Holborn, Holborn into Islington. The New River, Sir Hugh Myddelton's seventeenth-century aqueduct carrying water from Hertfordshire springs to the metropolis, ran along Goswell Road before disappearing underground — a literal thread connecting all three parishes. By the time the Spencers and the Fensoms and the Evans family threaded their lives through these streets, the districts had been reshuffled more than once. In 1869, the Clerkenwell Registration District was abolished entirely and absorbed into Holborn, which is why generations of Evans births appear in the civil record as "Holborn" even though the family never lived outside the old Clerkenwell–Islington borderland.
+Clerkenwell, Holborn and Islington lie side by side, just north of the old City wall. For more than a century these families were born, worked and married there, seldom more than a mile or two from where they began.
 
-George Gissing walked these streets in 1889 and left the sharpest portrait anyone wrote of the neighbourhood:
+These were workshop streets. Watchmakers, jewellers, bookbinders and printers had been in Clerkenwell since the eighteenth century, and street sellers carried food to the tenement doors from the great markets at Smithfield and Spitalfields. The New River, the channel Sir Hugh Myddelton made in the seventeenth century to bring spring water from Hertfordshire, came in through the same streets.
 
-> Go where you may in Clerkenwell, on every hand are multiform evidences of toil, intolerable as a nightmare … Here every alley is thronged with small industries; all but every door and window exhibits the advertisement of a craft that is carried on within … Workers in metal, workers in glass and in enamel, workers in wood, workers in every substance on earth … In Clerkenwell the demand is not so much for rude strength as for the cunning fingers and the contriving brain. The inscriptions on the house-fronts would make you believe that you were in a region of gold and silver and precious stones. In the recesses of dim byways, where sunshine and free air are forgotten things, where families herd together in dear-rented garrets and cellars, craftsmen are for ever handling jewellery, shaping bright ornaments for the necks and arms of such as are born to the joy of life.
+The novelist George Gissing described Clerkenwell in 1889:
 
-This was the world of watchmakers, jewellers, bookbinders, compositors, and printers — Clerkenwell's trades since the eighteenth century. It was also the world of the street sellers who distributed food from Smithfield and Spitalfields to the tenement doorsteps, and of the families who produced them, generation after generation, without moving more than half a mile from the parish font.
+> Here every alley is thronged with small industries; all but every door and window exhibits the advertisement of a craft that is carried on within … In Clerkenwell the demand is not so much for rude strength as for the cunning fingers and the contriving brain.
 
----
+Into these streets came a gas stoker from Bavaria, a house decorator from Hertfordshire, and a chimney sweep's daughter from Kent. This is how their families became one.
 
 ## The Knechts of Pembroke Street
 
-**[George Knecht](../people/george-knecht.md)** came to London from **Bavaria**, where he was born about **1827**. By the mid-1850s he had settled in the **St Giles / Bloomsbury** quarter — the dense network of streets around Tottenham Court Road where German immigrants clustered: bakers, sugar refiners, instrument makers, and, in George's case, a gas worker. His wife, **[Eliza](../people/eliza-knecht.md)**, was born in Ireland — one of those pairings that London's immigrant streets produced.
+[George Knecht](../people/george-knecht.md) was born in Bavaria about 1827. By about 1857 he was in London, in the crowded streets of St Giles and Bloomsbury around Tottenham Court Road, where many German migrants lived. His wife [Eliza](../people/eliza-knecht.md) had been born in Ireland.
 
-Their first child, Francis Henry, was born in 1857 at St Giles. Elizabeth followed in 1859 at Bloomsbury. Then the family moved north to Islington, where **[Dorothea](../people/dorothea-knecht.md)** was born in the first quarter of **1861** — registered in the GRO birth index as "Dorodea Knecht." George William, Hannah, and Louisa Sarah followed at Islington addresses through the 1860s.
+Their son Francis Henry was born in St Giles about 1857, and Elizabeth in Bloomsbury about 1859. Then they moved north to Islington. [Dorothea](../people/dorothea-knecht.md) was born there on 8 February 1861. The clerk wrote her name as "Dorodea Knecht."
 
-The **1871 Census** (RG10/263, schedule 316) found the family at **Pembroke Street, Upper**, in the parish of **St Michael Islington**, Thornhill ward. George was forty-two, still at the gas works. Ten-year-old Dorothea was already working as an **artificial flower maker** — one of the sweated trades of Victorian London, where women and girls glued silk petals and wired stems in garrets and kitchens for a few shillings a week. Her sister Elizabeth, twelve, did the same work. Francis Henry, fourteen, was a bookbinder.
+In April 1871 the family was at [50 Upper Pembroke Street](../sources/corpus/1871-census-knecht-household-islington/reference.md). George, who gave his age as 42, was a stoker at the gas works. Francis Henry, 14, was a bookbinder.
 
-In **Q4 1878**, aged seventeen, Dorothea married **[William Evans](../people/william-evans-i289.md)** at **Pancras**. Twenty-three years later, the 1901 census placed William and Dorothea at **77 Pembroke Street** — the very street where Dorothea had grown up. She had married and come back to the street of her childhood.
+Elizabeth, 12, and Dorothea, 10, were already at work making artificial flowers. It was one of the poorest-paid trades in London. Women and girls glued silk petals and wired stems at home for a few shillings a week.
 
----
+Three younger children, George William, Hannah and Louisa Sarah, made up the household. Two more boys, Arthur and Herbert, came later.
 
-## The Fensoms of Islington
+## William and Dorothea
 
-While the Knechts and the Evans were on Pembroke Street, a parallel family was putting down roots half a mile to the north, in Lower Holloway.
+At the end of 1878, aged 17, Dorothea [married](../media/docs/1878-gro-marriage-index-knecht-evans-pancras.jpg) [William Evans](../people/william-evans-i289.md) at Pancras. He was about 21. His surname is Welsh, but he was a Londoner, born about 1857. He may have been the son of an Islington house painter, [Alfred Evans](../people/alfred-evans-i434.md), and his wife [Catherine Burton](../people/catherine-burton-evans-i608.md).
 
-**David Fensom** — the patriarch — was born about **1836** in **Harpenden, Hertfordshire**, a market village thirty miles north of London. He was a rural migrant, one of the hundreds of thousands who moved from the home counties into the capital during the mid-Victorian building boom. His son, **David William Fensom**, was born in **October 1864** in Islington — and never left. The younger David appears in every available census at Islington addresses:
+William worked in brass all his life, one of the skilled trades of the district. In 1881 he was a brass founder, and he and Dorothea lived at [3 Swinton Street](../sources/corpus/1881-census-evans-swinton-street/reference.md), near King's Cross. She was still making flowers.
 
-| Census | Address |
-|--------|---------|
-| **1871** | Islington (event registration: Islington West) |
-| **1881** | Islington, London, Middlesex |
-| **1891** | Islington, London |
-| **1901** | Islington, London, Middlesex |
-| **1911** | **Islington, Lower Holloway London N** |
+By 1891 they were in [Rosoman Buildings, Clerkenwell](../sources/corpus/1891-census-evans-clerkenwell/reference.md), with four children. William polished and finished brass as a "brass dresser".
 
-Lower Holloway was the working-class stretch of the Holloway Road, named since 1307 for the "hollow way" worn by cattle driven from the countryside to London markets. By the time David William Fensom settled there, it had become a densely built suburban district of plain brick terraces, small shops, and the kind of housing that Charles Booth's poverty maps coloured blue and purple — moderate poverty shading into mixed comfort. It was not the worst of London, but it was far from the best.
+Ten years later they had [nine children at home](../sources/corpus/1901-census-evans-household-islington/reference.md) and an address Dorothea knew well: 77 Pembroke Street. She had come back to the street of her childhood.
 
-On **8 August 1886**, David William married **Minnie Flora Pope** (born 1865 at Cranbrook, Kent) at Islington. Their daughter [Annie Fensom](../people/annie-fensom-i291.md) was born on **29 January 1893** in Islington — the fourth of eleven children. David William Fensom died in **June 1929** at Islington, aged sixty-four. He had spent his entire life — sixty-five years — in the same borough.
+## Twelve children
 
-Annie's siblings included several more Fensoms scattered through the Islington registers: **Georgina Elizabeth** (born ~1862, Islington), **David William** junior (born Oct 1864, Islington), **Ellen** (born ~1875, Islington), **Fanny** (born 1877, Islington), and **William Fensom** (christening recorded, birthdate missing). The surname was rare — not in the top thousand in England — and by the 1921 census most Fensoms in the country lived in London. They were an Islington family, and they stayed put.
+In 1911 William filled in the [census form](../sources/corpus/1911-census-evans-household-islington/reference.md) himself, at 124 Barnsbury Road. He was 54 and a brass finisher. He and Dorothea had been married 32 years. Twelve children had been born to them. Three had died.
 
----
+Eight of the nine survivors were still at home, in six rooms, and most of them had jobs. William Henry, 28, was a clerk with a rescue society. Louisa, 23, made blouses. Herbert, 21, was an electrical engineer. Alfred, 19, was a jeweller's assistant. Ernest, 17, was a junior clerk to a lawyer, and Arthur, 15, was a messenger boy. Lilian Emily, 13, and Frank Edward, 11, were at school.
 
-## William Evans and the Knechts of Pembroke Street
+The eldest daughter, another Dorothea, had married Osmund Allan Moffat in 1907.
 
-**[William Evans](../people/william-evans-i289.md)** was born about **1857** in **Clerkenwell** — not Wales, despite the surname. Evans is overwhelmingly Welsh, the second most common surname in Wales, but William was a London man, born in the same Clerkenwell workshops district where his son would later be christened. His lifelong trade was **brass finishing**, one of the signature crafts of the neighbourhood.
+## Dorothea's last years
 
-In **Q4 1878**, aged about twenty-one, he married **[Dorothea Knecht](../people/dorothea-knecht.md)** at **Pancras**. Dorothea was seventeen — a girl who had been making artificial flowers since the age of ten. Her father, **[George Knecht](../people/george-knecht.md)**, was a German immigrant, a gas worker born in Bavaria about 1827; her mother, **[Eliza](../people/eliza-knecht.md)**, was born in Ireland. George and Eliza settled on **Pembroke Street**, where the family appears in the 1871 census with six children. Alfred's maternal heritage was thus a mixture of German and Irish — an immigrant blend typical of Islington's tenement streets.
+By June 1921 William and Dorothea had moved to [6 Gibson Square](../sources/corpus/1921-census-evans-william-household-islington/reference.md), a Georgian square off Upper Street. William, 64, a brass trimmer, was out of work. His last employer had been Du Cros & Co in Acton. Herbert, 32, who rewound electric motors for the London & North Western Railway, was out of work too.
 
-William and Dorothea had at least ten children and stayed on Pembroke Street — the 1901 census places them at **77 Pembroke Street**, the very street where Dorothea had grown up. By 1911 they had moved to **124 Barnsbury Road**, still in Islington, still in the same parish. By the **1921 Census** the household had moved again to **6 Gibson Square** — a handsome Georgian square off Upper Street — where William (64, brass trimmer, though out of work from Din Cross & Co in Acton) and Dorothea (60) were living with four adult children: Herbert (32, armature winder repairer, also out of work from the London & North Western Railway), Ernest (28, clock repairer on Regent Street), Lilian (23, shorthand typist at Marton Bros & Co, Highbury Place), and Francis (21, motor repairs at Prestow Moore Ltd, Notting Hill). He died between 1921 and 1939; by the time the National Register was taken, Dorothea was a widow at **61 Theberton Street**, living with her sons Ernest (electrician) and Francis (bus conductor). Their eldest daughter Dorothea, who had married Osmund Allan Moffat in 1907 and been widowed by 1921, was also at 6 Gibson Square in the 1921 census — running her own household with two children (Ronald and Dorothy) on the same schedule page as her parents.
+Three others at home had jobs. Ernest, 28, repaired clocks at the Polytechnic in Regent Street. Lilian, 23, was a shorthand typist at Marton Bros & Co in Highbury Place. Francis, 21, repaired motors for Phelon & Moore in Notting Hill.
 
----
+Their daughter Dorothea Moffat was in the same building, [with a household of her own](../sources/corpus/1921-census-moffat-household-islington/reference.md). She was 39, already a widow, with two children, Ronald and Dorothy.
+
+William died some time in the next eighteen years. In September 1939 Dorothea, 78 and a widow, was at [61 Theberton Street](../sources/corpus/1939-register-evans-dorothea-islington/reference.md) with two of her sons. Ernest was now an electrician and Francis a bus conductor.
+
+## The Fensoms of Holloway
+
+[David Fensom](../people/david-fensom-i202.md) came to London from Harpenden in Hertfordshire, where he was born about 1836. In 1861 he married [Georgiana Talbot Grindlay](../people/georgiana-grindlay-i203.md). Twenty years later he was a [house decorator in Lower Holloway](../sources/corpus/1881-census-fensom-milton-place/reference.md), in Islington.
+
+Lower Holloway took its name from the "hollow way" worn by cattle on the road to the London markets, a name recorded since 1307. By David's time it was plain brick terraces and small shops, neither the poorest part of London nor a comfortable one.
+
+His son [David William](../people/david-william-fensom-i292.md), a plumber, was born in Islington in October 1864 and stayed in the borough all his life. On 8 August 1886 he married [Minnie Flora Pope](../people/minnie-pope-i293.md), a shoemaker's daughter born in 1865 at Cranbrook in Kent.
+
+They had eleven children. The fourth, [Annie Fensom](../people/annie-fensom-i291.md), was born on 29 January 1893. At 18 she was making brushes at the Star Brush factory and [boarding in North Road](../sources/corpus/1911-census-annie-fensom-holloway/reference.md), by the cattle market, with her friend and workmate Rose Watts.
+
+David William died in Islington in June 1929, aged 64.
+
+## Christmas Day, 1912
+
+[Alfred Evans](../people/alfred-evans-i101.md) and Annie Fensom were married on Christmas Day 1912 at [St David's Church, Islington](../sources/corpus/st-davids-islington-marriage-1912/reference.md). They were both 19, born four days apart, and both gave their address as 24 Wellington Road.
+
+The register calls Alfred a carman, the driver of a horse and cart. His father is entered as William Evans, horse dealer. Annie's father is a plumber. Her friend Rose signed as a witness, beside two David Fensoms.
+
+The family tree has long made this Alfred the son of William and Dorothea. Their Alfred was more than a year older, and his father was a brass worker. Annie's husband was more likely the son of another William Evans, an engraver in Clerkenwell, and his wife Louisa Spencer. The question is still open.
+
+Their first child, [Alfred Charles](../people/alfred-charles-evans-i576.md), was born about April 1913, four months after the wedding. [Joseph David](../people/joseph-evans-i99.md) followed about September 1914, and [Annie](../people/annie-evans-i577.md), named for her mother, about April 1917.
 
 ## Alfred the costermonger
 
-[Alfred Evans](../people/alfred-evans-i101.md) was born on **2 February 1893** in the Holborn registration district — which, since the 1869 merger, meant anywhere in the old Clerkenwell territory. The **1911 Census** finds him still at home at 124 Barnsbury Road, aged nineteen, working as a **jewellers assistant** — one of Clerkenwell's signature trades, among the "cunning fingers and the contriving brain" that Gissing described. His seven siblings included William Henry (garment clerk), Louisa (blouse maker), Herbert (electrical engineer), Ernest (lawyer's clerk), Arthur (messenger boy), Lilian Emily, and Frank Edward.
+By June 1921 the family was at [4 Bratton Street, Islington](../sources/corpus/1921-census-evans-islington/reference.md). Alfred, 28, was a costermonger: a street seller of fruit, vegetables or fish. He worked on his own account, with no employer to answer to.
 
-On **Christmas Day 1912**, still only nineteen, he married [Annie Fensom](../people/annie-fensom-i291.md) at **St David's Church, Islington**. She was nineteen; he was nineteen. Two Islington families united: the Evans side from the Clerkenwell borderland, the Fensoms from Lower Holloway. Their first child, [Alfred Charles](../people/alfred-charles-evans-i576.md), arrived about April 1913 — ten months after the wedding. [Joseph David](../people/joseph-evans-i99.md) followed about September 1914, registered at Holborn, and a daughter, [Annie](../people/annie-evans-i577.md) — named for her mother — about April 1917.
+Costermongers bought from the wholesale markets and sold from the kerb. A prosperous one had a donkey cart. Most pushed a hand-barrow, six or seven feet long. They had their own dress and slang, and it was from their world that London's Pearly Kings and Queens came.
 
-The **1921 Census** (19 June) caught the household at **4 Bratton Street, Islington**: Alfred, head, twenty-eight, his occupation recorded as **costermonger** on his own account; Annie, twenty-eight, a **brush maker** at the **Star Brush Company** on Eden Grove, Holloway; and three children — Alfred Charles (8), Joseph David (6), and Annie (4). Alfred was already on the barrows at twenty-eight, less than a decade after his 1912 occupation of barman. Annie's employer was a short walk from the Fensom family's Lower Holloway streets — a working mother in the light-industrial belt that ran from Holloway Road down to the Angel.
+Annie, with three children of 8, 6 and 4, was still making brushes for the Star Brush Company. Its works stood in Eden Grove, the street off Holloway Road where [her parents had lived in 1891](../sources/corpus/1891-census-fensom-eden-grove/reference.md) and her grandparents in 1901.
 
-By the time the **1939 Register** was taken — on 29 September 1939, three weeks into the Second World War — Alfred and Annie were at **37 Oldershaw Road, Lower Holloway** — back in the Fensom family's home territory, just north of the Holloway Road. The register (TNA reference RG101/0291F/005, schedule 61) recorded Alfred's occupation as **Costermonger** and Annie's as **Printers Maker** — she had moved from brushes to the printing trade somewhere in the intervening eighteen years. Their daughter Annie F was also in the household.
+On 29 September 1939, four weeks into the Second World War, Alfred and Annie were at [37 Oldershaw Road, Lower Holloway](../sources/corpus/1939-register-evans-alfred-islington/reference.md), with their daughter. He was 46 and still a costermonger. Annie had changed trades: the register calls her a "printers maker".
 
-### The costermonger's world
+## The sweep's daughter
 
-A costermonger was a street seller — originally of costard apples, by the Victorian period of any fruit, vegetable, or fish that could be loaded onto a barrow and wheeled from a wholesale market to a street corner. Henry Mayhew, who surveyed their trade in *London Labour and the London Poor* (1851), estimated 30,000 costermongers in London: 12,000 men, 6,000 women, and 12,000 children. The 1841 census had counted only 2,045 "hawkers, hucksters, and pedlars," because most costers could not read, distrusted officialdom, or were simply not at home when the enumerator called.
+[May Coolbear](../people/may-coolbear-i100.md), who would marry Alfred and Annie's son Joseph, came from outside London.
 
-They bought wholesale at Smithfield (meat), Spitalfields (fruit and vegetables), and Billingsgate (fish), then pushed their barrows through the working-class streets selling from the kerb. A prosperous coster had a donkey cart; most had a hand-barrow six or seven feet long on wooden springs. They dressed distinctively — the wide neckerchief called a "kingsman" was their trademark — and they had their own slang, their own courts of arbitration, and their own elected "kings" and "queens" to settle disputes with market authorities and police.
+Her mother, [Rosina Martin](../people/rosina-a-martin-i104.md), was born about October 1890 at Orpington in Kent, the daughter of [Peter Martin](../people/peter-martin-i596.md), a master chimney sweep, and [Clara Webb](../people/clara-webb-i597.md). As a baby Rosina lived at [1 Alpine Cottages](../sources/corpus/1891-census-martin-orpington/reference.md) with six brothers. Her father and two of the boys were sweeps.
 
-It was from this costermonger culture that the **Pearly Kings and Queens** emerged. In the late 1870s, a boy named Henry Croft — born in **1861 at St Pancras Workhouse**, barely two miles from where Alfred Evans would grow up — covered his suit in mother-of-pearl buttons to attract attention while raising money for orphanages and hospitals. By 1911, all twenty-eight London boroughs had their own pearly families. The pearl-button suit was a costermonger inheritance: the street sellers had always sewn a line of mother-of-pearl buttons down their trouser seams. Croft simply covered every inch.
+In October 1911 Rosina married another sweep, [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md) from Maldon in Essex. He served at Gallipoli and in France, and ended the war in the new Royal Air Force. [His story](coolbear-essex-gallipoli-raf.md) is told separately.
 
-Alfred was already a costermonger in **1921**, when he was twenty-eight — and still a costermonger in **1939**, when he was forty-six. The 1921 Census recorded him as working "Own Account," meaning he was self-employed: buying wholesale and selling from his own barrow, answerable to no employer. Whether he had been on the barrows since his teens — as many costers were, Mayhew noting that the "class was growing yearly, fed partly by unemployed working men and mechanics who took to a coster's barrow for a livelihood" — or whether the transition from barman to street seller happened in the years after the wedding, the records do not say. But the occupation placed him in one of the oldest and most characteristic London working-class traditions, a man whose livelihood depended on pushing a wooden cart through the same streets where his mother had grown up making artificial flowers and his wife's family had lived for three generations.
+May was born on 25 January 1916 at Southend, where the family still lived [in 1921](../sources/corpus/1921-census-coolbear-southend/reference.md). Her father died in 1928, when she was 12.
 
-### Annie's trade
+By September 1939 she was packing goods by hand in a factory, and living with her brothers and sister at [28 Crown Mansions, Lower Holloway](../sources/corpus/1939-register-coolbear-household-islington/reference.md).
 
-Annie's occupation — **Printers Maker** — connected her to Clerkenwell's other great industry. The district had been a centre of printing since the nineteenth century: **Gilbert and Rivington** operated from St John's House on Clerkenwell Road, registered in 1881 with capital of £45,000; **Harrild & Sons** at 25 Farringdon Street supplied printing machinery and bookbinding equipment to the trade. The compositors and pressmen of Fleet Street and Farringdon had their homes in the same streets as the watchmakers and jewellers. A "printers maker" was a worker who manufactured components for the printing trade — type cases, chases, furniture, or mechanical parts — rather than a printer herself. Annie was part of the light-industrial workforce that made Clerkenwell hum.
+## Born ten days before the Blitz
 
----
+Joseph Evans and May Coolbear married about August 1940. Their son [Joseph](../people/joseph-evans-i18.md) was born in the Holborn district on 28 August.
 
-## The Martins and the Coolbears
+Ten days later, on 7 September, nearly a thousand German aircraft attacked London. People called it Black Saturday. The Blitz had begun.
 
-One branch of the family came to Islington from outside London. It joins the story through [May Coolbear](../people/may-coolbear-i100.md), who married [Joseph Evans (c. 1914)](../people/joseph-evans-i99.md) in about August 1940.
+Few places suffered more. Holborn had the highest rate of bomb damage for its population in the country. One building in seven was destroyed, and 426 people were killed. In Finsbury, next door, 9,015 of the 9,899 houses and flats were damaged.
 
-May's mother, [Rosina Martin](../people/rosina-a-martin-i104.md), was born in **1891 at Orpington in Kent**. Her father, [Peter Martin](../people/peter-martin-i596.md), was a master chimney sweep, and her mother was [Clara Webb](../people/clara-webb-i597.md). The 1891 census finds Rosina as an infant at 1 Alpine Cottages with seven brothers, three of the household already working as sweeps. On **28 October 1911** she married [Archibald Percy Coolbear](../people/archibald-percy-coolbear.md), a chimney sweep from Maldon who would serve at Gallipoli and become one of the founding generation of the RAF. The full story of his war is told in [Chimney Sweep to the Founding of the RAF](coolbear-essex-gallipoli-raf.md).
+On 15 October a bomb hit the shelter under Dame Alice Owen's School on Goswell Road. A water pipe burst and flooded it. Of the 143 people inside, 109 died.
 
-May was born on **25 January 1916 at Southend**, where the family was still living in 1921. Archibald died in 1928, when she was twelve. By **September 1939** she was a factory hand packer, living with her brothers and sister at 28 Crown Mansions in Lower Holloway. The following summer she married into a family that had been in Clerkenwell and Islington for generations.
-
----
-
-## A child born ten days before the Blitz
-
-[Joseph Evans](../people/joseph-evans-i99.md) and [May Coolbear](../people/may-coolbear-i100.md) married about **August 1940**. Their son [Joseph](../people/joseph-evans-i18.md) was born on **28 August 1940** in the Holborn registration district.
-
-Ten days later, on **7 September 1940** — "Black Saturday" — nearly a thousand German bombers attacked London. The Blitz had begun.
-
-The family was living in the worst possible place. Holborn would suffer the **highest rate of bomb damage per capita in the entire country**: 282 high-explosive bombs fell on the old borough, destroying 650 buildings — one in seven — and killing 426 people, with 621 more seriously injured. In Finsbury next door, the destruction was proportionally even more catastrophic: of 9,899 houses and flats, 9,015 were damaged; 983 were totally demolished, and 642 were hit badly enough to force evacuation. The borough's population halved, from roughly 60,000 in 1939 to 27,000 by 1945.
-
-The landmarks of the family's life were caught in the bombardment. On **15 October 1940**, the deep basement shelter at **Dame Alice Owen's School on Goswell Road** received a direct hit. Damage to a New River water pipe flooded the shelter. Of 143 people taking refuge inside, **109 drowned or were killed**. It was one of the single worst civilian losses of the London Blitz.
-
-The **Church of the Holy Redeemer** on Exmouth Market was damaged. The **Charterhouse** itself, the medieval priory, was damaged. The **Priory Church of St John** was damaged. Sadler's Wells Theatre on Rosebery Avenue was requisitioned as a rest centre for bombed-out families.
-
-On **8 March 1945**, a V2 rocket struck **Charterhouse Street at Smithfield Market** during the morning rush, punching through into the railway tunnel below. One hundred and ten people were killed and 340 injured. Smithfield — the market that had fed Clerkenwell's costermongers for centuries, the wholesale hall where a man like Alfred might have bought his stock at three in the morning — was shattered.
-
-Baby Joseph survived. The family survived — but not by staying put. Under the Government Evacuation Scheme, mothers with young children were a priority category for organised dispersal out of London. By October 1940, the month after the Blitz began, 129,000 mothers and children had been sent away in organised parties; nearly 70 per cent left in that single month. Islington's children were paired with receiving areas in Cambridgeshire, Northamptonshire, and Huntingdonshire; Finsbury's evacuees went to Huntingdon and Bedford. Holborn, administered alongside Finsbury for evacuation purposes, sent families to the same towns. Beyond the organised scheme, an "assisted private evacuation" programme gave families billeting certificates and free rail travel if they could find their own accommodation — roughly 850,000 people used this route during 1940–41, twice the number who went in official parties.
-
-Joseph Evans was at some point relocated out of London during the war — where he went, and for how long, is family knowledge that has not yet been captured in the archive. The specific destination and circumstances are an open thread for oral history.
-
-The neighbourhood the Spencers and the Evans and the Fensoms had known — the barrow-wide streets, the workshops, the tenements with their wide windows built for watchmakers' light — was half rubble by the time the war ended.
-
----
+Mothers with small children were among the first to be offered a way out of London. The family remembers that Joseph was moved out during the war. Where he went, and for how long, is not recorded.
 
 ## After the war
 
-[Alfred Evans](../people/alfred-evans-i101.md) died about **November 1954** at Islington. He was sixty-one. [Annie Fensom](../people/annie-fensom-i291.md) outlived him by eighteen years, dying about **February 1972** at Islington — the borough where she had been born seventy-nine years earlier, where her father had been born, and where her father's parents had married.
+Alfred Evans is thought to have died in Islington about November 1954, when he was 61. Annie outlived him by many years. She died about February 1972, aged 79, in the borough where she was born.
 
-The post-war generation moved a short distance south-west. [Joseph Evans (1940)](../people/joseph-evans-i18.md) married [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md) in **1982**, and their daughter [Jacqueline](../people/jacqueline-caroline-evans-i5.md) was born in **Camden** in 1983. Helia — a Chilean political exile who had fled the Pinochet dictatorship via Rome — settled on the **Ossulston Estate** in Somers Town, a Grade II listed council estate built by the London County Council in 1927–1931 on Chalton Street, between Euston and King's Cross. The architect, G. Topham Forrest, had visited the Karl Marx-Hof in Vienna before drawing up the plans; the 310 flats of Chamberlain House, Levita House, and Walker House were among the first council buildings in London to be fitted with electricity from the start, and Levita House had the LCC's first central heating system. The estate had been built to replace the Somers Town slums — housing that in 1921 was described as "very dilapidated, neglected, insanitary, verminous and dangerous."
+In 1982 their grandson Joseph married [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md), a Chilean who had been imprisoned after the military coup of 1973 and had come to London by way of Rome. Their daughter [Jacqueline](../people/jacqueline-caroline-evans-i5.md) was born in Camden in 1983.
 
-It was on the Ossulston Estate that Helia became a long-serving representative of the Tenants and Residents Association, and a participant in Camden's District Management Committee system for more than a decade. Her trajectory — from Allende government worker to exile to decades of housing advocacy on a London council estate — is told in full on [her person page](../people/helia-cerpa-perez.md). But it is worth noting the geographic continuity: from Clerkenwell to Islington to Camden, the family moved barely two miles in five generations.
+Helia made her home on the Ossulston Estate in Somers Town, between Euston and King's Cross. For more than a decade she spoke for its tenants, through the Tenants and Residents Association and on Camden's District Management Committee. [Her own page](../people/helia-cerpa-perez.md) tells that story.
 
----
+Joseph died in 2024 and Helia in 2025.
 
-## The neighbourhood as evidence
+From Alfred to Jacqueline, four generations of the family were born within about two miles of one another.
 
-What links these families is not a dramatic migration or a single transformative event but a shared geography over more than a century. George Knecht arrived from Germany and settled on Pembroke Street in Islington. His daughter Dorothea married William Evans and stayed on the same street. Their son Alfred was born in the same registration district and raised his own family a few streets away. The trades changed — from whatever Edward Spencer did in Clerkenwell's workshops, to Alfred's costermonger barrow, to Annie's printing-component work, to Helia's council advocacy — but the streets did not. The New River still ran beneath Goswell Road. Smithfield still opened at three in the morning. Exmouth Market still sold to the poor.
+## The district and its bombing
 
-The evidence for this continuity is built from census returns spanning 1871 to 1939, GRO marriage and birth indices, and the 1939 National Register. William Evans was a Clerkenwell brass finisher, not the Welsh unknown the working tree once implied. Dorothea Knecht's family — German father, Irish mother — were themselves products of London's immigrant mixing. The trades changed — from gas works to brass trimming to costermonger barrow to printing component work — but the streets did not.
+### Clerkenwell in 1889
 
----
+Gissing's description comes from his novel *The Nether World*. In full it reads:
 
-## Evidence and images
+> Go where you may in Clerkenwell, on every hand are multiform evidences of toil, intolerable as a nightmare … Here every alley is thronged with small industries; all but every door and window exhibits the advertisement of a craft that is carried on within … Workers in metal, workers in glass and in enamel, workers in wood, workers in every substance on earth … In Clerkenwell the demand is not so much for rude strength as for the cunning fingers and the contriving brain. The inscriptions on the house-fronts would make you believe that you were in a region of gold and silver and precious stones. In the recesses of dim byways, where sunshine and free air are forgotten things, where families herd together in dear-rented garrets and cellars, craftsmen are for ever handling jewellery, shaping bright ornaments for the necks and arms of such as are born to the joy of life.
 
-### Photographs
+Clerkenwell stopped being a registration district in 1869 and became part of Holborn. Births in the old Clerkenwell streets were registered as "Holborn" from then on. Alfred's son Joseph, in 1914, and his grandson Joseph, in 1940, were both registered there.
 
-### Documents
+### The street sellers
+
+A costermonger was at first a seller of costard apples. Henry Mayhew, who studied the trade for *London Labour and the London Poor* (1851), estimated that London had 30,000 of them: 12,000 men, 6,000 women and 12,000 children. The 1841 census had counted only 2,045 "hawkers, hucksters, and pedlars," because most costers could not read, distrusted officials, or were out when the census taker called. Mayhew wrote that the "class was growing yearly, fed partly by unemployed working men and mechanics who took to a coster's barrow for a livelihood."
+
+They bought meat at Smithfield, fruit and vegetables at Spitalfields and fish at Billingsgate. Their barrows ran on wooden springs. Their mark was a wide neckerchief called a "kingsman". They settled quarrels in their own courts, and elected "kings" and "queens" to deal with the market authorities and the police.
+
+Costers had long sewn a line of mother-of-pearl buttons down their trouser seams. In the late 1870s Henry Croft, a boy born in St Pancras Workhouse in 1861, covered a whole suit in them to draw attention while he collected money for orphanages and hospitals. By 1911 all twenty-eight London boroughs had pearly families.
+
+### The printing trade
+
+Clerkenwell was a printing district as well. Gilbert and Rivington worked from St John's House on Clerkenwell Road and were registered in 1881 with a capital of £45,000. Harrild & Sons, at 25 Farringdon Street, sold printing machinery and bookbinding equipment. Annie's work as a "printers maker" in 1939 may have been making parts for printers, such as type cases or metal frames. The register does not explain it.
+
+### The bombs of 1940 to 1945
+
+In the old borough of Holborn 282 high-explosive bombs destroyed 650 buildings, killed 426 people and seriously injured 621 more. In Finsbury 983 houses and flats were demolished and 642 were damaged so badly that people had to leave. Finsbury had about 60,000 people in 1939 and 27,000 in 1945.
+
+The Church of the Holy Redeemer on Exmouth Market, the Charterhouse and the Priory Church of St John were all damaged. Sadler's Wells Theatre on Rosebery Avenue became a rest centre for people who had lost their homes. The water that flooded the shelter at Dame Alice Owen's School came from a New River pipe.
+
+On 8 March 1945 a V2 rocket fell on Charterhouse Street at Smithfield Market in the morning rush and broke through to the railway tunnel below. It killed 110 people and injured 340.
+
+By October 1940 the government had sent 129,000 mothers and children out of London in organised parties, nearly 70 per cent of them in that one month. Islington's children went to Cambridgeshire, Northamptonshire and Huntingdonshire. Finsbury's and Holborn's went to Huntingdon and Bedford. About 850,000 people left under another scheme in 1940–41, twice as many as in the official parties. They found their own lodgings and were given free rail travel and billeting certificates.
+
+### The Ossulston Estate
+
+The London County Council built the estate on Chalton Street between 1927 and 1931. It replaced slums described in 1921 as "very dilapidated, neglected, insanitary, verminous and dangerous." The architect, G. Topham Forrest, drew on Viennese council housing such as the Karl Marx-Hof. The 310 flats of Chamberlain House, Levita House and Walker House were among the first council homes in London with electricity from the start, and Levita House had the council's first central heating. The estate is now Grade II listed.
+
+## Evidence
+
+### What is still uncertain
+
+**Alfred's parents.** Annie's husband was born on 2 February 1893, according to the 1939 Register, and was 19 at Christmas 1912. William and Dorothea's son Alfred was 9 in 1901 and 19 in April 1911, so he was born between April 1891 and March 1892. Dorothea also had another son, Ernest, on 25 May 1893. William Evans, an engraver, and Louisa Spencer married in Clerkenwell in July 1891, and their son Alfred Edward William was [born there](../media/docs/alfred-evans-baptism-holy-redeemer-clerkenwell-1893.jpg) on 25 December 1892. He fits better, but his birthday and his father's trade differ. [Alfred's page](../people/alfred-evans-i101.md) sets out the evidence.
+
+**William's parents.** The birth of a William Evans, mother's maiden name Burton, was registered in Islington early in 1857, and the family of Alfred and Catherine Evans had a William of the right age in [1861](../sources/corpus/1861-census-alfred-evans-household-islington/transcription.md) and [1871](../sources/corpus/1871-census-alfred-evans-household-islington/transcription.md), when he was a printer of 14. In 1881, however, an unmarried William Evans of 24, a packing-case maker, was [still in their house](../sources/corpus/1881-census-alfred-evans-household-islington/transcription.md) while Dorothea's husband, who gave his birthplace as Marylebone, was at Swinton Street. Either William was counted twice or these were two men. The marriage certificate of 1878 would name his father.
+
+**Eliza's maiden name.** The marriage of George and Eliza has not been found. [Eliza's page](../people/eliza-knecht.md) explains why an earlier identification is in doubt.
+
+**Alfred's job in 1912.** The word in the marriage register was first copied as "barman". The handwriting reads "Carman".
+
+**Alfred's death.** The entry noted for him in the death index, about November 1954, is under the name "Alfred Edward William Evans". The page itself has not been seen. In the marriage register, the 1921 census and the 1939 Register, Annie's husband is plain Alfred. The name is that of William and Louisa's son. If he was Annie's husband, the entry may well be right. If not, it belongs to someone else.
+
+**Rosina's wedding day.** Archibald Coolbear's service form gives it as 25 October 1911. It has also been read as 28 October 1911.
+
+### The Fensom brothers and sisters
+
+David William's brothers and sisters, the aunts and uncles of Annie, were Georgina Elizabeth (born about 1862), Annie, Ellen (born about 1875) and Fanny (born 1877), all born in Islington, and William Fensom, known from a christening. The surname was rare, outside the thousand commonest in England, and by 1921 most Fensoms in the country lived in London.
+
+David William can be followed through every census:
+
+| Census | Where he was |
+|--------|--------------|
+| 1871 | Islington |
+| 1881 | [8 Milton Place, Lower Holloway](../sources/corpus/1881-census-fensom-milton-place/reference.md) |
+| 1891 | [11 Eden Grove](../sources/corpus/1891-census-fensom-eden-grove/reference.md) |
+| 1901 | [65 Georges Road](../sources/corpus/1901-census-fensom-georges-road/reference.md) |
+| 1911 | [9 Hope Street, Lower Holloway](../sources/corpus/1911-census-fensom-hope-street/reference.md) |
+
+### Pictures of the records
 
 | Image | Subject |
 |-------|---------|
-| [1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg](../media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg) | 1871 Census — Knecht household, Pembroke Street, Islington (RG10/263) |
-| [1878-gro-marriage-index-knecht-evans-pancras.jpg](../media/docs/1878-gro-marriage-index-knecht-evans-pancras.jpg) | GRO marriage index — Dorothea Knecht / William Evans, Q4 1878, Pancras |
-| [1901-census-evans-household-pembroke-street-islington-rg13-182.jpg](../media/docs/1901-census-evans-household-pembroke-street-islington-rg13-182.jpg) | 1901 Census — Evans household, 77 Pembroke Street (RG13/182) |
-| [1911-census-evans-household-barnsbury-road-islington-rg14-878.jpg](../media/docs/1911-census-evans-household-barnsbury-road-islington-rg14-878.jpg) | 1911 Census — Evans household, 124 Barnsbury Road (RG14/878) |
-| [alfred-evans-marriage-st-davids-islington-1912.jpg](../media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg) | Marriage register pp. 6–7, St David's, Islington — entry 13, 25 Dec 1912 |
-| [1921-census-evans-household-bratton-street-islington.jpg](../media/docs/1921-census-evans-household-bratton-street-islington.jpg) | 1921 Census — Alfred Evans household, 4 Bratton Street, Islington (RG 15/00915) |
-| [1921-census-evans-william-sr-household-islington-rg15-998.jpg](../media/docs/1921-census-evans-william-sr-household-islington-rg15-998.jpg) | 1921 Census — William & Dorothea Evans household, 6 Gibson Square, Islington (RG15/00998, schedule 134) |
-| [1939-register-dorothea-evans-islington.jpg](../media/docs/1939-register-dorothea-evans-islington.jpg) | 1939 Register — Dorothea Evans (widowed), 61 Theberton Street, Islington (RG101/0272B/006) |
+| [1871 census](../media/docs/1871-census-knecht-household-pembroke-street-islington-rg10-263.jpg) | The Knechts, Upper Pembroke Street, parish of St Michael, Thornhill ward (RG10/263, schedule 316) |
+| [1878 marriage index](../media/docs/1878-gro-marriage-index-knecht-evans-pancras.jpg) | Dorothea Knecht and William Evans, last quarter of 1878, Pancras |
+| [1901 census](../media/docs/1901-census-evans-household-pembroke-street-islington-rg13-182.jpg) | The Evans family, 77 Pembroke Street (RG13/182) |
+| [1911 census](../media/docs/1911-census-evans-household-barnsbury-road-islington-rg14-878.jpg) | The Evans family, 124 Barnsbury Road (RG14/878) |
+| [1912 marriage register](../media/docs/alfred-evans-marriage-st-davids-islington-1912.jpg) | St David's, Islington, pages 6–7, entry 13, 25 December 1912 |
+| [1921 census](../media/docs/1921-census-evans-household-bratton-street-islington.jpg) | Alfred Evans and family, 4 Bratton Street (RG 15/00915, schedule 243); [transcription](../sources/corpus/1921-census-evans-islington/transcription.md) |
+| [1921 census](../media/docs/1921-census-evans-william-sr-household-islington-rg15-998.jpg) | William and Dorothea Evans, 6 Gibson Square (RG15/00998, schedule 134) |
+| [1939 Register](../media/docs/1939-register-dorothea-evans-islington.jpg) | Dorothea Evans, widow, 61 Theberton Street (RG101/0272B/006) |
 
-### Census and register citations
+### Other records
 
-| Source | Reference | People |
+| Record | Reference | People |
 |--------|-----------|--------|
-| 1881 Census | RG11/358/71/10, schedule 675 | Edward Spencer household, Clerkenwell |
-| 1851 Census | HO107/1516/627/18/79 | Eliza Thomas, Saint John Clerkenwell |
-| [1921 Census](../sources/corpus/1921-census-evans-islington/reference.md) | RG 15/00915, schedule 243 | Alfred Evans (Costermonger), Annie Evans (Brush Maker), Alfred Charles, Joseph David, Annie — 4 Bratton Street, Islington. [Transcription](../sources/corpus/1921-census-evans-islington/transcription.md) |
-| 1939 Register | RG101/0291F/005, schedule 61 | Alfred Evans (Costermonger) & Annie Evans (Printers Maker), 37 Oldershaw Road, Lower Holloway |
-| Death index | Vol 5C, p. 872 | Alfred Edward William Evans, ~Nov 1954, Islington |
-| Death index | Vol 5C, p. 1822 | Annie Fensom, ~Feb 1972, Islington |
-| Birth index | Vol 1B, p. 1099 | Joseph Evans, ~Sep 1914, Holborn |
+| 1939 Register | RG101/0291F/005, schedule 61 | Alfred and Annie Evans, 37 Oldershaw Road |
+| Death index | Vol 5C, p. 872 | Alfred Edward William Evans, about November 1954, Islington |
+| Death index | Vol 5C, p. 1822 | Annie Evans, born Fensom, about February 1972, Islington |
+| Birth index | Vol 1B, p. 1099 | Joseph Evans, about September 1914, Holborn |
 
-### Contextual sources
+### Books and websites
 
-- George Gissing, *The Nether World* (1889) — Clerkenwell description
-- Henry Mayhew, *London Labour and the London Poor* (1851) — costermonger survey
-- [Charles Booth Poverty Maps (1886–1903)](https://booth.lse.ac.uk/map/17/-0.1144/51.5204/100/0) — LSE interactive map of Clerkenwell/Islington streets
-- [Friends of Islington Museum — "Blitzed Islington"](https://friendsofim.com/2020/09/02/blitzed-islington-islington-and-the-london-blitz-1940-41/) — Blitz damage and civilian casualties
-- [Friends of Islington Museum — "Finsbury Under Attack"](https://friendsofim.com/2020/04/20/finsbury-under-attack-1939-45/) — bombing of EC1, Dame Alice Owen's School, V2 at Smithfield
-- [London Museum — Pearly Kings and Queens](https://www.londonmuseum.org.uk/collections/london-stories/who-are-pearly-kings-queens/) — costermonger tradition
-- [Wikipedia — Ossulston Estate](https://en.wikipedia.org/wiki/Ossulston_Estate) — post-war housing where Helia Evans settled
-- [Twentieth Century Society — "Pioneer Housing at Ossulston Street"](https://c20society.org.uk/building-of-the-month/pioneer-housing-at-ossulston-street) — architectural history
-
----
+- George Gissing, *The Nether World* (1889)
+- Henry Mayhew, *London Labour and the London Poor* (1851)
+- [Charles Booth's poverty maps, 1886–1903](https://booth.lse.ac.uk/map/17/-0.1144/51.5204/100/0), which colour Lower Holloway in the blues and purples of moderate poverty and mixed comfort
+- [Friends of Islington Museum, "Blitzed Islington"](https://friendsofim.com/2020/09/02/blitzed-islington-islington-and-the-london-blitz-1940-41/)
+- [Friends of Islington Museum, "Finsbury Under Attack"](https://friendsofim.com/2020/04/20/finsbury-under-attack-1939-45/), on Dame Alice Owen's School and the V2 at Smithfield
+- [London Museum, Pearly Kings and Queens](https://www.londonmuseum.org.uk/collections/london-stories/who-are-pearly-kings-queens/)
+- [Wikipedia, Ossulston Estate](https://en.wikipedia.org/wiki/Ossulston_Estate)
+- [Twentieth Century Society, "Pioneer Housing at Ossulston Street"](https://c20society.org.uk/building-of-the-month/pioneer-housing-at-ossulston-street)
 
 ## Related
 
-- [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md) — line hub and structured person table
-- [Chimney Sweep to the Founding of the RAF](coolbear-essex-gallipoli-raf.md) — Archibald Coolbear narrative (Rosina Martin's husband)
-- [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md) — full biographical narrative (Chile, exile, Camden housing)
+- [The Evans and Cerpa Pérez families, London and Chile](../topics/evans-cerpa-perez-london-chile.md)
+- [Chimney Sweep to the Founding of the RAF](coolbear-essex-gallipoli-raf.md), the story of May's father
+- [Helia del Carmen Cerpa Pérez](../people/helia-cerpa-perez.md), from Chile to Camden

@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1960-1961
+title: "David Lewis's diaries, 1960 and 1961"
+date: "1960/1961"
+place: "Ndola, Northern Rhodesia; Italy and Zadar"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage and allowance claims are left out.

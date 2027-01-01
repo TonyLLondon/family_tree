@@ -18,7 +18,7 @@ Hans Jacob Jung was christened at Sulgen on 24 January 1660, the son of [Hans Ju
 
 On 16 February 1696 he married [Margaretha Näter](margaretha-nater.md). Their children were baptised from 1699 to 1710, among them [Hans Jacob Jung](hans-jacob-jung.md) on 6 February 1703, through whom the line continues.
 
-That the man of the second marriage is the son of Hans Jung is very likely but unconfirmed: the dates fit and no other Hans Jacob Jung of Sulgen has been found, but the 1696 entry as indexed names no father.
+The entry of 1696 as indexed names no father. The dates fit, and no other Hans Jacob Jung of Sulgen has been found.
 
 ## Evidence
 
@@ -30,5 +30,4 @@ That the man of the second marriage is the son of Hans Jung is very likely but u
 
 ## Open questions
 
-- Whether the register of the 1696 marriage names him as a widower or as Hans Jung's son.
 - His death and burial.

@@ -1,6 +1,6 @@
 # Općina Nin — Državni arhiv u Zadru (HR-DAZD-12)
 
-**Catalog ( Hrvatski državni arhiv / ARHiNET ):** [details.aspx?ItemId=1_15119](https://arhinet.arhiv.hr/details.aspx?ItemId=1_15119)
+**Catalog ( Hrvatski državni arhiv / ARHiNET ):** [ARHiNET record](https://arhinet.arhiv.hr/details.aspx?ItemId=1_15119)
 
 **Signatura:** HR-DAZD-12  
 **Stvaratelj:** Općina Nin (mletačko razdoblje; gradsko tijelo)  
@@ -29,4 +29,4 @@ Inventar / vodič u katalogu navodi i oznaku pomagala tipa **DAZD-12/V**.
 
 ## Sekundarna literatura (nije u Hrčak potpunom tekstu u ovom repou)
 
-Jelena Kolumbić, *Ninsko plemstvo u XVII. i XVIII. stoljeću*, *Radovi Zavoda za povijesne znanosti HAZU u Zadru* 48 (2006), 413–437 — katalog NSK: [NSK01000646543](http://skupnikatalog.nsk.hr/Record/nsk.NSK01000646543).
+Jelena Kolumbić, *Ninsko plemstvo u XVII. i XVIII. stoljeću*, *Radovi Zavoda za povijesne znanosti HAZU u Zadru* 48 (2006), 413–437 — [katalog NSK](http://skupnikatalog.nsk.hr/Record/nsk.NSK01000646543).

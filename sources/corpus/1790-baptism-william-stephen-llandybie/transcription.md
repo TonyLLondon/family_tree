@@ -1,7 +1,7 @@
 # Baptism of William Stephen — Llandybie, 9 May 1790
 
 **Source:** Carmarthenshire Baptisms, p. 16
-**FMP record:** [GBPRS/B/871024992/1](https://www.findmypast.co.uk/transcript?id=GBPRS/B/871024992/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/B/871024992/1)
 **FMP image:** GBPRS/WAL/4190164/00009
 
 ## Transcription (from FMP index)

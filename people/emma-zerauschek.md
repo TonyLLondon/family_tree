@@ -8,17 +8,21 @@ mother: anna-herenda
 
 # Emma Zerauschek
 
-Emma died in the **Spanish flu** wave that took so many young adults between **1918 and 1919**—one more empty chair at [Anna Herenda](anna-herenda.md)’s table, one more name [Antonio](antonio-zerauschek.md) would carry quietly into his ambitious adulthood.
+Emma Zerauschek was a sister of [Antonio Zerauschek](antonio-zerauschek.md). She died young in Zara of the Spanish influenza, which swept Europe in 1918 and 1919. Antonio's daughter [Fulvia](fulvia-ottilia-antonia-zerauschek.md) lists her next after him among the children, so she was probably born after 1889, and would then have been in her twenties when she died.
+
+Fulvia kept [portraits of Emma and her sister Marie](../media/docs/certi-ricordi/Nonna019.jpg) on one page of her album. She did not say which sister is which.
 
 ## Family
 
-- Parents: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md); [Anna Herenda](anna-herenda.md).
-- Siblings: [Antonio Zerauschek](antonio-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Marie](marie-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md), [Riccardo](riccardo-zerauschek.md).
+- Parents: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) and [Anna Herenda](anna-herenda.md).
+- Brothers and sisters: [Antonio](antonio-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Marie](marie-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md) and [Riccardo](riccardo-zerauschek.md).
 
 ## Evidence
 
-- **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/).
+- Fulvia's [memoir of 1996](../sources/famhist-nonna-memoir-1996.md) and its [full record](../sources/corpus/famhist-nonna-memoir-1996/).
+- Fulvia's album, [Certi Ricordi](../stories/certi-ricordi.md).
+- Fulvia's family trees: [the Zerauschek tree](../media/docs/fulvia-family-tree-file/NTree02.jpg) and [the tree on squared paper](../media/docs/fulvia-family-tree-file/FT-ExtraA-005.jpg).
 
 ## Open questions
 
-- Exact birth and death dates from civil or parish books.
+- Her dates of birth and death.

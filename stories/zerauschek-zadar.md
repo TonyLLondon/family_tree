@@ -1,126 +1,205 @@
-# Zara — Antonio Zerauschek and the Italian Adriatic enclave
+# The Hotel on Calle Larga
 
-[Antonio Zerauschek](../people/antonio-zerauschek.md): **"trgovac, bankar, veleposjednik i tvorničar"** — trader, banker, large landowner, and factory owner in interwar **Zara** (Kingdom of Italy). **Hub:** [topics/zara-italy-dalmatia.md](../topics/zara-italy-dalmatia.md). **Addobbati narrative:** [addobbati-dalmatian-habsburg.md](addobbati-dalmatian-habsburg.md).
+## The carpenter's son
 
----
+[Antonio Zerauschek](../people/antonio-zerauschek.md) was born in Zara at noon on 24 June 1889, one of the eight children of a [carpenter](../people/antonio-zerauschek-senior.md) and [Anna Herenda](../people/anna-herenda.md), a seamstress from the island of Pag. The family called him Tonci.
 
-## Interwar Zara — the Italian enclave on the Adriatic
+Zara, now Zadar in Croatia, was then a port of the Austrian empire. The surname came from further north. His grandfather [Giuseppe](../people/giuseppe-zerauschek.md) was born in Carniola, in what is now Slovenia, where it is written Žeravšek or Žeraušek.
 
-After the First World War, the Treaty of Rapallo handed Zara to Italy — an enclave surrounded by the new Yugoslav state, a small Italian-speaking city cut off from its Dalmatian hinterland. Under the *Porto Franco* regime it became a free port, drawing traders, manufacturers, and speculators to a city that was both politically important and commercially peculiar. Italian architectural and cultural trends flowed in; the pre-war Austro-Hungarian fabric was steadily overlaid with Rationalist facades and Italian civic life.
+The stories about the boy begin early. At seven he went fishing when he should have been at school. He learned his trade as a shop boy in Mazzocco's grocery, under a manager known as "old Toni". His daughter [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md) wrote that at sixteen, with his father dead, he ran away to Trieste, and that at thirty he was a millionaire.
 
-Antonio Zerauschek was part of the Italian-speaking urban elite that ran this enclave. His surname suggests Central European roots — likely Slovene or Austrian, a Germanized Slavic form (Žeravšek / Žeraušek) — but his world was Italian Zara: import-export, real estate, hospitality, and manufacturing. He married [Ester Addobbati](../people/ester-addobbati.md), daughter of [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md), connecting two of the city's established civic families. Together they became one of the main private investment partnerships in interwar Zara.
+By New Year 1914 he was the owner of the Buffet Réclame at number 26 on Calle Larga, the main street. A greeting in his name stands beside Girolamo Luxardo's maraschino advertisement in the Trieste newspaper *Il Piccolo*. That same year he took over a café in the suburb of Cereria. Then the war came and spoiled it.
 
-Zara's other great industrial dynasty was the **Luxardo** family, whose maraschino distillery (founded 1821) had by the interwar period become Italy's most important, its harbour-front factory a city landmark. The Addobbatis bridged both families: Ester's great-uncle [Simeone Gilberto Addobbati](../people/simeone-gilberto-addobbati.md) — a Habsburg *Feldmarschalleutnant* — had married **Elisabetta Luxardo** ("Lisette") in 1885. Zerauscheks, Addobbatis, and Luxardos were interlocking parts of the same Italian-Dalmatian civic world.
+## A free port on the Adriatic
 
----
+After the First World War the Treaty of Rapallo gave Zara to Italy. It was a small Italian-speaking city with the new Yugoslavia on every landward side. To keep it alive it was made a free port, outside the Italian customs line, and traders and manufacturers came.
 
-## Široka ulica — Hotel Zerauschek and the Caffè Centrale
+Antonio began by buying and selling. When the war ended everybody was desperate for soap, and he bought a boatload in Naples. It arrived full of sand. In October 1923 a motor sailer, the *Lampo*, was advertised for sale by the firm of Pattiera & Zerauschek, then closing down, with enquiries to A. Zerauschek.
 
-Zerauschek's most visible project was on **Široka ulica** (Calle Larga), the main commercial street. Around **1936** he acquired the **Hotel Bristol** and renamed it **Hotel Excelsior**. Then he went further: he demolished an older building on the same street and commissioned the Trieste architect **Umberto Nordio** to design a new hotel and café complex from scratch. Construction ran from **1937 to 1938**.
+In 1924 he had a money exchange, a food import and export business, a store of petrol and oil, and the Ford agency. The next year he was an insurance agent as well. His office stood on the harbour front, Riva 4 Novembre. His brothers [Giovanni](../people/giovanni-zerauschek.md) and [Giusto](../people/giusit-zerauschek.md) had a carpentry workshop in Calle Catena.
 
-The result — the **Hotel Zerauschek** — was modernist in form, with loggias and stone cladding that acknowledged the city's historic context without imitating it. Below the hotel, the **Caffè Centrale** became Zara's principal meeting place: social, cultural, and commercial life ran through its tables. It was the signature private development of 1930s Zara.
+An obituary written by a fellow exile called him the true d'Artagnan of Zara's industry, a fourth musketeer beside the great liqueur houses of Luxardo, Vlahov and Drioli.
 
-Sources: [Retrozadar — Povijest kavana u Zadru](https://www.retrozadar.com/posts/povijest-kavana-u-zadru) · [source record](../sources/corpus/retrozadar-povijest-kavana-u-zadru/). [Slobodna Dalmacija — Kavane 2. dio](https://slobodnadalmacija.hr/dalmacija/zadar/zadar-plus/povijest-kavana-u-zadru-2-dio-do-drugog-svjetskog-rata-neke-su-se-zadrzale-neke-su-promijenile-naziv-a-neke-su-postale-barovi-1516476) · [web capture](../sources/corpus/slobodna-dalmacija-kavane-zadar-dio-2-curl-mirror/).
+## Ester
 
----
+Antonio was tall, elegant and a strong dancer at the balls of the gymnastic society. Ester's classmates called him *Serpentina*, after a snake with a gold tooth like his, so that the nuns should not know whom they were talking about. *Facilmente el più bel omo de Zara*, his daughter wrote in dialect: easily the handsomest man in Zara.
 
-## Calypso cigarettes — the Manifattura Zaratina Sigarette
+On 30 October 1920 he married [Ester Addobbati](../people/ester-addobbati.md). Her father, [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md), had been a senior official in the Austrian post office. Her family had been citizens of Zara for almost two hundred years, and money was always short with them.
 
-Zara's free-port status placed it outside the Italian customs line. Tobacco manufacture was formally free but supervised by the Italian state monopoly; cigarettes produced there were classified as "foreign" in mainland Italy. Several private manufacturers operated: Greek, Italian, and state-backed. Into this milieu stepped Zerauschek.
+Antonio liked to groan about his wife's people. *I Addobbati! Teste dure!* he used to say: hard heads. Yet in Zara, their daughter remembered, there was no higher compliment than to be called a true Addobbati.
 
-He was first a **founder** of the **Manifattura Tabacchi Orientali** (MTO) — a large state-majority manufacturer on Riva 4 Novembre, producing brands including Delphi, Faro, Lido, Serenissima, and Zara. But he struck out on his own.
+They had four children, [Giuliana](../people/giuliana-zerauschek-rivolta.md), [Fulvia](../people/fulvia-ottilia-antonia-zerauschek.md), [Guido](../people/guido-zerauschek.md) and [Mario](../people/mario-zerauschek.md). The [story of the Addobbati](addobbati-dalmatian-habsburg.md) is told separately.
 
-The **1923 *Guida generale di Trieste*** lists **Zerauschek F.lli Giov. e Giusto** with a **carpentry workshop** on **calle Catena**, the street of the Manifattura that Antonio acquired five years later. For three days in October 1923 *Il Piccolo* carried a sale notice for the motor sailer **Lampo** of **Pattiera & Zerauschek**, a Zara firm then in liquidation, with enquiries to **A. Zerauschek**. The **1914** New Year's *Piccolo* places **Antonio** beside **Girolamo Luxardo**'s maraschino display — earliest press trace. The **1927 Guida** lists him on **riva 4 Novembre** under commissions and agencies and as a money changer.
+## Two uncles
 
-On **27 May 1928** he acquired the **Manifattura Zaratina Sigarette** from **Niccolò Peristeridis**, a Greek-origin tobacco man whose company had started as the **Manifattura Zaratina Tabacchi e Sigarette "N. Peristeridis"** at Calle Giuseppe Sabalich 2, originally producing **Calypso** and **Samos** cigarettes. The Peristeridis family was likely connected to the Fabbrica Tabacchi Turchi "Mustapha" (operating in Zara in the 1920s) and to the Peristeridis & Raftopulos tobacco factory in Durazzo (Albania). The company was renamed Manifattura Zaratina Sigarette in 1922 and moved to Calle Catena 6.
+Ester's uncle Mime was a retired Austrian general, [Simeone Gilberto Addobbati](../people/simeone-gilberto-addobbati.md). In 1885 he had married Elisabetta Luxardo, called Lisette.
 
-Under Zerauschek's ownership the company also absorbed the **Fabbrica Sigarette Diadora** (which had produced the "Diadora" and "Radio" brands) and grew its portfolio: **Calitea, Calypso, Diadora, Flavia, Lampo, Radio, Raminga, Samos, Samos Export, Si**. The *Difesa Adriatica* obituary (1973) says the factories offered **substantial employment** and Zerauschek was remembered with **gratitude** by workers.
+The Luxardos had made maraschino, a clear cherry liqueur, in Zara since 1821. Their great factory of 1913 stood on the harbour, and between the wars theirs was the best-known name in the town. So the carpenter's son now had a Luxardo aunt by marriage. Antonio counted Pietro Luxardo as a friend. One day in February 1941, after a convent lunch for a priest's anniversary, the two of them went home together and slept for three hours.
 
-Fulvia's 1996 memoir recalls the brand list slightly differently — **Calypso, Samos, Samos Export, Si Flaire, Lampo, Rominga** — with the addition of "Si Flaire" (possibly a variant of "Si") and "Rominga" (likely the same brand as "Raminga" in the published sources). "Oriental Tabac came from Bulgaria, Turkey, etc." ([Fulvia memoir](../sources/famhist-nonna-memoir-1996.md).)
+Ester's elder brother Pietro, known as Zio Pieretto, was a doctor. As a young officer in the Austrian army he slapped a superior in the mess. Only the general's influence saved him from a court martial. He died of blood poisoning in Trieste at about thirty. The two uncles have [a story of their own](simeone-addobbati-general-and-diary.md).
 
-A surviving c. 1940 Calypso hinged-box pack — twenty cigarettes, produced by "Manifattura Zaratina Sigarette S.A." — is documented in the zigsam.at Austrian cigarette packet collector's database. Later Calypso packs by Pritchard & Burton (Switzerland, 1960s) and Philip Morris (USA/Germany, 1970s) are unrelated.
+## The old Centrale and the new
 
-The Manifattura Zaratina brands reached Italian cinema — and not as background dressing. In Mario Camerini's *Il Signor Max* (1937), Vittorio De Sica plays Gianni, a poor Roman edicola vendor who impersonates a wealthy count. A **Samos** pack sits on his kiosk counter. When Lauretta (Assia Noris) suspects the count and the vendor are the same man, she picks up the pack and asks: *"Do you smoke this brand?"* Gianni deflects: *"Not normally, but I do for this special occasion..."* The cigarette brand is the **plot mechanism** that tests the dual identity — one of the earliest examples of narrative product placement in European cinema. The Zerauschek family kept a credits page for the film in their Zara album, filed alongside business documents, suggesting they understood the placement as a commercial achievement. See [*Il Signor Max* — Samos on screen](../topics/il-signor-max-1937.md).
+The Caffè Centrale on Calle Larga had opened at six in the evening on 14 November 1891. It glittered with mirrors and chandeliers, and rows of stone women, caryatids, held up its front. Everyone went there. Men played chess and closed bargains with a spoken *Bon, sta ben!* A book of Zara memories lists "Tonci Zerauschek" among them.
 
-Sources: [Guida Trieste 1923 (excerpt)](../sources/guida-trieste-1923-zerauschek-fratelli-excerpt.md) · [Guida 1927](../sources/guida-trieste-1927-zerauschek-commissario-avveri-excerpt.md) · [Il Piccolo, October 1923 sale notice](../sources/piccolo-1923-10-zerauschek-zara-ad-run.md) · [Il Piccolo 1914 Luxardo](../sources/piccolo-1914-01-01-zerauschek-luxardo-ad.md) · [Gazzetta Peristeridis/MZS 1932–33](../sources/gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina.md). [sigaretteitaliane.org — Zara 1920–43](../sources/sigaretteitaliane-zara-1920-43.md) · [zigsam.at — Calypso](../sources/zigsam-at-calypso-cigarette-packs.md). *Difesa Adriatica* obituary (1973): [translation (EN)](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md).
+Antonio bought it and tried to restore it. It was falling to pieces. So, Fulvia wrote, "to everybody's horror" he knocked it down.
 
----
+In 1937 and 1938 a hotel rose in its place, designed by Umberto Nordio, an architect from Trieste, with a new Caffè Centrale on the ground floor. "The Centrale is open, the success has been great," Antonio wrote to Fulvia in November 1941. A modern historian of the town's cafés says it never reached the splendour of the old one. Fulvia, noting the modern style in her album, added five exclamation marks.
 
-## Ausonia — Zadar's "sweetest factory"
+Around 1936 he had also taken over the Hotel Bristol on the waterfront, opened in 1902, and renamed it the Excelsior. Fulvia thought he only leased it. In 1938 he was president of the provincial tourist board.
 
-Beyond tobacco, Zerauschek founded the **Fabbrica Cioccolato e Cacao Ausonia** — a chocolate and cocoa factory in the **Voštarnica** (Ceraria) quarter of Zadar. The neighbourhood developed rapidly after the 1928 bridge over the Jazine inlet connected the old centre to the suburbs; alongside the Ausonia factory, the Zerauschek family erected modern residential and commercial buildings in the area during the 1930s.
+## Calypso and Samos
 
-By **1929** the factory was already **exporting chocolate to Italy and Western European countries**. It won **numerous quality awards** for its products. A 2024 Croatian photo-feuilleton in *Zadarski tjednik* calls Ausonia Zadar's "sweetest factory" — noting that while the city's famous Maraschino liqueur industry is well remembered, few modern residents know that Zadar also had a thriving chocolate manufacturer.
+Tobacco was one trade that prospered in the free port. Cigarettes made in Zara counted as foreign when they were sold in Italy.
 
-A **possible Luxardo connection**: beyond maraschino, the Luxardo company also produced bonbons and confections. A 2011 *Poslovni dnevnik* article about a later Zadar chocolatier suggests that Luxardo may have sourced chocolate from Ausonia — an entirely plausible relationship given the family ties and the small size of the enclave — though this remains unconfirmed.
+Antonio was among the founders of the Manifattura Tabacchi Orientali, a large factory on the harbour in which the Italian state held the majority. He quarrelled with his partners. In the family story he nearly broke a chair over the head of one of them, Bussi, and the two stayed friends.
 
-Sources: [Guida Trieste 1931 — Ausonia excerpt](../sources/guida-trieste-1931-zerauschek-ausonia-excerpt.md) (rag. Vincenzo, representative in Trieste, via Lazzaretto vecchio). [Guida Trieste 1940 — Ausonia excerpt](../sources/guida-trieste-1940-zerauschek-ausonia-excerpt.md). [Zadarski tjednik photo-feuilleton (2024)](../sources/zadarskitjednik-ausonia-tvornica-cokolade.md) · [source record](../sources/corpus/zadarskitjednik-ausonia-tvornica-cokolade/). [Poslovni dnevnik (2011)](../sources/poslovni-hr-2011-ausonia-zadar-zerauschek.md) · [source record](../sources/corpus/poslovni-hr-2011-ausonia-zadar-zerauschek/).
+On 27 May 1928 he bought a smaller firm from a Greek tobacco man, Niccolò Peristeridis. It became the Manifattura Zaratina Sigarette, in Calle Catena, the street of his brothers' workshop. Its leading brands were Calypso and Samos. Others were called Diadora, Flavia, Raminga and Lampo, like the boat.
 
----
+Leaf came from Bulgaria, Turkey and elsewhere in the East. In February 1941 he set off for Ragusa, meaning to go on to Belgrade, and perhaps Sofia, to buy more. "I am not too enthusiastic about the journey," he told Fulvia.
 
-## The agencies and the empire of small businesses
+## "Do you smoke this brand?"
 
-Beyond manufacturing, Zerauschek held commercial agencies for an extraordinary range of goods. Fulvia's 1996 memoir lists them from family memory:
+In 1937 a packet of Samos went into the cinema. The film was *Il Signor Max*, a comedy by Mario Camerini. Vittorio De Sica plays Gianni, who sells newspapers from a kiosk in Rome and passes himself off as a rich count.
 
-- **Ford motors** — cars arrived from America in enormous wooden packing cases. Ford invited Antonio to the United States twice, but the **Titanic** disaster put him off accepting.
-- **Firestone** (tiles), **Frigidaire** (refrigerators), **Telefunken** (radios), **Zenith** (confirmed independently in [Riccardo's 1951 IRO interview](../sources/its-iro-riccardo-zerauschek-1951.md): "his brother who had a representative of Ford, Firestone, Zenith etc.").
-- Later: **Lancia** motors and **DKW** (German cars and motorbikes), **Esso** (petrol).
-- **Assicurazioni Generali di Venezia** — the insurance firm sent an employee to Zara with orders to stay until Antonio agreed to become their agent. It took a week.
-- He held the **monopoly on oil supply** for the town's electricity, which competitors tried and failed to break.
-- A **money exchange office**.
-- An **ice factory** (acquired 1942) — ice delivered in 25-kilo bars by horse-drawn cart, later by truck, all summer long.
-- A **fish cannery** and a **liqueur factory** (name not remembered).
-- He imported **coffee, sugar, flour** and other food staples for local consumption and for provisioning vessels in port.
+Lauretta, played by Assia Noris, begins to suspect that the count and the newspaper seller are the same man. He sits beside her at a table and takes a cigarette from a packet of Samos. She looks hard at him. "Do you smoke this brand?" she asks.
 
-"He was keen on new things and no sooner was invented, than he had to have it." The *Difesa Adriatica* obituary corroborates the picture of a man who held agency lines for "foreign goods (flour, oils, petrol, cars, and similar)."
+"Not normally," says Gianni, "but I do for this special occasion."
 
-His relationship with his workers was paternalistic but genuine. A favourite anecdote: a dock porter called **Vize** insisted on carrying two sacks instead of one — Antonio was always yelling at him to stop. In one of his warehouses near his office ("where he never sat, as he constantly went from one business to the other in his small car"), Antonio kept a female cat called **la Tigre**, a legendary rat hunter. When the cat was pensioned off, Vize was given custody and a monthly allowance. Years later the exchange became a running joke: "Vize, but is it possible?" — "Yes, yes, Paron, it's alive, alive! Shall I bring it here for you to see?" When the family returned to Zara in **1960** and dined at the hotel that had been Antonio's, Vize was among the former employees invited. "I cannot believe it, I cannot believe it, I am dining with you."
+Both of Gianni's selves smoke the same cigarettes, and that is what makes her wonder. He keeps his secret to the end. The family kept a page about the film in their Zara album. "Not bad as an advertising idea," Fulvia wrote beside it. "Who knows how much it cost!" There is more about the scene in [*Il Signor Max*: Samos on screen](../topics/il-signor-max-1937.md).
 
-([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+## Ausonia
 
----
+After the quarrel with his partners Antonio went travelling with Ester. In Dresden he chanced on a chocolate factory that was closing down and bought its machines on the spot. In 1928 he opened his own, the Fabbrica Cioccolato e Cacao Ausonia. The child on its trademark was his son Guido, aged two or three.
 
-## The communist trial — and the workers who refused
+The factory stood in the quarter called Cereria, now Voštarnica, across the inlet from the old town. A bridge built in 1928 opened the quarter up, and the Zerauscheks put up modern houses and shops there in the 1930s.
 
-When the Yugoslav communists occupied Zara, Antonio was taken to trial *in absentia* for "exploitation of his workers." They could not find a single worker willing to testify against him. Some were beaten — and still refused. The charge was changed to selling factory products to the enemy: "Italian town — Italian Nonno, Italian cigarettes smoked by Italian soldiers. It is all a joke if it wasn't that…" Fulvia described it as the only instance she knew in the history of Yugoslav occupation "where nobody got chopped to pieces — only beaten." ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+By 1929 Ausonia was selling chocolate to Italy and western Europe. It won prizes for quality. A Mr Pollack, who was Jewish and taught Guido to ride, wrote its English letters to America, and Vincenzo Crassi, an accountant, represented it in Trieste.
 
----
+On St Lucy's Day, in December, Antonio sent chocolates filled with rosolio, a sweet liqueur, to every school in Zara. In 2024 a Croatian newspaper remembered Ausonia as the city's "sweetest factory". Few people in Zadar, it said, knew that it had ever been there.
 
-## War, exile, and memory
+## Anything new
 
-Allied bombing devastated Zara in 1943–44. The Zerauschek factories, the Luxardo distillery, and much of the city were left in ruins. At the end of 1944 German troops withdrew and Yugoslav forces occupied Dalmatia. The Italian population fled into exile — to Trieste, Rome, Australia, the Americas — but too many were killed. Among the dead were **Nicolò II Luxardo** and his wife **Bianca**, wantonly drowned by the occupiers. The city passed to Yugoslavia; Italian families who had lived there for generations dispersed across Italy and beyond.
+"He was keen on new things," Fulvia wrote, "and no sooner was invented, than he had to have it."
 
-### Riccardo's escape: Lošinj, Silba, and the Opera
+He was the agent for Ford. The cars came from America in enormous wooden cases, and the wood went into a pavilion beside his tennis court. Ford twice invited him to America, but the loss of the *Titanic* had put him off the crossing. He sold Firestone tyres, Frigidaire refrigerators, Telefunken and Zenith radios and Esso petrol, and later Lancia cars and DKW cars and motorbikes.
 
-Antonio's youngest brother [Riccardo](../people/riccardo-zerauschek.md) ("Zio Ginco") had worked as his **procurator** — legal agent for the Ford, Firestone, and Zenith agencies — but was not a business partner. In **January 1944**, to avoid being mobilized by the Germans, Riccardo escaped with his family to the island of **Lošinj Grande** (Lussingrande). When the danger increased, they moved to **Silba** (February 1945). After returning to Zara in April 1945, Riccardo found work as a **singer with the Opera at Split and Zagreb**. In **April 1947** he obtained a permit from the Yugoslav municipal authority on the pretext of continuing his singing studies in Italy. He left for **Trieste** and never returned, opting to retain Italian citizenship.
+The insurance firm Assicurazioni Generali sent a man to Zara with orders to stay until Antonio agreed to be its agent. It took a week.
 
-His IRO displaced persons file (ITS Nr. S-1920, Trieste, 1951) records his political statement: "He hated the Faschism and Nacism as well as communism. He has been born as free man and wants to be and to live in freedom." At the time of filing he was jobless and seeking emigration to the USA or Canada. His wife was **Tatiana née Machiedo** — a Dalmatian Italian family, not Serbian as Fulvia later recalled — and they had three children born in Zara: Nora (1933), Renato (1934), and Luciano (1939).
+He supplied the oil for the town's power station. Others tried to take the business and failed. Captain Veldrich brought the oil in by sea, and in spite of the weather the town was never once left in the dark.
 
-"As a non-partner he escaped the fate of the Luxardo brothers, who were murdered" — among them Nicolò II and his wife Bianca, drowned by the Yugoslav occupiers. ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md); [Luxardo company history](../sources/luxardo-history.md).)
+He imported coffee, sugar and flour for the town and for passing ships. He had a fish cannery and a liqueur factory. In 1942 he bought an ice factory, whose 25-kilo bars went round the streets by horse and cart, and later by truck, all summer long.
 
-The Manifattura Zaratina Sigarette — partly destroyed by the bombing — was **confiscated** by the Yugoslav authorities. The company attempted to reconstitute itself in Italian territory, convening its shareholders' assembly in **Florence**. The assembly voted to transform into a *società a responsabilità limitata* (s.r.l.), but the **Tribunale di Firenze annulled** the resolution and the company ceased to exist. The Ausonia chocolate factory was likewise shut down by the incoming Yugoslav authorities; no chocolate was produced in Zadar again for **82 years**, until a new artisan enterprise in 2011.
+## The people who worked for him
 
-### The September 1943 armistice
+Antonio wanted to give work to everybody. Once he had hired a man he demanded the most from him, and he knew every one of them, from the directors down to the porters. He was hardly ever at his desk. All day he drove from one business to the next in a small car.
 
-Antonio survived because he happened to be in Italy. He had bought a house on the mainland "just in case things went badly," and was returning from a two-week holiday. He was in **Trieste**, at the hotel, waiting for his boat back to Zara, when the radio announced that Italy had changed sides. In the same hotel was the **General commanding the Trieste army** — Antonio knew him. The two spent three days wondering what would happen. The General waited for orders that never came. Eventually Antonio telephoned his brother **Ginco** (Riccardo) in Zara, who told him the Germans had taken over and suggested he stay in Italy. "This probably saved his life — in fact, saved his life, full stop." ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+One porter, Vize, would carry two sacks when he should have carried one, and Antonio was always shouting at him to stop. In a storehouse near the office lived a female cat called la Tigre, the Tigress, a wonderful hunter of rats. When she grew old Antonio pensioned her off. Vize was to look after her, with a monthly allowance.
 
-### Florence and the failed restart
+The years went by and the allowance went on. "Vize, but is it possible?" Antonio would ask. "Yes, yes, Paron, it's alive, alive! Shall I bring it here for you to see?"
 
-Antonio and Ester Zerauschek settled in **Florence**. He sold a **210-hectare (420-acre) farm** in the Apennines near **Faenza** and bought into **INCAS**, a chocolate factory in Florence — an attempt to continue "as his from father for his father." But the venture failed. Ferrero's cheaper products were shaking the Italian chocolate market. Fulvia believed he made a strategic mistake: "He settled in Florence, a foreign town, instead of somewhere in Veneto, more like home, more in the middle of people he knew and who knew him. He said once, if I tell somebody here what I did, what I owned, what happened, they do not believe me. In short, fish out of water."
+Ester's sister Vittoria was his secretary for twenty-five years. At fifty she became a nun, and she rose to be Sister Superior of the English Ladies' convent at Rovereto.
 
-The Italian government's compensation scheme for the **350,000 refugees** (20,000 from Zara) was proportional and punitive: "You lost ten, have five; lost a hundred, have ten; lost two billion, have a hundred." It came in drops — "never enough at once to start a business." The scheme was eventually declared unconstitutional and scrapped, but by then Antonio was already dead. ([Fulvia memoir, 1996](../sources/famhist-nonna-memoir-1996.md).)
+## Three days in Trieste
 
-Ester died first. Antonio followed in **February 1973**, aged 84. The *Difesa Adriatica* obituary — published in the community's exile newspaper, issue dated 25 March–3 April 1973 — presented him as a central figure in Zara's commercial and industrial life between the wars, and recorded the forced abandonment of the city under Allied bombing. A parallel death notice appeared in ***Il Piccolo* di Trieste** (3 March 1973): *serenamente lontano dalla sua Zara*, dated Firenze, 28 February 1973 — [reference](../sources/corpus/piccolo-1973-03-03-antonio-zerauschek-obituary/). The **Gazzetta Ufficiale** (7 Apr 1938) had earlier listed him as **presidente E.P.T.** for Zara — [source card](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md).
+In July 1943 Antonio [bought a house](zerauschek-villa-callas-sirmione.md) at Sirmione, on Lake Garda, "just in case things went badly". Early in September, after two weeks' holiday, he was on his way home. He was in his hotel in Trieste, waiting for the boat to Zara, when the radio announced that Italy had changed sides.
 
-They are buried together. The [grave slab](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png) in Florence reads Ester Addobbati Zerauschek, Antonio Zerauschek, and Giuliana Zerauschek Rivolta.
+The general commanding the army in Trieste was staying in the same hotel, and Antonio knew him. For three days the two men wondered what would happen. The general was waiting for orders. None came.
 
-**Italian transcript + English:** [translation (EN)](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md) · [transcription (IT)](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/transcription-antonio-zerauschek-obituary-1973.it.md) · **Source record:** [difesa-adriatica-1973-antonio-zerauschek-obituary](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/) · [JPEG scan](../media/docs/Difesa%20Adriatica%201973%20Antonio%20Zerauschek%20obituary%20Zara%20Florence.jpeg).
+At last Antonio telephoned his youngest brother, [Riccardo](../people/riccardo-zerauschek.md), called Zio Ginco, in Zara. The Germans had taken the town, Riccardo said. He would be better off staying in Italy.
 
----
+"This probably saved his life," Fulvia wrote, "in fact, saved his life, full stop."
 
-## Sources and records
+On 14 October he wrote to her from Sirmione. The news from Zara was not too good. Their flat was said to have been requisitioned. Patience, he told her: better that than ruined or burned.
 
-- [Polito IRIS — *Adaptive cities* (PDF)](https://iris.polito.it/retrieve/96922d26-0179-45d6-931f-59f0c3df199f/Adaptive%20cities_volume%20completo.pdf) · [source record](../sources/corpus/polito-iris-adaptive-cities-volume-completo/)
-- [Luxardo — company history (luxardo.it)](https://www.luxardo.it/history/) · [source record](../sources/corpus/luxardo-history/)
-- Parish and civil images: [media/collections/zerauschek/](../media/collections/zerauschek/)
-- Related topic: [Zara interwar architecture and hotels](../topics/zadar-interwar-hotels.md)
+## The bombs
+
+A few weeks after that telephone call the Allies began to bomb Zara. Raid followed raid through the winter of 1943 and into 1944, and most of the old city was destroyed. The Luxardo distillery was almost completely ruined.
+
+Antonio's office at the port, with its store of oil, burned for three days. Safes and money melted. The cigarette factory was partly destroyed, and the new hotel on Calle Larga was damaged. The family's own house was looted after the first raids. Its big Aga cooker, ordered specially from Genoa, was said to have stuck on the stairs for months.
+
+The first German officer lodged there had "walked on egg shells". The second, drunk, wrecked the lot.
+
+At the end of 1944 the Germans withdrew and Yugoslav forces took the city. Most of the Italians left, for Italy, Australia and the Americas. Some were killed. Pietro Luxardo was taken away and never seen again. His brother Nicolò and Nicolò's wife Bianca were drowned.
+
+## Riccardo sings his way out
+
+Riccardo had managed the Ford, Firestone and Zenith agencies for his brother. He was an employee and never a partner, and Fulvia believed that this saved him from the fate of the Luxardos.
+
+In January 1944, to avoid being called up by the Germans, he took his wife, [Tatiana Machiedo](../people/tatiana-machiedo.md), and their three children to the island of Lošinj. When the danger grew they moved to a smaller island, Silba. They returned to Zara in April 1945. Riccardo then found work as a singer with the opera at Split and Zagreb.
+
+In April 1947 he was given leave to continue his singing studies in Italy. The studies were a pretext. He crossed to Trieste and did not go back.
+
+In 1951, out of work and hoping for America or Canada, he was interviewed for the International Refugee Organisation. The clerk wrote in English: "He hated the Faschism and Nacism as well as communism. He has been born as free man and wants to be and to live in freedom." He died in Trieste on 13 February 1978.
+
+## No witness
+
+In Zara the new authorities put Antonio on trial in his absence, for exploiting his workers. They could not find one worker willing to testify against him. Some were beaten, and still refused. "What a courage on their part," Fulvia wrote, "and what a glory for Nonno!"
+
+The charge was changed to selling the goods of his factories to the enemy: Italian cigarettes, smoked by Italian soldiers. In the family's account he was sentenced to eight years' hard labour. The cigarette factory was confiscated and Ausonia was shut down.
+
+He went back with Fulvia and David in August 1961. The sentence still stood, and the British consul was among those who advised against it. *Mi non go paura: non ghe go mai fatto mal a nessun!* he answered. I am not afraid: I never did anyone any harm.
+
+His old workers ran to him on the quay calling *Paròn! Paròn!* That evening they dined with him in the hotel that had been his. Vize was among them. "I cannot believe it, I cannot believe it," he kept saying. "I am dining with you."
+
+## A fish out of water
+
+Antonio and Ester settled in Florence, at Viale Mazzini 60. The cigarette company tried to begin again there. Its shareholders voted to turn it into a limited company, the court of Florence annulled the vote, and that was the end of it.
+
+He sold a farm of 210 hectares near Faenza and bought into INCAS, a chocolate factory in Florence. It failed. Ferrero's cheaper products were shaking the whole trade, and his old workers were scattered.
+
+There were 350,000 refugees from the lost territories, 20,000 of them from Zara, and compensation came in drops. As Fulvia told it, a man who had lost ten was given five, one who had lost a hundred was given ten, and one who had lost two thousand million was given a hundred. The scheme was struck down as unconstitutional, but by then Antonio was dead.
+
+She thought he should have settled in the Veneto, among people who knew him. "If I tell somebody here what I did, what I owned, what happened," he once told her, "they do not believe me." She called him a fish out of water.
+
+Ester died on 13 September 1971. "It seems more and more impossible to me that my good Ester has left me," he wrote that November.
+
+## The hill above Florence
+
+Antonio died in Florence on 28 February 1973, at the age of eighty-three. *Il Piccolo* announced that he had passed away *serenamente lontano dalla sua Zara*, peacefully, far from his Zara. The exiles' newspaper *Difesa Adriatica* gave him a long obituary, and remembered how grateful his workers had been to him.
+
+He is buried with Ester in the cemetery of the Porte Sante, beside the church of San Miniato al Monte, on the hill above the city. Their daughter Giuliana joined them in 2000. The slab gives her birthplace and her parents' as Zara.
+
+The Bristol had become the Hotel Zagreb. When his great-nephew Valter, Bruno's son, went there in 1988, the man at the desk read the surname in the passport and looked him up and down with contempt.
+
+No chocolate was made in Zadar from the closing of Ausonia until 2011, when a craftsman named Dubravko Vitlov started again.
+
+## Evidence
+
+### The family's own accounts
+
+- Fulvia's memoir, 1996: [summary](../sources/famhist-nonna-memoir-1996.md) and [text](../sources/corpus/famhist-nonna-memoir-1996/extracted.pdf.md). It is the source for the soap, the agencies, Vize and the cat, the days in Trieste, the trial, INCAS and the compensation. The typescript reads "Firestone – tiles"; the family album has American tyres.
+- Fulvia's albums: [Certi Ricordi](certi-ricordi.md) and [its record](../sources/certi-ricordi-zerauschek-addobbati.md). The albums give the boyhood, the nickname, the quarrel with Bussi, the Dresden machines and the visit of 1961. The memoir puts the visit in 1960. [David Lewis's diary](../sources/corpus/david-lewis-diaries-1960-1961/transcription.md) has them arriving on 3 August 1961 and sleeping at the "Zagreb Hotel, formerly Bristol".
+- [Antonio's letter from Sirmione, 14 October 1943](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141043.jpg), and [his other letters to Fulvia](../media/docs/correspondence/antonio-ester-to-fulvia/).
+- [Letters from Bruno Zerauschek, 1993](../media/docs/zerauschek-family/AZ%20family/Bruno%201994/BrunoZer0193-01.jpg).
+
+### Obituaries and registers
+
+- *Difesa Adriatica*, issue dated 25 March–3 April 1973: [English translation](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/translation-antonio-zerauschek-obituary-1973.en.md), [Italian text](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/transcription-antonio-zerauschek-obituary-1973.it.md), [full record](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/) and [scan](../media/docs/Difesa%20Adriatica%201973%20Antonio%20Zerauschek%20obituary%20Zara%20Florence.jpeg). It gives his age as 84. He would have been 84 that June.
+- *ZARA*, 1973, the source for Mazzocco's grocery, d'Artagnan and St Lucy's Day: [English translation](../sources/corpus/andaz-zara-1973-antonio-zerauschek-obituary/translation-antonio-zerauschek-obituary-andaz-1973.en.md).
+- *Il Piccolo*, 3 March 1973, dated Florence, 28 February: [death notice](../sources/corpus/piccolo-1973-03-03-antonio-zerauschek-obituary/).
+- [Birth of Antonio, 1889](../sources/corpus/1889-birth-antonio-zerauschek-jr-zara/reference.md), [marriage of his parents, 1878](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md) and [marriage of his grandparents, 1850](../sources/corpus/1850-marriage-zerauschek-guerino-zara/reference.md), which gives Carniola as his grandfather's birthplace.
+- [Grave slab in Florence](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png) and [Zerauschek family scans](../media/collections/zerauschek/).
+
+### Business in Zara
+
+- New Year greeting, [*Il Piccolo*, 1 January 1914](../sources/piccolo-1914-01-01-zerauschek-luxardo-ad.md); sale of the *Lampo*, [*Il Piccolo*, 26–28 October 1923](../sources/piccolo-1923-10-zerauschek-zara-ad-run.md).
+- Trieste commercial guides: [1923](../sources/guida-trieste-1923-zerauschek-fratelli-excerpt.md), [1924](../sources/guida-trieste-1924-zerauschek-ufficio-cambio-excerpt.md), [1925](../sources/guida-trieste-1925-zerauschek-fratelli-excerpt.md) and [1927](../sources/guida-trieste-1927-zerauschek-commissario-avveri-excerpt.md).
+- President of the tourist board (E.P.T.): [*Gazzetta Ufficiale*, 7 April 1938](../sources/gazzetta-ufficiale-1938-04-07-zerauschek-ept-zara.md).
+- Cafés and hotels: Retrozadar, [web page](https://www.retrozadar.com/posts/povijest-kavana-u-zadru) and [saved copy](../sources/corpus/retrozadar-povijest-kavana-u-zadru/); *Adaptive cities*, [volume](https://iris.polito.it/retrieve/96922d26-0179-45d6-931f-59f0c3df199f/Adaptive%20cities_volume%20completo.pdf) and [saved copy](../sources/corpus/polito-iris-adaptive-cities-volume-completo/). Calle Larga is Široka ulica in Croatian. The new building was known as the Hotel Zerauschek.
+- Cigarettes: [history of the Zara factories](../sources/sigaretteitaliane-zara-1920-43.md), [the Peristeridis trademark, 1932–33](../sources/gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina.md) and [a Calypso packet of about 1940](../sources/zigsam-at-calypso-cigarette-packs.md).
+- Chocolate: Trieste guides of [1931](../sources/guida-trieste-1931-zerauschek-ausonia-excerpt.md) and [1940](../sources/guida-trieste-1940-zerauschek-ausonia-excerpt.md); *Zadarski tjednik*, 2024, [summary](../sources/zadarskitjednik-ausonia-tvornica-cokolade.md) and [saved copy](../sources/corpus/zadarskitjednik-ausonia-tvornica-cokolade/); *Poslovni dnevnik*, 2011, [summary](../sources/poslovni-hr-2011-ausonia-zadar-zerauschek.md) and [saved copy](../sources/corpus/poslovni-hr-2011-ausonia-zadar-zerauschek/). *Poslovni dnevnik* calls Antonio *trgovac, bankar, veleposjednik i tvorničar*: trader, banker, great landowner and factory owner. It thinks the Luxardos probably used his chocolate in their sweets, which no record confirms.
+
+### The war and after
+
+- The Luxardos: [company history](https://www.luxardo.it/history/), [saved copy](../sources/corpus/luxardo-history/) and [summary](../sources/luxardo-history.md).
+- [Riccardo's refugee file, Trieste 1951](../sources/its-iro-riccardo-zerauschek-1951.md), numbered S-1920, which confirms the Ford, Firestone and Zenith agencies, and [the notice of his death](../sources/piccolo-1978-02-14-riccardo-zerauschek-obituary.md).
+
+## Related
+
+- [Antonio Zerauschek](../people/antonio-zerauschek.md) and [Ester Addobbati](../people/ester-addobbati.md)
+- [Villa Ester to Villa Callas](zerauschek-villa-callas-sirmione.md)
+- [The Addobbati, from Bergamo to Zara](addobbati-dalmatian-habsburg.md)
+- [Zara and Italian Dalmatia](../topics/zara-italy-dalmatia.md)
+- [Zara's hotels between the wars](../topics/zadar-interwar-hotels.md)
+- [The exile of the Italian Dalmatians](../topics/esuli-dalmati-zara-exile.md)

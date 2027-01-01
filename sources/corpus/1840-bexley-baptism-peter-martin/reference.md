@@ -15,7 +15,7 @@
 | Batch number | C16526-1 |
 | FamilySearch Place ID | 2974299 |
 
-**FMP transcript:** [R_870887198](https://www.findmypast.co.uk/transcript?id=R_870887198)
+**FMP transcript:** [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=R_870887198)
 
 **Linked people:**
 - [Peter Martin](../../../people/peter-martin-i596.md) (I596) — the baptised child

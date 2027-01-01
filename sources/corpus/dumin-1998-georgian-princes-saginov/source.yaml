@@ -8,6 +8,9 @@ fetches:
   at: '2026-06-19T08:36:00Z'
   note: "Excerpt printed pp. 197–200 (PDF pages 202–205 of IA text-layer file); full volume ~36 MB."
   media_reference: media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf
+- kind: image
+  at: '2027-01-01T00:00:00Z'
+  note: "Akty, vol. 5 (1873), p. 466, archive.org aktysobrannyekavkazskojarheografichesko43: lists of nobles in the Kakheti rising of 1812."
 files:
   media_reference: media/docs/internet-archive/saginian/dumin-chikovani-1998-vol4-saginov-pp202-205.pdf
   reference: reference.md

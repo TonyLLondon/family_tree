@@ -18,54 +18,64 @@ portrait: "media/images/portraits/ester-addobbati-passport-1964.jpg"
 
 # Ester Addobbati
 
-Ester was born into one of the old **Addobbati** households of Italian Dalmatia—the pen-and-ink respectability of the Habsburg post, parish weddings at the **Basilica Metropolitana**, and a family habit of working for a living when the "better" families thought they should not. She married the younger **Antonio Zerauschek**, who would become the public face of interwar Zara: hotels at the centre of the city, cigarette papers and chocolate factories at its industrial edge, a life measured in employment and skylines. Her name is on **Villa Ester** at Sirmione, the refuge on Lake Garda that her husband bought and named for her—a small, stubborn poetry against exile.
+Ester Addobbati of Zara was the wife of [Antonio Zerauschek](antonio-zerauschek.md), who ran hotels and factories in the city between the wars, and the mother of [Fulvia](fulvia-ottilia-antonia-zerauschek.md). The people who had worked for the couple remembered her as "questa figura di donna, madre e sposa esemplare, intelligente e buona": an exemplary woman, mother and wife, intelligent and good.
 
-She was mother to [Fulvia Ottilia Antonia Zerauschek](fulvia-ottilia-antonia-zerauschek.md) and the other children of that marriage. She died in **Florence** on **13 September 1971**, four days after being admitted to the **Arcispedale di Santa Maria Nuova**, in a private room under **Prof. Tonelli** (Ward 16). Her husband's obituary in *Difesa Adriatica* (1973), speaking from the Italian exile community, treats her loss as the wound that never closed: Antonio, it suggests, folded something essential when she left him.
+## Zara
 
-The Zaratini community mourned her in their own way. In *ZARA* (A.N.D.A.Z., January 1972), former Zerauschek employees published a collective tribute: they remembered "questa figura di donna, madre e sposa esemplare, intelligente e buona, spoglia di qualsiasi frivolezza e superbia" — this figure of an exemplary woman, mother and wife, intelligent and good, free of any frivolity or arrogance — who with her husband had offered many Zaratini work and serenity, rising "al primo posto nell'attività industriale zaratina." Even as a shy woman, they wrote, her noble and generous heart showed through.
+She was born in Zara on 16 May 1896, a daughter of [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Ottilia Boara](ottilia-anna-vincenza-boara.md). Dalmatia was then part of Austria-Hungary. The family had been citizens of Zara since 1733.
 
-## Life
+She was taught by the English Ladies, an order of teaching nuns, in [the Liceo e Convitto San Demetrio](../media/docs/fulvia-lewis-photos/zara-album-01/zara-views/Sch-01.jpg). Fulvia, who went to school in the same building under Dominican sisters, wrote on the postcard: "Nonna's Convent school under the 'English Sisters'". In [her album](../stories/certi-ricordi.md) she adds that Ester was expelled "per aver insistito a dire la verità", for insisting on telling the truth.
 
-Ester spent her first years in **kingdom-era Zara** (now Zadar, Croatia), anchored to [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md). On **30 October 1920** she married [Antonio Zerauschek](antonio-zerauschek.md) in the same civic world her parents had documented in ink and wax. The remainder of her life tracks the family's move from Dalmatian grandeur to Italian refuge.
+On 30 October 1920 she married Antonio Zerauschek. They had four children.
 
-In Zara she was the family's **anchor correspondent**: Antonio's letters to their daughters explain that he rarely wrote because Ester covered everything — she wrote in his presence, read the children's letters aloud at the dinner table, and relayed all news so comprehensively that "non mi resta nulla, sai è proprio un egoista" (Mar 1936). By **November 1940** she was active with the **San Vincenzo de' Paoli** charity in Zara. During the war she planned the logistics of collecting the children ("i merli e la merla") from their various boarding schools for the holidays.
+## The family's letter writer
 
-In **December 1949** the **Ministero dell'Africa Italiana** issued her a *lasciapassare* (No. 20749, 22 December 1949) to travel to **Tripoli, Libya** — joining her daughter [Fulvia](fulvia-ottilia-antonia-zerauschek.md) and son-in-law [David John Lewis](david-john-lewis.md) during his service in the **British Administration of Tripolitania**. She held Italian passport No. **3137475/P** (issued 20 June 1964), in the name **Addobbati Ester in Zerauschek**.
+Antonio seldom wrote to the children at boarding school, because Ester told them everything. She wrote in his presence and read their letters aloud at the dinner table. "Non mi resta nulla, sai è proprio un egoista," he complained [in March 1936](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ200336-01.jpg): nothing is left for me, you know, she is a real egoist. [A line later](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ200336-02.jpg) he took it back, still joking: "No no Fulle stavo dicendo una bugia", no, no, I was telling a lie. She was always asking him why he did not write to his daughters.
 
-Her last days were in **Florence**: admitted to the **Arcispedale di Santa Maria Nuova** on **9 September 1971**, she died on **13 September 1971**. Her husband survived her by eighteen months, dying on 28 February 1973. They lie together in the **Zerauschek tomb** at the **Cimitero delle Porte Sante** beside the basilica of **San Miniato al Monte**, overlooking Florence.
+One of her own letters, [of 3 December 1936](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ031236-01.jpg), is full of Fulvia's health, Christmas plans and moving house.
+
+[In November 1940](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141140-01.jpg) she was working with the San Vincenzo de' Paoli charity in Zara. [In May 1942](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ060542.jpg) she was already planning how to collect "i merli e la merla", the blackbirds, from their schools for the holidays.
+
+## Italy
+
+In July 1943 Antonio bought a house at Sirmione, on Lake Garda, and named it [Villa Ester](../stories/zerauschek-villa-callas-sirmione.md). That September the couple were on the mainland when the Germans occupied Zara, and they lost almost everything there. By 1951 they were living in Florence.
+
+On 5 December 1949 the Ministry for Italian Africa in Rome issued her [a travel pass to Tripoli](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-01.jpg), in Libya. Fulvia was there with her husband, [David John Lewis](david-john-lewis.md), who served in the British administration of Tripolitania. The stamps follow her journey. She sailed from Naples on 21 December and was let into Tripolitania on Christmas Eve, for two months. On 28 February 1950 she flew from Castel Benito, the airport of Tripoli, to Catania. The pass says that she was 1.60 metres tall, with black eyes and brown hair.
+
+She travelled further in 1962, to see Fulvia in Northern Rhodesia. She landed at Beira, in Mozambique, on 22 July, and Fulvia and [Mario](mario-zerauschek.md) met her there. They [reached Lusaka](../media/docs/david-john-lewis-diaries/diary-1962-july-23-25-nonna-mario-grazia-arrive.jpg) on the 25th at nine at night, with Mario's wife Grazia and a broken windscreen, and on the 30th went on to Livingstone, by the Victoria Falls. On 29 August the three of them were [at Luxor](../media/docs/certi-ricordi/Nonna126.jpg), in Egypt, on the way home. "Grazie di tutto e tutto bene finora," she wrote on a postcard: thank you for everything, and all well so far. Fulvia added in her album that her mother never did get to the Arctic Circle, as she had wanted. The Governor and Lady Hone sent her [an invitation to Government House](../media/docs/certi-ricordi/Nonna123.jpg) in Lusaka for 18 October.
+
+In June 1964, at sixty-eight, she took out [a new passport](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-04.jpg). By hand the clerk added Egypt, Aden, Tanganyika, Mozambique, Rhodesia, South Africa and Angola to the countries of Europe. Six days later she left Genoa [on a cruise](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-06.jpg) in the *Franca C.*, and was back on 5 July. In January 1970 the passport was extended to 1974, for every country that Italy recognised.
+
+## Death
+
+Ester was in the hospital of Santa Maria Nuova in Florence by 9 September 1971, in a private room in Professor Tonelli's ward. She died on 13 September, aged seventy-five. She lies with Antonio, who died on 28 February 1973, in the Zerauschek tomb at the Cimitero delle Porte Sante, beside San Miniato al Monte.
+
+[In January 1972](../media/docs/zerauschek-family/EZ%20Cert/ANDAZ-0172.jpg) former employees published a tribute in *ZARA*, a paper for exiles from the city. They called her "spoglia di qualsiasi frivolezza e superbia", free of any frivolity or arrogance. With her husband she had given many people work and peace of mind, and had risen "al primo posto nell'attività industriale zaratina", to first place in the industry of Zara. Everyone who worked for them had been treated in a way that was "veramente famigliare e spontaneamente signorile", truly like family and naturally gracious. She was shy, they wrote, and her noble and generous heart showed through. The paper added that all Zara stood beside Antonio and the children, as it would have done at home.
+
+[Antonio's obituary](../sources/corpus/difesa-adriatica-1973-zerauschek-obituary/), in *Difesa Adriatica*, speaks of her death as a blow from which he did not recover.
 
 ## Family
 
-- Parents: [Pietro Pio Addobbati](pietro-pio-addobbati.md); [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md).
-- Husband: **Cav.** [Antonio Zerauschek](antonio-zerauschek.md) (the title *cavaliere* appears in the employees' tribute).
-- Children: [Fulvia Ottilia Antonia Zerauschek](fulvia-ottilia-antonia-zerauschek.md), [Giuliana Zerauschek](giuliana-zerauschek-rivolta.md) (m. Carlo Enrico Rivolta), Guido Zerauschek, Mario Zerauschek.
+- Parents: [Pietro Pio Addobbati](pietro-pio-addobbati.md) and [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md)
+- Husband: [Antonio Zerauschek](antonio-zerauschek.md), called *cavaliere* in the employees' tribute
+- Children: [Giuliana](giuliana-zerauschek-rivolta.md), who married Carlo Enrico Rivolta; [Fulvia](fulvia-ottilia-antonia-zerauschek.md); [Guido](guido-zerauschek.md); and [Mario](mario-zerauschek.md)
+
+## Photographs
+
+- As a girl in Zara, about the 1900s: [in profile, with a lace collar](../media/docs/fulvia-lewis-photos/zara-album-01/nonna-ester/Nonna-Ester01.jpg), and [standing in a dark coat](../media/docs/fulvia-lewis-photos/zara-album-01/nonna-ester/Nonna-Ester02.jpg). The profile may show one of her sisters.
+- [The Addobbati family](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddoFam.jpg), about 1916 to 1920, captioned "Otilia e Piero Addobbati and Vittoria, Pietro, Ester, Beatrice, Noemi, Elsa e Irma — Nonna". The parents are seated and the children stand.
+- "Zie Addobbati", the sisters outdoors in Zara in the 1920s or 1930s: [three snapshots](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/ZieAddobbati-01.jpg) and [a second group](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/ZieAddobbati-02.jpg).
+- [Her portrait from the 1964 passport](../media/images/portraits/ester-addobbati-passport-1964.jpg), used on this page.
 
 ## Evidence
 
-- **Funeral card (13 Sep 1971):** [EZ130971-01.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZ130971-01.jpg) — portrait photograph; "Ester Addobbati Zerauschek / ZARA 16 maggio 1896 — FIRENZE 13 settembre 1971." [EZ130971-02.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZ130971-02.jpg) — cover.
-- **Hospital visitor pass (9 Sep 1971):** [EZVisit090971.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZVisit090971.jpg) — "Arcispedale di Santa Maria Nuova e Stabilimenti Riuniti di Firenze; Tessera di ingresso rilasciata alla famiglia del degente ZERAUSCHEK; ricoverato in camera riservata presso il Reparto PROF. TONELLI 16; Firenze, li 9-9-1971; VALIDA PER 10 GIORNI." Handwritten annotation at top: "Nonna dies 13/09/06" [family note, year meant as 1971].
-- **Zerauschek tomb (Cimitero delle Porte Sante, San Miniato al Monte, Florence):** [EZTomb1971.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZTomb1971.jpg), [AZ&EZTomb-1973.jpg](../media/docs/zerauschek-family/San%20Miniato/Tomb/AZ%26EZTomb-1973.jpg) — white marble tombs in the prestigious hillside cemetery.
-- **Employees' obituary (*ZARA*, A.N.D.A.Z., Anno XX, N. 1, Gennaio 1972):** [ANDAZ-0172.jpg](../media/docs/zerauschek-family/EZ%20Cert/ANDAZ-0172.jpg) — "ESTER ZERAUSCHEK ADDOBBATI avvenuta a Firenze nel mese di settembre." Collective tribute from former employees praising her as exemplary, intelligent, unassuming; mentions her husband as "cav. Antonio Zerauschek."
-- **Lasciapassare to Tripoli, Libya (22 Dec 1949):** [EZPass051249-01.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-01.jpg) (cover — Ministero dell'Africa Italiana), [EZPass051249-02.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-02.jpg) (interior — No. 20749, a destinazione Tripoli (Libia), rilasciato a Zerauschek Ester). Remaining pages: [03](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-03.jpg)–[06](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-06.jpg).
-- **Italian passport (20 Jun 1964):** [EZPPort200664-01.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-01.jpg) (cover), [EZPPort200664-02.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-02.jpg) (No. 3137475/P; "Addobbati Ester in Zerauschek"). Remaining pages: [03](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-03.jpg)–[06](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-06.jpg).
-- **Visiting card (1943):** [EZCard1943.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZCard1943.jpg) — "Ester Zerauschek / Zara."
-- **Visiting card (1943, verso):** [EZCard1943B.jpg](../media/docs/zerauschek-family/EZ%20Cert/EZCard1943B.jpg).
-- [Grave slab — Florence, Ester Addobbati / Antonio / Giuliana Zerauschek Rivolta](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png).
-- **Antonio to Fulvia, 20 Mar 1936 (Zara):** [AZtoFZ200336-01.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ200336-01.jpg) — "non mi resta nulla, sai è proprio un egoista": Antonio explains he rarely writes because Ester relays everything, reading the children's letters aloud at the dinner table.
-- **Antonio to Fulvia, 14 Nov 1940 (Zara):** [AZtoFZ141140-01.jpg](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141140-01.jpg) — Ester active with the **San Vincenzo de' Paoli** charity; managing the children's boarding-school holiday logistics.
-- Zara context: [stories/zerauschek-zadar.md](../stories/zerauschek-zadar.md) · [media/collections/zerauschek/](../media/collections/zerauschek/).
-- Addobbati narrative: [stories/addobbati-dalmatian-habsburg.md](../stories/addobbati-dalmatian-habsburg.md).
-- **Tree id:** **I15**.
-
-### Zara album (pre-marriage album 01)
-
-- **Young portrait, Zara (c. 1900s):** [Nonna-Ester01.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/nonna-ester/Nonna-Ester01.jpg) — elegant Victorian-era studio profile in lace collar. [Nonna-Ester02.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/nonna-ester/Nonna-Ester02.jpg) — standing portrait in dark coat.
-- **Addobbati family group (c. 1916–1920):** [PAddoFam.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/PAddoFam.jpg) — captioned *"Otilia e Piero Addobbati and Vittoria, Pietro, Ester, Beatrice, Noemi, Elsa e Irma — Nonna"*; parents seated with all children standing.
-- **"Zie Addobbati" group photos (c. 1920s–1930s):** [ZieAddobbati-01.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/ZieAddobbati-01.jpg) — composite of three snapshots showing groups of the Addobbati sisters outdoors in Zara. [ZieAddobbati-02.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/addobbati-portraits/ZieAddobbati-02.jpg).
-- **School, Zara:** [Sch-01.jpg](../media/docs/fulvia-lewis-photos/zara-album-01/zara-views/Sch-01.jpg) — postcard of "Zara — Liceo e Convitto S. Demetrio" annotated *"Nonna's Convent school under the 'English Sisters' / My daily school under Dominican Sisters."*
-- **Portrait promoted to photo-map:** [ester-addobbati-passport-1964.jpg](../media/images/portraits/ester-addobbati-passport-1964.jpg) (cropped from 1964 passport EZPPort200664-03, I15 in chart). Previous young-Zara portrait (Nonna-Ester01) may depict a sister.
-
-## Open questions
-
-- Civil **birth and marriage** images in the Zara / Florence registers, keyed beside this biography.
-- Full transcription of remaining passport pages (stamps may show other travel).
+- Letters to Fulvia: [Italian text, 1936–1940](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/transcription-1936-1940.md) and [1941–1972](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/transcription-1941-1972.md), and English, [1936–1940](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/translation-1936-1940.en.md) and [1941–1972](../sources/corpus/antonio-ester-letters-to-fulvia-1936-1972/translation-1941-1972.en.md). Those of 3 December 1936 and 22 April 1937 are hers
+- Her travel papers, cards and the tribute in *ZARA*: [Italian text](../sources/corpus/ester-addobbati-passes-tribute-1943-1972/transcription.md) and [English](../sources/corpus/ester-addobbati-passes-tribute-1943-1972/translation.en.md)
+- Funeral card: [front](../media/docs/zerauschek-family/EZ%20Cert/EZ130971-01.jpg), "Ester Addobbati Zerauschek / ZARA 16 maggio 1896 — FIRENZE 13 settembre 1971", and [cover](../media/docs/zerauschek-family/EZ%20Cert/EZ130971-02.jpg)
+- [Hospital visitors' pass](../media/docs/zerauschek-family/EZ%20Cert/EZVisit090971.jpg), 9 September 1971, valid for ten days
+- The tomb: [in 1971](../media/docs/zerauschek-family/EZ%20Cert/EZTomb1971.jpg), [in 1973](../media/docs/zerauschek-family/San%20Miniato/Tomb/AZ%26EZTomb-1973.jpg) and [the slab with Antonio and Giuliana](../media/docs/Grave%20slab%20Florence%20Ester%20Addobbati%20Zerauschek%20Antonio%20Giuliana%20Zerauschek%20Rivolta.png)
+- Pass for Tripoli, no. 20749: [cover](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-01.jpg), [inside page](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-02.jpg), and the rest from [page 3](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-03.jpg) to [page 6](../media/docs/zerauschek-family/EZ%20Cert/EZPass051249-06.jpg)
+- Italian passport, issued 20 June 1964 to "Addobbati Ester in Zerauschek": [cover](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-01.jpg), [page 2](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-02.jpg), and the rest from [page 3](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-03.jpg) to [page 6](../media/docs/zerauschek-family/EZ%20Cert/EZPPort200664-06.jpg)
+- Visiting card, "Ester Zerauschek / Zara", 1943: [front](../media/docs/zerauschek-family/EZ%20Cert/EZCard1943.jpg) and [back](../media/docs/zerauschek-family/EZ%20Cert/EZCard1943B.jpg)
+- [Scans of the family's records](../media/collections/zerauschek/)
+- The family's stories: [the Addobbati of Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md) and [the Zerauschek of Zadar](../stories/zerauschek-zadar.md)

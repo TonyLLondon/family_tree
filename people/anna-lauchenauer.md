@@ -17,10 +17,3 @@ Anna Lachenauer, also spelt Lauchenauer, was the wife of [Aenderli Heinrich](aen
 
 - Husband: [Aenderli Heinrich](aenderli-heinrich.md).
 - Children include [Johannes Heinrich](johannes-heinrich.md).
-
-## Evidence
-
-- **Tree id:** **I158** — union **F79**.
-## Open questions
-
-- No record naming her has been read. Thurgau registers and tax lists may spell the name Lauchenauer or Lauchnauer.

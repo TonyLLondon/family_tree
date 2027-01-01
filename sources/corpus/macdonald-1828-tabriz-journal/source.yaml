@@ -1,0 +1,14 @@
+id: macdonald-1828-tabriz-journal
+title: "Colonel John Macdonald, extracts from his private journal, 17 December 1827 to 27 March 1828 (British Library, IOR/L/PS/9/71/261)"
+remote:
+  webpage_url: "https://www.qdl.qa/en/archive/81055/vdc_100038378586.0x00047b"
+fetches:
+- kind: web
+  at: '2026-12-31T00:00:00Z'
+  note: "Qatar Digital Library PDF, 73,481,500 bytes. Read in full; only the three cited pages kept. Open Government Licence."
+files:
+  reference: reference.md
+  images:
+  - folio-34v.jpg
+  - folio-36v.jpg
+  - folio-37r.jpg

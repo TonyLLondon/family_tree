@@ -21,20 +21,24 @@ children:
 
 # Stephen O'Moore Roche
 
-Stephen O'Moore Roche, known as Dov or the Black from his complexion, was born about 1660 at Castletown-Roche in County Cork, the son of [Robert Roche](robert-roche.md) and [Juliana O'Moore](juliana-omoore.md). He was the last Roche to hold land at Castletown-Roche. The family had held that estate for five centuries, since Adam de Rupe arrived with the Norman invaders.
+Stephen Roche was the last of our family to hold land at Castletown-Roche in County Cork. He was known as Dov, "the Black", because of his dark complexion. Under William III he lost everything there, and moved west to begin again. Within a generation his son was a leading merchant of Limerick.
 
-He married [Anastasia Lysagt Burke](anastasia-lysagt-burke.md) around 1685. She was the elder daughter and co-heir of Thomas Lysaght, Esq., of County Limerick, and her sister Catherine married William Apjohn, who later sheltered Stephen. Their son [John Lysaght Roche](john-lysaght-roche.md) was born in 1688 and took the Lysaght name from his maternal grandfather.
+He was born about 1660 at Castletown-Roche, the eldest son of [Robert Roche](robert-roche.md) and [Juliana O'Moore](juliana-omoore.md). His grandfather [John Roche](john-roche.md) had sat in the Catholic Parliament at Kilkenny.
 
-The Williamite War of 1689 to 1691 ended the Catholic Jacobite cause. The Boyne in 1690, and Aughrim and the siege of Limerick in 1691, were defeats after which Catholic landowners who had supported James II were stripped of their estates. Stephen's property at Castletown-Roche had already been injured by composition, a heavy fine paid in Cromwell's time under his father Robert, and it was now entirely forfeited under William III.
+## The loss of the estate
 
-Dispossessed, Stephen left County Cork. Burke's history of 1833 describes him moving first to Kilrush in County Clare and then to Pallas in County Limerick, near his brother-in-law William Apjohn, and rebuilding the family's fortunes from nothing there. He died after 1688, at Pallas. His son John built on that base in Limerick, and became a merchant prince whose fortune would rival any of the Tribes of Galway.
+The estate had already been reduced in Cromwell's time, when the family had to pay heavily to keep it. Then came the war of 1689 to 1691 between the Catholic James II and William III. James's side lost at the Boyne in 1690, and at Aughrim and Limerick in 1691. Catholic landowners who had supported him had their estates taken. Burke says that Stephen's was "entirely forfeited under William III".
+
+"Compelled in consequence to leave the county of Cork," he went first to Kilrush in County Clare. Afterwards he settled at Pallas in County Limerick, near his wife's brother-in-law, William Apjohn. He is said to have died at Pallas. The date is not known, but it was after the forfeiture.
 
 ## Family
 
-Stephen's parents were [Robert Roche](robert-roche.md) (1631–1690) and [Juliana O'Moore](juliana-omoore.md) (1636–1689). His grandfather [John Roche](john-roche.md) sat in the Catholic Parliament of 1641, and his father kept a diminished estate after the Cromwellian settlement. His wife Anastasia was born in 1665 at Limerick. Their son John Lysaght Roche (1688–1760) was the merchant prince of Limerick.
+About 1685 he married [Anastasia Lysaght](anastasia-lysagt-burke.md), who was born at Limerick in 1665. She was the elder daughter and co-heir of Thomas Lysaght. Her sister Catherine was the wife of William Apjohn.
+
+Their son [John Lysaght Roche](john-lysaght-roche.md) was born in 1688 and died in 1760. He is known by his mother's family name.
 
 ## Evidence
 
-- [Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md) and [text extract](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): the forfeiture and the move to Limerick.
-- [Limerick and Clare Examiner, 1855](../sources/corpus/1855-limerick-examiner-roche-fermoy-claimant/transcription.md): names a Stephen Roche, Stephen's grandson, in the Viscount Fermoy line.
-- [Atlas (London), 1853, obituary of James Roche](../sources/corpus/1853-atlas-james-roche-obituary-fermoy-descent/transcription.md): a descent from the Viscounts Fermoy on the paternal side.
+- [Roche of Limerick, from Burke's *History of Commoners* (1833)](../sources/corpus/roche-of-limerick-forgotten-victorians/reference.md), with the [full text](../sources/corpus/roche-of-limerick-forgotten-victorians/extracted.pdf.md): the forfeiture, the moves to Clare and Limerick, and the marriage.
+- [*Southern Reporter*, 26 April 1855](../sources/corpus/1855-limerick-examiner-roche-fermoy-claimant/transcription.md): his great-great-grandson Stephen Roche of Ryehill as male heir of the Viscounts Fermoy.
+- [*Atlas* (London), 9 April 1853](../sources/corpus/1853-atlas-james-roche-obituary-fermoy-descent/transcription.md): his great-grandson James Roche as "lineally descended from the Viscounts Fermoy, on the paternal side".

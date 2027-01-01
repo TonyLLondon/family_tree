@@ -26,5 +26,5 @@ publication: "Denis Wright, Burials and Memorials of the British in Persia, Iran
 
 ## Reading
 
-- **Anna** death **8 Jan 1892**, age **77** → birth **~1815**; **John** **1855**, **18 months** → aligns with [Proche-Orient footnote 125](../../proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md).
+- **Anna** death **8 Jan 1892**, age **77** → birth **~1815**; **John** **1855**, **18 months** → aligns with [Proche-Orient footnote 125](../proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md).
 - [Anna Saginian](../../../people/anna-saginian.md) · [Edward Burgess](../../../people/edward-burgess.md) · companion [Tabriz entry](transcription-burials-burgess-tabriz.en.md)

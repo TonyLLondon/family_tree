@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import matter from "gray-matter";
 import { enumerateViewableFiles, readVaultFileUtf8 } from "@/lib/readVaultFileForView";
 import { decodeUriPathSegment } from "@/lib/vaultLinks";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { SiteNav } from "@/components/SiteNav";
 
 function getBreadcrumbHref(segments: string[], index: number): string | null {
@@ -221,7 +221,7 @@ function MarkdownView({
         {hasFrontmatter && <FrontmatterTable data={data} />}
         <IngestExtractNotice filePath={filePath} />
         <article className="mx-auto min-w-0 max-w-prose">
-          <MarkdownContent content={content} filePath={filePath} />
+          <VaultMarkdown content={content} filePath={filePath} />
         </article>
       </main>
     </>

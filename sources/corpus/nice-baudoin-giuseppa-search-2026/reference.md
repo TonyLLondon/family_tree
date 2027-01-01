@@ -1,409 +1,301 @@
-# Nice, S. Bartolomeo — Baudoin surname cluster (browse pass, Nov 2026)
+# Nice: the search for Giuseppa Baudoin and Charles Bottin
 
-**Goal:** Locate **Giuseppa Baudoin** (mother of [Giuliano/Julien Bottin 1853](../nice-bottin-giuliano-baptism-1853/reference.md)) and push **Charles × Giuseppa** marriage / her parents.
+> **Read again from the images, 1 January 2027.** These notes were first written in November 2026 from machine readings. Most of the Baudoin and Bottin names in them were other surnames. Every image cited below has now been opened and read by eye. What the old notes said, and what the page says, is in [Readings withdrawn](#readings-withdrawn).
 
-**Catalog:** [173771](https://www.familysearch.org/search/catalog/173771) · **DGS:** **9101848** (1814–1837), **9102904** (1838–1841). **Saint-Jacques (Nice):** [287685](https://www.familysearch.org/search/catalog/287685) item **6** · **DGS 9101622** (baptisms **1825–1855**; § **Saint-Jacques** below).
+**Goal:** find the marriage, the baptisms and the parents of Carlo Bottin, carpenter, and Giuseppa Baudoin, who had [Giuliano (Julien) baptised at S. Bartolomeo on 1 July 1853](../nice-bottin-giuliano-baptism-1853/reference.md).
 
-Giuseppa’s own baptism **not pinned** in this pass; several **collateral** acts fix spelling and parish network.
+**Result:** none of the pages held gives their marriage, either baptism or any parent. The leads are below.
 
-## Confirmed surname variants (same parish book)
+**Catalogues:** S. Bartolomeo [173771](https://www.familysearch.org/search/catalog/173771) (films 9101848, 9102904, 9101673) · Saint-Jacques [287685](https://www.familysearch.org/search/catalog/287685) (9101620, 9101621, 9101622, 9101654, 9103114) · Sainte-Réparate [285854](https://www.familysearch.org/search/catalog/285854) (9101554, 9101679, 9102908) · Menton 607934 (8950313, 8948781, 8948782) · Drap 251775 (9102858) · Gorbio 218483 (9103272, 8006576). The last five digits of an image name are the film frame.
 
-| Spelling | Register | Example |
-|----------|----------|---------|
-| **Baudoin** | Italian 1843–1853 | **Onorato Baudoin** × **Belgrano** → **Maria Veronica**, 1843 ([act 19](images/sb1673-1842idx-00044.jpg)); mother **Baudoin Giuseppa** on [Julien 1853](../nice-bottin-giuliano-baptism-1853/reference.md) |
-| **Barbé** | Latin 1828 | **Juietta Barbé** × Andrea Bottin → Anna Maria ([spread](images/sb1814-00150.jpg)) |
-| **Baud** | Latin 1822 | Godfather **Petrus Aloysius Baud** ([spread](images/sb1814-00080.jpg)) |
-| **Baudouin** | AGAM / 1853 act | **Baudoin Giuseppa** (mother of Julien) |
+## Surnames
 
-Treat **Barbé / Baud / Baudoin / Baudouin** as one surname line in Nice registers until a act proves otherwise.
+S. Bartolomeo keeps **Bottin** and **Bottau** apart. **Baudoin**, **Baud**, **Barbié** and **Barnoin** are also separate surnames in these books. The old rule that Barbé, Baud and Baudoin were one surname had no support and is withdrawn.
 
-## Key acts captured
+## Leads
 
-### Andrea Bottin × Juietta Barbé → Anna Maria, 1828
+| Lead | What the page says | Image |
+|------|--------------------|-------|
+| An older **Carolus Bottin** | Godfather with "Theresia ejus soror", 30 January 1820. Witness, 7 October 1828, when Theresia, daughter of Flaminio Bensa and Victoria Bottin, married. Godfather with "Felicita Simon ejus uxor", 18 January 1829 | [Gilli notes](../nice-gilli-baudouin-followup-2026/reference.md#the-older-carolus-bottin) |
+| **Andrea Bottin**, joiner then carpenter, S. Bartolomeo, wife Margarita Cotto | Same surname, trade and parish as Charles. Children Angelica 1843, Paolino 1844, Onorato 1846 | [1843](images/sb1673-1842-end-00045.jpg), [1844](images/sb1673-1844-sweep-00077.jpg), [1846](images/sb1673-idx-sweep-00125.jpg) |
+| **Honoré Bottin** × **Marguerite Baudoin**, 13 May 1829, Saint-Jacques | He is son of Joannes Baptista, of the parish of S. Bartolomeo. She is daughter of Joannes Baptista, born at "Rocchetta prope Varum". The only Bottin and Baudoin marriage found | [p. 96](images/sj-mat-bottin-honore-baudoin-marguerite-1829-reg96.jpg) |
+| **Josepha Francisca Baudoin**, 12 June 1822 | Daughter of Aloysio and Josepha Icart, in the typed index of Saint-Jacques baptisms. The right age, but nothing ties her to Charles and the act is not held | [index](images/sj1620/sj-bapt-idx-B-00744.jpg) |
+| **Rosa Bottin**, 12 February 1852, act 4, S. Bartolomeo | In the birth index only. The act is not held, so her parents are unknown. She could be a child of Charles and Giuseppa | [index](images/sb1673-idx-giovanna-00285.jpg) |
+| **Giovanni Bottin** × **Elisabetta Maria** | Carlo Agostino, born 4, baptised 5 March 1841, act 6. The index files him under "Maria". Ludovica, June 1833, has parents Joanne Baptista Bottin and [Elisabetha Maria](../nice-bottin-ludovica-baptism-1833/reference.md) | [act 6](images/sb1840-index-b-00169.jpg) |
 
-- **DGS 9101848** · fetch `dgs:009101848.009101848_00150` · register pp. **453–454**
-- Bapt. **28 Dec 1828**, b. **26 Dec 1828**
-- Image: [sb1814-00150.jpg](images/sb1814-00150.jpg)
+Baudoins who do appear at S. Bartolomeo: Giuseppa herself (1853); Giovanna, countrywoman, of Trinità Vittorio, godmother of Vincenzo Gellai on [19 June 1853](../nice-bottin-giuliano-baptism-1853/images/context-baudoin-giovanna-godmother-1853.jpg); Angelo, attorney ("procuratore"), of S. Agostino, godfather in [1845](images/sb1673-1844-sweep-00090.jpg); Francisca, godmother on [7 June 1818](images/sb1814-reg246-hunt-00041.jpg).
 
-### ~~Francesco Bottin × Caterina Baudouin~~ — **not confirmed** (Jul 1838 act 30)
+## S. Bartolomeo births
 
-- **DGS 9102904** · [sb1838-bottin-act30-00015.jpg](images/sb1838-bottin-act30-00015.jpg) — spread with margin **N. 30–33**, **Jul–Aug 1838**; **N. 30** body **faded**; declarant signature reads **Francesco Bensa**, not Bottin. **Do not cite** **Caterina Baudouin** on this folio until re-read on AD06 / higher-res film.
+### 1814 to 1837 (film 9101848)
 
-### Benedetto **Bottin** × Maria Anna **Giraud** → Pietro Antonio, Feb 1838
+| Index | Letter B | Result |
+|-------|----------|--------|
+| 1814–1824 | Complete on [frame 100](images/sb1814-birth-idx-00100.jpg) and [frame 101](images/sb1814-birth-idx-00101.jpg); [closure](images/sb1814-2e-idx-leaf1-00099.jpg): 581 acts, 2 January 1814 to 30 December 1824 | Bottin: Joannes Baptista 248, Maria Victoria 284, Ephisius Franciscus 368. No Baudoin, Baud or Barbié child |
+| 1825–1837 | [Leaves 2–3](images/sb1814-mat-00220.jpg). Leaf 1 is not held. Leaf 4 (frame 222) opens with Cauvin, so B ends on leaf 3 | Bottau: **Carolus 461** and others. Bottin: Maria Theresia 391 (written Botin), Ludovica 523, Maria 574. No Baudoin on these leaves |
 
-- **DGS 9102904** · `dgs:009102904.009102904_00008` · margin **N. 4**
-- B. **4 Feb 1838**, bapt. **6 Feb 1838**; godparents **Pietro Antonio Giraud** × **Francesca Giraud**
-- Image: [sb1839-act1-hunt-00008.jpg](images/sb1839-act1-hunt-00008.jpg) *(1838 volume; filename from browse batch)*
-- Collateral same spread: godmother **Giuseppa Bottin**, *contadina*, **San Salvatore** (act **5**) — **Bottin**, not **Baudoin Giuseppa**.
+No Carolus Bottin is in either index. The Carolus of 1829 is a [Bottau](../nice-bottin-carlo-baptism-1829/reference.md) in the index, the margin and the text.
 
-### Italian **1838** volume — closure; **alphabetic index not on film**
+| Date | Entry | Image |
+|------|-------|-------|
+| 16 July 1816, pp. 247–248 | Joannes Baptista Bottin, born the day before, son of Joanne Baptista Bottin and **Birgitta Straudo**. Godparents Joannes Baptista **Lea** and Hyeronima Straudo | [frame 28](images/sb1814-jb1816-00028.jpg) |
+| 20 August 1816, pp. 249–250 | Theresia Straudo, daughter of Joanne Straudo and Magdalena Franco | [frame 29](images/sb1814-reg248-hunt-00029.jpg) |
+| November 1822, pp. 351–352 | Godparents Petrus Aloysius Baud and Constantia Magdalena Baud, his daughter | [frame 80](images/sb1814-00080.jpg) |
+| 14 September 1823, p. 363 | Maria Margarita Joanna Benza, daughter of Carolo Benza and Birgitta Straud. Godmother Maria Margarita **Bertran**. This Birgitta is not the wife of Joannes Baptista Bottin | [frame 86](images/sb1814-reg248-hunt2-00086.jpg) |
+| April 1824, p. 372 | Augustinus **Barraja**, son of Joannes Baptista and Francisca Riquier | [frame 91](images/sb1814-birth-idx-00091.jpg) |
+| 7 October 1824, p. 380 | Isabella Bottau, daughter of Andrea Bottau and Lucretia Barbié | [frame 95](images/sb1814-birth-idx-00095.jpg) |
+| 26 January 1825, p. 391 | Maria Theresia Botin, daughter of Joanne Baptista Botin and Birgitta Straudo. Godparents Petrus Straudo and Theresia Grinda. No birth date is given | [frame 118](images/sb1814-bottin-maria-theresia-1825-00118.jpg) |
+| 28 December 1828, pp. 453–454 | Anna Maria **Bottau**, born 26 December, daughter of Andrea **Bottau** and **Lucretia Barbié**. Godparents Honoratus Bottau and Anna Maria Pin | [frame 150](images/sb1814-00150.jpg) |
+| 25 November 1833, pp. 529–530 | Joseph Franciscus Bottau, son of Andrea Bottau and **Lucretia** Barbié | [frame 188](images/giuseppa-nati-sweep-00188.jpg) |
+| 7 December 1834, pp. 545–546 | Godparents Joannes **Bottau** and Theresia Vivando his wife | [frame 196](images/giuseppa-nati-sweep-00196.jpg) |
 
-- **59** acts; **verbale** first **Bogh Luigi**, **8 Jan**, last **Revolet Virginia**, **27 Dec** ([closure](images/sb1838-year-end-idx-00023.jpg)); last acts **N. 58–59** Dec ([00022](images/sb1838-year-end-idx-00022.jpg)).
-- Microfilm order: closure **~23** → **1839** volume cover **~24** — **no** **INDICE ALFABETICO** sheets for **1838** (unlike **1840** at [00164–00165](images/sb1840-index-b-00164.jpg)). B/G sweep for Giuseppa in **1838** must use **register browse** or **AD06**.
+Sweep pages between 1830 and 1834 (frames 162, 166, 170, 172, 178, 184, 188, 190, 192, 194, 196) name no Baudoin. Bottin mothers on them: Anna (× Carolo Maria, 1830) and Maria (× Antonio Faraud, 1831 and 1833).
 
-### Italian **1839** volume — index + closure (no Giuseppa)
+### 1838 to 1841 (film 9102904)
 
-- **39** acts; **verbale** names first act **Parodi Carlo**, **4 Jan**, last **Bonifassi Battista**, **25 Dec** ([closure + index title](images/sb1838-end-00037.jpg) · duplicate closure [00037](images/sb1839-baudoin-antonio-00037.jpg)); folio **N. 39** = **Bonifassi Battista** ([00036](images/sb1839-baudoin-antonio-00036.jpg)). Earlier closure line **Baudoin Carlo** on [00037](images/sb1838-end-00037.jpg) does **not** match margin **N. 1** **Parodi Paola** ([sb1839-start-00026.jpg](images/sb1839-start-00026.jpg)).
-- **1839** alphabetic index ([sb1839-nati-00038.jpg](images/sb1839-nati-00038.jpg)) — **NUMERO DELL’ATTO matches margin N.** (e.g. **Bonifassi Angela Filomena** 20 Oct **n. 27**; **Bonifassi Gio. Battista** 1 Nov **n. 29**; **Bonifassi Battista** 25 Dec **n. 39**; **Riso Carlo** 10 Nov **n. 30**). The **B** block is **Bottau, Bensa, Bonifassi, Bellon, Bermon, Booch** — **no Baudoin** row. Earlier “Baudoin Maria / Francesco” lines were misreads of those **B** surnames. **n. 16** is **Tesseire Giuseppe**, 1 May, not a Baudoin.
-- Dec **1839** collateral: **Maria Baudo** × **Ignazio Brock** → **Battistina**; godmother **Battistina Bottin** ([sb1839-baudoin-act-hunt-00035.jpg](images/sb1839-baudoin-act-hunt-00035.jpg)); **Gio. Batt. Bottin** × **Giuseppa Bottan** → **Francesco**, Nov ([00034](images/sb1839-act16-may-00034.jpg)) — **Giuseppa** here is **Bottan**, not **Baudoin**.
+| Year | What is held | Result |
+|------|--------------|--------|
+| 1838 | 59 acts on frames 7–22, except frame 13 with acts 22–25. [Closure](images/sb1838-year-end-idx-00023.jpg): first Luiggi Gigli, 8 January; last Pepina Revelat, 27 December. No index | No Bottin or Baudoin child or father in the acts held. Mothers: Davica[?] Bottin (× Vincenzo Martin, act 28), Battistina Bottin (× Pietro Martin, act 46) |
+| 1839 | [Index](images/sb1839-nati-00038.jpg), 39 acts; the closure names Paola Donadei, 4 January, first | No Bottin or Baudoin row |
+| 1840 | [Index](images/sb2904-deces-hunt-00165.jpg), 52 acts | No Bottin or Baudoin row. Act 45 is "Berro N.", 14 October, who died as soon as baptised at home |
+| 1841 | [Index](images/sb1841-endidx-00178.jpg), **38** acts | No Bottin or Baudoin row, yet act 6 is a Bottin child filed under "Maria". An index can hide a child |
 
-### **1840** — index pinned + Baudoin/Bottin collateral
+Acts read: [1838 act 4](images/sb1839-act1-hunt-00008.jpg), Pietro Antonio, son of Benedetto **Bellon** and Anna Maria **Gianfred**, and act 5, godmother Pepina **Martin**; [1838 act 30](images/sb1838-bottin-act30-00015.jpg), a stillborn boy of Francesco **Bensa** and Vittoria **Donadei**, 12 July; [1839 act 31](images/sb1839-act16-may-00034.jpg), Francesco, son of Battista **Bellon** and Giuseppa Bellon; [1839 act 38](images/sb1839-baudoin-act-hunt-00035.jpg), Battistina, daughter of Ignazio **Broch** and Maria **Ciaudo**, godmother Battistina Bottin, wife of Joseph Bellon; [1840 act 8](images/sb1840-act31-hunt-00043.jpg), godmother Maria Bottin; [1840 act 17](images/sb1840-act31-hunt-00046.jpg), Anna Maria Lautié, mother Rosa **Bottau**; [1840 act 51](images/sb1840-index-b-00163.jpg), Francesco Agostino, son of Carlo **Maria** and Maria Maria born Bottin; [1841 act 28](images/sb1841-index-b-00175.jpg), godparents Luigi Bottin and Maria Bottin born Roland, of S. Salvatore.
 
-- **52** acts; closure + index title [00164](images/sb1840-index-b-00164.jpg); **B** index [00165](images/sb2904-deces-hunt-00165.jpg). **Numero** again matches margin **N.** Samples: **Bottau Teresa** 15 Mar **n. 11**; **Bonifassi Maddalena** 18 May **n. 23**; **Bermon Francesco** 30 May **n. 26**; **Bovis Onorata** 9 Jul **n. 31** and **Bovis Vittoria** 9 Jul **n. 32**; **Donadei Antonio** 5 Dec **n. 49**. “Baudino Antonio” / “Bottin Maria act 11” were misreads of **Bovis**, **Donadei**, and **Bottau**. **Morta appena battezzata** is **Buro Rosa**, 14 Oct, **n. 45** — not Baudoin Maria.
-- **Bottin Giuseppina**, b. **26 Dec**, act **34** ([1838–1840 index leaf](images/sb1838-1840-00038.jpg)) — surname **Bottin**, not **Baudoin Giuseppa**.
-- Collateral **Carlo Bottin** (fil. fu **Alessio**) × **Maria Rossina nata Bottin** → **Alessio Francesco Agostino**, **Dec 1840**, **N. 51** ([00163](images/sb1840-index-b-00163.jpg)) — homonym, **not** **Carlo/Charles I138** (b. 1829). **Rosa Bottin** × **Lautié** act **17** Apr ([00046](images/sb1840-act31-hunt-00046.jpg)); **Maria Bottin** in **Cauvin** / **Gigli** acts Mar ([00043](images/sb1840-act31-hunt-00043.jpg)).
-- **1841** sample: **Giovanni Bottin** × **Elisabetta Maria** → **Carlo Agostino**, act **6** ([00169](images/sb1840-index-b-00169.jpg)); **Francesca nata Bottin** × **Sesso**, Oct ([00175](images/sb1841-index-b-00175.jpg)).
-- **1841** closure + **INDICE ALFABETICO** [00178](images/sb1841-endidx-00178.jpg) — **37** acts; **no Baudoin** row ( **Bottau** index spellings for **Bottin** children, e.g. **Lazzaro** n. **17**, **Battistina** n. **35**). Film **END** marker [00180](images/sb1841-endidx-00180.jpg).
+The same film holds the S. Bartolomeo [marriages of 1841](images/sb1838-9102904-death-hunt-00110.jpg): two acts only, Maifret × Ghilionda and Terese × Taisseire. The marriages of 1838 to 1840 are not held.
+
+From frame 185 the film is **S. Salvatore, Gairaut**. On [frame 192](images/sb1841-year-end-00192.jpg), act 16 of 1838 is Rosa and Giuseppina Pin, mother Pollonia born **Ramoin**; act 17 is Aloysia Ardisson, mother Angela born Bottin, godparents Giovanni Battista and Aloysia Bottin, of Gairaut.
 
-Act **2** of **1840** is **Bensa** × **Brunon**, not Beimen/Beonmen ([acts 1–2](images/sb1838-1840-act1-2.jpg)).
+### 1842 to 1853 (film 9101673)
 
-### **9101673** (1842–1860 nati) — Baudoin cluster + indexes
+| Year | What is held | Result |
+|------|--------------|--------|
+| 1842 | [Index](images/sb1673-1842-end-00033.jpg) of the second register only, acts 28–46 from 23 June. Of acts 1–27 only four frames are held | No Bottin or Baudoin in acts 28–46 |
+| 1843 | [Index](images/sb1673-1843-idx-00058.jpg), 44 acts | Angelica Bottin, act 21. No Baudoin |
+| 1844 | [Index](images/sb1673-1844-sweep-00080.jpg), 38 acts | Paolino Bottin, act 34. No Baudoin |
+| 1845–1851 | Scattered acts, no index | Onorato, son of Andrea Bottin, 1846 act 41. Nothing for Charles and Giuseppa |
+| 1852 | [Index](images/sb1673-idx-giovanna-00285.jpg), 41 acts | **Rosa Bottin**, 12 February, act 4. No Baudoin |
+| 1853 | Scattered acts, no index | Giuliano, act 20. Act 22 has godmother Susanna Bottin, of S. Stefano; act 23 Battistina Bottin ([frame 300](images/sb1673-mat-onorato-00300.jpg)) |
+
+Acts read: [1842 act 45](images/sb1673-1842idx-00032.jpg), Giuseppe Bensa, mother Vittoria born **Donadei**; [1843 act 19](images/sb1673-1842idx-00044.jpg), Maria Veronica **Fossat**, daughter of Onorato **Fossat** and Maria born Belgran; [1844 act 36](images/sb1673-1844-sweep-00078.jpg), godmother Teresa Laurenti born Goiran; [1844 act 38](images/sb1673-1844-sweep-00079.jpg), Teresa **Aubourg**, daughter of Benedetto Aubourg and Maria Barasia[?]; [1848 act 47](images/sb1673-mat-hunt-00180.jpg), godmother Bergida Straudo; [1849 act 30](images/sb1673-mat-hunt-00200.jpg), Giovanni Battista, son of Agostino Bottau and Giuseppa Straudo.
 
-**Film map (partial):** **1842** acts through **~32**; closure + index **~33** [sb1673-1842-end-00033.jpg](images/sb1673-1842-end-00033.jpg); **1843** title **~34**; **1843** acts from **~36** onward.
+## S. Bartolomeo marriages, 1842 to 1853 (film 9101673)
 
-| Year | Act | Finding | Image |
-|------|-----|---------|--------|
-| **1842** | **45** | **Giuseppe Bensa** — mother **Vittoria nata Baudoin** × **Giuseppe Bensa**, b. **21 Nov** | [00032](images/sb1673-1842idx-00032.jpg) |
-| **1842** | index | **Bensa Giuseppe** n. **43** (same birth); **no** baptised **Baudoin** surname in index table | [00033](images/sb1673-1842-end-00033.jpg) |
-| **1843** | **19** | **Maria Veronica Baudoin** — **Onorato Baudoin** × **Maria nata Belgrano**, b. **3 Jun**, bapt. **5 Jun**; father **signed** | [00044](images/sb1673-1842idx-00044.jpg) |
+**The book has not been swept.** The old claim that 1850 to 1853 was read in full and was negative is wrong. These are the only acts held.
 
-**Giuseppa Baudoin (I139)** still **not** on a baptism act. **Giovanna Baudoin** (godmother **Trinità Vittorio**, 1853) may belong to **Onorato** / **Vittoria** generation or **La Trinité** parish — not yet in **1852** S. Bartolomeo index ([00285](images/sb1673-idx-giovanna-00285.jpg)).
+| Year | Acts read | Not read |
+|------|-----------|----------|
+| 1842 | [Index](images/sb1673-mat-1842-00484.jpg): 13 names (the closure says fifteen acts). No Bottin or Baudoin | |
+| 1843 | All seven ([frame 490](images/sb1673-mat-mid-00490.jpg) is the last). Antonio Bottin, 36, signs as a witness | |
+| 1844 | 1, 10 | 2–9 |
+| 1845 | 1, 10, 11 ([frame 510](images/sb1673-mat-mid-00510.jpg): Pegliasse × Bellon, Gastaud × Fossat) | 2–9 |
+| 1846 | 1 and the last, Lorenzo Moraglia × Gironima **Bensa**, daughter of Carlo Bensa and Birgitta born Straudo | the rest |
+| 1847 | none | all |
+| 1848 | [Index](images/sb1673-mat-early-00540.jpg), 13 acts. No Bottin or Baudoin | |
+| 1849 | 12 | the rest |
+| **1850** | **none** | **all** |
+| 1851 | 14, 15 | 1–13 |
+| 1852 | 2, 3, 8, 9, 12, 13 | 1, 4–7, 10, 11, 14 on |
+| 1853 | 2, 3, 4, 5 | 1, 6 on |
 
-### Off-parish on **9102904** tail — **S. Salvatore, Gairaut**
+1842 act 13 ([frame 483](images/sb1673-mat-1842-00483.jpg)) is Antonio Bertagna × Elisabetta Bottau, daughter of the late **Francesco** and **Dorotea** born Straudo. The old note of "Bottin e Gardo, 8 April 1850" has no image behind it and remains unchecked.
+
+## Saint-Jacques
+
+### Baptisms 1814 to 1824, typed index (film 9101620)
+
+Letter B is complete: frames [739](images/sj1620/sj-bapt-idx-B-giuseppa-hunt-00739.jpg), [740](images/sj1620/sj-bapt1814-idx-00740.jpg), [741](images/sj1620/sj-bapt-idx-B-00741.jpg), [742](images/sj1620/sj-bapt-idx-B-00742.jpg), [744](images/sj1620/sj-bapt-idx-B-00744.jpg) and [745](images/sj1620/sj-bapt-idx-B-00745.jpg). Frame 743 is not held, but its page (September 1820 to March 1822) shows upside down in mirror writing on the upper half of 744 and was read there. The register itself is not on the film.
+
+| Date | Baudoin child | Father | Mother |
+|------|---------------|--------|--------|
+| 10 Jan 1814 | Antoine; Victor Augustin | Martin | Magdelaine Succi |
+| 29 Mar 1814 | Camille | Jean Baptiste | Marguerite "Spineu" |
+| 20 Apr 1814 | Marie Louise | Barthélemi | Honorine Baudoin |
+| 12 Jul 1814 | Marie Dorothée | Hospice | Thérèse Penchienati |
+| 25 Dec 1816 | Aloysius Enricus | Joseph | Elisabeth Giordan |
+| 3 Mar 1817 | Joseph | Joseph Honoratus | Maria Durante |
+| 7 Apr 1818 | Antonius Fortunatus Hipolitus | Joseph Hilarion | Joanna Margarita Daideri |
+| 23 Apr 1819 | Joannes Franciscus Cesar | Joseph Hilarion | Joanna Margarita Daideri |
+| 2 Jul 1820 | Luddovica | Joseph | Victoria Ghirardo |
+| 26 Oct 1820 | Joseph Victor Clemens | Joseph Hilarion | Joanna Margarita Daideri |
+| 5 May 1822 | Joan Alexander Bernardus | Joseph | Julia Olivie |
+| **12 Jun 1822** | **Josepha Francisca** | **Aloysio** | **Josepha Icart** |
+| 8 Jun 1823 | Theresia | Aloysio | Constantia Girauda |
+| 21 Jul 1823 | Maria Francisca | Joannes Baptista | Agnete Faraut |
+| 18 Nov 1823 | Maria Anna Cesarina Victorina | Joseph Hilarion | Joanna Margarita Deideri |
+
+Bottin children: Anna Maria (19 February 1816, mother Theresia Bottin, father unknown), Joannes (15 December 1820, Joseph × Philippa Millo), Guigliermus (9 December 1822, Antonio × Anna Leonardo), Michaël (4 January 1823, Joseph × Josepha Millo). **No Carolus or Carlo Bottin.** Mothers born Baudoin: Theresia (Bienvenu 1814, Benvenuto 1816) and Francisca Baudin (Bonfils 1814 and 1816).
+
+Two entries once reported as "bleed-through" of 1832 and 1833 do not exist. The mirror writing is the facing page of the same index.
+
+### Burials 1814 to 1837 (film 9101620)
+
+Index entries, letter B, on the frames held: Anne Marie Baudoin, of Barthélemy, 1819, p. 192 ([215](images/sj1620/burial-idx/sj1620-fetch-00215.jpg)); André, of the late Barthélemy, 1827, p. 112; Césarine, of Joseph, 1828, p. 132; Séraphin, of Jean Baptiste, 1828, p. 169; Anne Bottin born Balestre, 1828, p. 137 ([662](images/sj1620/burial-idx/sj1620-death-idx-00662.jpg)); Louise Bottin, of Joseph, 1831, p. 335, who is also listed as [Louise Icard born Bottin](images/sj1620/mat-idx/sj1620-mat-00688.jpg); François Baudoin, of the late Dominique, 1832, p. 384 ([664](images/sj1620/burial-idx/sj1620-death-idx-00664.jpg)); in 1835 Rose Baudoin, of the late Jean Baptiste, p. **623**, also listed as [Rose Germani](images/sj1620/mat-idx/sj1620-mat-00686.jpg), Thérèse, of Jean Baptiste, p. **626**, Constance born Giraudi, p. 607, Angéline Bottin, parents unnamed, p. 581, Antoine Bottin, of the late Honoré, p. 586, Françoise Bottin born Delaise, p. 593 ([666](images/sj1620/burial-idx/sj1620-death-idx-00666.jpg)); in 1837 Jean Baptiste Baudoin, of Jean Baptiste, p. 765, and Anne Bottin born Léonard, p. 705 ([668](images/sj1620/burial-idx/sj1620-death-idx-00668.jpg)).
+
+Register acts: Francisca Cotto, widow of Bartholomaeus Baudoin, aged 80, [9 March 1825](images/sj1620/burial-idx/sj1620-fetch-00270.jpg); Aloysius **Olivier**, aged four months, son of Joannes Baptista Olivier and Rosa Bottin, [14 October 1828](images/sj1620/burial-idx/sj1620-reg-bur180-355.jpg); Thérèse Carles, 34, **wife** of Pierre Isnart, [**4** April 1814](images/sj1620/sj-bapt1814-probe-00010.jpg).
+
+Letter C for 1825 to 1837 ([668](images/sj1620/burial-idx/sj1620-death-idx-00668.jpg) to [673](images/sj1620/burial-idx/sj1620-death-idx-00673.jpg)) has no Thérèse Carles. Frame [720](images/sj1620/sj-bapt1814-idx-00720.jpg), once cited for C, is letter T.
+
+### Baptisms 1825 to 1837 (film 9101622)
+
+Letter B of the index is complete on frames 489 to 496 ([489](images/sj1622/sj-idx-00489.jpg), [490](images/sj1622/sj-idx-00490.jpg), [492](images/sj1622/sj-idx-00492.jpg), [493](images/sj1622/sj-idx-00493.jpg), [494](images/sj1622/sj-idx-00494.jpg), [495](images/sj1622/sj-idx-00495.jpg)). The number is the register page. **No Giuseppa, Josepha or Joséphine Baudoin**, except Françoise Joséphine in 1831, daughter of the lawyer. The only Bottin is Marie, of Lucrèce, p. 73 (1825).
+
+| Year | Baudoin entries |
+|------|-----------------|
+| 1825 | Elisabeth, of Louis, 70 |
+| 1826 | Ephisinie Antoinette, of Joseph, 97 |
+| 1827 | Séraphin, of Jean Baptiste, 173 |
+| 1828 | Thérèse Pascaline, of Louis, 216; Césarine Emilie, of Joseph, 219 |
+| 1829 | Fortuné Célestin, of Joseph, 317; Jean Baptiste, of Jean Baptiste, 333 |
+| 1831 | François, of Jean Baptiste, 431; Françoise Joséphine, of Joseph, 459 |
+| 1832 | Thérèse Séraphine, of Jean, 540 |
+| 1833 | André, of Jean Baptiste, 598; Justinien, of Joseph, 629; Blaise, of Jean, 629 |
+| 1834 | Jules, of Jean Baptiste, 685 |
+| 1835 | Barthélemy, of Jean Baptiste, 728 |
+| 1837 | Marie Virginie **Baudin**, of Pierre, 937 |
 
-Same DGS reel includes **Gairaut** registers (not S. Bartolomeo index): **Pollonia nata Baudoin** × **Orazio Pin** → **Rosa e Giuseppina**, **Sep 1838** ([00192](images/sb1841-year-end-00192.jpg)); collateral **Angela nata Bottin** in Gairaut acts on that spread.
-
-### **Trinità Vittorio** (domicile on 1853 godmother act)
-
-Historic Italian name for commune **La Trinité** (detached from **Èze** **1818**, renamed **La Trinité-Victor** / **Trinità Vittorio**). Modern parish **Bienheureux-Amédée-IX-de-Savoie** (église **Très-Sainte-Trinité**). **Not** in FamilySearch catalog **173771** (S. Bartolomeo only); civil/parish registers via [Archives Nice Côte d’Azur — La Trinité](https://archives.nicecotedazur.org/metropole/la-trinite-et-notre-dame-de-laghet/) and **Saint-Jacques** baptisms **1825–1855** (catalog **287685**, item **6** — separate from S. Bartolomeo).
-
-### **Saint-Jacques** baptisms (**9101622**, Nov 2026)
-
-**Film map (1825–1837 volume):** register starts ~film **10** (pp. **8–9**, **1825**); alphabetic index **~492–510** (register pp. **274+**); register body ends ~**470** (**1837**); index + **Répertoire … Supplément** ~**483–560**.
-
-**Index rule:** Table column = **register page number** (not S. Bartolomeo margin **N.**).
-
-| Year | Index (film) | Baudoin index lines | Register (confirmed) |
-|------|----------------|---------------------|----------------------|
-| **1827** | [490](images/sj1622/sj-idx-00490.jpg) | **Séraphin** de **Jean Bapt.** → **173** | **7 Jun** — **Josephinus** ( **Séraphin** ) — **JB Baudoin** × **Theresia Carles**; patrini **Seraphinus Carles** × **Anna Maria Ferrane** ([172–173](images/sj-baudoin-seraphin-1827-reg173.jpg), DGS fetch **94**) |
-| **1831** | [492](images/sj1622/sj-idx-00492.jpg) | **François** de **Jean Bapt.** → **431** | **27 Feb** — **Joannes Baptista Baudoin** × **Francisca Ardison** → **Franciscus**; patrini **Franciscus Baudoin** × **Maria Ugo** ([490–491](images/sj-baudoin-francois-1831-reg490.jpg), film **224**) |
-| **1832** | [493](images/sj1622/sj-idx-00493.jpg) | **Thérèse Séraphine** de **Jean** → **540** | **13 Oct** — **Joanne Baptista Baudoin** × **Theresia Carles** → **Theresia Seraphina** ([540–541](images/sj-baudoin-therese-seraphina-1832-reg540.jpg), film **281**) |
-| **1833** | [494](images/sj1622/sj-idx-00494.jpg) | **Justinien** de **Joseph** · **Blaise** de **Jean** → **629**; **André** (**Bauduin**) de **Jean Bapt.** → **598**; **“Lumière” de Marcel → 584** | **629** — non-Baudoin births on folio ([628–629](images/sj-baudoin-justinien-marius-1833-reg629.jpg)); **598** — **André** ([598–599](images/sj-baudoin-andre-1833-reg598.jpg)); index **584** = **Berdero Lucretia** de **Marcello** (not Baudoin) — reg. [584–585](images/sj1622/sj-reg584-retry-00303.jpg) |
-| **1834** | [494–495](images/sj1622/sj-idx-00494.jpg) | **B** index block has **no Baudoin** row; **Julius** listed under **1835** index column but on folio **685** | **6 Sep** — **Julius Baudoin** — **JB Baudoin** × **Francisca Ardison**; patrini **Julius Baudoin** × **Maria Durante** ([685](images/sj-baudoin-julius-1834-reg685.jpg)) |
-| **1835** | [495](images/sj1622/sj-idx-00495.jpg) | **Joseph** de **Jean** → **668**; **Barthélemy** de **Jean Bapt.** → **728** | **668** folio — **no Baudoin** (index ≠ register margin); **728** — **Bartholomaeus Baudoin**, b. **20 Feb**, bapt. **23 Feb** — **JB Baudoin** × **Theresia Carles** ([728–729](images/sj-baudoin-barthelemy-1835-reg728.jpg), DGS **377**) |
-
-**Giuseppa Baudoin (I139):** **Not** in Saint-Jacques **1830–1835** index **B** sweep — **no** **Giuseppa / Joséphine / Josepha** Baudoin line. Collateral **Joannes Baudoin**, godfather, **Oct 1832** ([540](images/sj-baudoin-therese-seraphina-1832-reg540.jpg)). Core couple **Jean-Baptiste Baudoin** × **Thérèse Carles** (also **JB** × **Françoise Ardison** **1831**) — candidate parents’ generation for **Onorato** / **Benedetto** cluster at S. Bartolomeo, not yet linked by a primary act.
-
-**9101622 register ↔ DGS (approx.):** register page **P** ≈ fetch **round(P × 224 ÷ 490)** (e.g. **173** → **94**; **598** → **310**; **629** → **327**; **723** → **374**).
-
-**Still on 9101622:** index **1825–1826** **B** · **Barthélemy** index target · later volumes after ~**560** · marriages **9101621** / **9103114**.
-
-### **Saint-Jacques** Italian acts (**9101654**, item **9**, Nov 2026)
-
-Pre-printed **Atti di nascita e battesimo**, **San Giacomo Apostolo**, **Nizza** — **1838+** (numbered acts; **INDICE** column = margin **N.**). **9101654 film ↔ act (1839):** e.g. act **16** → fetch **~93**; act **50** → **~102**; act **181** → **~135**; closure/index from **~161**.
-
-**1838 volume:** opens act **1** **1 Jan** ([00010](images/sj1654/sj1838-00010.jpg)) — **254** acts, closure **31 Dec** ([00086](images/sj1654/sj1838-idx-hunt-00086.jpg)); **no** **INDICE ALFABETICO** filmed after closure (next frame **1839** cover [00087](images/sj1654/sj1838-idx-hunt-00087.jpg)). Sample: act **2** **Barnoin/Baudoin** **Giovanni** × **Felicita Stalot** → **Cesarina** (**29 Dec 1837** / **1 Jan 1838**); act **172** — godmother **Marianna Baudoin nata Davi** ([00079](images/sj1654/sj1838-idx-hunt-00079.jpg)). **Browse sweep (Nov 2026):** still **no** baptised **Giuseppa / Josepha Baudoin** child — collateral **act 98** **Onorato Clerissi** × **Giuseppa nata Baudoin** → **Giuseppe** (mother **lavandaia**; madrina **Francesca Clerissi nata Baudoin**) [00035](images/sj1654/sj1838-sweep2-00035.jpg); **act 154** mother **Teresa Baudau** [00050](images/sj1654/sj1838-sweep-00050.jpg); **act 194** informant **Cattarina Baudina** [00070](images/sj1654/sj1838-sweep-00070.jpg); **act 153** mother **Elisabetta Bottin** (Faraud). **Giuseppa I139** still requires **1830–1835** Latin SJ / S. Bartolomeo or **AD06**, not this volume alone.
-
-**1839** volume: closure **277** acts **1 Jan–30 Dec** ([161–162](images/sj1654/sj1839-idx-00161.jpg)); alphabetic index **161–166** (letter **B** on [162](images/sj1839-index-b-baudoin-00162.jpg)).
-
-**1839 index — Baudoin / spelling variants (not I139 unless noted):**
-
-| Index surname | Name | Birth (index) | Act | Register note |
-|---------------|------|---------------|-----|----------------|
-| **Baudoin** | **Gaspare** | 27 Gen | **16** | **Gaspare Emanuele Onorato** — **Gaspare Baudoin** (*calzolaio*) × **Margherita Lanza**; patrini **Onorato Emanuel** × **Onorina Matta nata d’Amedeo** ([00093](images/sj1654/sj-act-hunt-00093.jpg)) |
-| **Baudoin** | **Carlo** | 8 Mar | **50** | **Pietro Baudoin** (fu **Michele**) × **Giuliana Papon** → **Carlo**, b. **5 Mar**, bapt. **9 Mar** ([00102](images/sj1654/sj-act-hunt-00102.jpg)) |
-| **Baudoin** | **Margherita** | 22 Giu | **128** | |
-| **Borgoin** | **Francesca** | 28 Giu | **134** | spelling |
-| **Burla** | **Guglielmo** | 10 Ago | **162** | mother **Antonia Baudoin** — [godmother cluster](images/sj-baudoin-giuseppa-godmother-1839-act162.jpg) |
-| **Baudoin** | **Antonia** | 7 Set | **174** | |
-| **Bauda** | **Teresa** | 9 Set | **180** | |
-| **Baudoin** | **Domenico** | 10 Set | **181** | **Giovanni Baudoin** (*bottajo*, fu **Domenico**) × **Isabella Staletti** → **Domenico** ([00135](images/sj1654/sj1838-idx-hunt-00135.jpg)) |
-| **Baude** | **Francesca** | 17 Nov | **239** | **Benedetto Bauda** × **Luigia Baudoin** → **Francesca Giuseppina** [151](images/sj1654/sj1839-act243-scan-00150.jpg) |
-| **Baudoin** | **Giuseppina** | 27 Nov | **243** | **Index ≠ register:** act **243** = **Casalij Michele** [151](images/sj-baudoin-giuseppina-1839-act243.jpg); **Giuseppina** illegit. **Bovit** × **padre incognito**, act **245** same spread — **homonym**, b. **1839** → too young for Julien (**1853**) |
-
-Other sample acts: **Maddalena Baudoin** mother, act **269** [158](images/sj1654/sj1839-act243-scan-00158.jpg); **act 233** **Nov 1839** — **Candido Clerissi** × **Maria Giuseppina Morando** → **Bartolomeo** (**not** **Baudoin** on register — prior misread) ([148](images/sj-baudoin-maria-giuseppa-clerissi-1839-act233.jpg)); **Clerissi × Baudoin** cluster instead **1838 act 98** (above). **Vincenzo** **1841** act **31** [00250](images/sj-baudoin-vincenzo-1841-act31.jpg); **Giuseppe** **Dec 1840** act **222** [00300](images/sj1654/sj1838-00300.jpg).
-
-**Giuseppa I139:** **1839** **B** index has **no Giuseppa / Josepha** row; **1830–1835** Latin index on **9101622** also negative. Follow **Pierre** / **Joseph** Baudoin lines at **Sainte-Réparate** + **Saint-Jacques** (**act 233** **Maria Giuseppa** mother).
-
-### **Sainte-Réparate** (catalog **285854**, Nov 2026)
-
-| DGS | Item | Role |
-|-----|------|------|
-| **9101554** | **23** | Baptisms **1825–1837** — alphabetic index tail **~610+** ( **B** from **1832** on [481](images/sr1554/sr-bapt-index-tail-00612.jpg) through [487](images/sr1554/sr-bapt-index-tail-00615.jpg)); Latin register pagination to **~457** (**1837**) |
-| **9101679** | **24** | Marriages **1814–1837** + alphabetic groom index |
-| **9101653** | **26** | B/M/S **1838–1841** |
-
-**Baptisms 9101554** — index **NUMERO DELL’ATTO** = **printed register page** (verify on spread). **Film map (Latin book, anchors):** **26→376**, **82→407**, **88→410**, **190–191→464**, **372→557**, **456→600** (~**0.52** fetch/page between **88** and **456**).
-
-| Index (year) | Reg. p. | Child | Parents / notes | Image (fetch) |
-|--------------|---------|-------|-----------------|---------------|
-| **1832** | **26** | **Lucretia Baudoin**, b. **26 Apr**, bapt. **29 Apr** | **Gasparis** × **Margaritae Sayet** (index **Sayet**; cf. **9101621** **Gaspard** × **Layet** **160**) | [26–27](images/sr1554/sr-bapt-baudoin-lucretia-1832-reg26.jpg) **376** |
-| **1833** | **83** | **Antonius Baudoin**, b. **23 Jan**, bapt. **27 Jan** | **Mauritii** × **Theresiae Allo**; gp **Antonius Seassan** — act on **p. 82** (index **83** = page no.) | [82–83](images/sr1554/sr-bapt-baudoin-antonius-1833-reg82-407.jpg) **407** |
-| **1833** | **77** | **Burnoin Aloysius** (index) | **Joannis Barnoin** × **Magdalenae Riga** — homophone, not **Baudoin** | [76–77](images/sr1554/sr-bapt-hunt-00404.jpg) **404** |
-| **1834** | **190** | **Joseph Baudoin**, b. **8 Jun**, bapt. **12 Jun** | **Alexandre** × **Anna Maria Negre** — same groom as **9101679** [108](images/sr-mat-baudoin-alexandre-negre-1833-reg108.jpg); gp **Joseph Negre**, **Anna Maria Baudoin** | [190–191](images/sr1554/sr-bapt-baudoin-joseph-angelica-1834-reg190-191.jpg) **464** |
-| **1834** | **191** | **Angelica Theresa Baudoin**, b. **19 Jun**, bapt. **22 Jun** | **Gasparis** × **Margaritae Sayet** — sibling of **Lucretia** (**1832**) | same spread **464** |
-| **1836** | **372** | **Alexandra Philomena Baudoin**, b. **1 Oct**, bapt. **3 Oct** | **Antonii** × **Mariae Octaviae Theresiae Barroja**; gp **Petrus Baudoin** | [372–373](images/sr1554/sr-bapt-baudoin-alexandra-1836-reg372-557.jpg) **557** |
-| **1837** | **456** | **Maria Catharina Baudoin**, b. **3 Oct**, bapt. **5 Oct** | Same **Carolus Antonius** × **Barroja** (Latin **Antonii** on **372**) | [456–457](images/sr1554/sr-bapt-baudoin-maria-catharina-1837-reg456.jpg) **600** |
-
-**I139 negative (9101554):** **B** index **481–487** (**1832–1837**) — **no Giuseppa / Josepha / Josephine Baudoin**; **seven** indexed **Baudoin** baptisms above (third line: **Gaspard×Sayet/Layet**; **Alexandre×Negre**; **Maurice×Allo**; **Antonius×Barroja**). Collateral: **Can. Victor Baudoin** curate; **Maria Theresia Baudoin** godmother **Feb 1833** [82–83](images/sr1554/sr-bapt-baudoin-antonius-1833-reg82-407.jpg); **Marianna Baudoin** gp **Sep 1833** [130](images/sr1554/sr-act-hunt-00433.jpg).
-
-**Marriages 9101679** — **two** index runs on one DGS:
-
-| Index | Film (approx.) | Coverage |
-|-------|----------------|----------|
-| **Répertoire … Cathédrale** | **~277–285** | **8 Jun 1814 – 28 Dec 1829** ([title](images/sr1679/sr-mat-idx-b-fetch-00277.jpg)); sample [B 1821–1827](images/sr-mat-index-b-1821-1827.jpg) |
-| **Alphabetic groom index (1830+)** | **~279–440** | e.g. [1830–1832 **B**](images/sr1679/sr-mat-reg1833-fetch-00438.jpg), [1833 **C/D**](images/sr1679/sr-mat-reg1833-fetch-00440.jpg) — column = **register page** in the **post-1829** Latin book |
-
-**1814–1829 register (continuous pages):** **442→243**, **499→272** (~**0.51** fetch/page). **1833+ register:** **94→360**, **108→367** (~**1.75** fetch/page) — **do not** extrapolate from **442↔243**.
-
-| Index (year) | Register p. | Marriage | Notes |
-|--------------|-------------|----------|--------|
-| **1817** | **104** | **Honoré-Marie Carles** × **Marie Carvi** | Index [C 1817](images/sr1679/sr-mat-idx-b1833-fetch-00284.jpg); register [104–105](images/sr1679/sr-mat-reg104-hunt2-00070.jpg), fetch **70** — **not** a **Baudoin** bride |
-| **1817** | **123** | **Jean-Pierre Perny** × **Victoire Doré** | Index [P 1817](images/sr1679/sr-mat-idx1833-fetch-00295.jpg) — **not** **Faraud × Baudoin** (prior table row was a misread) |
-| **1827** | **442** | **Belmon** × **Clementia Baudoin**, **27 Oct** | [442](images/sr-belmon-clementia-baudoin-1827-reg442.jpg) — bride **d.** **Pierre** × **Maria Isart**, La Roquette |
-| **1832** | **86** | **Aloysius Bertoja** × **Aloysia Baudoin**, **17 Oct** | Bride **f.** def. **Josephi** et **Julia Rosset**, **Menton** — [86–87](images/sr-mat-bertoja-aloyse-baudoin-1832-reg86.jpg), fetch **356** — **Menton** sibling set with **Pierre** × **Molinari** |
-| **1833** | **104** | **Julius Caesar Emmanuel** × **Maria Baudoin**, **27 May** | Bride **f.** def. **Josephi** et **Julia Rosset** — [104–105](images/sr-mat-emmanuel-maria-baudoin-1833-reg104.jpg), fetch **365**; same spread **Davico** × **Daniel** (**13 Jun**) |
-| **1833** | **108** | **Alexander Baudoin** × **Anne-Marie Negre**, **24 Aug** | Groom **f.** def. **Pierre** × **Anna Maria Carlin**, par. **S. Jacobi** — [108–109](images/sr-mat-baudoin-alexandre-negre-1833-reg108.jpg), fetch **367** |
-
-**9101679 film map:** early book **442→243**; **1832+** book **86→356**, **104→365**, **108→367**.
-
-**Menton `Joseph` × `Julia Rosset` cluster (cathedral):** **Pierre** × **Molinari** (**9101621**); **Maria** × **Emmanuel**; **Aloysia** × **Bertoja** — distinct from **La Roquette** **Pierre (dec.)** × **Isart** (**Clementia**, **Marguerite** fil. **JB**).
-
-### **Saint-Jacques** baptisms index **1814–1824** (**9101620**, catalog **287685** item **8**)
-
-**FamilySearch film order (non-linear — Nov 2026 frame map):**
-
-| DGS fetch | Content |
-|-----------|---------|
-| **~10** | Burial register **1814**, pp. **8–9** ([00010](images/sj1620/sj-bapt1814-probe-00010.jpg)) — collateral **Thérèse Carles**, **34**, veuve **Pierre Isnard**, **14 Apr 1814** (not **1825** groom’s wife) |
-| **~200** | Burials **1824**, pp. **382–383** ([00200](images/sj1620/sj-bapt1814-probe-00200.jpg)) |
-| **~250** | **Alphabetic burial index** (printed pp. **480–481**, letter **S**, years **1814–1820**) ([00250](images/sj1620/sj-bapt1814-probe-00250.jpg)) — column **pag.** = register page |
-| **~400** | Burials **1830**, pp. **278–279** ([00400](images/sj1620/sj-bapt1814-probe-00400.jpg)) |
-| **~550** | Burials **1835**, pp. **570–571** ([00550](images/sj1620/sj-bapt1814-probe-00550.jpg)) |
-| **~600** | Burials **1836**, pp. **630–631** ([00600](images/sj1620/sj-bapt1814-probe-00600.jpg)) |
-| **~650** | **1846** suppletive mortuary act (**Pietro Gassin**, d. **2 Jun 1829**, San Giacomo) ([00650](images/sj1620/sj-bapt1814-probe-00650.jpg)) |
-| **~656–725** | **Typed burial index** (printed pp. **792–921+**, A–S by year bands; **not** chronological on film) — e.g. **C 1825–1826** [668](images/sj1620/burial-idx/sj1620-death-idx-00668.jpg), **C 1827–1829** [669](images/sj1620/burial-idx/sj1620-death-idx-00669.jpg), **C 1830–1832** [670](images/sj1620/burial-idx/sj1620-death-idx-00670.jpg) / [720](images/sj1620/sj-bapt1814-idx-00720.jpg), **B 1827–1829** [662](images/sj1620/burial-idx/sj1620-death-idx-00662.jpg) |
-| **~688** | Same index book — **I** block **1828–1831** (pp. **550–551**) incl. **Isard, Louise — née Bottin** → pag. **335** ([688](images/sj1620/mat-idx/sj1620-mat-00688.jpg)) — **death** index line, not **9101621** marriage folio |
-| **~730** | Roll target **378** ([00730](images/sj1620/sj-bapt-idx-B-00730.jpg)) |
-| **~734+** | Filmer’s [note](images/sj1620/sj-bapt-idx-B-00734.jpg) — baptism **volume 14** index filmed **after** deaths; **typed bapt. index ~738–780** then **END** ([00785](images/sj1620/sj-end-00785.jpg)) |
-
-**No** **1814–1824 Latin baptism register** on this DGS (acts = **AD06** SJ bapt **vol. 14** or unfilmed volume).
-
-**Burial ↔ fetch (within register spreads only, ~0.5 fetch/page in sampled bands):** **10→8**, **200→382**, **400→278** (new volume), **550→570**, **600→630** — do not extrapolate across volume breaks.
-
-**Session refresh:** [research/browser-fleet.md](../../../research/browser-fleet.md) → **`scripts/fs_session_harvest.py`** (repo policy `familysearch-session-harvest`; or signed-in profile + `token-fleet --write --check`).
-
-**Thérèse Carles (JB × Carles 1825) — burial index negative (1825–1837):** full **C** sweep on typed burial index (**668–673**, **670**, **720**, plus earlier bands **215–275**, **505–545**) — **Carles** lines sampled include **Antoinette** (**1825**, pag. **44**), **Angeline** (**1826**, pag. **78**), **Marguerite née Isard** (**1828**, pag. **159**), **Elisabeth née Caravello** (**1830**, pag. **277**), **Catherine de Hyacinte** (**1835**, pag. **539**), **Marie de Joseph** (**1837**, pag. **705**) — **no Thérèse Carles** (nor **épouse Baudoin**). Supports **same woman alive** through **≥1835** (cf. **9101622** **Barthélemy 1835**). If she died later, hunt **≥1838** **C** index / register. Indexed FS **`records`** burial search (**Carles**, Nice **1828**) — no on-target hit.
-
-**Burial register ↔ fetch (1828 book, sampled):** DGS **~355** → reg. pp. **180–181**; **~350** → **170–171**; **~348** → **166–167** — use index **pag.** as target then bracket ±**6** frames (**~0.5** fetch per printed page in this band).
-
-**Collateral (register + burial index):** **9 Mar 1825**, reg. p. **10** — **Francisca Cotto**, vidua **Bartholomaei Baudoin**, aet. **80** ([270](images/sj1620/burial-idx/sj1620-fetch-00270.jpg)). **14 Oct 1828** — **Aloysius Olivier Bottin**, inf., **Joannes Baptista × Rosa Bottin** ([355](images/sj1620/burial-idx/sj1620-reg-bur180-355.jpg)). Burial index **Séraphin Baudoin de Jean Bapt.**, **1828**, pag. **169** — register spread not yet matched ([662](images/sj1620/burial-idx/sj1620-death-idx-00662.jpg) vs reg. trials **348–355**). Burial index **B**: **Anne M.e Baudoin**, **1819**, de **Barthelemy**, pag. **192** ([215](images/sj1620/burial-idx/sj1620-fetch-00215.jpg)); **André de feu Barthélemy**, **1827**, pag. **112**; **Césarine de Joseph**, **1828**, pag. **132**; **Séraphin de Jean Bapt.**, **1828**, pag. **169** ([662](images/sj1620/burial-idx/sj1620-death-idx-00662.jpg)); **Marguerite de François**, **1832**, pag. **374** (same pag. as **Delporte Marguerite née Baudoin** on [676](images/sj1620/burial-idx/sj1620-death-idx-00676.jpg)); **Rose de feu Jean Bapt.**, **1835**, pag. **603**; **Thérèse de Jean Bapt.**, **1835**, pag. **606** ([666](images/sj1620/burial-idx/sj1620-death-idx-00666.jpg)) — **child/junior** lines, not proof of **1825** bride’s death; **Rose Germani née Baudoin**, **1835**, pag. **620** ([686](images/sj1620/mat-idx/sj1620-mat-00686.jpg)). **Bottin**: **Anne née Balestre**, **1828**, pag. **137** ([662](images/sj1620/burial-idx/sj1620-death-idx-00662.jpg)); **Louise de Joseph**, **1831**, pag. **335** ([664](images/sj1620/burial-idx/sj1620-death-idx-00664.jpg)).
-
-**Carles collateral (bapt index on same roll):** **1814** **CARLES Philipus** ( **Francisci** × **SIMON Clara** ) [746](images/sj1620/sj-bapt-idx-B-00746.jpg); **1817** **VALETON Seraphina** — **Joannis Baptista** × **CARLES Theresia** [780](images/sj1620/sj-bapt1814-idx-00780.jpg) (same given name as **1825** bride; **not** proof of identity without register act).
-
-**Index format:** four columns — date · child · father · mother (French months; Latin given names). **Not** page-number keyed like **9101554** — opening acts requires the physical register.
-
-**Letter B — all `BAUDOIN` / `BAUDIN` lines sampled (1814–1824):**
-
-| Date | Child | Father | Mother | Index frame |
-|------|-------|--------|--------|-------------|
-| **1816 12 Fév** | *(Bonfils)* **Petrus Antonius** | Vincentio | **BAUDIN Francisca** | [740](images/sj1620/sj-bapt1814-idx-00740.jpg) |
-| **1816 30 Juil** | *(Benvenuto)* **Maria Dorothea** | Joannis Baptista | **BAUDOIN Theresia** | [740](images/sj1620/sj-bapt1814-idx-00740.jpg) |
-| **1816 25 Déc** | **BAUDOIN Aloysius Enricus** | Josephi | **GIORDAN Elisabeth** | [741](images/sj1620/sj-bapt-idx-B-00741.jpg) |
-| **1817 3 Mars** | **BAUDOIN Joseph** | Josephi Honorati | **DURANTE Maria** | [741](images/sj1620/sj-bapt-idx-B-00741.jpg) |
-| **1818 7 Avril** | **BAUDOIN Antonius Fortunatus Hipolitus** | **Josephi Hilarionis** | **DAIDERI Joanna Margarita** | [741](images/sj1620/sj-bapt-idx-B-00741.jpg) |
-| **1819 23 Avril** | **BAUDOIN Joannes Franciscus Cesar** | **Josephi Hilariones** | **DAIDERI Joanne Margarita** | [742](images/sj1620/sj-bapt-idx-B-00742.jpg) |
-| **1820 2 Juil** | **BAUDOIN Luddovica** | Josephi | **GIRARDO Victoria** | [742](images/sj1620/sj-bapt-idx-B-00742.jpg) |
-| **1822 5 Mai** | **BAUDOIN Joan Alexander Bernardus** | Josepho | **OLIVIE Julia** | [744](images/sj1620/sj-bapt-idx-B-00744.jpg) |
-| **1822 12 Juin** | **BAUDOIN Josepha Francisca** | **Aloysio** | **ICART Josepha** | [744](images/sj1620/sj-bapt-idx-B-00744.jpg) |
-| **1822 27 Avril** | **BAUDINA Aloysius** (illegit.) | inconnu | **BAUDINA Rosa** vve **BESSI** | [744](images/sj1620/sj-bapt-idx-B-00744.jpg) |
-| **1823 8 Juin** | **BAUDOIN Theresia** | Aloysio | **GIRAUDA Constantia** | [744](images/sj1620/sj-bapt-idx-B-00744.jpg) |
-| **1823 21 Juil** | **BAUDOIN Maria Francisca** | **Joanne Baptista** | **FARAUT Agnete** | [744](images/sj1620/sj-bapt-idx-B-00744.jpg) |
-| **1823 18 Nov** | **BAUDOIN Maria Anna Cesarina Victorina** | **Josepho Hilarione** | **DEIDERI Joanna Margarita** | [745](images/sj1620/sj-bapt-idx-B-00745.jpg) |
-
-**Bleed-through only (1824+ on same sheets):** **1832** **Maria Francisca** (**JB** × **Lavagna**); **1833** **Josephus Franciscus** (**Nicolaus** × **Sovna Josepha**) — outside **1814–1824** closure but copied on index leaf [745](images/sj1620/sj-bapt-idx-B-00745.jpg).
-
-**I139 / Marguerite negatives (9101620 index):** **no** **Giuseppa / Josephine / Josepha** as **Baudoin** surname except **Josepha Francisca** (**1822** — age **~31** in **1853**, chronologically possible for Julien’s mother but **parents Aloysio × Icart Josepha**, not yet verified on register); **no** **Marguerite / Margarita Baudoin** in **B** block **1814–1824** ( **Honoré×Marguerite** **1829** bride still needs baptism **≤1824** elsewhere — **La Roquette** parish or post-**1824** birth).
-
-**9103209** (item **1**, “Tables … baptêmes **1814–1824**”) on FS = **1599–1790** register pages, **not** the typed **1814–1824** index (that index lives on **9101620** tail only).
-
-### **Saint-Jacques** marriages (**9101621**, item **7**)
-
-Latin register + French groom index (~film **340+** = index pp. **364–365**).
-
-**Two index ↔ register systems on one DGS:**
-
-| Volume | Index column | Register lookup |
-|--------|----------------|-----------------|
-| **1814–~1824** Latin (early pages) | Groom index **B** [1821–1827](images/sr-mat-index-b-1821-1827.jpg) uses **high** page nos. (**442** etc.) | Same as Sainte-Réparate-style continuous pagination |
-| **1825–1837** Latin (new register) | French groom index tail ([339](images/sj1621/sj-mat-idx-00339.jpg)) — column = **printed register page** | **9101621 fetch ≈ 170 + (P − 16) × 0.5** (anchors: **16→170**, **96→215**, **140→232**) |
-| **1836+** (same book) | Index **302**, **319** | **302** → reg. **302–303**, fetch **308** [00308](images/sj-belgrano-honore-dezol-1836-reg302.jpg); **319** → **318–319**, fetch **317** [319](images/sj-baudoin-pierre-molinari-1836-reg319.jpg) — **not** fetch **319** |
-
-| Index / page | Register | Marriage |
-|--------------|----------|----------|
-| **1825** → **16** | **6 Nov 1825**, pp. **16–17** | **Joannem Baptistam Baudoin**, fil. def. **Vincentii** et **Annae Mariae Stavel** × **Theresiam Carles**, fil. **Joannis Baptistae** et def. **Constantinae Borelli** — witnesses **Franciscus Gilli**, **Antonius Arnulf** ([16–17](images/sj-mat-baudoin-jb-carles-1825-reg16.jpg), DGS **170**) — children **Séraphin 1827**, **Barthélemy 1835** on **9101622** index (**Carles** line) |
-| **1829** → **96** | **13 May 1829**, pp. **96–97** | **Honoratum Bottin**, fil. **Joannis Baptistae**, par. **S. Bartholomaei** × **Margaritam Baudoin**, fil. **Joannis Baptistae**, natam **Rocchetta prope Varum** (La Roquette), dom. hujus parochiae — witnesses **Honoratus Ponte**, **Petrus Mattheudi** ([96–97](images/sj-mat-bottin-honore-baudoin-marguerite-1829-reg96.jpg), DGS **215**) — **La Roquette** **JB Baudoin** line (cf. **Clementia** **1827** **Pierre** × **Isart**) |
-| **1830** → **140** | **20 May 1830**, pp. **140–141** | **Joannem Baptistam Baudoin**, fil. def. **Bartholomaei** × **Franciscam Arisson** ( **Ardisson** ), fil. def. **Caesaris** — witnesses **Christophorus Curau**, **Dominicus Franco** ([140–141](images/sj1621/sj-mat-baudoin-jb-ardisson-1830-reg140.jpg), DGS **232**) — **9101622** **Ardisson** baptisms; **do not merge** with **1825** groom without proof (father **Bartholomaei** vs **Vincent×Stavel**) |
-| **1831** *(collateral)* | **15 Feb 1831**, pp. **160–161** | **Gasparem Baudoin**, fil. **Joannis Baptistae** et **Margaritae Spinelli** × **Margaritam Layet**, fil. **Dionysii** et def. **Mariae Martin** ([160–161](images/sj1621/sj-mat-gaspard-baudoin-layet-1831-reg160.jpg), DGS **242**) — **Gaspard×Layet** cluster on **9101554** baptisms (**Lucretia**, **Angelica Theresa**) |
-
-**Reconcile `Jean-Baptiste Baudoin` (open):**
-
-| Act | Groom’s stated parentage | Likely cluster |
-|-----|-------------------------|----------------|
-| **1825 × Carles** | **Vincent** (dec.) × **Anna Maria Stavel** | **9101622** **Carles** children |
-| **1830 × Arisson** | **Bartholomaeus** (dec.) only | **9101622** **Ardisson** line |
-| **1831 Gaspard×Layet** | **JB** × **Marguerite Spinelli** | **9101554** **Gaspard** children; **1829** bride **Marguerite** fil. **JB** (Rocquette) plausibly same **JB×Spinelli** household |
-| **1831 Maurice×Allo** (SR) | — | **9101554** **Antonius** bapt. **1833** (**Maurice×Theresia Allo**) — [groom index 1831→40](images/sr1679/sr-mat-reg1833-fetch-00438.jpg); register **pp. 40–41** likely **missing** on DGS (**329** = **38–39**, **330** = **42–43**) |
-
-**Working hypothesis (unconfirmed):** **two** adult **Jean-Baptiste Baudoin** men (**Vincent×Stavel** vs **Bartholomaeus** / **JB×Spinelli**), not one groom with inconsistent acts — unless **1825** wife **Thérèse Carles** died before **1830** and the same man remarried (**needs burial act**).
-| **1836** **Belgrano Honoré** × **Dezol** → **302** | **14 Feb 1836** | **Joannem Honoratum Belgran** × **Lucretiam Dezol** (natural d. of **Franciscae Dezol**); witnesses **Marco Belgran**, **Josepho Albin** |
-| **1836** **Bauoin Pierre** × **Molinari** → **319** | **8 Oct 1836** | **Petrum Baudoin** (**Joseph** × **Julia Rosset**, Menton) × **Magdalenam Molinari** ([319](images/sj-baudoin-pierre-molinari-1836-reg319.jpg)) — Menton line |
-| *(collateral)* **335** | **26 Apr 1837**, pp. **334–335** | **Julium Bovis**, fil. **Joannis Baptistae** × **Elisabeth Bottin** × **Pelagiam Pelivier** ([335](images/sj-mat-carolum-bottin-polivere-1837-reg335.jpg)) — **not** a **Bottin** groom |
-
-Collateral on **303**: witness **advocato Marione Baudoin** (**21 Feb 1836**, **Nillo × Vitali**). **No** **Baudoin × Belgrano** in groom-index sample. **Onorato Baudoin** × **Maria Belgrano** still **open**.
-
-### **Saint-Jacques** marriages (**9103114**, item **14**, Nov 2026 cont.)
-
-Italian register **1842–1860** (same reel as **Drap 1813** marriage extract [430](images/sj3114/sj-mat-00430.jpg)).
-
-**Film map (refined):** **440** → **Feb 1853**; **450** → **Apr–May 1853** (**Sacerdote Baudoin** vice-curato, act **29** **1 May**); **455** → **Jul 1853** (acts **38–39**, **Biancheri**, **Demo**); **460** → **Sep 1853**; **480** → **Feb 1854** cover; **500** → **Nov 1854**; **520** → **1855**.
-
-| Date | Act | Event | Notes | Image |
-|------|-----|-------|-------|-------|
-| **29 Sep 1853** | **49** | **Claudina Baudoin** (32, nat. **Curbio** / Gorbio) × **Giovanni Battista Guinda** | Fil. **Giovanni Battista Baudoin** × **Devota Gastaud** (both dom. Nice, par. S. Giacomo); witness **Alessandro Baudoin** **45**, signed; father **JB Baudoin** mark | [460](images/sj3114/sj-mat-00460.jpg) |
-| **25 Nov 1854** | **50** | **Prospero Finocchio** × **Agostina Bonfils** (widow) | Bride mother def. **Francesca Baudoin**; witness **Alessandro Baudoin** **46** | [500](images/sj3114/sj-mat-00500.jpg) |
-
-**Carlo Bottin × Giuseppa Baudoin (I139):** **Feb–Sep 1853** register sweep on this DGS — **negative** (incl. **Jul 1853** when Julien was **≤3 months** old). Marriage likely **another parish** (S. Bartolomeo already negative **1850–1853**), **civil Nice**, **La Trinité**, or **before 1851** at SJ.
-
-**Parallel JB Baudoin cluster (not yet linked to I139):** **Giovanni Battista Baudoin** × **Devota Gastaud** — distinct from **1825 JB×Carles** and **1829 bride Marguerite** fil. **JB** (Rocchetta); hunt **Claudina** baptism **~1821** **Gorbio** civil (**218483** / **8006576**) or SJ **9101620** index (no **Claudina** / **Gastaud** in **1814–1824** **B** sample).
-
-### **Menton** état civil (**607934**) — film map (cont.)
-
-| DGS | Fetch (approx.) | Band |
-|-----|-----------------|------|
-| **8950313** | **580–620** | **Mar–Oct 1826** ([600](images/menton-civil/nai-00600.jpg), [620](images/menton-civil/nai-00620.jpg)) — **Carles** witness collateral; **no Baudoin** birth |
-| **8950313** | **700** | **Jul 1838** — **Pierre Baudoin** × **Marie Puglione** → **Adélaïde Honorée**; **Antoine Baudoin** × **Marie Donati** → **Barthélemy Marie** ([700](images/menton-civil/nai-00700.jpg)) |
-| **8950313** | **685–692** | Menton **naissances** **1828** — consolidated **vision transcripts**: [transcription-menton-1828-births-vision.md](transcription-menton-1828-births-vision.md). **I139 candidates (rank A):** **N°18** **25 Feb** — **Josephe**, **Jean Baptiste Baudoin** × **Marie Françoise Aimée**, b. **24 Feb** ([685](images/menton-civil/nai-00685.jpg)); **N°28** **26 Mar** — **Josephe**, **[Honoré?] Baudoin** × **Anne Marie Gastaldi**, b. **25 Mar** ([690](images/menton-civil/nai-00690.jpg)). **688 N°23** = **JB Gastaldi** × **Felicité Gastaldi** → **Marie Josephine** ( **not** Baudoin — source of **Felicité** misread). **685** right: judgment extract mentions **Charles Bottin** + **Josephe** (transcript incomplete). **692** reuses **N°22–23** with different parties — verify margins |
-| **8950313** | **695** | **Jun 1829** — **Honoré Baudoin**, ~49 × wife ~49 → **Marie Magdeleine**; witness **Julien Bottin**, tailleur, ~44 ([695](images/menton-civil/nai-00695.jpg)) |
-| **8950313** | **660** | **Jul 1827** band (not **1830**) |
-| **8950313** | **725–750** | **1829** acts |
-
-**Joseph × Julia Rosset** (SJ **1836** **Pierre** marriage): same Menton **Baudoin** pool; tie **Jean**/**Joseph** on **1828** act to **Pierre**/**Honoré**/**Antoine** (**1838** births on **700**) still open.
-
-**8948781** mariages — **575**/**600** ≈ **1849**/**Sep 1850** sampled — **no Carlo Bottin × Giuseppa**; syndic **Bottini** on **1850** acts ([600](images/menton-civil/mat-00600.jpg)). **678–684** ≈ **Jan–Jul 1853** acts **7–14** — **negative** **Bottin×Baudoin** (e.g. **14 Jan** Castellar extract [678](images/menton-civil/mat-00678.jpg); **18 Apr** Racca×Ribaud [679](images/menton-civil/mat-00679.jpg); **19 May** Viale×Vivale, groom’s mother **Françoise Marie Gastaud** [681](images/menton-civil/mat-00681.jpg); **23 May** Guarini×Prati, witness **Honoré Baudoin** **40** + **JB Gastaud de St. Ambroise** **51** [682](images/menton-civil/mat-00682.jpg); **26 Jun** / **30 Jul** [683](images/menton-civil/mat-00683.jpg), **10 Jul** Balestre×Orsolini [684](images/menton-civil/mat-00684.jpg)).
-
-**8948782** publications **1814–1830** (sample): **Aug 1815** **François Pierre Baudoin** (nat. **Vintimille**, fil. def. **JB** × def. **Anne Marie Bisso**) × **Marie Nicolaïne Gastaldi** (nat. **Casanova**) [050](images/menton-civil/mat1825-00050.jpg); **Oct 1822** **Louis Bottin** × **Marie Victoire Ceresola** [160](images/menton-civil/mat1825-00160.jpg); **Nov 1822** fille **Joseph Bottin** (def.) × **Lauransie Lione** [180](images/menton-civil/mat1825-00180.jpg). **Jean Baudoin × Felicité Gastaldi** banns **not yet** on sampled frames — sweep **1825–1827** band continues.
-
-### **Drap** — **S. Giovanni Battista** (**251775**, **9102858**)
-
-Latin baptisms on reel (not civil): **1819** **Antonius Boneff** (Baudoin?) × **Josepha Ramart** → **Petrus Josephus Joannes** ([200](images/drap-civil/drap-00200.jpg)); **1820** **Joseph Beltran** × **Agatha Bottin** → **Antonius Maria Celestinus** (same spread). Collateral **Maria Angelica Bottin** burials **1817** ([120](images/drap-civil/drap-00120.jpg)). **Giuseppa Baudoin** baptism still **open** on this film.
-
-### **Gorbio** civil (**218483**)
-
-| DGS | Content |
-|-----|---------|
-| **9103272** | Tables / year bundles — **Gorbio** **naissances** from **An IX** onward ([10](images/gorbio-civil/tables-00010.jpg), [100](images/gorbio-civil/tables-00100.jpg) = **1811**) |
-| **8006576** | Item **2** “**1814–1837**” — mid-reel fetches mix **Guillaumes** / **St-Briz** parish acts; **1821 Claudina** birth not yet pinned — use **9103272** year tables or AD06 waypoint |
-
-Parish **216890** online only **1723–1809** — post-1809 **Gorbio** via civil above.
-
-## Latin **2e période** birth index (9101848, Nov 2026)
-
-Microfilm index leaves sit at **DGS fetch ~101–108** (register page numbers in the right column, **~207–386** on leaves 3–8). Examples:
-
-| Index leaf (film) | Section | Sample |
-|-------------------|---------|--------|
-| [101](images/sb1814-birth-idx-00101.jpg) | Bottau / Bottin | **Bottau Isabella** → **380**; **Bottin Joannes Baptista** → **246** |
-| [102–103](images/sb1814-birth-idx-00102.jpg) | C–G | **Gilli** cluster; **Giraud Carolus** → **277** |
-| [108](images/sb1814-2e-idx-00108.jpg) | V | ends ~**352** |
-
-**Barbé / Baud / Baudoin** given names for **1825–1837** should fall on index **leaves 1–2** (before **Bottau** on leaf 3). Those two leaves are **not** on the filmed frames that start at leaf 3 — check **AD06** duplicate or re-order before concluding “no Barbé entries.”
-
-**2e index leaf 3–4** ([101](images/sb1814-birth-idx-00101.jpg)): **Ba-** block has **Basso**, **Bessi**, **Bailet**, **Bassaja** — **no Barbé / Baud / Baudoin** row on the filmed **Ba-** slice ( **Andrea Bottin × Juietta Barbé**, 1828, should index here if present). Film **00113–00115** = roll / title boards only, not missing index leaves.
-
-**1825 Bottin × Stoudo (I742 × I743):** **Maria Theresia Bottin**, b. **25 Jan**, bapt. **26 Jan 1825** — parents **Joanne Baptista Bottin** × **Birgitta Stoudo**; godparents **Petrus Stoudo** × **Theresia Grinda** ([00118](images/sb1814-bottin-maria-theresia-1825-00118.jpg), register **390–391**).
-
-**Nati sweep** (register **~476–494**, Jun 1830 – Jun 1831): [162](images/sb1814-nati-sweep-00162.jpg) · [166](images/sb1814-nati-sweep-00166.jpg) · [170](images/sb1814-nati-sweep-00170.jpg) — **no** **Giuseppa / Josephina Barbé or Baudoin** on these spreads.
-
-**1834 Vivand × Bottin (Jean-Baptiste timeline):** godparents **Joanne Bottin** & **Theresia Vivando ejusdem uxor**, **7 Dec 1834** ([giuseppa-nati-sweep-00196.jpg](images/giuseppa-nati-sweep-00196.jpg)) — see [Gilli follow-up](../nice-gilli-baudouin-followup-2026/reference.md).
-
-**Extended Latin nati sweeps (1831–1833, Nov 2026):** [172](images/sb1814-nati-sweep-00172.jpg) (reg. **497–498**) · [178](images/giuseppa-nati-sweep-00178.jpg) (**509–510**, 1832) · [184](images/giuseppa-nati-sweep-00184.jpg) (**521–522**, 1833) · [188](images/giuseppa-nati-sweep-00188.jpg) (**629–630**, 1833) — still **no** **Giuseppa / Josephina Barbé or Baudoin**; collateral **Andrea Bottan** × **Aurelia Barbie** → **Joseph Franciscus**, **Nov 1833** ([188](images/giuseppa-nati-sweep-00188.jpg)).
-
-**1834 Latin nati (May–Oct):** [190–194](images/giuseppa-nati-sweep-00192.jpg) (reg. **~534–542**) — **no** **Barbé / Baudoin**; collateral **Antonio Bottau** × **Isabella Bellon**; **Joanne Bottau** × **Victoria Bovis** → **Rosa Maria**, Sep ([194](images/giuseppa-nati-sweep-00194.jpg)).
-
-**1re période index (1814–1824)** filmed at **~100** ([sb1814-birth-idx-00100.jpg](images/sb1814-birth-idx-00100.jpg)): **Ardison / Astaudo (Stoudo)** · **Bellon → Bensa/Benza → Bermon → Bottau** — **no Barbé / Baud / Baudoin / Bottin** rows on that spread. **Andrea Bottau** × **Ludovica Barbé** → **Isabella**, **Oct 1824**, is on the register ([~95](images/sb1814-birth-idx-00095.jpg)) — index entry may sit on **unfilmed** leaves before **Bottau**, or under a spelling not yet matched.
-
-**Same-film collateral (register, not index):** **Joannes Baptista Bavoia** × **Francisca Riquier** → **Augustinus**, **Apr 1824** ([~91](images/sb1814-birth-idx-00091.jpg)) — **not** Baudoin × Riquier.
-
-**Gen 4 Bottin (Charles line, ~85%):** Latin register **pp. 245–246**, **15–16 Jul 1816** ([sb1814-jb1816-00028.jpg](images/sb1814-jb1816-00028.jpg), DGS **9101848** ~**00028**) — baptism **Joannes Baptista Bottin** (b. **15 Jul 1816**); parents **Joanne Baptista Bottin** × **Birgitta Baptista Stoudo**; godparents **Joannes Baptista Fea** × **Hieronima Stoudo**. The act names them as parents of this infant only. The tree links [Jean-Baptiste Bottin](../../../people/jean-baptiste-bottin-nice.md) (**I740**) to **I742** × **I743** (**F271**) by inference from the shared names (**unconfirmed**). Infant = namesake, not I740’s baptism.
-
-**Jean-Baptiste I740 — own baptism:** **9101848** **1re période** opens **2 Jan 1814** ( **1re** closure **581** acts through **30 Dec 1824**, [00099](images/sb1814-2e-idx-leaf1-00099.jpg) / [gilli follow-up](../nice-gilli-baudouin-followup-2026/reference.md)); he has children from **1824**, so a birth before 1814 is likely but not shown. Index **Bottin Joannes Baptista → 246** ([00101](images/sb1814-2e-idx-leaf-hunt-00101.jpg)) is the **1816 namesake son** ([00028](images/sb1814-jb1816-00028.jpg)), not I740. **2e** index **→ 248** is another **JB Bottin** child **1825–1837**, not I740.
-**Latin Baudoin on register (not in Italian indexes):** **Francisca Baudoin**, godmother, **7 Jun 1818** ([reg246-hunt-00041.jpg](images/sb1814-reg246-hunt-00041.jpg)).
-
-**Stoudo / Straudo collateral (same parish):** **1844** index — **Straudo Giuseppe** act **4**, **Straudo Elisabetta** act **32** ([1844 closure + index](images/sb1673-1844-sweep-00080.jpg)). **1848** godmother **Bergida Straudo** ([mat-hunt-00180.jpg](images/sb1673-mat-hunt-00180.jpg)). **1849** **Giuseppa Stoudo** × **Agostino Bottau** → **Giovanni Battista** ([mat-hunt-00200.jpg](images/sb1673-mat-hunt-00200.jpg)) — homonym, not **Baudoin Giuseppa I139**. Latin **1823:** **Brigitta Stoudo** × **Carolo Benza** → **Maria Margarita**; godmother **Maria Margarita Bottin** ([sb1814-reg248-hunt2-00086.jpg](images/sb1814-reg248-hunt2-00086.jpg)) — reconcile with [Brigitte Stoudo](../../../people/brigitte-stoudo-nice.md) (**I743**). **1816:** **Joanne Stoudo** × **Magdalena Franco** → **Theresia**; **Antonio Stoudo** × **Maria Bottan** → **Carolus** ([sb1814-reg248-hunt-00029.jpg](images/sb1814-reg248-hunt-00029.jpg)).
-
-### **1844** Italian volume — closure, index, Baudoin cluster
-
-- **38** acts; closure **31 Dec 1844** ([00080](images/sb1673-1844-sweep-00080.jpg)) — first **Brun Bartolomeo** **1 Jan**, last **Aubourgh Teresa** **26 Dec**.
-- **Alphabetic index** on same spread — **no** **Baudoin** row; **Bottau** acts **7**, **15**, **34**; **Bovis Giuseppa Vittoria** act **11** (not **Baudoin**).
-- **Giuseppa Baudoin homonym (not I139):** **Josepha**, b. **24 Dec 1844**, bapt. **26 Dec** — parents **Benedetto Baudoin** × **Maria Barasia**; godparents **Onorato Baudoin** (*sarto*) and **Teresa Baudoin** (*sarta*) ([00079](images/sb1673-1844-sweep-00079.jpg)). Child would be **~8** at Julien’s birth (**1853**) → **cannot** be [Josèphe / Giuseppa I139](../../../people/josephine-baudouin.md); ties **Onorato** to a **Benedetto / Teresa** sibling set.
-- Collateral: **Josepha Lanteri nata Baudoin**, godmother, act **36** **15 Dec 1844** ([00078](images/sb1673-1844-sweep-00078.jpg)).
-
-### **1845** sample (9101673 film **~00084–00090**)
-
-- **Angelo Baudoin**, *procuratore*, **S. Agostino**, godfather **Aug 1845** ([00090](images/sb1673-1844-sweep-00090.jpg)) — may differ from tailor **Onorato** at S. Bartolomeo.
-- Volume title **1845** at [00081](images/sb1673-1844-sweep-00081.jpg); acts from **00084** onward.
-
-### **9101673** matrimoni — film map (Nov 2026)
-
-| Year | DGS fetch (approx.) | Notes |
-|------|---------------------|--------|
-| **1842** | **00477–00484** | **15** acts; index [00484](images/sb1673-mat-1842-00484.jpg) — **no Baudoin**; **Bertagna × Bottau** act **13**: bride **Elisabetta Bottau**, mother **Brigitta nata Stoudo** (widow of **fu Giuseppe**); witnesses **Andrea Bottau**, **Giovanni Battista Bottau** (age **70**) [00483](images/sb1673-mat-1842-00483.jpg) |
-| **1843** | **00485–00490** | **7** acts (acts **6–7** [00490](images/sb1673-mat-mid-00490.jpg)); **no Onorato Baudoin × Belgrano** |
-| **1845** | **00505+** | e.g. **Despigne × Maddalena Bottin**; witness **Onorato Bottin** [00510](images/sb1673-mat-mid-00510.jpg) |
-| **1846** | **00520** | **Moraglia × Gioseppa Benso** — consent **Birgitta nata Stroudo** (homonym / reconcile with **I743**) |
-| **1852** | **00578** | **Bottau Cattarina** × Barthélemy; mother **Dorotea Stoudo** |
-| **1851–1853** | **00570**, **00585** | Matches [Julien corpus](../nice-bottin-giuliano-baptism-1853/reference.md) **00588–589** |
-
-**Onorato Baudoin × Maria Belgrano** (parents of **Maria Veronica**, 1843 nati act **19**): **not** among **1842** (**15** acts) or **1843** (**7** acts) S. Bartolomeo marriages on this film — search **≤1841** registers (not on **9101673**) or **another parish**.
-
-## Still open
-
-| Item | Next step |
-|------|-----------|
-| **Giuseppa baptism + parents (I139)** | **Menton civil (vision, Nov 2026):** rank **A** — **Josephe** **685 N°18** (**JB Baudoin×Marie Françoise Aimée**); **690 N°28** (**Baudoin×Anne Marie Gastaldi**). Rank **B** — SJ index **Josepha Francisca** **12 Jun 1822** (**Aloysio×Icart**) — register **AD06** only. See [transcription-menton-1828-births-vision.md](transcription-menton-1828-births-vision.md). Still prove = **1853** mother; **685** judgment + **Carlo×Giuseppa** marriage |
-| **Onorato × Belgrano marriage** | **Not** S. Bart. **9101673** **1842–1843**; **not** in SJ index sample — **Honoré Belgrano** × **Dezol** **1836** [302](images/sj-belgrano-honore-dezol-1836-reg302.jpg) is **Belgrano** collateral only |
-| **I740 own baptism** | **Pre-1814** register (not on **9101848**) |
-| **SJ mariages 9103114 (1842–1860)** | **Feb–Sep 1853** sweep **negative** **Bottin×Baudoin**; **29 Sep 1853** **Claudina×Guinda** — **Giovanni Battista Baudoin×Devota Gastaud** ([460](images/sj3114/sj-mat-00460.jpg)); prior **Antonio×Teresa**, **Alessandro** witness, **sacerdote Baudoin** — see § **9103114** |
-| **Menton état civil (607934)** | **8950313**: **1826** band **580–620** negative; **1838** **Pierre×Puglione** / **Antoine×Donati** Baudoin births ([700](images/menton-civil/nai-00700.jpg)); **1830–1832** band still open |
-| **Drap / Gorbio** | **9102858** **Boneff×Ramart 1819**, **Beltran×Bottin 1820**; **Gorbio** **Claudina ~1821** via **8006576** / **9103272** |
-| **Carlo × Giuseppa marriage** | **Playbook:** [nice-carlo-giuseppa-marriage-hunt-2026.md](../../../research/nice-carlo-giuseppa-marriage-hunt-2026.md). **FS negative:** S. Bart. **9101673** **1850–1853**; SJ **9103114** **Feb–Sep 1853** + samples **1849–1852** ([300](images/sj3114/sj-mat-00300.jpg), [400](images/sj3114/sj-mat-00400.jpg), [420](images/sj3114/sj-mat-00420.jpg)); Menton **8948781** **Jan–Jul 1853**, **Apr–Nov 1852** ([650](images/menton-civil/mat-00650.jpg), [665](images/menton-civil/mat-00665.jpg), [670](images/menton-civil/mat-00670.jpg)). **Nice civil catalog 205179:** no FS DGS — **AD06** / FranceArchives required. **AGAM** Nice mariages **1814–1860** for year hint. Open: Menton **Aug–Dec 1852** (665–677), SJ **1842–1848** (**280–360**), **9101621** groom index **B** **1845+** |
-| **Thérèse Carles burial (JB reconciliation)** | **9101620** typed burial index **C** **1825–1837** **negative** for **Thérèse Carles** (see above); if death needed, try **≥1838** index/register or treat **1830 Arisson** groom as **second JB** without widow burial |
-| **JB × Françoise Gilli; JB × Elisabeth Masia** | Marriage + burial sections tail of **9101848** (sample: [matrimoni 1815–1816](images/sb1814-mat-00240.jpg)) |
-
-## CLI
-
-```bash
-.venv/bin/python scripts/fs_search.py films 173771
-.venv/bin/python scripts/fs_search.py films 287685
-.venv/bin/python scripts/fs_search.py films 285854
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101679.009101679_00243' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sr-belmon-clementia-baudoin-1827-reg442.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101622.009101622_00377' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj-baudoin-barthelemy-1835-reg728.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101621.009101621_00170' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj-mat-baudoin-jb-carles-1825-reg16.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101621.009101621_00215' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj-mat-bottin-honore-baudoin-marguerite-1829-reg96.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101621.009101621_00232' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj-mat-baudoin-jb-arisson-1830-reg140.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101679.009101679_00367' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sr-mat-baudoin-alexandre-negre-1833-reg108.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101679.009101679_00365' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sr-mat-emmanuel-maria-baudoin-1833-reg104.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101679.009101679_00356' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sr-mat-bertoja-aloyse-baudoin-1832-reg86.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101848.009101848_00150' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1814-00150.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101622.009101622_00224' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sj-baudoin-francois-1831-reg490.jpg
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009102904.009102904_00015' -o sources/corpus/nice-baudoin-giuseppa-search-2026/images/sb1838-00015.jpg
-```
+| Page | Act | Image |
+|------|-----|-------|
+| 173 | **Seraphinus**, 7 June 1827, of Joannes Baptista Baudoin and Theresia Carles. Godparents Seraphinus Carles and Anna Maria Ferraud | [p. 173](images/sj-baudoin-seraphin-1827-reg173.jpg) |
+| 431 | Franciscus, born 24, baptised 27 February 1831, of Joannes Baptista and Francisca Ardisson. Godparents Franciscus Baudoin and Maria Ugo his wife | [pp. 430–431](images/sj-baudoin-francois-1831-reg490.jpg) |
+| 540 | Theresia Seraphina, born 7, baptised 13 October 1832, of Joannes Baptista and Theresia Carles. On the same page Antonius Olivier, son of Rosa Bottin, godfather **Antonius Bottin** | [pp. 540–541](images/sj-baudoin-therese-seraphina-1832-reg540.jpg) |
+| 598 | Andreas, born 13, baptised 16 June 1833, of Joannes Baptista and Francisca Ardisson | [p. 598](images/sj-baudoin-andre-1833-reg598.jpg) |
+| 629 | **Justinianus** Baptista Lucretius Septimius, born 15, baptised 18 November 1833, of the lawyer Hilarion Joseph and Margarita Daideri; **Blasius** Joannes Baptista Maria, born 17, baptised 19 December 1833, of **Joannes Baudoin and Devota Gastaud** | [pp. 628–629](images/sj-baudoin-justinien-marius-1833-reg629.jpg) |
+| 685 | Julius, born 6, baptised 8 September 1834, of Joannes Baptista and Francisca **Ardoin**. Godparents Julius Baudoin and his **mother** Maria Durante | [p. 685](images/sj-baudoin-julius-1834-reg685.jpg) |
+| 728 | Bartholomaeus, born 20, baptised 23 February 1835, of Joannes Baptista and Theresia Carles | [p. 728](images/sj-baudoin-barthelemy-1835-reg728.jpg) |
+
+### Births 1838 to 1841 (film 9101654)
+
+- **1838:** 254 acts, no index; [closure](images/sj1654/sj1838-idx-hunt-00086.jpg). The acts held name no Giuseppa Baudoin. Marianna Baudoin born Davi is godmother in act 172.
+- **1839:** [index](images/sj1839-index-b-baudoin-00162.jpg), letter B complete. Three Baudoins only: Gaspare (27 January, act 16), Carlo (5 March, act 50), Margarita (**29 April, act 98**). No Bottin and no Giuseppa.
+- **1840 and 1841:** no index held. Act 1 of [1 January 1841](images/sj1654/sj-hunt2-00311.jpg) is Carlo Emanuele, son of Pietro Baudoin, shoemaker, and Maddalena Molinari.
+
+| Act | What it says | Image |
+|-----|--------------|-------|
+| 1839, 16 | Gaspare Emanuele Onorato, son of Gaspare Baudoin, shoemaker, and Margherita **Layet** | [frame 93](images/sj1654/sj-act-hunt-00093.jpg) |
+| 1839, 50 | Carlo Vittorio, son of Pietro Baudoin, **mason**, and Giuliana **Peglion** | [frame 102](images/sj1654/sj-act-hunt-00102.jpg) |
+| 1839, 162 | Guiglielmo Burla, father unknown, mother **Appolonia Burla**, godmother Giuseppa **Bonifassi** | [act 162](images/sj-baudoin-giuseppa-godmother-1839-act162.jpg) |
+| 1839, 239 | Francesca Giuseppina, daughter of Benedetto **Baude**, sailor, and Luigia Baudoin | [frame 150](images/sj1654/sj1839-act243-scan-00150.jpg) |
+
+### Marriages 1825 to 1837 (film 9101621)
+
+Letter B of the grooms' index is complete ([339](images/sj1621/sj-mat-idx-00339.jpg), [340](images/sj1621/sj-mat-idx-00340.jpg)). Honoré Bottin is the only Bottin groom.
+
+| Date, page | Marriage | Image |
+|------------|----------|-------|
+| 6 Nov 1825, 16 | Joannes Baptista Baudoin, son of the late Vincentius and Anna Maria **Ravel**, × Theresia Carles, daughter of Joannes Baptista and the late Constantia Borelli | [p. 16](images/sj-mat-baudoin-jb-carles-1825-reg16.jpg) |
+| 13 May 1829, 96 | Honoratus Bottin × Margarita Baudoin. Witnesses Honorato Ponte and Petro Matheudi[?] | [p. 96](images/sj-mat-bottin-honore-baudoin-marguerite-1829-reg96.jpg) |
+| 20 May 1830, 140 | Joannes Baptista Baudoin, son of the late Bartholomaeus, × Francisca Ardisson | [p. 140](images/sj1621/sj-mat-baudoin-jb-ardisson-1830-reg140.jpg) |
+| 15 Feb 1831, 160 | Gaspard Baudoin, son of Joannes Baptista and Margarita Spinelli, × Margarita Layet | [p. 160](images/sj1621/sj-mat-gaspard-baudoin-layet-1831-reg160.jpg) |
+| 14 Feb 1836, 302 | Honoré Belgran × Lucretia Dezol | [p. 302](images/sj-belgrano-honore-dezol-1836-reg302.jpg) |
+| 8 Oct 1836, 319 | Petrus Baudoin, born Menton, son of the late Joseph and Julia Rosset, × Magdalena Molinari | [p. 319](images/sj-baudoin-pierre-molinari-1836-reg319.jpg) |
+| **16** Apr 1837, 335 | Julius **Bois**, son of Joannes Baptista and Elisabeth Bottin, × Pelagia **Polidore** | [p. 335](images/sj-mat-carolum-bottin-polivere-1837-reg335.jpg) |
+
+The index also has François Baudoin × Victoire Ghirar, p. 76 (1828), and Benoît Baud × Louise Baudoin, p. 173 (1831). On p. 303 the witness is the lawyer **Hilarion** Baudoin.
+
+Joannes Baptista Baudoin who married in 1825 and the man who married in 1830 have different fathers, and the 1825 wife was still bearing children in 1832 and 1835. They are two men.
+
+### Marriages 1842 to 1860 (film 9103114)
+
+**This book has not been swept either.** It has about 50 to 60 acts a year. No yearly index page is held. These acts were read, and none is Bottin × Baudoin: 1842 nos. 22, 23, 62, 63; 1843 nos. 24, 25; 1844 nos. 36, 37; 1845 nos. 30, 31, 48, 49, 62, 63 and one more; 1846 nos. 8, 9, 44, 45; 1847 nos. 9, 10; 1848 nos. 16, 17; 1849 nos. 30, 31; 1850 nos. 38, 39, 58, 59; 1851 nos. 6, 7, 46, 47; 1852 nos. 16, 17, 36, 37, 56, 57; 1853 nos. 8, 9, 18, 19, 28, 29, 38, 39, 48, 49; 1854 nos. 10, 11, 50, 51; 1855 nos. 22, 23; 1859 nos. 54, 55. For 1853 that is ten acts of at least 49.
+
+| Date, act | Marriage | Image |
+|-----------|----------|-------|
+| 28 Jul 1850, 38 | Domenico Maccario, widower of Maria Bottin, × Serafina Ugo | [frame 340](images/sj3114/sj-mat-00340.jpg) |
+| 8 Oct 1851, 46 | Antonio Baudoin, 41, son of the late Pietro and Maria **Carles**, × Teresa Baudoin, 23, daughter of Luigi and Costanza **Giraudi** | [frame 380](images/sj3114/sj-mat-00380.jpg) |
+| 24 Feb 1852, 17 | Giovanni Battista Balestra × **Elisabetta Riccabona**[?], widow of Francesco Giaume | [frame 400](images/sj3114/sj-mat-00400.jpg) |
+| **31 May 1852**, extract from Drap | **Claudio** Baudoin, 32, of Nice, son of the late Alessandro and Anna Maria David, × Francesca Grinda, daughter of Andrea and the late Maddalena Bertagna | [frame 430](images/sj3114/sj-mat-00430.jpg) |
+| **26** Apr 1853, 28 | Francesco Martin × Maria Reinié. Witness Alessandro Baudoin, 45 | [frame 450](images/sj3114/sj-mat-00450.jpg) |
+| 29 Sep 1853, 49 | Giovanni Battista **Grinda** × Claudina Baudoin, 32, born at **Torbia (La Turbie)**, daughter of Giovanni Battista Baudoin and Devota Gastaud | [frame 460](images/sj3114/sj-mat-00460.jpg) |
+| **19** Nov 1854, 50 | Prospero **Ginocchio** × Agostina Bonfils, daughter of the late Vincenzo and the late Francesca Baudoin | [frame 500](images/sj3114/sj-mat-00500.jpg) |
+
+## Sainte-Réparate
+
+**Baptisms 1832 to 1837** (film 9101554): letter B of the index is complete ([481](images/sr1554/sr-bapt-index-tail-00612.jpg), [482–483](images/sr1554/sr-bapt-index-tail-00613.jpg), [484–485](images/sr1554/sr-bapt-index-tail-00614.jpg), [486–487](images/sr1554/sr-bapt-index-tail-00615.jpg), [488](images/sr1554/sr-bapt-index-tail-00616.jpg)). Six Baudoins, no Giuseppa or Josepha, and no Bottin. The index of 1825 to 1831 is not held.
+
+| Page | Baudoin child | Parents | Image |
+|------|---------------|---------|-------|
+| 26 | Lucretia, born 26, baptised 29 April 1832 | Gaspar and Margarita **Layet** | [p. 26](images/sr1554/sr-bapt-baudoin-lucretia-1832-reg26.jpg) |
+| 82 | Antonius, born 23, baptised 27 January 1833 | Maurice and Theresia Allo | [p. 82](images/sr1554/sr-bapt-baudoin-antonius-1833-reg82-407.jpg) |
+| 190 | Joseph, born 8, baptised 12 June 1834 | Alexander and Anna Maria Negre | [p. 190](images/sr1554/sr-bapt-baudoin-joseph-angelica-1834-reg190-191.jpg) |
+| 191 | Angelica Theresia, born 19, baptised 22 June 1834 | Gaspar and Margarita Layet | same |
+| 372 | Alexandra Philomena, born 1, baptised 3 October 1836 | **Carolus Antonius** and Maria Octavia Theresia **Barraja** | [p. 372](images/sr1554/sr-bapt-baudoin-alexandra-1836-reg372-557.jpg) |
+| 457 | Maria Catharina, born 3, baptised 5 October 1837 | Carolus Antonius and Maria Octavia Theresia Barraja | [p. 457](images/sr1554/sr-bapt-baudoin-maria-catharina-1837-reg456.jpg) |
+
+**Marriages 1814 to 1837** (film 9101679). Letter B of the grooms' index for 1814 to 1829 is complete ([278](images/sr1679/sr-mat-idx-b-fetch-00278.jpg), [279](images/sr1679/sr-mat-idx-b1833-fetch-00279.jpg), [1821–1827](images/sr-mat-index-b-1821-1827.jpg), [281](images/sr1679/sr-mat-idx-b1833-fetch-00281.jpg)). It has no Bottin groom; Joseph Baudoin × Giordan, p. 69 (1816) and Antoine Baudoin × Musso, p. 462 (1828) are the Baudoins. For 1830 to 1832 see [438](images/sr1679/sr-mat-reg1833-fetch-00438.jpg): Maurice Baudoin × Allo, p. 40 (1831). The B page for 1833 to 1837 (frame 439) is not held. **The film ends in 1837.** Files named b-1838, b1845 and b1850 are pages of 1837 and of the same index; they say nothing about marriages of those later years.
+
+| Date, page | Marriage | Image |
+|------------|----------|-------|
+| 27 Oct 1827, 442 | Carolus Antonius Belmon × Clementia Baudoin, daughter of the late Petrus and Maria Icart, of Rocchetta | [p. 442](images/sr-belmon-clementia-baudoin-1827-reg442.jpg) |
+| 17 Oct 1832, 86 | Aloysius Bertoja × Aloysia Baudoin, daughter of the late Joseph and Julia Rosset, Menton | [p. 86](images/sr-mat-bertoja-aloyse-baudoin-1832-reg86.jpg) |
+| 27 May 1833, 104 | Julius Caesar Emmanuel × Maria Baudoin, same parents | [p. 104](images/sr-mat-emmanuel-maria-baudoin-1833-reg104.jpg) |
+| 24 Aug 1833, 108 | Alexander Baudoin, son of the late Petrus and Anna Maria **Carles**, × Anna Maria Negre | [p. 108](images/sr-mat-baudoin-alexandre-negre-1833-reg108.jpg) |
+
+**Marriages 1852 to 1860** (film 9102908): five pages held. For 1852 only acts 68 and 69 of 10 October ([frame 50](images/sr2908/sr-mat-probe-00050.jpg)), for 1853 a single act of December ([frame 100](images/sr2908/sr-mat-probe-00100.jpg)). Neither concerns the couple. The rest of 1852 and 1853 is unread.
+
+## Menton
+
+**Births** (film 8950313): see the [reading of the 1828 pages](transcription-menton-1828-births-vision.md). Frames [600](images/menton-civil/nai-00600.jpg) (March 1826), [620](images/menton-civil/nai-00620.jpg) (October 1826), [695](images/menton-civil/nai-00695.jpg) (June 1828) and [700](images/menton-civil/nai-00700.jpg) (July 1828) name no Baudoin or Bottin. The witness Julien is the notary Julien **Bosano**.
+
+**Marriages** (film 8948781): none of the acts held is Bottin × Baudoin. Read: 1849 nos. 1, 32, 33; 1850 nos. 25, 26; 1851 nos. 22, 23, 29, 30; 1852 nos. 7, 8, 12, 13, 19, 20, 24–26, 32, 33; 1853 nos. 3–15, 21 or 22, 28–30; and single pages of 1842, 1843, 1845. The rest is unread. In [act 12 of 23 May 1853](images/menton-civil/mat-00682.jpg), Guarini × Preti de St Ambroise, the witnesses are baron Jean Baptiste **Galleani** de St Ambroise, 50, and Honoré **Arduino**, 32. "Bottini" on these acts is the deputy syndic, Jean Dominique Bottini, a doctor from San Remo.
+
+**Banns** (film 8948782): [August 1815](images/menton-civil/mat1825-00050.jpg), François **Firpo** and Marie Nicolosine **Testa**; [September 1821](images/menton-civil/mat1825-00160.jpg), Louis **Bottero** and Marie Victoire Cereniero[?]; [November 1822](images/menton-civil/mat1825-00180.jpg), Gubernatis and Carles.
+
+## Drap and Gorbio
+
+- [Drap, pp. 54–55](images/drap-civil/drap-00200.jpg), December 1819 to February 1820: Petrus Joseph **Gioan**, son of Antonius Franciscus Gioan and Josepha Rainaut[?]; Antonius Maria Celestinus **Elena**, son of Joseph Elena and **Agatha Beltran**.
+- [Frame 120](images/drap-civil/drap-00120.jpg) of the same film is another parish, near Sausses and Saint-Benoît. In 1817 it buried Franciscus Nicolas, husband of Maria Angelica **Boutin**, and their daughter.
+- Gorbio was opened only because Claudina Baudoin's birthplace was read as Gorbio. The act says La Turbie. The [1801](images/gorbio-civil/tables-00010.jpg) and [1811](images/gorbio-civil/tables-00100.jpg) pages name no Baudoin.
+
+The folder `sj3209` is the parish of Saint-Martin and Saint-Augustin, 1764 to 1793, and not an index of Saint-Jacques.
+
+## Readings withdrawn
+
+| November 2026 | The page says |
+|---------------|---------------|
+| Onorato Baudoin × Maria Belgrano, 1843, and the hunt for their marriage | Onorato **Fossat** × Maria Belgran |
+| Vittoria Baudoin, wife of Giuseppe Bensa, 1842 | Vittoria **Donadei**, wife of Francesco Bensa |
+| Josepha, daughter of Benedetto Baudoin, with Onorato, tailor, and Teresa Baudoin, 1844 | Teresa **Aubourg**, daughter of Benedetto Aubourg |
+| Josepha Lanteri born Baudoin, godmother, 1844 | Not on the page |
+| Andrea Bottin × Juietta, Justina, Ludovica or Aurelia Barbé or Baudoin | Andrea **Bottau** × **Lucretia Barbié**, every time |
+| Joannes Baptista Bottin × Theresia Vivando | Joannes **Bottau** × Theresia Vivando |
+| Benedetto Bottin × Maria Anna Giraud; godmother Giuseppa Bottin, 1838 | Benedetto **Bellon** × Anna Maria **Gianfred**; Pepina **Martin** |
+| Francesco Bottin × Caterina Baudouin, 1838 | Francesco **Bensa** × Vittoria **Donadei** |
+| Maria Baudo × Ignazio Brock; Gio. Batt. Bottin × Giuseppa Bottan, 1839 | Maria **Ciaudo** × Ignazio Broch; Battista **Bellon** × Giuseppa Bellon |
+| Giuseppina Bottin, 26 December 1839 or 1840, act 34 | Act 34 of 1839 is Pietro Bottau |
+| Carlo Bottin, son of Alessio, × Maria Rossina Bottin, 1840 | Carlo **Maria** × Maria Maria born Bottin |
+| Rosa Bottin × Lautié, 1840; Francesca Bottin × Sesso, 1841 | Rosa **Bottau**; no such couple on the page |
+| Pollonia Baudoin × Pin, Gairaut | Pollonia **Ramoin** |
+| Brigitta Stoudo, widow of Giuseppe, mother of Elisabetta Bottau, 1842 | **Dorotea** Straudo, widow of **Francesco** |
+| Despigne × Maddalena Bottin, witness Onorato Bottin, 1845 | Pegliasse × Maddalena **Bellon**; Gastaud × Fossat |
+| Index numbers 246 and 248 for two boys named Joannes Baptista Bottin | One boy, p. 248 |
+| Antonio Stoudo × Maria Bottan → Carolus, on frame 29 | Carolus Straudo, son of Antonio and Maria Bottau, is on p. 252 |
+| Giuseppa Baudoin × Onorato Clerissi, Saint-Jacques 1838, act 98 | Rosa **Terese**; godmother Francesca Terese born **Boet** |
+| Saint-Jacques 1838: Elisabetta Bottin, act 153; Teresa Baudau, act 154; Cattarina Baudina, act 194 | Elisabetta **Liotaut**[?]; Teresa **Dentau**; Cattarina **Bandinelli** |
+| Saint-Jacques 1839: Antonia, Domenico and Giuseppina Baudoin | Antonio **Berden**, act 178; Domenico **Barnoin**, act 181; Giuseppina **Bovis**, act 245 |
+| Maddalena Baudoin, 1839 act 269; Giuseppe, 1840 act 222; Vincenzo, 1841 act 31 | Maddalena **Boretti**[?]; Giuseppe and Vincenzo **Barnoin** |
+| Joseph Baudoin, p. 668, 1835 | Joseph **Barnoin** |
+| Marguerite Baudoin, 1832, and Marguerite Delporte born Baudoin | **Bacalon**, both |
+| Menton 1853: Honoré Baudoin, 40, and Jean Baptiste Gastaud, witnesses | Honoré **Arduino**, 32; baron **Galleani** |
+| Menton banns: François Pierre Baudoin × Gastaldi; Louis Bottin; Joseph Bottin | François **Firpo** × Testa; Louis **Bottero**; not on the page |
+| Drap: Antonius Boneff "(Baudoin?)" × Ramart; Beltran × Agatha Bottin | **Gioan**; Elena × Agatha **Beltran** |
+| Drap 1813, Giacomo Baudoin × Francesca Grinda | **Claudio** Baudoin, **1852** |
+| Claudina Baudoin born at Curbio or Gorbio, married Guinda | Born at **Torbia**, married **Grinda** |
+
+## Open gaps
+
+| Missing | Pages needed |
+|---------|--------------|
+| Marriage of Charles and Giuseppa | S. Bartolomeo marriages 1844–1847 and 1849–1853, above all **1850, 1851 nos. 1–13, 1852 and 1853 nos. 1 and 6 on** (film 9101673); Saint-Jacques marriages 1842–1853 with the yearly indexes (9103114); Sainte-Réparate marriages 1838–1853 |
+| Another child who may be theirs | S. Bartolomeo birth act 4 of 1852; birth indexes 1845–1851 |
+| Giuseppa's baptism | Saint-Jacques register for 12 June 1822; S. Bartolomeo index 1825–1837, leaf 1; La Trinité; La Roquette |
+| Charles's baptism | S. Salvatore and Gairaut, where several Bottins lived; S. Bartolomeo births 1838, acts 22–25 |
+| The older Carolus Bottin | His marriage to Felicita Simon, before January 1829 |
 
 ## People
 
 - [Josèphe Baudouin](../../../people/josephine-baudouin.md) · [Charles Bottin](../../../people/charles-bottin.md) · [Julien Bottin](../../../people/julien-bottin.md) · [Jean-Baptiste Bottin](../../../people/jean-baptiste-bottin-nice.md) · [Joanne Battista Bottin (père)](../../../people/joanne-baptiste-bottin-pere-nice.md) · [Brigitte Stoudo](../../../people/brigitte-stoudo-nice.md)
 
-## Working memo
+## Working memos
 
-- [research/nice-bottin-baudouin-familysearch-2026.md](../../../research/nice-bottin-baudouin-familysearch-2026.md)
+- [FamilySearch pass](../../../research/nice-bottin-baudouin-familysearch-2026.md) · [Marriage hunt](../../../research/nice-carlo-giuseppa-marriage-hunt-2026.md) · [Gilli notes](../nice-gilli-baudouin-followup-2026/reference.md) · [Saint-Jacques notes](../nice-saint-jacques-baudoin-2026/reference.md)

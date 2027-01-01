@@ -7,28 +7,11 @@ birth_place: Chile
 
 # Pedro Lorca
 
-**Birth:** ~1770, Chile  
-**Spouse:** María Josefa Oteiza  
-**Children:** Ana Maria Lorca (1798-1888), potentially related to Juana Lorca  
+Pedro Lorca was the husband of María Josefa Oteiza and the father of Ana Maria Lorca, who was born in 1798 and died at Recoleta, Santiago, on 8 February 1888. Her death record is the only one that names him, and no copy of it is held. His birth about 1770 is an estimate.
 
-## Family
-
-- **Spouse:** María Josefa Oteiza
-- **Children:** Ana Maria Lorca (1798-1888) → **potential LORCA maternal lineage connection**
-
-## Significance
-
-Pedro represents the **extension of the LORCA maternal lineage**. While the exact connection to **Juana Lorca** (wife of Pedro González) requires further research, Pedro Lorca shows the colonial presence of LORCA families in central Chile during the relevant timeframe.
-
-**Research Potential:** The LORCA family network in colonial Chile offers opportunities to extend the GONZÁLEZ maternal lineage back further than Pedro González (1782).
+He is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). He was found in a search for relations of Juana Lorca, the wife of [José González](jose-gonzalez-1780s.md) of La Serena. Nothing connects him with her beyond the surname, and the González line itself is not proved to be Helia's.
 
 ## Evidence
 
-**From Ana Maria Lorca death record QPS6-J68L (1888):**
-- Parents: Pedro Lorca + María Josefa Oteiza
-- Death: 8 February 1888, Recoleta, Santiago, Chile
-- Shows colonial LORCA family presence in central Chilean regions
-
-## Sources
-
-- FamilySearch QPS6-J68L: record not yet saved to the vault, so the details above are unconfirmed.
+- Death of Ana Maria Lorca, 1888, seen in an index only. No copy is held.
+- [Wives and mothers in the Chilean lines](../sources/chile-maternal-lineage-extensions-2026.md)

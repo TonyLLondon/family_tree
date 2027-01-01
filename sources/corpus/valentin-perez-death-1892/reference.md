@@ -39,7 +39,7 @@ Source: [images/user-crop-entry-165-2026.png](images/user-crop-entry-165-2026.pn
 
 | Campo | Texto manuscrito |
 |-------|------------------|
-| **Nº inscripción** | **165** |
+| **Nº inscripción** | **165**, page 85 |
 | **Fecha inscripción** | Setiembre / Seis / de mil ochocientos noventa i dos (**6 Sep 1892**) |
 | **Nombre** | Perez Valentin |
 | **Sexo** | Masculino |
@@ -48,15 +48,19 @@ Source: [images/user-crop-entry-165-2026.png](images/user-crop-entry-165-2026.pn
 | **Nacionalidad** | Chileno |
 | **Edad** | **Setenta y cinco años** (75) → born ~**1817** |
 | **Domicilio** | Calle de Freire |
-| **Nombre de sus padres** | **Ygnacio Perez** i **Ysabel Mora** |
+| **Nombre de sus padres** | **Ygnacio Perez** e **Ysabel Mora** |
 | **Fecha defunción** | Setiembre cinco de mil ochocientos noventa i dos (**5 Sep 1892**) / a las seis de la tarde |
-| **Lugar** | en su domicilio, Calle de [Freire] |
-| **Cementerio** | Cemen[terio] Parr[oquial] de sitio [?] |
-| **Compareciente** | **Ramona Perez** / no firma por no saber |
-| **Edad [compareciente]** | Cuarenta y tres años (43) |
+| **Lugar** | Calle de Freire |
+| **Causa** | **Disenteria** (dysentery) |
+| **Cementerio** | Cementerio de esta ciudad |
+| **Compareciente** | **Ramona Perez** / no firmó por no saber |
+| **Edad [compareciente]** | **Treinta y tres años** (33) |
 | **Profesión [compareciente]** | Labandera |
 | **Domicilio [compareciente]** | Calle de Freire |
-| **Testigos** | **José B. Gonzalez** / **Pascual Santurio** (?) / no firman por no sa[b]er |
+| **Testigos** | **José C.** [surname unclear]; **Juvenal C. González**; **Pascual Bustias**, who did not sign, "por no saber" |
+| **Observaciones** | Defunción comprobada por los testigos. La compareciente es conocida del Oficial Civil |
+
+**Correction, 31 December 2026:** read again from the crop. The informant's age had been given as 43, the burial place as a parish cemetery, and the witnesses as José B. Gonzalez and Pascual Santurio. The cause of death had been left out.
 
 ### Index vs handwriting
 
@@ -88,20 +92,19 @@ The younger Isabel Mora on the D46H film (1888 death, ~1858) is a **different** 
 
 **FamilySearch Record Q2SG-MPW3**
 
-**Subject:** Valentin Perez (1827-1892)  
+**Subject:** Valentín Pérez (about 1817–1892)  
 **Document Type:** Chilean Civil Death Registration  
 **Date:** 5 September 1892  
 **Location:** Quirihue, Ñuble, Biobío, Chile
 
 ## Summary
 
-Primary civil registration documenting the death of Valentin Perez at age 65, providing crucial genealogical evidence for:
+Civil registration of the death of Valentín Pérez at 75. It is evidence for:
 - **Parents:** Ignacio Perez + Isabel Mora
 - **Spouse:** Rosario Gonzalez  
-- **Birth year:** 1827
-- **Connection to deepest Chilean lineage** extending back to Juan Perez (~1690s)
+- **Birth year:** about 1817 (the index has 1827)
 
-This record extends the Chilean PÉREZ lineage from Generation 5 back to Generation 6, establishing the parent-child relationship that enables tracing the **deepest colonial ancestry** discovered in the Chilean research - a 6-generation chain back to the 1690s.
+It names no children, so it does not connect him with Helia Cerpa-Pérez's grandfather Francisco Antonio Pérez. An earlier version of this summary carried his line back to a Juan Pérez of the 1690s. The burial index of his grandfather Simón names Martín Pérez instead.
 
 ## People
 

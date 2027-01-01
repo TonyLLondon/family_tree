@@ -11,20 +11,29 @@ children:
 
 # Justo Cerpa
 
-Justo Cerpa lived in the Talca area of the Maule region of central Chile. His birth is estimated for the 1770s or 1780s. He lived through the Chilean independence period (1810–1818), in the transition from Spanish colonial rule to the Chilean Republic. He is the head of the documented Cerpa line in this family history, and the father of at least three sons.
+Justo Cerpa was the father of at least two brothers, and probably three, who died as old men at Talca, in Chile's Maule region. He is known only from their death entries. He was probably born in the 1770s or 1780s, which is an estimate from his sons' ages.
 
-He was married to Rosario Mendez. Their sons were Fabián Cerpa (1808–1888), who was the father of Francisco Cerpa and so carried the main line on; Bruno Cerpa (1814–1894), who appears in civil registration; and Ignacio Cerpa Mendez (1815–1885), who married Francisca Fernandez.
+He is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). An earlier version of the family tree carried her line back to him through his son Fabián. The link was a mistake over two men called Francisco Cerpa.
 
-Civil death registrations name Justo as the father of three of his sons. Ignacio's death in 1885 and Fabián's in 1888 both give the parents as Justo Cerpa and Rosario Mendez, and Bruno's death in 1894 names Justo as his father. His children were born during the early republican period, which established the Cerpa family as documented Chilean citizens in the Talca region.
+## Family
+
+- Wife: [Rosario Mendez](rosario-mendez.md)
+- [Fabián](fabian-cerpa-1808.md) (about 1808–1888), whose entry names both parents
+- Ignacio Cerpa Mendez (about 1815–1885), husband of Francisca Fernandez, whose index entry names both parents. The register says he drowned.
+- Bruno (about 1814–1894), who died of old age in the hospice at Talca. His entry names Justo as his father and says that the mother was unknown.
+
+## Other Cerpas
+
+Several people of the same surname were once suggested as his relations: [Carlos](carlos-cerpa-1720s.md) and [Juan Cerpa Farias](juan-cerpa-farias-1744.md) of Santiago, [Gregorio](gregorio-cerpa-1740s.md) and [Manuela](manuela-cerpa-munoz-1764.md) of Pencahue, [José Antonio](jose-antonio-cerpa-1770s.md), a María Cerpa (1763–1833), and Blas Cerpa (1778–1888), who died at Tacna. No record connects any of them with Justo.
 
 ## Evidence
 
-- Civil death registrations of Ignacio (1885, Q241-CYQS), Fabián (1888, Q241-CBB4) and Bruno (1894, Q241-8DL9) Cerpa, naming Justo as father ([Chilean CERPA line extension 2026](../sources/chile-cerpa-lineage-extension-2026.md); [corpus bundle](../sources/corpus/chile-cerpa-line-extension-2026/))
-
-This family network evidence confirms Justo as the patriarch of a significant CERPA presence in nineteenth-century Chile.
+- [Death of Fabián Cerpa, 1888](../sources/corpus/fabian-cerpa-death-1888/reference.md)
+- [Death of Ignacio Cerpa Mendez, 1885](../sources/corpus/fs-q241-cyqs-ignacio-cerpa-death-1885/reference.md)
+- [Death of Bruno Cerpa, 1894](../sources/corpus/fs-q241-8dl9-bruno-cerpa-death-1894/reference.md), with [the register page](../sources/corpus/fs-q241-8dl9-bruno-cerpa-death-1894/images/Q241-8DL9-bruno-cerpa-death-1894.png), entry 429
+- [Death of Blas Cerpa, 1888](../sources/blas-cerpa-death-1888.md)
+- [Summary of the Talca Cerpas](../sources/chile-cerpa-lineage-extension-2026.md)
 
 ## Open questions
 
-- Pre-1880 Chilean church records for Justo's baptism and marriage, probably from the 1790s and 1800s, remain to be searched.
-- The CERPA family presence in the Talca region during the colonial period needs investigating.
-- Other CERPA branches need connecting, notably those of María Cerpa (1763–1833) and Blas Cerpa (1778–1888).
+- When and where were Justo and Rosario baptised and married?

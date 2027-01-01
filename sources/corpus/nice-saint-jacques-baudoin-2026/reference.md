@@ -1,85 +1,71 @@
-# Saint-Jacques (Nice) — Baudoin cluster (FamilySearch pass, Nov 2026)
+# Nice, Saint-Jacques: Baudoin entries, 1825 to 1841
 
-**Goal:** Locate **Giuseppa Baudoin (I139)** baptism and parallel **Baudoin** line outside **S. Bartolomeo** (173771).
+> **Read again from the images, 1 January 2027.** These notes were first written in November 2026 from machine readings. What was wrong is listed under [Readings withdrawn](#readings-withdrawn). The complete lists of Baudoin entries in the indexes are in the [Giuseppa Baudoin search](../nice-baudoin-giuseppa-search-2026/reference.md#saint-jacques).
 
-**Catalog:** [287685](https://www.familysearch.org/search/catalog/287685) · **DGS:** **9101622** (baptêmes **1825–1855**), **9101621** (mariages **1814–1837**), **9101654** (baptêmes **1838–1841**, Italian forms **San Giacomo Apostolo**).
+**Goal:** find the baptism of Giuseppa Baudoin, mother of [Giuliano Bottin, 1853](../nice-bottin-giuliano-baptism-1853/reference.md).
 
-La Trinité / **Trinità Vittorio** domicile on Julien 1853 godmother act → **Saint-Jacques** parish books are the nearest online match to that commune network.
+**Result:** the baptism index for 1825 to 1837 has no Giuseppa, Josepha or Joséphine Baudoin, except Françoise Joséphine in 1831, a lawyer's daughter. The same parish's index for 1814 to 1824 has one: [Josepha Francisca, 12 June 1822](../nice-baudoin-giuseppa-search-2026/reference.md#leads), daughter of Aloysio Baudoin and Josepha Icart.
 
-## Index vs register (9101622)
+**Catalogue:** [287685](https://www.familysearch.org/search/catalog/287685). Films **9101622** (baptisms 1825–1837), **9101621** (marriages 1825–1837), **9101654** (births 1838–1841, in Italian). The last five digits of an image name are the film frame. The number in the index is the **printed page** of the register.
 
-Alphabetic **tables** sit at film **~00485–00520** (book pp. **250+**). The right-hand number is a **yearly act / folio key**, **not** always identical to the printed register page (e.g. **1829 JB → 333** matches reg. **333** at fetch **00175**; **1833 André → 598** matches reg. **591–592** at fetch **00310**). Use index to find **year + name**, then browse register by **date** or approximate page.
+## Joannes Baptista Baudoin × Theresia Carles
 
-## Baudoin — index rows (tables)
+Married 6 November 1825. He was son of the late Vincentius.
 
-| Year | Index | Child | de (father) | Key |
-|------|-------|-------|-------------|-----|
-| **1828** | [491](images/sj1622-idx-00491.jpg) | Thérèse Pascaline | Louis | **215** |
-| **1828** | 491 | Césarise Amélie | Joseph | **219** |
-| **1829** | 491 | Fortuné Célestin | Joseph | **317** |
-| **1829** | 491 | **Jean-Baptiste** | **Jean-Baptiste** | **333** |
-| **1831** | [492](images/sj1622-idx-00492.jpg) | François | Jean-Bapt. | **431** |
-| **1832** | [493](images/sj1622-idx-00493.jpg) | Thérèse Séraphine | Jean | **540** |
-| **1833** | [494](images/sj1622-idx-00494.jpg) | André | Jean-Bapt. | **598** |
-| **1833** | 494 | Justinien / Blaise | Joseph / Jean | **629** |
-| **1835** | [495](images/sj1622-idx-00495.jpg) | July | Jean-Bapt. | **685** |
-| **1835** | 495 | Barthelemy | Jean-Bapt. | **728** |
+| Baptism, page | Child | Detail | Image |
+|---------------|-------|--------|-------|
+| 7 June 1827, 173 | Seraphinus | See the [search notes](../nice-baudoin-giuseppa-search-2026/reference.md#baptisms-1825-to-1837-film-9101622) | |
+| **25** October 1829, 333 | Joannes Baptista, born 22 | | [frame 175](images/sj1622-baudoin-jb-1829-00175.jpg) |
+| 13 October 1832, 540 | Theresia Seraphina, born 7 | Godmother Seraphina **Tesel**[?] | [frame 281](images/sj1622-act540-00281.jpg) |
+| 23 February 1835, 728 | Bartholomaeus, born 20 | | [frame 377](images/sj1622-reg728-00377.jpg) |
 
-## Register acts captured
+## Joannes Baptista Baudoin × Francisca Ardisson
 
-### **Joanne Baptista Baudoin** × **Theresia Carles**
+Married 20 May 1830. He was son of the late Bartholomaeus. The wife of the first man was still bearing children in 1832 and 1835, so these are **two men**.
 
-| Birth | Register | Image | Notes |
-|-------|----------|-------|--------|
-| **22 Oct 1829** JB | **333** | [00175](images/sj1622-baudoin-jb-1829-00175.jpg) | Godparents **JB** + **Anna Maria Carles** |
-| **7 Oct 1832** Thérèse Séraphine | **540** | [00281](images/sj1622-act540-00281.jpg) | Godp. **Petrus Arnulfo** × **Seraphina Letet**; collateral **Olivier** × **Rosa Bottin** |
-| **20 Feb 1835** Bartholomeus | **728** | [00377](images/sj1622-reg728-00377.jpg) | Index “July” = **Julius** homonym on **685** (below) |
+| Baptism, page | Child | Detail | Image |
+|---------------|-------|--------|-------|
+| 27 February 1831, 431 | Franciscus, born 24 | | [frame 225](images/sj1622-reg431-00225.jpg) |
+| 16 June 1833, **598** | Andreas, born 13 | Mother **Ardisson** | [frame 310](images/sj1622-reg598-00310.jpg) |
+| 8 September 1834, 685 | Julius, born 6 | Mother written Ardoin. Godparents Julius Baudoin and his **mother**, Maria Durante | [frame 355](images/sj1622-reg685-00355.jpg) |
 
-### **Joanne Baptista Baudoin** × **Francisca Arisson / Ardoin**
+## Other entries
 
-| Birth | Register | Image | Notes |
-|-------|----------|-------|--------|
-| **13 Jun 1833** André | **591** | [00310](images/sj1622-reg598-00310.jpg) | Mother **Francisca Arisson** |
-| **6 Sep 1834** Julius | **685** | [00355](images/sj1622-reg685-00355.jpg) | Godp. **Julius Baudoin** × **Maria Durante** |
+| Date, page or act | Entry | Image |
+|-------------------|-------|-------|
+| 20 January 1828, 216 | Theresia Pascalina, born 16, daughter of Aloisio Baudoin and Constantia Giraudi. She married Antonio Baudoin in 1851 | [frame 116](images/sj1622-hunt-00116.jpg) |
+| August 1831, 459 | Francisca Josephina Baptistina, daughter of the lawyer Joseph **Hilarion** Baudoin and Margarita Daidery | [frame 238](images/sj1622-francois-00238.jpg) |
+| August 1831, 459 | Son of Carolo Bermond and Clementia Baudoin. Godparents Joannes Garibaldi and Xaveria Baudoin | same |
+| 1839, act 239 | Francesca Giuseppina, daughter of Benedetto **Baude**, sailor, and Luigia Baudoin | [frame 150](images/sj1654-bapt-00150.jpg) |
 
-*(Same given name **Joannes Baptista** in Latin — **two unions** or **Arisson → Ardoin** spelling; reconcile with marriage film **9101621**.)*
+## Giuseppa
 
-### Other **Baudoin** lines (same parish)
+- **1825 to 1837:** index complete for letter B, negative.
+- **1838:** no index; only the acts held were read. **1839:** index complete for letter B, negative. **1840 and 1841:** no index held.
+- A child born from 1838 on would be under 16 in June 1853, so these years matter little.
 
-| Date | Act | Parents / role | Image |
-|------|-----|----------------|--------|
-| **Jan 1828** | **216** | **Aloisio Baudoin** × **Constantia Giraudi** → **Theresia Pascalina** | [00116](images/sj1622-hunt-00116.jpg) |
-| **Jan 1828** | **217** | **Joanne Francisco Baudoin** × **Aloisia Magdalena Brestoloso** → **Josephina Lucretia** | [00116](images/sj1622-hunt-00116.jpg) |
-| **Aug 1831** | **459** | **Joseph Maria Baudoin** (*advocatus*) × **Margarita Daideri** → **Francisca Josephina Baptistina** | [00238](images/sj1622-francois-00238.jpg) |
-| **Aug 1831** | **459** | **Clementia Baudoin** × **Carolo Bermond** → **Joannes Baptista** (godm. **Xaveria Baudoin**) | [00238](images/sj1622-francois-00238.jpg) |
-| **Nov 1839** | **239** | **Benedetto Baudo** × **Luigia Baudoin** → **Francesca Giuseppina** (**9101654**) | [00150](images/sj1654-bapt-00150.jpg) |
+## Marriages 1825 to 1837
 
-**9101654** volume = Italian printed **Atti di nascita e battesimo**, **San Giacomo Apostolo**, **Nizza** ([00020](images/sj1654-bapt-00020.jpg) sample).
+The grooms' index is complete for letter B. Honoré Bottin × Marguerite Baudoin, 13 May 1829, is the only Bottin groom. Carlo and Giuseppa are not there. The film ends in 1837; the marriages of 1842 to 1860 are on film 9103114, of which [only a sample is held](../nice-baudoin-giuseppa-search-2026/reference.md#marriages-1842-to-1860-film-9103114).
 
-### Collateral **Bottin**
+## Readings withdrawn
 
-- **Aug 1837** — **Maria Francisca Antonia Bottin**; **Michaelis Bottin** × **Theresia Roglio** ([465](images/sj1622-bapt-00465.jpg))
-- **Dec 1833** — godfather **Carolus Bottani** × **Maria Spagnol** ([328](images/sj1622-hunt-00328.jpg)) — likely **homonym**, not [Charles I138]( ../../../people/charles-bottin.md) (age **~4**)
+| November 2026 | The page says |
+|---------------|---------------|
+| Maria Francisca Antonia Bottin, daughter of Michaelis Bottin and Theresia Roglio, August 1837 | Maria Francisca Antonia **Cotton**, daughter of Michaele Cotton and Theresia **Boglio**, baptised 15 August 1837, [p. 920](images/sj1622-bapt-00465.jpg) |
+| Godfather Carolus Bottani, December 1833 | Carolus **Raibaud**, with Maria Spagnou his wife, [20 December 1833, p. 630](images/sj1622-hunt-00328.jpg) |
+| Josephina Lucretia Baudoin, daughter of Joanne Francisco Baudoin and Aloisia Brestoloso, p. 217 | Josephina Lucretia **Rouden**, daughter of Joanne Francisco Rouden and Aloisia Magdalena **Bressolese** |
+| Joseph Maria Baudoin, lawyer | Joseph **Hilarion** |
+| Benedetto Baudo | Benedetto **Baude** |
+| Index "July" in 1835 | **Jules**, 1834 |
+| Index numbers are act or folio keys; André on p. 591 | They are page numbers; André is on p. **598** |
+| Marriage of Onorato Baudoin and Maria Belgrano to be found | He was Onorato **Fossat** |
 
-## Giuseppa (I139)
+## Open gaps
 
-**No** indexed **Giuseppa / Josepha / Josephine Baudoin** in **1828–1835 B** tables. Register pass shows **Josephina** / **Francisca Giuseppina** on **other** Baudoin fathers, not a clear match to **Giuseppa** on Julien’s **1853** act (**domicile S. Bartolomeo**). Still pursue: **S. Bartolomeo** Latin index leaves **1–2**; **9101654** full **1838–1841** index; **9101621** marriages (**Onorato × Belgrano**, **JB × Carles**).
-
-## Marriages (9101621)
-
-Sample **1835** register [00300](images/sj1621-mat-00300.jpg) — **no Baudoin** on folio. Index tail on this DGS **not** mapped; **Onorato × Belgrano** still open (also absent **9101673** S. Bartolomeo **1842–1843**).
-
-## CLI
-
-```bash
-.venv/bin/python scripts/fs_search.py films 287685
-.venv/bin/python scripts/fs_search.py fetch 'dgs:009101622.009101622_00175' -o sources/corpus/nice-saint-jacques-baudoin-2026/images/sj1622-baudoin-jb-1829-00175.jpg
-```
+- The register of 1814–1824, for 12 June 1822. Film 9101620 holds only the index.
+- Marriages 1842–1853 on film 9103114, with the yearly indexes.
 
 ## People
 
 - [Josèphe Baudouin](../../../people/josephine-baudouin.md) · [Charles Bottin](../../../people/charles-bottin.md)
-
-## Related
-
-- [S. Bartolomeo Baudoin / Giuseppa search 2026](../nice-baudoin-giuseppa-search-2026/reference.md)

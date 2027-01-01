@@ -10,7 +10,7 @@ Maeda (2019) cites printed **pp. 377–380** for David and Zaal Saginean. Those 
 |-------|-------|
 | Author / title | Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890) |
 | Holding | Fundamental Scientific Library, Yerevan |
-| Scan | British Library Endangered Archives [EAP180/1/3/225](https://eap.bl.uk/archive-file/EAP180-1-3-225), 203 openings |
+| Scan | [British Library Endangered Archives, EAP180/1/3/225](https://eap.bl.uk/archive-file/EAP180-1-3-225), 203 openings |
 | IIIF | `https://images.eap.bl.uk/EAP180/EAP180_1_3_225/{n}.jp2/` (masters 4272×2848; full-frame JPEG capped at 1200×800) |
 | Local openings | [`pages-jpg/p001.jpg`](pages-jpg/p001.jpg)–`p203.jpg` |
 | Title page | [`pages-jpg/p002.jpg`](pages-jpg/p002.jpg) (Rostov, 1890) |
@@ -21,7 +21,7 @@ Maeda (2019) cites printed **pp. 377–380** for David and Zaal Saginean. Those 
 
 - [Armenian key sentences](transcription-pp377-380-suleyman-saginean.hy.md)
 - [English of the chapter stretch](translation-pp377-380-suleyman-saginean.en.md)
-- Native-resolution region tiles: [`pages-detail/`](pages-detail/)
+- Native-resolution region tiles: [page details](pages-detail/)
 
 | Tile | Printed page | What it shows |
 |------|--------------|---------------|
@@ -50,6 +50,29 @@ Thin card: [Shermazanean corpus card](../../../sources/shermazanean-1890-nivter.
 | Church | Sunday by Sunday at the Armenian church “even down to my own time”; married and buried with the Armenian rite; **their sons baptized as Armenians** |
 
 Parentage of Daoud Khan remains open.
+
+## The other Enikolopian chapters
+
+Searched 31 December 2026 for David, Zaal and Saginean: chapter 22, Mirza Rostom, Solomon's father (pp. 201–208); 31, Gurgen, his brother (pp. 284–294); 34, Aghalar Khan, his uncle (pp. 311–323); 35, Manuchehr Khan, his uncle (pp. 323–377); and the rest of 36, Solomon (pp. 381–388). **None names the brothers.** The pages were fetched at full size and searched by machine reading, which does find both names on the known pages 379–380; a badly read name could still be missed. They have not been translated.
+
+- Page 326 lists Georgians taken prisoner in the Persian ambush of 1804, among them Orbelianis, Baratashvilis and Janghir Enikolopeants. No Saginean is in the machine text of the list.
+- Shermazanean did not know when Mirza Rostom died. He reasons that he was dead by early 1812, because Bishop Nerses then stayed with Aghalar and does not mention him (p. 208). That agrees with a flight in early 1811, days after the death.
+
+## The rest of the book
+
+Searched the same way on 31 December 2026, every remaining page. **Beyond pp. 377–380, no mention of David Saginean, Zaal, their parents or David's wife was found.** The machine reading is poor in places, so a badly read name could be missed.
+
+Other men called David in the book, none of them ours:
+
+| Pages | Man |
+|-------|-----|
+| 120–126 | David Khan Melik-Shahnazarian, born at New Julfa, the shah's envoy to Paris |
+| 128–131 | Dr David Khan, a physician who came to Persia in 1831 and was sent to Abbas Mirza in 1833 |
+| 190 | A Davit, not further identified |
+| 213–217 | The priest Ter David |
+| 382 | David Melikian |
+
+**Pages 224–225, the Georgian exiles** (read by eye; a summary, not a full translation). Yaqub Khan tells how Prince Alexander of Georgia ended. Muhammad Shah (who reigned from 1834) cut his pay, and he fell into debt in Tehran. The Georgians who had fled Georgia with him, or come later, saw his state and gradually left for Baghdad, Basra, Tabriz and other places. Alexander said he had fed and clothed them for 30 years. He asked to be buried in the yard of the Armenian church, and was, by the Shah Abdul Azim gate. No companions are named. David was already in Tabriz from 1811, so this is background, not evidence about him.
 
 ## People
 

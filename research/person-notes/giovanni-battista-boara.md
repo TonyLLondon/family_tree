@@ -13,3 +13,8 @@ Identifiers and source notes from the earlier page, kept verbatim.
 ## Open research
 
 - **"Maria" second name** — **@S12@** page title **Giovanni Battista Maria Boara** vs working tree **NAME** line.
+
+## Added 31 December 2026, second pass
+
+- 1 September 1821: found on the page of the Rovaro Brizzi marriage. It names his father as "the late Simon", the first record to do so. His birth date, his shop in 1819 and the marriage date of 2 October 1819 still come from the old family tree.
+- The old page took "landowners" in 1849 to mean that the shop had bought the family property. That is a guess.

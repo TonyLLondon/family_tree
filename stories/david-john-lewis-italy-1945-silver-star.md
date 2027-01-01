@@ -1,150 +1,147 @@
-# David John Lewis — Sicily to the Po, and the U.S. Silver Star
+# From Sicily to the Po
 
-Military narrative for [David John Lewis](../people/david-john-lewis.md) (**1918–2000**): **Major (temp.)**, **1st Battalion, The Welch Regiment**, **British Army**; army number **143587**. **U.S. Silver Star**; **Mentioned in Dispatches**. **Structured tree:** [Structured family tree](../family-tree.json). **Welsh line (parents):** [Lewis in Aberdare and Merthyr](lewis-aberdare-merthyr-coalfield.md).
+## The student
 
----
+On 29 September 1939, with Britain four weeks into the war, the register of the whole population listed [David John Lewis](../people/david-john-lewis.md) as a university student. He was three days short of twenty-one, a miner's son from [Aberdare](lewis-aberdare-merthyr-coalfield.md), reading history at Bristol.
 
-## The university student
+He enlisted on 4 October, two days after his birthday. On 23 August 1940 he was commissioned as a second lieutenant in the Welch Regiment, one of ten officers who joined it that day. His number was 143587.
 
-When the 1939 Register was taken on 29 September, David John Lewis — twenty-one years old, born in Merthyr Tydfil, raised in Aberdare — was listed as a **university student**. Within months Britain was at war, and Lewis was among the generation of undergraduates who went straight from lecture halls to officer cadet training. On **23 August 1940**, his emergency commission as **2nd Lieutenant** in the **Welch Regiment** was gazetted — army number **143587**, one of a batch of ten Welch officers (143584–143593) commissioned that day. By 1943 he was serving with the regiment's 1st Battalion in the Mediterranean.
+He spent the next winter in Northern Ireland. In 1942 he joined the 1st Battalion in Egypt, and volunteered for Kufra, an oasis deep in the Libyan desert. "I chance it," he wrote in [his diary](../sources/corpus/david-lewis-war-diaries-1940-1942/transcription.md). He had charge of the mortars there for four months, and drove over a mine on patrol. In July that year his family sent him three postcards, addressed to the Middle East Forces and signed "Mam, Dad, & Keith".
 
----
+## The beach near Avola
 
-## Sicily — July 1943
+In July 1943 David's battalion, the 1st Welch, landed in Sicily. David was pinned down by enemy guns on the beach near Avola, until the cruiser HMS *Mauritius* bombarded the shore. On the 13th he saw a merchant ship blow up: "Sunk in 13 seconds."
 
-The 1st Battalion Welch Regiment joined the **168th (2nd London) Infantry Brigade** in May 1943, a London Territorial formation that had already seen action in North Africa. The 168th Brigade was at that point attached to the **50th (Northumbrian) Infantry Division**, which had lost its 150th Brigade at Gazala the previous summer. In July 1943, with the 50th Division, the brigade fought in the **Allied invasion of Sicily** — the first large-scale amphibious assault on occupied Europe.
+Forty-four years later he read that the ship's commander, Admiral Sir William Davies, had died. He [noted it in his diary](../media/docs/david-john-lewis-war/service-history/DjSDiary1987-005.doc) and added: "Probably saved my life."
 
-After Sicily, the 50th Division was recalled to England to prepare for D-Day. In October 1943 the 168th Brigade was returned to its parent formation, the **56th (London) Infantry Division**, and went back to the Italian mainland. The 1st Welch went with it.
+## A letter on a captured typewriter
 
----
+On 16 August 1943 David typed a letter to "My Dear Parents and Keith". The ribbon had broken, and the machine was "a captured Iti job", army slang for an Italian one. "It is not my loot," he told them.
 
-## The Garigliano and Cassino — January 1944
+"The show out here is almost over," he wrote. With the letter came a note about his army credit. "If anything should happen to me you can still claim the money," he told his parents. He had bought more Defence Bonds as well: "As I told you before this is YOUR money."
 
-The 56th Division, part of **British X Corps**, fought through the autumn and winter of 1943–44 on the Italian mainland: actions at Maddaloni, Caserta, Capua, and the defended river crossings that made up the German Winter Line. In mid-January 1944, the 168th Brigade crossed the **Garigliano river** as part of the **First Battle of Monte Cassino**. During this operation, Private George Allan Mitchell of the 1st London Scottish — the 168th Brigade's sister battalion — won the **Victoria Cross**, the only one awarded to the brigade or the 56th Division during the war.
+He had been watching the men with their prisoners. "Once the enemy is captured we tend to feel sorrier for him than we do for our own comrades," he wrote. "Seeing things like this one can see a bright future ahead."
 
----
+He signed himself "Dafydd John".
 
-## Anzio — February 1944
+## Cairo and the Greek Brigade
 
-On 30 January 1944, X Corps was ordered to send a brigade to reinforce the **Anzio** bridgehead, which was under severe German pressure. The 168th Brigade was detached from the 56th Division and placed under the **1st British Infantry Division**, itself operating within **U.S. VI Corps**. The brigade landed at Anzio on **3 February** and was almost immediately thrown into combat as the Germans launched a major counterattack.
+The battalion crossed to the toe of Italy on 3 September 1943, and that winter it was sent back to Egypt. On 27 February 1944 David dined at [Maxim](../media/docs/david-john-lewis-war/service-history/maxim-cairo-menu-1944-02-27.jpg) in Cairo. He kept the menu.
 
-What followed was six weeks of attritional fighting in the confined, flat, waterlogged beachhead. The 168th Brigade suffered **fifty per cent casualties** — the worst rate of the three brigades in the 56th Division. The London Irish Rifles lost 582 men (32 officers and 550 other ranks), embarking for Egypt with only 12 officers and 300 men, most of them wounded who had returned. The 10th Royal Berkshires were reduced to roughly forty men fit for duty.
+Then came a job nobody wanted. The 1st Greek Brigade, in camp near Alexandria, had mutinied on the eve of leaving for the front. Its men wanted one Greek government instead of two. On 23 April the Welch were sent with other troops to take away their arms.
 
-The 1st Welch was in the middle of this. The brigade was eventually pulled out and sent to Egypt to rebuild, taking on replacements that included ex-anti-aircraft gunners of the Royal Artillery retrained as line infantry — men whose officers later rated them excellent.
+The brigadier's order called it "a duty which must be distasteful to us all". The Greeks had typed a leaflet for the men who were coming: "You have been probably ordered to shoot at us, with who knows what kind of information concerning us." They were ready, they wrote, "to go by your side with enthusiasm and determination to war for the final victory".
 
----
+David took down the plan in pencil: smoke and pamphlets at six in the morning. Before dawn the Greeks gave up their arms. He kept [both sides' papers](../sources/corpus/david-lewis-war-diaries-1940-1942/papers-1943-1946.md) all his life.
 
-## The Gothic Line — August–September 1944
+## Croce and Gemmano
 
-The reorganised brigade landed at **Taranto** on 17 July 1944 and rejoined the 56th Division under Eighth Army command. Within weeks they were fighting through the **Gothic Line** — the last major German defensive position across Italy — in **Operation Olive**.
+That spring the Welch joined the 168th (2nd London) Brigade, which had lost half its men at Anzio. In Egypt it was made up to strength, partly with anti-aircraft gunners retrained as infantry. Their officers later called them excellent. On 17 July 1944 it landed at Taranto, and within weeks it was fighting on the Gothic Line, the last great German position across Italy.
 
-The specific engagement was the **Battle of Gemmano**, a hilltop village in the Apennine foothills that the Germans had turned into a fortress. The fighting was brutal. The 56th Division took nearly half of the Eighth Army's total Olive casualties — approximately 6,000 men. By 21 September the brigade was pulled out of the line. The 1st Welch left the 168th Brigade on **26 September 1944**, reduced once again to **cadre strength**. A generation of officers and men who had landed in Sicily barely a year earlier had been consumed.
+On 8 September the Welch took a farm called Ca' Menghino, near Croce, at half past five in the morning, and pulled back two hours later. A history of the London Scottish says that a counter-attack drove them out. "This is not the case," David wrote when he read it. "1st Welch withdrew under orders because of failure to send tanks in support". By six that evening they had it back. On 18 September 1958 he [drove back to see the place](../media/docs/david-john-lewis-diaries/diary-1958-september-18-20-battlefields.jpg), with Croce and the villages round it, and two days later stopped at the war cemetery at Ravenna.
 
----
+The brigade fought on at Gemmano, a hilltop village in the foothills of the Apennines which the Germans had fortified. The 56th Division lost about 6,000 men, nearly half of all the Eighth Army's losses in that offensive.
 
-## Rebuilding — winter 1944–45
+By 21 September the brigade was out of the line. Five days later the 1st Welch left it, reduced to a skeleton. David kept a photograph of the parade. On the back is written: "The Welch / Last Parade / in the / 1st London". His own C Company had lost three officers killed, he [wrote in 1994](../media/docs/david-john-lewis-colonial-service/northern-rhodesia-letters/1994-03-28-david-to-owen-page-1.jpg), and "I was the survivor". A full company was about 120 men. At the end of the month only eighteen were left, "one corporal and 17 soldiers", and he led them over to join another battalion of the brigade, the London Scottish.
 
-The 1st Welch was rebuilt from cadre during the winter of 1944–45 and attached to the **61st Infantry Brigade**, **6th Armoured Division** — a formation that had been in Italy since 1943, fighting at Kasserine, up through the Liri Valley, Arezzo, Florence, and the Gothic Line under Major General Horatius Murray. By spring 1945 the rebuilt battalion was ready for the final offensive.
+## A battalion rebuilt
 
----
+David had been made a captain in May 1944 and became a major that December. Over the winter the 1st Welch was built up again and joined the 1st Guards Brigade, in the 6th Armoured Division.
 
-## The Argenta Gap and the Po — April 1945
+It was a division with a long road behind it. It had fought at Kasserine in Tunisia, then up through Italy by the Liri Valley, Arezzo and Florence to the Gothic Line. Its commander was Major General Horatius Murray.
 
-**Operation Grapeshot**, the final Allied offensive in Italy, opened on 6 April 1945. The 6th Armoured Division was part of **V Corps**, British Eighth Army, tasked with breaking through the last German defences before the Po valley.
+By the spring of 1945 the battalion was ready for the last offensive.
 
-The key battle was the **Argenta Gap** — a narrow corridor between Lake Comacchio and the Reno river carrying Highway 16 to Ferrara. It was the last defensible bottleneck before open country. Between 13 and 19 April, V Corps forced the gap. The German LXXVI Panzer Corps was effectively destroyed, with only a few hundred men managing to cross the Po.
+## The road to the Po
 
-On **19 April**, the Argenta Gap secure, the 6th Armoured Division was released through the advancing 78th Infantry Division to swing northwest along the Reno toward **Bondeno**, aiming to link with the U.S. Fifth Army advancing north from Bologna and complete the encirclement of the German forces. Bondeno fell on **23 April**. The next day the 6th Armoured linked with the U.S. **10th Mountain Division** at Finale.
+The offensive, Operation Grapeshot, opened on 6 April 1945. In the way lay the Argenta Gap, a narrow strip between Lake Comacchio and the river Reno. The road to Ferrara ran through it, and beyond it was open country.
 
-The Po crossings followed immediately. And on the morning of **25 April 1945**, Major David Lewis received his order.
+V Corps forced the gap between 13 and 19 April. David kept [the order](../media/docs/david-john-lewis-war/service-history/husky-battle-order-april-1945-p1.jpg) for a night attack over one of the canals: "Personnel must wade the canal." The 6th Armoured Division then passed through and swung north-west along the Reno. It took Bondeno on the 23rd, and next day met the U.S. 10th Mountain Division at Finale, closing the ring around the German forces. Only a few hundred men of the German LXXVI Panzer Corps got away across the Po.
 
----
+The British were now crossing the river themselves. On 25 April Major Lewis was given his orders.
 
-## The action — 25 April 1945
+## Faccenda
 
-Lewis was ordered to seize and hold **Faccenda** — a cluster of farm buildings in enclosed country on the right flank of the **Po bridgehead**. His company came under heavy machine gun and mortar fire on the approach. The advance stalled. Lewis took a platoon forward himself, led them into the German positions around the farm buildings, and overran them. The defenders fled, leaving seven dead and six prisoners.
+Faccenda was a small village in enclosed country, on the right flank of the bridgehead over the Po. David's company was to seize it and hold it.
 
-Hours later, a German counterattack formed south of Faccenda. Lewis did not wait for it to develop. He placed himself at the head of his reserve platoon and attacked again. The counterattack collapsed.
+On the way in they came under heavy machine-gun and mortar fire, and the whole advance stopped. David took a platoon forward himself and led it against the Germans in and around the farm buildings. They fled, leaving seven dead and six prisoners.
 
-For this action he was awarded the **United States Silver Star** — an Allied decoration for a British officer, promulgated by Headquarters, U.S. Army Forces, Mediterranean Theater of Operations, **General Orders No. 285 (10 November 1945)**. The full citation:
+Later the enemy began to gather south of the village for a counter-attack. David did not wait for it. He put himself at the head of his reserve platoon and attacked first, and the Germans withdrew.
 
-> The President of the United States of America, authorized by Act of Congress July 9, 1918, takes pleasure in presenting the Silver Star to **Major David J. Lewis**, **British Army**, for heroic achievement in connection with military operations while serving with the **1st Battalion, The Welch Regiment** in **Italy on 25 April 1945**. During the establishment of a **bridgehead over the Po River**, Major Lewis was ordered to seize and hold **Faccenda**, a small village in enclosed country, to protect the right flank of the bridgehead. On approaching the objective, the company was suddenly subjected to heavy machine gun and mortar fire, imposing a check on the whole advance. With speed and aggressive determination Major Lewis led a platoon to assault the strong German positions in and around farm buildings, and by his personal efforts and example successfully overran the enemy, who fled leaving seven dead and six prisoners. Later, an enemy counterattack formed south of Faccenda, with the evident intention of destroying Major Lewis' company. Again showing the highest qualities of leadership and initiative, Major Lewis gave the enemy no opportunity to launch his attack, but immediately placed himself at the head of the reserve platoon and assaulted the enemy who speedily withdrew. Throughout the day, Major Lewis' offensive spirit and total disregard for his own personal safety were an inspiration to his whole company, and a complete deterrent to the enemy's further efforts to threaten the bridgehead.
+That same day, at Sirmione on Lake Garda, a young woman he had not met wrote in [her diary](../media/docs/fulvia-diary-1945-04-25-germans-left.jpg): "Partiti i Tedeschi", the Germans have left.
 
-*Hall of Valor* lists **Service: Foreign** — an Allied (non-U.S.) servicemember. Published at [Hall of Valor — David Lewis](https://valor.militarytimes.com/hero/107821).
+The Americans gave him the Silver Star. The citation says that his "offensive spirit and total disregard for his own personal safety were an inspiration to his whole company".
 
-Asked years later by his son [Ivor](../people/ivor-anthony-samuel-lewis.md) what he had done to earn it, David replied: ***"The same as everyone else; except someone saw me."***
+## North of Caporetto
 
-Lewis was also **mentioned in dispatches** — confirmed in the London Gazette, Supplement 37575, 23 May 1946, page 2466. He appears as **Maj. (temp.) D. J. LEWIS (143587)** under the Welch Regiment heading. The MiD and the Silver Star are separate recognitions: the American decoration was promulgated by U.S. Mediterranean Theater HQ, while the British mention came through the standard Commonwealth dispatches system. Between them they document both the specific Faccenda action and his broader service in the Italian campaign.
+The Germans in Italy surrendered on 2 May 1945. The war did not stop everywhere at once. On VE Day, while London celebrated, David was still "chasing what I believe were SS north of Caporetto towards Plezzo". As he told [his old commander](../sources/corpus/1985-brooke-lewis-letters/transcription.md) forty years later, "The enemy did not believe in cessation!"
 
-**In-repo evidence:** [Major David Lewis Silver Star.pdf](../media/military/Major%20David%20Lewis%20Silver%20Star.pdf) · [extracted.pdf.md](../sources/corpus/major-david-lewis-silver-star-3cb536e3d7/extracted.pdf.md) · [source record](../sources/corpus/major-david-lewis-silver-star-3cb536e3d7/source.yaml).
+The 6th Armoured Division pushed on into Austria, and there, he said, his war ended. Years later he told his son Ivor that he and his fellow soldiers had let some Cossack soldiers go, sooner than hand them over to the Soviets. The division was afterwards sent to the country around Trieste, on the disputed border between Italy and Yugoslavia.
 
----
+## "Someone saw me"
 
-## Austria — May 1945
+In August the battalion was sent to Sirmione on Lake Garda, on its way to the war against Japan, which ended first. The orders for 4 December 1945 announced Major Lewis's Silver Star, and put him down for a rugby trial that Thursday. It was in Sirmione that he met [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md), whom he came back to marry.
 
-The war in Italy ended on **2 May 1945** with the surrender of all Axis forces. The 6th Armoured Division pushed north into **Austria** in the final days, and Lewis later recalled that he **ended his war in Austria**. The division subsequently moved to the **Trieste** area, where it remained on occupation duty — the contested border zone between Italy, Yugoslavia, and Austria that would become a Cold War flashpoint. Lewis had fought from Sicily to the Austrian Alps — the full length of the Italian peninsula.
+In March 1946 his parents were sent the American order, and the *Aberdare Leader* [printed it](../sources/corpus/1946-aberdare-leader-david-lewis-silver-star/transcription.md). That May he was also mentioned in dispatches.
 
----
+Years later his daughter Valerie asked him what he had done to earn the star. Her brother [Ivor](../people/ivor-anthony-samuel-lewis.md) wrote down the answer:
 
-## The full arc
+> "The same as everyone else; except someone saw me."
 
-| Period | Formation | Operations |
+## The citation
+
+The Silver Star was awarded in General Orders No. 285 of the U.S. Army's Mediterranean headquarters, dated 10 November 1945.
+
+> The President of the United States of America, authorized by Act of Congress July 9, 1918, takes pleasure in presenting the Silver Star to Major David J. Lewis, British Army, for heroic achievement in connection with military operations while serving with the 1st Battalion, The Welch Regiment in Italy on 25 April 1945. During the establishment of a bridgehead over the Po River, Major Lewis was ordered to seize and hold Faccenda, a small village in enclosed country, to protect the right flank of the bridgehead. On approaching the objective, the company was suddenly subjected to heavy machine gun and mortar fire, imposing a check on the whole advance. With speed and aggressive determination Major Lewis led a platoon to assault the strong German positions in and around farm buildings, and by his personal efforts and example successfully overran the enemy, who fled leaving seven dead and six prisoners. Later, an enemy counterattack formed south of Faccenda, with the evident intention of destroying Major Lewis' company. Again showing the highest qualities of leadership and initiative, Major Lewis gave the enemy no opportunity to launch his attack, but immediately placed himself at the head of the reserve platoon and assaulted the enemy who speedily withdrew. Throughout the day, Major Lewis' offensive spirit and total disregard for his own personal safety were an inspiration to his whole company, and a complete deterrent to the enemy's further efforts to threaten the bridgehead.
+
+It is printed in the Hall of Valor ([copy](../media/military/Major%20David%20Lewis%20Silver%20Star.pdf), [text](../sources/corpus/major-david-lewis-silver-star-3cb536e3d7/extracted.pdf.md), [details of the copy](../sources/corpus/major-david-lewis-silver-star-3cb536e3d7/source.yaml), [online](https://valor.militarytimes.com/hero/107821)), which lists his service as "Foreign", meaning an ally of the United States.
+
+## The battalion's war, year by year
+
+| Date | Serving with | What happened |
 |--------|-----------|------------|
-| Sep 1939 | — | University student at age 21 |
-| 23 Aug 1940 | — | Emergency commission as 2nd Lt., Welch Regiment (143587) |
-| May 1943 | 168th Brigade, 56th Division (att. 50th Division) | **Sicily** — Allied invasion, July 1943 |
-| Oct 1943 | 168th Brigade, 56th Division | Return to Italian mainland; Bernhardt Line operations |
-| Jan 1944 | 168th Brigade, 56th Division | **Garigliano crossing / First Battle of Monte Cassino** |
-| Feb–Mar 1944 | 168th Brigade (att. 1st Division / U.S. VI Corps) | **Anzio** — brigade suffered 50% casualties |
-| Jul 1944 | 168th Brigade, 56th Division | Rebuilt; landed Taranto |
-| Aug–Sep 1944 | 168th Brigade, 56th Division | **Gothic Line / Battle of Gemmano** — devastating losses |
-| Sep 1944 | — | 1st Welch reduced to cadre; left 168th Brigade |
-| Winter 1944–45 | 61st Brigade, 6th Armoured Division | Rebuilt from cadre |
-| Apr 1945 | 61st Brigade, 6th Armoured Division | **Argenta Gap**; **Po bridgehead — Faccenda** (Silver Star) |
-| May 1945 | 6th Armoured Division | **Austria**; occupation duty, later Trieste |
-| 23 May 1946 | — | **Mentioned in dispatches** (London Gazette Supp. 37575, p. 2466) |
-| 18 Jul 1947 | — | **Silver Star** formally gazetted (London Gazette Supp. 38018, p. 3319) |
-| 31 Oct 1953 | — | **Relinquished commission**; granted hon. rank of Major (London Gazette Supp., p. 5761) |
+| 23 August 1940 | Welch Regiment | David commissioned as second lieutenant |
+| April–September 1942 | 1st Welch | David at Kufra, in the Libyan desert |
+| July 1943 | 1st Welch, Eighth Army | Landings in Sicily |
+| 3 September 1943 | The same | Crossing of the Straits of Messina |
+| Winter 1943–44 | The same | Return to Egypt |
+| 23 April 1944 | "Minforce" | Disarming of the 1st Greek Brigade |
+| Spring 1944 | 168th Brigade, 56th Division | 1st Welch joins the brigade in Egypt |
+| 17 July 1944 | The same | Landed at Taranto |
+| 8 September 1944 | The same | Ca' Menghino, near Croce |
+| August–September 1944 | The same, in the Eighth Army | Gothic Line (Operation Olive); Gemmano |
+| 26 September 1944 | | 1st Welch leaves the brigade |
+| Winter 1944–45 | 1st Guards Brigade, 6th Armoured Division | Battalion rebuilt |
+| April 1945 | The same, in V Corps | Argenta Gap; the Po; Faccenda on 25 April |
+| May 1945 | 6th Armoured Division | Austria, and later Trieste |
 
----
+Before the Welch joined it, the 168th Brigade had crossed the Garigliano in January 1944, where Private George Allan Mitchell of the London Scottish won the only Victoria Cross given to the division in the war. It landed at Anzio on 3 February. There the 10th Royal Berkshires were left with about forty men fit for duty, and the London Irish Rifles lost 32 officers and 550 other ranks. They sailed for Egypt with 12 officers and 300 men, most of them wounded who had returned.
 
-## Documents and media
+## Evidence
 
-### London Gazette record (complete)
+The *London Gazette* records four steps in David's army life:
 
-| Date | Issue / Supplement | Page | Entry |
-|------|-------------------|------|-------|
-| 23 Aug 1940 | Supplement | 5145 | Emergency commission: 2nd Lt. David John Lewis (143587), Welch R. [Screenshot](../media/military/david-john-lewis-commission-london-gazette-1940-p5145.png) |
-| 23 May 1946 | Supp. 37575 | 2466 | Mentioned in dispatches: Maj. (temp.) D. J. LEWIS (143587), Welch R. [Screenshot](../media/military/david-john-lewis-mid-london-gazette-37575-p2466.png) · [Online](https://www.thegazette.co.uk/London/issue/37575/supplement/2466) |
-| 18 Jul 1947 | Second Supp. 38018 | 3319 | Silver Star: Captain David John Lewis (143587), The Welch Regiment. [Screenshot](../media/military/david-john-lewis-silver-star-london-gazette-38018-p3319.png) |
-| 31 Oct 1953 | Supplement | 5761 | Relinquished commission: Lt. (War Subs. Capt.) D. J. Lewis (143587) — granted hon. rank of Major. [Screenshot](../media/military/david-john-lewis-relinquish-commission-london-gazette-1953-p5761.png) |
+- Commissioned 23 August 1940, p. 5145, with the numbers 143584 to 143593 given to that day's ten Welch officers ([page](../media/military/david-john-lewis-commission-london-gazette-1940-p5145.png))
+- Mentioned in dispatches, 23 May 1946, Supplement 37575, p. 2466: "Maj. (temp.) D. J. LEWIS (143587)" ([page](../media/military/david-john-lewis-mid-london-gazette-37575-p2466.png), [online](https://www.thegazette.co.uk/London/issue/37575/supplement/2466)). This was a British honour, separate from the American star
+- Silver Star, 18 July 1947, Second Supplement 38018, p. 3319, under his lasting rank of captain ([page](../media/military/david-john-lewis-silver-star-london-gazette-38018-p3319.png))
+- Commission given up, 31 October 1953, p. 5761: lieutenant, "War Subs. Capt.", with the honorary rank of major ([page](../media/military/david-john-lewis-relinquish-commission-london-gazette-1953-p5761.png))
 
-### Rank progression
+"War substantive" and "temporary" were wartime grades: David commanded his company as a temporary major.
 
-Lewis rose from 2nd Lieutenant in 1940 to **Major** commanding a company in combat by 1945 — a progression earned across Sicily, Cassino, Anzio, the Gothic Line, and the final offensive. The wartime British Army used layered rank designations: "war substantive" Captain, "temporary" Major. The 1953 gazette formalised his departure with the honorary rank of **Major**, the rank he held in action and the rank the family has always known.
+The movements of the battalion come from general histories of the [168th Brigade](https://en.wikipedia.org/wiki/168th_(2nd_London)_Brigade), the [56th Division](https://en.wikipedia.org/wiki/56th_(London)_Infantry_Division), the [6th Armoured Division](https://en.wikipedia.org/wiki/6th_Armoured_Division_(United_Kingdom)) and the [Argenta Gap](https://en.wikipedia.org/wiki/Battle_of_the_Argenta_Gap). David's own [diaries](../sources/corpus/david-lewis-war-diaries-1940-1942/transcription.md), [papers](../sources/corpus/david-lewis-war-diaries-1940-1942/papers-1943-1946.md) and [letters](../sources/corpus/david-lewis-war-letters-1943-1996/transcription.md) place him at Kufra, Avola, Cairo, Croce, Faccenda and north of Caporetto. The general histories put the battalion with the 168th Brigade from May 1943, and with the 61st in 1945. His notes say that it joined the 168th in Egypt, and his CV and the battle order of April 1945 put it in the 1st Guards Brigade.
 
-### Other repositories
+No daily record of the battalion has been read yet. Its war diary (WO 169 and WO 172) and the recommendation for the award (WO 373) would be at [the National Archives in Kew](https://www.nationalarchives.gov.uk/), and the full volume of General Orders No. 285 at the U.S. National Archives.
 
-| Aim | Repository |
-|-----|------------|
-| Officer file / Silver Star recommendation | [The National Archives, Kew](https://www.nationalarchives.gov.uk/) — WO 373 |
-| Battalion narrative for 25 Apr 1945 | 1st Welch war diary (WO 169 / WO 172) |
-| Full GO No. 285 volume | NARA (U.S.), Mediterranean Theater general orders |
-| 168th Brigade / Anzio losses | [Wikipedia — 168th (2nd London) Brigade](https://en.wikipedia.org/wiki/168th_(2nd_London)_Brigade); [56th Division](https://en.wikipedia.org/wiki/56th_(London)_Infantry_Division) |
-| 6th Armoured Division operations | [Wikipedia — 6th Armoured Division](https://en.wikipedia.org/wiki/6th_Armoured_Division_(United_Kingdom)); [Battle of the Argenta Gap](https://en.wikipedia.org/wiki/Battle_of_the_Argenta_Gap) |
+## Pictures and papers
 
-### In-repo media
-
-**Portrait:** [david-lewis-military-portrait.png](../media/docs/david-lewis-military-portrait.png) — David Lewis with medals and the Royal Welsh regimental goat.
-
-**Battalion on parade (c. 1945):** [1st-welch-battalion-parade-inspection-italy-c1945.jpg](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-inspection-italy-c1945.jpg) — company formation with officer inspecting ranks, Italian town. · [1st-welch-battalion-parade-march-italy-c1945.jpg](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-march-italy-c1945.jpg) — battalion marching in column through an Italian street.
-
-**Military portraits (c. 1940–1941):** [Battledress portrait](../media/docs/david-john-lewis-war/portraits/david-lewis-battledress-portrait-c1940.jpg) · [Service dress, Armagh, Feb 1941](../media/docs/david-john-lewis-war/portraits/david-lewis-service-dress-armagh-1941.jpg) ([verso](../media/docs/david-john-lewis-war/portraits/david-lewis-service-dress-armagh-1941-verso.jpg)) · [Commissioning portrait, Watson's Studio, Aberdare](../media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940.jpg) ([verso](../media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940-verso.jpg))
-
-**Postcards to Lieut. Lewis, MEF (19 Jul 1942):** [postcard-a](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-a.jpg) · [postcard-b](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-b.jpg) · [postcard-c](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-c.jpg) — addressed to "Lieut. D. J. Lewis, 1st Batt. Welch Regt., Middle East Forces," from "Mam, Dad, & Keith."
-
-**Wartime Italy:** [Officers' mess (c. 1944)](../media/docs/david-john-lewis-war/officers-mess-wartime-c1944.jpg) · [Three officers, Italian garden](../media/docs/david-john-lewis-war/three-officers-italian-garden-c1944.jpg) · [Third parade photograph](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-c1945-third.jpg) · ["Last Parade in the 1st London" inscription](../media/docs/david-john-lewis-war/welch-last-parade-1st-london-inscription-verso.jpg) · [Porto San Giorgio postcard](../media/docs/david-john-lewis-war/porto-san-giorgio-postcard-front-c1944.jpg) · [View of Jof, Libya](../media/docs/david-john-lewis-war/view-of-jof-libya-c1942.jpg) · [Note to "Tina"](../media/docs/david-john-lewis-war/david-lewis-wartime-note-to-tina.jpg)
-
-**Regimental heritage:** [Royal Regiment of Wales luncheon ticket (1994)](../media/docs/david-john-lewis-war/royal-regiment-wales-luncheon-ticket-1994.jpg) — the successor to the Welch Regiment.
-
-**Other:** [David Lewis military.png](../media/docs/David%20Lewis%20military.png) · [David Lewis Senior Military.png](../media/docs/David%20Lewis%20Senior%20Military.png)
+- Portraits: [with his medals and the regimental goat](../media/docs/david-lewis-military-portrait.png), [in uniform](../media/docs/David%20Lewis%20military.png), [in battledress, about 1940](../media/docs/david-john-lewis-war/portraits/david-lewis-battledress-portrait-c1940.jpg), [in service dress at Armagh, February 1941](../media/docs/david-john-lewis-war/portraits/david-lewis-service-dress-armagh-1941.jpg) ([back](../media/docs/david-john-lewis-war/portraits/david-lewis-service-dress-armagh-1941-verso.jpg)), and [in full dress, Watson's Studio, Aberdare](../media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940.jpg) ([back](../media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940-verso.jpg))
+- The family's postcards of 19 July 1942 to "Lieut. D. J. Lewis, 1st Batt. Welch Regt., Middle East Forces": [first](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-a.jpg), [second](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-b.jpg), [third](../media/docs/david-john-lewis-war/service-history/postcard-to-lieut-lewis-mef-july-1942-c.jpg)
+- [A printed view of Jof, Libya](../media/docs/david-john-lewis-war/view-of-jof-libya-c1942.jpg), about 1942
+- The letter of 16 August 1943: [page 1](../media/docs/david-john-lewis-war/letters/Army-Dj160843-01.jpg), [page 2](../media/docs/david-john-lewis-war/letters/Army-Dj160843-02.jpg), [typed copy](../media/docs/david-john-lewis-war/letters/Army-Dj160843.doc)
+- Italy, about 1944: [the officers' mess](../media/docs/david-john-lewis-war/officers-mess-wartime-c1944.jpg), [three officers in a garden](../media/docs/david-john-lewis-war/three-officers-italian-garden-c1944.jpg), and [a postcard of Porto San Giorgio](../media/docs/david-john-lewis-war/porto-san-giorgio-postcard-front-c1944.jpg)
+- The battalion on parade, about 1945: [an officer inspecting the ranks](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-inspection-italy-c1945.jpg), [marching through an Italian street](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-march-italy-c1945.jpg), [another view](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-c1945-third.jpg), and [the note "Last Parade in the 1st London"](../media/docs/david-john-lewis-war/welch-last-parade-1st-london-inscription-verso.jpg)
+- [Battalion Orders, Sirmione, 4 December 1945](../media/docs/david-john-lewis-war/service-history/DJ-BattOrd041245.doc), with the announcement of the Silver Star
+- [Ivor's note of his father's answer](../media/docs/david-john-lewis-war/service-history/DJL-SStar211109.doc), 2009
+- [A pencil note mentioning "Tina"](../media/docs/david-john-lewis-war/david-lewis-wartime-note-to-tina.jpg), undated
+- [A ticket for the luncheon of the Royal Regiment of Wales, 1994](../media/docs/david-john-lewis-war/royal-regiment-wales-luncheon-ticket-1994.jpg), the regiment that followed the Welch
+- [The oath of David Lewis senior](../media/docs/David%20Lewis%20Senior%20Military.png) for the South Wales Borderers, kept as his grandfather's

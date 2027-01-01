@@ -29,7 +29,6 @@ Hanns Erbe was born about 1680 at Schweinau, now part of Nuremberg in Middle Fra
 
 ## Evidence
 
-- **Tree id:** **I320** — unions **F152**, **F153**.
 - Searches of Baltic German biographies found nothing on him: [web references](../sources/erbe-baltic-german-web-references.md).
 
 ## Open questions

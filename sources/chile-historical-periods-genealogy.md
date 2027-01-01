@@ -1,101 +1,55 @@
-# Chilean Historical Periods & Genealogical Research
+# Chilean records by period
 
-**Context:** Understanding historical periods for Chilean family genealogy  
-**Significance:** Our ancestors lived through major Chilean historical transitions
+**Purpose:** background for reading Chilean family records  
+**Date:** April 2026, corrected 31 December 2026
 
-## Chilean Historical Timeline
+The first version of this note described several early Chileans as "our ancestors" and said that they had taken part in building the nation. They are examples of records found while searching. None is a proved ancestor of Helia Cerpa-Pérez, and nothing is known of any part they played in public events.
 
-### **Spanish Colonial Period (1541-1818)**
+## Timeline
 
-**1541-1700: Early Colonial**
-- Spanish conquest and initial settlement
-- Indigenous-Spanish contact and mestizaje
-- Encomienda system and agricultural development
+### Spanish colonial period (1541–1818)
 
-**1700-1810: Late Colonial**  
-- Bourbon administrative reforms
-- Established colonial society
-- **Our ancestors:** Pablo Escobar (~1720s), Juan Perez (~1690s-1740s)
+- **1541–1700:** Spanish conquest and first settlement, the *encomienda* system of forced labour and tribute, the growth of farming, and the beginnings of a mixed Spanish and Indigenous population
+- **1700–1810:** Bourbon reforms of government and an established colonial society
+- **1810–1818:** the independence movement and wars, with O'Higgins and San Martín. The battle of Chacabuco was fought in 1817 and independence declared in 1818.
 
-**1810-1818: Independence Period**
-- Chilean independence movement
-- Wars of liberation (O'Higgins, San Martín)
-- **Our ancestors:** Justo Cerpa, José González — **lived through independence**
+### Republic (1818 to the present)
 
-### **Chilean Republican Period (1818-present)**
+- **1818–1880:** the new republic and its constitutions, with a period of consolidation in the 1820s
+- **From the 1880s:** civil registration, which took over from church registers as the main record of births, marriages and deaths. Most of the records found for this family belong to this time.
 
-**1818-1880: Early Republican**
-- New Chilean nation-building  
-- Constitutional development
-- **Our ancestors:** Most documented generations (1820s-1880s)
+## Records in each period
 
-**1880-1930: Civil Registration Era**
-- Formal civil record-keeping begins
-- **Our research period:** Most records from this era
-- Transition from church records to civil documentation
+### Colonial (to 1818)
 
-## Genealogical Record Types by Period
+- Catholic baptisms, marriages and burials in parish books (*libros parroquiales*)
+- Fewer survive, and they are harder to reach
+- Examples: the baptisms of [Pablo Thimoteo Escobar](../people/pablo-thimoteo-escobar-1746.md) (1746) and [Theodoro Escobar](../people/teodoro-escobar-1786.md) (1786)
 
-### **Colonial Records (1541-1818)**
-- **Catholic Church baptisms, marriages, burials**
-- Parish registers (libros parroquiales)
-- **Our examples:** Pablo Thimoteo Escobar baptism 1746, Theodoro Escobar baptism 1786
+### Early republic (1818–1880)
 
-### **Republican Records (1818-1880)**  
-- **Mixed church and early civil records**
-- Increasing civil documentation
-- **Our examples:** Early burial records 1840s-1860s
+- Church registers, with some civil papers
+- Examples: burials from the 1840s to the 1870s
 
-### **Civil Registration Era (1880-present)**
-- **Formal civil birth/death/marriage registration**
-- Standardized forms with parent information
-- **Our examples:** Most death records showing parents (1880s-1890s)
+### Civil registration (from the 1880s)
 
-## Our Ancestors Through Chilean History
+- Birth, marriage and death entries on standard forms, usually naming parents
+- Examples: deaths of the 1880s and 1890s
 
-### **Colonial Generations (1690s-1780s)**
-- **Juan Perez** (~1690s-1740s): Early colonial agricultural settlement
-- **Pablo Escobar** (~1720s-1780s): Mid-colonial administrative/coastal presence  
-- **Justo Cerpa** (~1770s-1780s): Late colonial → independence transition
-- **José González** (~1780s): Colonial northern mining regions
+## People used as examples in the first version
 
-### **Independence Witnesses (1780s-1820s)**
-Our ancestors **Justo Cerpa** and **José González** lived through:
-- **1810:** Chilean independence movement begins
-- **1817:** Battle of Chacabuco (O'Higgins victory)  
-- **1818:** Chilean independence declared
-- **1820s:** Early republican consolidation
+| Person | Period given | Where it stands |
+|---|---|---|
+| [Juan Pérez](../people/juan-perez-1690s.md) | about 1690s–1740s | link to Simón Pérez contradicted by Simón's burial index |
+| [Pablo Escobar](../people/pablo-escobar-1746.md) | about 1720s–1780s | not known to be Helia's ancestor |
+| [Justo Cerpa](../people/justo-cerpa.md) | about 1770s–1780s | not known to be Helia's ancestor |
+| [José González](../people/jose-gonzalez-1780s.md) | before 1782 | links below him unproved |
+| [Fabián Cerpa](../people/fabian-cerpa-1808.md) | born about 1808 | not known to be Helia's ancestor |
+| [Pedro González](../people/pedro-gonzalez-1782.md) | born 1782 | links below him unproved |
+| [Felipe Escobar](../people/felipe-escobar-1810.md) | born about 1810 | not known to be Helia's ancestor |
 
-### **Republican Citizens (1800s-1880s)**
-Their children became **documented Chilean citizens**:
-- Fabián Cerpa (1808), Pedro González (1782), Felipe Escobar (1810)
-- Participated in Chilean nation-building
-- Documented in civil registration as the system developed
+## Working method
 
-## Research Implications
-
-### **Record Availability**
-- **Colonial period:** Church records, but fewer survive and harder access
-- **Early republican:** Mixed church/civil, variable availability  
-- **Civil registration era:** Systematic documentation, FamilySearch digitized
-
-### **Genealogical Methodology**
-- **Work backward** from civil registration (1880s) to colonial records
-- **Cross-reference** church and civil records during transition period
-- **Geographic continuity** helps trace families across historical periods
-
-### **Historical Context Value**
-Understanding these periods helps:
-- **Interpret record types** and availability
-- **Understand migration patterns** (colonial settlements → republican development)
-- **Appreciate historical significance** of multi-generational family continuity
-
-## Significance for Our Research
-
-Our **Chilean lineage extensions** successfully documented families across the **colonial→republican transition**, establishing:
-- **Multi-generational continuity** through Chilean independence
-- **Regional family networks** spanning colonial and republican periods  
-- **Historical participation** in major Chilean national development
-- **Primary source documentation** spanning 150+ years of Chilean history
-
-This places our Chilean ancestors as **documented participants** in Chilean national formation from Spanish colonial subjects to Chilean republican citizens.
+- Work back from civil registration to the church books.
+- Compare church and civil records where the two overlap.
+- Use place, wife, age and occupation together to show that two records concern one person. A shared surname and region are not enough.

@@ -1,0 +1,23 @@
+id: 1717-baptism-antonio-coltelli-zara
+title: "Coltelli and Missinese at Zara — marriage 1710, baptism of Antonio Coltelli, 1717, and the two families' children, 1707–1726"
+date: "1717-03-09"
+place: "Cathedral of St Anastasia (Sv. Stošija), Zara"
+kind: pages
+register: "Sv. Stošija — births 1685–1696 and 1707–1727; marriages 1706–1739; deaths 1730–1754"
+repository: "Archdiocese of Zadar; filmed by FamilySearch"
+remote:
+  collection: "Croatia, Church Books, 1516-1994 (2040054)"
+  catalog: 664761
+  dgs: "005494403"
+  image: 536
+  marriage_1710_dgs: "005494419"
+  marriage_1710_image: 591
+  deaths_dgs: "005494415"
+  deaths_images: [456, 499]
+  veneranda_1688_image: 47
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+files:
+  media_reference: media/docs/zara-coltelli/baptism-antonio-coltelli-1717-03-09-page.jpg
+  reference: reference.md

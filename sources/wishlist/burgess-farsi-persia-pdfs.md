@@ -8,7 +8,7 @@
 | Asset | Language | Burgess content |
 |-------|----------|-----------------|
 | [tehran-gazette-nlir1373](../tehran-gazette-nlir1373.md) (Marker fleet) | **fa** lithograph + typeset preface | **برجیس صاحب، مترجم روزنامه** (vol. 1 NLIR preface); issue text grep |
-| [burgess-persian-letters-related-book-pages-farsi](../corpus/burgess-persian-letters-related-book-pages-farsi-1cfe80be9e/extracted.pdf.md) | **fa** scan | Related book pages (2020 scan) — review for names/context |
+| [Burgess Persian Letters: related Persian book pages](../corpus/burgess-persian-letters-related-book-pages-farsi-1cfe80be9e/extracted.pdf.md) | **fa** scan | Related book pages (2020 scan) — review for names/context |
 | [fa-wikipedia-vaqaye-ettefaqiye](../corpus/fa-wikipedia-vaqaye-ettefaqiye/extracted.web.md) | fa | Gazette history; **no Burgess name** in extract |
 | [burgess-persian-letters-full-volume](../corpus/burgess-persian-letters-full-volume/transcription.md) | en (letters) | Primary Edward voice |
 | NYPL Schwartz *Bulletin* cluster | en | Letters transcriptions |
@@ -18,9 +18,9 @@
 
 | Item | Why listed |
 |------|------------|
-| [`persianletters00montuoft`](https://archive.org/details/persianletters00montuoft) | Montesquieu |
-| [`dli.ministry.18242`](https://archive.org/details/dli.ministry.18242) | Stewart, unrelated Persian documents (Hyderabad) |
-| [`20191220_20191220_2247`](https://archive.org/details/20191220_20191220_2247) | Superseded 9-split gazette RAR — repo has Asmane 4-vol |
+| [Internet Archive copy](https://archive.org/details/persianletters00montuoft) | Montesquieu |
+| [Internet Archive copy](https://archive.org/details/dli.ministry.18242) | Stewart, unrelated Persian documents (Hyderabad) |
+| [Internet Archive copy](https://archive.org/details/20191220_20191220_2247) | Superseded 9-split gazette RAR — repo has Asmane 4-vol |
 
 ## In vault (2026-10-08)
 
@@ -38,10 +38,10 @@ PDFs: `media/docs/persia-press-farsi/` and `media/docs/internet-archive/sadre-ha
 
 | IA identifier | Title | Notes |
 |---------------|-------|--------|
-| [`poursafayee_gmail_1_201905`](https://archive.org/details/poursafayee_gmail_1_201905) | *Tārīkh-e jarāyed va majallāt-e Īrān* vol. 1 (Muḥammad Ṣadr Hāshimī) | ~17 MiB; **scan, no extractable text** |
-| [`poursafayee_gmail_2_201905`](https://archive.org/details/poursafayee_gmail_2_201905) | vol. 2 | same |
-| [`poursafayee_gmail_3`](https://archive.org/details/poursafayee_gmail_3) | vol. 3 | same |
-| [`poursafayee_gmail_4`](https://archive.org/details/poursafayee_gmail_4) | vol. 4 | same |
+| [Internet Archive copy](https://archive.org/details/poursafayee_gmail_1_201905) | *Tārīkh-e jarāyed va majallāt-e Īrān* vol. 1 (Muḥammad Ṣadr Hāshimī) | ~17 MiB; **scan, no extractable text** |
+| [Internet Archive copy](https://archive.org/details/poursafayee_gmail_2_201905) | vol. 2 | same |
+| [Internet Archive copy](https://archive.org/details/poursafayee_gmail_3) | vol. 3 | same |
+| [Internet Archive copy](https://archive.org/details/poursafayee_gmail_4) | vol. 4 | same |
 
 ## Worth pursuing off-IA (Farsi press history)
 

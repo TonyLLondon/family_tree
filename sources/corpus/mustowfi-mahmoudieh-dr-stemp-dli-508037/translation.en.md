@@ -48,4 +48,4 @@ Mustowfi calls him a **dentist**, not an innkeeper. The **Mahmoudieh guesthouse*
 
 ## Citation
 
-Abdollah Mustowfi, *Sharh-e Zendegani-ye Man*, vol. 1, p. 51 — facsimile in [corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/](./); IA holder [dli.ernet.508037](https://archive.org/details/dli.ernet.508037).
+Abdollah Mustowfi, *Sharh-e Zendegani-ye Man*, vol. 1, p. 51 — facsimile in [corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/](./); IA holder [Internet Archive copy](https://archive.org/details/dli.ernet.508037).

@@ -10,7 +10,7 @@ The grandest of those marriages led back to a hard man. [Laurence Esmonde](../pe
 
 ## The Boy Taken West
 
-Lord Esmonde had a son, but he would not call him legitimate. On campaign in Connaught, about 1600, he had married [a sister of the O'Flaherty chief](../people/oflaherty-mother-of-thomas-esmonde.md). She was as firmly Catholic as he was newly Protestant. Afraid that her baby would be raised in his father's faith, she took him home to her own people. Esmonde declared that they had never been married, and took another wife. The boy, [Thomas](../people/thomas-esmonde-1st-baronet.md), did well all the same. In 1629 the King made him a baronet, "of Clonegall", and he became a Royalist general of horse. His father left him the estates. His stepmother went on calling him illegitimate.
+Lord Esmonde had a son, but he would not call him legitimate. On campaign in Connaught, about 1600, he had married [an O'Flaherty lady](../people/oflaherty-mother-of-thomas-esmonde.md). She was as firmly Catholic as he was newly Protestant. Afraid that her baby would be raised in his father's faith, she took him home to her own people. Esmonde declared that they had never been married, and took another wife. The boy, [Thomas](../people/thomas-esmonde-1st-baronet.md), did well all the same. In 1629 the King made him a baronet, "of Clonegall", and he became a Royalist general of horse. His father left him the estates. His stepmother went on calling him illegitimate.
 
 ## The Two-Day Baronet
 

@@ -1,0 +1,10 @@
+id: russian-deserter-battalion-persia
+title: "The Bahaduran, the battalion of Russian deserters in Persia, 1802-1839: Berzhe, Albrant, Kibovskii and others"
+remote:
+  webpage_url: https://web.archive.org/web/20161027004529/http://marksrussianmilitaryhistory.info/Persdes2.html
+fetches:
+- kind: web
+  at: '2027-01-01T00:00:00Z'
+  note: "Kibovskii 1996 in Mark Conrad's English translation, 1999, read from the Internet Archive copy; Berzhe 1876 from Russian Wikisource; Albrant 1867 and Muravyov 1817 from vostlit.info. Pages not kept."
+files:
+  reference: reference.md

@@ -1,6 +1,6 @@
 ## Summary
 
-Census schedule for the household of **[William Evans](../../../people/william-evans-i289.md)** and **[Dorothea Evans née Knecht](../../../people/dorothea-knecht.md)** in **Clerkenwell**, enumerated **5 April 1891**. Six persons: William (head, 33, brass dresser), Dorothea (wife, 30), and four children — D. (daughter, 12), W. (son, 9), K. (daughter, 3), B. (son, 1). All born London.
+Census schedule for the household of **[William Evans](../../../people/william-evans-i289.md)** and **[Dorothea Evans née Knecht](../../../people/dorothea-knecht.md)** in **Clerkenwell**, enumerated **5 April 1891**. Six persons: William (head, 33, brass dresser), Dorothea (wife, 30), and four children — D. (daughter, 10), W. (son, 9), K. (daughter, 3), B. (son, 1). All born London.
 
 **Files:** 1891-census-evans-household-clerkenwell · [transcription](transcription.md)
 
@@ -12,7 +12,7 @@ Census schedule for the household of **[William Evans](../../../people/william-e
 
 - [William Evans](../../../people/william-evans-i289.md) (head)
 - [Dorothea Knecht](../../../people/dorothea-knecht.md) (wife)
-- Dorothea Evans (daughter, ~1879)
+- Dorothea Evans (daughter, ~1881)
 - William Henry Evans (son, ~1882)
 - Probably Louisa Evans (daughter, ~1888)
 - Probably Herbert Evans (son, ~1890)

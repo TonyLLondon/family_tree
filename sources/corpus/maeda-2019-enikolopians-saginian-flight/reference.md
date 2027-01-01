@@ -19,13 +19,13 @@ verified: false
 - **Publisher:** Brill, 2019
 - **Pages:** 169-195; selected snippets from pp. 174, 189-190
 - **Transcript:** [`transcription.snippets.md`](transcription.snippets.md)
-- **Facsimiles:** [`pages-png/`](pages-png/)
+- **Facsimiles:** [page images](pages-png/)
 
 ## Relevance to the Saginian line
 
 This chapter is the scholarly reading of Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890), pp. 377–380 — now transcribed in the vault at [shermazanean-1890-nivter](../shermazanean-1890-nivter/reference.md). Maeda is primarily writing about the Enikolopian family, but in the course of explaining Solomon/Solayman Khan's flight to Iran he names Solomon's companions as the Georgian brothers **David and Zaal Saginean**.
 
-The key passage states that Solomon/Solayman Khan, a former Russian official, fled to Iran partly from fear of forced relocation to Russia and forced conversion. Maeda then says that after Gurgen returned from Tabriz and told Solomon of **'Abbas Mirza's military reforms**, Solomon fled with "the Georgian brothers **David and Zaal Saginean**," who were also afraid of forced conversion. This is the scholarly bridge between the Georgian **Saginean/Saginskilli/Saginashvili** identity and the later Armenian-Iranian **Saginian** family identity.
+The key passage states that Solomon/Solayman Khan, a former Russian official, fled to Iran partly from fear of forced relocation to Russia and forced conversion. Maeda then says that after Gurgen returned from Tabriz and told Solomon of **'Abbas Mirza's military reforms**, Solomon fled with "the Georgian brothers **David and Zaal Saginean**," who were also afraid of forced conversion. This is the scholarly bridge between the Georgian **Saginashvili** (Maeda's "Saginean") identity and the later Armenian-Iranian **Saginian** family identity.
 
 ## What this adds
 

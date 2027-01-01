@@ -25,7 +25,7 @@ interface MarkdownSection {
 }
 
 interface Props {
-  hero: { title: string; subtitle: string; era: string };
+  hero: { title: string; subtitle: string; era: string; image?: string };
   sections: MarkdownSection[];
   pages: StoryPage[];
   appendixSections: MarkdownSection[];
@@ -233,7 +233,7 @@ export function StoryNarrative({
         {pages.length > 0 && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={pages[0].media.src}
+            src={hero.image ?? pages[0].media.src}
             alt=""
             className="absolute inset-0 h-full w-full object-cover opacity-15 blur-sm pointer-events-none"
             draggable={false}
@@ -305,7 +305,7 @@ export function StoryNarrative({
           className="flex-1 overflow-y-auto overscroll-contain"
           style={{ WebkitOverflowScrolling: "touch" }}
         >
-          <div className="mx-auto max-w-prose px-5 py-8 md:px-8 md:py-12">
+          <div className="mx-auto max-w-prose px-5 pt-8 pb-20 md:px-8 md:py-12">
             {appendixSections.map((section, i) => (
               <section
                 key={section.slug || `appendix-${i}`}
@@ -325,7 +325,7 @@ export function StoryNarrative({
 
         <button
           onClick={prev}
-          className="absolute left-2 md:left-3 top-1/2 -translate-y-1/2 z-40 w-10 h-10 md:w-11 md:h-11 flex items-center justify-center rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-400 hover:text-zinc-700 transition text-lg md:text-xl"
+          className="absolute left-2 md:left-3 bottom-4 md:bottom-auto md:top-1/2 md:-translate-y-1/2 z-40 w-10 h-10 md:w-11 md:h-11 flex items-center justify-center rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-400 hover:text-zinc-700 transition text-lg md:text-xl"
           aria-label="Back to pages"
         >
           ‹
@@ -369,11 +369,11 @@ export function StoryNarrative({
         <div className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-3 py-2 md:px-5 md:py-3 pointer-events-none">
           <Link
             href="/stories"
-            className="pointer-events-auto text-white/30 hover:text-white/70 text-xs transition bg-black/30 backdrop-blur-sm px-2.5 py-1 rounded"
+            className="pointer-events-auto text-white/60 hover:text-white/90 text-xs transition bg-black/30 backdrop-blur-sm px-2.5 py-1 rounded"
           >
             ← Stories
           </Link>
-          <span className="text-[10px] text-white/20 font-mono tracking-widest">
+          <span className="text-[10px] text-white/60 font-mono tracking-widest bg-black/30 backdrop-blur-sm px-2 py-1 rounded">
             {idx + 1}&#8201;/&#8201;{total}
           </span>
         </div>
@@ -399,10 +399,10 @@ export function StoryNarrative({
         </div>
 
         {/* image panel */}
-        <div className="relative w-full md:w-[55%] h-[50vh] md:h-full shrink-0 bg-black/40 flex items-center justify-center">
+        <div className="relative w-full md:w-[55%] h-[50vh] md:h-full shrink-0 bg-black/40 flex flex-col md:flex-row items-center justify-center pt-8 md:pt-0">
           <button
             type="button"
-            className="absolute inset-0 flex items-center justify-center cursor-zoom-in focus:outline-none"
+            className="relative w-full flex-1 min-h-0 md:absolute md:inset-0 flex items-center justify-center cursor-zoom-in focus:outline-none"
             onClick={() => setLightbox(true)}
             aria-label="Zoom image"
           >
@@ -411,7 +411,7 @@ export function StoryNarrative({
               key={idx}
               src={pg.media.src}
               alt={pg.media.alt}
-              className="max-h-[calc(100%-1.5rem)] max-w-[calc(100%-1.5rem)] object-contain story-fade"
+              className="max-h-[calc(100%-0.75rem)] md:max-h-[calc(100%-1.5rem)] max-w-[calc(100%-1.5rem)] object-contain story-fade"
               style={
                 pg.media.focal
                   ? {
@@ -425,7 +425,7 @@ export function StoryNarrative({
 
           {pg.media.caption && (
             <div
-              className="absolute bottom-3 right-3 z-10 max-w-xs rounded-lg bg-black/50 px-3 py-2 text-[11px] leading-relaxed text-white/70 backdrop-blur-sm"
+              className="shrink-0 w-full px-14 pt-1 pb-3 text-center text-[11px] leading-snug text-white/70 md:absolute md:z-10 md:w-auto md:max-w-xs md:rounded-lg md:bg-black/50 md:px-3 md:py-2 md:text-left md:leading-relaxed md:backdrop-blur-sm"
               style={{
                 bottom: "max(0.75rem, env(safe-area-inset-bottom))",
                 right: "max(0.75rem, env(safe-area-inset-right))",

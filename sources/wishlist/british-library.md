@@ -64,7 +64,7 @@ If a full Persian text is still wanted for pagination alignment (Alam/Eghbal foo
 
 | Search | Action |
 |--------|--------|
-| **Explore** | `Tarikh Julfa Isfahan` · `Der Hovhaneants` · `تاریخ جلفای اصفهان` · publishers **Nashr-i Zindahrud** / **Naqsh-i Khurshid** · year **2000–2001** · Open Library [OL13107383M](https://openlibrary.org/books/OL13107383M/Tarikh-i_Julfa-yi_Isfahan) |
+| **Explore** | `Tarikh Julfa Isfahan` · `Der Hovhaneants` · `تاریخ جلفای اصفهان` · publishers **Nashr-i Zindahrud** / **Naqsh-i Khurshid** · year **2000–2001** · [Open Library record](https://openlibrary.org/books/OL13107383M/Tarikh-i_Julfa-yi_Isfahan) |
 | **On shelf** | If held: read **p. 307** (Mayor Khan) and any **Saginian / Daoud Khan** index hits; camera-copy allowed pages into `sources/corpus/tarikh-e-jolfa-esfahan-2000-persian/` |
 | **Not held** | Ask **Reference team** (Explore help); try **WorldCat** → another UK library via **inter-library loan** (British Library ILL service if eligible) |
 
@@ -80,7 +80,7 @@ Queue row: `wright-1977-burials-british-persia-complete` (**partial** — needs 
 |-------|--------|
 | **Title** | *The English amongst the Persians during the Qajar period, 1787–1921* (London: Heinemann, 1977) · **xv, 218 pp.** |
 | **ISBN** | **0434878200** |
-| **Catalogue** | [alma990073728520109251](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&search_scope=MyInst_and_CI&lang=en&docid=alma990073728520109251) |
+| **Catalogue** | [British Library catalogue](https://catalogue.bl.uk/nde/fulldisplay?context=L&vid=44BL_MAIN:BLL01_NDE&search_scope=MyInst_and_CI&lang=en&docid=alma990073728520109251) |
 | **Online at BL** | **No** e-book or full-text download — print + reading room only |
 | **Order (St Pancras day)** | **X.800/26004** or **V 20308** — both **available**, ~**70 min** delivery ([holds table](../../research/bl-catalogue-holds-2026.md)) |
 | **Reserve copy** | **77/15879** at **Boston Spa** — ~**48 h** to London; only if both St Pancras copies are unavailable |
@@ -127,7 +127,7 @@ Excerpt workflow when shooting **selected folios** only: PNG per passage + `tran
 | **Catalogue** | [ISSN 0032-9622 record](https://catalogue.bl.uk/nde/fulldisplay?vid=44BL_MAIN:BLL01_NDE&docid=alma990078784040109251&lang=en) (browser-fleet **2026-12-26**). **Shelfmark:** **6850.605500** (Boston Spa). Header claims **v. 20 (1970)–v. 42 (1992)** but **Stock Incomplete** — on-shelf parts are **1987–1992 only**; **t. 22 (1972) not listed**. Memo: [research/bl-proche-orient-catalog-2026.md](../../research/bl-proche-orient-catalog-2026.md). |
 | **BL visit** | Do **not** order **6850.605500** expecting 1972; pursue Dialnet / publisher / NYPL \*ZAN-1540 for full t. 22 (see memo). |
 | **IA (not viable)** | https://archive.org/details/proche-orient-chretien_1972_22 — item restricted; **Borrow not available** (2026-12-26); anonymous download **401**. Local LCPDF now filed; inner PDF still encrypted. |
-| **Vault need** | **Genealogy target met:** excerpt PNGs + [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) (footnote 125 / Sarparast). Optional: readable **full t. 22** PDF or bound volume for volume-wide search — [page-capture-sufficient](../../policies/page-capture-sufficient.md). LCPDF container (encrypted): [`proche-orient-chretien_1972_22.lcpdf`](../../media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf). |
+| **Vault need** | **Genealogy target met:** excerpt PNGs + [corpus](../corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) (footnote 125 / Sarparast). Optional: readable **full t. 22** PDF or bound volume for volume-wide search — [page-capture-sufficient](../../policies/page-capture-sufficient.md). LCPDF container (encrypted): [Proche-Orient chrétien, vol. 22, 1972](../../media/docs/internet-archive/saginian/proche-orient-chretien_1972_22.lcpdf). |
 | **After visit** | If pursuing **additional** pages beyond the held excerpt, scan → `manual/` → corpus; `ingest_source.py` if a full PDF is obtained. No queue row for t. 22 (Dec 2026). |
 
 People / narrative: [Daoud Khan Saginian](../../people/daoud-khan-saginian.md) · [saginian.md](saginian.md).

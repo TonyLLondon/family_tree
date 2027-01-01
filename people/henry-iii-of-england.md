@@ -1,6 +1,8 @@
 ---
 name: "Henry III"
 treeId: I861
+portrait: "media/context/royal-portraits/henry-iii.jpg"
+portrait_note: "His coronation, from a medieval manuscript."
 born: 1 OCT 1206
 died: 16 NOV 1272
 sex: male

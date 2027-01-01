@@ -6,6 +6,7 @@ sex: female
 spouses:
   - henry-ii-of-england
 children:
+  - eleanor-of-england
   - john-king-of-england
 ---
 
@@ -15,4 +16,5 @@ children:
 
 ## Evidence
 
+- [Ferdinand III's ancestors, back to El Cid and the kings of Italy](../sources/corpus/ferdinand-iii-ancestors/reference.md)
 - [Printed royal lineage and pedigrees](../sources/corpus/butler-bohun-edward-i-pedigrees/reference.md).

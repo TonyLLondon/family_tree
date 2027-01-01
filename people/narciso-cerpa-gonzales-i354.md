@@ -16,14 +16,15 @@ siblings:
 
 # Narciso Cerpa Gonzales
 
-Son of [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana González](ana-gonzalez-i349.md) — **F163**. Brother of [Miguel Cerpa González](miguel-cerpa-gonzalez-i346.md) and [René Cerpa González](rene-cerpa-gonzalez-i353.md). Graph label **“Narciso Antonio…”** is in `also_known_as`.
+Narciso Antonio Cerpa Gonzales was an uncle of [Helia Cerpa-Pérez](helia-cerpa-perez.md). The family tree makes him a son of [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana Delia González](ana-gonzalez-i349.md), who married at Chanco in Chile's Maule region in 1909, and a brother of [Miguel](miguel-cerpa-gonzalez-i346.md) and [René](rene-cerpa-gonzalez-i353.md). He died in 2009.
+
+The tree gives his birth as 1912, and that is doubtful. The Chanco birth index for that year has two children with the surnames Cerpa González, Manuel Antonio and [Juana de Dios](juana-de-dios-cerpa-gonzalez.md). Neither is Narciso, and Manuel Antonio is thought to be his brother Miguel.
 
 ## Evidence
 
-- **Tree id:** **I354**, birth family **F163** ([Francisco Cerpa](francisco-cerpa-i348.md) × [Ana González](ana-gonzalez-i349.md)).
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
-- Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
+- [Chanco birth index, 1912](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0520-cerpa-crop.jpg).
+- His own dates come from the family tree. See [Evans and Cerpa Pérez, London and Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
 ## Open questions
 
-- Exact birth day/month (**1912**) and death locale (**2009**) from civil registration.
+- When and where was he born, and where did he die in 2009?

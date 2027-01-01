@@ -27,4 +27,4 @@ Long-form PDFs ingested for **mission history**, **Bábí / Bahá'í** context, 
 
 ## Index
 
-- [corpus-bibliography.md](corpus-bibliography.md) · [media/publications/babi-bahai/](../media/publications/babi-bahai/) (secondary PDFs)
+- [corpus-bibliography.md](corpus-bibliography.md)

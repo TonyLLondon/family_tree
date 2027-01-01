@@ -10,7 +10,7 @@ Hypotheses (Marilao → Bartola → Isabel, Callapan / Millacoyan context, thema
 
 This file is the checklist so "no fake lines" stays operational, not just intent.
 
-## 2. Proven on the direct line (primary)
+## 2. What the registers prove about Valentín Pérez
 
 | Claim | Evidence | Status |
 |--------|-----------|--------|
@@ -24,7 +24,7 @@ These justify **F266** (Ignacio + **I701** → Valentin) in JSON. **F252** stays
 
 | Claim | Evidence | Gap |
 |--------|-----------|-----|
-| **Isabel Mora (I701)** daughter of **Isidro Mora** + **María Estrada** (or mother indexed as **Maria Mora** on burial) | Marriage cluster **6RQ6-ZSQW** etc.; burial index **6Y8R-3QPV** — see [fs-6rq6-zsqw](corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md), [fs-6y8r-3qpv](corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/reference.md) | **Index-only.** Union **F265** is **removed** from JSON until **6Y8R-3QPV** (or another primary record) is **transcribed from the film** and ages line up with a woman old enough to be **Valentin's** mother (born roughly **~1787–1795**, given Valentin ~1817). |
+| **Isabel Mora (I701)** daughter of **Isidro Mora** + **María Estrada** (or mother indexed as **Maria Mora** on burial) | Marriage cluster **6RQ6-ZSQW** etc.; burial index **6Y8R-3QPV** — see [marriage, 1818](corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md), [burial, 1877](corpus/fs-6y8r-3qpv-isabel-mora-burial-1877/reference.md) | **Index-only.** Union **F265** is **removed** from JSON until **6Y8R-3QPV** (or another primary record) is **transcribed from the film** and ages line up with a woman old enough to be **Valentin's** mother (born roughly **~1787–1795**, given Valentin ~1817). |
 
 Parish film **6Y8R-3QPV** requires FamilySearch Center access: [wishlist](wishlist/chile-mora-parish-films-fsc.md).
 
@@ -33,28 +33,30 @@ Parish film **6Y8R-3QPV** requires FamilySearch Center access: [wishlist](wishli
 | Record | Person | Birth implied | Tree node |
 |--------|--------|----------------|-----------|
 | **Q2SG-MPW3** (Valentín death 1892) | Mother of Valentín | Old enough for son ~1817 → born ~1787–1795 | **I701** (with **F266** to Ignacio) |
-| **Q2SG-D46H** (Ránquil 1888) | **Isabel Mora** — film crop entry **129**: age **30** (~1858), death **16 Oct 1888**, domicilio Agua buena. Spouse and parents **not legible** at crop resolution. Earlier full-page read suggested "Casada con Valentín Pérez" + parents "Agustín Mora y María Flores" — unconfirmed. Index lists spouse as **Mabricio Marianjel**. | **I733** — **no** spouse/parent JSON edges. |
+| **Q2SG-D46H** (Ránquil 1888) | **Isabel Mora**, entry **129**, read again at full size on 31 December 2026: age **30** (~1858), died in childbirth **16 Oct 1888** at Agua Buena, *casada con* **Mabricio Marianjel**. Parents **left blank**. | ~1858 | **I733** |
 
-**Split from I701 solid:** This woman (b. ~1858) dies 1888; I700 (Valentín, b. ~1817) lives to 1892 — she is not his mother. If she was "casada con Valentín Pérez" that is the *other* Valentín (Pérez Fuentes, entry 132, d. 27 Oct 1888, age 36, same register). I726 (Mabricio Marianjel) **unattached** — index spouse link not accepted without film support.
+**A different woman from I701.** This Isabel, born about 1858, cannot be the mother of Valentín, born about 1817.
+
+**Earlier readings withdrawn.** Notes once said that the entry named a husband Valentín Pérez and parents Agustín Mora and María Flores, and that entry 132 was a Valentín Pérez Fuentes. None of those names is on the page. The [image](corpus/mabricio-marianjel-isabel-mora-death-1888/reference.md) supports the index: her husband was Mabricio Marianjel (**I726**).
 
 ## 5. Narrative / thematic only — not proven into I701 yet
 
 | Topic | Where it lives | Status vs tree |
 |--------|----------------|----------------|
-| **María Marilao** → **Bartola Mora** → … → Isabel | `people/maria-marilao-1791.md`, [helia-indigenous-surnames-tribal-analysis-2026](helia-indigenous-surnames-tribal-analysis-2026.md) | **No chain in `family-tree.json`** to **I701**. |
+| **María Marilao** → **Bartola Mora** → … → Isabel | `people/maria-marilao-1791.md`, [helia-indigenous-surnames-tribal-analysis-2026](helia-indigenous-surnames-tribal-analysis-2026.md) | **Fails.** The chain ran through the Ránquil Isabel to Zoraida Escobar, whose 1886 baptism names Lorenza Muñoz as her mother. |
 | **José Callapan** + **Manuela Millacoyan** | Same tribal analysis | **Context only** until a record names a link to this line. |
 
 ## 6. Concrete next steps
 
-1. **Full-page re-read** of entry 129 on `Q2SG-D46H-death-1888.jpg` at maximum zoom — focus on **Estado** (spouse) and **Nombre de sus padres** columns.
+1. Entry 129 has now been read in full. A marriage of **Mabricio Marianjel** and Isabel Mora, or her baptism about 1858, could name her parents.
 2. **Parish film** **6Y8R-3QPV** (FSC): [wishlist](wishlist/chile-mora-parish-films-fsc.md).
 3. **I701** baptism ~1785–1810, Ñuble/Itata; parents on image.
-4. **Mabricio Marianjel (I726)** — find a record that names him; do not tie to any person without evidence.
+4. **Mabricio Marianjel (I726)**: his birth about 1820 is an estimate. Look for a record that gives his age.
 
 ## 7. Summary
 
 - **Solid:** Valentín's filiation; Ignacio + **I701** as Valentín's parents (**F266**). Birth year corrected to **~1817** (film age 75).
-- **In tree:** Ránquil Isabel **I733** from civil film (**Q2SG-D46H**); **no** spouse union — **F267** removed. **I726** (Mabricio Marianjel) **unattached**.
+- **In tree:** Ránquil Isabel **I733**, from civil film (**Q2SG-D46H**). The film names **I726** (Mabricio Marianjel) as her husband. Their old union was removed when the entry had been misread, and can be restored.
 - **Out of tree for now:** **I701** ← **Isidro / María Estrada** until image-backed confirmation.
 - **Split confirmed:** 1888-cohort Isabel (**I733** / Q2SG-D46H) **≠** Valentín's mother (**I701**).
-- **Not in JSON:** Marilao / Bartola chain — hypothesis until one record ties the Isabel who is Valentín's mother.
+- **Not in JSON:** Marilao / Bartola chain. No record supports it.

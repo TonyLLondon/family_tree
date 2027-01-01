@@ -1,14 +1,63 @@
 """Read pages through a browser-fleet Chrome, paced across runs.
 
 For sites whose browser check or JavaScript rules out plain requests.
+
+Only one script may hold a given fleet ``profile`` at a time; concurrent acquires
+knock out the other lease (``unknown_lease``). ``Browser`` takes an exclusive
+``flock`` on ``~/.cache/family_tree/fleet_locks/<profile>.lock`` until release.
 """
 import json
 import os
 import subprocess
+import sys
 import time
+from contextlib import contextmanager
+
+try:
+    import fcntl
+except ImportError:  # Windows — vault agents run on macOS; degrade gracefully
+    fcntl = None  # type: ignore[assignment]
 
 PAUSE = 5.0
 REFUSALS = ("Too Many Requests", "Access denied", "Zugriff verweigert")
+FLEET_LOCK_DIR = os.path.expanduser("~/.cache/family_tree/fleet_locks")
+LOCK_WAIT_LOG_SEC = 30.0
+
+
+@contextmanager
+def profile_fleet_lock(profile: str, *, owner: str = ""):
+    """Block until this profile's fleet slot is free, then hold until exit."""
+    os.makedirs(FLEET_LOCK_DIR, exist_ok=True)
+    safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in profile) or "default"
+    path = os.path.join(FLEET_LOCK_DIR, f"{safe}.lock")
+    with open(path, "a+", encoding="utf-8") as handle:
+        handle.write(f"waiting pid={os.getpid()} owner={owner!r}\n")
+        handle.flush()
+        if fcntl is not None:
+            started = time.time()
+            while True:
+                try:
+                    fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    elapsed = time.time() - started
+                    if elapsed >= LOCK_WAIT_LOG_SEC and int(elapsed) % int(LOCK_WAIT_LOG_SEC) < 1:
+                        print(
+                            f"Waiting for browser-fleet profile {profile!r} "
+                            f"({int(elapsed)}s; lock {path})…",
+                            file=sys.stderr,
+                            flush=True,
+                        )
+                    time.sleep(0.5)
+        handle.seek(0)
+        handle.truncate()
+        handle.write(f"held pid={os.getpid()} owner={owner!r}\n")
+        handle.flush()
+        try:
+            yield
+        finally:
+            if fcntl is not None:
+                fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
 
 
 def fleet(tool, **args):
@@ -25,17 +74,51 @@ def fleet(tool, **args):
     return result
 
 
+BF_VENV_PYTHON = os.path.expanduser(
+    "~/Documents/Projects/mcp_bundles/internal_github_repos/browser-fleet/.venv/bin/python"
+)
+
+
 class Browser:
-    def __init__(self, site, profile="family-tree"):
+    def __init__(self, site, profile="family-tree", *, acquire_extra: dict | None = None):
         self.site, self.profile = site, profile
         self.stamp = os.path.expanduser(f"~/.cache/family_tree/{site}_last_request")
+        self._profile_lock = None
+        self._acquire_extra = dict(acquire_extra or {})
+        self.debug_port: int | None = None
+        self.target_id: str = ""
 
     def __enter__(self):
-        self.lease = fleet("fleet_acquire", owner=self.site, profile=self.profile)["lease_token"]
+        self._profile_lock = profile_fleet_lock(self.profile, owner=self.site)
+        self._profile_lock.__enter__()
+        acq = fleet("fleet_acquire", owner=self.site, profile=self.profile, **self._acquire_extra)
+        self.lease = acq["lease_token"]
+        self.debug_port = acq.get("debug_port")
+        self.target_id = str(acq.get("target_id") or "")
         return self
 
     def __exit__(self, *_):
+        try:
+            fleet("fleet_release", lease_token=self.lease)
+        finally:
+            if self._profile_lock is not None:
+                self._profile_lock.__exit__(None, None, None)
+                self._profile_lock = None
+
+    def fresh_tab_reacquire(self) -> None:
+        """Release the lease and acquire a new window on the same profile."""
         fleet("fleet_release", lease_token=self.lease)
+        time.sleep(2)
+        acq = fleet(
+            "fleet_acquire",
+            owner=self.site,
+            profile=self.profile,
+            new_window=True,
+            **self._acquire_extra,
+        )
+        self.lease = acq["lease_token"]
+        self.debug_port = acq.get("debug_port")
+        self.target_id = str(acq.get("target_id") or "")
 
     def evaluate(self, function):
         result = fleet("fleet_evaluate", lease_token=self.lease, function=function)
@@ -56,6 +139,28 @@ class Browser:
     def set_cookies(self, cookies: list[dict]) -> dict:
         return fleet("fleet_set_cookies", lease_token=self.lease, cookies=cookies)
 
+    def add_init_script(self, source: str) -> dict:
+        """Register JS to run before each new document (CDP Page.addScriptToEvaluateOnNewDocument)."""
+        try:
+            return fleet("fleet_add_init_script", lease_token=self.lease, source=source)
+        except SystemExit:
+            if not self.debug_port or not self.target_id:
+                raise
+            helper = os.path.join(os.path.dirname(__file__), "cdp_page_init.py")
+            py = BF_VENV_PYTHON if os.path.isfile(BF_VENV_PYTHON) else sys.executable
+            run = subprocess.run(
+                [py, helper, str(int(self.debug_port)), self.target_id],
+                input=source,
+                capture_output=True,
+                text=True,
+                timeout=60,
+            )
+            if run.returncode:
+                raise SystemExit(
+                    f"add_init_script failed (fleet + CDP fallback): {(run.stderr or run.stdout)[-400:]}"
+                )
+            return json.loads((run.stdout or "{}").strip() or "{}")
+
     def resize(self, width: int, height: int) -> None:
         fleet(
             "fleet_resize",
@@ -70,6 +175,33 @@ class Browser:
             lease_token=self.lease,
             save_path=os.path.abspath(path),
         )["saved_path"]
+
+    def snapshot(self, *, interactive_only: bool = False, depth: int | None = None) -> dict:
+        payload: dict = {"lease_token": self.lease, "interactive_only": interactive_only}
+        if depth is not None:
+            payload["depth"] = int(depth)
+        return fleet("fleet_snapshot", **payload)
+
+    def click_dom(self, label: str) -> dict:
+        return fleet("fleet_click_dom", lease_token=self.lease, label=label)
+
+    def type_ref(self, ref: str, element: str, text: str, *, clear: bool = True) -> dict:
+        return fleet(
+            "fleet_type",
+            lease_token=self.lease,
+            ref=ref,
+            element=element,
+            text=text,
+            clear=clear,
+        )
+
+    def press_key(self, key: str, *, ref: str = "", element: str = "") -> dict:
+        payload: dict = {"lease_token": self.lease, "key": key}
+        if ref:
+            payload["ref"] = ref
+        if element:
+            payload["element"] = element
+        return fleet("fleet_press_key", **payload)
 
     def pace(self):
         try:

@@ -1,0 +1,10 @@
+id: chiftchian-2014-greenfield-maralan-cemetery
+title: "Bishop Grigor Chiftchian — James Greenfield, the Maralan cemetery and the Tabriz church register (2014)"
+remote:
+  webpage_url: "http://armeniaca-haygagank.blogspot.com/2014/08/blog-post_16.html"
+fetches:
+- kind: web
+  at: '2026-12-30T23:45:00Z'
+files:
+  mirror: mirror.html
+  reference: reference.md

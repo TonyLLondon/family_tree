@@ -16,7 +16,6 @@ children:
 
 # Anthony Robert Lewis
 
-- **Born:** 16 October 1982 — Macclesfield, United Kingdom
-- **Parents:** [Ivor Anthony Samuel Lewis](ivor-anthony-samuel-lewis.md), [Catherine Stump](catherine-stump.md)
-- **Marriage:** 25 June 2012 — [Jacqueline Caroline Evans](jacqueline-caroline-evans-i5.md)
-- **Children:** [Archer Robert David Lewis](archer-lewis.md), [Sloan Carmen Lewis](sloan-carmen-lewis.md)
+Anthony Lewis, known as Tony, was born at Macclesfield on 16 October 1982. He is the son of [Ivor Lewis](ivor-anthony-samuel-lewis.md), a chemist, and [Catherine Stump](catherine-stump.md), known as Kitty. He has an elder sister, Callas, who was born in Canberra.
+
+He married [Jacqueline Caroline Evans](jacqueline-caroline-evans-i5.md) on 25 June 2012. Their two children, [Archer Robert David](archer-lewis.md) and [Sloan Carmen](sloan-carmen-lewis.md), were born at Los Gatos in California, in 2016 and 2018.

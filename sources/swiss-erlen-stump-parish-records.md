@@ -34,9 +34,9 @@ Each record has its own source record with `source.yaml` and `reference.md` cont
 
 | Record | Event | Source record | Image status |
 |--------|-------|---------------|--------------|
-| [6F83-6YDJ](https://www.familysearch.org/ark:/61903/1:1:6F83-6YDJ) | Baptism — Hans Conrad Haag, 24 Jun 1742, Hüttwilen | [1742-baptism-hans-conrad-haag-hüttwilen](corpus/1742-baptism-hans-conrad-haag-hüttwilen/) | Restricted |
+| [6F83-6YDJ](https://www.familysearch.org/ark:/61903/1:1:6F83-6YDJ) | Baptism — Hans Conrad Haag, 24 Jun 1742, Hüttwilen | [1742-baptism-hans-conrad-haag-huettwilen](corpus/1742-baptism-hans-conrad-haag-huettwilen/) | Restricted |
 | [FVJZ-3ZV](https://www.familysearch.org/ark:/61903/1:1:FVJZ-3ZV) | Marriage — Haag × Freyenmuth, 1765 | [1765-marriage-haag-freyenmuth](corpus/1765-marriage-haag-freyenmuth/) | Index only |
-| [6F87-6D7N](https://www.familysearch.org/ark:/61903/1:1:6F87-6D7N) | Burial — Hans Conrad Haag, 15 Sep 1803, Hüttwilen | [1803-burial-hans-conrad-haag-hüttwilen](corpus/1803-burial-hans-conrad-haag-hüttwilen/) | Restricted |
+| [6F87-6D7N](https://www.familysearch.org/ark:/61903/1:1:6F87-6D7N) | Burial — Hans Conrad Haag, 15 Sep 1803, Hüttwilen | [1803-burial-hans-conrad-haag-huettwilen](corpus/1803-burial-hans-conrad-haag-huettwilen/) | Restricted |
 
 ### Montagnon family — Aubonne, Vaud & Céligny, Geneva
 

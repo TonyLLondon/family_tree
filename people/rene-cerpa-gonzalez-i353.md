@@ -12,14 +12,12 @@ siblings:
 
 # René Cerpa González
 
-Son of [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana González](ana-gonzalez-i349.md) — **F163** (marriage **1909**). Brother of [Miguel Cerpa González](miguel-cerpa-gonzalez-i346.md) and [Narciso Cerpa Gonzales](narciso-cerpa-gonzales-i354.md). Vitals not in the tree excerpt used here.
+René Cerpa González was an uncle of [Helia Cerpa-Pérez](helia-cerpa-perez.md). The family tree makes him a son of [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana Delia González](ana-gonzalez-i349.md), who married at Chanco in Chile's Maule region in 1909, and a brother of [Miguel](miguel-cerpa-gonzalez-i346.md) and [Narciso](narciso-cerpa-gonzales-i354.md). Nothing else is known of him.
 
 ## Evidence
 
-- **Tree id:** — **treeId** **I353**, birth family **F163** ([Francisco Cerpa](francisco-cerpa-i348.md) × [Ana González](ana-gonzalez-i349.md)).
-- **Site:** [Ancestor chart](/chart) — same compiled graph as the vault.
-- Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
+- The family tree, and [Evans and Cerpa Pérez, London and Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
 ## Open questions
 
-- Birth (and death) from Chilean civil books; confirm spelling **René** vs tree variants.
+- When was he born, and when did he die? The Chilean registers may spell his name differently.

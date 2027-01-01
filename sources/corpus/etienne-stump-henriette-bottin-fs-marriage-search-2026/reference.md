@@ -1,5 +1,7 @@
 # Étienne Stump × Henriette Bottin — marriage-register search (Dec 2026)
 
+> **Filter error, noted 31 December 2026.** The searches here that used `f.recordType=3` or `--record-type marriage` did not search marriages. Tests of the search service show 0 = birth, 1 = marriage, 2 = death, 3 = census. A result of 0 from them does not count as a negative; they need repeating with code 1. A repeat was planned on 31 December 2026 but did not run, because FamilySearch was refusing requests (HTTP 429).
+
 **Date:** 27 December 2026.  
 **Question:** is there a civil or church marriage register, or a contemporary notice, for Étienne Stump and Henriette Bottin in 1909?
 
@@ -60,7 +62,7 @@ Public web searches for the couple’s names and a 1909 Tehran marriage returned
 
 ## French consular civil registers
 
-Henriette was born in Tehran and is described on a French passport *signalement*. A French consular marriage in Tehran is a plausible register, if the couple registered there.
+Henriette was born in Tehran and is described on a Swiss passport (it reads "2 Juin 1886, à Téhéran (Perse)") *signalement*. A French consular marriage in Tehran is a plausible register, if the couple registered there.
 
 | Holding | Cote | What it covers | Online |
 |---------|------|----------------|--------|

@@ -1,21 +1,15 @@
-# Marriage index: Michl Shea and Norry Buckley, 23 February 1841
+# Marriage: Michl Shea and Norry Buckley, Kilmichael, 23 February 1841
 
 ## Summary
 
-**Michl Shea** married **Norry Buckley** on **23 February 1841**, in a Roman Catholic register.
+**Michl Shea** married **Norry Buckley** in the Roman Catholic parish of **Kilmichael**, County Cork, on **23 February 1841**. The witnesses were **Tim Buckley** and **Cornelius Swiney**.
 
-This is the **typed index entry**. It names no parish and no parents. The register page has not been seen.
+The register page was read on 31 December 2026. The transcription and image are with the [Shea and Buckley register entries](../shea-buckley-inchigeela-1824-1893/reference.md).
 
 | Field | Value |
 |---|---|
-| Collection | Ireland, Catholic Parish Registers, 1740-1900 |
-| Record ID | X3MX-C1Z4 |
-| Image | 3:1:3Q9M-CSR6-9HYD-T |
-
-## Open gaps
-
-- The image is restricted to FamilySearch Centers and affiliate libraries (29 December 2026).
-- Parish not given. The couple's children were baptised at Iveleary (Inchigeelagh) from 1846.
+| Register | NLI microfilm 04797/05 (vtls000634390), viewer page 57 |
+| FamilySearch index | X3MX-C1Z4, Ireland, Catholic Parish Registers, 1740-1900 |
 
 ## Related
 

@@ -1,6 +1,6 @@
 # Il Piccolo (Trieste) — Stefano Addobbati retires, Camera di Commercio
 
-**Date:** 30 December 1962 · **IA:** [Piccolo_1962-12-30](https://archive.org/details/Piccolo_1962-12-30)
+**Date:** 30 December 1962 · **IA:** [Internet Archive copy](https://archive.org/details/Piccolo_1962-12-30)
 
 ## Summary
 

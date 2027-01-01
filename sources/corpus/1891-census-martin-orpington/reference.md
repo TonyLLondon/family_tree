@@ -1,6 +1,6 @@
 ## Summary
 
-**Peter Martin** (48, chimney sweep, born Woolwich) and **Clara** (40) with seven sons and infant daughter **Rosina** at 1 Alpine Cottages, Orpington, Kent. A chimney sweep family: Peter Sr, Peter Jr (20), and Arthur (13) are all sweeps. **Rosina Martin** — who later married Archibald Percy Coolbear (also a chimney sweep) — is an infant. **Edward Martin** (3) is the brother-in-law who appears in the 1921 Coolbear household.
+**Peter Martin** (48, chimney sweep, born Woolwich) and **Clara** (40) with six sons and daughter **Rosina**, six months old, at 1 Alpine Cottages, Orpington, Kent. A chimney sweep family: Peter Sr, Peter Jr (20), and Arthur (13) are all sweeps. **Rosina Martin** — who later married Archibald Percy Coolbear (also a chimney sweep) — is a baby. **Edward Martin** (3) is the brother-in-law who appears in the 1921 Coolbear household.
 
 ## Reference
 
@@ -10,7 +10,7 @@
 
 ## People
 
-- Rosina Martin (I104) — daughter, infant
+- Rosina Martin (I104) — daughter, 6 months
 - Peter Martin — head, chimney sweep
 - Clara Martin — wife
 - Edward Martin — son, 3 (1921 census brother-in-law)

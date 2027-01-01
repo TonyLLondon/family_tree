@@ -4,7 +4,7 @@ treeId: I173
 gedcom: "@I173@"
 also_known_as:
   - David J. Lewis (census)
-born: 1857-08-11
+born: 1857
 birth_place: Aberavon, Glamorganshire, Wales
 baptism_date: 1857-08-11
 baptism_place: Aberafon, Glamorganshire, Wales
@@ -22,9 +22,9 @@ children:
 
 # David John Lewis (1857–1925)
 
-David John Lewis was baptised on the day he was born, 11 August 1857, at Aberavon in Glamorganshire. He grew up not in the coalfield but on the coast, in the port town near Briton Ferry, where his father [Lewis Lewis](lewis-lewis.md) worked as a porter. The [1871 census](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) · [transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) finds him at thirteen, still a scholar and the eldest of nine children in a crowded Aberavon household.
+David John Lewis was baptised on 11 August 1857 at Aberavon in Glamorganshire. The day of his birth is not recorded. He grew up on the coast, in the port town near Briton Ferry, where his father [Lewis Lewis](lewis-lewis.md) worked as a porter. The [1871 census](../sources/corpus/1871-census-aberavon-lewis-lewis/reference.md) · [transcription](../sources/corpus/1871-census-aberavon-lewis-lewis/transcription.md) finds him at thirteen, still a scholar and the eldest of nine children in a crowded Aberavon household.
 
-Sometime in the following decade he moved inland to the Cynon Valley. By the 1890s he was head of a crowded household on Glan Road, Aberdare, listed as a coal hewer underground. He had married [Catherine Griffiths](catherine-griffiths.md) in Merthyr about February 1884, and the marriage index for Merthyr in early 1884 pairs the two names. Catherine had been listed as a tin worker in the 1881 census. On every later census he gave his birthplace as "Aberdare" rather than "Aberavon", two names easily confused, both "Aber-" towns in the same county.
+Sometime in the following decade he moved inland to the Cynon Valley. By the 1890s he was head of a crowded household on Glan Road, Aberdare, listed as a coal hewer underground. He had married [Catherine Griffiths](catherine-griffiths.md) in Merthyr about February 1884, and the marriage index for Merthyr in early 1884 pairs the two names. Catherine had been listed as a tin worker in the 1881 census. From 1891 to 1911 the census gives his birthplace as Aberdare, a name easily confused with Aberavon in the same county. In 1921 it says Merthyr Tydfil.
 
 By the 1921 census, taken during the great coal lockout that summer, David was a widower and a surface labourer at Bwllfa Colliery. He was aged out of underground work at 62, with Catherine gone. Samuel, Thomas John and the little grandson David John, then two years and eight months old, were all under the same roof at 41 Glan Road, and every miner in the house was out of work.
 
@@ -56,6 +56,6 @@ His wife was [Catherine Griffiths](catherine-griffiths.md). Their children inclu
 - [1911 census, 41 Glan Road](../media/docs/1911%20census%2041%20Glen%20Road%20Aberdare%20David%20J%20Lewis%20household%20schedule%2079.jpg): related Aberdare street network.
 - [Marriage index, Merthyr, 1884](../media/docs/gro-marriage-index-q1-1884-lewis-merthyr-tydfil.jpg) and [bride's entry](../media/docs/gro-marriage-index-q1-1884-griffiths-merthyr-tydfil.jpg)
 - [Death index, Merthyr, 1925](../media/docs/gro-death-index-q2-1925-david-j-lewis-merthyr-tydfil.jpg)
-- Death index, Merthyr, Q2 1925, Vol 11A, page 814: David J Lewis, age 66, born about 1859, BMD/D/1925/2/AZ/000547/110.
-- Marriage index, Merthyr, Q1 1884, Vol 11A, page 611. The groom's entry, BMD/M/1884/1/AZ/000148/174, reads "married Mary Davies or Catherine Griffiths"; the bride's entry, BMD/M/1884/1/AZ/000096/330, reads "married David Lewis or Benjamin Eynon". The same volume and page make a definitive cross-reference.
-- Tree: I173; marriage to Catherine, F87; parents' union F189. The census references RG10/5388 and RG11/5308 in an obsolete tree row are wrong: they belong to a different Lewis Lewis, a carpenter at Gelligaer. The 1871 reference is RG10/5424, Aberavon. South Wales Borderers service number 1082 (1884).
+- Death index, Merthyr, Q2 1925, Vol 11A, page 814: David J Lewis, age 66, born about 1859 ([record references](../sources/findmypast-record-references.md)).
+- Marriage index, Merthyr, Q1 1884, Vol 11A, page 611. The groom's entry reads "married Mary Davies or Catherine Griffiths"; the bride's entry reads "married David Lewis or Benjamin Eynon". The same volume and page make a definitive cross-reference.
+- The census references RG10/5388 and RG11/5308 in an obsolete tree row are wrong: they belong to a different Lewis Lewis, a carpenter at Gelligaer. The 1871 reference is RG10/5424, Aberavon. South Wales Borderers service number 1082 (1884).

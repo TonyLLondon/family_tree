@@ -26,8 +26,4 @@ Jane Conyers was born in 1570 at Sockburn in County Durham, the daughter of [Joh
 
 ## Evidence
 
-- Tree id: I357, unions F166 and F194. The dates come from a shared tree on Geni.
-
-## Open questions
-
-- No record of her baptism, marriage or burial has been read.
+- The dates come from a shared tree on Geni.

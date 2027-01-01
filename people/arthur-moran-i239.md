@@ -20,7 +20,6 @@ Arthur Moran was a son of [William Moran](william-moran-i235.md) and [Hannah Wal
 
 ## Evidence
 
-- Tree id: I239, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions

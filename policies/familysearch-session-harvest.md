@@ -107,9 +107,9 @@ Build the UI URL from the same parameters the CLI would send (`q.surname`, `q.gi
 | Concern | Guidance |
 |---------|----------|
 | **WAF / tool** | Personas API blocked → browser UI with the **same** name/place/date/collection params you would pass to CLI. |
-| **Event type** | In **Record Search UI**, filter vital events with **`f.recordType`** (e.g. **`3` = Marriage** in observed FS URLs). Without the right facet, spouse- or parent-based queries often return the wrong fact type (e.g. **births** instead of matrimonios). |
+| **Event type** | In **Record Search UI**, filter with **`f.recordType`**: **`0` = birth or baptism, `1` = marriage, `2` = death or burial, `3` = census, `4` = immigration** (tested on the search service, 31 December 2026; earlier notes that give `3` as marriage are wrong). Without the right facet, spouse- or parent-based queries often return the wrong fact type (e.g. **births** instead of matrimonios). |
 | **CLI `--event-type`** | Sets **collection category** (`f.collectionType`), not birth vs marriage within vital records — do not assume it matches UI `f.recordType`. |
-| **CLI `--record-type`** | Sets **`f.recordType`** on personas when the API accepts it (aliases: `birth`, `death`, `marriage`, `burial`; e.g. `--record-type marriage` → `3`). Use with spouse/parent filters so CLI and UI queries align. |
+| **CLI `--record-type`** | Sets **`f.recordType`** on personas when the API accepts it (aliases: `birth`, `death`, `marriage`, `burial`, `census`, `immigration`; e.g. `--record-type marriage` → `1`). Use with spouse/parent filters so CLI and UI queries align. |
 | **Negative (0)** | Only when **signed in** and facets/fields match the research question — then document as coverage/indexing, same as a working CLI **0**. |
 
 ### Evidence

@@ -12,7 +12,7 @@
 | **Searchable PDF** | [media/docs/korf-vospominanie-o-persii-1838-rgo-searchable.pdf](../../../media/docs/korf-vospominanie-o-persii-1838-rgo-searchable.pdf) — Tesseract **rus+eng** (OCRmyPDF). |
 | **Repo text** | [extracted.pdf.md](extracted.pdf.md) — from searchable PDF (`ocrmypdf-text-layer-via-pymupdf`, Dec 2026). |
 
-**Catalog:** [elib.rgo.ru/handle/123456789/217375](https://elib.rgo.ru/handle/123456789/217375)
+**Catalog:** [Russian Geographical Society library](https://elib.rgo.ru/handle/123456789/217375)
 
 ## Transcripts (facsimile + RU + EN)
 

@@ -1,0 +1,16 @@
+id: david-lewis-diaries-1966-1968
+title: "David Lewis's diaries, 1966, 1967 and 1968"
+date: "1966/1968"
+place: "Lusaka, Zambia"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Mileage, petrol, share prices, servants' wages and bank accounts are left out.
+  Pages from 8 to 28 August 1966, 7 August to 17 September 1967 and 16 to 22
+  June 1968 were not scanned.

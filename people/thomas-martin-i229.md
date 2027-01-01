@@ -20,4 +20,3 @@ An older version of the tree gave the couple a daughter Rosina, who married the 
 
 - [1891 census, Orpington](../sources/corpus/1891-census-martin-orpington/reference.md): Rosina as an infant with Peter and Clara Martin.
 - His birth, father and marriage come from the family tree, and no register entry for them is held.
-- Tree id: I229; marriage F113, parents' union F114.

@@ -9,12 +9,11 @@ death_place: "Santiago, Chile"
 
 # Juan Cerpa Farias
 
-Juan Cerpa Farias was born in December 1744 in Chile, the son of Carlos Cerpa and Maria Farias. His father is thought to have been born in the 1710s or 1720s. Juan died in Santiago on 10 December 1809 and was buried at Nuestra Señora del Carmen in Ñuñoa, Santiago.
+Juan Cerpa Farias was born in December 1744, the son of [Carlos Cerpa](carlos-cerpa-1720s.md) and Maria Farias. He died in December 1809, aged about 65, and was buried on the 10th at Nuestra Señora del Carmen in Ñuñoa, Santiago.
 
-His record places him in Santiago, while the Cerpa men closer to our own line lived in the Maule region further south. Justo Cerpa, born around 1775, and Jose Antonio Cerpa, born around the 1770s, are listed as possible relatives of Juan. That link is not proven.
+He is not known to be related to [Helia Cerpa-Pérez](helia-cerpa-perez.md). He was once suggested as a relation of [Justo Cerpa](justo-cerpa.md) and [José Antonio Cerpa](jose-antonio-cerpa-1770s.md), who belonged to the Maule region further south. Only the surname links them.
 
 ## Evidence
 
-- Burial record from the Santiago church, 1809, naming Carlos Cerpa and Maria Farias as parents ([reference](../sources/corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/reference.md)).
-- [Juan Cerpa Farias 1744 colonial record](../sources/corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/reference.md).
-- [Chilean colonial ancestors discovery, 2026](../sources/chile-colonial-ancestors-discovery-2026.md).
+- [Burial at Ñuñoa, 1809](../sources/corpus/fs-6ppw-trcg-juan-cerpa-farias-1744/reference.md), seen in an index only
+- [Summary of the Chilean lines, 2026](../sources/chile-colonial-ancestors-discovery-2026.md)

@@ -2,7 +2,7 @@
 
 ## Pitch
 
-Simeone Gilberto Addobbati (1851–1926) rose through the k.u.k. military from Dalmatian cadet schools to Generalmajor (1906) and titular Feldmarschalleutnant (1910). His career crossed the Landwehr, garrison commands at Ragusa (Dubrovnik) and Kotor, and a Prague brigade. After retirement, the Italian Embassy in Rome acquired his service file (Qualifikationsliste) from the Kriegsarchiv in 1926 — a detail that speaks to the contested identities of Italian-speaking Habsburg officers in the aftermath of WWI. The research dossier and Kriegsarchiv media scans are ready.
+Simeone Gilberto Addobbati (1851–1926) rose through the k.u.k. military from Dalmatian cadet schools to Generalmajor (1906) and titular Feldmarschalleutnant (1910). His career crossed the Landwehr, garrison commands at Ragusa (Dubrovnik) and Kotor, and a Prague brigade. After retirement, the Italian legation in Vienna acquired his service file (Qualifikationsliste) from the Kriegsarchiv in 1926 — a detail that speaks to the contested identities of Italian-speaking Habsburg officers in the aftermath of WWI. The research dossier and Kriegsarchiv media scans are ready.
 
 ## Proposed sections (scrolly beats)
 
@@ -11,16 +11,20 @@ Simeone Gilberto Addobbati (1851–1926) rose through the k.u.k. military from D
 3. **Landwehr service** — garrison life in Ragusa and Kotor, the Adriatic frontier.
 4. **Generalmajor, 1906** — Prague brigade command, the apogee of a provincial career in an empire about to collapse.
 5. **Feldmarschalleutnant (titular), 1910** — honorary rank on retirement, the decorations list.
-6. **The Qualifikationsliste, 1926** — after WWI, after the empire's dissolution, the Italian Embassy claims his service file from the Austrian Kriegsarchiv. What this transfer meant for identity and memory.
+6. **The Qualifikationsliste, 1926** — after WWI, after the empire's dissolution, the Italian legation in Vienna claims his service file from the Austrian Kriegsarchiv. What this transfer meant for identity and memory.
 
 Appendix: Evidence, DAZD / funeral records, Sources.
 
 ## Key vault sources
 
+- `people/simeone-gilberto-addobbati.md` now carries the full career, his work as a historian, and the portraits (31 Dec 2026).
+- `sources/corpus/addobbati-simeon-landwehr-lists-1887-1909/reference.md` and `sources/corpus/pericic-2000-dalmatinci-generali/reference.md`.
 - `research/addobbati/general-simeone-gilberto-addobbati-dossier.md` — full research dossier.
 - `people/simeone-gilberto-addobbati.md` — person page.
 - `media/docs/addobbati-simeone-gilberto/` — Kriegsarchiv scans, grave photo, ÖSTA letter.
 - `stories/addobbati-dalmatian-habsburg.md` — existing Addobbati story (family context, not Simeone's individual career).
+
+- `sources/corpus/addobbati-reggimento-reale-dalmata-1899/reference.md` — the Napoleonic diary he published, for a beat on his work as an editor.
 
 ## Images needed
 

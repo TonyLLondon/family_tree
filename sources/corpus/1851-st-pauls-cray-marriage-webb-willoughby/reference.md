@@ -13,7 +13,7 @@
 | Batch number | I01258-1 |
 | FamilySearch Place ID | 2974863 |
 
-**FMP transcript:** [R_849370149](https://www.findmypast.co.uk/transcript?id=R_849370149)
+**FMP transcript:** [Findmypast transcript](https://www.findmypast.co.uk/transcript?id=R_849370149)
 
 **Linked people:**
 - [Richard Webb](../../../people/richard-webb-i652.md) (I652) — groom

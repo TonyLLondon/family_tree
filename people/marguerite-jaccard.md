@@ -22,4 +22,3 @@ mother: marie-henriette-stump-jaccard
 ## Evidence
 
 - [Death notice, 1889](../sources/corpus/1889-journal-yverdon-marguerite-jaccard-death/reference.md).
-- **Tree id:** **I754**.

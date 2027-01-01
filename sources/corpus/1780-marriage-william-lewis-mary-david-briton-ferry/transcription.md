@@ -1,7 +1,7 @@
 # Marriage of William Lewis and Mary David — Briton Ferry, 10 September 1780
 
 **Source:** Glamorganshire Marriages And Banns, P/70/CW/8, p. 11
-**FMP record:** [GBPRS/M/WAL566281/1](https://www.findmypast.co.uk/transcript?id=GBPRS/M/WAL566281/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/M/WAL566281/1)
 **FMP image:** GBPRS/WAL/4378247/00010
 **Banns:** 20 August 1780
 

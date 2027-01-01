@@ -33,7 +33,6 @@ She took out a licence to marry [Mathew White](mathew-white.md) of Scarnagh on 1
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md): her father's family.
 - Story: [The Doctor's Pedigree](../stories/whites-esmondes-plunketts.md).
 - [Burke's Landed Gentry, 1850](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md): "sister of the late Sir Thomas Esmonde, Bart. of Ballynastra".
-- **Tree id:** **I330** — union **F158**.
 
 ## Open questions
 

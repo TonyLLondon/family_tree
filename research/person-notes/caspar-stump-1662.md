@@ -44,3 +44,11 @@ Caspar lived through Switzerland's transition from war-torn regions to more stab
 **Open questions moved off the page (not specific enough to keep there):**
 - Property holdings and occupation in Sulgen
 - Extended Brueschwiler family connections through wife Dorothea
+
+## Rewrite, 31 December 2026
+
+- **Which link is doubtful.** The 1662 baptism names Augustin and Barbel as parents, so Caspar's own parentage is sound. The doubt is whether that Augustin is the child christened in 1640.
+- **Record numbers:** baptism FV8G-V29 in one source record and FV8G-V2S in the Augustin records (probably two index copies); burial 68VT-N5V2.
+- "Buohaker" in the burial and "Buhakeren" in his father's are both readings of Buchackern. The old page took it as a sign of "property ownership and social standing"; the entry gives only a place.
+- The marriage "around 1685" has no source here.
+- Dropped as padding: the reconstruction after the Thirty Years' War (1662-1680s), cantonal consolidation (1680s-1710s), early Enlightenment (1710s-1729), "nearly two centuries" at Sulgen.

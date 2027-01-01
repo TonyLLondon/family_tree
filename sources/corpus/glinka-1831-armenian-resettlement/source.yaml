@@ -1,0 +1,11 @@
+id: glinka-1831-armenian-resettlement
+title: "Sergei Glinka, Description of the Resettlement of the Armenians of Azerbaijan within the Borders of Russia (Moscow, 1831)"
+remote:
+  webpage_url: "https://archive.org/details/opisaniepereselenijaarmjanadderbidzhansk31"
+fetches:
+- kind: web
+  at: '2026-12-31T00:00:00Z'
+  note: "Internet Archive scan, 147 PDF pages. Machine text searched; cited pages compared with the scan and kept."
+files:
+  reference: reference.md
+  images: [page-76.jpg, page-77.jpg, page-116.jpg, page-117.jpg, page-131.jpg]

@@ -6,7 +6,7 @@ Working notes moved off [the person page](../../people/margherita-lanfranchi.md)
 
 - treeId I125; gedcom "@I125@"; F16 only (husband D. Daniele Addobbati). "F16 only (no vitals)".
 - Death register image, untranscribed: `Death Margherita Lanfranchi Addobbati Zara 1749.jpg`.
-- Baptism 1744 of Luigi, names Margherita as mother: [sources/1744-baptism-luigi-addobbati-zara.md](../../sources/1744-baptism-luigi-addobbati-zara.md) → [1744-baptism-luigi-addobbati-zara/](../../sources/corpus/1744-baptism-luigi-addobbati-zara/).
+- Baptism 1744 of Luigi, names Margherita as mother: [sources/1744-baptism-luigi-addobbati-zara.md](../../sources/1744-baptism-luigi-addobbati-zara.md) → [source folder](../../sources/corpus/1744-baptism-luigi-addobbati-zara/).
 - DAZD sig. 51 (16 Oct 1776): Letter from Bergamo mentioning **Pietro Lanfranchi**, merchant from Calle Larga, Zara. Archivist's gloss connects him to this Margherita. Relationship unknown (brother? nephew?); confirms the Lanfranchi surname persisted in Zara with active Bergamo ties — [sources/dazd-addobbati-family-fonds/](../../sources/corpus/dazd-addobbati-family-fonds/).
 - DAZD sig. 52 (23 Dec 1783): Baptismal certificate of "Alvise Anzolo Addobbati, son of Daniele and Margherita" — certified copy of Luigi's 1744 baptism, independently confirming the parentage.
 
@@ -28,3 +28,14 @@ Working notes moved off [the person page](../../people/margherita-lanfranchi.md)
 ## Open questions as they stood before the rewrite
 
 The page had no open-questions section. Its unresolved points are the Doriceo identity, the 1707 mother's name and the 1776 Pietro Lanfranchi relationship, all listed above.
+
+## Added 31 December 2026, second pass
+
+These corrections replace the older notes above.
+
+- **The baptism of 26 December 1715 is not hers.** The closing line, once read as an entry made in the register on 3 March 1716, is "Adi 3 d.o Morse": the child died on 3 January. "Regina", the emergency baptism at home on 2 January 1716 ("per causa d'imminente necessità", Don Giorgio Bonicelli) and the godfather Giovanni Maria Canova all belong to that child. "2 Geno: 1715" was a misreading of 1716. "Canovia" was an earlier misreading of Canova.
+- "She was fourteen" at her marriage was worked out from that baptism. The marriage entry gives no age.
+- Parents' marriage: 8 June 1707 (the figure is worn and could be 6), where the old page had 4 June. "Cocchiano" and "Bratto" were misreadings; the witnesses were Sebastian and Oratio Ponti "con molti altri".
+- **Mother's name.** Francesca in 1707, 1708, 1710, 1712, 1713 and 1717. Only the entry of 1715 has Margarita. One woman, then, and a slip or a second name in 1715.
+- [Santa Michiela Isabella, December 1707](../../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Santa%20Lanfranchi%20Zara%201707.jpg), is the child of another mother, Maria Scapassina or Scapallina, and the father's first name is smeared. She is off the page. See also [the image-based corrections](../image-based-corrections.md).
+- Daniele's second marriage was on 22 March 1749, not 12 March.

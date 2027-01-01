@@ -51,8 +51,8 @@ Record references, form fields, search logs and to-do lists moved from the page,
 
 Both relevant AIR 78 pieces were downloaded and searched visually (image-only scans, no OCR):
 
-- **AIR 78/36/1** ([C15623910](https://discovery.nationalarchives.gov.uk/details/r/C15623910), Cooke W – Cooney D): No COOLBEAR card found. The piece covers the expected alphabetical range but contains no card under this spelling.
-- **AIR 78/34/2** ([C15623895](https://discovery.nationalarchives.gov.uk/details/r/C15623895), Cohen S D – Cole G H): Six **COLBEAR** entries found (Brian William 2710634, David 586003, Derek John 4162660, Frank Arthur George 2537200, George Harold 1095523, Robert 4243301) — **none is Archibald Percy** and all carry post-WWI service numbers. The COLBEAR section spans pages 55–56 of the first sub-file.
+- **AIR 78/36/1** ([National Archives catalogue](https://discovery.nationalarchives.gov.uk/details/r/C15623910), Cooke W – Cooney D): No COOLBEAR card found. The piece covers the expected alphabetical range but contains no card under this spelling.
+- **AIR 78/34/2** ([National Archives catalogue](https://discovery.nationalarchives.gov.uk/details/r/C15623895), Cohen S D – Cole G H): Six **COLBEAR** entries found (Brian William 2710634, David 586003, Derek John 4162660, Frank Arthur George 2537200, George Harold 1095523, Robert 4243301) — **none is Archibald Percy** and all carry post-WWI service numbers. The COLBEAR section spans pages 55–56 of the first sub-file.
 
 The Fold3 record exists (confirming the card was once indexed) but the physical card was not located on the free TNA microfilm. Possible explanations: misfiling on the original microfilm, a card from a different reel than expected, or an indexing error on TNA's side.
 
@@ -75,7 +75,7 @@ The Fold3 record exists (confirming the card was once indexed) but the physical 
 
 ### Note on Fold3 (verbatim)
 
-Fold3 (owned by Ancestry) has **no public API**. The [Fold3 AIR 78 record](https://www.fold3.com/record/733248772/coolbear-a-uk-royal-air-force-nominal-index-of-airmen-and-airwomen-1918-1945) is behind a paywall. The same AIR 78 microfilm was previously available **free** as downloadable PDFs from the [TNA Discovery catalogue](https://discovery.nationalarchives.gov.uk/details/r/C2132), but TNA has **temporarily removed the digital images for review** (no restoration date given). When restored, the relevant pieces are **AIR 78/36/1** (Cooke W – Cooney D; [C15623910](https://discovery.nationalarchives.gov.uk/details/r/C15623910)) for "Coolbear" and **AIR 78/34/2** (Cohen S D – Cole G H; [C15623895](https://discovery.nationalarchives.gov.uk/details/r/C15623895)) for the "Colbear" variant (Col-B sorts before Col-E). Piece reference lookup: [RAFCommands AIR 78 index](https://www.rafcommands.com/air78/). The FamilySearch API is the best free programmatic route for searching indexed UK civil registration and census data.
+Fold3 (owned by Ancestry) has **no public API**. The [Fold3 AIR 78 record](https://www.fold3.com/record/733248772/coolbear-a-uk-royal-air-force-nominal-index-of-airmen-and-airwomen-1918-1945) is behind a paywall. The same AIR 78 microfilm was previously available **free** as downloadable PDFs from the [TNA Discovery catalogue](https://discovery.nationalarchives.gov.uk/details/r/C2132), but TNA has **temporarily removed the digital images for review** (no restoration date given). When restored, the relevant pieces are **AIR 78/36/1** (Cooke W – Cooney D; [National Archives catalogue](https://discovery.nationalarchives.gov.uk/details/r/C15623910)) for "Coolbear" and **AIR 78/34/2** (Cohen S D – Cole G H; [National Archives catalogue](https://discovery.nationalarchives.gov.uk/details/r/C15623895)) for the "Colbear" variant (Col-B sorts before Col-E). Piece reference lookup: [RAFCommands AIR 78 index](https://www.rafcommands.com/air78/). The FamilySearch API is the best free programmatic route for searching indexed UK civil registration and census data.
 
 ## Open question, ingest (verbatim)
 
@@ -90,3 +90,19 @@ Fold3 (owned by Ancestry) has **no public API**. The [Fold3 AIR 78 record](https
 - The 1921 census gives Edward Martin's age as 31; the 1891 census gives Edward Martin's age as 3, which implies about 33 in 1921. Not resolved here.
 - The 1915 Lincolnshire notice places him at Long Sutton, Lincolnshire, while his enlistment, residence and next of kin are in Essex. Not resolved here.
 - The marriage date: the service form gives 28 October 1911; an earlier note gave December 1911. The page takes the form as primary.
+
+## Readings corrected from the scans, 31 December 2026
+
+The entries above were copied before the service form was reread. The form has: marriage 25.10.11 at Prittlewell; chest 33 inches; next of kin at 30 St Anne Road, Southend; discharge address 49 Milton St; 17 General Hospital, Alexandria, 4-12-15; 9 General Hospital, Rouen, 23-7-16; Auxiliary Hospital, Frodsham, 31-8-17; France 24.4.16 to 2.11.16; Star 26-1-21 and 16.4.21; British War and Victory Medals 23 (or 25)/4/22 to 5/5/22. "S. 8855C" is "Essex" under the number 16694. "(SH)" beside rheumatism and scarlatina is "(Slt)", slight. The February 1918 entry is fifteen days' forfeited pay for absence. "Appt'd Cpl Mech" is dated 2.4.18. "Last Card" is "Cas. Card".
+
+The contradictions listed above about the "Islington Martin daughter", May's birth in March 1916 and the marriage date are settled: Rosina came from Orpington, May was born on 25 January 1916, and the form has 25 October 1911.
+
+Moved off the page:
+
+- Corporal's pay "from about February 1918".
+- The 1917 renumbering of the regiment as the reason for the number 16694, and the idea that "S. 8855C" was a Machine Gun Corps or labour detachment number.
+- Repeated illness "suggests long-term health consequences of service". This is an inference; the cause of death is not known.
+- The RAF name index says he transferred to the Royal Flying Corps after February 1918 and was in the RAF by April 1918. It lists two medals because it covers RAF service only.
+- TNA has removed the images of the AIR 78 film for review. The Fold3 record exists, but his card was not on the two pieces searched.
+- Probate is likely in London in the third quarter of 1928. Hendon newspapers and electoral registers have been searched only in part, and the Essex Record Office not at all.
+- The residences recorded for him are Southend and then Hendon. Holloway is recorded in 1926 and 1929; Hendon comes only from the death index.

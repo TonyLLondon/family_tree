@@ -10,20 +10,21 @@ children:
 
 # Anna Margaretha Bohm
 
-Anna Margaretha Bohm is known from the baptism records of her children in the Tallinn Lutheran church registers, where her name appears as "Anna Margrath Bohm," "Anna Margr Bohn," and "Anna Margaretha Bohm." She and her husband [George Busse (elder)](george-busse-elder.md) had at least five children baptised in Tallinn between 1726 and 1739.
+Anna Margaretha Bohm was the wife of [George Busse the elder](george-busse-elder.md) and the mother of at least five children baptised in Tallinn between 1726 and 1739. Those baptisms are the only records of her. The clerks also wrote her name as Anna Margrath Bohm and Anna Margr Bohn.
 
-Her son [Georg Busse](georg-busse.md) (b. 1727) married Margaretha Elisabeth Bischanz and was father of [Ernst Gottlieb Busse](ernst-gottlieb-busse.md), continuing the line into the Eylandt family through Ernst Gottlieb's daughter Maria Elisabeth.
+Her daughter Anna Sophia was born in February 1726 and her son [Georg](georg-busse.md) in October 1727. Friedrich Johann, born in about 1730, died in September 1731. Anna Dorothea followed in October 1736 and Helena in October 1739.
+
+Georg married Margaretha Elisabeth Bischanz and was the father of [Ernst Gottlieb Busse](ernst-gottlieb-busse.md). Ernst Gottlieb's daughter Maria Elisabeth married into the Eylandt family.
 
 ## Family
 
-- Husband: [George Busse (elder)](george-busse-elder.md).
-- Children: Anna Sophia (b. 1726), [Georg Busse](georg-busse.md) (b. 1727), Friedrich Johann (d. 1731), Anna Dorothea (b. 1736), Helena (b. 1739).
+- Husband: George Busse the elder
+- Children: Anna Sophia, Georg, Friedrich Johann, Anna Dorothea and Helena
 
 ## Evidence
 
-- Tree id: I681.
-- **Named as mother in children's baptism records:** [Estonia Church Books — Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md).
+- [Busse entries in the Estonian church books](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md), which name her as mother in the children's baptisms
 
 ## Open questions
 
-- Birth, death, and origins — the **Bohm** surname is common across the Baltic German population.
+- When and where was she born, and when did she die? Bohm is a common surname among the Baltic Germans, so the name alone does not show which family she came from.

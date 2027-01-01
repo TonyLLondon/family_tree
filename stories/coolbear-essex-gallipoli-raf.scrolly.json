@@ -1,49 +1,73 @@
 {
   "hero": {
     "title": "Chimney Sweep to the Founding of the RAF",
-    "subtitle": "The war that carried an Essex tradesman from Gallipoli to the birth of the Royal Air Force",
+    "subtitle": "An Essex sweep's war, from Gallipoli to the first day of the Royal Air Force",
     "era": "1892 – 1928"
   },
-  "scrollyStepCount": 5,
+  "scrollyStepCount": 8,
   "steps": [
     {
       "era": "1892 – 1914",
       "media": {
         "src": "media/context/wwi/maldon-boating-lake-essex-edwardian-postcard.jpg",
-        "alt": "The boating lake at Maldon, Essex — Edwardian-era real photograph postcard showing families by the water",
-        "caption": "Maldon, Essex — the small market town on the Blackwater estuary where Archibald Coolbear was born in 1892. His civilian trade: chimney sweep"
+        "alt": "The boating lake at Maldon, Essex, on an early twentieth-century postcard, with families by the water",
+        "caption": "The boating lake at Maldon, Essex, on an old postcard. Archibald Coolbear was born in the town in 1892"
       }
     },
     {
-      "era": "1915",
+      "era": "1914 – 1915",
       "media": {
         "src": "media/context/wwi/british-trench-periscope-cape-helles-1915.jpg",
-        "alt": "British soldiers in a trench at Cape Helles, Gallipoli, 1915, using a periscope to watch Turkish lines",
-        "caption": "Cape Helles, 1915 — British troops in the Gallipoli trenches. Coolbear deployed with the Essex Regiment in May 1915"
+        "alt": "British soldiers in a trench at Cape Helles, Gallipoli, in 1915, using a periscope to watch the Turkish lines",
+        "caption": "British soldiers in a trench at Cape Helles in 1915, watching the Turkish lines through a periscope. The men are not named"
+      }
+    },
+    {
+      "era": "October 1915 – January 1916",
+      "media": {
+        "src": "media/context/wwi/w-beach-helles-gallipoli-1916-iwm.jpg",
+        "alt": "W Beach at Cape Helles, Gallipoli, on 7 January 1916",
+        "caption": "W Beach, Cape Helles, on 7 January 1916, as the army was leaving Gallipoli. Photograph by Ernest Brooks. Archibald was already in Egypt"
       }
     },
     {
       "era": "1916 – 1917",
       "media": {
         "src": "media/docs/Archibald Colbear RAF service record form official number 125257.jpg",
-        "alt": "RAF service record form for Archibald Coolbear (filed under Colbear), showing enlistment, movements, and medical boards",
-        "caption": "Coolbear's service record — documenting repeated hospitalisations for dysentery across France and England"
+        "alt": "RAF service form for Archibald Coolbear, filed under Colbear, showing his enlistment, postings and medical boards",
+        "caption": "Archibald's service form, filed under the spelling Colbear. It lists his time in hospital in Egypt, France and England"
+      }
+    },
+    {
+      "era": "January – April 1918",
+      "media": {
+        "src": "media/context/wwi/rfc-biplanes-netheravon-1914-iwm.jpg",
+        "alt": "Blériot XI aircraft of the Royal Flying Corps lined up at Netheravon airfield in June 1914",
+        "caption": "Royal Flying Corps aircraft at Netheravon in June 1914. Archibald joined the Corps in January 1918"
       }
     },
     {
       "era": "1918 – 1919",
       "media": {
-        "src": "media/context/wwi/rfc-biplanes-netheravon-1914-iwm.jpg",
-        "alt": "Blériot XI aircraft of the Royal Flying Corps lined up at Netheravon airfield",
-        "caption": "RFC training airfield — Coolbear transferred to the Flying Corps in January 1918 and became an Instructor"
+        "src": "media/context/wwi/duxford-airfield-1918-iwm.jpg",
+        "alt": "Duxford airfield under construction in September 1918",
+        "caption": "A new RAF airfield being built at Duxford in September 1918, a scene from the months when Archibald was an instructor at Uxbridge"
       }
     },
     {
-      "era": "1919 – 1928",
+      "era": "1921 – 1926",
+      "media": {
+        "src": "media/docs/1921-census-coolbear-household-southend-rg15-9065.jpg",
+        "alt": "1921 census form for the Coolbear household at Southend, signed by Archibald Coolbear",
+        "caption": "The 1921 census form for the Coolbears at Southend, signed by Archibald"
+      }
+    },
+    {
+      "era": "1928 – 1929",
       "media": {
         "src": "media/docs/Cool Bear, Archibald Percy (125257).jpg",
-        "alt": "Ministry of Pensions card for Archibald Percy Cool Bear, RAF 125257, showing widow's claim",
-        "caption": "Ministry of Pensions card — processed for Coolbear's widow in 1929, one year after his death at age 36"
+        "alt": "Ministry of Pensions card for Archibald Percy Cool Bear, RAF 125257, showing his widow's claim",
+        "caption": "The Ministry of Pensions card opened for Archibald's widow in 1929, the year after he died"
       }
     }
   ]

@@ -6,10 +6,14 @@ birth_place: Chile
 
 # María Antonia Herrera
 
-**Status in tree:** Person node **I705** is retained for bookkeeping; **no union is attached.**
+María Antonia Herrera is a name from an earlier version of the family tree. She was shown there as the wife of [Simón Pérez](simon-perez-1763.md), who lived in the Ñuble region of Chile and was buried in 1845, and as the mother of [Ignacio Pérez](ignacio-perez-1806.md).
 
-Earlier drafts placed her as the wife of Simon Perez and mother of Ignacio Perez. Primary Chilean Catholic register indexes for Ignacio instead name **Pascuala Villanueva** in that role (see Pérez line extension references: **62LV-X4Z5**, **6RQ6-ZSQW**). This page is reserved until a distinct primary record justifies attaching **María Antonia Herrera** to a specific partner and family group.
+The church records give Simón's wife and Ignacio's mother as [Pascuala Villanueva](pascuala-villanueva.md). She is named at Ignacio's marriage in 1818, at Simón's burial in 1845 and at Ignacio's burial in 1856. No record of María Antonia herself is known, so she has no place in the family.
 
-## Sources
+## Evidence
 
-- [Chilean PÉREZ line extension — reference](../sources/corpus/chile-perez-line-extension-2026/reference.md)
+- [Records of the Pérez family in Chile](../sources/corpus/chile-perez-line-extension-2026/reference.md)
+
+## Open questions
+
+- Where did her name come from, and did a woman of that name belong to another branch of the family?

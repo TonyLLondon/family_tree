@@ -23,9 +23,8 @@ Hannah Walton, the daughter of John Walton and Sarah Harlott, married [William M
 
 ## Evidence
 
-- **Tree id:** **I234** — unions **F116**, **F117**.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
 
 ## Open questions
 
-- Where was she living before her marriage in 1868? The census returns have not been searched.
+- Where was she living before her marriage in 1868?

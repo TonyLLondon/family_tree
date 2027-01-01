@@ -1,0 +1,16 @@
+id: akak-berzhe-davud-saginov
+title: "Akty, sobrannye Kavkazskoi arkheograficheskoi komissiei (ed. Ad. Berzhe) — Davud Saginov, vol. 8 (1881) pp. 902–903 and 907–908, and vol. 5 (1873) preface"
+remote:
+  webpage_url: https://archive.org/details/aktysobrannyekavkazskojarheografichesko15
+fetches:
+- kind: pdf
+  at: '2026-12-30T22:20:00Z'
+  note: "Vol. 8: IA aktysobrannyekavkazskojarheografichesko15, PDF pages 932-933 (printed pp. 902-903) and 937-938 (printed pp. 907-908). Vol. 5: IA aktysobrannyekavkazskojarheografichesko43, PDF page 18 (preface). Vol. 3: IA 09_20210923_202109 file 03.pdf, PDF page 272 (printed p. 266). Cited pages kept; whole volumes not filed."
+files:
+  media_reference: media/docs/internet-archive/saginian/akak-1881-vol8-p903-davud-saginov.jpg
+  reference: reference.md
+  transcription_ru: transcription-rosen-chernyshev-1832.ru.md
+  translation_en: translation-rosen-chernyshev-1832.en.md
+  transcription_ru_798: transcription-chernyshev-rosen-1832.ru.md
+  translation_en_798: translation-chernyshev-rosen-1832.en.md
+  transcription_preface: transcription-preface-portrait-1873.md

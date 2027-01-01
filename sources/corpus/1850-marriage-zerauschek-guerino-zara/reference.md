@@ -10,6 +10,18 @@ film_image: "515 of 535"
 
 # Marriage register — Giuseppe (Biagio) Zerauschek & Antonia Maria Guerino, 24 August 1850, Zadar
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+Pages 170–171, entry no. 30, 24 August 1850, cathedral. Celebrant Don Vincenzo Ivcevich, canon and parish priest.
+
+- **Groom:** Zerauschek Biagio, *vulgo* Giuseppe, born 11 November 1807 at **Vindol** in Carniola, Catholic, bachelor, **coachman (*cocchiere*)**, living in Zara. He signed with a cross, *sposo illetterato*.
+- **His parents:** Biagio Zerauschek, dead, and Maria Schinkovz, "ambi di Vindol, **Industriosi**". The word describes the parents, not the groom.
+- **Bride:** Antonia Maria Guerino, born in Zara on 1 February 1825, *sarta*. She signed her name.
+- **Her parents:** Antonio Guerino, dead, of Venice, "fu Marinajo dell'I.R. Marina Austriaca", and Maria Quajetto, **dead** (*madre def.ta*), of Venice, seamstress.
+- **Witnesses:** Pietro Federici of Sinigaglia, merchant, and Pietro Huttner of Venice, **watchmaker (*orologiaro*)**, both living in Zara.
+
 Parish marriage entry **30**, **24 August 1850**, cathedral of **Sv. Stošija** (St. Anastasia), **Zadar** (Zara), Dalmatia.
 
 ## Register transcription

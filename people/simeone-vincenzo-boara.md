@@ -20,61 +20,54 @@ portrait: "media/images/portraits/simeone-boara.jpg"
 
 # Simeone Vincenzo Boara (Šimun)
 
-Simeone Vincenzo Boara, known in Croatian as Šimun, was the husband of [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md) and father of [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md). They married on 8 August 1849 at Sv. Šime, Zara. Geni URLs use Šimun Boara. Records from 1855 and 1891 list him as *assessore comunale* (municipal councillor) in Zara; the structured tree cites these as @S12@.
+Simeone Boara was a shopkeeper's son who became a landowner in Zara and sat on its town council. The lane where he lived took the family's name. He married twice, and his daughter [Ottilia](ottilia-anna-vincenza-boara.md) was the mother of Ester Addobbati. In Croatian he is Šimun.
 
-The family-tree note on union F11 names Lucia Boara (born Bozich), while the wife pointer is [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md). That is probably a first-wife remnant. Union F204 repeats Simeone with spouse I558 and the same 1849 date. F11 is the union treated as producing Ottilia (I21) and Artemisia (I62).
+## Two marriages
 
-## Context
+He was born in Zara on 23 July 1820. His parents, [Giovanni Battista Boara](giovanni-battista-boara.md) and [Giovanna Grabar](giovanna-grabar.md), kept a shop. Both were dead by the time he was twenty-six.
 
-The Boara were Italian-speaking landowners and intellectuals in Zara, part of the interlocking network of civic families (alongside [Carobbi](casimiro-carobbi.md), [Addobbati](pietro-pio-addobbati.md), Coltelli and Sandri) that formed the Italian urban establishment across centuries of Venetian, Napoleonic and Austrian rule. Fulvia's memoir describes them as "very much Italians."
+On 16 August 1846 he [married Lucia Bozich](../sources/corpus/1846-marriage-boara-bozich-zara/reference.md) in the cathedral. She was twenty-one, still under age, and needed her father's written consent. He was Antonio Bozich, a bread seller from the Verlika country inland. Her mother, Elena Rossinovich, came from Eso Grande, an island off Zara. Lucia died of consumption on 12 September 1847, thirteen months after the wedding, at number 760 in Calle S. Maria.
 
-Simeone's role as assessore comunale (municipal councillor) placed him on Zara's city council alongside the podestà (mayor). In Habsburg Dalmatia, the assessore was an elected or appointed councillor who helped govern the municipality, comparable to an alderman or town councillor. Simeone held this position across a span of at least 36 years (documented in 1855 and 1891), spanning the era when Italian was still the language of municipal administration in Zara. Nicolò Trigari, who served as assessore di Zara in the same period, later rose to podestà (1874–1899), illustrating the civic trajectory of Italian-speaking notables.
+Simeone [married again on 8 August 1849](../sources/corpus/1849-marriage-boara-carobbi-zara/reference.md) in the church of San Simeone, as "widower of the late Lucia Boxich". His bride was [Vittoria Carobbi](vittoria-elisa-carobbi.md), the twenty-year-old daughter of a government registrar. They had eight children.
 
-The 1890 Austrian census counted 7,672 Italians in Zadar, 27% of the population, and Italian civic families dominated the municipal government until the Austrian authorities began suppressing Italian administrative language (Italian lost official status in Dalmatia in 1909). Simeone lived through the entire arc: Venetian cultural inheritance, the post-1866 irredentist awakening triggered when Italy gained Veneto but not Dalmatia, and the rising Slavization pressure of the 1880s–90s.
+The couple stayed at number 760. By 1850 the clerk was writing the address as *Calle Boara*, and in 1896 it was the *vicolo Boara*, the Boara lane.
 
-The Boara family's pro-Italian convictions ran deep. Three of Simeone and Vittoria's unmarried sons left their entire inheritances to the Lega Nazionale, an Italian cultural-irredentist association founded in 1891 in Trieste by Carlo Seppenhofer. The Lega operated across Habsburg provinces with Italian populations (Dalmatia, Istria, Trieste, Friuli, Trentino), establishing private Italian-language schools where Austrian authorities had closed public ones, and running Italian cultural circles. In Zara the Lega founded the Collegio-Convitto "Niccolò Tommaseo", a boarding school that became the central institution for Italian youth in Dalmatia. Luigi Ziliotto led the Zara section from 1896–1898.
+The same friends stood by the family for decades. Alessandro de Battisti, a Milanese clerk at the Court of Appeal, and the merchant Giovanni Giampieri witnessed both weddings and then the baptisms of the children.
 
-The marriage church, Sv. Šime (Church of Saint Simeon), is one of Zadar's most prominent churches, famous for housing the silver sarcophagus of Saint Simeon the Prophet, commissioned by Queen Elizabeth of Hungary in 1380. Its parish registers are held at the Zadar State Archives (DAZD), which has been digitizing registers covering 1564–1937.
+## Public life
 
-## Life
+The family tree has him as *assessore comunale*, a member of the town's executive council, in 1855 and in 1891.
 
-Simeone was born in Zara, Dalmatia, on 23 July 1820.
+When Ottilia married in February 1890 [the register](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md) called him "Possidente, Civile, Vivente": landowner, of the citizen class, living. His granddaughter's daughter Fulvia wrote that the Boara were "landowners and intellectuals" and "very much Italians". Three of his sons left their money to the Lega Nazionale, an association that ran Italian schools under Austrian rule. The quarrel over the inheritance is told on [Vittoria's page](vittoria-elisa-carobbi.md).
 
-He married Vittoria Elisa Carobbi at Sv. Šime on 8 August 1849.
-
-In 1855 he was documented as assessore comunale in Zara.
-
-On 12 February 1890 he was described as "Possidente, Civile, Vivente" (property owner, civilian, living) in daughter Ottilia's marriage register at the Basilica Metropolitana, Zara.
-
-In 1891 he was still serving as assessore comunale in Zara.
-
-He died in Zara, Dalmatia, on 3 April 1896.
+He [died of pneumonia](../sources/corpus/1896-death-simeone-boara-zara/reference.md) in the Boara lane at nine in the evening on 3 April 1896, aged seventy-five. He was buried three days later in the communal cemetery outside the city.
 
 ## Family
 
-His wife was Vittoria Elisa Carobbi. His parents were [Giovanni Battista Boara](giovanni-battista-boara.md) and [Giovanna Grabar](giovanna-grabar.md), who married on 2 October 1819 in Zara.
+- Parents: [Giovanni Battista Boara](giovanni-battista-boara.md) and [Giovanna Grabar](giovanna-grabar.md), who married on 2 October 1819. The registers write her name Gruber too.
+- First wife: Lucia Bozich, born 13 December 1824, died 12 September 1847
+- Second wife: [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md)
 
-Fulvia's memoir (1996) records eight children, now fully identified from her handwritten family tree: Evelina (married Velzek; born 1861 in Zara), Artemia (married Giuseppe Kirmayer; born 1850 in Zara), Riccardo, Bate (Battista?; 1851–1924), Casimiro (1852–1931), Carmela (1858–1934), Alfonso (with "twins" notation), and [Ottilia Anna Vincenza Boara](ottilia-anna-vincenza-boara.md) (born 1865). See [Vittoria Elisa Carobbi](vittoria-elisa-carobbi.md) for the Boara inheritance dispute.
+[Fulvia's handwritten family tree](../media/docs/fulvia-family-tree-file/NTree01.jpg) names the eight children, and [the registers](../sources/corpus/boara-children-zara-registers/reference.md) add detail:
 
-## Open questions
-
-- Lucia Bozich: reconcile duplicate union F204 and the F11 note with the Vittoria marriage sequence, using Zara parish books.
-- ~~Three unnamed children~~: resolved. The handwritten family tree names all eight: Evelina, Artemia, Riccardo, Bate (1851–1924), Casimiro (1852–1931), Carmela (1858–1934), Alfonso (with "twins" notation), and Ottilia.
-
-## Wishlist
-
-- DAZD Sv. Šime parish registers: baptism records for all eight children. The 1849 marriage is held in the [corpus](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/). Access: [dazd.hr/en/books/register-books?mjesto=zadar](https://www.dazd.hr/en/books/register-books?mjesto=zadar).
-- Portale Antenati: [antenati.cultura.gov.it](https://antenati.cultura.gov.it), the Italian state digitization of civil registers; some Dalmatian records appear here.
-- Lucia Bozich: Sv. Šime marriage registers before 1849, to determine whether she was a deceased first wife or a data error in a note field.
-- Source behind the 1855 and 1891 assessore records: locate and image the original document.
-- See also: [sources/wishlist/boara-carobbi-zara.md](../sources/wishlist/boara-carobbi-zara.md).
+- **Artemia** (Artemisia), born 10 May 1850, married Francesco Carlo Kirchmayer, a district commissioner from Spalato, in 1869. Fulvia's tree calls him Giuseppe Kirmayer.
+- **Bate** (perhaps Battista), 1851–1924.
+- **Casimiro**, 1852–1931, a professor at the upper Gymnasium of Zara by 1886.
+- **Carmela**, 1858–1934.
+- **Evelina**, born 19 August 1861, married Giovanni Tommaso Velzek, a judicial trainee from Spalato, in 1886. She died in Zara on 7 December 1929.
+- **[Ottilia](ottilia-anna-vincenza-boara.md)** and her twin **Alfonso**, [born 14 April 1865](../sources/corpus/1865-birth-ottilia-alfonso-boara-zara/reference.md). Alfonso died on 20 October 1911.
+- **Riccardo**, an official at the court of Verlika in 1886. His birth has not been found.
 
 ## Evidence
 
-- Fulvia memoir (1996): [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/): "landowners and intellectuals, very much Italians", eight children, inheritance dispute.
-- [Fulvia's handwritten family tree](../media/docs/fulvia-family-tree-file/NTree01.jpg): in Fulvia's hand; shows all eight Boara children with dates for Bate (1851–1924), Casimiro (1852–1931), Carmela (1858–1934); married names for Evelina (Velzek) and Artemia (Giuseppe Kirmayer).
-- Marriage register of daughter Ottilia, 12 February 1890: "Boara Simeone, da Zara, Cattolico, Possidente, Civile, Vivente" ([reference](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md)).
-- Marriage register (Simeone Boara and Vittoria Carobbi), Sv. Šime, 8 August 1849: [DAZD INV.1529](../sources/corpus/boara-carobbi-sv-sime-marriage-1849/reference.md), a primary folio; parents Giov. Battista Boara and Giovanna Natur; witnesses included Carobbi Antonio (F11).
-- Tree id I22; unions F11, F55 and F204; source @S12@.
-- Boara sibling and family birth and marriage images (untranscribed): [Birth Artemia Boara Zara 1850](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Artemia%20Boara%20Zara%201850.jpg), [Birth Evelina Boara Zara 1861](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Evelina%20Boara%20Zara%201861.jpg), [Marriage Kirchmayer Boara Zara 1869](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Kirchmayer%20Boara%20Zara%201869.jpg), [Marriage Velzek Boara Zara 1886](../media/collections/zerauschek/Zerauschek%20(1)/Marriage%20Velzek%20Boara%20Zara%201886.jpg), [Birth Giovanni Francesco Velzek Spalato 1860](../media/collections/zerauschek/Zerauschek%20(1)/Birth%20Giovanni%20Francesco%20Velzek%20Spalato%201860.jpg).
-- [Zerauschek, Zadar](../stories/zerauschek-zadar.md) · [Addobbati, Dalmatia, Habsburg](../stories/addobbati-dalmatian-habsburg.md).
+- A pair of [miniature portraits](../media/docs/certi-ricordi/Nonna012.jpg) of Vittoria and Simeone, copied in Fulvia's album. She wrote that the originals were stolen from her house in 1998.
+- His marriages, his death and the entries for his children: linked above
+- Fulvia's memoir of 1996: [summary](../sources/famhist-nonna-memoir-1996.md) and [text](../sources/corpus/famhist-nonna-memoir-1996/)
+- The family's stories: [the Zerauschek of Zadar](../stories/zerauschek-zadar.md) and [the Addobbati of Habsburg Dalmatia](../stories/addobbati-dalmatian-habsburg.md)
+
+## Open questions
+
+- Where was he baptised, and who were his godparents?
+- Which record names him as *assessore* in 1855 and 1891?
+- When did his father die? The cathedral death indexes for 1835 to 1846, apart from the first months of 1839, do not name him.
+- [The list of Boara and Carobbi records still to find](../sources/wishlist/boara-carobbi-zara.md) has the rest.

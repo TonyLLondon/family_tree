@@ -1,6 +1,6 @@
 ## Summary
 
-**David William Fensom** (46, plumber) and **Minnie Flora Pope** (45, born **Cranbrook, Kent**) with eight of their eleven children at 9 Hope Street, Lower Holloway. The three eldest (David Jr, Minnie Jr, Annie) have left home. Fred (20) is a painter; four new daughters have arrived since 1901. David William signed the form as "Fensom" — the "Fenson" spelling is purely an indexing error.
+**David William Fensom** (46, plumber) and **Minnie Flora Pope** (45, born **Cranbrook, Kent**) with eight of their eleven children at 9 Hope Street, Lower Holloway, in four rooms. All eleven children were living. The three eldest (David Jr, Minnie Jr, Annie) have left home. Fred (20) is a painter; four new daughters have arrived since 1901. David William signed the form as "Fensom" — the "Fenson" spelling is purely an indexing error.
 
 ## People
 
@@ -10,10 +10,10 @@
 - Gertie Fensom — daughter, 15
 - William Fensom — son, 13
 - Millie/Gwynne Fensom — daughter, 11
-- Telly Fensom — daughter, 9
+- Lilly Fensom — daughter, 9
 - Rose Fensom — daughter, 7
-- Ellisie Fensom — daughter, 5
-- Allen Fensom — daughter, 3
+- Elsie Fensom — daughter, 5
+- Allie Fensom — daughter, 3
 
 ## Source
 

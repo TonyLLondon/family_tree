@@ -6,6 +6,14 @@ register: "Zadar — Marriages 1796"
 
 # Marriage register — Castellanich × Paletta, 1796, Zadar
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+**March 1796** (the day reads 13 or 18), church of San Martino, Zara, the banns dispensed by the Archdeacon and Vicar Gio. Armani; celebrant the canon and curate Don Francesco Smiglianich. **Simon**, son of Giacomo **Castellanich**, and **Flaminia**, daughter of Pietro **Palletti**, both of the city. Witnesses Pietro Alemani and Gio. Batta Bussella.
+
+Their daughter's [baptism of 1799](../1799-birth-anastasia-castellanich-zara/reference.md) names both, so the "working hypothesis" below is confirmed.
+
 Marriage entry from the **1796** Zara parish marriage register, recording the union of a **Castellanich** groom and a **Paletta** bride (or vice versa — the order to be established from the scan).
 
 ## Working hypothesis

@@ -15,13 +15,12 @@ siblings:
 
 # Miguel Cerpa Pérez
 
-**Miguel Cerpa Pérez**—also recorded as **Miguel Antonio**—was the son of [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md) and [Miguel Luis Cerpa González](miguel-cerpa-gonzalez-i346.md), born **4 March 1948**, died **11 October 2015**. Brother of [Helia del Carmen Cerpa Pérez](helia-cerpa-perez.md).
+Miguel Antonio Cerpa Pérez was the younger brother of [Helia Cerpa-Pérez](helia-cerpa-perez.md), who was driven out of Chile after the coup of 1973. He was born on 4 March 1948, the son of [Miguel Luis Cerpa González](miguel-cerpa-gonzalez-i346.md) and [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md). He was seventeen or eighteen when his father died in 1966. He died on 11 October 2015.
 
 ## Evidence
 
-- Hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
-- **Tree id:** **I352** — union **F162** (parents).
+- His dates come from the family tree. The family's history is told in [Evans and Cerpa Pérez, London and Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
 
 ## Open questions
 
-- Civil images for **1948** birth and **2015** death.
+- Where was he born, and where did he die? Neither entry in the Chilean civil registers has been seen.

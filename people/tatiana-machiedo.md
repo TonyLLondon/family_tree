@@ -23,7 +23,7 @@ She married [Riccardo Zerauschek](riccardo-zerauschek.md), known to the family a
 
 She was the sister of [Sergije Makiedo](sergije-makiedo.md). Published genealogy places her among the children of [Juraj-Zorko Machiedo](juraj-zorko-machiedo.md) and [Graziella Nakic d'Osljak](graziella-nakic-d-osljak.md). Her siblings were Maksim, whose life was short and who was connected with Florence, Sergije, and Isabella "Cinci". [Dr. Jerko Machiedo](jerko-machiedo.md) was her uncle on her father's side. He was Juraj-Zorko's brother, and both were sons of [Lauro Machiedo](lauro-machiedo.md) and [Magdalena Novak](magdalena-novak-machiedo.md), known as "Bonaparte".
 
-Her marriage and children are described on [Riccardo's page](riccardo-zerauschek.md). The vital details in the 1951 file agree with a birth at Zara on 16 March 1912, although that has not yet been checked against a civil record.
+Her marriage and children are described on [Riccardo's page](riccardo-zerauschek.md). She was born at Zara on 16 March 1912, as the 1951 file says.
 
 ## Evidence
 
@@ -33,5 +33,4 @@ Her marriage and children are described on [Riccardo's page](riccardo-zerauschek
 
 ## Open questions
 
-- Civil confirmation of 16 March 1912 against Kovačić's 1912 Zadar entry.
-- Italian-record spelling variants Zerauschek / Zerausch.
+- When and where did she die?

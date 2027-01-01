@@ -32,7 +32,7 @@ Record numbers, search logs and unsupported detail are kept verbatim below, with
 - Social footprint, verbatim: Named member of the **Alliance Française** (Tehran) committee alongside chair Dr. Feuvrier, first secretary Paul Henri Morel, orientalist Alphonse Nicolas, and Jean-Baptiste Lemaire. Registered member of lodge **Orient de Tehran** (Spanish rite) since **1898**, together with Entezam al-Saltaneh (Grand Orient de France archives).
 - Founding meeting, verbatim: **29 Nov 1906** — Bottin was one of ten attendees when Lemaire convened the founding meeting for a new lodge; named alongside Morel as a principal organiser. The group grew to 17 three days later and on **23 Dec 1906** formally constituted **Reveil de l’Iran** (Bidari-ye Iran), choosing the **Scottish rite**, affiliated with the Grand Orient de France (recognised November 1907).
 - Contract, verbatim clauses: Role: *Ingénieur mécanicien de l’Arsenal et des manufactures militaires*. Term: 2 years; salary: 2400 tomans. Duties: Oversee arsenal machinery; teach applied mechanics to **30 students**; works under Ministry of War; may supervise repairs outside Tehran; daily attendance at arsenal, powder factory, cartridge works. Transcription: [bottin-government-contract.md](../../sources/corpus/bottin-government-contract/reference.md).
-- Iran Press Archive, verbatim: `Bottin` search (Dec 2025) → **one** family record — ***Kaveh*** **1300/03/18** [01M5ESHVDQS2…](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ); [FA transcript](../../sources/corpus/irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md) · [search index](../../sources/corpus/irdc-edward-burgess-press-historiography/bottin-irdc-search.md). **Houtum-Schindler:** Edward’s **daughter** (Armenian wife) → **Monsieur Bottin**; Tehran **1330**; **qurkhāne** post — secondary; no separate IRDC hit for *Julien* / *جولین*.
+- Iran Press Archive, verbatim: `Bottin` search (Dec 2025) → **one** family record — ***Kaveh*** **1300/03/18** [Iran Press Archive record](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ); [FA transcript](../../sources/corpus/irdc-edward-burgess-press-historiography/transcription-bottin-schindler-kaveh-1300.fa.md) · [search index](../../sources/corpus/irdc-edward-burgess-press-historiography/bottin-irdc-search.md). **Houtum-Schindler:** Edward’s **daughter** (Armenian wife) → **Monsieur Bottin**; Tehran **1330**; **qurkhāne** post — secondary; no separate IRDC hit for *Julien* / *جولین*.
 - Ambassade, verbatim: names “un ingénieur français, en poste à la direction de l’arsenal de Téhéran” (almost certainly Bottin) who assisted building the French Residence, 1894–1896.
 - Encyclopaedia Iranica, verbatim: [Encyclopaedia Iranica — Firearms i. History (Matthee)](../../sources/iranica-firearms-history.md) · [full record](../../sources/corpus/iranica-firearms-history/) — macro context for the Tehran arsenal, French military specialists (1858 contract wave), and Georgian artillerymen in the early Qajar army.
 - Marriage of Alice, verbatim: [Marriage of Alice Bottin & Ladislas Majewski, Liège, 12 Sep 1914](../../sources/corpus/1914-marriage-alice-bottin-liege/reference.md) — names **Julien Bottin** and **Fanny Burgess** as bride's parents. Image: [1914-alice-bottin-majewski-marriage-liege.jpg](../../media/docs/1914-alice-bottin-majewski-marriage-liege.jpg) · FamilySearch 6JB6-VNK1.
@@ -41,3 +41,32 @@ Record numbers, search logs and unsupported detail are kept verbatim below, with
 - Related narrative and topics, verbatim: [stories/saginian-burgess-bottin-stump.md](../../stories/saginian-burgess-bottin-stump.md) — section 3; [stories/freemasonry-tehran-bidari-julien-bottin.md](../../stories/freemasonry-tehran-bidari-julien-bottin.md) — scrolly; [War Ministry arsenal (Tehran)](../../topics/war-ministry-arsenal-tehran.md); [Freemasonry — Orient de Tehran](../../topics/freemasonry-orient-de-tehran.md).
 - Contradiction to report, not resolved: the 1901 census transcription lists a daughter as "Harriet", while the family record names her Henriette (born 1888); the [Henriette Bottin page](../../people/henriette-bottin.md) gives her birth as 1886 (passport) or 1888 (import).
 - Open questions as first written, verbatim: **Death** date/place and any second marriage (no dates in the working-tree excerpt used here). **Birth vs baptism date:** Register gives **birth 29 Jun** and **baptism 1 Jul**; AGAM index shows the baptism/civil date **1 juil. 1853**. **Mother's name spelling:** AGAM index gives **"Josèphe Baudoin"** (not Josephine Baudouin) — may reflect Niçois / Sardinian orthography.
+
+## Story rewrite, 31 December 2026
+
+From the old text of [Réveil de l'Iran](../../stories/freemasonry-tehran-bidari-julien-bottin.md), left out because the sources held here do not support it:
+
+- *Faramoushkhaneh* explained as "house of forgetting", named from old prison-fortresses and a ritual reply. The held history says only House of Oblivion.
+- Closed by Naser al-Din Shah in 1870 and followed by the "Ligue Addamiyat". The held history has Malkom out of Persia by 1862; the later League of Humanity (*majma'-e adamiyat*) was organised in 1904.
+- Dehkhoda as a member of the lodge: not named in the held history. Foroughi is there under his title, Zoka al-Molk.
+- "Most Alliance leaders were acknowledged masons" by the 1900s, who would "organise and recruit": this is about the later directors, Schneider and Vizioz.
+- Julien as head of the army's orchestras, from *La Revue de Téhéran*, 2014: probably a confusion with Lemaire.
+- His contract with thirty pupils was presented as if of 1906. It is dated 24 Shawwal 1334, August 1916, and renews one of 1331.
+- "Not a resolute adversary of Freemasonry": Morel's words were "a clericalist, a resolute adversary of Freemasonry".
+- Morel's file is at the Grand Orient library, Rue Cadet, Paris.
+
+## Person page rewrite, 31 December 2026
+
+Search logs moved off the page (the November and March 2026 passes are already above). Also:
+
+- FamilySearch browsing for the civil status: [nice-bottin-baudouin-familysearch-2026.md](../nice-bottin-baudouin-familysearch-2026.md). Catalogue 173771, digital films 9101673 and 9101848.
+- [Internet Archive log](../nice-bottin-baudouin-internet-archive-2026.md): repeats the officers' list of the Alliance and of *Bidâri-e Irân*, with Julien as *Premier Surveillant* beside Entezam al-Saltaneh.
+- Archives that may hold more: Archives nationales, Service historique de la Défense and the Ministère des Affaires étrangères in France, whose files on French technicians, instructors and arsenal advisers are usually by topic; the National Library and Archives of Iran, for a copy of the contract and late Qajar military-industrial files.
+
+Corrected on the page:
+
+- André de Balloy was the French ambassador who had the Residence built. The page called him its architect.
+- The *Kaveh* note says that **Edward's daughter** was believed to be in Tehran in 1330 and that her husband held a post at the *qurkhāne*. The page read it as placing Julien there in 1330. 1330 is the lunar year, about 1912. Schindler wrote it in 1332.
+- Henriette was given as born in 1888 only. Her passport has 2 June 1886.
+- "Children born in Tehran" rests on the family time line. The 1901 census puts all their births in France.
+- The contract dates from 1916 and renews an earlier one. The page gave no date. It says "colonel, sujet français".

@@ -16,21 +16,28 @@ children:
 
 # Benjamin Chenevard
 
-Benjamin Chenevard was born around 1688 at Céligny, a Geneva-canton enclave on the north shore of Lac Léman, and died **2 December 1747** there. He was the son of [Antoine Chenevard](antoine-chenevard.md) (b. 1657, d. 1733) and [Françoise Mestral](francoise-mestral.md).
+Benjamin Chenevard lived at Céligny, a small piece of Genevan territory on the north shore of Lake Geneva, surrounded by the lands of Vaud. He is an ancestor of Jeanne Bénigne Montagnon, who married Jacob Stump.
 
-On **9 March 1720** he married [Christine Nerfin](christine-nerfin.md) (daughter of Humbert Nerfin) at Céligny. Their daughter [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) was baptised 26 October 1732 and later married Jean François Louis Montagnon. Benjamin died when **Jaqueline Suzanne** was about 15 years old.
+He was born in about 1688, the son of [Antoine Chenevard](antoine-chenevard.md) and [Françoise Mestral](francoise-mestral.md). His parents' union was registered at Céligny on 4 March that year.
+
+On 9 March 1720 he married [Christine Nerfin](christine-nerfin.md), the daughter of Humbert Nerfin. Their son Jean François, baptised in 1721, died as a baby. Their daughter [Jaqueline Suzanne](jaqueline-suzanne-chenevard.md) was baptised on 26 October 1732.
+
+Benjamin's father died in 1733. He himself was buried at Céligny on 2 December 1747, aged about 59, when Jaqueline Suzanne was fifteen. She married Jean François Louis Montagnon in 1761.
 
 ## Family
 
-- Father: [Antoine Chenevard](antoine-chenevard.md) (b. 1657, d. 1733, Céligny)
-- Mother: [Françoise Mestral](francoise-mestral.md)
-- Wife: [Christine Nerfin](christine-nerfin.md) (father: Humbert Nerfin)
-- Daughter: [Jaqueline Suzanne Chenevard](jaqueline-suzanne-chenevard.md) (b. 1732)
+- Parents: Antoine Chenevard and Françoise Mestral
+- Wife: Christine Nerfin
+- Children: Jean François, who died as a baby, and Jaqueline Suzanne
 
 ## Evidence
 
-| Record | Event | Source record |
-|--------|-------|--------|
-| 6NQL-M318 | Marriage register — Benjamin × Christine Nerfin, 9 Mar 1720 | [reference](../sources/corpus/1720-marriage-register-chenevard-nerfin-celigny/reference.md) |
-| 6NQ2-9SBN | Burial — 2 Dec 1747, Céligny, father Antoine | [reference](../sources/corpus/1747-burial-benjamin-chenevard-celigny/reference.md) |
-| 6NQL-D1L7 | Family register — parents Antoine Chenevard × Françoise Mestral, 4 Mar 1688 | [reference](../sources/corpus/1688-family-register-chenevard-mestral-celigny/reference.md) |
+These come from an index to the Reformed church registers of Céligny. The pages themselves have not been seen.
+
+- [His parents' entry in the register, 1688](../sources/corpus/1688-family-register-chenevard-mestral-celigny/reference.md)
+- [His marriage, 1720](../sources/corpus/1720-marriage-register-chenevard-nerfin-celigny/reference.md), which names both fathers
+- [His burial, 1747](../sources/corpus/1747-burial-benjamin-chenevard-celigny/reference.md), which names his father and is the source for his year of birth
+
+## Open questions
+
+- When was he baptised? He may have been born a little later than 1688, as his parents married only that March.

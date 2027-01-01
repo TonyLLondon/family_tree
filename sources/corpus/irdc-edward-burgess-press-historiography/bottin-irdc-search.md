@@ -10,7 +10,7 @@
 
 | IRDC record | Issue (SH) | Publication | Bottin role |
 |-------------|------------|-------------|-------------|
-| [01M5ESHVDQS2YMGM8K7C8EK1PJ](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) | **1300/03/18** | ***Kaveh*** | **Houtum-Schindler:** Edward Burgess’s daughter (Armenian wife) → **Monsieur Bottin**; Tehran **1330**; state job **qurkhāne** |
+| [Iran Press Archive record](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) | **1300/03/18** | ***Kaveh*** | **Houtum-Schindler:** Edward Burgess’s daughter (Armenian wife) → **Monsieur Bottin**; Tehran **1330**; state job **qurkhāne** |
 
 **Transcription:** [FA](transcription-bottin-schindler-kaveh-1300.fa.md) · [EN](translation-bottin-schindler-kaveh-1300.en.md)  
 **Facsimile:** [kaveh-1300-p17-schindler-bottin.jpg](../../../media/docs/irdc-edward-burgess/kaveh-1300-p17-schindler-bottin.jpg)  

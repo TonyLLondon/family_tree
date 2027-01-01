@@ -1,77 +1,57 @@
 # Surname: Lewis
 
-The surname **Lewis** is the 546th most common in the world — roughly one million bearers across six continents — and the second most common in Wales, behind only Jones. For genealogists tracing Welsh lines, this ubiquity is both a blessing and a curse: the name is everywhere, which means the records are vast, but distinguishing one Lewis family from another in a country where a handful of surnames account for half the population requires parish-level precision.
+Lewis is the surname that Archer and Sloan carry. Their Lewises were a South Wales family, from Briton Ferry and Aberavon on the coast and later from [Aberdare](aberdare-welsh-valleys.md) in the coalfield.
 
 ![Samuel Lewis, studio portrait, c. 1910s](../media/images/portraits/samuel-lewis-studio-portrait-c1910s.jpg)
 
----
+## Where the name comes from
 
-## Etymology
+In Wales, Lewis is usually an English form of the personal name Llywelyn. Anglo-Norman scribes were writing one for the other from the thirteenth century. A son of Llywelyn was *ap Llewelyn*, and over the following centuries many families settled on Lewis as a fixed surname. With a Welsh family like ours this is much the likeliest origin.
 
-Lewis has two distinct roots that merged into a single English-language surname:
+The meaning of Llywelyn itself is less certain. The explanation most scholars prefer takes it back to an ancient British name, *Lugubelinos*, built from the names of two Celtic gods, Lugus and Belenus. A popular explanation connects it with *llew*, the Welsh for lion. The four lions on the arms of [Llywelyn the Great](../people/llywelyn-the-great.md) helped that idea along.
 
-**Welsh (patronymic).** The dominant origin in Wales. *Lewis* is an anglicisation of **Llywelyn**, one of the most prestigious Welsh personal names. Anglo-Norman scribes began rendering *Llywelyn* as *Lewis* from the thirteenth century; Welsh families adopted the English spelling over the following centuries as the patronymic *ap Llewelyn* ("son of Llewelyn") was compressed into a fixed hereditary surname. The deeper etymology traces to Common Brittonic **Lugubelinos**, a compound of two Celtic deity names — Lugus and Belenus. A folk etymology connects the name to *llew* ("lion"), reinforced when Llywelyn the Great adopted a coat of arms with four lions rampant, but the scholarly consensus favours the theophoric origin.
+England had a second source. The Normans brought the names *Lowis* and *Lodovicus*, from the Frankish *Hlūdawīg*, "famous battle". The French Louis and the German Ludwig are the same name. In time the two came to be spelled alike.
 
-**Norman French (Germanic).** Independently, the Normans brought the name *Lowis* or *Lodovicus* — from Frankish *Hlūdawīg* ("famous battle"), the same root that gives French *Louis* and German *Ludwig*. This strain entered England with the Conquest and later merged orthographically with the Welsh form.
+## Spellings
 
-In any Welsh genealogical context — and the Lewis line in this tree originates in the [Aberdare valleys](aberdare-welsh-valleys.md) — the Llywelyn derivation is overwhelmingly more probable.
+- Llywelyn, Llewelyn and Llewellyn: the Welsh name, still a first name and sometimes a surname
+- ap Llewelyn: "son of Llewelyn", from before the sixteenth century
+- Lewis: the usual English form, from the thirteenth century
+- Lewes: an older English spelling, and also a town in Sussex
+- Luis and Luís: the Spanish and Portuguese relatives of the Frankish name
 
-**Classification:** patronymic (Welsh) / personal-name-derived (Norman).
+In Welsh parish registers before the middle of the nineteenth century, one person may be Llewelyn in one entry and Lewis in another, depending on the clerk.
 
----
+## Why Welsh surnames are hard to trace
 
-## Variant spellings
+Welsh families once had no fixed surnames. A man was known by his father's and grandfather's names, as in *Dafydd ap Llewelyn ap Gruffudd*, David son of Llewelyn son of Griffith. After the Acts of Union of 1536–1543, English law and administration pressed people to adopt surnames, and they drew on a small stock of first names.
 
-| Form | Context |
-|------|---------|
-| **Llywelyn** / **Llewelyn** / **Llewellyn** | Original Welsh; still used as a given name and (less commonly) as a surname |
-| **Lewis** | Standard anglicised form from the 13th century onward |
-| **Lewes** | Older English spelling; also a Sussex place name |
-| **Luis** / **Luís** | Spanish and Portuguese cognate (same Frankish root) |
-| **ap Llewelyn** | Patronymic form before fixed surnames (pre-16th century) |
+By the nineteenth century roughly 70% of the Welsh population shared fewer than twenty surnames. Jones, Williams, Davies, Evans, Thomas, Lewis, Roberts, Hughes, Morgan and Griffiths fill every register. A shared surname therefore proves nothing. It takes addresses, occupations, chapel records and certificates to tell one Lewis family from the next.
 
-In Welsh parish registers before the mid-nineteenth century, the same individual might appear as both *Llewelyn* and *Lewis* depending on the clerk.
+## How common it is
 
----
+Lewis is one of the commonest surnames in Wales, borne by about one person in 50. Some lists put it second only to Jones, a place that others give to [Evans](surname-evans.md). It is also frequent along the English border, in the Midlands and in London, where many Welsh people went to work.
 
-## Geographic distribution
+About 995,000 people worldwide had the name in 2014, which made it the 546th most common. The largest number live in the United States, where Welsh, English and Scots-Irish settlers took it. The highest density is in Grenada, in the Caribbean.
 
-Lewis is most prevalent in the **United States** (by raw count) and has the highest density in **Grenada**, reflecting Caribbean migration patterns. In the UK it is concentrated in **Wales** and the Welsh border counties, with secondary clusters in London (the result of two centuries of migration from the Welsh coalfields and agricultural districts to the capital).
+## Our Lewises
 
-| Region | Incidence | Note |
-|--------|-----------|------|
-| Worldwide | ~995,000 | 546th most common surname globally |
-| United States | largest count | Welsh, English, and Scots-Irish immigration |
-| Wales | ~1 in 50 | Second most common surname after Jones |
-| England | dense in London, Midlands | Welsh migration to industrial and capital cities |
-| Grenada | highest density | Caribbean diaspora |
+The line begins with [William Lewis](../people/william-lewis-briton-ferry.md) of Briton Ferry in Glamorgan, who first married there in 1780. His son [David](../people/david-lewis-briton-ferry.md), a labourer, was baptised in 1794. David's son, born in 1813, was christened [Lewis Lewis](../people/lewis-lewis.md). He was a wood ward and later a porter at Aberavon.
 
-*Source: Forebears.io (2014 data, ~4 billion name records).*
+Lewis's son [David John](../people/david-john-lewis-1857.md), baptised at Aberavon in 1857, moved inland and became a coal miner at Aberdare. His son [Samuel](../people/samuel-lewis.md) went down the pit at thirteen and ended his career as an insurance manager. Samuel married [Lily Cushen](../people/elizabeth-lilian-cushen.md), and their son [David John](../people/david-john-lewis.md) went to Aberdare Grammar School, won the American Silver Star in Italy in 1945 and served in Africa.
 
----
+From him the name passed to [Ivor](../people/ivor-anthony-samuel-lewis.md), to [Tony](../people/anthony-robert-lewis.md), and to Archer and Sloan. Nothing is known of the family before William, whose baptism has not been found.
 
-## The Welsh naming problem
-
-Welsh genealogy is uniquely difficult because of the **patronymic system**. Before the sixteenth century, Welsh people did not use fixed surnames at all — a man was identified as *Dafydd ap Llewelyn ap Gruffudd* (David son of Llewelyn son of Griffith). English administrative pressure and the Acts of Union (1536–1543) forced the adoption of fixed surnames, but Welsh communities drew from a tiny pool of names. The result: by the nineteenth century, roughly **70% of the Welsh population** shared fewer than twenty surnames. Jones, Williams, Davies, Evans, Thomas, Lewis, Roberts, Hughes, Morgan, and Griffiths dominate every parish register.
-
-For the Lewis family in this tree — rooted in [Aberdare](aberdare-welsh-valleys.md) and the Cynon Valley — this means that civil registration, chapel records, and census addresses are essential for disambiguation. The surname alone proves nothing.
-
----
-
-## In this tree
-
-The Lewis patriline runs through the South Wales coalfield: **[Samuel Lewis](../people/samuel-lewis.md)** and **[Lily Cushen](../people/elizabeth-lilian-cushen.md)** of Aberdare; their son **[David John Lewis](../people/david-john-lewis.md)**, educated at Aberdare Grammar School, who served in Italy during the Second World War and received the **Silver Star**; and onward to **[Anthony Robert Lewis](../people/anthony-robert-lewis.md)**. Whether the line traces deeper into Glamorgan or Carmarthenshire — or whether Samuel was himself a migrant to the coalfield from agricultural west Wales — remains an open question.
-
-### Related
+## Related
 
 - [Aberdare and the Welsh valleys](aberdare-welsh-valleys.md)
-- Story: [Lewis — Aberdare & Merthyr coalfield](../stories/lewis-aberdare-merthyr-coalfield.md)
-- Story: [David John Lewis — Italy 1945 & Silver Star](../stories/david-john-lewis-italy-1945-silver-star.md)
-- Surname: [Evans](surname-evans.md) — the other major Welsh surname in this tree (via the London branch)
+- Story: [From the Coalface to the Surface](../stories/lewis-aberdare-merthyr-coalfield.md)
+- Stories: [From Sicily to the Po](../stories/david-john-lewis-italy-1945-silver-star.md) and [The African Years](../stories/lewis-african-years.md)
+- Surname: [Evans](surname-evans.md), a Welsh name in the London branch of the family
 
-### See also
+## Sources
 
 - [Behind the Name — Lewis](https://surnames.behindthename.com/name/lewis)
-- [Forebears — Lewis](https://forebears.io/surnames/lewis)
+- [Forebears — Lewis](https://forebears.io/surnames/lewis), for the numbers (2014 data, from about 4 billion name records)
 - [Wikipedia — Lewis (surname)](https://en.wikipedia.org/wiki/Lewis_(surname))
 - [Wikipedia — Llywelyn (name)](https://en.wikipedia.org/wiki/Llywelyn_(name))

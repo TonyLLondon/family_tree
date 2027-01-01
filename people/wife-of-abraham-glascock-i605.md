@@ -11,11 +11,15 @@ children:
 
 # Jane Bawcock
 
-**Jane Bawcock** married [Abraham Glascock](abraham-glascock-i604.md) on **4 June 1733** and was the mother of [Abraham Glasscock](abraham-glasscock-i602.md), baptised at Bishop's Stortford in 1735.
+Jane Bawcock married [Abraham Glascock](abraham-glascock-i604.md) on 4 June 1733 and brought up a family at Bishop's Stortford in Hertfordshire. Her first son called Abraham died at Christmas 1733, within months of his baptism. The second, [Abraham Glasscock](abraham-glasscock-i602.md), baptised on 8 October 1735, grew up and is thought to have moved to London.
+
+Abraham and Jane are named together as parents at St Michael's from 1733 to 1736. Her husband may be the Abraham buried in November 1738. Her own birth and death have not been found.
 
 ## Evidence
 
-- **Name.** The FamilySearch index names the bride of Abraham Glascock as **Jane Bawcock**, in a marriage dated **4 June 1733** at Bishop's Stortford. The place is not shown in the index detail.
-- **Children.** The index names Abraham and Jane as parents of the baptisms at St Michael's, Bishop's Stortford, from 1733 to 1736, including Abraham (8 Oct 1735). Corpus: [Glascock family, Bishop's Stortford 1703–1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md).
-- **Death.** Not found in this pass.
-- **Open.** The name Jane comes from the index, not from a register image. The register image is held on site.
+- [Glascock marriage and baptisms at Bishop's Stortford, 1703 to 1738](../sources/corpus/fs-glascock-bishops-stortford-1703-1738/reference.md), from an index. The marriage entry does not show the place, and the register pages have not been seen.
+
+## Open questions
+
+- Who were her parents?
+- When did she die?

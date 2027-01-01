@@ -1,0 +1,16 @@
+id: david-lewis-zambian-government-letters-1964-1970
+title: "David Lewis's letters to and from the Zambian Government, 1964 to 1970"
+date: "1964/1970"
+place: "Lusaka, Zambia"
+repository: "David John Lewis papers"
+languages: [en]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-colonial-service/zambian-government/"
+  originals_local: "media/originals/david-john-lewis/zambian-government-letters/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Addresses, file references and polite endings are shortened, and bank account
+  numbers are left out. Some scans are filed under the wrong date; the
+  transcription goes by the date on the letter.

@@ -13,7 +13,7 @@ Indexed records and old tree exports read on 29 December 2026. No register or ce
 
 ## Identification
 
-- **Grindlay: probable.** William and Georgiana are indexed next to each other in one 1851 parish, and children of William and Elizabeth Grindlay were christened at St Pancras in 1834 and 1840. The index shows no household relationship.
+- **Grindlay: probable.** William and Georgiana are indexed next to each other in one 1851 parish, and children of William and Elizabeth Grindlay were christened at St Pancras in 1834 and 1840. The index shows no household relationship. The [1881 census](../1881-census-fensom-milton-place/transcription.md) gives Mrs Fensom's birthplace as Camden Town, which was in St Pancras parish and agrees.
 - **Fensom: place probable, person unconfirmed.** A second William Fensom, son of Samuel and Ann, was baptised at St Albans on 19 September 1802. Either way the birthplace is St Albans.
 - **Brown: unconfirmed.** Rests on the export's baptism line.
 

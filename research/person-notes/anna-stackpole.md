@@ -16,3 +16,8 @@ Working notes moved off [the person page](../../people/anna-stackpole.md) by the
 ## Open questions as they stood before the rewrite (verbatim)
 
 - "**Mount Cashel** — Clare vs Limerick border parishes for **1689** baptism."
+
+## Added 31 December 2026
+
+- The marriage date is not known. Everett Stackpole's summary of the 1715 will calls Anne "wife of John Roche"; Betham's abstract gives no married name. Eldest son Stephen was born in 1724.
+- Open: was she baptised in a Clare parish or a Limerick one? Mount Cashel lies on the border.

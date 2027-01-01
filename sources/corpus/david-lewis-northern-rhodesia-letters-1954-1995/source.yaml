@@ -1,0 +1,15 @@
+id: david-lewis-northern-rhodesia-letters-1954-1995
+title: "David Lewis's Northern Rhodesia letters, 1954 to 1995"
+date: "1954/1995"
+place: "Northern Rhodesia (Zambia), Hove and Rome"
+repository: "David John Lewis papers"
+languages: [en, bem, it]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-colonial-service/northern-rhodesia-letters/"
+  originals_local: "media/originals/david-john-lewis/northern-rhodesia-letters/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Letters kept apart from the official file, with the loose papers from the
+  same folder. The Bemba letter is translated by sense.

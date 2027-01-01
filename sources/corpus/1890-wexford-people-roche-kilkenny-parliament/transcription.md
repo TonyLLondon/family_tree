@@ -4,7 +4,7 @@ From a 3,012-word article on the Roche family history, published also in the *Ne
 
 > ...with the Peers; and **David Roche, of Gleecure**, **John Roche of Castletown**, and **Redmond Roche of Cahirdowgan** in the Commons.
 
-This confirms Burke's 1833: **John Roche of Castletown** (Castletown-Roche, Co. Cork) sat in the **Catholic Parliament** or Confederate Council at Kilkenny during the 1641 rising. He is the earliest confirmed direct-line ancestor — father of [Robert Roche](../../people/robert-roche.md) and great-great-grandfather of [John Lysaght Roche](../../people/john-lysaght-roche.md).
+This confirms Burke's 1833: **John Roche of Castletown** (Castletown-Roche, Co. Cork) sat in the **Catholic Parliament** or Confederate Council at Kilkenny during the 1641 rising. He is the earliest confirmed direct-line ancestor — father of [Robert Roche](../../people/robert-roche.md) and great-grandfather of [John Lysaght Roche](../../people/john-lysaght-roche.md).
 
 The article continues:
 

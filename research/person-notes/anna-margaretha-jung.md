@@ -33,3 +33,10 @@ Earlier wording, as first written:
 - Family-line note: "Anna Margaretha's life demonstrates typical 18th-century Swiss patterns: first marriage producing children, widowhood, remarriage, and a second family." (Speculation, not used on the readable page.)
 
 Contradiction noticed, not resolved: the Hans Konrad Stump page gives her birth year as 1735; this page and the 1731 baptism say 1731.
+
+## Rewrite, 31 December 2026
+
+- The "FamilySearch correction" to 1731 in the notes above is wrong. The 1731 child was Hans Ulrich Altwigg's wife and was buried in 1762.
+- The open question about the parents of Hans Jacob Jung and Maria Keller is answered on their own pages.
+- "The two women were once treated here as one" was removed from the page.
+- The death of the baby Hans Conrad and the christening of A. Barbara are from the 2020 family tree file.

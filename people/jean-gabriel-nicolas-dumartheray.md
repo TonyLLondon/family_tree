@@ -16,7 +16,11 @@ mother: charlotte-dumont
 
 # Jean Gabriel Nicolas Dumartheray
 
-Jean Gabriel Nicolas Dumartheray of Essertines-sur-Rolle was the son of [Jaques Dumartheray](jaques-dumartheray.md) and [Charlotte Dumont](charlotte-dumont.md) of Grancy. He is very probably the *Jean Nicolas* baptised to them at Essertines on 30 January 1745.
+Jean Gabriel Nicolas Dumartheray was a farrier and farmer at Essertines-sur-Rolle, in the Swiss canton of Vaud. He lived into his eighties. His granddaughter [Jeanne Bénigne Montagnon](jeanne-benigne-montagnon.md) married Jacob Stump.
+
+## Life
+
+He was the son of [Jaques Dumartheray](jaques-dumartheray.md) of Essertines and [Charlotte Dumont](charlotte-dumont.md) of Grancy. He is very probably the Jean Nicolas baptised to them at Essertines on 30 January 1745. The godfathers then were Nicolas Dumont of Grancy and Gabriel Mouret of Essertines, whose names he seems to have carried.
 
 ![Gimel baptism register: Jean Nicolas Dumartheray, 1745](../sources/corpus/1745-baptism-jean-nicolas-dumartheray/images/entry.jpg)
 
@@ -24,32 +28,30 @@ On 4 August 1767 he married [Jeanne Elisabeth Borel](jeanne-elisabeth-borel.md) 
 
 ![Gimel marriage register, 4 August 1767](../sources/corpus/1767-family-register-dumartheray-borel/images/entry.jpg)
 
-Their daughter [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md) was born in 1775.
-
-He was still living when his wife died on 15 January 1817.
+Their daughter [Jeanne Françoise](jeanne-francoise-dumartheray.md) was born in 1775. When Jeanne Elisabeth died on 15 January 1817, after more than 49 years of marriage, he was still living.
 
 ![Gimel death register: his wife, 1817](../sources/corpus/1817-death-jeanne-elisabeth-borel/images/entry.jpg)
 
-He worked as a farrier and farmer, and died at Essertines on **9 March 1828**, aged about 86.
+He died at Essertines at half past two in the morning on 9 March 1828.
 
 ![Death register: Gabriel Nicolas Dumartheray, 1828](../sources/corpus/1828-death-gabriel-nicolas-dumartheray/images/entry.jpg)
 
 ## Family
 
-- Father: [Jaques Dumartheray](jaques-dumartheray.md)
-- Mother: [Charlotte Dumont](charlotte-dumont.md)
-- Wife: [Jeanne Elisabeth Borel](jeanne-elisabeth-borel.md)
-- Daughter: [Jeanne Françoise Dumartheray](jeanne-francoise-dumartheray.md)
+- Parents: Jaques Dumartheray and Charlotte Dumont.
+- Wife: Jeanne Elisabeth Borel.
+- Daughter: Jeanne Françoise Dumartheray.
 
 ## Evidence
 
-| Record | Event | Source |
-|---|---|---|
-| ACV Eb 60/2 p. 183 | Probable baptism, 30 Jan 1745 | [reference](../sources/corpus/1745-baptism-jean-nicolas-dumartheray/reference.md) |
-| ACV Eb 60/3 marriages p. 3 | Marriage, 4 Aug 1767 | [reference](../sources/corpus/1767-family-register-dumartheray-borel/reference.md) |
-| ACV Ed 60/6 p. 56 | Died 9 Mar 1828; parents named | [reference](../sources/corpus/1828-death-gabriel-nicolas-dumartheray/reference.md) |
-| ACV Eb 60/3 p. 50 | Daughter Jeanne Françoise, 1775 | [reference](../sources/corpus/1775-baptism-jeanne-francoise-dumartheray/reference.md) |
+The references are to registers in the cantonal archives of Vaud.
+
+- [Baptism of Jean Nicolas, 1745](../sources/corpus/1745-baptism-jean-nicolas-dumartheray/reference.md) (Eb 60/2, p. 183). The entry does not include the name Gabriel.
+- [Marriage, 1767](../sources/corpus/1767-family-register-dumartheray-borel/reference.md) (Eb 60/3, marriages p. 3), naming his father Jaques, of Essertines and Saint-Oyens.
+- [Baptism of Jeanne Françoise, 1775](../sources/corpus/1775-baptism-jeanne-francoise-dumartheray/reference.md) (Eb 60/3, p. 50).
+- [Death of his wife, 1817](../sources/corpus/1817-death-jeanne-elisabeth-borel/reference.md) (Eb 60/4, p. 161).
+- [Death, 1828](../sources/corpus/1828-death-gabriel-nicolas-dumartheray/reference.md) (Ed 60/6, p. 56, no. 193), naming both parents and giving his age as about 86.
 
 ## Open questions
 
-- The 1828 age points to a birth about 1742, three years before the 1745 baptism.
+- Was he the child of 1745? An age of 86 in 1828 points to a birth about 1742, three years earlier. The age may be a rough one, or he could have been an older brother whose baptism has not been found.

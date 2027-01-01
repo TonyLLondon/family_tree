@@ -23,37 +23,44 @@ children:
 
 # Olga Caroline Erbe
 
-Olga belongs to two nineteenth-century worlds at once. Through her father’s Baltic German service she moved in the orbit of cathedral chapters, crown towns, and German-language registers across Estonia and Livonia. Through her marriage she tied that world to a Swiss Protestant line that had already left Thurgau for the Russian Empire’s northern coast. St Petersburg gave her birth; Tallinn gave her marriage, her children, and her grave.
+Olga Erbe was born in St Petersburg on 11 November 1844, into one of the German-speaking families who ran the towns of the Russian Empire's Baltic coast. She spent her married life in Reval, the city now called Tallinn. Her youngest son became dentist to the Shah of Persia.
 
-Her parents, [Hermann Eberhard Erbe](hermann-eberhard-erbe.md) and [Emilie Ida Eylandt](emilie-ida-eylandt.md), wed in Reval in 1839 and raised a household that shifted between Tallinn, Rakvere, and Riga as Hermann’s duties required. When Olga married [Marc Francois Stump](marc-francois-stump.md) in Tallinn on 22 June 1868, he was already the senior French master at the city’s government gymnasium—roughly a dozen years her senior, established, and recorded in the Dome parish books summarised in the [Estonian Biographical Center report (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md).
+## The Erbes
 
-The children came quickly: among them [Jean Jacque Stump](jean-jacque-stump.md), who died in childhood; [Arthur Roger Stump](arthur-roger-stump.md); [Marguerite Emilie Stump](marguerite-emilie-stump.md), who married into the von Frey circle; [Antoinette Stump](antoinette-stump.md), lost in 1881; and [Étienne Stump](etienne-stump.md), the Tallinn-born dentist who would make Tehran his life’s work. Olga did not live to see that second emigration. She died in Tallinn on 15 October 1894. The same day’s *Revalsche Zeitung* carried a brief family notice that matches the parish digest.
+Her father, [Hermann Eberhard Erbe](hermann-eberhard-erbe.md), was an official, with the title of castle bailiff. Her mother, [Emilie Ida Eylandt](emilie-ida-eylandt.md), was a master tailor's daughter from Reval. They had married there in 1839. Why they were in St Petersburg when Olga was born is not known.
 
-Marc outlived her by nine years. The Yverdon civil death register places his death there on 16 April 1903—a detail that matters for how we tell Étienne’s story: a Baltic household first, then Swiss exile, then Persia.
+Her brother [Eugen](eugen-edmund-erbe.md), three years younger, studied law and rose to be deputy mayor of the city. Both her parents died in 1872, Hermann at Riga in January and Emilie at Reval in July.
 
-The longer Erbe sibling set appears in online compilations attached to her father’s profile; those names should not be folded into this vault until each person is confirmed against the structured tree or a register image.
+## Marriage
 
-**Line narrative:** [Stump / Stumpf — Thurgau parishes to Tallinn and the Baltic German Erbe line](../stories/stump-thurgau-tallinn-baltic-line.md) (Erbe section).
+On 22 June 1868, at twenty-three, Olga married [Marc François Stump](marc-francois-stump.md). He was a Swiss of thirty-four, and senior teacher of French at the government gymnasium. She was Lutheran and he belonged to the Reformed church ([the marriage register](../sources/corpus/1868-marriage-stump-erbe-tallinn-dome/reference.md)).
 
-## Family
+They had five children, all christened at home:
 
-Parents: Hermann Eberhard Erbe; Emilie Ida Eylandt. Brother (vault page): [Eugen Edmund Erbe](eugen-edmund-erbe.md). Husband: Marc Francois Stump. Children: Jean Jacque, Arthur Roger, Marguerite Emilie, Antoinette, Étienne (links above).
+- [Jean Jacque](jean-jacque-stump.md), born in 1869, died of a heart disorder at four.
+- [Arthur Roger](arthur-roger-stump.md), born in 1871, had his uncle Eugen among his godparents. He later lived in Moscow.
+- [Marguerite Emilie](marguerite-emilie-stump.md), born in 1872, married Cuno von Frey.
+- [Antoinette](antoinette-stump.md), born in 1873, died in 1881, also of a heart disorder.
+- [Étienne](etienne-stump.md), born on 7 March 1880, became a dentist and went to Tehran.
+
+Olga did not live to see him go. She died in Reval on 15 October 1894, aged forty-nine, when he was fourteen. That day's *Revalsche Zeitung* printed one line about her in its family news ([in English](../sources/corpus/erbe-baltic-digar-newspaper-urls/translation-olga-stump-familien-nachricht-1894.en.md)):
+
+> Mrs. Olga Stump, née Erbe, died 15 Oct. in Reval.
+
+Marc outlived her by more than eight years. He went home to Switzerland, and died at Yverdon on 16 April 1903.
+
+The story of both families is told in [From Thurgau to Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md).
 
 ## Evidence
 
-- **Press:** *Revalsche Zeitung* 15 Oct 1894, p. 3 — [transcription (DE)](../sources/corpus/erbe-baltic-digar-newspaper-urls/transcription-olga-stump-familien-nachricht-1894.de.md) · [translation (EN)](../sources/corpus/erbe-baltic-digar-newspaper-urls/translation-olga-stump-familien-nachricht-1894.en.md) · [page image](../sources/corpus/erbe-baltic-digar-newspaper-urls/pages-jpeg/page-03-of-04.jpg) · [reference / DIGAR](../sources/corpus/erbe-baltic-digar-newspaper-urls/reference.md).
-- [Estonian Biographical Center — Stump report (2005)](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md) — marriage 22 June 1868, children’s vitals, Marc’s career and 1903 Yverdon death note.
-- [Eugen Edmund Erbe](eugen-edmund-erbe.md) — brother; [Erbe Baltic web summary](../sources/erbe-baltic-german-web-references.md). Standalone biography under “Olga Caroline Erbe” was not located in a March 2026 open-web sweep; parish imaging remains primary.
-
-- **Church books (FamilySearch):** [Estonia Church Books — Eylandt / Busse / Erbe / Stump records](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md) — marriage to Marc François Stump (22 Jun 1868, record 6DQZ-37PP); all five children’s baptisms in Tallinn naming both parents; Jean Jaque’s burial (10 May 1874, record 6DQV-M79H).
-- **Geni profile** (Elle Kiiker): secondary source for dates, parentage, and archival citations. See [Saaga archival references](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md).
-
-**Tree id:**
-- **Tree id:** **I141** — marriage union **F70**; parents’ union **F140**. Child rows match [Jean Jacque Stump](jean-jacque-stump.md), [Arthur Roger Stump](arthur-roger-stump.md), [Marguerite Emilie Stump](marguerite-emilie-stump.md), [Antoinette Stump](antoinette-stump.md), and [Étienne Stump](etienne-stump.md). MyHeritage / Geni blocks under **`@S43@`** on Hermann and Emilie — secondary until microfilm check.
-
+- [Research report on the Stumps in Tallinn, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): her birth, marriage and death, and the children
+- [Church books of Estonia](../sources/corpus/fs-estonia-church-books-eylandt-busse/reference.md): the marriage, the christenings of all five children, which name both parents, and the burial of Jean Jacque on 10 May 1874
+- Reval still used the old Russian calendar, twelve days behind the western one. By ours, 15 October 1894 was very probably 27 October.
+- *Revalsche Zeitung*, 15 October 1894, page 3: [the page](../sources/corpus/erbe-baltic-digar-newspaper-urls/pages-jpeg/page-03-of-04.jpg), [the German text](../sources/corpus/erbe-baltic-digar-newspaper-urls/transcription-olga-stump-familien-nachricht-1894.de.md) and [about the source](../sources/corpus/erbe-baltic-digar-newspaper-urls/reference.md)
+- [Reference works on the Erbe family](../sources/erbe-baltic-german-web-references.md)
+- A family tree on Geni by Elle Kiiker, with [the archive references it cites](../sources/corpus/saaga-eaa-erbe-eylandt-archival-refs/reference.md). It names more brothers and sisters of Olga.
 
 ## Open questions
 
-- St Petersburg birth: which register series (Orthodox, Lutheran, civil) and whether the family was posted long-term or briefly in the capital.
-- “Talinn” vs “Tallinn” in older tree copies — one jurisdiction or two for marriage and death.
-- Étienne’s birth: confirm 7 March 1880 vs stray July date in some exports against grave and any Swiss passport file.
+- In which church at St Petersburg was she christened, and what were her parents doing there?
+- Where was she buried? No entry for her has been found in the Tallinn burial registers.

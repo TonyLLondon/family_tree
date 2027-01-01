@@ -1,6 +1,6 @@
 # Hamshahri Online — where is the qanat of Iran’s first dentist? (14 Ordibehesht 1404)
 
-**URL:** [hamshahrionline.ir/news/942426/](https://www.hamshahrionline.ir/news/942426/)
+**URL:** [Hamshahri Online](https://www.hamshahrionline.ir/news/942426/)
 
 **Title:** قنات نخستین دندانپزشک ایران کجاست؟
 

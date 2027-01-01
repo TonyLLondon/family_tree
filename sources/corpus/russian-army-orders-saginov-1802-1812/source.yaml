@@ -1,0 +1,10 @@
+id: russian-army-orders-saginov-1802-1812
+title: "Russian imperial army orders 1801–1812 and regiment lists: search for the Saginovs"
+remote:
+  webpage_url: "http://runivers.ru/library/641645.html"
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "Volumes for 1801–1804, 1806 and 1811, and Bobrovsky part 3, read and not kept; cited pages kept as images. 1812 read as web text."
+files:
+  reference: reference.md

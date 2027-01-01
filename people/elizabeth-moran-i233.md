@@ -22,9 +22,4 @@ Elizabeth Moran, born in 1871 at Holloway, was the daughter of [William Moran](w
 
 ## Evidence
 
-- Tree id: I233, parents' union F116.
 - Hub: [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md).
-
-## Open questions
-
-- The 1871 birth certificate for Holloway, whose parents’ names would separate her from the other Elizabeth Moran beyond doubt.

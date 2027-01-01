@@ -25,9 +25,9 @@ Irish reference works, including [Dictionary of Irish Biography](https://www.dib
 
 ## The line down to us
 
-The patriline that can be proved begins with [John Roche](john-roche.md) of Castletown-Roche, around 1600, who sat among the Confederate Commons in 1641. Burke says he descends from the Viscounts Fermoy, but the exact fork below those viscounts is unknown. Above that fork, the handbooks give one ladder of fathers that ends with Adam. The topic article goes through each step and how sure we can be of it.
+The patriline that can be proved begins with [John Roche](john-roche.md) of Castletown-Roche, around 1600, who sat among the Confederate Commons in 1641. Burke says he descends from the Viscounts Fermoy, without naming the men in between. The branch probably left the main line before the time of David, the 7th Viscount, who died in 1635. Above that point the handbooks give one ladder of fathers that ends with Adam. The [topic article](../topics/adam-de-rupe.md) explains how far each part can be relied on.
 
-Later members of the line include [Robert Roche](robert-roche.md), [Stephen O'Moore Roche](stephen-omoore-roche.md), [John Lysaght Roche](john-lysaght-roche.md) and, at the far end, [Catherine Mary Roche](catherine-mary-roche.md). Not every generation between them is shown.
+Later members of the line include [Robert Roche](robert-roche.md), [Stephen O'Moore Roche](stephen-omoore-roche.md), [John Lysaght Roche](john-lysaght-roche.md) and, at the far end, [Catherine Mary Roche](catherine-mary-roche.md). Between John Lysaght and Catherine Mary come [Stephen John](stephen-john-roche.md), [Thomas](thomas-roche.md) and [William](william-roche.md).
 
 ## Evidence
 

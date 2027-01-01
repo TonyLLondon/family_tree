@@ -1,76 +1,110 @@
 {
   "hero": {
     "title": "Villa Ester to Villa Callas",
-    "subtitle": "From the Zerauscheks of Zara to Maria Callas — a house on Lake Garda",
-    "era": "1928 – 1970"
+    "subtitle": "A house on Lake Garda, from the Zerauscheks of Zara to Maria Callas",
+    "era": "1928 – 2000",
+    "image": "media/context/sirmione-villa-callas/villa-callas-exterior.jpg"
   },
-  "scrollyStepCount": 8,
+  "scrollyStepCount": 10,
   "steps": [
     {
-      "era": "1928",
-      "media": {
-        "src": "media/context/sirmione-villa-callas/villa-callas-exterior.jpg",
-        "alt": "Villa Callas today — the yellow facade, solarium turret, and iron gates at Via Caio Valerio Catullo 7, Sirmione",
-        "caption": "The yellow villa at the tip of Sirmione — once Villa Ester, then Villa Callas"
-      }
-    },
-    {
-      "era": "1930s",
+      "era": "About 1928",
       "media": {
         "src": "media/context/sirmione-villa-callas/scaliger-castle-sirmione.jpg",
         "alt": "The medieval Scaliger castle at the entrance to Sirmione",
-        "caption": "Antonio Zerauschek acquired the villa at the height of his interwar career in Zara"
+        "caption": "The Scaliger castle at the entrance to Sirmione, in a modern photograph"
       }
     },
     {
-      "era": "c. 1938 – 1943",
+      "era": "July 1943",
       "media": {
-        "src": "media/docs/Fulvia Zerauschek at Villa Ester Sirmione.png",
-        "alt": "Fulvia Zerauschek sitting on the loggia balustrade of Villa Ester, Sirmione, viewed through open French doors",
-        "caption": "Fulvia Zerauschek at Villa Ester — the loggia, the marble floors, the conifer park beyond",
-        "focal": [0.45, 0.35]
+        "src": "media/docs/certi-ricordi/Nonna092.jpg",
+        "alt": "Album page with two photographs of the villa and a handwritten note in Italian ending Luglio 43",
+        "caption": "Fulvia's album: the Villa Giannantoni, seen at ten in the morning, bought before eight in the evening, July 1943",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     },
     {
-      "era": "1943 – 1947",
+      "era": "October 1943",
       "media": {
         "src": "media/docs/Difesa Adriatica 1973 Antonio Zerauschek obituary Zara Florence.jpeg",
-        "alt": "Difesa Adriatica obituary for Antonio Zerauschek, 1973 — exile newspaper of the Zara community",
-        "caption": "War, bombing, exile — the Zerauscheks left Zara and sold the Sirmione villa",
-        "focal": [0.5, 0.3]
+        "alt": "Newspaper obituary with a portrait of Antonio Zerauschek, 1973",
+        "caption": "Antonio Zerauschek, from his obituary in the exiles' newspaper Difesa Adriatica, 1973",
+        "focal": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "Wartime",
+      "media": {
+        "src": "media/docs/Fulvia Zerauschek at Villa Ester Sirmione.png",
+        "alt": "Fulvia Zerauschek in a striped dress on the balustrade of Villa Ester, seen through the open front door",
+        "caption": "Fulvia at Villa Ester, photographed with the self-timer",
+        "focal": [
+          0.45,
+          0.35
+        ]
+      }
+    },
+    {
+      "era": "1945 – 1948",
+      "media": {
+        "src": "media/docs/souvenirs/courtship/HPW Sirmione-116.jpg",
+        "alt": "Four young women standing together in a garden with cypress trees",
+        "caption": "Fulvia and three friends at Villa Ester, 1946",
+        "focal": [
+          0.5,
+          0.75
+        ]
       }
     },
     {
       "era": "December 1957",
       "media": {
         "src": "media/docs/Villa Ester Sirmione exterior c1958.png",
-        "alt": "Villa Ester exterior from the road, Sirmione, c. 1958 — three floors, solarium turret, two 1950s cars",
-        "caption": "Meneghini bought the villa for sixty million lire — a gift for his wife, Maria Callas"
+        "alt": "The villa seen from the road, with its roof turret, outside staircase and two cars parked in front",
+        "caption": "The villa from the road, about 1958, soon after Meneghini bought it"
       }
     },
     {
-      "era": "April 1958",
+      "era": "21 April 1958",
+      "media": {
+        "src": "media/context/sirmione-villa-callas/callas-meneghini-1957-milan.jpg",
+        "alt": "Maria Callas in a red tartan dress, seated in her Milan apartment, with Giovanni Battista Meneghini behind her",
+        "caption": "Maria Callas and Giovanni Battista Meneghini at home in Milan, 1957"
+      }
+    },
+    {
+      "era": "21 April 1958",
       "media": {
         "src": "media/context/sirmione-villa-callas/san-pietro-mavino.jpg",
-        "alt": "The Lombard-era church of San Pietro in Mavino, Sirmione, beside the villa grounds",
-        "caption": "'Telefoni, telefoni. Rose, rose.' — Callas directed the restoration herself"
+        "alt": "The old stone church of San Pietro in Mavino, Sirmione",
+        "caption": "San Pietro in Mavino, the church above the villa, in a modern photograph"
       }
     },
     {
       "era": "1959",
       "media": {
         "src": "media/docs/Villa Callas Sirmione magazine clipping catapecchia c1959.png",
-        "alt": "Italian magazine clipping showing Villa Callas exterior and inset portrait of Maria Callas, c. 1959",
-        "caption": "'Questa villa è una catapecchia' — Callas called it a hovel; the press disagreed",
-        "focal": [0.5, 0.2]
+        "alt": "Magazine page with a photograph of the villa and an inset portrait of Maria Callas",
+        "caption": "\"For Maria Callas this villa is a hovel\": the magazine Grazia, 27 September 1959",
+        "focal": [
+          0.5,
+          0.2
+        ]
       }
     },
     {
-      "era": "1958 – today",
+      "era": "1959 – 2000",
       "media": {
-        "src": "media/context/sirmione-villa-callas/callas-meneghini-1957-milan.jpg",
-        "alt": "Maria Callas in a red tartan dress, seated in the Milan apartment on Via Buonarroti, with Giovanni Battista Meneghini in the background, 1957",
-        "caption": "Maria Callas, 1957 — the soprano who gave the villa its lasting name"
+        "src": "media/context/sirmione-villa-callas/villa-callas-exterior.jpg",
+        "alt": "The yellow villa with its roof turret and iron gates, Sirmione",
+        "caption": "Villa Callas, once Villa Ester, in 2009"
       }
     }
   ]

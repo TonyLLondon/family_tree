@@ -1,5 +1,7 @@
 # Francisco Pérez × Soraida Escobar — FamilySearch sweep synthesis (Dec 2026)
 
+> **Filter error, noted 31 December 2026.** The searches here that used `f.recordType=3` or `--record-type marriage` did not search marriages. Tests of the search service show 0 = birth, 1 = marriage, 2 = death, 3 = census. A result of 0 from them does not count as a negative; they need repeating with code 1. A repeat was planned on 31 December 2026 but did not run, because FamilySearch was refusing requests (HTTP 429).
+
 Working memo closing the **home FS** pass for civil marriage **~1910–1912**. Master tracker: [francisco-perez-soraida-marriage-1910](../sources/wishlist/francisco-perez-soraida-marriage-1910.md).
 
 ## Couple and anchor facts

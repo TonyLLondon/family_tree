@@ -9,7 +9,7 @@
 | `tehran-gazette-nlir1373-vol03.pdf` | 863 | `tehran-gazette-nlir1373-vol03` |
 | `tehran-gazette-nlir1373-vol04.pdf` | 702 | `tehran-gazette-nlir1373-vol04` |
 
-**Bibliography (best hold):** [sources/tehran-gazette-nlir1373.md](../../../sources/tehran-gazette-nlir1373.md) (OPAC **AP95 9ر/1373**). Provenance: [manual/tehran-gazette-asmane/README.md](../../../../manual/tehran-gazette-asmane/README.md). IA log: [research/tehran-gazette-ia-acquisition.md](../../../research/tehran-gazette-ia-acquisition.md).
+**Bibliography (best hold):** [sources/tehran-gazette-nlir1373.md](../../../sources/tehran-gazette-nlir1373.md) (OPAC **AP95 9ر/1373**). Provenance: [media/originals/persian-press/tehran-gazette-asmane/README.md](../../../originals/persian-press/tehran-gazette-asmane/README.md). IA log: [research/tehran-gazette-ia-acquisition.md](../../../research/tehran-gazette-ia-acquisition.md).
 
 **Derivative corpus (frozen page map):** `tehran-gazette-vol01-issues-001-130` — PNGs, snippets, lithograph Marker bands for issues **1–130**; PDF page labels **1–200** refer to the old extract, not necessarily the same indices in `vol01.pdf`.
 

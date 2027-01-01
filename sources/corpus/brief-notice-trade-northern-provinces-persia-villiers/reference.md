@@ -1,6 +1,6 @@
 ---
 language: en
-source_file: "manual/A brief notice respecting the trade of the northern provinces of Persia, addressed to T. H. Villiers.pdf"
+source_file: "media/publications/persia-iran/Burgess-1832-Brief-Notice-Trade-Northern-Persia-Villiers.pdf"
 source_pages: "1-14"
 transcriber: agent
 agent_model: gpt-5.5

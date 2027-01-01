@@ -1,7 +1,7 @@
 # Uruguay SID — ACNUR roster of Chilean exiles (Oct 1986)
 
 **Holder:** Archivos del Terror de Uruguay — Archivo SID (Berrutti), **Rollo 798**, Registro de Entrada 4245–4891 (1986).  
-**Internet Archive:** [archivos-del-terror-de-uruguay_sid-berrutti_rollo798-Documentos-de-1986-del-Dpto-I-con-RE-4245a4891](https://archive.org/details/archivos-del-terror-de-uruguay_sid-berrutti_rollo798-Documentos-de-1986-del-Dpto-I-con-RE-4245a4891)
+**Internet Archive:** [Internet Archive copy](https://archive.org/details/archivos-del-terror-de-uruguay_sid-berrutti_rollo798-Documentos-de-1986-del-Dpto-I-con-RE-4245a4891)
 
 ## What this document is
 

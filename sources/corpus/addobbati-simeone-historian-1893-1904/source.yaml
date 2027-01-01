@@ -1,0 +1,17 @@
+id: addobbati-simeone-historian-1893-1904
+title: Simeone Addobbati as historian — Pisani (1893) and von Hubka (1904), cited pages
+kind: pages
+remote:
+  webpage_url: https://archive.org/details/ladalmatiede179700pisa
+  additional_urls:
+  - https://archive.org/details/bub_gb_EJg2AQAAIAAJ
+fetches:
+- kind: page-images
+  at: '2026-12-31T13:20:00Z'
+  remote_url: https://archive.org/details/ladalmatiede179700pisa
+- kind: page-images
+  at: '2026-12-31T13:20:00Z'
+  remote_url: https://archive.org/details/bub_gb_EJg2AQAAIAAJ
+files:
+  media_reference: media/docs/addobbati-simeone-gilberto/historian/
+  reference: reference.md

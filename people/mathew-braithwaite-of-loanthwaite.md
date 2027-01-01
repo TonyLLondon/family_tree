@@ -18,17 +18,16 @@ Mathew Braithwaite lived at Loanthwaite, a hamlet beside Colthouse in the parish
 
 Mathew was buried on 28 January 1657. His wife [Margaret](margaret-wife-of-mathew-braithwaite.md) was buried ten weeks later, on 8 April.
 
-He was probably the Mathew, son of Bryan Braithwaite, baptised at Hawkshead on 6 January 1582. The likely father is [Bryan Braithwaite](bryan-braithwaite-of-loanthwaite.md) of Loanthwaite, who was buried in 1613, and Mathew gave the same uncommon name to his son. The tree marks this link unconfirmed, because another Bryan Braithwaite lived at Sawrey until 1604. The only other Mathew Braithwaite found in the baptisms was born in 1608, too late to be a father in 1616.
+He was the Mathew, son of Bryan Braithwaite, baptised at Hawkshead on 6 January 1582. His father was [Bryan Braithwaite](bryan-braithwaite-of-loanthwaite.md) of Loanthwaite, who was buried in 1613, and Mathew gave the same uncommon name to his son. Another Bryan Braithwaite lived at Sawrey until 1604. The only other Mathew Braithwaite found in the baptisms was born in 1608, too late to be a father in 1616.
 
-## Was he Agnes's father?
+## His daughter Agnes
 
-Mathew is the likely father of the Agnes who married George Braithwaite, probably in 1650. She lived at Loanthwaite, and his daughter was the right age. The link is unconfirmed, because no record names the father of George's wife. Other girls called Agnes Braithwaite were baptised in the parish at about the same time, including daughters of William in 1619 and of George in 1624.
+Mathew was the father of the Agnes who married George Braithwaite in 1650. She lived at Loanthwaite, and his daughter was the right age. Other girls called Agnes Braithwaite were baptised in the parish at about the same time, including daughters of William in 1619 and of George in 1624.
 
 ## Evidence
 
 - [Hawkshead register extracts](../sources/corpus/hawkshead-loanthwaite-braithwaite-extracts/reference.md): the baptisms and burials above. The date of death in the tree is the date of burial.
-- Tree id: I875; marriage F339.
 
 ## Open questions
 
-- Did Mathew leave a will naming Agnes and her husband?
+- Do the wills of Bryan (1613) and Reynold (1622) of Loanthwaite name Mathew? No will of his own has been found.

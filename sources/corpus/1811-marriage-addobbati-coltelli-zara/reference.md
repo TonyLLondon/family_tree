@@ -17,7 +17,7 @@ Transcription and translation of the parents’ passage: [transcription](transcr
 | **Marriage date** | 25 February 1811, 6 p.m. |
 | **Place** | Bride’s house, Zara (parish of Sv. Stošija) |
 | **Officiant** | D. Antonio Can.co Ercegovich |
-| **Groom** | Vincenzo Addobbati — *Possidente* (landowner); age "d'anni 34 c.a" (the family-fonds biography gives birth 24 March 1781) |
+| **Groom** | Vincenzo Addobbati — *Possidente* (landowner); age "d'anni 34 c.a" (born 30 January 1776, so 35) |
 | **Groom’s father** | *fù* (the late) Luigi (Anzolo Alloisio) Addobbati — *cittadino originario* of Zara, deceased before 1811 |
 | **Groom’s mother** | *fù* Maddalena "Plavina" (= Plarinò) — deceased before 1811 |
 | **Bride** | Vincenza Coltelli — *d'anni 24* (b. 4 April 1786, Zara) |
@@ -30,14 +30,14 @@ Transcription and translation of the parents’ passage: [transcription](transcr
 
 ## Cross-confirmation
 
-- **Baptism of groom, archbishop's book 1778–1791** — cited by the DAZD inventory of HR-DAZD-342 *Obitelj Addobbati* for the 24 Mar 1781 birth date. See [dazd-addobbati-family-fonds](../dazd-addobbati-family-fonds/).
-- **Sabalich, *Guida archeologica di Zara* (1897), p. 508** — "Vincenzo Addobbati q m Luigi (nato 1776)". The age of about 34 in February 1811 agrees with 1776–77; the DAZD family-fonds biography gives 24 March 1781. The conflict is open until the baptism entry is read. See [sabalich-guida-zara-addobbati](../sabalich-guida-zara/).
+- **Baptism of groom, archbishop's book 1778–1791** — read on 31 December 2026: born 30 January 1776, ceremonies 24 March 1781 ([reference](../1776-birth-vincenzo-addobbati-zara/reference.md)). The DAZD inventory of HR-DAZD-342 *Obitelj Addobbati* gives the 1781 date as his birth. See [dazd-addobbati-family-fonds](../dazd-addobbati-family-fonds/).
+- **Sabalich, *Guida archeologica di Zara* (1897), p. 508** — "Vincenzo Addobbati q m Luigi (nato 1776)". The age of about 34 in February 1811 agrees with 1776–77; the DAZD family-fonds biography gives 24 March 1781. The baptism entry confirms 1776. See [the Sabalich text](../sabalich-guida-zara/).
 - **Granić 1817 Nin list** — names *Ivan Vicko Addobbati son of Lujo* among 1804 Nin admissions (with brother Dr. Petar). See [granic-nin-noble-list-1817](../granic-nin-noble-list-1817/).
-- **Marriage of the groom's parents, 4 Apr 1766 Zara:** [1766-marriage-addobbati-plarino-zara](../1766-marriage-addobbati-plarino-zara/).
+- **Marriage of the groom's parents, 26 Apr 1766 Zara:** [1766-marriage-addobbati-plarino-zara](../1766-marriage-addobbati-plarino-zara/).
 
 ## People
 
-- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom (b. 24 Mar 1781, d. 28 Jan 1839)
+- [Vincenzo Giovanni Domenico Valentino Addobbati](../../../people/vincenzo-giovanni-domenico-valentino-addobbati.md) — groom (b. 30 Jan 1776, d. 28 Jan 1839)
 - [(Domenica) Vincenza Coltelli](../../../people/domenica-vincenza-coltelli.md) — bride (b. 4 Apr 1786, d. 13 Mar 1851)
 - [Luigi Anzolo Alloisio Addobbati](../../../people/luigi-anzolo-alloisio-addobbati.md) — groom’s father (deceased)
 - [Maddelena Plarino](../../../people/maddelena-plarino.md) — groom’s mother (deceased)

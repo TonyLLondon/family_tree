@@ -1,0 +1,11 @@
+id: 1853-marriage-hezekiah-morgan-jane-thomas-dowlais
+title: "Hezekiah Morgan and Jane Thomas of Dowlais — marriage, 1853, and censuses, 1851–1901 (index entries)"
+date: "1853-07-04"
+place: "Dowlais, Merthyr Tydfil, Glamorgan"
+kind: index
+repository: "FamilySearch indexes; registers at Glamorgan Archives, censuses at The National Archives"
+fetches:
+- kind: index-entries
+  at: '2026-12-31'
+files:
+  reference: reference.md

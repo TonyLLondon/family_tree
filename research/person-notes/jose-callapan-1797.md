@@ -57,3 +57,24 @@ This family demonstrates that **indigenous communities were systematically docum
 ## Sources (working detail)
 
 - Record ID: 6D5Z-J9VZ
+
+## What was corrected on 31 December 2026
+
+- The claim of shared godparents with the Cerpa and Mendez families has no record behind it: the only godparents on file are those of this one baptism.
+
+## Page text before the rewrite of 31 December 2026
+
+Kept word for word, with links adjusted. Several statements here are wrong or unsupported.
+
+### José Callapan (~1770)
+
+José Callapan was born around 1770 and is recorded in the same Talca parish records as the Cerpa and Méndez families, in the Maule region of Chile. He was the husband of Manuela Millacoyan, and their son Martín José was born in November 1796 and baptised on 9 August 1797.
+
+He, like his wife, may have been Indigenous, but this is not proven.
+
+The surname Callapan appears in more than 255 Chilean church records from 1724 onward, running to 1897, in the Talca and Maule region. The older working notes read it as a Mapudungun compound, and place the family in the Picunche territory of the Maule valley. These readings are interpretive and are not established by the record. The family shares godparent networks with the Cerpa and Méndez families, including Florentino Núñez, Narciso Bergara and Gregorio Arriano, and the same parish, Talca Cathedral.
+
+#### Evidence
+
+- [Martín José Callapan baptism, 1797](../../sources/corpus/jose-callapan-manuela-millacoyan-baptism-1797/)
+- Chile Catholic Church Records, 1633-2015, record ID 6D5Z-J9VZ (see the [reference](../../sources/corpus/jose-callapan-manuela-millacoyan-baptism-1797/reference.md))

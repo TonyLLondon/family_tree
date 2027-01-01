@@ -29,3 +29,11 @@ Anna’s 1880 interview unambiguously names Tamar as her youngest **sister** —
 ## Other sources held
 
 - Yaghoubian (2014) does not mention Tamar.
+
+## Second rewrite, 31 December 2026
+
+- Open questions now answered from Uffindell and dropped from the page: "Whether Tamar had children with Dr. Cormick" (twelve) and "Exact death date of Dr. Cormick" (30 December 1877).
+- Removed as working comment: "Tier B priority collateral"; "Tamar's branch is useful for explaining why two independent source types, the NYPL Burgess papers and the Cormick and Báb historiography, both orbit the Saginian surname"; "it did not compete with it".
+- Persian Wikipedia's 1822 and Tabriz for William are discussed on [William's page](../../people/william-cormick.md#evidence).
+- Navasargian's text names Tovmas Tovmasean near p. 173.
+- Uffindell for her later life: Minford Gardens in the 1881 census; passport in late October 1889, George's on 2 November 1889. Her death date is in a comment by Uffindell on the [Connections article](../../sources/corpus/william-cormick-connections/extracted.pdf.md).

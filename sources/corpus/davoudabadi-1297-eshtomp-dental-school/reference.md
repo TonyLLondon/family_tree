@@ -1,6 +1,6 @@
 # Cabinet minute — Dr Eshtomp and the guardhouse dental school, 3 Mehr 1297
 
-**Host:** Mehdi Davoudabadi, transcript of Council of Ministers decisions — [davoudabadi.ir/page/46927405](https://davoudabadi.ir/page/46927405)
+**Host:** Mehdi Davoudabadi, transcript of Council of Ministers decisions — [Mehdi Davoudabadi’s site](https://davoudabadi.ir/page/46927405)
 
 **Heading on the page:** اختصاص مبلغ یکهزار و سیصد تومان به دکتر اشتومپ جهت بنایی و مرمت قراولخانه دولتی جهت مدرسه دندانسازی
 

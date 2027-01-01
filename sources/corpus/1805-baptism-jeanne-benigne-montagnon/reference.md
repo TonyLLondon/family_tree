@@ -2,7 +2,7 @@
 
 ## Summary
 
-Jeanne Bénigne was born on **8 August 1805** and baptised at **Essertines** on **15 September 1805**. Her father is *of the commune of Le Vaud*. Her godparents were her mother's brother and sister, Jean Charles and Jeanne Bénigne Dumartheray.
+Jeanne Bénigne was born on **8 August 1805** and baptised at **Essertines** on **15 September 1805**. Her father is *of the commune "du Vaud"*. Read alone that suggests Le Vaud above Nyon, but the family's other entries point to Vaux-sur-Morges. Her godparents were her mother's brother and sister, Jean Charles and Jeanne Bénigne Dumartheray.
 
 ![Register entry](images/entry.jpg)
 

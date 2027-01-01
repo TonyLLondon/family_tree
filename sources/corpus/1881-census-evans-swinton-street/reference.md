@@ -1,6 +1,6 @@
 ## Summary
 
-Census schedule for the household of **[William Evans](../../../people/william-evans-i289.md)** and **[Dorothea Evans née Knecht](../../../people/dorothea-knecht.md)** at **3 Swinton Street, St Pancras**, enumerated **3 April 1881**. Two persons only: William (head, 24, brass founder, born Middlesex) and Dorothea (wife, 20, flower maker, born Islington). Their earliest known record as a married couple — no children yet.
+Census schedule for the household of **[William Evans](../../../people/william-evans-i289.md)** and **[Dorothea Evans née Knecht](../../../people/dorothea-knecht.md)** at **3 Swinton Street, St Pancras**, enumerated **3 April 1881**. Two persons only: William (head, 24, brass founder, born Marylebone, Middlesex) and Dorothea (wife, 20, flower maker, born Islington). Their earliest known record as a married couple — no children yet.
 
 **Files:** 1881-census-evans-household-swinton-street-st-pancras · [transcription](transcription.md)
 

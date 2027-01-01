@@ -1,7 +1,7 @@
 # Baptism of David Lewis — Briton Ferry, 7 January 1794
 
 **Source:** Glamorganshire Baptisms, pp. 28–29
-**FMP record:** [GBPRS/B/855394445/1](https://www.findmypast.co.uk/transcript?id=GBPRS/B/855394445/1)
+**Findmypast:** [record transcript](https://www.findmypast.co.uk/transcript?id=GBPRS/B/855394445/1)
 **FMP image:** GBPRS/WAL/4378237/00018
 
 ## Transcription (from FMP index)

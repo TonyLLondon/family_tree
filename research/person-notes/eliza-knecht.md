@@ -65,3 +65,7 @@ Record references, search logs and identifiers moved from the page, verbatim.
 - The 1901 census gives her birthplace as Ireland. The page says the 1871 Ireland entry is contradicted by the baptism record and does not mention the 1901 entry.
 - James Glasscock was 59 in 1851 (about 1792), against "b. ~1794" elsewhere on the page.
 - James George Glasscock was 19 in 1851 (about 1832), against "born about 1831".
+
+## Record references moved from the page, 1 January 2027
+
+- 1871 census: RG 10/263, folio 36, p. 67, schedule 316. 1901 census: RG 13/182, p. 15, schedule 100. 1851 census: HO 107/1541, p. 19, schedule 90.

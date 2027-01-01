@@ -44,3 +44,32 @@ Companion to [David Cushen](../../people/david-cushen.md). Record numbers, index
 ## Open questions (search notes)
 
 - David T's wife: "Death record not yet searched."
+
+## Corrected on 31 December 2026
+
+- Birth 28 July 1853 has no record. Ages 5 (1861), 15 (1871), 25 (1881), 34 (1891), 45 (1901) and 52 (death 1907) give about 1855.
+- 1881 age is 25 on the census. The page had 28.
+- "Irish Catholic migration": no record held gives the family's religion.
+- 1891: his daughter Margaret was "Messenger Iron Works" on the scan. The index has "Manager".
+- D. W. Cushen (killed 1915) would be David's nephew.
+
+## Evidence and open questions before the rewrite of 31 December 2026
+
+Kept for the record numbers. Where this differs from the page, the page is newer.
+
+### Open questions
+
+Patrick Cushen's relationship to Thomas is an open question. Both were from Ireland: Patrick (born about 1811) was an overman, and Thomas (born 1821, Cork) was a labourer. Patrick's daughter Anne married Patrick Walsh at the Royal Oak Inn, and Thomas married Ann Mainwaring. A Cork parish register might connect them.
+
+David T married in the second quarter of 1902. His wife is one of Morgan Jesse Spacey, Jane Elizabeth Murray or Catherine Healy. She died before 1911, leaving a daughter, Elizabeth, about 1904.
+
+### Evidence
+
+- 1881 census, 31 Pond Street, Caeharris: David Cushin (25, mason), wife Mary (27), daughters Margaret Ann (5) and Mary Jane (3), sons David Thos (1) and Ezekiel (0). [Image](../../media/docs/1881-census-david-cushin-household-pond-street-caeharris-rg11-5314.png).
+- 1891 census, Dowlais: David Cushen (34, bricklayer), wife Mary (36), 8 children. [Image](../../media/docs/1891-census-david-cushen-household-dowlais-rg12-4438.jpg).
+- 1901 census, 15 Pond Street, Dowlais: David "Cushion" (45, mason), wife Mary (47), daughters Catherine (18), Harriet (12), Ellen (12) and Theresa (8). [Image](../../media/docs/1901-census-david-cushion-household-pond-street-dowlais-rg13-5028.jpg).
+- Marriage index, first quarter 1876: David Cushin, Merthyr Tydfil. The index confirms the bride as Mary Morgan.
+- Death index, third quarter 1907: David Cushen, male, born about 1855, aged 52, Merthyr Tydfil. [Image](../../media/docs/gro-death-index-q3-1907-david-cushen-merthyr-tydfil.jpg).
+- 1911 census, 15 Pond Street, Dowlais: Mary Cushen (58, widow, head). David is absent (dead). Son David T (31, widower, labourer), daughter Theresa (19), Catherine (28) and son-in-law William Richards (30, loco fireman). [Image](../../media/docs/1911-census-mary-cushen-widow-pond-street-dowlais-rg14-32453.jpg).
+- 1881 census, 24 George Street (Royal Oak Inn), Penydarren: Patrick Cushen (70, widower, overman, Ireland), father-in-law to Patrick Walsh. [Image](../../media/docs/1881-census-patrick-cushen-royal-oak-penydarren-rg11-5315.jpg).
+- Marriage index, second quarter 1902: David Cushen, Merthyr Tydfil. The index lists the names "Morgan Jesse Spacey, Jane Elizabeth Murray, Catherine Healy." This is son David T (born about 1880), whose wife died before 1911. [Image](../../media/docs/gro-marriage-index-q2-1902-david-cushen-merthyr-tydfil.jpg).

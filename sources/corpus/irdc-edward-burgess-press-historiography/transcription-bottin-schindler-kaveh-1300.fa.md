@@ -1,7 +1,7 @@
 # *کاوه* ۱۳۰۰ — هوتوم شیندلر: برجیس صاحب و مسیو بوتن
 
-**IRDC:** [01M5ESHVDQS2YMGM8K7C8EK1PJ](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · **1300/03/18** · viewer p. **17**.  
-**Canonical issue PDF + verdict vs *Yadgar*:** [kaveh-1921-ns-y2-no6-schindler](../../kaveh-1921-ns-y2-no6-schindler/reference.md).  
+**IRDC:** [Iran Press Archive record](https://archive.irdc.ir/records/01M5ESHVDQS2YMGM8K7C8EK1PJ) · **1300/03/18** · viewer p. **17**.  
+**Canonical issue PDF + verdict vs *Yadgar*:** [kaveh-1921-ns-y2-no6-schindler](../kaveh-1921-ns-y2-no6-schindler/reference.md).  
 **Facsimile:** [kaveh-1300-p17-schindler-bottin.jpg](../../../media/docs/irdc-edward-burgess/kaveh-1300-p17-schindler-bottin.jpg)
 
 **IRDC search:** Latin `Bottin` → **20** results; **only this record** ties **Bottin** to **[Edward Burgess](../../../people/edward-burgess.md)**. Index: [bottin-irdc-search.md](bottin-irdc-search.md).

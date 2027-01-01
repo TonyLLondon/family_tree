@@ -1,66 +1,83 @@
 # Sirmione on Lake Garda — The Family's Axis Mundi
 
-Sirmione juts into Lake Garda like a finger: a narrow peninsula, barely four kilometres long, guarded at its neck by the thirteenth-century Scaliger castle. Beyond the castle gate the old town thins to a single road, flanked by olive trees and thermal springs, until it reaches the archaeological park of the so-called Grotte di Catullo — the remains of the largest Roman domestic villa in northern Italy. The peninsula sits at the meeting point of three regions — Lombardy, the Veneto, and the Trentino — and has drawn Italian industrialists, artists, and travellers since the Belle Époque. For the Lewis and Zerauschek families, Sirmione is the single place where every thread of the narrative crosses.
+Sirmione is a small town on a narrow peninsula in the south of Lake Garda, in northern Italy. [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md)'s father bought a villa there in 1943, and [David John Lewis](../people/david-john-lewis.md) was stationed there at the end of the war. It is where they met and married, where their first child was born, and where they are buried.
 
-## Villa Ester (pre-war–c. 1950)
+The peninsula is barely four kilometres long. The Scaliger castle, of the thirteenth century, guards its neck. Beyond the gate the old town thins to a single road among olive trees and hot springs. At the tip are the ruins called the Grotte di Catullo, the largest Roman private villa in northern Italy. Lombardy, the Veneto and the Trentino meet at the lake, and since the Belle Époque it has drawn industrialists, artists and travellers.
 
-[Antonio Zerauschek](../people/antonio-zerauschek.md) — trader, banker, cigarette and chocolate manufacturer in interwar Zara — acquired the **Villa Giannantoni** on the tip of the peninsula at **Via Caio Valerio Catullo 7**, overlooking the Grotte di Catullo. The Mantuan industrialist Giannantoni had built it around 1928 with mixed styles and Swiss-inspired sloping roofs; Antonio renamed it **Villa Ester** after his wife [Ester Addobbati](../people/ester-addobbati.md). The family used it as their Lake Garda retreat — summers and holidays, the children growing up between Zara's Adriatic light and Garda's Alpine calm. A [photograph of Fulvia on the loggia](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png) survives from this period: a young woman on the balustrade, framed by the open French doors and the park of conifers beyond.
+## Villa Ester (1943 to about 1948)
 
-The villa's ownership inscription on a 1940 book — *Al Congo con Brazzà*, "Fulvia Zerauschek, Villa Ester, Sirmione, Brescia" — captures the family's settled possession before the catastrophe.
+[Antonio Zerauschek](../people/antonio-zerauschek.md), Fulvia's father, made cigarettes and chocolate in Zara, on the Dalmatian coast. In July 1943 he looked at the Villa Giannantoni at Sirmione at ten in the morning, and by eight that evening he had bought it and paid for it. He wanted a house on the Italian mainland in case the war went badly.
 
-In **April 1948**, [Carlo Enrico Rivolta](../people/giuliana-zerauschek-rivolta.md) wrote from Sirmione to Fulvia in a long, witty letter — he, [Giuliana](../people/giuliana-zerauschek-rivolta.md), and baby Daniela were staying in the house with Antonio and Ester ("i nonni"), who planned to wave handkerchiefs from the windows as the young family flew past in a tourist seaplane over the lake. By then the villa's days in the family were numbered.
+The house stood at Via Caio Valerio Catullo 7, near the Roman ruins. Giannantoni, a manufacturer from Mantua, had built it in about 1928 in a mixture of styles, with sloping roofs in the Swiss manner. Antonio renamed it Villa Ester, after his wife [Ester Addobbati](../people/ester-addobbati.md).
 
-## The 1st Welch at Sirmione (December 1945)
+Weeks later it was their home. In September 1943 Italy surrendered, the Germans took Zara, and the family could not go back. Antonio wrote to Fulvia from Sirmione on 14 October.
+
+One [photograph shows Fulvia at the villa](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png), sitting on the low wall outside the open doors, with the conifers of the park beyond. A book of hers, *Al Congo con Brazzà*, printed in 1940, is inscribed "Fulvia Zerauschek, Villa Ester, Sirmione, Brescia".
+
+## The Welch Regiment arrives (1945)
 
 ![1st Battalion, The Welch Regiment on parade in Italy, c. 1945](../media/docs/david-john-lewis-war/1st-welch-battalion-parade-inspection-italy-c1945.jpg)
 
-After the German surrender in Italy on 2 May 1945, the **1st Battalion, The Welch Regiment** — part of 61st Infantry Brigade, 6th Armoured Division — moved through Austria and the Trieste border zone before being stationed at Sirmione. **Battalion Orders No. 113** (4 Dec 1945, Lt-Col D.L.C. Reynolds OBE commanding) were issued from Sirmione, formally announcing [David John Lewis](../people/david-john-lewis.md)'s **U.S. Silver Star** under "Honours and Awards."
+The German army in Italy surrendered on 2 May 1945. The 1st Battalion, The Welch Regiment, part of the 1st Guards Brigade in the 6th Armoured Division, moved on into Austria. In August it was sent to Sirmione, on its way to the war against Japan, which ended before it could go. Fulvia had written in her diary on 25 April: ["Partiti i Tedeschi"](../media/docs/fulvia-diary-1945-04-25-germans-left.jpg), the Germans have left. Villa Galletti, next door to Villa Ester, was taken over first by the Germans, then by the Americans and then by the Welsh. From one house to the other, Fulvia wrote, was *un salto*, a hop.
+
+David came with it. He was a miner's son from Aberdare who had fought in Sicily, on the Gothic Line and across the Po. On 4 December 1945 the battalion's orders of the day, no. 113, issued at Sirmione by Lt-Col D. L. C. Reynolds OBE, announced his U.S. Silver Star under "Honours and Awards". He was twenty-seven. Fulvia was twenty-two.
 
 ![Officers at mess, Italy, c. 1944 — David Lewis's wartime comrades](../media/docs/david-john-lewis-war/officers-mess-wartime-c1944.jpg)
 
 ![Three officers in an Italian garden, c. 1944](../media/docs/david-john-lewis-war/three-officers-italian-garden-c1944.jpg)
 
-It was here, on the peninsula where the Zerauscheks spent their summers, that the Welsh major met the Italian industrialist's daughter. [Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) was twenty-two, the family displaced from Zara by Allied bombing and Yugoslav confiscation; David was twenty-seven, a veteran of Sicily, Anzio, the Gothic Line, and the Po crossing.
+He was sent home in February 1946, and wrote to her by way of his friend Peter at the Villa Galletti. He got himself posted back, spent the summer there, and left at the end of July.
 
-Forty years later, Brigadier **O.G. Brooke CBE DSO**, David's former commanding officer, wrote from England: *"Wouldn't it be nice to escape from this filthy summer and escape to Sirmione?"* — the lakeside posting still resonated across the decades.
+Forty years later his old commanding officer, Brigadier O. G. Brooke CBE DSO, wrote to him from England: *"Wouldn't it be nice to escape from this filthy summer and escape to Sirmione?"*
 
-## Marriage and the corredo di nozze (October 1947)
+## A wedding and four parcels (autumn 1947)
 
-David returned to Sirmione after demobilisation to marry Fulvia. By mid-October 1947 the couple were at Sirmione preparing the **corredo di nozze** — the traditional Italian wedding trousseau — for export to England. An Italian customs declaration, stamped by the **Banca d'Italia at Brescia** on **15 October 1947**, names her as **"Sig. Fulvia Zerauschek sposata al Sig. David J. Lewis"** with a marriage certificate attached. The authorisation came from the **Ministero del Commercio con l'Estero** (protocol 521538/189/Z/1467, dated 8 October 1947).
+David was demobilised in November 1946 and went back to Bristol to finish his degree, which he took in June 1947. That autumn he returned to Sirmione and married Fulvia. They were married at the town hall on Monday [29 September 1947](../media/docs/david-john-lewis-diaries/diary-1947-september-28-october-4-married-municipio.jpg), which the family did not count, and in church on Sunday [5 October](../media/docs/david-john-lewis-diaries/diary-1947-october-5-11-married-in-church.jpg).
 
-The four parcels shipped to England encompassed everything a young Italian bride needed to set up house in Wales: a black fur coat, a silver fox jacket, three silk dresses, a tailleur, four pairs of shoes, two tennis rackets, five books, eight pairs of gloves, Italian silver and tea service, a **Marelli Fido** radio, carpets, and woollen mattresses. David signed the English-language declaration at Sirmione on 16 October — giving his address as **32 Pendarren Street, Aberdare, South Wales** — and had it notarised at the **British Consulate General, Milan** the next day.
+Her *corredo di nozze*, or trousseau, had to be declared to the Italian customs before it could go to England. The list was stamped by the Banca d'Italia at Brescia on 15 October 1947, with a marriage certificate attached. It names her as "Sig. Fulvia Zerauschek sposata al Sig. David J. Lewis". The ministry of foreign trade, the Ministero del Commercio con l'Estero, had given its permission on 8 October.
 
-From Sirmione and the British Consulate in Milan, the couple headed to Wales, then Bristol (where David resumed his degree), then the Colonial Service: Tripolitania, Northern Rhodesia, Zambia, and finally Sussex. They would not live in Italy again.
+There were four parcels. One was all clothes: a black fur coat, a silver fox jacket, three silk dresses, a tailored suit (*tailleur*), four pairs of shoes, four handbags, eight pairs of gloves, two tennis rackets and five books. Two held linen and things for the house, with fourteen pairs of sheets, thirteen tablecloths, thirty kitchen cloths, silver cutlery, a tea service and a coffee pot. The fourth held woollen mattresses, cushions and carpets. A Marelli Fido radio went too.
 
-## Villa Callas (December 1957)
+David signed the English version at Sirmione on 16 October, giving his address as 32 Pendarren Street, Aberdare, South Wales. The next day it was witnessed at the British Consulate General in Milan.
 
-In the immediate post-war years, Antonio sold the villa to **Angelo Marinoni**, a Veronese manufacturer of electric ovens. Marinoni in turn sold it in **December 1957** to **Comm. Giovanni Battista Meneghini**, who gave it to his wife **Maria Callas** — it became the famous **Villa Callas**.
+He taught for a short time in Wales and then joined the Colonial Service. It took the family to Tripolitania in Libya, then to Northern Rhodesia, which became Zambia. In later life they lived at Hove, in Sussex.
 
-A journalist from *La Settimana INCOM Illustrata*, **Savino Mariani**, visited on 21 April 1958 and left a vivid record. The article names Antonio directly as **"l'industriale zaratino Antonio Zerauschek, ora trasferitosi in quel di Firenze"** (the Zara industrialist, now relocated to the Florence area) — confirming the ownership chain: Giannantoni → Zerauschek → Marinoni → Meneghini/Callas. Callas arrived in a green olive Giulietta and spent three hours inspecting the restoration. Her first order had been *"Telefoni, telefoni"* — telephones in every room. Her second: *"Rose, rose."* The villa was registered in the cadastre as three floors including basement, twenty-one rooms, 780 square metres, with a park of 7,552 square metres. The family's physical magazine scans — seven pages including photographs of Callas on the villa steps and the restoration team — are the primary source for this account.
+Sirmione was still a family house for a little longer. In April 1948 [Giuliana](../people/giuliana-zerauschek-rivolta.md), Fulvia's sister, was staying there with her husband Carlo Enrico Rivolta and their baby Daniela. He wrote Fulvia a long, witty letter. The young family were to fly over the lake in a tourist seaplane, and *i nonni*, Antonio and Ester, planned to wave handkerchiefs from the windows. That year, on 3 October, David and Fulvia's first child, Valerie, was born at Sirmione.
 
-The full narrative: [Villa Ester — from the Zerauscheks to Maria Callas](../stories/zerauschek-villa-callas-sirmione.md).
+## Villa Callas (from 1957)
 
-## Burial (2000)
+Antonio sold the villa soon after the war to Angelo Marinoni of Verona, who made electric ovens. In December 1957 Marinoni sold it to Comm. Giovanni Battista Meneghini, who gave it to his wife, the soprano Maria Callas. It is still known as Villa Callas.
 
-David died on **22 August 2000** at Brighton and Hove. Fulvia followed four months later on **20 December 2000**. They are buried together at **Sirmione** — the place where the war ended and their life together began. Not far from the villa loggia where Fulvia had sat as a girl, and from the terrace where David had received his Silver Star notice fifty-five years earlier.
+Savino Mariani, of the magazine *La Settimana Incom Illustrata*, went to see it on 21 April 1958. The land register, he reported, gave it three floors including the basement, twenty-one rooms and 780 square metres, with a park of 7,552 square metres. Callas arrived in an olive-green Giulietta and spent three hours inspecting the work. Her first order had been *"Telefoni, telefoni"*, telephones in every room. Her second was *"Rose, rose"*.
+
+He named the earlier owners in turn, among them "l'industriale zaratino Antonio Zerauschek, ora trasferitosi in quel di Firenze", the manufacturer from Zara who had now moved to Florence. The whole tale is told in [Villa Ester to Villa Callas](../stories/zerauschek-villa-callas-sirmione.md).
+
+## The return (2000)
+
+David died in Hove on 22 August 2000. Fulvia died on 20 December, four months later. They were buried together at Sirmione. Her parents lie in Florence, in the cemetery of the Porte Sante.
+
+The burial at Sirmione is known from the family. No record of it has been found.
 
 ## Evidence
 
-- **Wedding trousseau customs declaration (15–17 Oct 1947):** [Customs151047-01.jpg](../media/docs/sirmione-villa-ester/Customs151047-01.jpg)–[04](../media/docs/sirmione-villa-ester/Customs151047-04.jpg), [Customs171047-01.jpg](../media/docs/sirmione-villa-ester/Customs171047-01.jpg), [Customs171047-02.jpg](../media/docs/sirmione-villa-ester/Customs171047-02.jpg).
-- **Original INCOM magazine scans (10 May 1958):** [INCOM100558-01.jpg](../media/docs/sirmione-villa-ester/INCOM100558-01.jpg)–[07](../media/docs/sirmione-villa-ester/INCOM100558-07.jpg) — *La Settimana INCOM Illustrata*, N. 19, Anno XI. Correspondent Savino Mariani. Web extract: [GBOpera article](../sources/corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/).
-- **Fulvia at Villa Ester (photo):** [media/docs/Fulvia Zerauschek at Villa Ester Sirmione.png](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png).
-- **Villa exterior (c. 1958):** [media/docs/Villa Ester Sirmione exterior c1958.png](../media/docs/Villa%20Ester%20Sirmione%20exterior%20c1958.png).
-- **Battalion Orders No. 113 (4 Dec 1945):** [DJ-BattOrd041245-01.jpg](../media/docs/david-john-lewis-war/service-history/DJ-BattOrd041245-01.jpg), [-02](../media/docs/david-john-lewis-war/service-history/DJ-BattOrd041245-02.jpg).
-- **Brigadier Brooke letter (23 Sep 1985):** [OGBrooke230985-01.jpg](../media/docs/david-john-lewis-war/letters/OGBrooke230985-01.jpg) — "Wouldn't it be nice to escape to Sirmione?"
-- **Carlo Enrico Rivolta to Fulvia (7 Apr 1948):** [CEFL070448-01.jpg](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-01.jpg), [-02](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-02.jpg) — seaplane, baby Daniela, Antonio and Ester waving handkerchiefs.
-- **Magazine clipping (c. 1959):** "Per Maria Callas questa villa è una catapecchia" — [scan](../media/docs/Villa%20Callas%20Sirmione%20magazine%20clipping%20catapecchia%20c1959.png) · [Italian transcript](../sources/corpus/villa-callas-catapecchia-magazine-c1959/transcription-villa-callas-catapecchia.it.md) · [English translation](../sources/corpus/villa-callas-catapecchia-magazine-c1959/translation-villa-callas-catapecchia.en.md).
-- **Zerauschek tomb, Cimitero delle Porte Sante, Florence:** [AZ&EZTomb-1973.jpg](../media/docs/zerauschek-family/San%20Miniato/Tomb/AZ%26EZTomb-1973.jpg) — Antonio and Ester are buried in Florence, but David and Fulvia chose Sirmione.
-- **NR Society condolence letters (2001):** [NRSoc290301.doc](../media/docs/david-john-lewis-personal/condolences-nr-society/NRSoc290301.doc) — Ivor confirms burial at Sirmione.
-- **Comune di Sirmione:** [Villa Callas point of interest](https://www.comune.sirmione.bs.it/it/point-of-interest/755430).
+- **The purchase, July 1943:** Fulvia's note in her album, [Certi Ricordi](../stories/certi-ricordi.md), on [the page about the villa](../media/docs/certi-ricordi/Nonna092.jpg). The same album describes Villa Galletti.
+- **Antonio's letter from Sirmione, 14 October 1943:** [image](../media/docs/correspondence/antonio-ester-to-fulvia/AZtoFZ141043.jpg).
+- **Fulvia at Villa Ester:** [photograph](../media/docs/Fulvia%20Zerauschek%20at%20Villa%20Ester%20Sirmione.png).
+- **Battalion Orders No. 113, 4 December 1945:** [page 1](../media/docs/david-john-lewis-war/service-history/DJ-BattOrd041245-01.jpg), [page 2](../media/docs/david-john-lewis-war/service-history/DJ-BattOrd041245-02.jpg).
+- **Brigadier Brooke's letter, 23 September 1985:** [image](../media/docs/david-john-lewis-war/letters/OGBrooke230985-01.jpg), [transcription](../sources/corpus/1985-brooke-lewis-letters/transcription.md).
+- **Customs declaration for the trousseau, 15–17 October 1947:** in Italian, [page 1](../media/docs/sirmione-villa-ester/Customs151047-01.jpg) to [page 4](../media/docs/sirmione-villa-ester/Customs151047-04.jpg); in English, [page 1](../media/docs/sirmione-villa-ester/Customs171047-01.jpg) and [page 2](../media/docs/sirmione-villa-ester/Customs171047-02.jpg). The ministry's permit is no. 521538/189/Z/1467. Full text: [Italian text](../sources/corpus/lewis-trousseau-customs-lists-1947/transcription.md) and [English](../sources/corpus/lewis-trousseau-customs-lists-1947/translation.en.md).
+- **Wedding date:** David's [diary for 1947](../sources/corpus/david-lewis-diaries-1934-1948/transcription.md).
+- **Carlo Enrico Rivolta to Fulvia, 7 April 1948:** [page 1](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-01.jpg), [page 2](../media/docs/correspondence/carlo-enrico-rivolta/CEFL070448-02.jpg).
+- ***La Settimana Incom Illustrata*, no. 19, year XI, 10 May 1958:** seven magazine pages, from [page 1](../media/docs/sirmione-villa-ester/INCOM100558-01.jpg) to [page 7](../media/docs/sirmione-villa-ester/INCOM100558-07.jpg), with pictures of Callas on the steps and of the restoration team; [the article as reprinted online by GBOpera](../sources/corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/).
+- **The villa from outside, about 1958:** [photograph](../media/docs/Villa%20Ester%20Sirmione%20exterior%20c1958.png).
+- ***Grazia*, 27 September 1959, "Per Maria Callas questa villa è una catapecchia":** [page](../media/docs/Villa%20Callas%20Sirmione%20magazine%20clipping%20catapecchia%20c1959.png), [Italian text](../sources/corpus/villa-callas-catapecchia-magazine-c1959/transcription-villa-callas-catapecchia.it.md), [English translation](../sources/corpus/villa-callas-catapecchia-magazine-c1959/translation-villa-callas-catapecchia.en.md). It says Meneghini had bought the house three years before. *Incom*, written nearer the time, says December 1957.
+- **Town of Sirmione:** [Villa Callas](https://www.comune.sirmione.bs.it/it/point-of-interest/755430).
+- **Deaths of David and Fulvia:** Ivor's letters to the organiser of the Northern Rhodesia reunion lunch, [29 March 2001](../media/docs/david-john-lewis-personal/condolences-nr-society/NRSoc290301.doc) and [17 April 2001](../media/docs/david-john-lewis-personal/condolences-nr-society/NRSoc170401.doc). The second gives both dates. Neither mentions the burial.
+- **Antonio and Ester's grave:** [photograph, cemetery of the Porte Sante, Florence](../media/docs/zerauschek-family/San%20Miniato/Tomb/AZ%26EZTomb-1973.jpg).
 
 ## Related
 
-- [Villa Ester — from the Zerauscheks to Maria Callas](../stories/zerauschek-villa-callas-sirmione.md) — full narrative
-- [David John Lewis](../people/david-john-lewis.md) · [Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) · [Antonio Zerauschek](../people/antonio-zerauschek.md)
-- [British Administration of Tripolitania](libya-tripolitania-british-administration.md) — David's first overseas posting, after Sirmione
-- [The Esuli Dalmati](esuli-dalmati-zara-exile.md) — the exile that cost the family Villa Ester
+- [Villa Ester to Villa Callas](../stories/zerauschek-villa-callas-sirmione.md)
+- [David John Lewis](../people/david-john-lewis.md), [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) and [Antonio Zerauschek](../people/antonio-zerauschek.md)
+- [The British administration of Tripolitania](libya-tripolitania-british-administration.md), David's first posting overseas
+- [The Esuli Dalmati](esuli-dalmati-zara-exile.md), on the exile from Zara

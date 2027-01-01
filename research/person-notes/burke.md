@@ -17,3 +17,7 @@
 
 - Her forename and family of origin. A marriage record for Thomas Lysaght and his wife would be needed. None is in the vault, and no Limerick register of this date has been identified.
 - Whether "Burke" is her maiden name or a label carried over from elsewhere in the tree. No source gives her name, so the tree's name fields are not changed here.
+
+## Added 31 December 2026
+
+- The questions about her first name, family and maiden name were taken off the page, which now says plainly that none is known.

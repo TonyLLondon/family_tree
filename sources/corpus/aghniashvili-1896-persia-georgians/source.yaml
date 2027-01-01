@@ -1,0 +1,15 @@
+id: aghniashvili-1896-persia-georgians
+title: "Lado Aghniashvili — Persia and the Georgians there (სპარსეთი და იქაური ქართველები), Tiflis 1896"
+remote:
+  webpage_url: https://dspace.nplg.gov.ge/handle/1234/30591
+  primary_pdf_url: https://dspace.nplg.gov.ge/bitstream/1234/30591/3/Sparseti_Da_Iqauri_Qartvelebi.pdf
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  sha256: d13f5dda7e2c3c1b082d6a22477f37dd40c8540854b22b27fcc780db46066dda
+  note: "National Parliamentary Library of Georgia, digital library Iverieli. 339 PDF pages; printed page = PDF page minus 9. Image scan with no text layer. original.pdf (300 MB) stays on this machine and is not in git."
+files:
+  original_pdf: original.pdf
+  reference: reference.md
+  transcription: transcription-david-saginashvili.ka.md
+  translation: translation-david-saginashvili.en.md

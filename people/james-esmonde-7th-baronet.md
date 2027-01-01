@@ -23,7 +23,6 @@ James was a cousin of the senior baronets, who had lived at Huntington Castle in
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I786** — union **F293**.
 
 ## Open questions
 

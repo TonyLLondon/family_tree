@@ -1,0 +1,12 @@
+id: garbin-devidovich-2012-dalmazia-nazione
+title: Garbin & de'Vidovich (2012) — Dalmazia Nazione, dictionary of notable Dalmatians (Zara; Simeone Gilberto Addobbati)
+kind: pdf
+remote:
+  primary_pdf_url: https://bibliotecairredentista.wordpress.com/wp-content/uploads/2014/02/daria-garbin-renzo-de-vidovich-dalmazia-nazione1.pdf
+fetches:
+- kind: pdf
+  at: '2026-12-31T05:30:00Z'
+  sha256: 57f68fd9f7d00dec4e12a673c05364b72e7e57ce1ef5b02eb10ae7f80dc562e9
+files:
+  original_pdf: original.pdf
+  reference: reference.md

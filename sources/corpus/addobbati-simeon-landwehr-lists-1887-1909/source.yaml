@@ -1,0 +1,44 @@
+id: addobbati-simeon-landwehr-lists-1887-1909
+title: Simeon Addobbati — k.k. Landwehr lists and Svoboda's Wiener Neustadt academy register, 1887–1909
+kind: image
+remote:
+  webpage_url: https://archive.org/details/dietheresianisc02svobgoog
+  other_urls:
+  - https://archive.org/details/dietheresianisc00svobgoog
+  - https://archive.org/details/schematismusder02landgoog
+  - https://archive.org/details/schematismusder01landgoog
+  - https://archive.org/details/schematismusder06landgoog
+  - https://archive.org/details/schematismusder04landgoog
+fetches:
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/svoboda-2-p564.jpg
+  sha256: 92dfb25573128c8d5abaa8a569e27fddb4fd18a3496f661363ef34eee2501e1d
+  remote_url: https://archive.org/download/dietheresianisc02svobgoog/page/n584.jpg
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/svoboda-3-p51.jpg
+  sha256: 5098aaa7ea1c31ca8cc61fe00364b3984a322895acc584cc298e2d2804665bca
+  remote_url: https://archive.org/download/dietheresianisc00svobgoog/page/n74.jpg
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/landwehr-1894-p376.jpg
+  sha256: 69cd3336e88bf20ff178b7768ac7412e03bec671667dcc8c08de3ed90e549685
+  remote_url: https://archive.org/download/schematismusder02landgoog/page/n383.jpg
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/landwehr-1900-p77.jpg
+  sha256: 152f4c80387af80dc7ff10897780a781b91e9b0f45e376722d6b09a15a6b05d8
+  remote_url: https://archive.org/download/schematismusder01landgoog/page/n90.jpg
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/landwehr-1904-lir11.jpg
+  sha256: f145a4c8ed99c11e8cdcb82657cdb6f84a82005622efafeee8333c5ea41b4a2e
+  remote_url: https://archive.org/download/schematismusder06landgoog/page/n364.jpg
+- kind: image
+  at: '2026-12-31T05:30:00Z'
+  repo_path: media/docs/addobbati-simeone-gilberto/landwehr-1908-p55.jpg
+  sha256: 8974d6c226a4a4755196dcea181679a827e1608caa3b238eb27e61570fb3a5f2
+  remote_url: https://archive.org/download/schematismusder04landgoog/page/n114.jpg
+files:
+  reference: reference.md

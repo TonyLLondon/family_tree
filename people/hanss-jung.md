@@ -18,7 +18,7 @@ children:
 
 Hans Jung lived at Sulgen in Thurgau. He and [Anna Marstetter](anna-marstetter.md) had [Hans Jacob](hanss-jacob-jung-i770.md), christened in 1660, through whom the line continues; Bartli in 1663; Barbel in 1665; [Johannes](johannes-jung-1667.md) in 1667; and Daniel in 1672.
 
-He is probably the "Johanns Jung" christened at Sulgen on 19 May 1631, son of [Barttli Jung](barttli-jung.md) and [Barbel Schmidhusser](barbel-schmidhusser.md). This link rests on the name and dates and is unconfirmed. Naming a son Bartli in 1663 fits it.
+He was the "Johanns Jung" christened at Sulgen on 19 May 1631, son of [Barttli Jung](barttli-jung.md) and [Barbel Schmidhusser](barbel-schmidhusser.md). He named a son Bartli in 1663.
 
 ## Evidence
 

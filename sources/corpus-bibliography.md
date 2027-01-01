@@ -12,28 +12,33 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [London Evening Standard, 17 December 1853 — Persia: Mr. Burgess and the Persian gazette](corpus/1853-london-evening-standard-persia-burgess-gazette/) — `1853-london-evening-standard-persia-burgess-gazette`
 - [Morpeth Herald, 21 March 1857 — Russia and the Trade with Persia: the Burgess trade route via Trebizond](corpus/1857-morpeth-herald-russia-trade-persia-burgess/) — `1857-morpeth-herald-russia-trade-persia-burgess`
 - [Globe, 13 October 1875 — The Shah of Persia's Physician: Queen grants licence to William Cormick](corpus/1875-globe-william-cormick-shah-physician/) — `1875-globe-william-cormick-shah-physician`
-- [1901 Census — Bottin household, Blomfield Road, Hammersmith, London](corpus/1901-census-bottin-household-hammersmith/) — `1901-census-bottin-household-hammersmith`
+- [1901 Census — Bottin household, Bloemfontein Road, Hammersmith, London](corpus/1901-census-bottin-household-hammersmith/) — `1901-census-bottin-household-hammersmith`
 - [Habl al-Matin (Tehran daily), 1907 — dentists' notices](corpus/1907-habl-al-matin-tehran-dentist-notices/) — `1907-habl-al-matin-tehran-dentist-notices`
 - [Marriage — Alice Jeanne Olga Bottin & Ladislas Majewski, 12 September 1914, Liège](corpus/1914-marriage-alice-bottin-liege/) — `1914-marriage-alice-bottin-liege`
 - [Indicateur vaudois 1921 — Stumpf-Bottin, Henriette](corpus/1921-indicateur-vaudois-stumpf-bottin/) — `1921-indicateur-vaudois-stumpf-bottin`
 - [Indicateur vaudois 1922 — Stumpf-Bottin, Henriette](corpus/1922-indicateur-vaudois-stumpf-bottin/) — `1922-indicateur-vaudois-stumpf-bottin`
 - [امیر کبیر و ایران (Fereydoun Adamiyat)](corpus/adamiyat-amir-kabir-va-iran/) — `adamiyat-amir-kabir-va-iran`
 - [Adrian OSullivan - Espionage and Counterintelligence in Occupied Persia Iran 2015 Palgrave sample](corpus/adrian-osullivan-espionage-and-counterintelligen-3234f4d10b/) — `adrian-osullivan-espionage-and-counterintelligen-3234f4d10b`
+- [Lado Aghniashvili — Persia and the Georgians there (სპარსეთი და იქაური ქართველები), Tiflis 1896](corpus/aghniashvili-1896-persia-georgians/) — `aghniashvili-1896-persia-georgians`
+- [The Catholicos Yeprem and Georgian fugitives in Persia, 1811 and 1815 (Acts of the Caucasian Archaeographic Commission, vols 4 and 5)](corpus/akak-catholicos-yeprem-georgian-fugitives/) — `akak-catholicos-yeprem-georgian-fugitives`
 - [Alam & Eghbal Mehran (2024) — Qajar support for Armenians subject to Echmiadzin](corpus/alam-eghbal-2024-qajar-armenians-echmiadzin/) — `alam-eghbal-2024-qajar-armenians-echmiadzin`
 - [La résidence de France en Iran](corpus/ambassade-france-iran-residence/) — `ambassade-france-iran-residence`
 - [Arash Khazeni - Tribes and Empire on the Margins of Nineteenth-Century Iran - UW Press](corpus/arash-khazeni-tribes-and-empire-on-the-margins-o-3d7bd7babf/) — `arash-khazeni-tribes-and-empire-on-the-margins-o-3d7bd7babf`
 - [Armen Saginian — Thank You, America & Americans (2022), ch. Who Was Dawood Khan Saginashvilli](corpus/armen-saginian-2022-thank-you-america-dawood-khan-chapter/) — `armen-saginian-2022-thank-you-america-dawood-khan-chapter`
 - [Armen Saginian — Thank You, America & Americans (2022), Gorgin Khan descendants (incl. Tamara Khanum)](corpus/armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter/) — `armen-saginian-2022-thank-you-america-gorgin-descendants-tamar-chapter`
 - [Armen Saginian — Thank You, America & Americans (2022), ch. Who Was My Father](corpus/armen-saginian-2022-thank-you-america-who-was-my-father-chapter/) — `armen-saginian-2022-thank-you-america-who-was-my-father-chapter`
+- [Notices of David Khan Saginian and his family in the Armenian press, 1853-1998](corpus/armenian-press-saginian-1858-1998/) — `armenian-press-saginian-1858-1998`
+- [Adolf Berzhe — Samson Yakovlev Makintsev and the Russian fugitives in Persia (Русская старина, vol. 15, 1876)](corpus/berzhe-1876-samson-khan-russian-fugitives/) — `berzhe-1876-samson-khan-russian-fugitives`
 - [Julien Bottin — Persian Ministry of War contract (French)](corpus/bottin-government-contract/) — `bottin-government-contract`
 - [A brief notice respecting the trade of the northern provinces of Persia, addressed to T. H. Villiers (1832)](corpus/brief-notice-trade-northern-provinces-persia-villiers/) — `brief-notice-trade-northern-provinces-persia-villiers`
+- [Travellers on the regiment of Russian deserters in Azerbaijan: Ker Porter (1822), Stuart (1854) and Perkins (1843)](corpus/british-travellers-persian-deserter-regiment/) — `british-travellers-persian-deserter-regiment`
 - [Burgess Anna and Fanny plate NYPL collection scan](corpus/burgess-anna-and-fanny-plate-nypl-collection-sca-34e01f8afe/) — `burgess-anna-and-fanny-plate-nypl-collection-sca-34e01f8afe`
 - [Charles Henry Burgess — Outlawry proclamations (1847–1848)](corpus/burgess-charles-henry-outlawry-1847/) — `burgess-charles-henry-outlawry-1847`
 - [The Burgess Persian Letters](corpus/burgess-persian-letters-full-volume/) — `burgess-persian-letters-full-volume`
 - [Burgess Persian Letters hardcover binding photos scan 2020-09-26](corpus/burgess-persian-letters-hardcover-binding-photos-4917265609/) — `burgess-persian-letters-hardcover-binding-photos-4917265609`
 - [Burgess Persian Letters related book pages Farsi scan 2020-10-02](corpus/burgess-persian-letters-related-book-pages-farsi-1cfe80be9e/) — `burgess-persian-letters-related-book-pages-farsi-1cfe80be9e`
 - [Burgess Persian Letters related book pages Farsi scan 2020-10-02 part 2](corpus/burgess-persian-letters-related-book-pages-farsi-2ad8043198/) — `burgess-persian-letters-related-book-pages-farsi-2ad8043198`
-- [Cemetery MI 1938 — Anna Burgess, widow of Edward Burgess, Tabriz](corpus/cemet-1938-anna-burgess-edward-tabriz/) — `cemet-1938-anna-burgess-edward-tabriz`
+- [Wright 1998 burial entry in IA cemetery compilation — Anna Burgess, buried Tehran](corpus/cemet-1938-anna-burgess-edward-tabriz/) — `cemet-1938-anna-burgess-edward-tabriz`
 - [Charles Burgess portrait PDF (brother of Edward; NYPL-related context)](corpus/charles-burgess-portrait-nypl-context/) — `charles-burgess-portrait-nypl-context`
 - [Connections BMC — Saginian interview](corpus/connectionsbmc-saginian-interview/) — `connectionsbmc-saginian-interview`
 - [Cormick family tree chart — William × Tamar DAOUDIAN (Persia branch in bold)](corpus/cormick-family-tree-chart-william-tamar-daoudian/) — `cormick-family-tree-chart-william-tamar-daoudian`
@@ -44,6 +49,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [David Yaghoubian - Ethnicity Identity and Nationalism in Iran](corpus/david-yaghoubian-ethnicity-identity-and-national-00eefee0c9/) — `david-yaghoubian-ethnicity-identity-and-national-00eefee0c9`
 - [Denis Wright — The English Amongst the Persians (Heinemann, 1977), chapter excerpt](corpus/denis-wright-english-amongst-persians-burgess/) — `denis-wright-english-amongst-persians-burgess`
 - [Early trade of the northern provinces of Persia (document)](corpus/early-trade-northern-provinces-persia-document/) — `early-trade-northern-provinces-persia-document`
+- [Eastwick, Journal of a Diplomate's Three Years' Residence in Persia (1864), vol. 1 p. 193 — Armenian burial-ground, Tabriz](corpus/eastwick-1864-tabriz-armenian-burial-ground/) — `eastwick-1864-tabriz-armenian-burial-ground`
 - [Vaqaye'-e Ettefaqiyeh (1851–1861) and the Education of the Iranian Nation in the Middle of the Nineteenth Century](corpus/ebrahimian-vaqaye-ettefaqiyeh-dissertation-2020/) — `ebrahimian-vaqaye-ettefaqiyeh-dissertation-2020`
 - [Eghbal Mehran, Alam and Avagyan (2025) — Iranian Armenians in the Iran-Russia Wars](corpus/eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran/) — `eghbal-alam-avagyan-2025-iran-russia-wars-matenadaran`
 - [en-wikipedia-edward-burgess-merchant](corpus/en-wikipedia-edward-burgess-merchant/) — `en-wikipedia-edward-burgess-merchant`
@@ -51,6 +57,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Étienne Stump × Henriette Bottin — FamilySearch marriage search (Dec 2026)](corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/) — `etienne-stump-henriette-bottin-fs-marriage-search-2026`
 - [FO correspondence index 1929 — Saginian / Cormick K13255](corpus/fo-index-1929-saginian-cormick-k13255/) — `fo-index-1929-saginian-cormick-k13255`
 - [Gabriele Yonan - Lest We Perish - Christian Assyrians Turkey and Persia 1996](corpus/gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3/) — `gabriele-yonan-lest-we-perish-christian-assyrian-29dd440fa3`
+- [Burgess of Groby Lodge, Leicestershire: catalogue entries for deeds and wills, 1711–1807](corpus/groby-lodge-burgess-deeds/) — `groby-lodge-burgess-deeds`
 - [Henderson Burgess-Stump Family Tree (spreadsheet)](corpus/henderson-burgess-stump-family-tree/) — `henderson-burgess-stump-family-tree`
 - [Fanny Burgess Bottin Timeline 1854–1938](corpus/henderson-fbb-timeline/) — `henderson-fbb-timeline`
 - [Encyclopaedia Iranica: Ardashir Mirza](corpus/iranica-ardashir-mirza/) — `iranica-ardashir-mirza`
@@ -66,12 +73,15 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Friends' register index: Ayrey, Braithwaite, Airey, Burgess and Grave, Westmorland and Leicester](corpus/kendal-friends-ayrey-braithwaite-index/) — `kendal-friends-ayrey-braithwaite-index`
 - [Khazeni Tribes Empire Iran Test](corpus/khazeni-tribes-empire-iran-test/) — `khazeni-tribes-empire-iran-test`
 - [مطبوعات دولتی ایران در عصر قاجار (Kianfar, Payām-e Baharestān 1388)](corpus/kianfar-1388-matbuat-dowlaty-qajar/) — `kianfar-1388-matbuat-dowlaty-qajar`
+- [Krugov and Nechitailov, The Persian Army in the Wars with Russia 1796-1828, and Pylkov, The Russian Regiment of the Shah's Guard: David and Zaal Saginov](corpus/krugov-nechitailov-persian-army-saginov/) — `krugov-nechitailov-persian-army-saginov`
 - [Lady Mary Sheil, Glimpses of Life and Manners in Persia (1856), Ch. 13 — newspaper passage](corpus/lady-sheil-glimpses-persia-ch13/) — `lady-sheil-glimpses-persia-ch13`
 - [Lior Sternfeld - Reclaiming Their Past Jewish History in Iran Pahlavi early revolution - UT Austin dissertation 2014](corpus/lior-sternfeld-reclaiming-their-past-jewish-hist-bc02d32469/) — `lior-sternfeld-reclaiming-their-past-jewish-hist-bc02d32469`
 - [london-gazette-1870-white-1st-foot](corpus/london-gazette-1870-white-1st-foot/) — `london-gazette-1870-white-1st-foot`
 - [London Gazette, 1 January 1938 — Gerald Sebastian White OBE, 1938 New Year Honours](corpus/london-gazette-1938-white-obe/) — `london-gazette-1938-white-obe`
 - [Maeda 2019 - Lives of the Enikolopians: David and Zaal Saginean flight to Iran](corpus/maeda-2019-enikolopians-saginian-flight/) — `maeda-2019-enikolopians-saginian-flight`
+- [Roin Metreveli — The Georgian Historical and Ethnographic Society: historical outline, materials (საქართველოს საისტორიო და საეთნოგრაფიო საზოგადოება), Tbilisi 1982](corpus/metreveli-1982-georgian-society-saginian-portrait/) — `metreveli-1982-georgian-society-saginian-portrait`
 - [Sergey Minasyan (2003) — The Role of Armenians in the Persian Army in the First Half of the 19th Century](corpus/minasyan-2003-role-armenians-persian-army/) — `minasyan-2003-role-armenians-persian-army`
+- ["Solomon Khan Saginian (1845-1913)", obituary signed Haykazun, Mshak (Tiflis), no. 215, 29 September 1913 (old style), p. 3](corpus/mshak-1913-solomon-khan-saginian-obituary/) — `mshak-1913-solomon-khan-saginian-obituary`
 - [Alice Navasargian 2012 - Armenia highlands, Garden of Eden, ancient history (part 3 of 3)](corpus/navasargian-2012-armenia-highlands-garden-eden-part3/) — `navasargian-2012-armenia-highlands-garden-eden-part3`
 - [Alice Navasargian 2012 - Indo-European language family tree and Armenia illustrated (part 1 of 3)](corpus/navasargian-2012-armenia-indo-european-part1/) — `navasargian-2012-armenia-indo-european-part1`
 - [Alice Navasargian 2012 - Armenians in Iran biographies, Djulfa merchants (part 2 of 3)](corpus/navasargian-2012-armenians-iran-djulfa-part2/) — `navasargian-2012-armenians-iran-djulfa-part2`
@@ -94,12 +104,14 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [NYPL Burgess collection — Henderson bulletin PDF (cover/summary)](corpus/nypl-burgess-bulletin-pdf/) — `nypl-burgess-bulletin-pdf`
 - [O'Brien / Roche — offline curl captures (01–15)](corpus/obrien-roche-url-offline-captures/) — `obrien-roche-url-offline-captures`
 - [Andreas Onnerfors - Freemasonry and Fraternalism in the Middle East](corpus/onnerfors-freemasonry-fraternalism-middle-east/) — `onnerfors-freemasonry-fraternalism-middle-east`
+- [Arpi Manukian, Armenians and the Majles, from the Constitution to the fall of the Qajars (Payman 48, summer 2009): the Saginian passage](corpus/payman-2009-manukian-armenians-majles/) — `payman-2009-manukian-armenians-majles`
 - [Peyman: Sergey Minasyan, The Role of Armenians in the Iranian Army (Persian translation)](corpus/payman-minasyan-role-armenians-iranian-army/) — `payman-minasyan-role-armenians-iranian-army`
 - [Peyman: Garun Sarkisian, Armenians in the course of the Iranian Constitutional Revolution](corpus/payman-sarkisian-armenians-iran-constitutional/) — `payman-sarkisian-armenians-iran-constitutional`
 - [Persian-language research: portrait labelled Portrait of Tamar Saginian (attribution)](corpus/persia-tamar-saginian-portrait-persian-research/) — `persia-tamar-saginian-portrait-persian-research`
 - [The Portfolio (1836) — Charles Burgess, Brief Notice on northern Persia trade, addressed to T. H. Villiers](corpus/portfolio-1836-burgess-brief-notice-persia-villiers/) — `portfolio-1836-burgess-brief-notice-persia-villiers`
 - [Proche-Orient chrétien 1972 — Daoud Khan Saginian / Séguinoff (excerpt)](corpus/proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/) — `proche-orient-chretien-1972-daoud-khan-saginian-seguinoff`
 - [Harvard Women's Worlds — Iran-i naw year 1 no. 25, 6 Ramadan 1327, p. 2 clipping](corpus/qajarwomen-iran-i-naw-1327-issue-25/) — `qajarwomen-iran-i-naw-1327-issue-25`
+- [The Bahaduran, the battalion of Russian deserters in Persia, 1802-1839: Berzhe, Albrant, Kibovskii and others](corpus/russian-deserter-battalion-persia/) — `russian-deserter-battalion-persia`
 - [تاریخ جراید و مجلات ایران جلد ۱ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol1/) — `sadre-hashemi-jarayed-iran-vol1`
 - [تاریخ جراید و مجلات ایران جلد ۲ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol2/) — `sadre-hashemi-jarayed-iran-vol2`
 - [تاریخ جراید و مجلات ایران جلد ۳ (محمد صدرهاشمی)](corpus/sadre-hashemi-jarayed-iran-vol3/) — `sadre-hashemi-jarayed-iran-vol3`
@@ -123,18 +135,24 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Sir Denis Wright — Burials and Memorials of the British in Persia](corpus/wright-burials-british-in-persia/) — `wright-burials-british-in-persia`
 - [Sir Denis Wright — Burials and Memorials in Persia (further notes)](corpus/wright-burials-british-in-persia-further-notes/) — `wright-burials-british-in-persia-further-notes`
 - [Ethnicity, Identity, and the Development of Nationalism in Iran](corpus/yaghoubian-2014-ethnicity-identity-nationalism-iran/) — `yaghoubian-2014-ethnicity-identity-nationalism-iran`
+- [Zora (Sohrab) Saginian (1883-1970): his novels The Spectators and Our Tabriz, from library and bibliography records](corpus/zora-saginian-novels/) — `zora-saginian-novels`
 
 ## Zara / Dalmatia / DAZD
 
-- [Marriage register — Francesco Lanfranchi & Francesca Doriceo, 4 June 1707, Zadar (Zara)](corpus/1707-marriage-lanfranchi-doriceo-zara/) — `1707-marriage-lanfranchi-doriceo-zara`
+- [Pietro Plarinò of Zara — baptism 1707, parents' marriage 1699, sister Angela 1705, death 1747](corpus/1707-baptism-pietro-plarino-zara/) — `1707-baptism-pietro-plarino-zara`
+- [Marriage register — Francesco Lanfranchi & Francesca Doriceo, 8 June 1707, Zadar (Zara)](corpus/1707-marriage-lanfranchi-doriceo-zara/) — `1707-marriage-lanfranchi-doriceo-zara`
 - [Baptism register — Regina Margaritta Lanfranchi, born 26 December 1715 (emergency baptism 2 January 1716; entered 3 March 1716), Duomo di Zara](corpus/1715-birth-margherita-lanfranchi-zara/) — `1715-birth-margherita-lanfranchi-zara`
+- [Coltelli and Missinese at Zara — marriage 1710, baptism of Antonio Coltelli, 1717, and the two families' children, 1707–1726](corpus/1717-baptism-antonio-coltelli-zara/) — `1717-baptism-antonio-coltelli-zara`
 - [Marriage register — D. Daniele Addobbati & Margherita Lanfranchi, 22 November 1730, Zadar (Zara)](corpus/1730-marriage-addobbati-lanfranchi-zara/) — `1730-marriage-addobbati-lanfranchi-zara`
-- [Marriage register — Pietro Plarinò & Margherita Canova, 19 October 1732, Zadar (Zara)](corpus/1732-marriage-plarino-canova-zara/) — `1732-marriage-plarino-canova-zara`
+- [Marriage register — Pietro Plarinò & Margherita Canova, 19 February 1732, Zadar (Zara)](corpus/1732-marriage-plarino-canova-zara/) — `1732-marriage-plarino-canova-zara`
 - [Baptism register — Maddalena Plarinò, born 4 [Jun?] 1736, baptized [8?] [Jun?] 1736, Duomo di Zara](corpus/1736-birth-maddalena-plarino-zara/) — `1736-birth-maddalena-plarino-zara`
 - [Baptism register — Anzolo Alloisio (Luigi) Addobbati, born 1 October 1744, baptized November 1744, Zadar (Zara)](corpus/1744-baptism-luigi-addobbati-zara/) — `1744-baptism-luigi-addobbati-zara`
 - [Death register — Margherita Lanfranchi (Addobbati), early 1749, Zadar (Zara)](corpus/1749-death-margherita-lanfranchi-addobbati-zara/) — `1749-death-margherita-lanfranchi-addobbati-zara`
+- [Baptism of Pietro Paolo Coltelli, born 23 October 1750, and his marriage to Perina Sandri, 21 June 1777, Zara](corpus/1750-baptism-pietro-paolo-coltelli-zara/) — `1750-baptism-pietro-paolo-coltelli-zara`
+- [Giacomo Sandri at Zara — marriages 1734 and 1752; baptisms of Cattarina, 1753, and Perina, 1755](corpus/1752-marriage-sandri-grandis-zara/) — `1752-marriage-sandri-grandis-zara`
 - [Marriage register — Simeone Guiseppe Boara & Maria Teresa Robustella, 29 October 1763, Zadar (Zara)](corpus/1763-marriage-boara-robustella-zara/) — `1763-marriage-boara-robustella-zara`
-- [Marriage register — Luigi Addobbati & Maddalena Plarinò, p. 163, 4 April 1766, Zadar (Zara)](corpus/1766-marriage-addobbati-plarino-zara/) — `1766-marriage-addobbati-plarino-zara`
+- [Marriage register — Luigi Addobbati & Maddalena Plarinò, p. 163, 26 April 1766, Zadar (Zara)](corpus/1766-marriage-addobbati-plarino-zara/) — `1766-marriage-addobbati-plarino-zara`
+- [Baptism register — Vincenzo Giovanni Domenico Valentino Addobbati, born 30 January 1776, ceremonies 24 March 1781, Zara](corpus/1776-birth-vincenzo-addobbati-zara/) — `1776-birth-vincenzo-addobbati-zara`
 - [Marriage register — Paletta × Pettessich, 1776, Zadar (Zara)](corpus/1776-marriage-paletta-pettessich-zara/) — `1776-marriage-paletta-pettessich-zara`
 - [Marriage register — Castellanich × Paletta, 1796, Zadar (Zara)](corpus/1796-marriage-castellanich-paletta-zara/) — `1796-marriage-castellanich-paletta-zara`
 - [Birth register — Anastasia Castellanich, Zadar (Zara), 1799](corpus/1799-birth-anastasia-castellanich-zara/) — `1799-birth-anastasia-castellanich-zara`
@@ -142,31 +160,47 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Marriage register — Giuseppe Rovaro Brizzi & Anastasia Castellanich, 25 August 1821, Zadar (Zara)](corpus/1821-marriage-rovaro-brizzi-castellanich-zara/) — `1821-marriage-rovaro-brizzi-castellanich-zara`
 - [Birth register — Gerarda Maria (Geralda) Rovaro Brizzi, Entry 107, 12 July 1825, Zadar (Zara)](corpus/1825-birth-geralda-rovaro-brizzi-zara/) — `1825-birth-geralda-rovaro-brizzi-zara`
 - [Marriage register — Pietro Paolo Addobbati & Gerarda (Geralda) Rovero Brizzi, 26 October 1845, Zadar (Zara)](corpus/1845-marriage-addobbati-rovaro-brizzi-zara/) — `1845-marriage-addobbati-rovaro-brizzi-zara`
+- [Simeone Boara and Lucia Bozich, Zara: marriage 1846 and her death 1847](corpus/1846-marriage-boara-bozich-zara/) — `1846-marriage-boara-bozich-zara`
 - [Marriage register — Simeone Vincenzo Boara & Vittoria Elisa Carobbi, 8 August 1849, Sv. Šime, Zadar (Zara)](corpus/1849-marriage-boara-carobbi-zara/) — `1849-marriage-boara-carobbi-zara`
 - [Birth register — Antonio Giacomo Vincenzo Zerauschek, 15 March 1850, Zadar (Zara)](corpus/1850-birth-antonio-zerauschek-sr-zara/) — `1850-birth-antonio-zerauschek-sr-zara`
 - [Marriage register — Giuseppe (Biagio) Zerauschek & Antonia Maria Guerino, 24 August 1850, Zadar (Zara)](corpus/1850-marriage-zerauschek-guerino-zara/) — `1850-marriage-zerauschek-guerino-zara`
+- [Death register — Marianna Carobbi née Billicich, 24 April 1860, Zara](corpus/1860-death-marianna-billicich-zara/) — `1860-death-marianna-billicich-zara`
+- [Birth register — twins Ottilia and Alfonso Boara, 14 April 1865, Zara](corpus/1865-birth-ottilia-alfonso-boara-zara/) — `1865-birth-ottilia-alfonso-boara-zara`
 - [Death register — Casimiro Carobbi, 5 April 1866, Zadar (Zara)](corpus/1866-death-casimiro-carobbi-zara/) — `1866-death-casimiro-carobbi-zara`
 - [Marriage register — Antonio Zerauschek (sr.) & Anna Herenda, Entry N. 8, 26 January 1878, Pago (Pag)](corpus/1878-marriage-zerauschek-herenda-pag/) — `1878-marriage-zerauschek-herenda-pag`
 - [Birth / baptism register — Antonio Carlo Giovanni Battista Zerauschek, 24 June 1889 (bapt. 1 Jan 1890), Zadar (Zara)](corpus/1889-birth-antonio-zerauschek-jr-zara/) — `1889-birth-antonio-zerauschek-jr-zara`
 - [Marriage register — Pietro Pio Addobbati & Ottilia Anna Vincenza Boara, Entry N. 8, 12 February 1890, Basilica Metropolitana di Zara](corpus/1890-marriage-addobbati-boara-zara/) — `1890-marriage-addobbati-boara-zara`
+- [Death register — Simeone Boara, 3 April 1896, Zara](corpus/1896-death-simeone-boara-zara/) — `1896-death-simeone-boara-zara`
+- [Death register — Vittoria Boara née Carobbi, 11 December 1902, Zara](corpus/1902-death-vittoria-carobbi-zara/) — `1902-death-vittoria-carobbi-zara`
 - [Addobbati 1803 genealogies — online search outcome (29 Dec 2026)](corpus/addobbati-1803-genealogies-search/) — `addobbati-1803-genealogies-search`
-- [Simeon(e) Addobbati — Kriegsarchiv / ÖStA typescript excerpts, Zara 1926 letter, grave (PNG)](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `addobbati-simeone-oesta-kriegsarchiv-excerpts`
+- [Storia della formazione del Reggimento Reale Dalmata, 1806–1814 — campaign diary certified by Colonel Lorot, published by Simeone Gilberto Addobbati (Zara: Artale, 1899); reprint of 1935–36](corpus/addobbati-reggimento-reale-dalmata-1899/) — `addobbati-reggimento-reale-dalmata-1899`
+- [Simeon Addobbati — k.k. Landwehr lists and Svoboda's Wiener Neustadt academy register, 1887–1909](corpus/addobbati-simeon-landwehr-lists-1887-1909/) — `addobbati-simeon-landwehr-lists-1887-1909`
+- [Simeone Addobbati as historian — Pisani (1893) and von Hubka (1904), cited pages](corpus/addobbati-simeone-historian-1893-1904/) — `addobbati-simeone-historian-1893-1904`
+- [Simeon(e) Addobbati — Kriegsarchiv Vienna, service letter of 20 December 1968 (3 pp.), and grave](corpus/addobbati-simeone-oesta-kriegsarchiv-excerpts/) — `addobbati-simeone-oesta-kriegsarchiv-excerpts`
+- [Zara registers — children of Daniele and Lorenzo Addobbati, 1731–1760, and marriages 1749, 1752, 1775](corpus/addobbati-zara-registers-1731-1775/) — `addobbati-zara-registers-1731-1775`
+- [Almanacco provinciale della Dalmazia, 1825 and 1834 — Vincenzo Addobbati at the Court of Appeal](corpus/almanacco-provinciale-dalmazia-1825-1834/) — `almanacco-provinciale-dalmazia-1825-1834`
 - [Antonio Zerauschek obituary — ZARA (A.N.D.A.Z.), Apr–May 1973](corpus/andaz-zara-1973-antonio-zerauschek-obituary/) — `andaz-zara-1973-antonio-zerauschek-obituary`
+- [Letters from Antonio and Ester Zerauschek to their daughter Fulvia, 1936-1972](corpus/antonio-ester-letters-to-fulvia-1936-1972/) — `antonio-ester-letters-to-fulvia-1936-1972`
 - [ARHiNET — Općina Nin (fond HR-DAZD-12), Državni arhiv u Zadru](corpus/arhinet-hr-dazd-12-opcina-nin/) — `arhinet-hr-dazd-12-opcina-nin`
 - [Baedeker, Austria-Hungary (1911): Zara town plan](corpus/baedeker-1911-austria-hungary/) — `baedeker-1911-austria-hungary`
 - [DAZD — Boara × Carobbi marriage (Sv. Šime, 8 Aug 1849)](corpus/boara-carobbi-sv-sime-marriage-1849/) — `boara-carobbi-sv-sime-marriage-1849`
+- [Zara registers — children of Simeone Boara and Vittoria Carobbi, 1850–1886](corpus/boara-children-zara-registers/) — `boara-children-zara-registers`
+- [Letters from Bruno and Giulietta Zerauschek, 1991-1994](corpus/bruno-giulietta-zerauschek-letters-1991-1994/) — `bruno-giulietta-zerauschek-letters-1991-1994`
 - [Celić — Zadarsko plemstvo i građanstvo početkom francuske uprave u Dalmaciji (Radovi HAZU Zadar, 2014)](corpus/celic-zadarsko-plemstvo-francuska-uprava/) — `celic-zadarsko-plemstvo-francuska-uprava`
 - [Certi Ricordi — Zerauschek-Addobbati family history scrapbook](corpus/certi-ricordi-zerauschek-addobbati/) — `certi-ricordi-zerauschek-addobbati`
 - [Dalbello — Gli albori consolari italiani (mentions I.R. postal assistant, Venetian civic families in Dalmatia)](corpus/dalbello-consular-italiani-spalato/) — `dalbello-consular-italiani-spalato`
 - [DAZD HR-DAZD-31 Bilježnici Zadra — series 129, Giovanni Grisogono de Franceschi (1768–1824), from the 2022 inventory](corpus/dazd-31-grisogono-de-franceschi/) — `dazd-31-grisogono-de-franceschi`
 - [DAZD HR-DAZD-342 — Obitelj Addobbati family fonds inventory (1732–1930)](corpus/dazd-addobbati-family-fonds/) — `dazd-addobbati-family-fonds`
+- [State Archives in Zadar — where the staff papers of the Court of Appeal at Zara survive, 1798–1839](corpus/dazd-court-of-appeal-zara-papers/) — `dazd-court-of-appeal-zara-papers`
 - [DAZD HR-DAZD-355 — Obitelj Filippi (analytical inventory)](corpus/dazd-hr-dazd-355-filippi-family/) — `dazd-hr-dazd-355-filippi-family`
 - [DAZD HR-DAZD-497 — Obitelj Petricioli (analytical inventory)](corpus/dazd-hr-dazd-497-petricioli-family/) — `dazd-hr-dazd-497-petricioli-family`
 - [DAZD HR-DAZD-31 — Notaries of Zadar inventory (includes Angelo Daniele Addobbati 1806–1831)](corpus/dazd-notaries-zadar/) — `dazd-notaries-zadar`
 - [DAZD — Obavijesna pomagala (finding aids index)](corpus/dazd-obavijesna-pomagala-index/) — `dazd-obavijesna-pomagala-index`
 - [Difesa Adriatica — Antonio Zerauschek obituary (1973, scan)](corpus/difesa-adriatica-1973-zerauschek-obituary/) — `difesa-adriatica-1973-zerauschek-obituary`
+- [Ester Addobbati: travel papers, cards and the employees' tribute, 1943-1972](corpus/ester-addobbati-passes-tribute-1943-1972/) — `ester-addobbati-passes-tribute-1943-1972`
 - [Fulvia Zerauschek — family history memoir to Peter Martin Lewis (18 & 24 Sep 1996)](corpus/famhist-nonna-memoir-1996/) — `famhist-nonna-memoir-1996`
 - [FamilySearch Family Tree — Addobbati of Zadar](corpus/fs-tree-addobbati-zadar/) — `fs-tree-addobbati-zadar`
+- [Garbin & de'Vidovich (2012) — Dalmazia Nazione, dictionary of notable Dalmatians (Zara; Simeone Gilberto Addobbati)](corpus/garbin-devidovich-2012-dalmazia-nazione/) — `garbin-devidovich-2012-dalmazia-nazione`
 - [Gazzetta Ufficiale (1931-01-30) — Bellini-Zerauschek cognome reduction, Zara](corpus/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-cognome/) — `gazzetta-ufficiale-1931-01-30-bellini-zerauschek-cognome`
 - [Gazzetta Ufficiale (1932-12-14) — Peristeridis, Manifattura Zaratina, Zara](corpus/gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina/) — `gazzetta-ufficiale-1932-12-14-peristeridis-manifattura-zaratina`
 - [Gazzetta Ufficiale (1933-10-31) — Manifattura Zaratina rename, Zara](corpus/gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename/) — `gazzetta-ufficiale-1933-10-31-manifattura-zaratina-rename`
@@ -188,6 +222,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [History Walks Venice — Citizen of the Republic of Venice (cittadini overview)](corpus/historywalks-venetian-citizenship/) — `historywalks-venetian-citizenship`
 - [Kero & Bobanović (2023) — Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi](corpus/hrcak-kero-bobanovic-2023-franceschi/) — `hrcak-kero-bobanovic-2023-franceschi`
 - [ITS / IRO displaced persons file — Riccardo Zerauschek family, Trieste (1951)](corpus/its-iro-riccardo-zerauschek-1951/) — `its-iro-riccardo-zerauschek-1951`
+- [Postcards and inscribed photographs of Fulvia Zerauschek and David Lewis, 1946-1967](corpus/lewis-courtship-postcards-1946-1947/) — `lewis-courtship-postcards-1946-1947`
+- [Peričić (2000) — Neki Dalmatinci – generali stranih vojski (Dalmatian generals in foreign armies, Zadar)](corpus/pericic-2000-dalmatinci-generali/) — `pericic-2000-dalmatinci-generali`
 - [Il Piccolo (1914-01-01) — Luxardo & Antonio Zerauschek, Zara](corpus/piccolo-1914-01-01-zerauschek-luxardo-ad/) — `piccolo-1914-01-01-zerauschek-luxardo-ad`
 - [Il Piccolo 1923-09-12 — Francesco Addobbati, Zara (IA OCR)](corpus/piccolo-1923-09-12-francesco-addobbati-zara/) — `piccolo-1923-09-12-francesco-addobbati-zara`
 - [Il Piccolo (Trieste) — A. Zerauschek Zara business notice, 27 October 1923](corpus/piccolo-1923-10-27-zerauschek-zara-ad/) — `piccolo-1923-10-27-zerauschek-zara-ad`
@@ -207,6 +243,15 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Ca' Foscari — Venetian cittadini originari: Libro d'Argento, Maggior Consiglio rules (open-access chapter)](corpus/venetian-cittadini-originari-ch3/) — `venetian-cittadini-originari-ch3`
 - [Viella download — urban-elites.pdf](corpus/viella-urban-elites-download/) — `viella-urban-elites-download`
 - [FOTO FELJTON Zadar je imao najslađu tvornicu čokolade Ausonia (Zadarski tjednik, 2024)](corpus/zadarskitjednik-ausonia-tvornica-cokolade/) — `zadarskitjednik-ausonia-tvornica-cokolade`
+- [Zara almanac for 1813 and Gazzetta di Zara, February 1839 — officials, notaries, and the vacant clerk's post](corpus/zara-almanac-1813-gazzetta-1839/) — `zara-almanac-1813-gazzetta-1839`
+- [Zara civil registers, 1812 and 1813–1814 — Addobbati entries and the siege weeks](corpus/zara-civil-registers-1812-1814/) — `zara-civil-registers-1812-1814`
+- [National guard of Zara under French rule, 1810–1813 — printed account and archive search](corpus/zara-national-guard-1810-1813/) — `zara-national-guard-1810-1813`
+- [Zara, parish of San Simeone — deaths of Vincenzo Addobbati (1839) and Vincenza Coltelli (1851)](corpus/zara-san-simeone-deaths-1839-1851/) — `zara-san-simeone-deaths-1839-1851`
+- [Zerauschek family letters, 1948-1995](corpus/zerauschek-family-letters-1948-1995/) — `zerauschek-family-letters-1948-1995`
+- [Letters from Roberto and Lily Zerauschek to Fulvia, 1947-1964, and newspaper cuttings](corpus/zerauschek-roberto-lily-letters-1947-1974/) — `zerauschek-roberto-lily-letters-1947-1974`
+- [Fulvia and Giuliana: a wager, cards and papers, 1941-1997](corpus/zerauschek-sisters-papers-1941-1997/) — `zerauschek-sisters-papers-1941-1997`
+- [Letters about Roberto Zerauschek's will, 1965-1968](corpus/zerauschek-will-letters-1965-1968/) — `zerauschek-will-letters-1965-1968`
+- [Znanstvena knjižnica Zadar — manuscript catalogue cards for the Addobbati papers and the Lorot diary (Ms. 130, 205, 382)](corpus/zkzd-addobbati-manuscript-cards/) — `zkzd-addobbati-manuscript-cards`
 
 ## Ireland / Lewis charts / Obolensky
 
@@ -250,8 +295,10 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Registry of Deeds Index Project: Gubbins and Lysaught name sets (Limerick)](corpus/deeds-index-name-sets-limerick-gubbins-lysaught/) — `deeds-index-name-sets-limerick-gubbins-lysaught`
 - [donnelly-roches-lords-fermoy-1936](corpus/donnelly-roches-lords-fermoy-1936/) — `donnelly-roches-lords-fermoy-1936`
 - [Edward Spencer England, Select Marriages, 1538–1973 - AncestryLibrary.com](corpus/edward-spencer-england-select-marriages-15381973-05808ceb11/) — `edward-spencer-england-select-marriages-15381973-05808ceb11`
+- [Enright and Casey of Monkstown, County Cork: register entries, 1829 to 1920](corpus/enright-casey-monkstown-1829-1920/) — `enright-casey-monkstown-1829-1920`
 - [Catherine Enright: birth and parents search, with the 1892 Monkstown marriage register](corpus/enright-catherine-1871-search-2026/) — `enright-catherine-1871-search-2026`
 - [The History of Limerick, Ecclesiastical, Civil, and Military](corpus/ferrar-history-limerick-1787/) — `ferrar-history-limerick-1787`
+- [Fitzwilliam of Sprotborough, Aldwark and Mablethorpe, and the Warenne earls: printed pedigrees, wills and charters](corpus/fitzwilliam-of-sprotborough-pedigree/) — `fitzwilliam-of-sprotborough-pedigree`
 - [G. G. Gubbins, Memoirs of the Gubbins' Family (Limerick, 1891)](corpus/gubbins-memoirs-1891/) — `gubbins-memoirs-1891`
 - [Ireland Census 1901](corpus/ireland-census-1901-34e603dc32/) — `ireland-census-1901-34e603dc32`
 - [irishpapermoney-thomas-roche-limerick-bank](corpus/irishpapermoney-thomas-roche-limerick-bank/) — `irishpapermoney-thomas-roche-limerick-bank`
@@ -393,7 +440,9 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [army-medical-department-half-pay-register](corpus/army-medical-department-half-pay-register/) — `army-medical-department-half-pay-register`
 - [Burke, Dormant and Extinct Peerages (1866), pp. 204 and 561](corpus/burke-extinct-peerages-1866-fitzgerald/) — `burke-extinct-peerages-1866-fitzgerald`
 - [fibis-jubbulpore](corpus/fibis-jubbulpore/) — `fibis-jubbulpore`
+- [The FitzGeralds, Earls of Kildare](corpus/fitzgerald-earls-of-kildare/) — `fitzgerald-earls-of-kildare`
 - [Great Britain Naval Intelligence - Handbook of Mesopotamia vol. 1](corpus/great-britain-naval-intelligence-handbook-mesopotamia-vol1/) — `great-britain-naval-intelligence-handbook-mesopotamia-vol1`
+- [The kings of Leinster, down to the FitzGeralds of Dromana](corpus/kings-of-leinster-to-dromana/) — `kings-of-leinster-to-dromana`
 - [Major David Lewis Silver Star](corpus/major-david-lewis-silver-star-3cb536e3d7/) — `major-david-lewis-silver-star-3cb536e3d7`
 - [maltaramc-maunsell-thomas](corpus/maltaramc-maunsell-thomas/) — `maltaramc-maunsell-thomas`
 - [maltaramc-obrien-henry-joseph](corpus/maltaramc-obrien-henry-joseph/) — `maltaramc-obrien-henry-joseph`
@@ -430,10 +479,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1735-baptism-margaretha-jung-sulgen](corpus/1735-baptism-margaretha-jung-sulgen/) — `1735-baptism-margaretha-jung-sulgen`
 - [Savigny marriage register: Borel and Cardinaux, 26 January 1735](corpus/1735-marriage-borel-cardinaux-savigny/) — `1735-marriage-borel-cardinaux-savigny`
 - [Aubonne baptism register: Jean François Louis Montagnon, baptised 25 May 1737](corpus/1737-baptism-jean-francois-louis-montagnon-aubonne/) — `1737-baptism-jean-francois-louis-montagnon-aubonne`
-- [1742-baptism-hans-conrad-haag-hüttwilen](corpus/1742-baptism-hans-conrad-haag-hüttwilen/) — `1742-baptism-hans-conrad-haag-hüttwilen`
+- [1742-baptism-hans-conrad-haag-huettwilen](corpus/1742-baptism-hans-conrad-haag-huettwilen/) — `1742-baptism-hans-conrad-haag-huettwilen`
 - [Lutry baptism register: Jeanne Elisabeth Borel, 12 August 1742](corpus/1742-baptism-jeanne-elisabeth-borel-lutry/) — `1742-baptism-jeanne-elisabeth-borel-lutry`
 - [Aubonne burial register: Jeane Marechal, 11 July 1742](corpus/1742-burial-jeane-marechal-montagnon-aubonne/) — `1742-burial-jeane-marechal-montagnon-aubonne`
 - [1743-baptism-margaretha-freyenmuth-wigoltingen](corpus/1743-baptism-margaretha-freyenmuth-wigoltingen/) — `1743-baptism-margaretha-freyenmuth-wigoltingen`
+- [Baptism register — Giovanni Battista Carobbi, 16 August 1745, Segna (Senj)](corpus/1745-baptism-giovanni-battista-carobbi-segna/) — `1745-baptism-giovanni-battista-carobbi-segna`
 - [Gimel baptism register: Jean Nicolas Dumartheray, January 1745](corpus/1745-baptism-jean-nicolas-dumartheray/) — `1745-baptism-jean-nicolas-dumartheray`
 - [1745-burial-francois-louis-montagnon-aubonne](corpus/1745-burial-francois-louis-montagnon-aubonne/) — `1745-burial-francois-louis-montagnon-aubonne`
 - [Baptism index: Eliza Romley, Whitgift, 11 June 1746](corpus/1746-baptism-eliza-romley-whitgift/) — `1746-baptism-eliza-romley-whitgift`
@@ -460,7 +510,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Baptism — William Morgan, Llywel, 15 September 1795](corpus/1795-baptism-william-morgan-llywel/) — `1795-baptism-william-morgan-llywel`
 - [Baptism index: James Coolbear, Essex, 28 September 1798](corpus/1798-baptism-james-coolbear-essex/) — `1798-baptism-james-coolbear-essex`
 - [Wills and administrations index: Christopher Knight of Brickfield, 1799 and 1814](corpus/1799-1814-probate-christopher-knight-brickfield/) — `1799-1814-probate-christopher-knight-brickfield`
-- [1803-burial-hans-conrad-haag-hüttwilen](corpus/1803-burial-hans-conrad-haag-hüttwilen/) — `1803-burial-hans-conrad-haag-hüttwilen`
+- [1803-burial-hans-conrad-haag-huettwilen](corpus/1803-burial-hans-conrad-haag-huettwilen/) — `1803-burial-hans-conrad-haag-huettwilen`
 - [Gimel baptism register: Jeanne Bénigne Montagnon, born 8 August 1805](corpus/1805-baptism-jeanne-benigne-montagnon/) — `1805-baptism-jeanne-benigne-montagnon`
 - [Aubonne marriage, 17 May 1805 — Louis Montagnon and Jeanne Françoise Dumartheray](corpus/1805-marriage-montagnon-dumartheray-aubonne/) — `1805-marriage-montagnon-dumartheray-aubonne`
 - [1807-burial-margaretha-jung-sulgen](corpus/1807-burial-margaretha-jung-sulgen/) — `1807-burial-margaretha-jung-sulgen`
@@ -473,7 +523,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Christening — John Griffiths, Llywel, 4 February 1816](corpus/1816-christening-john-griffiths-llywel/) — `1816-christening-john-griffiths-llywel`
 - [1817-burial-jean-louis-montagnon](corpus/1817-burial-jean-louis-montagnon/) — `1817-burial-jean-louis-montagnon`
 - [Gimel death register: Jeanne Elisabeth Borel, 15 January 1817](corpus/1817-death-jeanne-elisabeth-borel/) — `1817-death-jeanne-elisabeth-borel`
-- [Baptism index: Norry Buckly, Iveleary, 9 April 1819](corpus/1819-baptism-norry-buckley-iveleary/) — `1819-baptism-norry-buckley-iveleary`
+- [Baptism: Norry Buckly, Iveleary, 9 April 1819](corpus/1819-baptism-norry-buckley-iveleary/) — `1819-baptism-norry-buckley-iveleary`
 - [Bedfordshire marriage index: William Fensom and Ann Brown, 14 June 1821](corpus/1821-marriage-fensom-brown/) — `1821-marriage-fensom-brown`
 - [Marriage index: James Coolbear and Elizabeth Rand, 16 May 1822](corpus/1822-marriage-coolbear-rand-essex/) — `1822-marriage-coolbear-rand-essex`
 - [Marriage of Thomas Morgan and Charlotte Davies, 5 July 1823, Aberystruth](corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/) — `1823-marriage-thomas-morgan-charlotte-davies-aberystruth`
@@ -495,7 +545,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1841 Census — Morgan household, Coedevan, Llanfairarybryn](corpus/1841-census-morgan-household-llanfairarybryn/) — `1841-census-morgan-household-llanfairarybryn`
 - [1841 Census — Pope household, Cranbrook, Kent](corpus/1841-census-pope-cranbrook/) — `1841-census-pope-cranbrook`
 - [1841 Census — Thomas Morgan household, Nantyglo, Aberystruth](corpus/1841-census-thomas-morgan-household-nantyglo-ho107-742/) — `1841-census-thomas-morgan-household-nantyglo-ho107-742`
-- [Marriage index: Michl Shea and Norry Buckley, 23 February 1841](corpus/1841-marriage-shea-buckley-cork/) — `1841-marriage-shea-buckley-cork`
+- [Marriage: Michl Shea and Norry Buckley, Kilmichael, 23 February 1841](corpus/1841-marriage-shea-buckley-cork/) — `1841-marriage-shea-buckley-cork`
 - [Valuation Office book: Mathew Esmonde White, 19 Chapel Lane, Carlow, 1841](corpus/1841-valuation-white-chapel-lane-carlow/) — `1841-valuation-white-chapel-lane-carlow`
 - [Carlow Catholic baptism index: William White, 29 September 1843, and siblings, 1837-1845](corpus/1843-baptism-william-white-carlow/) — `1843-baptism-william-white-carlow`
 - [Essex marriage index: George Coobear and Ann Gridley, 7 July 1844](corpus/1844-marriage-coolbear-gridley/) — `1844-marriage-coolbear-gridley`
@@ -515,6 +565,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1851 Census — Thomas Cushin household, Caeharris, Merthyr Tydfil](corpus/1851-census-thomas-cushin-household-dowlais/) — `1851-census-thomas-cushin-household-dowlais`
 - [1851 Census — Thomas Morgan household, Ivy Cottages, Aberystruth](corpus/1851-census-thomas-morgan-household-aberystruth-ho107-2447/) — `1851-census-thomas-morgan-household-aberystruth-ho107-2447`
 - [Richard Webb × Charlotte Willoughby marriage, St Paul's Cray, 7 Jun 1851](corpus/1851-st-pauls-cray-marriage-webb-willoughby/) — `1851-st-pauls-cray-marriage-webb-willoughby`
+- [Hezekiah Morgan and Jane Thomas of Dowlais — marriage, 1853, and censuses, 1851–1901 (index entries)](corpus/1853-marriage-hezekiah-morgan-jane-thomas-dowlais/) — `1853-marriage-hezekiah-morgan-jane-thomas-dowlais`
 - [GRO Death Index — Ellen Cushan, Q4 1855, Merthyr Tydfil](corpus/1855-death-ellen-cushan-merthyr/) — `1855-death-ellen-cushan-merthyr`
 - [Iveleary RC baptism: Cornelius Shea, 19 September 1856](corpus/1856-baptism-cornelius-shea-iveleary/) — `1856-baptism-cornelius-shea-iveleary`
 - [Birth register — Anna Petronilla Erenda Or Marzo, 14 February 1859, Pag](corpus/1859-birth-anna-herenda-pag/) — `1859-birth-anna-herenda-pag`
@@ -566,6 +617,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Larceny — Thomas Cushen, tramping labourer](corpus/1884-merthyr-express-thomas-cushen-larceny/) — `1884-merthyr-express-thomas-cushen-larceny`
 - [Burial — Sarah Morgan, St Fagan's, Aberdare, 27 June 1887](corpus/1887-burial-sarah-morgan-aberdare/) — `1887-burial-sarah-morgan-aberdare`
 - [GRO Death Index — Thomas Cushen, Q3 1889, Merthyr Tydfil](corpus/1889-death-thomas-cushen-merthyr/) — `1889-death-thomas-cushen-merthyr`
+- [Islington Gazette, 3 September 1889 — George W. Knecht, secretary, League of the Cross, St John's, Islington](corpus/1889-islington-gazette-george-w-knecht-league-of-the-cross/) — `1889-islington-gazette-george-w-knecht-league-of-the-cross`
 - [Journal d'Yverdon, July 1889 — death of Marguerite Jaccard](corpus/1889-journal-yverdon-marguerite-jaccard-death/) — `1889-journal-yverdon-marguerite-jaccard-death`
 - [1890-birth-abraham-cerpa-chanco](corpus/1890-birth-abraham-cerpa-chanco/) — `1890-birth-abraham-cerpa-chanco`
 - [1891 Census of England & Wales — Glan Road, Aberdare (David Lewis household, schedule 41)](corpus/1891-census-aberdare-david-lewis/) — `1891-census-aberdare-david-lewis`
@@ -616,6 +668,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1939 Register — Coolbear household, 28 Crown Mansions, Holloway](corpus/1939-register-coolbear-household-islington/) — `1939-register-coolbear-household-islington`
 - [1939 Register — Alfred and Annie Evans, 37 Oldershaw Road, Holloway](corpus/1939-register-evans-alfred-islington/) — `1939-register-evans-alfred-islington`
 - [1939 Register — Dorothea Evans, 61 Theberton Street, Islington](corpus/1939-register-evans-dorothea-islington/) — `1939-register-evans-dorothea-islington`
+- [1939 Register — White household, 6 Sheen Gate Gardens, East Sheen](corpus/1939-register-white-household-east-sheen/) — `1939-register-white-household-east-sheen`
 - [Carmel (C.M.) — Mr. Samuel Lewis resigns financial secretary](corpus/1940-aberdare-leader-carmel-samuel-lewis-resigns/) — `1940-aberdare-leader-carmel-samuel-lewis-resigns`
 - [Caedraw School's New Head / Other Posts — Merthyr Express, 21 February 1948](corpus/1948-merthyr-express-david-lewis-quakers-yard/) — `1948-merthyr-express-david-lewis-quakers-yard`
 - [Y.P. Societies Open New Session — Carmel (Trecynon) tea](corpus/1949-aberdare-leader-carmel-trecynon-yps-tea/) — `1949-aberdare-leader-carmel-trecynon-yps-tea`
@@ -626,12 +679,15 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [1977 — Buxton Advertiser — 'Blooming', Fulvia Lewis trophy](corpus/1977-buxton-advertiser-fulvia-lewis-britain-in-bloom/) — `1977-buxton-advertiser-fulvia-lewis-britain-in-bloom`
 - [1983 — Lurgan Mail — Keep Britain Tidy Fulvia Lewis Trophy](corpus/1983-lurgan-mail-fulvia-lewis-trophy/) — `1983-lurgan-mail-fulvia-lewis-trophy`
 - [St. Andrews Citizen, 15 July 1983 — Blooming Britain: Mr David Lewis, Director General, KBT](corpus/1983-st-andrews-citizen-blooming-britain-david-lewis/) — `1983-st-andrews-citizen-blooming-britain-david-lewis`
+- [Letters between David Lewis and Brigadier O. G. Brooke, 1985](corpus/1985-brooke-lewis-letters/) — `1985-brooke-lewis-letters`
 - [Dundee Courier, 12 April 1985 — David J Lewis, Director General KBT, visits Dundee](corpus/1985-dundee-courier-david-lewis-kbt-tayside/) — `1985-dundee-courier-david-lewis-kbt-tayside`
 - [1987 — Bury Free Press — Bury St Edmunds wins Fulvia Lewis Trophy](corpus/1987-bury-free-press-fulvia-lewis-trophy/) — `1987-bury-free-press-fulvia-lewis-trophy`
 - [2020-10-01 Sartip David Sakinian](corpus/2020-10-01-sartip-david-sakinian-172b364799/) — `2020-10-01-sartip-david-sakinian-172b364799`
 - [2020-10-01 Sartip David Sakinian 2](corpus/2020-10-01-sartip-david-sakinian-2-c6ecff59d2/) — `2020-10-01-sartip-david-sakinian-2-c6ecff59d2`
 - [Baptism of David Lewis, Aberavon, 11 August 1857](corpus/aberavon-baptism-david-lewis-1857/) — `aberavon-baptism-david-lewis-1857`
 - [abraham-cerpa-birth-1890](corpus/abraham-cerpa-birth-1890/) — `abraham-cerpa-birth-1890`
+- [Akty, sobrannye Kavkazskoyu arkheograficheskoyu kommissieyu, vol. 7 (Tiflis, 1878): letters of 1828 on the Armenians who left Tabriz](corpus/akak-7-tabriz-armenians-1828/) — `akak-7-tabriz-armenians-1828`
+- [Akty, sobrannye Kavkazskoi arkheograficheskoi komissiei (ed. Ad. Berzhe) — Davud Saginov, vol. 8 (1881) pp. 902–903 and 907–908, and vol. 5 (1873) preface](corpus/akak-berzhe-davud-saginov/) — `akak-berzhe-davud-saginov`
 - [ana-maria-gonzalez-death-1888](corpus/ana-maria-gonzalez-death-1888/) — `ana-maria-gonzalez-death-1888`
 - [Burial of Anna Margaretha Jung, wife of Hans Ulrich Altwigg, Sulgen, 8 December 1762](corpus/anna-margaretha-jung-altwigg-burial-1762/) — `anna-margaretha-jung-altwigg-burial-1762`
 - [anna-margaretha-jung-baptism-1731](corpus/anna-margaretha-jung-baptism-1731/) — `anna-margaretha-jung-baptism-1731`
@@ -641,6 +697,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Betham abstract: will of Christopher Henry Knight of Brickfield, 1792, proved 1799](corpus/betham-abstract-knight-christopher-henry-1799/) — `betham-abstract-knight-christopher-henry-1799`
 - [Betham's abstract of the will of Philip Stackpole of Killicornan, Co. Clare, 1715](corpus/betham-abstract-stackpole-philip-1715/) — `betham-abstract-stackpole-philip-1715`
 - [Birthplaces: William Grindlay, William Fensom, Lenard Brown](corpus/birthplaces-grindlay-fensom-brown-2026/) — `birthplaces-grindlay-fensom-brown-2026`
+- [Boara surname sheet by the heraldry firm Araldis](corpus/boara-araldis-heraldry-sheet/) — `boara-araldis-heraldry-sheet`
+- [The Braoses and King John](corpus/braose-and-king-john/) — `braose-and-king-john`
 - [Printed pedigrees: Butler of Ormond, Bohun and Edward I](corpus/butler-bohun-edward-i-pedigrees/) — `butler-bohun-edward-i-pedigrees`
 - [Las mujeres víctimas de la dictadura prisioneras en el Estadio Nacional: Conózca en exclusiva los nombres de 405 detenidas en el principal coliseo deportivo en 1973](corpus/cambio21-405-mujeres-estadio-nacional-2018/) — `cambio21-405-mujeres-estadio-nacional-2018`
 - [Somers Town neighbourhood planning meeting minutes — Helia Evans (Ossulston TRA), 5 Mar 2012](corpus/camdencen-somerstown-neighbourhood-planning-2012-03-05/) — `camdencen-somerstown-neighbourhood-planning-2012-03-05`
@@ -653,19 +711,42 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Chanco catalog 14290 — digitized register coverage (Nov 2026)](corpus/chanco-fs-register-coverage-2026/) — `chanco-fs-register-coverage-2026`
 - [Chanco civil registry index — Cerpa × González / Garrido marriages (1900, 1909)](corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/) — `chanco-index-cerpa-gonzalez-marriages-1900-1909`
 - [Chanco index pass — Francisco Cerpa & Ana Delia González (Nov 2026)](corpus/chanco-index-pass-francisco-ana-2026/) — `chanco-index-pass-francisco-ana-2026`
+- [Bishop Grigor Chiftchian — James Greenfield, the Maralan cemetery and the Tabriz church register (2014)](corpus/chiftchian-2014-greenfield-maralan-cemetery/) — `chiftchian-2014-greenfield-maralan-cemetery`
 - [chile-cerpa-line-extension-2026](corpus/chile-cerpa-line-extension-2026/) — `chile-cerpa-line-extension-2026`
 - [Chilean ESCOBAR Family Line Extension: Zoraida Escobar to Pablo Escobar (1746-present)](corpus/chile-escobar-lineage-extension-2026/) — `chile-escobar-lineage-extension-2026`
 - [Francisco Cerpa × Ana Delia González Torres — Chanco marriage index 1909 (entry 59)](corpus/chile-francisco-cerpa-marriage-1909/) — `chile-francisco-cerpa-marriage-1909`
 - [Chilean GONZÁLEZ Family Line Extension: Ana González to José González (1740s-present)](corpus/chile-gonzalez-lineage-extension-2026/) — `chile-gonzalez-lineage-extension-2026`
 - [chile-perez-line-extension-2026](corpus/chile-perez-line-extension-2026/) — `chile-perez-line-extension-2026`
 - [Chanco — Santiago Cerpa × Emperatriz Garrido cluster (I348 parent lead)](corpus/chile-santiago-cerpa-chanco-2026/) — `chile-santiago-cerpa-chanco-2026`
+- [Guram Chkhaidze — The State Museum of Georgia (საქართველოს სახელმწიფო მუზეუმი), Tbilisi 2003](corpus/chkhaidze-2003-state-museum-georgia/) — `chkhaidze-2003-state-museum-georgia`
 - [Essex marriage index: Joseph Charles George Coolbear and Susan Alice Hume, 1889](corpus/coolbear-marriage-1889-joseph-charles-george-hume/) — `coolbear-marriage-1889-joseph-charles-george-hume`
+- [The counts of Anjou](corpus/counts-of-anjou/) — `counts-of-anjou`
 - [Search for the wife of Philip Stacpole (Christian or Jane Creagh): printed sources read and not reached](corpus/creagh-stacpoole-wife-search-2026-12-29/) — `creagh-stacpoole-wife-search-2026-12-29`
+- [The Problem of Imperial Defence: David John Lewis's Bristol essay](corpus/david-lewis-bristol-essay-imperial-defence-1947/) — `david-lewis-bristol-essay-imperial-defence-1947`
+- [David Lewis's Congo papers, 1959 to 1961](corpus/david-lewis-congo-papers-1960-1961/) — `david-lewis-congo-papers-1960-1961`
+- [David Lewis's diaries, 1934, 1936 and 1947-48](corpus/david-lewis-diaries-1934-1948/) — `david-lewis-diaries-1934-1948`
+- [David Lewis's diaries, 1950 and 1951](corpus/david-lewis-diaries-1950-1951/) — `david-lewis-diaries-1950-1951`
+- [David Lewis's diaries, 1952 and 1953](corpus/david-lewis-diaries-1952-1953/) — `david-lewis-diaries-1952-1953`
+- [David Lewis's diaries, 1954 and 1955](corpus/david-lewis-diaries-1954-1955/) — `david-lewis-diaries-1954-1955`
+- [David Lewis's diaries, 1956 and 1957](corpus/david-lewis-diaries-1956-1957/) — `david-lewis-diaries-1956-1957`
+- [David Lewis's diaries, 1958 and 1959](corpus/david-lewis-diaries-1958-1959/) — `david-lewis-diaries-1958-1959`
+- [David Lewis's diaries, 1960 and 1961](corpus/david-lewis-diaries-1960-1961/) — `david-lewis-diaries-1960-1961`
+- [David Lewis's diaries, 1962 and 1963](corpus/david-lewis-diaries-1962-1963/) — `david-lewis-diaries-1962-1963`
+- [David Lewis's diaries, 1964 and 1965](corpus/david-lewis-diaries-1964-1965/) — `david-lewis-diaries-1964-1965`
+- [David Lewis's diaries, 1966, 1967 and 1968](corpus/david-lewis-diaries-1966-1968/) — `david-lewis-diaries-1966-1968`
+- [David Lewis's Northern Rhodesia Government letters, 1951 to 1969](corpus/david-lewis-northern-rhodesia-government-letters-1951-1969/) — `david-lewis-northern-rhodesia-government-letters-1951-1969`
+- [David Lewis's Northern Rhodesia letters, 1954 to 1995](corpus/david-lewis-northern-rhodesia-letters-1954-1995/) — `david-lewis-northern-rhodesia-letters-1954-1995`
+- [David Lewis's war diaries, 1940 and 1942](corpus/david-lewis-war-diaries-1940-1942/) — `david-lewis-war-diaries-1940-1942`
+- [Letters about David Lewis's war, 1943-1996](corpus/david-lewis-war-letters-1943-1996/) — `david-lewis-war-letters-1943-1996`
+- [David Lewis's letters to and from the Zambian Government, 1964 to 1970](corpus/david-lewis-zambian-government-letters-1964-1970/) — `david-lewis-zambian-government-letters-1964-1970`
 - [Registry of Deeds Index Project: Christopher Knight](corpus/deeds-index-knight-brickfield/) — `deeds-index-knight-brickfield`
+- [From Diarmait Mac Murchada back to Brian Boru](corpus/diarmait-to-brian-boru/) — `diarmait-to-brian-boru`
+- [The dukes of Brittany, back to 990](corpus/dukes-of-brittany-to-990/) — `dukes-of-brittany-to-990`
 - [dumartheray-borel-maternal-extension-2026](corpus/dumartheray-borel-maternal-extension-2026/) — `dumartheray-borel-maternal-extension-2026`
 - [Dumin & Chikovani 1998 — Князья Сагиновы (Сагинашvili) excerpt](corpus/dumin-1998-georgian-princes-saginov/) — `dumin-1998-georgian-princes-saginov`
 - [early-montagnon-montard-lineage-1550s-1630s](corpus/early-montagnon-montard-lineage-1550s-1630s/) — `early-montagnon-montard-lineage-1550s-1630s`
 - [Abolhassan Ebtehaj — Khaterat ( خاطرات ابوالحسن ابتهاج )](corpus/ebtehaj-khatirat-abolhassan/) — `ebtehaj-khatirat-abolhassan`
+- [Eleanor of Provence's family, back to Emperor Henry IV, Poland and Kyiv](corpus/eleanor-of-provence-to-henry-iv/) — `eleanor-of-provence-to-henry-iv`
 - [Carl Engel, Descriptive Catalogue of the Musical Instruments in the South Kensington Museum (1874)](corpus/engel-south-kensington-musical-instruments-1874/) — `engel-south-kensington-musical-instruments-1874`
 - [تحلیل گفتمانی اصلاحات امیرکبیر در متون منتخب روزنامه وقایع اتفاقیه](corpus/ensani-2014-discourse-amir-kabir-vaqaye/) — `ensani-2014-discourse-amir-kabir-vaqaye`
 - [Esmonde of Ballynastragh: Cokayne, DNB and Burke (The Peerage)](corpus/esmonde-of-ballynastragh-pedigrees/) — `esmonde-of-ballynastragh-pedigrees`
@@ -674,6 +755,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [fabian-cerpa-death-1888](corpus/fabian-cerpa-death-1888/) — `fabian-cerpa-death-1888`
 - [family-register-louis-montagnon-dumartheray](corpus/family-register-louis-montagnon-dumartheray/) — `family-register-louis-montagnon-dumartheray`
 - [felipe-escobar-death-1895](corpus/felipe-escobar-death-1895/) — `felipe-escobar-death-1895`
+- [Ferdinand III's ancestors, back to El Cid and the kings of Italy](corpus/ferdinand-iii-ancestors/) — `ferdinand-iii-ancestors`
+- [The counts of Flanders, the dukes of Normandy and King Alfred](corpus/flanders-normandy-wessex-descent/) — `flanders-normandy-wessex-descent`
 - [francisco-cerpa-death-1895](corpus/francisco-cerpa-death-1895/) — `francisco-cerpa-death-1895`
 - [Francisco Pérez × Soraida Escobar — FS indexed civil marriage search (Dec 2026)](corpus/francisco-perez-soraida-fs-indexed-search-2026/) — `francisco-perez-soraida-fs-indexed-search-2026`
 - [Jose Antonio Cerpa + Tomasa Mendez Marriage Connection](corpus/fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez/) — `fs-6b3d-lt13-jose-antonio-cerpa-tomasa-mendez`
@@ -695,17 +778,23 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Luton burial index: Leonard Brown, 2 February 1823](corpus/fs-qpcq-lb6s-leonard-brown-burial-luton-1823/) — `fs-qpcq-lb6s-leonard-brown-burial-luton-1823`
 - [Lenard Brown baptism, 11 November 1753, Luton (FamilySearch index)](corpus/fs-qpmh-h34z-lenard-brown-baptism-luton-1753/) — `fs-qpmh-h34z-lenard-brown-baptism-luton-1753`
 - [FamilySearch Family Tree — Pérez / Cerpa, Maule, Chile](corpus/fs-tree-perez-cerpa-chile/) — `fs-tree-perez-cerpa-chile`
+- [1861 Census — William Glasscock household, Albion Street, Islington (FamilySearch index)](corpus/fs-william-glasscock-albion-street-1861/) — `fs-william-glasscock-albion-street-1861`
 - [Rachel Stephen christening, 9 October 1825, Llanarthney (FamilySearch index)](corpus/fs-x1rf-9yk-rachel-stephen-christening-1825/) — `fs-x1rf-9yk-rachel-stephen-christening-1825`
 - [James Glasscock baptism, 4 January 1795 (FamilySearch index)](corpus/fs-zgx4-y1pz-james-glasscock-baptism-1795/) — `fs-zgx4-y1pz-james-glasscock-baptism-1795`
+- [Fulvia Lewis's six albums of Africa](corpus/fulvia-africa-albums-1946-1968/) — `fulvia-africa-albums-1946-1968`
 - [gap-chile-mujeres-estadio-nacional-2018](corpus/gap-chile-mujeres-estadio-nacional-2018/) — `gap-chile-mujeres-estadio-nacional-2018`
 - [gbopera-2009-telefoni-e-rose-sirmione-callas](corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/) — `gbopera-2009-telefoni-e-rose-sirmione-callas`
+- [Joan de Geneville's family: Genevilles, Lacys and Lusignans](corpus/geneville-lacy-and-lusignan/) — `geneville-lacy-and-lusignan`
 - [Geogen: 1783 Georgian nobility list](corpus/geogen-1783-nobility-list/) — `geogen-1783-nobility-list`
 - [Geogen Georgian: Saginashvili aznauri register](corpus/geogen-ka-saginashvili-aznauri/) — `geogen-ka-saginashvili-aznauri`
 - [Geogen: origin of princely surnames](corpus/geogen-origin-princes/) — `geogen-origin-princes`
 - [Geogen: Saginashvili aznauri register](corpus/geogen-saginashvili-aznauri/) — `geogen-saginashvili-aznauri`
 - [Geogen: Saginashvili in Kakheti](corpus/geogen-saginashvili-kakheti/) — `geogen-saginashvili-kakheti`
+- [Sergei Glinka, Description of the Resettlement of the Armenians of Azerbaijan within the Borders of Russia (Moscow, 1831)](corpus/glinka-1831-armenian-resettlement/) — `glinka-1831-armenian-resettlement`
 - [Ordine della Milizia Aurata o dello Speron d'Oro — Wikipedia compilation (2009)](corpus/golden-spur-order-wikipedia-2009/) — `golden-spur-order-wikipedia-2009`
 - [Search log: Grave and Mackereth, free Quaker index and printed sources, 29 December 2026](corpus/grave-mackereth-free-index-search-2026/) — `grave-mackereth-free-index-search-2026`
+- [Vasily Grigoriev, Statistical Description of the Nakhichevan Province (St Petersburg, 1833): settlers from Tabriz](corpus/grigoriev-1833-nakhichevan-settlers/) — `grigoriev-1833-nakhichevan-settlers`
+- [From Margaret of Guines to Louis VI of France](corpus/guines-coucy-to-louis-vi/) — `guines-coucy-to-louis-vi`
 - [Marriage of Hans Caspar Keller and Elsbeth Rüegger, 1 February 1685](corpus/hans-caspar-keller-elsbeth-ruegger-marriage-1685/) — `hans-caspar-keller-elsbeth-ruegger-marriage-1685`
 - [Baptism of Hans Jacob Jung, Sulgen, 6 February 1703](corpus/hans-jacob-jung-baptism-1703/) — `hans-jacob-jung-baptism-1703`
 - [Hans Jacob Jung and Engel Ruterschuser: marriage 1683, children, burial 1695](corpus/hans-jacob-jung-engel-ruterschuser-1683/) — `hans-jacob-jung-engel-ruterschuser-1683`
@@ -716,17 +805,23 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Hawkshead parish register and Quaker index extracts: Braithwaite of Loanthwaite, 1650-1694](corpus/hawkshead-loanthwaite-braithwaite-extracts/) — `hawkshead-loanthwaite-braithwaite-extracts`
 - [Hayazg: Set Khan Astvatsatourian](corpus/hayazg-set-khan-astvatsatourian/) — `hayazg-set-khan-astvatsatourian`
 - [Hedayat, Safarnāmeh-ye tasharrof beh Makkeh — America chapter, printed pp. 140–151](corpus/hedayat-safarnameh-makkeh-1904-america-chapter/) — `hedayat-safarnameh-makkeh-1904-america-chapter`
+- [Hengstbach near Zweibrücken: two men named Georg Knecht, 1827-1863](corpus/hengstbach-georg-knecht-1827-1863/) — `hengstbach-georg-knecht-1827-1863`
+- [Herxheim baptism register, 11 February 1823: Johann Georg Knecht](corpus/herxheim-baptism-johann-georg-knecht-1823/) — `herxheim-baptism-johann-georg-knecht-1823`
+- [Herxheim near Landau: Knecht estate sale notices, 1840 and 1850](corpus/herxheim-knecht-estate-notices-1840-1850/) — `herxheim-knecht-estate-notices-1840-1850`
 - [Huerta del Maule (Linares) catalog 36356 — FS civil coverage (Dec 2026)](corpus/huerta-del-maule-fs-coverage-2026/) — `huerta-del-maule-fs-coverage-2026`
 - [Huerta del Maule parish catalog 52158 — FS coverage (Dec 2026)](corpus/huerta-parish-fs-coverage-2026/) — `huerta-parish-fs-coverage-2026`
+- [Grave and Mackereth of Broadgate in Hugill and Orrest Head: probate and Chancery catalogue entries, 1670–1734](corpus/hugill-grave-probate-chancery/) — `hugill-grave-probate-chancery`
 - [Hungaricana — Kriegs-Marine / Schematismus 1909, pp. 169–172 (Landwehr brigade excerpt)](corpus/hungaricana-kriegsmarine-schematismus-1909-pp169-172/) — `hungaricana-kriegsmarine-schematismus-1909-pp169-172`
 - [Hungaricana — Militär-Almanach/Schematismus 1887, pp. 471–472 (officer list excerpt)](corpus/hungaricana-militar-almanach-1887-pp471-472/) — `hungaricana-militar-almanach-1887-pp471-472`
 - [Imperial Gerold: titled families — Saginov (Saginashvili)](corpus/imperialgerold-saginov-princely/) — `imperialgerold-saginov-princely`
+- [Inchigeelagh, County Cork: tithe and valuation books, 1827 to 1852](corpus/inchigeelagh-land-records-1827-1852/) — `inchigeelagh-land-records-1827-1852`
 - [IRDC — Eshtomp boundaries 1304–1310 and Mahmoudieh letters 1329](corpus/irdc-eshtomp-boundaries-mahmoudieh-1304-1329/) — `irdc-eshtomp-boundaries-mahmoudieh-1304-1329`
 - [IRDC — Eshtomp heirship (حصر وراثت) notices, Esfand 1330–Ordibehesht 1331](corpus/irdc-eshtomp-estate-notices-1330-1331/) — `irdc-eshtomp-estate-notices-1330-1331`
 - [IRDC — Monsieur Varne memoir (1357) and Eshtomp boundary context](corpus/irdc-eshtomp-monsieur-varne-memoir-1357/) — `irdc-eshtomp-monsieur-varne-memoir-1357`
 - [IRDC — Eshtomp press notices 1303–1353](corpus/irdc-eshtomp-press-notices-1303-1353/) — `irdc-eshtomp-press-notices-1303-1353`
 - [IRDC — WWI arrest of Dr Eshtomp (retrospectives)](corpus/irdc-eshtomp-wwi-arrest-1915-1351/) — `irdc-eshtomp-wwi-arrest-1915-1351`
 - [irishpapermoney-crisis-of-1820](corpus/irishpapermoney-crisis-of-1820/) — `irishpapermoney-crisis-of-1820`
+- [Isabella of Angoulême, back to Louis VI of France](corpus/isabella-of-angouleme-to-louis-vi/) — `isabella-of-angouleme-to-louis-vi`
 - [jean-gabriel-dumartheray-baptism-1753](corpus/jean-gabriel-dumartheray-baptism-1753/) — `jean-gabriel-dumartheray-baptism-1753`
 - [jean-jacques-dumartherey-baptism-1643](corpus/jean-jacques-dumartherey-baptism-1643/) — `jean-jacques-dumartherey-baptism-1643`
 - [Aubonne burial register: Jean Pierre Montagnon, 5 March 1737](corpus/jean-pierre-montagnon-burial-1737/) — `jean-pierre-montagnon-burial-1737`
@@ -738,31 +833,45 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Civil death of Juan de la Cruz Pérez González, Chillán, 1896](corpus/juan-de-la-cruz-perez-gonzalez-death-1896/) — `juan-de-la-cruz-perez-gonzalez-death-1896`
 - [juan-gonzalez-cardenas-death-1898](corpus/juan-gonzalez-cardenas-death-1898/) — `juan-gonzalez-cardenas-death-1898`
 - [Burials of Hs Jacob Jung and Maria Keller, Sulgen, March 1772](corpus/jung-keller-burials-1772-sulgen/) — `jung-keller-burials-1772-sulgen`
+- [The Kavanaghs of Borris, back to Art Óg](corpus/kavanagh-of-borris-to-art-og/) — `kavanagh-of-borris-to-art-og`
 - [kbt-david-j-lewis-env-conservation-1978](corpus/kbt-david-j-lewis-env-conservation-1978/) — `kbt-david-j-lewis-env-conservation-1978`
 - [kbt-findthatcharity-company-record](corpus/kbt-findthatcharity-company-record/) — `kbt-findthatcharity-company-record`
 - [kbt-founder-lady-brunner-oxford-mail](corpus/kbt-founder-lady-brunner-oxford-mail/) — `kbt-founder-lady-brunner-oxford-mail`
 - [keep-britain-tidy-history](corpus/keep-britain-tidy-history/) — `keep-britain-tidy-history`
+- [David John Lewis's Keep Britain Tidy papers: the Tidyman and his retirement](corpus/keep-britain-tidy-papers-1969-1987/) — `keep-britain-tidy-papers-1969-1987`
 - [keep-britain-tidy-wikipedia](corpus/keep-britain-tidy-wikipedia/) — `keep-britain-tidy-wikipedia`
 - [Friends' register index: Beck and Grave, Kendal Monthly Meeting](corpus/kendal-friends-beck-grave-index/) — `kendal-friends-beck-grave-index`
+- [Sh. Khantadze, Documents for the History of the Kakheti Rising of 1812 (Tbilisi, 1999): what it contains, from later studies](corpus/khantadze-1999-kakheti-rising-documents/) — `khantadze-1999-kakheti-rising-documents`
+- [The Saginov portrait of Prince Alexander in Iveria, 1902, no. 268, and in Khantadze, 1961](corpus/khuskivadze-1902-alexander-portrait-saginov/) — `khuskivadze-1902-alexander-portrait-saginov`
 - [White and Byrne gravestone, Holy Cross graveyard, Killeshin (transcription)](corpus/killeshin-holy-cross-white-byrne-gravestone/) — `killeshin-holy-cross-white-byrne-gravestone`
+- [The kings of Scots, from Kenneth MacAlpin to Duncan](corpus/kings-of-scots-descent/) — `kings-of-scots-descent`
 - [Naturalisation certificate of George Knecht, 1864](corpus/knecht-george-naturalisation-1864/) — `knecht-george-naturalisation-1864`
 - [Korf — Vospominaniia o Persii 1834–1835 (RGO safe-view assembly)](corpus/korf-vospominanie-o-persii-1834-1835-rgo/) — `korf-vospominanie-o-persii-1834-1835-rgo`
 - [Joško Kovačić: Rod Machiedo sa Hvara (Prilozi povijesti otoka Hvara XII/1, 2014, 225–248)](corpus/kovacic-2014-rod-machiedo-hvar/) — `kovacic-2014-rod-machiedo-hvar`
 - [L'Adige — Lewis lace collection sold to Provincia di Trento (Dec 2006, two articles)](corpus/ladige-2006-lewis-lace-collection-trento/) — `ladige-2006-lewis-lace-collection-trento`
 - [Landed Estates database: Knight of Brickfield (archived copy)](corpus/landed-estates-knight-brickfield/) — `landed-estates-knight-brickfield`
 - [Christening of Elsbeth Ruterschuser, Langrickenbach, 16 January 1628](corpus/langrickenbach-elsbeth-ruterschuser-christening-1628/) — `langrickenbach-elsbeth-ruterschuser-christening-1628`
+- [Condolence letters to the Lewis family, 2000 to 2002](corpus/lewis-condolence-letters-2000-2002/) — `lewis-condolence-letters-2000-2002`
+- [Lewis family letters, 1967-1972](corpus/lewis-family-letters-1967-1972/) — `lewis-family-letters-1967-1972`
+- [Fulvia's trousseau: the customs lists, October 1947](corpus/lewis-trousseau-customs-lists-1947/) — `lewis-trousseau-customs-lists-1947`
 - [Linares (city) catalog 96018 — digitized civil register coverage (Dec 2026)](corpus/linares-fs-register-coverage-2026/) — `linares-fs-register-coverage-2026`
 - [Linares San Ambrosio parish catalog 17546 — FS coverage (Dec 2026)](corpus/linares-parish-fs-coverage-2026/) — `linares-parish-fs-coverage-2026`
+- [Llywelyn the Great's family, back to Gwynedd, Powys and Dublin](corpus/llywelyn-to-gwynedd-powys-and-dublin/) — `llywelyn-to-gwynedd-powys-and-dublin`
 - [loc-authority-keep-britain-tidy-group](corpus/loc-authority-keep-britain-tidy-group/) — `loc-authority-keep-britain-tidy-group`
 - [Longaví (Linares) catalog 225591 — FS civil metadata (Dec 2026)](corpus/longavi-fs-coverage-2026/) — `longavi-fs-coverage-2026`
 - [luxardo-history](corpus/luxardo-history/) — `luxardo-history`
 - [mabricio-marianjel-isabel-mora-death-1888](corpus/mabricio-marianjel-isabel-mora-death-1888/) — `mabricio-marianjel-isabel-mora-death-1888`
+- [Colonel John Macdonald, extracts from his private journal, 17 December 1827 to 27 March 1828 (British Library, IOR/L/PS/9/71/261)](corpus/macdonald-1828-tabriz-journal/) — `macdonald-1828-tabriz-journal`
 - [La prohibición de vivir en la patria: El exilio chileno 1973–1990](corpus/malaespina-exilio-chileno-1973-1990/) — `malaespina-exilio-chileno-1973-1990`
 - [manuel-perez-death-1890](corpus/manuel-perez-death-1890/) — `manuel-perez-death-1890`
 - [margreth-mockh-baptism-1706](corpus/margreth-mockh-baptism-1706/) — `margreth-mockh-baptism-1706`
 - [Baptism of Maria Keller, Sulgen, 1 December 1696](corpus/maria-keller-baptism-1696/) — `maria-keller-baptism-1696`
+- [Matilda of Scotland's parents, and the line to King Alfred](corpus/matilda-of-scotland-wessex-descent/) — `matilda-of-scotland-wessex-descent`
 - [Miaban: Armenian officers of 1812](corpus/miaban-armenian-officers-1812/) — `miaban-armenian-officers-1812`
+- [Michael Lewis to his parents, 21 May 1996](corpus/michael-lewis-letter-1996/) — `michael-lewis-letter-1996`
+- [L. G. Minasian, Brief survey of the tombstones in the precinct of the All-Saviour Monastery, New Julfa (Haigazian Armenological Review, 1974)](corpus/minasian-1974-new-julfa-cathedral-tombstones/) — `minasian-1974-new-julfa-cathedral-tombstones`
 - [Abdollah Mustowfi — Mahmoudieh, Mohammadieh, and Dr. Stemp (Sharh-e Zendegani-ye Man, vol. 1, p. 51)](corpus/mustowfi-mahmoudieh-dr-stemp-dli-508037/) — `mustowfi-mahmoudieh-dr-stemp-dli-508037`
+- [The nearest rulers: Leinster, Scotland, France, Castile and Deheubarth](corpus/nearest-rulers-beyond-the-tree/) — `nearest-rulers-beyond-the-tree`
 - [Nice S. Bartolomeo — Baudoin / Barbé surname cluster (browse pass Nov 2026)](corpus/nice-baudoin-giuseppa-search-2026/) — `nice-baudoin-giuseppa-search-2026`
 - [Nice S. Bartolomeo — Gilli / Baudoin follow-up browse (Nov 2026)](corpus/nice-gilli-baudouin-followup-2026/) — `nice-gilli-baudouin-followup-2026`
 - [Saint-Jacques (Nice) — Baudoin cluster (FamilySearch pass, Nov 2026)](corpus/nice-saint-jacques-baudoin-2026/) — `nice-saint-jacques-baudoin-2026`
@@ -773,6 +882,7 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [ÖStA/KA — Personenforschung im Kriegsarchiv (Merkblatt 1868–1918)](corpus/oesta-ka-personenforschung-merkblatt-1868-1918/) — `oesta-ka-personenforschung-merkblatt-1868-1918`
 - [ÖStA — Genealogie im Kriegsarchiv (Dec 2014 leaflet)](corpus/oesta-kriegsarchiv-genealogie-2014/) — `oesta-kriegsarchiv-genealogie-2014`
 - [ÖStA — k.k./k.u.k. Generale 1816–1918 (PDF)](corpus/oesta-kuk-generale-1816-1918/) — `oesta-kuk-generale-1816-1918`
+- [A Chorographical Description of West or H-Iar Connaught (ed. James Hardiman, 1846): the O'Flahertys](corpus/oflaherty-bunowen-hardiman-1846/) — `oflaherty-bunowen-hardiman-1846`
 - [pablo-gonzalez-burial-1878](corpus/pablo-gonzalez-burial-1878/) — `pablo-gonzalez-burial-1878`
 - [pablo-thimoteo-escobar-baptism-1746](corpus/pablo-thimoteo-escobar-baptism-1746/) — `pablo-thimoteo-escobar-baptism-1746`
 - [Parral — FamilySearch register coverage (catalog 96022)](corpus/parral-fs-register-coverage-2026/) — `parral-fs-register-coverage-2026`
@@ -780,6 +890,8 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Parral DGS 4702604 — matrimonio vs nacimientos index map (2026)](corpus/parral-matrimonio-index-dgs-map-2026/) — `parral-matrimonio-index-dgs-map-2026`
 - [Parral San José parish catalog 34263 — FS coverage (Dec 2026)](corpus/parral-parish-fs-coverage-2026/) — `parral-parish-fs-coverage-2026`
 - [تاریخچه و معرفی روزنامه ی وقایع اتفاقیه (Shamshad Amiri Khorasani, Parsian Dezh 1391)](corpus/parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye/) — `parsian-dezh-1391-tarikhche-vaqaye-ettefaqiye`
+- [Pavel Saginov at St Petersburg and Tiflis (1762-1807), and Papua with his nephew Dimitri at Abulmugi (1801)](corpus/pavel-saginov-1762-1807/) — `pavel-saginov-1762-1807`
+- [Shoja Del — The Armenian cemetery of Tabriz and the church of Holy Shoghakat (Peyman 37)](corpus/payman-shoja-del-tabriz-armenian-cemetery/) — `payman-shoja-del-tabriz-armenian-cemetery`
 - [White of Scarnagh: The Peerage (Burke 2003) and Geni](corpus/peerage-geni-white-of-scarnagh/) — `peerage-geni-white-of-scarnagh`
 - [Petrosyants & Ghazaryan (2015) — 1100 Armenian Generals and Admirals](corpus/petrosyants-2015-1100-armenian-generals/) — `petrosyants-2015-1100-armenian-generals`
 - [IOR/L/PS/5/451 ff. 53r–60v — Daood Khan and the Nestorians of Oroomiah (June 1847)](corpus/qdl-ior-l-ps-5-451-daood-khan-1847/) — `qdl-ior-l-ps-5-451-daood-khan-1847`
@@ -787,11 +899,18 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [rosario-mendez-death-1826](corpus/rosario-mendez-death-1826/) — `rosario-mendez-death-1826`
 - [Russia-Armenia: Battle of Arpachai (Saginov as Tiflis Armenian)](corpus/russia-armenia-arpachai-99920/) — `russia-armenia-arpachai-99920`
 - [Russia-Armenia: Saginov article 21663](corpus/russia-armenia-saginov-21663/) — `russia-armenia-saginov-21663`
+- [Russian imperial army orders 1801–1812 and regiment lists: search for the Saginovs](corpus/russian-army-orders-saginov-1802-1812/) — `russian-army-orders-saginov-1802-1812`
+- [Pavel Saginov and the Saginashvili holders of the office of bokaultkhutsesi, 1643-1814](corpus/saginashvili-bokaultkhutsesi-papers/) — `saginashvili-bokaultkhutsesi-papers`
+- [The Saginashvili of Kakheti and the rising of 1812: lists of rebels, exiles and men who fled, 1801-1820](corpus/saginashvili-kakheti-rising-1812/) — `saginashvili-kakheti-rising-1812`
+- [The Saginashvili of Kartli in eighteenth-century records, and Captain Zurab, son of Papua (1721-1812)](corpus/saginashvili-kartli-1700s-records/) — `saginashvili-kartli-1700s-records`
+- [The Saginovs of Chkhikvta before the Senate (1873), and Bogvi (1829)](corpus/saginov-chkhikvta-senate-1873/) — `saginov-chkhikvta-senate-1873`
+- [Saginov files in the Georgian state archive, 1805-1849: inventory entries (fonds 1, 2, 3, 11 and 26)](corpus/saginov-georgian-state-archive-inventories/) — `saginov-georgian-state-archive-inventories`
 - [Obituary notices for Samuel Lewis (d. 7 Aug 1967)](corpus/samuel-lewis-obituary-1967/) — `samuel-lewis-obituary-1967`
 - [San Javier civil catalog 26728 — FS coverage (Dec 2026)](corpus/san-javier-fs-coverage-2026/) — `san-javier-fs-coverage-2026`
 - [Simin Daneshvar, Savushun — English trans. M. R. Ghanoonparvar (Mage), pp. 366–367 (Dr. Schtomp, false teeth)](corpus/savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367/) — `savushun-daneshvar-schtomp-false-teeth-ghanoonparvar-pp366-367`
 - [schuemperli-ancestry-extension-2026](corpus/schuemperli-ancestry-extension-2026/) — `schuemperli-ancestry-extension-2026`
 - [sebastien-montagnon-family-records](corpus/sebastien-montagnon-family-records/) — `sebastien-montagnon-family-records`
+- [Shea and Buckley of Inchigeela, County Cork: register entries, 1814 to 1914](corpus/shea-buckley-inchigeela-1824-1893/) — `shea-buckley-inchigeela-1824-1893`
 - [Shermazanean 1890 — Nivter azgayin patmutean hamar (EAP180/1/3/225)](corpus/shermazanean-1890-nivter/) — `shermazanean-1890-nivter`
 - [Sofanor Escobar — Uldarico baptism index 1901 Parral](corpus/sofanor-escobar-uldrico-parral-1901/) — `sofanor-escobar-uldrico-parral-1901`
 - [Soraida del Carmen Escobar — Linares baptism 1886](corpus/soraida-escobar-baptism-1886-linares/) — `soraida-escobar-baptism-1886-linares`
@@ -799,9 +918,11 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Everett S. Stackpole, History and Genealogy of the Stackpole Family](corpus/stackpole-history-genealogy-everett-stackpole/) — `stackpole-history-genealogy-everett-stackpole`
 - [The men named Hans Caspar Keller at Sulgen, 1672-1699](corpus/sulgen-hans-caspar-kellers-1672-1699/) — `sulgen-hans-caspar-kellers-1672-1699`
 - [Sulgen Reformed church book 1590-1875: what the early film holds](corpus/sulgen-reformed-register-film-4104443/) — `sulgen-reformed-register-film-4104443`
+- [Telavi district church books, 1818-1819 and 1825: Kistauri, Akhateli and neighbouring parishes](corpus/telavi-church-books-1818-1825/) — `telavi-church-books-1818-1825`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 1 (New Julfa, 1880)](corpus/ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1/) — `ter-hovhaneants-1880-patmutiwn-nor-jughayu-vol1`
 - [Harutiun Ter Hovhaneants, Patmutiwn Nor Jughayu, vol. 2 (New Julfa, 1881)](corpus/ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2/) — `ter-hovhaneants-1881-patmutiwn-nor-jughayu-vol2`
 - [theodoro-escobar-baptism-1786](corpus/theodoro-escobar-baptism-1786/) — `theodoro-escobar-baptism-1786`
+- [Church registers and confession lists of Tiflis: the archive's inventory and what survives, 1796-1917](corpus/tiflis-church-records-1796-1917/) — `tiflis-church-records-1796-1917`
 - [Maia Tsertsvadze 2017 dissertation: Baratashvili epistolary heritage](corpus/tsertsvadze-2017-baratashvili-epistolary/) — `tsertsvadze-2017-baratashvili-epistolary`
 - [UK Companies House — Helia Evans officer appointments (snapshot)](corpus/uk-companies-house-helia-evans-officer-appointments/) — `uk-companies-house-helia-evans-officer-appointments`
 - [Uruguay SID — ACNUR roster of Chilean exiles (Informe 820/RI/86, Oct 1986) — Cerpa Pérez, Helia del Carmen](corpus/uruguay-sid-acnur-exiliados-chilenos-cerpa-perez-1986/) — `uruguay-sid-acnur-exiliados-chilenos-cerpa-perez-1986`
@@ -809,9 +930,15 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Nómina de Prisioneros Políticos y Torturados — Comisión Asesora para la Calificación de Detenidos Desaparecidos, Ejecutados Políticos y Víctimas de Prisión Política y Tortura (Valech II, 2011)](corpus/valech-ii-nomina-victimas/) — `valech-ii-nomina-victimas`
 - [valentin-perez-death-1892](corpus/valentin-perez-death-1892/) — `valentin-perez-death-1892`
 - [Vallancey, *Collectanea de Rebus Hibernicis*, vol. I, pp. 568–571](corpus/vallancey-collectanea-vol1-obrien-arran/) — `vallancey-collectanea-vol1-obrien-arran`
+- [Elizabeth of Vermandois: descent from the kings of France and from Charlemagne](corpus/vermandois-capet-carolingian-descent/) — `vermandois-capet-carolingian-descent`
 - [Villa Alegre (Linares) catalog 36252 — FS civil index coverage (Dec 2026)](corpus/villa-alegre-fs-coverage-2026/) — `villa-alegre-fs-coverage-2026`
 - [Villa Alegre parish catalog 52291 — FS coverage (Dec 2026)](corpus/villa-alegre-parish-fs-coverage-2026/) — `villa-alegre-parish-fs-coverage-2026`
 - [Per Maria Callas questa villa è una catapecchia](corpus/villa-callas-catapecchia-magazine-c1959/) — `villa-callas-catapecchia-magazine-c1959`
+- [Ridsdale and Wheatley of Wakefield: church monuments, Hunter's pedigree and related printed sources](corpus/wakefield-ridsdale-wheatley-monuments/) — `wakefield-ridsdale-wheatley-monuments`
+- [Wasserlos baptism register, 22 September 1825 — Johann Georg Knecht](corpus/wasserlos-baptism-johann-georg-knecht-1825/) — `wasserlos-baptism-johann-georg-knecht-1825`
+- [The Welsh kings, back to Hywel Dda and Rhodri the Great](corpus/welsh-kings-to-rhodri-the-great/) — `welsh-kings-to-rhodri-the-great`
+- [Wentworth of Wentworth Woodhouse and Woolley: visitations, Clay's pedigrees, and the will of Thomas Wentworth, 1546](corpus/wentworth-of-woolley-pedigree/) — `wentworth-of-woolley-pedigree`
+- [Wheatley of Woolley: Walker's documented pedigree (1924), the heralds' visitation of 1612, and wills](corpus/wheatley-of-woolley-pedigree/) — `wheatley-of-woolley-pedigree`
 - [Wikipedia: Anton II of Georgia](corpus/wikipedia-anton-ii-of-georgia/) — `wikipedia-anton-ii-of-georgia`
 - [Wikipedia: Eskandar Khan Setkhanian](corpus/wikipedia-eskandar-khan-setkhanian/) — `wikipedia-eskandar-khan-setkhanian`
 - [Georgian Wikipedia: Alexander Saginashvili](corpus/wikipedia-ka-alexander-saginashvili/) — `wikipedia-ka-alexander-saginashvili`
@@ -825,8 +952,13 @@ Every ingested bundle under [`sources/corpus/`](corpus/) is listed here so each 
 - [Wikipedia: Sayf ol-Dowleh](corpus/wikipedia-sayf-ol-dowleh/) — `wikipedia-sayf-ol-dowleh`
 - [Wikipedia: Set Khan Astvatsatourian](corpus/wikipedia-set-khan-astvatsatourian/) — `wikipedia-set-khan-astvatsatourian`
 - [wikipedia-viscount-fermoy](corpus/wikipedia-viscount-fermoy/) — `wikipedia-viscount-fermoy`
+- [Woodrove of Woolley: Walker's pedigree from the Woolley deeds and wills, 1924](corpus/woodrove-of-woolley-pedigree/) — `woodrove-of-woolley-pedigree`
 - [Yerbas Buenas civil catalog 36669 — FS coverage (Dec 2026)](corpus/yerbas-buenas-fs-coverage-2026/) — `yerbas-buenas-fs-coverage-2026`
+- [Alexander Yeritsyan, The Catholicosate of All Armenians and the Armenians of the Caucasus, 2 vols (Tiflis, 1894-1895)](corpus/yeritsyan-1894-catholicosate-caucasus/) — `yeritsyan-1894-catholicosate-caucasus`
+- [Yolande of Brittany, back to Scotland and France](corpus/yolande-of-brittany-family/) — `yolande-of-brittany-family`
 - [Marriage of Zacharias Haag and Barbara Ruterschausser, 17 April 1692](corpus/zacharias-haag-barbara-ruterschausser-marriage-1692/) — `zacharias-haag-barbara-ruterschausser-marriage-1692`
+- [Zakhar Pavlovich Saginov, Georgian nobleman and Russian officer, 1817-1829](corpus/zakhar-pavlovich-saginov-officer/) — `zakhar-pavlovich-saginov-officer`
 - [Calypso — cigarette packet collector database (zigsam.at)](corpus/zigsam-at-calypso-cigarette-packs/) — `zigsam-at-calypso-cigarette-packs`
+- [The families behind Elizabeth Zouche](corpus/zouche-of-codnor-to-llywelyn/) — `zouche-of-codnor-to-llywelyn`
 - [Nikoloz Baratashvili anniversary volume (Zugdidi, 2018/2023)](corpus/zssu-2018-nikoloz-baratashvili/) — `zssu-2018-nikoloz-baratashvili`
 

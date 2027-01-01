@@ -5,202 +5,93 @@ card_focal: [0.5, 0.3]
 
 # Finding Helia's Indigenous Ancestry
 
-**A genealogical detective story: Tracing Picunche/Mapuche heritage through four Chilean colonial lineages**
+Did [Helia Cerpa-Pérez](../people/helia-cerpa-perez.md) descend from the first peoples of Chile? It is likely, but no record found so far proves it. Her family came from the Maule region, the country of the Picunche, the northern branch of the Mapuche people. Many families there have both Spanish and Indigenous ancestors.
 
-## The Quest
+None of the records we have describes one of her ancestors as *indio* (Indigenous) or *mestizo* (of mixed descent). This page sets out what is recorded about her family, what is known about the region, and what would settle the question.
 
-Helia del Carmen Cerpa Pérez (born 1943) represents the convergence of four distinct Chilean colonial family lines: **CERPA**, **GONZÁLEZ**, **PÉREZ**, and **ESCOBAR**. Our research mission: uncover the indigenous ancestry hidden within 250+ years of Chilean colonial records.
+## What is recorded about her ancestors
 
-**The Challenge:** Colonial Chilean church records rarely labeled mixed-race families explicitly. Indigenous heritage often disappeared into Spanish surnames through **mestizaje** (racial mixing), making genealogical detection a complex archaeological exercise.
+Helia was born at Parral in 1943 and died in 2025. Her four grandparents had the surnames Cerpa, González, Pérez and Escobar. Beyond them the family is hard to follow.
 
-## Historical Framework
+### Cerpa
 
-### Chilean Colonial Context (1541-1818)
+Her father, [Miguel Cerpa González](../people/miguel-cerpa-gonzalez-i346.md), came from Chanco, near the coast. The family gave his birth year as 1910. He is probably the Manuel Antonio Cerpa González in the town's birth index for 1912, though a second Cerpa and González couple married there at about the same time. His parents, [Francisco Cerpa](../people/francisco-cerpa-i348.md) and [Ana Delia González](../people/ana-gonzalez-i349.md), [married there in 1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md).
 
-**Geographic Focus:** Our ancestors lived in the **Maule region** (Talca, Chanco, Pencahue) — the heartland of the **Picunche people** (northern Mapuche).
+Francisco may have been a son of [Juan de Dios Cerpa](../people/juan-de-dios-cerpa-chanco.md) and [Rosa Mercedes Cancino](../people/rosa-mercedes-cancino-chanco.md). No record yet names his parents.
 
-**Timeline of Mestizaje:**
-- **1541-1650:** Spanish conquest and initial contact with Picunche
-- **1650-1750:** Peak mestizaje period — widespread Spanish-indigenous intermarriage  
-- **1750-1818:** Established mestizo colonial society, integrated families
-- **1818-1880:** Chilean independence and early republican records
+### González
 
-**The 1777 Colonial Census** revealed the demographic reality:
-- **Maule region population:** Spanish/Criollo (80%), Mestizo (6.4%), Indigenous (6.8%), African (6.8%)
-- **Hidden truth:** These categories were fluid — many mestizo families "passed" as Spanish over generations
+Ana Delia's parents are unknown. An earlier family tree gave [Juan González Cárdenas](../people/juan-gonzalez-cardenas-1838.md) (1838–1898) and [María Ynes Parra](../people/maria-ynes-parra.md). No record supports that, and the marriage index calls her González Torres, which points to a mother named Torres.
 
-## Research Methodology
+Juan's death record names his parents as [Pablo González](../people/pablo-gonzalez-coyanco.md) and [Pabla Cárdenas](../people/pabla-cardenas.md). The line was once carried further back by joining men who shared a name. A [Pablo González](../people/pablo-gonzalez-1798.md) buried at Illapel in 1878, aged 80, was the son of a Pedro and Prudencia Arancibia. A [Pedro González](../people/pedro-gonzalez-1782.md) (1782–1842) of La Serena was the son of [José González](../people/jose-gonzalez-1780s.md) and Juana Lorca. Nothing shows that they belong to one family.
 
-### Phase 1: Colonial Lineage Extension
+### Pérez
 
-**Strategy:** Work backward from modern family through systematic FamilySearch record analysis.
+Helia's mother, [Laurencia Pérez Escobar](../people/laurencia-perez-escobar-i347.md), was born at Parral in 1912. Her father was [Francisco Antonio Pérez](../people/francisco-antonio-perez-i350.md). He was once placed as a son of [Valentín Pérez](../people/valentin-perez-1827.md), who died at Quirihue in 1892, but no record says so. A Francisco Antonio Pérez [baptised at Parral in 1879](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md) had a different father, Manuel Jesús, and may or may not be the same man.
 
-**Tools:** Python-based `fs_search.py` script for targeted genealogical queries:
-```bash
-python scripts/fs_search.py records --surname "Cerpa" --place "Chile" --birth-year 1750 --birth-range 30
-python scripts/fs_search.py detail [record-id] 
-```
+Valentín's own line is better recorded. His parents were [Ignacio Pérez](../people/ignacio-perez-1806.md) (died 1856) and [Isabel Mora](../people/isabel-mora.md). Ignacio's were [Simón Pérez](../people/simon-perez-1763.md) (1763–1845) and [Pascuala Villanueva](../people/pascuala-villanueva.md).
 
-**Key Discovery Process:**
-1. **Civil death records (1880s-1890s)** → revealed parent names
-2. **Church burial records (1800s-1870s)** → extended generational depth  
-3. **Colonial baptism records (1700s-1780s)** → reached indigenous contact period
-4. **Marriage patterns analysis** → identified family networks
+The [index of Simón's burial](../sources/corpus/chile-perez-line-extension-2026/reference.md) names his father as [Martín Pérez](../people/martin-perez-quirihue.md). He was once given as a son of [Juan Pérez](../people/juan-perez-1690s.md), born around the 1690s, which no record supports.
 
-### Phase 2: The Four Colonial Bloodlines
+### Escobar
 
-**Systematic extension** revealed **four ancestral pathways back to colonial Chile:**
+This grandmother is the best documented of the four. [Soraida Escobar Muñoz](../people/zoraida-escobar-i351.md), also written Zoraida, was baptised at Linares in 1886. The [baptism](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md) names her parents as [Sofanor Escobar](../people/sofanor-escobar-linares.md) and [Lorenza Muñoz](../people/lorenza-munoz-i749.md). Nothing earlier is known.
 
-#### **CERPA Line (Father's Paternal)**
-**Helia** → Miguel CERPA GONZALEZ (1912) → Francisco CERPA → **Fabián Cerpa (1808-1888)** → **Justo Cerpa (~1775)**
-- **Geographic anchor:** Pencahue, Talca, Maule
-- **Colonial depth:** ~1770s-1780s independence era
+## What is known about the region
 
-#### **GONZÁLEZ Line (Father's Maternal)**  
-**Helia** → Miguel CERPA GONZALEZ ← Ana GONZÁLEZ → Juan González Cardenas (1838-1898) → Pablo González (1798-1878) → Pedro González (1782-1842) → **José González (~1780s)**
-- **Geographic anchor:** Central Chile colonial settlements
-- **Colonial depth:** 1780s independence witnesses
+The Maule was Picunche country before the Spanish conquest began in 1541. Over the next two centuries many Spanish settlers and Indigenous people had children together, a mixing known in Spanish as *mestizaje*. Many of the settlers were men, and Indigenous women often took Spanish names at baptism. Their children usually grew up with Spanish surnames and in the Catholic faith.
 
-#### **PÉREZ Line (Mother's Paternal) — DEEPEST**
-**Helia** → Laurencia PEREZ ESCOBAR ← Francisco PEREZ → Valentin Perez (1827-1892) → Ignacio Perez (1806-1856) → Simon Perez (1763-1845) → **Juan Perez (~1690s)**
-- **Geographic anchor:** Spanish colonial frontier
-- **Colonial depth:** ~1690s — EARLIEST documented ancestor
+This makes such ancestors hard to find. A family could be counted as Spanish after a few generations. One summary of the colonial census of 1777 gives the Maule as 80% Spanish or *criollo* (born in Chile of Spanish descent), 6.4% mestizo, 6.8% Indigenous and 6.8% African. The labels were loose, and many people of mixed descent were counted as Spanish. The colony became independent between 1810 and 1818.
 
-#### **ESCOBAR Line (Mother's Maternal)**
-**Helia** → Laurencia PEREZ ESCOBAR ← Zoraida ESCOBAR → Felipe Escobar (1810-1895) → Teodoro Escobar (1786) → **Pablo Escobar (~1720)**
-- **Geographic anchor:** Santiago and Maule regions
-- **Colonial depth:** 1720s mid-colonial period
+People with Mapuche names appear in the same registers as Spanish surnames. At Talca cathedral in 1797, [José Callapan](../people/jose-callapan-1797.md) and [Manuela Millacoyan](../people/manuela-millacoyan-1797.md) had [their son Martín José baptised](../sources/corpus/jose-callapan-manuela-millacoyan-baptism-1797/reference.md). Notes from the registers record others:
 
-### Phase 3: Indigenous Detection Strategy
+- Phelipe Ayllapillan (1687–1767), of Pencahue near Talca, is written down as "Indio Axxivano". His wife was Elena Axebalo.
+- An entry of 1722 has "de Arebalo Mestizosna".
+- A godparent appears as "Ayben India".
+- Camilo Catriquir Aillapan lived from 1814 to 1894.
 
-**The Search Pattern:** Indigenous ancestry typically entered through **maternal lines** where Spanish colonists married indigenous women who adopted Spanish names upon baptism.
+They show that Indigenous families lived in the region and used its churches. None of them is known to be related to Helia.
 
-**Research Targets:**
-1. **Unusual surnames** in wives/mothers (non-Spanish linguistic patterns)
-2. **Church records with racial classifications** (español/mestizo/indio labels)
-3. **Marriage patterns** between Spanish-surnamed men and indigenous women
-4. **Godparent networks** (community connections indicating indigenous families)
+## Why it is likely
 
-## Major Discoveries
+Helia's grandparents all appear in the Maule when records of them begin, at Chanco, Parral or Linares. Families long settled in central Chile commonly have Indigenous ancestors, most often through women whose origins were never written down. So one or more in Helia's family is to be expected.
 
-### Documented Indigenous Community
+How many there were, when they lived and which community they came from cannot be said. The likelihood comes from the history of the region. It is different from having found a person.
 
-**Breakthrough Finding:** Contemporary indigenous individuals in the **exact same church record systems** and **geographic regions** as our colonial ancestors.
+## Leads that do not prove it
 
-**Key Discovery: Phelipe Ayllapillan Indio Axxivano** (1687-1767)
-- **Location:** Pencahue, Talca, Maule — EXACT same location as CERPA ancestors
-- **Record label:** Explicitly identified as **"Indio"**
-- **Wife:** Elena Axebalo (indigenous)
-- **Significance:** Proves indigenous families were documented in the same parish registers as our Spanish-surnamed ancestors
+### María Marilao
 
-**Additional Indigenous Documentation:**
-- **"de Arebalo Mestizosna"** (1722) — explicitly labeled "Mestiza"
-- **"Ayben India"** (godparent) — explicitly labeled "India"  
-- **Camilo Catriquir Aillapan** (1814-1894) — continued Mapuche naming patterns
+[María Marilao](../people/maria-marilao-1791.md), who died in 1842, had a Mapuche surname. Her husband was José de María Mora and her daughter Bartola Mora. It was once claimed that the line ran from them through an [Isabel Mora](../people/isabel-mora-ranquil-1858.md) who died in 1888 to Soraida Escobar. Soraida's baptism names a different mother, Lorenza Muñoz. An older [Isabel Mora](../people/isabel-mora.md) was the mother of Valentín Pérez, but nothing connects her with María either. The [index of her marriage in 1818](../sources/corpus/fs-6rq6-zsqw-ignacio-isabel-marriage-1818/reference.md) names her parents as Isidro Mora and María Estrada.
 
-### Colonial Family Networks
+### Mabricio Marianjel
 
-**CERPA-MENDEZ Intermarriage Pattern:** Discovered evidence of related colonial families:
-- **Jose Antonio Cerpa** married **Tomasa Mendez**
-- **Justo Cerpa** (~1775) married **Rosario Mendez**
-- **Pattern:** Brothers/cousins marrying sisters — typical colonial endogamy
+The Isabel Mora who died in 1888 was married to [Mabricio Marianjel](../people/mabricio-marianjel.md), whose surname has been described as Mapuche. Because she was not Helia's ancestor, he is not a lead to Helia's family.
 
-**Significance:** Demonstrates established mixed-race family networks in the Maule region.
+### The Cerpas of Talca
 
-### Maternal Line Clues
+A Cerpa family of Talca can be followed further back than Helia's own. [Fabián Cerpa](../people/fabian-cerpa-1808.md) (1808–1888) was the son of [Justo Cerpa](../people/justo-cerpa.md) and [Rosario Mendez](../people/rosario-mendez.md). [José Antonio Cerpa](../people/jose-antonio-cerpa-1770s.md) married Tomasa Mendez, so two Cerpas had wives named Mendez. José Antonio's daughter appears in a record of 1892, so he probably lived much later than Justo.
 
-**Unusual Surnames in Wives/Mothers:**
-- **Juana Gudines** (1705) — married Juan Cerpa
-- **Juana Laboa** — mother of Juana Lorca (González line)
-- **Antonia Oruna** — wife of Pablo Escobar (~1720)
+These people were once put in Helia's line. Fabián's son Francisco died in 1895, so he was not the Francisco who married at Chanco in 1909.
 
-**Research Note:** These surnames show non-Spanish linguistic patterns potentially indicating indigenous origins, though definitive proof remains elusive.
+### The Escobars of Petorca
 
-### Church Record Evidence
+[Felipe Escobar](../people/felipe-escobar-1810.md) (1810–1895) was once given as Soraida's father. Behind him stood [Teodoro](../people/teodoro-escobar-1786.md), baptised in 1786, and [Pablo Escobar](../people/pablo-escobar-1746.md), the father of a child baptised in 1746. Soraida's own baptism names a different father, so this line is no longer hers.
 
-**Critical Finding:** Colonial church records in the Maule/Talca region **systematically documented indigenous populations** alongside Spanish-surnamed families:
-- **Same parishes** recorded both explicit "Indio" individuals and our ancestors
-- **Same time periods** (1680s-1780s)
-- **Same geographic communities**
-- **Mixed godparent networks** suggesting integrated colonial society
+### Unusual surnames
 
-## Historical Significance
+Juana Gudines, who married a Juan Cerpa in 1705, Juana Laboa, the mother of a Juana Lorca, and [Antonia Oruna](../people/antonia-oruna-i713.md), the wife of Pablo Escobar, were noticed because their surnames looked unfamiliar. Spelling in the old registers varied, and an unfamiliar name does not show where a person came from. None of the three is a proved ancestor.
 
-### Demographic Reality
+## What would settle it
 
-Our **four colonial Chilean lineages** lived in the **core Picunche territory** during the **peak mestizaje period** (1690s-1780s). The statistical probability of **pure Spanish ancestry** in these circumstances approaches zero.
+- The full record of the 1909 marriage at Chanco, which should name the parents of Francisco Cerpa and Ana Delia González.
+- Church registers that describe a proved ancestor as *indio*, *india* or *mestizo*, or give an Indigenous surname. The originals may hold such words where the indexes leave them out.
+- Older records of the mothers in each line, land grants and other civil papers, which sometimes recorded a person's class or origin.
+- A DNA test of a descendant, which could show Indigenous ancestry even where no record survives.
 
-**Colonial Chilean Society Structure:**
-- Spanish colonists were **overwhelmingly male**
-- Local wives were predominantly **indigenous or mixed-race**
-- **Mestizo children** often adopted Spanish surnames and Catholic identity
-- **Social mobility** allowed families to "pass" as Spanish over generations
+## Read more
 
-### Independence Era Witnesses
+- [Evans · Cerpa Pérez — London & Chile](evans-cerpa-perez-london-chile.md): both sides of the family
+- [Parral to Camden](../stories/helia-cerpa-perez-chile-exile-camden.md): Helia's life
 
-Our ancestors **Justo Cerpa** and **José González** lived through Chilean independence (1810-1818), representing **multi-generational Chilean families** with deep territorial roots — not recent Spanish immigrants.
-
-## Current Status: The Smoking Gun
-
-### What We've Proven
-✅ **Geographic evidence:** Ancestors lived in Picunche heartland  
-✅ **Temporal evidence:** Colonial period during peak mestizaje  
-✅ **Community evidence:** Indigenous individuals in same church records  
-✅ **Demographic evidence:** Colonial census shows mixed populations  
-✅ **Cultural evidence:** Integrated colonial society with indigenous-Spanish intermarriage  
-
-### What Remains Hidden
-❌ **Direct documentation:** Specific ancestor labeled "indio" or "mestizo"  
-❌ **Indigenous names:** Pre-baptismal indigenous names in our direct lines  
-❌ **Marriage records:** Explicit Spanish-indigenous marriage documentation  
-
-### The Missing Piece
-
-The **direct indigenous ancestor** likely exists in:
-1. **Pre-1680 church register images** with racial classifications not captured in digital transcriptions
-2. **Maternal great-grandmother lines** requiring deeper genealogical archaeology
-3. **Original parish records** with indigenous women who adopted Spanish names upon marriage
-4. **Land grant or civil documents** with caste/race classifications
-
-## Research Implications
-
-### For Family History
-
-Helia's ancestry represents **typical Chilean colonial patterns**:
-- **Multiple indigenous lineages** through different ancestral pathways
-- **Deep territorial roots** spanning 250+ years of Chilean history
-- **Participation in Chilean national formation** from colonial subjects to republican citizens
-- **Cultural integration** maintaining Spanish identity while carrying indigenous heritage
-
-### For Historical Understanding
-
-This research demonstrates how **indigenous ancestry disappears** from genealogical records through:
-- **Social mobility** and racial "passing"
-- **Spanish surname adoption** upon baptism/marriage
-- **Cultural assimilation** into colonial Catholic society
-- **Documentation gaps** in maternal lineages
-
-### For Ongoing Research
-
-**Next Research Priorities:**
-1. **Church register image analysis** — examine original documents for racial notations
-2. **Deep maternal lineage tracing** — focus on wives/mothers of colonial ancestors  
-3. **Pre-1700 record exploration** — earliest colonial contact period
-4. **Land/civil document review** — alternative record types with caste classifications
-5. **DNA analysis coordination** — scientific confirmation of indigenous heritage percentages
-
-## Conclusion: The Genealogical Truth
-
-While we haven't found the **specific indigenous ancestor** yet, the **overwhelming circumstantial evidence** establishes that **Helia del Carmen Cerpa Pérez carries significant Picunche/Mapuche indigenous ancestry** through **multiple Chilean colonial lineages**.
-
-Her **four ancestral pathways** represent over **250 years of documented Chilean family history**, spanning from the **early colonial contact period** through **Chilean independence** to the **modern era**. This ancestry places her family among the **foundational Chilean mestizo families** who participated in the nation's formation while maintaining deep indigenous territorial and cultural connections.
-
-**The indigenous ancestors are there** — hidden in the colonial records, waiting for the right genealogical archaeology to uncover their stories and restore their place in this remarkable family narrative.
-
----
-
-**Research Period:** April 2026  
-**Primary Sources:** Chile, Catholic Church Records (1633-2015), Chile Civil Registration (1880-1933)  
-**Geographic Focus:** Maule region (Talca, Chanco, Pencahue), Chile  
-**Methodology:** Systematic FamilySearch analysis with targeted colonial record examination  
-**Status:** Ongoing investigation — multiple indigenous lineages established, direct documentation pending
+The church and civil records used here come from *Chile, Catholic Church Records, 1633–2015* and *Chile, Civil Registration, 1880–1933*. Many have been read only in indexes.

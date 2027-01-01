@@ -396,13 +396,16 @@ def run_catalog(args: argparse.Namespace) -> None:
 # ══════════════════════════════════════════════════════════════════════════════
 
 # Record Search UI facet f.recordType (same param on hr/v2/personas when API allows).
+# Codes checked against live results on 31 December 2026.
 _RECORD_TYPE_FACET: dict[str, str] = {
-    "birth": "1",
-    "christening": "1",
-    "baptism": "1",
+    "birth": "0",
+    "christening": "0",
+    "baptism": "0",
+    "marriage": "1",
     "death": "2",
-    "marriage": "3",
-    "burial": "4",
+    "burial": "2",
+    "census": "3",
+    "immigration": "4",
 }
 
 
@@ -414,6 +417,7 @@ def _build_records_params(
     birth_year: int | None = None,
     birth_range: int = 2,
     birth_place: str | None = None,
+    exact_place: bool = False,
     death_year: int | None = None,
     death_place: str | None = None,
     marriage_year: int | None = None,
@@ -449,6 +453,8 @@ def _build_records_params(
         params["q.birthLikeDate.to"] = str(birth_year + birth_range)
     if birth_place:
         params["q.birthLikePlace"] = birth_place
+        if exact_place:
+            params["q.birthLikePlace.exact"] = "on"
     if death_year:
         params["q.deathLikeDate.from"] = str(death_year - 2)
         params["q.deathLikeDate.to"] = str(death_year + 2)
@@ -704,6 +710,7 @@ def run_records(args: argparse.Namespace) -> None:
             birth_year=getattr(args, "birth_year", None),
             birth_range=getattr(args, "birth_range", 2) or 2,
             birth_place=getattr(args, "birth_place", None),
+            exact_place=getattr(args, "exact_place", False),
             death_year=getattr(args, "death_year", None),
             death_place=getattr(args, "death_place", None),
             marriage_year=getattr(args, "marriage_year", None),
@@ -1497,6 +1504,7 @@ def main() -> None:
     rec.add_argument("--birth-range", type=int, default=2,
                       help="Years ± around birth year (default 2)")
     rec.add_argument("--birth-place", help="Birth place")
+    rec.add_argument("--exact-place", action="store_true", help="Match --birth-place exactly (the site's Exact box)")
     rec.add_argument("--death-year", type=int, help="Death year (±2)")
     rec.add_argument("--death-place", help="Death place")
     rec.add_argument("--marriage-year", type=int, help="Marriage year (±2)")
@@ -1514,7 +1522,7 @@ def main() -> None:
     rec.add_argument(
         "--record-type",
         help="Vital event facet (f.recordType): birth, death, marriage, burial, or numeric id "
-             "(e.g. 3=marriage); distinct from --event-type",
+             "(e.g. 1=marriage); distinct from --event-type",
     )
     rec.add_argument("--collection", help="FamilySearch collection ID (e.g. 1803754)")
     _add_common_args(rec)

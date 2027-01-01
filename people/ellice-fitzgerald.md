@@ -26,7 +26,6 @@ The printed pedigrees name her as the mother of Thomas's sons, including the fou
 - [Burke (1866), page 561](../sources/corpus/burke-extinct-peerages-1866-fitzgerald/reference.md): names her as Sir John's daughter, with both marriages.
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
 - [The line back to Walter FitzOther](../research/esmonde-fitzgerald-walter-fitzother.md), generation by generation.
-- **Tree id:** **I797** — union **F298**.
 
 ## Open questions
 

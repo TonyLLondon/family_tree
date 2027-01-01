@@ -1,86 +1,77 @@
 # The Lewis Lace Collection
 
-Six hundred and seventy-four pieces of antique lace — Italian, French, Belgian, Flemish, English, Irish, Maltese, Bohemian, Hungarian, German, Spanish, Swedish — spanning five centuries of European needlework, from the sixteenth century to the twentieth. The collection was built over a lifetime by [Fulvia Zerauschek Lewis](../people/fulvia-ottilia-antonia-zerauschek.md), who knew lace the way her husband [David](../people/david-john-lewis.md) knew environmental policy: deeply, professionally, across the full range. After her death in 2000, her sons inherited it and sold it to the Province of Trento, where it now sits in a museum in the Trentino Alps. It is one of the few points in this family tree where a physical object — hundreds of physical objects — connects one woman's expertise to the institutional memory of the Italian state.
+[Fulvia Zerauschek Lewis](../people/fulvia-ottilia-antonia-zerauschek.md) owned a remarkable collection of antique lace: more than six hundred pieces from twelve European countries, made between the sixteenth century and the twentieth. After her death two of her sons sold it to the Province of Trento in northern Italy, for a new museum of textiles at Ala. The province's vice-president called the Lewis collections "among the most important in Europe".
 
----
+## Fulvia and her lace
 
-## Fulvia the collector
+Fulvia (1923–2000) was one of the four children of [Antonio Zerauschek](../people/antonio-zerauschek.md) and [Ester Addobbati](../people/ester-addobbati.md). She was born at Zara on the Dalmatian coast, when it was Italian, and married [David John Lewis](../people/david-john-lewis.md) in 1947. In the family she is known as the lace expert, who understood the techniques and the periods and where each piece came from. The collection is said to have been built up over decades in England and Italy, at auctions and through dealers.
 
-The collection was assembled by **[Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md)** (1923–2000) — the only daughter of [Antonio Zerauschek](../people/antonio-zerauschek.md) and [Ester Addobbati](../people/ester-addobbati.md), and the woman who married [David John Lewis](../people/david-john-lewis.md) in 1947 and carried the Dalmatian line into an English family. Fulvia was the lace expert: she knew the techniques, the periods, the provenances. Over decades — in England, in Italy, at auction and through dealers — she built a collection that spanned twelve countries and five centuries of European needlework.
+The dealer Stephen Lunn told many people [how it began](../media/docs/david-john-lewis-personal/condolence-letters/fulvia/2001-01-02-stephen-lunn-page-1.jpg). She bought a large flounce of *gros point*, the raised needle lace of seventeenth-century Venice, for £2 in Brighton, "when she too did not know what it was". Later he went to her to learn. He called her house "the University of Lace", where she and her friend Elizabeth Czabafy "used to boom, boom, beat me over the head when I used to ask stupid questions". They would argue about the exact copies of old Italian lace made in the late nineteenth century. It mostly came down to "feel and touch in the end", but she wanted a scientific test.
 
-She grew up in the world that produced such things. The [Addobbati](surname-addobbati.md) were *cittadini* of Zara from at least the seventeenth century — a civic family in the Venetian-Dalmatian milieu where lace was both a domestic art and a marker of standing. Venetian *punto in aria* and Dalmatian bobbin lace were household goods for families of their class. Her father [Antonio](../people/antonio-zerauschek.md) was an import-export trader with access to goods from across Europe through Zara's free port. Whether any pieces came out of Dalmatia in the family's 1943 flight is unknown, but Fulvia's eye and expertise were formed in that culture before she ever reached England.
+Zara had a long Venetian past, in which lace was both a household craft and a sign of standing. The [Addobbati](surname-addobbati.md) had been *cittadini*, established citizens, there since at least the seventeenth century, and Antonio traded in goods from across Europe through the free port. Whether any of the lace came from Zara, which the family fled in 1943, is not known.
 
-By the time of her death at Hove in December 2000, the collection was large enough, old enough, and important enough to attract the attention of two of Italy's foremost textile scholars and to be described as among the most significant lace holdings in Europe.
+In September 2000, within three weeks of David's death, she took her antique pattern books and some of her lace to [the ninth International Lace Biennale](../media/docs/david-john-lewis-personal/condolence-letters/fulvia/2000-09-sansepolcro-programme-outside.jpg) at Sansepolcro in Tuscany, and she was among its speakers. It was the first time the Biennale had shown the books from which lace was made. Its president, Paolo Piovaticci, [thanked her](../media/docs/david-john-lewis-personal/condolence-letters/fulvia/2000-12-15-piovaticci-page-1.jpg) for giving the exhibition "corpo e spessore", body and depth.
 
----
+## Finding it a home
 
-## The sale (December 2006)
+That autumn she was looking for somewhere to leave the collection. A granddaughter might have taken it over. If not, wrote [her friend Santina](../media/docs/david-john-lewis-personal/condolence-letters/fulvia/2000-10-17-santina-levey.jpg), no doubt Santina Levey, the historian of lace and former Keeper of Textiles at the Victoria and Albert Museum:
 
-After Fulvia's death in December 2000, the collection passed to her sons — the "eredità familiare" (family inheritance) noted in the Province's official acquisition decision. They divided it and sold it to the **Provincia autonoma di Trento** in two simultaneous transactions, both decided on **21 December 2006**. The total acquisition comprised **674 laces** spanning the 16th to 20th centuries.
+> *"Wouldn't it be nice to leave it in Italy? A county so important to the history of lace but one without a single good public collection. It could be recorded in both your and David's names."*
 
-The two sellers were **Owen Michael Lewis** — described in the provincial records as "avvocato inglese, residente a Twickenham Middlesex" — and **[Ivor Antony Samuel Lewis](../people/ivor-anthony-samuel-lewis.md)** — "nato a Firenze e residente a Bolsena, di professione professore." Owen is Michele, Fulvia's son who lived at 44 Lebanon Park, Twickenham, with children Stephen and Alice; the "OML" prefix on correspondence files in the family archive stands for his legal name. Ivor is the analytical chemist and mass spectrometrist who had worked at King's College London and the Australian National University before retiring to Bolsena, on the volcanic lake north of Rome.
+Fulvia offered it to the textile museum of the Fondazione Antonio Ratti in Como, and sent its library a book on lace. The curator, Chiara Buss, [answered on 21 December](../media/docs/david-john-lewis-personal/condolence-letters/david/2000-12-21-fondazione-ratti.jpg), the day after Fulvia died. The museum kept woven textiles, and no lace. She suggested asking Doretta Davanzo Poli in Venice. Six years later Davanzo Poli was one of the two experts who valued the lace for Trento, and it went to a public museum in Italy after all.
 
-Vice-president **Margherita Cogo** (DS) told the *L'Adige* newspaper: "Le collezioni Lewis di merletti che abbiamo acquistato sono tra le più importanti d'Europa e una parte è stata battuta all'asta da Sotheby's a Londra" — the Lewis lace collections are among the most important in Europe, and part had been auctioned at Sotheby's in London.
+Fulvia died at Hove, in Sussex, on 20 December 2000. Part of the collection had been auctioned at Sotheby's in London. The date and catalogue of that sale have not been found.
 
----
+## The sale to Trento
 
-## The appraisal
+The province bought the lace in two lots, by decisions both dated 21 December 2006. Each cost €60,000, making €120,000 in all. The records describe the collection as "eredità familiare", a family inheritance.
 
-The Province commissioned two independent appraisals before purchasing. Both appraisers were scholars of acknowledged national standing:
+One seller was Owen Michael Lewis, known in the family as Michele, "an English lawyer, resident in Twickenham, Middlesex" ("avvocato inglese, residente a Twickenham Middlesex"). He had written to offer his part on 5 December. In 1996 he was living at 44 Lebanon Park, Twickenham, with his children Stephen and Alice. His letters in the family papers are filed under his initials, OML.
 
-**Doretta Davanzo Poli** (1945–2020) — conservator of the Museo del Merletto at Burano (1981–90), professor of the history of clothing and textile art at the University of Venice, curator of over seventy exhibitions worldwide, author of more than 160 publications on Venetian lace and textiles. Named "Venetian of the Year" in 2018. She died in December 2020.
+The other was [Ivor Lewis](../people/ivor-anthony-samuel-lewis.md), "born in Florence and resident in Bolsena, professor by profession" ("nato a Firenze e residente a Bolsena, di professione professore"). He was a chemist who had worked at King's College London and the Australian National University before he moved to Bolsena, on its lake north of Rome.
 
-**Paolo Peri** — textile expert and scholar.
+The number of pieces is given in two ways. The newspaper reported over 300 from Owen and 300 from Ivor, some 600 in all. The exact total recorded by the family is 674.
 
-Their conclusion: the collection's market value substantially exceeded the purchase price. Soprintendente **Laura Dal Prà** stated: "Sono pezzi rari di considerevoli dimensioni e delle manifatture maggiori d'Europa" — rare pieces of considerable size, from Europe's finest manufacturers.
+## Why the province wanted it
 
-On **17 May 2007**, Dal Prà and Davanzo Poli presented the collection publicly at a conference at **Palazzo Roccabruna** in Trento: *"Cinque secoli di merletti europei della Collezione Lewis: acquisizioni per il museo di Ala"* — Five centuries of European lace from the Lewis Collection.
+The province had been collecting textiles since 1992–93, when it bought the collection of Lorenzo Viesi of Cles. That had Venetian velvets of the fifteenth century, brocades of the seventeenth and church vestments of the eighteenth, but no good lace. *L'Adige* put it at about 4,000 pieces; another count gives 2,300 textiles and 4,600 fringes and borders.
 
----
+Some local people thought €120,000 a lot to pay for lace. "It's not that we have gone mad," the vice-president, Margherita Cogo, told the newspaper *L'Adige*. She went on: "Le collezioni Lewis di merletti che abbiamo acquistato sono tra le più importanti d'Europa e una parte è stata battuta all'asta da Sotheby's a Londra." ("The Lewis lace collections that we have bought are among the most important in Europe, and part was auctioned at Sotheby's in London.")
 
-## The laces
+Two experts had valued the lace before the sale. Paolo Peri was a scholar of textiles. Doretta Davanzo Poli (1945–2020), who had been Fulvia's "amica e confidente", her friend and confidante, had been conservator of the lace museum at Burano from 1981 to 1990. She taught the history of dress and textiles at the University of Venice, curated more than seventy exhibitions and published more than 160 works. She was named "Venetian of the Year" in 2018 and died in December 2020.
 
-The collection encompasses both decorative lace (panels, borders, altar frontals, tablecloths) and clothing lace (collars, cuffs, flounces, veils), illustrating the technical and formal evolution of European lacemaking across five centuries. The geographic range — twelve countries — reflects the major centres of production:
+They judged the collection to be worth much more than the price. Laura Dal Prà, who headed the province's heritage office, said: "Sono pezzi rari di considerevoli dimensioni e delle manifatture maggiori d'Europa." ("They are rare pieces of considerable size, from the leading makers of Europe.")
 
-- **Italy** — Venetian *punto in aria*, Burano needle lace, Milanese bobbin lace
-- **France** — Alençon, Argentan, Valenciennes, Chantilly
-- **Belgium and Flanders** — Brussels, Bruges, Mechelen (Malines)
-- **England and Ireland** — Honiton, Carrickmacross, Irish crochet
-- **Malta** — Maltese silk guipure
-- **Central Europe** — Bohemian, Hungarian, and German bobbin laces
-- **Spain** — blonde silk lace
-- **Sweden** — Vadstena and other Scandinavian traditions
+On 17 May 2007 she and Davanzo Poli presented the collection at Palazzo Roccabruna in Trento. The talk was called *Cinque secoli di merletti europei della Collezione Lewis: acquisizioni per il museo di Ala*, "Five centuries of European lace from the Lewis Collection: acquisitions for the museum at Ala".
 
-The chronological span — sixteenth to twentieth century — covers the entire arc of European lacemaking, from the earliest known needle laces of Renaissance Venice through the industrial machine laces of the nineteenth century.
+## The lace
 
----
+There is lace for the house and the church, such as panels, borders, altar frontals and tablecloths, and lace to wear: collars, cuffs, flounces and veils. Together the pieces follow the craft from the needle lace of Renaissance Venice to the machine lace of the nineteenth century and later. The makers' countries, with the kinds of lace each is known for, are these:
 
-## Destination
+- Italy: Venetian *punto in aria* ("stitch in the air"), Burano needle lace, Milanese bobbin lace
+- France: Alençon, Argentan, Valenciennes and Chantilly
+- Belgium and Flanders: Brussels, Bruges and Mechelen (Malines)
+- England and Ireland: Honiton, Carrickmacross and Irish crochet
+- Malta: silk guipure
+- Bohemia, Hungary and Germany: bobbin lace
+- Spain: *blonde*, a silk lace
+- Sweden: Vadstena and other Scandinavian lace
 
-The laces are held by the Provincia autonoma di Trento as part of the collections destined for the **Museo provinciale delle Arti Tessili** (Provincial Museum of Textile Arts) at **Palazzo Taddei** in **Ala**, a town in the Vallagarina south of Trento. The museum, managed by the Castello del Buonconsiglio network since 2023, is scheduled to open in **2026**. Palazzo Taddei was built in the early 1500s by the Taddei family — Florentine in origin — who in 1657 launched Ala's celebrated velvet industry with the help of two Genoese weavers fleeing the plague. The building is tied to the textile story of the region.
+## The museum at Ala
 
-The Lewis laces filled a gap in the Province's textile holdings. The foundational collection — the **Lorenzo Viesi collection from Cles**, acquired in 1992–93 — comprised some 2,300 textile specimens and 4,600 fringes and borders (fifteenth-century Venetian velvets, seventeenth-century brocades, eighteenth-century sacred vestments) but contained almost no lace. The Lewis acquisition completed the picture in a single stroke.
+The lace was bought for the museum planned at Palazzo Taddei in Ala, a town in the Vallagarina south of Trento. The house was built in the early 1500s by the Taddei, a family from Florence. In 1657 they started Ala's famous velvet industry with two weavers from Genoa who were fleeing the plague.
 
----
+When the lace was bought, the restoration of the palace had just begun and was expected to take about four years. It took far longer. The museum, now called the Museo provinciale delle Arti Tessili, came under the Castello del Buonconsiglio in 2023, and its opening was planned for 2026. We have not confirmed whether it has opened, or whether the Lewis lace is on show.
 
-## Open questions
+## Read more
 
-- **Sotheby's auction:** Cogo's comment that "part of them were auctioned at Sotheby's in London" implies the collection was once larger, or that separate pieces from the same provenance were sold commercially. The auction date and catalogue are not yet identified.
-- **Museum display:** Whether the collection is currently on public display at Palazzo Taddei, or held in storage pending the 2026 opening, is not confirmed.
-
----
+- [Surname: Zerauschek](surname-zerauschek.md)
+- [Zara — Italian Dalmatia](zara-italy-dalmatia.md), where Fulvia grew up
+- [The Italian exiles of Dalmatia](esuli-dalmati-zara-exile.md)
+- [Sirmione on Lake Garda](sirmione-lake-garda.md), the family's home in Italy
 
 ## Evidence
 
-- **L'Adige articles (28 Dec 2006):** [scan 1 (delibere)](../media/docs/ladige-2006-lewis-lace-trento-delibere.png), [scan 2 (acquisto)](../media/docs/ladige-2006-lewis-lace-trento-acquisto.png) · [Italian transcription](../sources/corpus/ladige-2006-lewis-lace-collection-trento/transcription-ladige-lewis-lace-2006.it.md) · [English translation](../sources/corpus/ladige-2006-lewis-lace-collection-trento/translation-ladige-lewis-lace-2006.en.md)
-- **Source card:** [sources/ladige-2006-lewis-lace-collection-trento.md](../sources/ladige-2006-lewis-lace-collection-trento.md)
-- **Conference listing:** [Cinque secoli di merletti europei della Collezione Lewis — Trentino Cultura](https://www.cultura.trentino.it/Appuntamenti/Cinque-secoli-di-merletti-europei-della-Collezione-Lewis.-Acquisizioni-per-il-museo-di-Ala)
-
-## Related
-
-- [Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md) — collector and lace expert
-- [Ivor Anthony Samuel Lewis](../people/ivor-anthony-samuel-lewis.md) — seller (Bolsena)
-- [Zerauschek surname](surname-zerauschek.md) — the family
-- [Zara — Italian Dalmatia](zara-italy-dalmatia.md) — probable origin
-- [Esuli Dalmati — Zara and exile](esuli-dalmati-zara-exile.md) — the displacement that may have carried the laces to mainland Italy
-- [Sirmione on Lake Garda](sirmione-lake-garda.md) — the family's Italian axis
+- [Letters from Fulvia's friends in the world of lace](../sources/corpus/lewis-condolence-letters-2000-2002/transcription.md), 2000 to 2002, with the Italian translated.
+- *L'Adige* (Trento), 28 December 2006, two articles by Luisa Patruno: [the decisions, p. 24](../media/docs/ladige-2006-lewis-lace-trento-delibere.png) and [the purchase, p. 23](../media/docs/ladige-2006-lewis-lace-trento-acquisto.png), with the [Italian text](../sources/corpus/ladige-2006-lewis-lace-collection-trento/transcription-ladige-lewis-lace-2006.it.md), an [English translation](../sources/corpus/ladige-2006-lewis-lace-collection-trento/translation-ladige-lewis-lace-2006.en.md) and a [summary](../sources/ladige-2006-lewis-lace-collection-trento.md).
+- [Announcement of the 2007 talk](https://www.cultura.trentino.it/Appuntamenti/Cinque-secoli-di-merletti-europei-della-Collezione-Lewis.-Acquisizioni-per-il-museo-di-Ala), Trentino Cultura.

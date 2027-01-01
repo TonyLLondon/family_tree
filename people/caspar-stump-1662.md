@@ -19,19 +19,32 @@ mother: barbara-rutershauer
 
 # Caspar Stump (b. 1662)
 
-Caspar Stump was christened at Sulgen in Thurgau, Switzerland, on 27 November 1662, the son of [Augustin Stumpf](augustin-stumpf.md) and Barbel Rutershausser; the baptism spells his father's name Stump. He married [Dorothea Brueschwiler](dorothea-brueschwiler.md) around 1685, and their son [Hans Conrad Stump](hans-conrad-stump-1697.md) was born at Sulgen on 30 May 1697, when Caspar was 34. He died at Sulgen on 9 December 1729, aged 67, and was buried in the Sulgen parish.
+Caspar Stump was christened at Sulgen, in the Swiss canton of Thurgau, on 27 November 1662. He was the eldest known child of [Augustin Stumpf](augustin-stumpf.md) of Buchackern and his wife [Barbara Rutershauer](barbara-rutershauer.md).
 
-His father, who lived at Buchackern, was christened in 1640 and died in 1713. The [Augustin Stump christened in 1628](augustin-stump-1628.md) is a separate baptism, and whether that child can be joined to Caspar's father is unconfirmed. Dorothea came from an established Sulgen family, the Brueschwilers. Other children are possible, but none is yet documented. Burial records place Caspar in the Buohaker area of Sulgen, which suggests established property ownership and social standing in the parish. His life spanned the reconstruction after the Thirty Years' War (1662 to the 1680s), the consolidation of the Swiss cantons (1680s to 1710s) and the early Enlightenment in Switzerland (1710s to 1729), and his 67 years were notable for the seventeenth century. He bridges his father Augustin's generation of the early 1600s and his son Hans Conrad's generation of the late 1600s. The Stump family stayed in Sulgen from Caspar's 1662 baptism into the 1800s, nearly two centuries. The line continued through Hans Conrad to his son [Hans Konrad Stump](hs-konrad-stump.md) (baptised 1730), and then to Hans Konrad's son [Hans Ulrich Stump](hans-ulrich-stump.md) (1767–1807).
+## Life
+
+Caspar had at least six younger brothers and sisters, christened between 1664 and 1676. They were Barbel, Augustin, Catri, Margreth, [Hans Jacob](hans-jacob-stump-1674.md) and Margret.
+
+He married [Dorothea Brueschwiler](dorothea-brueschwiler.md), whose family name was an old one in Sulgen. The marriage has been put at about 1685, but no entry for it has been found. Their one known child, [Hans Conrad](hans-conrad-stump-1697.md), was christened on 30 May 1697, when Caspar was 34.
+
+Caspar died on 9 December 1729, aged 67, and was buried at Sulgen. The burial gives his home as "Buohaker", evidently the Buchackern where his father had lived.
+
+## Family
+
+- Parents: Augustin Stumpf and Barbara Rutershauer.
+- Wife: Dorothea Brueschwiler.
+- Son: Hans Conrad Stump.
 
 ## Evidence
 
-- Baptism of Caspar Stump, Sulgen, 1662 ([reference](../sources/corpus/caspar-stump-baptism-1662/reference.md))
-- Baptism of Hans Conrad Stump, Sulgen, 1697 ([reference](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md))
+- [Christening, 1662](../sources/corpus/caspar-stump-baptism-1662/reference.md). It names his parents as Augustin Stump and Barbel Rutershausser. The same notes record his burial in December 1729.
+- [Christening of Hans Conrad, 1697](../sources/corpus/hans-conrad-stump-baptism-1697/reference.md), naming Caspar Stump and Dorothea Brueschwiler. It does not give Caspar's age or parents. He is taken to be the child of 1662 from his name, parish and age.
+- [Christenings of his brothers and sisters](../sources/corpus/sulgen-augustin-stump-1640-1713/reference.md).
+
+His parents' names are clear. The open point lies a generation earlier: whether [his father](augustin-stumpf.md) was the Augustin christened in 1640.
 
 ## Open questions
 
-- Where is the marriage record for Caspar and Dorothea Brueschwiler? It has not yet been found.
-- Did Caspar and Dorothea have children besides Hans Conrad?
-- Who were Caspar's siblings, the children of Augustin Stump and Barbel Rutershausser?
-- What property did Caspar hold, and what was his occupation in Sulgen?
-- What extended Brueschwiler family connections came through his wife Dorothea?
+- When did Caspar and Dorothea marry, and who were her family?
+- Did they have children besides Hans Conrad?
+- What was Caspar's work, and did he own land at Buchackern?

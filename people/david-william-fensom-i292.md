@@ -22,4 +22,3 @@ children:
 
 - [st davids islington marriage 1912](../sources/corpus/st-davids-islington-marriage-1912/reference.md)
 - [1901 census fensom georges road](../sources/corpus/1901-census-fensom-georges-road/reference.md)
-- **Tree id:** **I292** — vitals from `family-tree.json` (RootsMagic export).

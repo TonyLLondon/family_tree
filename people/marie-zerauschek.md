@@ -8,17 +8,23 @@ mother: anna-herenda
 
 # Marie Zerauschek
 
-Marie is the sister who never got to be old: in Fulvia’s telling she leapt from **too high a wall** in Zara and died at **eighteen** of internal injuries—a blunt, pointless death in a family that would soon know larger catastrophes. She belongs to the same household as [Antonio](antonio-zerauschek.md) and [Anna Herenda](anna-herenda.md)’s eight children.
+Marie Zerauschek, Maria in the family trees, was a sister of [Antonio Zerauschek](antonio-zerauschek.md). She died at eighteen. She had jumped from too high a wall in Zara and died later of internal injuries. "A Zara tanti saltava," her niece [Fulvia](fulvia-ottilia-antonia-zerauschek.md) wrote: in Zara lots of people jumped.
+
+Fulvia's trees put her just before [Riccardo](riccardo-zerauschek.md), the youngest, who was born in June 1896. If that is the order of their births, she died before the First World War or soon after it began.
+
+Fulvia's album has [portraits of Marie and her sister Emma](../media/docs/certi-ricordi/Nonna019.jpg), without saying which is which.
 
 ## Family
 
-- Parents: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md); [Anna Herenda](anna-herenda.md).
-- Siblings: [Antonio Zerauschek](antonio-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Emma](emma-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md), [Riccardo](riccardo-zerauschek.md).
+- Parents: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) and [Anna Herenda](anna-herenda.md).
+- Brothers and sisters: [Antonio](antonio-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Emma](emma-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md) and [Riccardo](riccardo-zerauschek.md).
 
 ## Evidence
 
-- **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) → [famhist-nonna-memoir-1996/](../sources/corpus/famhist-nonna-memoir-1996/).
+- Fulvia's [memoir of 1996](../sources/famhist-nonna-memoir-1996.md).
+- Fulvia's album, [Certi Ricordi](../stories/certi-ricordi.md).
+- Fulvia's family trees: [the Zerauschek tree](../media/docs/fulvia-family-tree-file/NTree02.jpg) and [the tree on squared paper](../media/docs/fulvia-family-tree-file/FT-ExtraA-005.jpg).
 
 ## Open questions
 
-- Exact birth and death dates from parish or civil registers.
+- Her dates of birth and death.

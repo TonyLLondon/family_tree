@@ -11,20 +11,15 @@ children:
 
 # Marianne Martin
 
-**Marianne Martin** is known only from the 1840 baptism record of her son [Peter Martin](peter-martin-i596.md), where she is named as the mother. Her husband [Samuel Martin](samuel-martin-i650.md) was a chimney sweep at Bexley Heath, Kent.
+Marianne Martin was the wife of [Samuel Martin](samuel-martin-i650.md), a chimney sweep at Bexley Heath in Kent. She is known only from the baptism of their son [Peter](peter-martin-i596.md) at Bexley on 23 February 1840.
 
-If the 1851 census Samuel Martin in Woolwich is the same man, he was a widower by that date, placing Marianne's death between 1840 and 1851.
-
-## Family
-
-- Husband: [Samuel Martin](samuel-martin-i650.md) (chimney sweep, Bexley).
-- Son: [Peter Martin](peter-martin-i596.md) (b. 1840, Bexley).
+If Samuel was the widower of that name lodging at Woolwich in 1851, Marianne died between 1840 and 1851. She would also have been the mother of the six children with him there: Mary, William, James, Benjamin, John and George.
 
 ## Evidence
 
-- **Parish baptism** — Peter Martin, baptised 23 Feb 1840, Bexley. Mother: Marianne. Record R_870887198, transcribed in the [corpus reference](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md).
+- [Baptism of Peter Martin, Bexley, 1840](../sources/corpus/1840-bexley-baptism-peter-martin/reference.md)
 
 ## Open questions
 
-- Maiden surname — not recorded on the baptism entry. A marriage record for Samuel Martin and Marianne in the Bexley/Woolwich area (~1825–1839) would resolve this.
-- Death date and burial.
+- What was her maiden name?
+- When and where did she die?

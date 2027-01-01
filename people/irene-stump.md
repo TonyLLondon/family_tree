@@ -12,20 +12,29 @@ mother: henriette-bottin
 
 # Irene Stump
 
-Irene Stump, called Loulou in the family, was born about 1917, the daughter of [Étienne Stump](etienne-stump.md) and [Henriette Bottin](henriette-bottin.md). She grew up between her father's medical practice in Tehran and her mother's French household. Her siblings were [Robert Marc Murard Stump](robert-marc-murard-stump.md), [Theodore Stump](theodore-stump.md), [Jacques Stump](jacques-stump.md) and [Jean Stump](jean-stump.md).
+Irene, called Loulou in the family, was the only daughter of [Étienne Stump](etienne-stump.md), the Shah's Swiss dentist, and [Henriette Bottin](henriette-bottin.md). She was born in about 1917.
 
-Tehran district-court notices from Esfand 1330 and Ordibehesht 1331 (Persian calendar), both in 1952, name a woman as بانو ایرن مارگریت دوره اشتمپ, Irene Margaret Doré Eshtomp. She acted through an attorney after her father's death. The notices call her the deceased's daughter and only heir ([translation](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/translation.en.md); [scans](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/reference.md)).
+She had four brothers: [Robert](robert-marc-murard-stump.md) and [Theodore](theodore-stump.md) were older, [Jacques](jacques-stump.md) and [Jean](jean-stump.md) younger. She was still a small child when her mother left Persia with the children, around 1920, for Switzerland. Her father stayed in Tehran.
 
-The family’s death notice for Étienne, printed in Geneva on 7 November 1951, lists "Madame et Docteur Michel Doret et leur fille" among the children ([notice](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/reference.md)). This points to Irene as Mrs Michel Doret, with a daughter, and to Doret as the surname behind the gazette’s "Doré".
+## Mrs Doret
 
-Until Swiss or Iranian civil records confirm the gazette's Margaret Doré form, the name used here is Irene Stump, daughter of Étienne and Henriette, born about 1917. In the family account, [Vera Obolensky](vera-obolensky.md) is the second wife, under her own name.
+Étienne died in Tehran on 1 November 1951. The family's notice in the *Journal de Genève* on 7 November lists among the mourners "Madame et Docteur Michel Doret et leur fille", Dr and Mrs Michel Doret and their daughter ([notice](../sources/corpus/1951-journal-geneve-etienne-stump-death-notice/reference.md)). It names four sons separately, so Mrs Doret was very probably Irene.
+
+The following spring a similar name appeared in Tehran. Between March and May 1952 court notices announced that بانو ایرن مارگریت دوره اشتمپ, Irene Margaret Doré Eshtomp, was the late doctor's daughter and only heir. She acted through an attorney ([the notices in English](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/translation.en.md); [the pages](../sources/corpus/irdc-eshtomp-estate-notices-1330-1331/reference.md)).
+
+Doré and Doret sound alike in French, and Persian spelling would not tell them apart. The two notices together make it very likely that Irene married Dr Michel Doret and had a daughter. No Swiss or Iranian civil record has been found to prove it.
+
+The notices do not explain why four brothers and a widow, [Vera Obolensky](vera-obolensky.md), were left out.
 
 ## Evidence
 
-- [*Journal de Genève*, 7 November 1951](../sources/1951-journal-geneve-etienne-stump-death-notice.md): death notice naming Dr and Mrs Michel Doret.
-- [IRDC heirship notices, 1330–1331](../sources/irdc-eshtomp-estate-notices-1330-1331.md): the two Tehran court notices.
-- *Ettelaʿat*, 29 Esfand 1346: a press notice naming Dr Eshtomp in a cash claim against the exiled Ahmad Shah, with Haj Morteza Khan. It is plausibly estate litigation after her father's death in 1330, but it does not name Irene ([press transcript](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md), §2).
-- [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md).
-- Swiss Federal Archives, Tehran *Immatriculation* series: no dossier named for Irene or Loulou ([search note](../sources/corpus/etienne-stump-henriette-bottin-fs-marriage-search-2026/reference.md)).
-- **Tree id:** **I397**. Child of **F6**.
-- [Étienne Stump's death in the Tehran press](etienne-stump.md).
+- [*Journal de Genève*, 7 November 1951](../sources/1951-journal-geneve-etienne-stump-death-notice.md): the notice naming Dr and Mrs Michel Doret
+- [Heirship notices, Tehran, 1952](../sources/irdc-eshtomp-estate-notices-1330-1331.md). The Persian dates are Esfand 1330 to Ordibehesht 1331.
+- [Stump family chart](../sources/corpus/stump-family-tree-chart/reference.md), which calls her "Irene (Loulou)"
+- [Étienne Stump's page](etienne-stump.md), for his death and his estate. His claim against Ahmad Shah, once taken for a lawsuit by his heirs, was brought in about March 1928 in his own lifetime. *Ettelaʿat* [reprinted the news forty years later](../sources/corpus/irdc-eshtomp-press-notices-1303-1353/translation.en.md), on 19 March 1968.
+
+## Open questions
+
+- Exactly when and where was she born?
+- When did she marry Michel Doret, and what was their daughter's name?
+- How did she come to be named as the only heir?

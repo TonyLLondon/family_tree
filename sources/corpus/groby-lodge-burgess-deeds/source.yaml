@@ -1,0 +1,7 @@
+id: groby-lodge-burgess-deeds
+title: "Burgess of Groby Lodge, Leicestershire: catalogue entries for deeds and wills, 1711–1807"
+via: TNA Discovery API, read 30 December 2026
+remote:
+  webpage_url: https://discovery.nationalarchives.gov.uk/details/r/41ebf6c6-69f2-4add-98de-81fde351127b
+files:
+  reference: reference.md

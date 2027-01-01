@@ -17,6 +17,6 @@ Values match the marriage-index compound **González Torres** and local research
 
 ## Notes
 
-- Marriage index bride **González Torres, Ana Delia** ([1909 entry 59](../../chile-francisco-cerpa-marriage-1909/reference.md)).
+- Marriage index bride **González Torres, Ana Delia** ([1909 entry 59](../chile-francisco-cerpa-marriage-1909/reference.md)).
 - **Rejected mis-hit:** inscrip. **360** — *Torres, Ana Delia* (padre **Belisario Torres**), [ml28-nac-libro3-pos-75.jpg](images/ml28-nac-libro3-pos-75.jpg).
 - No combined birth-index line (G section → **Al libro N° 3**).

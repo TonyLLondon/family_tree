@@ -4,7 +4,7 @@
 
 **Facsimile:** printed **p. 51** in the Mustowfi volume — **PDF p. 72** (1-based) in the IA holder file `dli.ernet.508037`.
 
-**Internet Archive:** [dli.ernet.508037](https://archive.org/details/dli.ernet.508037) — DLI scan titled *Tareekh Ijtimayee Wadaree Dora Kajaria Part 1*; the Mustowfi memoir text is embedded in this holder volume.
+**Internet Archive:** [Internet Archive copy](https://archive.org/details/dli.ernet.508037) — DLI scan titled *Tareekh Ijtimayee Wadaree Dora Kajaria Part 1*; the Mustowfi memoir text is embedded in this holder volume.
 
 ## What this passage establishes
 

@@ -20,23 +20,30 @@ children:
 
 # Ana Delia González
 
-Ana Delia González married [Francisco Cerpa](francisco-cerpa-i348.md) at Chanco in 1909, in marriage entry 59 of libro 1. The marriage index lists her as "González, Ana Delia" on the groom's line and as "González Torres, Ana Delia" on the bride's line ([reference](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md); facsimiles of the [groom's index crop](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg) and the [bride's index crop](../media/docs/chile-chanco/page-0384-gonzalez-cerpa-francisco-marriage-1909-crop.jpg)). Earlier family records gave her only as "Ana", and the index confirms her full name as Ana Delia González. She was the mother of [Miguel Cerpa González](miguel-cerpa-gonzalez-i346.md), [Juana de Dios Cerpa González](juana-de-dios-cerpa-gonzalez.md), [René Cerpa González](rene-cerpa-gonzalez-i353.md) and [Narciso Cerpa Gonzales](narciso-cerpa-gonzales-i354.md).
+Ana Delia González was [Helia's](helia-cerpa-perez.md) grandmother on her father's side. In 1909 she married [Francisco Cerpa](francisco-cerpa-i348.md) at Chanco, near the coast of the Maule region of Chile. The family remembered her only as Ana. The marriage index gives her fuller name.
 
-The children's births are indexed in the Chanco civil registry under "Cerpa González", which confirms the González maternal surname. In the 1912 birth entries, "Cerpa González, Manuel Antonio" is entry 65 and "Cerpa González, Juana de Dios" is entry 82, on film page 520.
+It lists her twice, both times as entry 59. Under her husband's surname she is Ana Delia González. Under her own she is Ana Delia González Torres. In Chile the second surname is the mother's, so her mother was probably a Torres.
 
-Her birth date and place are not proved. The compound "González Torres" in the marriage index points to a mother surnamed Torres. A birth in Chanco in 1889, in inscripción 267 of libro 3, is expected from the combined birth index, which refers to "Al libro N° 3". The 2026 image audit has not confirmed it. The FamilySearch browse for that register does not reach the 1889 folio for inscripción 267: the image after position 59 is 1887, pages 90 and 91 only ([working note](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-ana-delia-gonzalez-torres-birth-1889.en.md); [audit](../research/chanco-acta-image-audit-2026.md)). The working hypothesis is a birth on 8 October 1889 at Peldehue, Chanco, to Alejandro González and Toribia Torres. It stays a hypothesis until the record is found in SRCEI, in another volume, or in the 1909 marriage entry 59. Linking Alejandro to [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) and to the family line F251 still needs a proved filiation acta.
+## Family
 
-No death entry for her appears in the Chanco deaths index, which covers about 1918 to 1932.
+- Husband: [Francisco Cerpa](francisco-cerpa-i348.md), married 1909
+- Children in the family's tree: [Miguel](miguel-cerpa-gonzalez-i346.md), [René](rene-cerpa-gonzalez-i353.md) and [Narciso](narciso-cerpa-gonzales-i354.md)
+- Possible daughter, from the birth index of 1912: [Juana de Dios](juana-de-dios-cerpa-gonzalez.md)
 
-## Open questions
+## Who were her parents?
 
-- Alejandro González, who was probably born about 1865, has not been located in the Chanco or Ñuble records. Tying him to [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) and [María Ynes Parra](maria-ynes-parra.md), or revising F251, depends on finding that record.
-- The parents' names as stated in the 1909 marriage record (entry 59) have not been read from the register itself.
-- Her death has not been recorded, since the Chanco deaths index film (about 1918 to 1932) has no entry for her.
+No record names them. The family tree gives [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md) and [María Ynes Parra](maria-ynes-parra.md). A daughter of theirs would have been González Parra, so the index counts against them. Juan also lived much further south, at Coyanco in the department of Laja.
+
+An earlier note made her the daughter of Alejandro González and Toribia Torres, born on 8 October 1889 at Peldehue, Chanco. The register page it was taken from proved to belong to 1887, and her name is not on it. The entry it described, number 267 of 1889, has not been found. Those names and that date are a lead only.
 
 ## Evidence
 
-- [Birth acta search, inscripción 267 of libro 3, 1889](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md#gonzález-torres-ana-delia-i349--index--hypothesis-acta-gap-dec-2026), with the [audit](../research/chanco-acta-image-audit-2026.md) and neighbouring images [pos 59](../sources/corpus/chanco-cerpa-birth-actas-2026/images/ml28-1889-insc267-hunt-pos-59.jpg) and [pos 61](../sources/corpus/chanco-cerpa-birth-actas-2026/images/ml28-1889-insc267-hunt-pos-61.jpg)
-- [1909 marriage index](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md) and the [Chanco index bundle](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/)
-- [Chanco civil registry birth index, 1912 entries](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md), film page 520
-- Research hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+- [Marriage index, 1909, entry 59](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md): [the page with "González Torres, Ana Delia"](../sources/corpus/chile-francisco-cerpa-marriage-1909/images/index-matrimonios-G-pos380.jpg) and [her husband's line](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0365-cerpa-marriage-crop.jpg)
+- [Chanco marriage index, 1900–1909](../sources/corpus/chanco-index-cerpa-gonzalez-marriages-1900-1909/reference.md)
+- [Search for her birth entry](../sources/corpus/chanco-cerpa-birth-actas-2026/reference.md#gonzález-torres-ana-delia-i349--index--hypothesis-acta-gap-dec-2026), [the lead of 1889](../sources/corpus/chanco-cerpa-birth-actas-2026/transcription-ana-delia-gonzalez-torres-birth-1889.en.md) and [how the wrong page was caught](../research/chanco-acta-image-audit-2026.md)
+- [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
+
+## Open questions
+
+- Whom does the full marriage entry of 1909 name as her parents?
+- When was she born, and when did she die? The Chanco death index of about 1918 to 1932 does not have her.

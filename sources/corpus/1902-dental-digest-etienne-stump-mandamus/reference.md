@@ -38,4 +38,4 @@
 
 ## Fuller text of the ruling
 
-The *American Dental Journal*, vol. 1, no. 1 (Internet Archive [`0641298.0001.001.umich.edu`](https://archive.org/details/0641298.0001.001.umich.edu)), prints Judge Chetlain's opinion in *People ex rel. Etienne Stump* from p. 177. It records that Stump applied to the Board in person and by attorney on **30 April 1902** and again on **1 May**. The pages read say nothing about where he came from or when he arrived.
+The *American Dental Journal*, vol. 1, no. 1 (Internet Archive [Internet Archive copy](https://archive.org/details/0641298.0001.001.umich.edu)), prints Judge Chetlain's opinion in *People ex rel. Etienne Stump* from p. 177. It records that Stump applied to the Board in person and by attorney on **30 April 1902** and again on **1 May**. The pages read say nothing about where he came from or when he arrived.

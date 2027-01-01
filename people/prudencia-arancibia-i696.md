@@ -12,14 +12,10 @@ children:
 
 # Prudencia Arancibia
 
-**Prudencia Arancibia** is named as mother of **Pablo Gonzalez** on his burial at **Illapel** on **26 November 1878**. The same index names the father as **[Pedro Gonzalez](pedro-gonzalez-1782.md)** ([burial index](../sources/corpus/pablo-gonzalez-burial-1878/reference.md)).
+Prudencia Arancibia was the mother of [Pablo González](pablo-gonzalez-1798.md), who was buried at Illapel, in the north of Chile, on 26 November 1878, aged about 80. The index of his burial names her, with [Pedro González](pedro-gonzalez-1782.md) as his father. Pablo's age puts his birth about 1798. Nothing else is known of her.
 
-## Family
-
-- Husband: [Pedro González](pedro-gonzalez-1782.md).
-- Son: [Pablo González](pablo-gonzalez-1798.md).
+She was once shown as an ancestor of [Helia](helia-cerpa-perez.md). That depended on links between several men called González which have not been proved.
 
 ## Evidence
 
-- Pablo Gonzalez burial, Illapel, 1878 — [corpus](../sources/corpus/pablo-gonzalez-burial-1878/reference.md).
-- Tree id **I696**.
+- [Burial of Pablo González, Illapel, 1878](../sources/corpus/pablo-gonzalez-burial-1878/reference.md), seen in an index only

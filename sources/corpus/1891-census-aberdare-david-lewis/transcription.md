@@ -37,7 +37,7 @@ This is the earliest census return for David and Catherine Lewis as a married co
 
 ### Thomas Lewis — alive as an infant
 
-**Thomas Lewis** (I336, b. 1891) appears here as a newborn (age 0), born in or just before early 1891. This is the **only census on which he appears**. He is absent from the [1901 census](../1901-census-aberdare-david-john-lewis.md), confirming he died between **April 1891 and March 1901**. He was one of the seven child deaths Catherine would report on the 1911 fertility return.
+**Thomas Lewis** (I336, b. 1891) appears here as a newborn (age 0), born in or just before early 1891. This is the **only census on which he appears**. He is absent from the [1901 census](../1901-census-aberdare-david-john-lewis/reference.md), confirming he died between **April 1891 and March 1901**. He was one of the seven child deaths Catherine would report on the 1911 fertility return.
 
 ### Samuel Lewis — age 3
 

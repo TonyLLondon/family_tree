@@ -58,5 +58,5 @@ Full issue: [sim_missionary-herald_1849-01_vol45-iss1.pdf](../../../media/docs/i
 
 ## Reading
 
-- **David Khan** = [Daoud Khan Saginian](../../../people/daoud-khan-saginian.md); cited from [Proche-Orient 1972 fn. 125](../../proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md) with Anderson (1872) p. 325.
+- **David Khan** = [Daoud Khan Saginian](../../../people/daoud-khan-saginian.md); cited from [Proche-Orient 1972 fn. 125](../proche-orient-chretien-1972-daoud-khan-saginian-seguinoff/translation-footnote-125-daoud-khan-saginian.en.md) with Anderson (1872) p. 325.
 - Spelling **Tabreez** = Tabriz; **Sarparast** / governor role developed in secondary sources — this passage is **governor of the Nestorians**, May **1848**.

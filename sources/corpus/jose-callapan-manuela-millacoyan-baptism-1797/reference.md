@@ -1,5 +1,7 @@
 # José Callapan & Manuela Millacoyan Baptism Record Analysis  
 
+> **Status, 31 December 2026:** the people in this record are not known to be ancestors of Helia Cerpa-Pérez. Comments below that call them her ancestors, or call the record critical evidence for her line, are older opinion. The record data stand.
+
 **Record Type**: Baptismal Registration  
 **Date**: August 9, 1797  
 **Location**: Talca Cathedral, Talca, Maule, Chile  

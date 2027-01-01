@@ -54,6 +54,7 @@ def get(url: str) -> str:
 def download(url: str, dest: str) -> None:
     pace()
     path = url if url.startswith("http") else BASE + url
+    path = urllib.parse.quote(path, safe=":/%()")  # church page names contain spaces and "&"
     req = urllib.request.Request(path, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=180) as resp, open(dest, "wb") as out:
         while True:

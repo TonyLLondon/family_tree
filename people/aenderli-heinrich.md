@@ -17,18 +17,22 @@ children:
 
 # Aenderli Heinrich
 
-**Aenderli Heinrich** was born **1623** at **Heldswil**, **Thurgau**, and died **16 August 1666** there. He married [Anna Lauchenauer](anna-lauchenauer.md) and was father of [Johannes Heinrich](johannes-heinrich.md). Parents: [Andreas Heinrich](andreas-heinrich.md) and [Anna Epper](anna-epper.md), married about **1612** at **Sulgen**.
+Aenderli Heinrich lived at Heldswil, a village in the Swiss canton of Thurgau, in the seventeenth century. His granddaughter [Anna Heinrich](anna-heinrich.md) married into the Stump family at Sulgen in 1701.
+
+He was born at Heldswil in 1623, the son of [Andreas Heinrich](andreas-heinrich.md) and [Anna Epper](anna-epper.md), who had married at Sulgen in about 1612. In about 1642 he was himself married at Sulgen, to [Anna Lachenauer](anna-lauchenauer.md). He died at Heldswil on 16 August 1666, aged about 43.
+
+Aenderli is probably a pet form of Andreas, his father's name.
 
 ## Family
 
-- Wife: [Anna Lauchenauer](anna-lauchenauer.md).
-- Parents: [Andreas Heinrich](andreas-heinrich.md); [Anna Epper](anna-epper.md).
-- Children: [Johannes Heinrich](johannes-heinrich.md).
+- Parents: Andreas Heinrich and Anna Epper
+- Wife: Anna Lachenauer, also spelt Lauchenauer
+- Son: [Johannes Heinrich](johannes-heinrich.md)
 
 ## Evidence
 
-- **Tree id:** **I157** — unions **F79**, **F80**; FamilySearch **KHNS-C5S**.
+- A shared online family tree at FamilySearch gives his dates and his family. It is the work of other researchers, and no parish register entry for him has been read.
 
 ## Open questions
 
-- **Aenderli** as diminutive of **Andreas**—confirm in baptism register.
+- Do the Sulgen registers record his baptism, marriage and burial, and is he called Andreas there?

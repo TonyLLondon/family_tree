@@ -1,0 +1,18 @@
+id: kings-of-leinster-to-dromana
+title: "The kings of Leinster, down to the FitzGeralds of Dromana"
+via: Page scans on the Internet Archive, read 31 December 2026
+remote:
+  webpage_url: https://archive.org/details/peerageofireland04lodg
+  other_urls:
+    - https://archive.org/details/irishpedigreesor_01ohar
+    - https://archive.org/details/10225008bsb
+    - https://archive.org/details/annalsofulster0003bmac
+    - https://archive.org/details/journalroyalhis05irelgoog
+files:
+  reference: reference.md
+  page_images:
+    - lodge-1789-v4-p019.jpg
+    - lodge-1789-v4-p021.jpg
+    - ohart-1892-p493.jpg
+    - four-masters-v3-p647.jpg
+    - annals-of-ulster-v3-p073.jpg

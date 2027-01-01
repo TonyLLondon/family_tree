@@ -1,92 +1,68 @@
 # Surname: Zerauschek
 
-Fourteen people on Earth bear this surname. It is, by any measure, one of the rarest family names in the documented world — so rare that no surname database lists its meaning, and its phonetic neighbours on Forebears (Jirauschek, Jerouschek, Geratschek) collectively number fewer than a hundred bearers. The name exists almost exclusively because of one family, and the story it tells is one of linguistic borderlands: a Slavic root, a Germanic orthographic overlay, and an Italian life.
+Zerauschek was the maiden name of [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md), who married [David John Lewis](../people/david-john-lewis.md) in 1947. Her great-grandfather brought it from Carniola, in what is now Slovenia, to Zara on the Adriatic, now Zadar in Croatia. It is one of the rarest names in the family. One count found only fourteen people in the world who bear it.
 
 ![Antonio Zerauschek, Zara, 1920](../media/images/portraits/antonio-zerauschek-1920.jpg)
 
----
+## Where the name comes from
 
-## Etymology
+The first of the family in Zara was [Giuseppe Zerauschek](../people/giuseppe-zerauschek.md), baptised Biagio. He was born on 11 November 1807 at a place the register calls Vindol, or Sindol, in Carniola, then a province of the Austrian empire. His parents, [Biagio](../people/biagio-zerauschek.md) and [Maria Schinkouz](../people/maria-schinkouz.md), were both of the same place. On 24 August 1850 he married [Antonia Maria Guerino](../people/antonia-maria-guerino.md) at Zara.
 
-The surname is a **Germanised Slavic form**. The root is South Slavic ***žerav-***, meaning "ember" or "live coal" — the same root that gives the Serbo-Croatian surname *Žeravica* ("ember"). The suffix ***-šek*** is a Slovenian diminutive, comparable to Czech *-šek* or *-ček*. The compound **Žeravšek** or **Žeraušek** thus means roughly "little ember" or "ember-man's son."
+Fulvia had heard that he was sent from Vienna to put the town's archives in order, and drove down in his own carriage. No record of that post has been found.
 
-The Germanised spelling **Zerauschek** replaces the Slavic diacritics (ž → z, š → sch) with standard German orthographic conventions — the kind of transformation that happened routinely across the Habsburg Empire's administrative apparatus, where Slovenian, Croatian, and Czech names were transcribed by German-speaking clerks into registers that used German spelling rules. The *au* diphthong represents the original Slavic vowel cluster (rav/rau), and the *-ek* ending preserves the Slavic diminutive in its most German-compatible form.
+## What it may mean
 
-**Classification:** Germanised Slavic patronymic/diminutive (from a word meaning "ember").
+The spelling is German and the name underneath is Slavic. Officials of the empire wrote Slovenian, Croatian and Czech names by German rules, so that *ž* became *z* and *š* became *sch*. In Slovenian it would be Žeravšek or Žeraušek.
 
----
+It may come from the South Slavic root *žerav-*, an ember or live coal, which is also in the surname Žeravica. The ending *-šek* is a common Slovenian one meaning "little", like *-šek* and *-ček* in Czech. That would make it something like "little ember", or "son of the ember man". This is a reasonable guess from the form of the word. No reference book checked so far explains the name.
 
-## Variant spellings and phonetic relatives
+## How rare it is
 
-| Form | Bearers | Note |
-|------|---------|------|
-| **Zerauschek** | 14 | The family's attested form in Italian Zara |
-| **Žeravšek** | — | Reconstructed Slovenian original |
-| **Žeraušek** | — | Alternate Slovenian/Croatian reconstruction |
+The website Forebears ranks it 5,213,395th among the world's surnames, and gives these figures:
 
-**Phonetically similar surnames** (Forebears):
-
-| Name | Similarity | Bearers | Probable origin |
-|------|-----------|---------|-----------------|
-| Jeruschek | 84% | 1 | Germanic |
-| Jerouschek | 80% | 33 | German/Czech |
-| Jirauschek | 80% | 12 | Czech/German |
-| Geratschek | 80% | 11 | German |
-| Jerausek | 78% | 19 | Czech |
-
-The cluster of phonetically similar names sits squarely in the Czech–Austrian–Slovenian linguistic space, consistent with a Slavic name that passed through Germanic administrative systems.
-
----
-
-## Geographic distribution
-
-| Region | Incidence | Note |
+| Country | Bearers | Notes |
 |--------|-----------|------|
-| Italy | 7 | 43% Tuscany, 29% Sardinia, 14% Emilia-Romagna |
-| Argentina | 4 | Emigration |
-| Australia | 2 | Emigration |
-| United States | 1 | — |
+| Italy | 7 | 43% in Tuscany, 29% in Sardinia, 14% in Emilia-Romagna |
+| Argentina | 4 | |
+| Australia | 2 | |
+| United States | 1 | |
 
-The Italian concentration — particularly in Tuscany — reflects the post-1943 **exile of Italian Dalmatians** (*esuli dalmati*), not an original Tuscan presence. Before the Second World War, the Zerauschek family was rooted in **Zara (Zadar)**, the Italian-speaking enclave on the Dalmatian coast. Antonio Zerauschek's obituary in the *Difesa Adriatica* (1973) describes him as an "industriale zaratino, ora trasferitosi in quel di Firenze" — a Zara industrialist, now resettled in the Florence area. The Sardinian and Emilian instances likely represent further dispersal of the same exile community.
+The family's own history fits this map. After the Second World War Fulvia's parents and brothers settled in Florence. Her uncle [Giovanni](../people/giovanni-zerauschek.md) went to Sardinia, and of his sons Bruno emigrated to Argentina and Ferruccio to Australia.
 
-*Source: Forebears.io (5,213,395th most common surname globally — effectively a single-family name).*
+There was at least one other family with the name. In 1931 a Bellini-Zerauschek family of Zara changed its surname to Bellini-Bressi. Nobody has found out how they were related, if they were.
 
----
+Forebears also lists names that sound alike: Jerouschek (33 people, German or Czech), Jerausek (19, Czech), Jirauschek (12, Czech or German), Geratschek (11, German) and Jeruschek (1, Germanic). The site scores them from 78% to 84% alike: Jeruschek 84%, Jerausek 78% and the other three 80%. A likeness in sound does not make them related.
 
-## The name in context: Zara's multilingual elite
+## A name in a mixed town
 
-The Zerauschek name encodes the social world of Dalmatian port cities under successive empires. Zara's Italian-speaking elite included families whose surnames were Slavic, German, Hungarian, Greek, and Albanian in origin — all of them operating in Italian as a civic and commercial language. Antonio Zerauschek's world was Italian Zara: import-export, real estate, hospitality, the Caffè Centrale, the Hotel Excelsior, the Manifattura Tabacchi Orientali. His surname marked Central European roots — probably Slovenian or Austrian — but his identity was Italian-Dalmatian.
+Zara's townspeople spoke Italian, but their surnames were Slavic, German, Hungarian, Greek and Albanian as well as Italian. In the villages some Croatian-speaking families had Italian names. Fulvia's father grew up with a Slovenian surname in German spelling, an Italian first name and a Croatian mother from the island of Pag.
 
-This was typical. Dalmatia under Venice, Austria, and Italy was a zone where surnames and spoken language often told different stories. Slavic names circulated in Italian-speaking households; Italian surnames appeared in Croatian-speaking villages. The Zerauschek form — Slavic root, German spelling, Italian bearer — is a compact history of the region.
+## Our line
 
----
+Giuseppe's son [Antonio](../people/antonio-zerauschek-senior.md) was a carpenter. He married [Anna Herenda](../people/anna-herenda.md) at Pag in 1878, and they had eight children.
 
-## In this tree
+One of them was a second [Antonio](../people/antonio-zerauschek.md) (1889–1973). Between the wars he made Calypso cigarettes and Ausonia chocolate, imported flour, sold cars, ran the Hotel Excelsior and rebuilt the Caffè Centrale. In 1920 he married [Ester Addobbati](../people/ester-addobbati.md), of an old [family of citizens](surname-addobbati.md) of Zara. An Italian magazine of 1958 called him an "industriale zaratino, ora trasferitosi in quel di Firenze", a manufacturer from Zara who had moved to Florence.
 
-**[Antonio Zerauschek](../people/antonio-zerauschek.md)** (1889–1973) — son of a carpenter — became one of interwar Zara's most prominent businessmen: the Caffè Centrale, Hotel Excelsior, Calypso cigarettes, Ausonia chocolate, flour imports, automobile agencies. He married **[Ester Addobbati](../people/ester-addobbati.md)**, connecting the Zerauschek commercial family to the older [Addobbati](surname-addobbati.md) civic lineage. Their daughter **[Fulvia Ottilia Antonia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md)** grew up in this world of Italian Dalmatian bourgeois life before the Allied bombing of 1943–44 destroyed it. She married **[David John Lewis](../people/david-john-lewis.md)** in 1947, carrying the Dalmatian story into the Welsh [Lewis](surname-lewis.md) line.
-
-Antonio's father, **[Antonio Zerauschek (senior)](../people/antonio-zerauschek-senior.md)**, was a carpenter — the trade that anchors the family in the artisan class before the son's dramatic commercial ascent.
-
----
+Their daughter Fulvia carried the name into the [Lewis](surname-lewis.md) family.
 
 ## The Lewis lace collection (2006)
 
-Fulvia Zerauschek Lewis owned one of Europe's most important antique lace collections — over 600 pieces spanning the 16th to 20th centuries. After her death in 2000, sons Ivor and Owen Michael (Michele) Lewis sold the collection to the **Provincia autonoma di Trento** for €120,000 in December 2006, destined for the planned **Museo del Tessuto** at Palazzo Taddei, Ala. The Soprintendenza declared the pieces "rare, of considerable size, and from Europe's finest manufacturers." Two articles in *L'Adige* (28 Dec 2006): [transcript + English](../sources/corpus/ladige-2006-lewis-lace-collection-trento/translation-ladige-lewis-lace-2006.en.md).
+Fulvia collected antique lace, and by the time of her death in 2000 she had more than 600 pieces, from the sixteenth century to the twentieth. In December 2006 her sons Ivor and Owen Michael (Michele) Lewis sold them to the Provincia autonoma di Trento for €120,000. They were meant for a planned textile museum, the Museo del Tessuto, in Palazzo Taddei at Ala. The province's heritage office, the Soprintendenza, called them "rare, of considerable size, and from Europe's finest manufacturers". There is [a page about the collection](lewis-lace-collection.md).
+
+## Sources
+
+- [Marriage of Giuseppe Zerauschek and Antonia Maria Guerino, 1850](../sources/corpus/1850-marriage-zerauschek-guerino-zara/reference.md), and [of Antonio and Anna Herenda, 1878](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md).
+- [Fulvia's memoir, 1996](../sources/famhist-nonna-memoir-1996.md).
+- [*Gazzetta Ufficiale*, 30 January 1931](../sources/gazzetta-ufficiale-1931-01-30-bellini-zerauschek-cognome.md): the Bellini-Zerauschek family.
+- *La Settimana Incom Illustrata*, 10 May 1958: [article](../sources/corpus/gbopera-2009-telefoni-e-rose-sirmione-callas/).
+- *L'Adige*, 28 December 2006, two articles on the lace: [summary](../sources/ladige-2006-lewis-lace-collection-trento.md) and [text with English translation](../sources/corpus/ladige-2006-lewis-lace-collection-trento/translation-ladige-lewis-lace-2006.en.md).
+- For the numbers: [Forebears](https://forebears.io/surnames/zerauschek). For the root: [the surname Žeravica](https://en.wikipedia.org/wiki/%C5%BDeravica_(surname)) (Wikipedia).
 
 ## Related
 
-- [Zara — Italian Dalmatia](zara-italy-dalmatia.md)
-- [Esuli Dalmati — Zara and exile](esuli-dalmati-zara-exile.md)
-- [Zadar interwar hotels and cafés](zadar-interwar-hotels.md)
-- Story: [Zara — Antonio Zerauschek](../stories/zerauschek-zadar.md)
-- Story: [Villa Ester — from the Zerauscheks to Maria Callas](../stories/zerauschek-villa-callas-sirmione.md)
-- Surname: [Addobbati](surname-addobbati.md) — the family they married into
-- Surname: [Lewis](surname-lewis.md) — the line Fulvia joined
-
-- Source: [L'Adige (2006) — Lewis lace collection sold to Trento](../sources/ladige-2006-lewis-lace-collection-trento.md)
-- Topic: [Museo del Tessuto — Palazzo Taddei, Ala](lewis-lace-collection.md)
-
-### See also
-
-- [Forebears — Zerauschek](https://forebears.io/surnames/zerauschek)
-- [Wikipedia — Žeravica (surname)](https://en.wikipedia.org/wiki/%C5%BDeravica_(surname)) — same *žerav-* root
+- [The Hotel on Calle Larga](../stories/zerauschek-zadar.md), Antonio's story
+- [Villa Ester to Villa Callas](../stories/zerauschek-villa-callas-sirmione.md)
+- [Zara, a guide to the city and the family](zara-italy-dalmatia.md)
+- [Zara's hotels, cafés and industry between the wars](zadar-interwar-hotels.md)
+- [The Esuli Dalmati](esuli-dalmati-zara-exile.md)
+- Surname: [Addobbati](surname-addobbati.md)

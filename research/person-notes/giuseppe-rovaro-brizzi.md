@@ -17,3 +17,10 @@ Identifiers, register text and speculation from the earlier page, kept verbatim.
 - Occupation: the business "grew or was characterised differently over 20 years" — this is an open reading, not established.
 - Address: Zara (Calle name partially legible in 1825 register; wife's address given as Calle S. Michele Nº 590).
 - The 1821 date is "echoed" from the daughter's 1825 birth register, and the 1821 register is not yet transcribed field by field.
+
+## Added 31 December 2026, second pass
+
+These corrections replace the older notes above.
+
+- The 1821 register has been read: entry no. 31, 25 August. Groom "Giuseppe Brizzo", bachelor, 28, "son of the late Sergeant Gio. Battista Rovaro detto Brizzo and Cattarina Perigozzi, both of Corfu". The other witnesses were Antonio Ma…cellini, chancellor at the Court of First Instance; Angiolo Dialina (?), accountant at the Finance Intendancy; and Antonio Lanfranchi, archivist general.
+- Antonia Brizzi, washerwoman, godmother to his daughter in 1825, may be a sister.

@@ -20,7 +20,6 @@ The printed pedigree makes him the fourth son of [Henry Plunkett](henry-plunkett
 ## Evidence
 
 - [Burke's Landed Gentry, 1850, and later pedigrees](../sources/corpus/1850-burke-landed-gentry-white-of-scarnagh/reference.md).
-- **Tree id:** **I817** — union **F309**.
 
 ## Open questions
 

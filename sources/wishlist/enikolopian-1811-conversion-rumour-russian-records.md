@@ -29,6 +29,7 @@ This wishlist is for **independent Russian imperial records** that would support
 | Repository / tool | Angles |
 |-------------------|--------|
 | **RGIA** (Russian State Historical Archive), St Petersburg | Caucasus Corps, units stationed in Georgia, transfer orders 1809–1812 |
+| **RGVIA** (Russian State Military Historical Archive), Moscow | Searched on the web 1 January 2027: no file on the 1811 flight found under Enikolopov or Saginov. Likely fonds and what blocks the catalogue: [record](../corpus/krugov-nechitailov-persian-army-saginov/reference.md) |
 | **Tbilisi / Georgian National Archives** (remote request overlaps [saginashvili-georgian-archives.md](saginashvili-georgian-archives.md)) | Imperial guberniya orders, military governor correspondence |
 | **RIA1914.info** and Ruwiki officer bios | Negative checks: known Saginov officers enlisting **after** 1811 (e.g. Egor Saginov 1816) |
 | *Kavkaz* newspaper (1846+) | Too late for 1811 event; still useful for later Saginian / Tabriz press ([kavkaz-berzhe.md](kavkaz-berzhe.md)) |

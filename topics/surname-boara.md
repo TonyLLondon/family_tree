@@ -1,56 +1,54 @@
 # Surname: Boara
 
-An Italian surname from the Veneto — the name of cattle herders who became urban professionals in Dalmatia. **[Ottilia Anna Vincenza Boara](../people/ottilia-anna-vincenza-boara.md)** married [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md) in 1890, connecting the Boara family to the [Addobbati](surname-addobbati.md) civic lineage and, through it, to the [Zerauschek](surname-zerauschek.md) commercial dynasty.
+Boara was the name of [Ottilia Boara](../people/ottilia-anna-vincenza-boara.md) (1865–1937), the grandmother of [Fulvia Zerauschek](../people/fulvia-ottilia-antonia-zerauschek.md). Her family came from Venice to Zara, now Zadar in Croatia, by 1763. They were shopkeepers there, and later landowners. The name probably goes back to an Italian word for an ox-herd.
 
 ![Ottilia Boara, Zara](../media/images/portraits/ottilia-boara-zara.jpg)
 
----
+## What the name means
 
-## Etymology
+The Latin *bovarius* meant "to do with oxen". From it Italian has *boaro* or *bovaro*, a man who herds or drives cattle. A surname from the same word would have described someone's work, as a herder, a drover or a farmer.
 
-From Latin **bovarius** — "of or relating to oxen" — through the Italian **boaro** or **bovaro** (oxherd, cattle driver). The surname is occupational: it described someone who worked with cattle, whether as a herder, drover, or farmer. The form *Boara* (with the feminine *-a* ending) may reflect a dialectal or regional variant, or it may derive from a place name — **Boara Pisani**, a municipality in the province of Padua in the Veneto, takes its name from the same root.
+*Boara*, with an *a* at the end, may be a local form of it. It may also come from a place. Boara Pisani, a municipality in the province of Padua, has a name from the same root, and a family from there could have been called after it. Nothing shows which is true of the Boara of Zara.
 
-**Classification:** occupational (Latin *bovarius* → Italian *boaro*).
+## Its relations
 
----
+Boara and Boaro belong above all to the Veneto, the region around Venice, and especially to Padua and the flat country by the Po. The name is also found where Venetian families settled along the Adriatic, as in Dalmatia. Similar names include Boari, in Tuscany and Emilia; Boaretti and Boaretto, "little Boaro", around Padua; Boaron, in the Veneto; Boarini, in Emilia-Romagna; and Bovaro and Bovari, which are closer to the Latin.
 
-## Variant spellings
+## The Boara of Zara
 
-| Form | Context |
-|------|---------|
-| **Boara** | Form used in this family; common in Veneto and Dalmatia |
-| **Boaro** | Masculine form; standard in Veneto |
-| **Boari** | Tuscan/Emilian variant |
-| **Boaretti** / **Boaretto** | Diminutive forms; Padua |
-| **Boaron** | Veneto variant |
-| **Boarini** | Emilia-Romagna |
-| **Bovaro** / **Bovari** | More Latinate forms |
+The line can be followed for six generations:
 
----
+1. [Giuseppe Boara](../people/giuseppe-boara.md) of Venice, named in 1763.
+2. [Simeone Giuseppe](../people/simeone-guiseppe-boara.md), who married [Maria Teresa Robustella](../people/maria-teresa-robustella.md) at Zara in 1763.
+3. [Giovanni Battista](../people/giovanni-battista-boara.md), born 1780, a shopkeeper, dead by 1846.
+4. [Simeone](../people/simeone-vincenzo-boara.md), 1820–1896, landowner. The lane where he lived and died was called the *vicolo Boara*.
+5. [Ottilia](../people/ottilia-anna-vincenza-boara.md), 1865–1937, and her seven brothers and sisters. Carmela, who died in 1934, was the last to carry the name.
+6. Ottilia's daughter [Ester Addobbati](../people/ester-addobbati.md).
 
-## Geographic distribution
+Ottilia married [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md), a post office official, in 1890. The marriage register calls her *civile*, of the citizen class.
 
-The Boara/Boaro cluster is concentrated in the **Veneto** (especially Padua and the Po plain) and in communities where Venetian families settled along the Adriatic — including Dalmatia. The municipality of **Boara Pisani** in the province of Padua may be the topographic source for some bearers, though the occupational etymology (cattle work on the flat Venetian plain) is equally plausible.
+The young couple were always short of money. Each month Ottilia borrowed from her brother Casimiro, a professor at the city's upper school, and her sister Carmela, and sent one of her daughters to pay it back. Aunt Carmela pocketed the money. Uncle Casimiro waved it away.
 
----
+The [Boara house](../media/docs/fulvia-lewis-photos/zara-album-01/boara-family/CasaBoara01.jpg) is in Fulvia's album, with the note "Casa Boara / nonna Ottilia / piazza dell'Erbe". Piazza dell'Erbe was the market square.
 
-## In this tree
+Ester married [Antonio Zerauschek](../people/antonio-zerauschek.md) in 1920, and Fulvia was their daughter.
 
-The Boara family appears in Zara as part of the Italian-speaking civic world. **Zio Casimiro Boara** and **Zia Carmela** lent money regularly to Ottilia and Pietro Pio's struggling household — and Casimiro always forgave the debt. Their house stood on **Piazza dell'Erbe** (the market square), documented in a family photograph captioned "Casa Boara / nonna Ottilia / piazza dell'Erbe."
+## The coat of arms
 
-Ottilia herself was described as **civile** in the 1890 marriage register — the term marking her social standing in the same way *cittadini* marked the Addobbati. The Boara connection brought financial support and Venetian-Dalmatian family networks to a household that combined civic standing with chronic money trouble.
+Fulvia kept a printed sheet on the surname from a heraldry firm. It describes a blue shield with a golden ox walking under three gold stars, a play on *bove*, ox. It also says that the Holy See made one branch of the family counts, and claims a Bishop Gregorio of Comacchio. The bishop's surname was in fact Boari.
 
-Six Boara/Boaro individuals appear in the tree, all in the Zara/Dalmatia branch.
+![Printed sheet on the Boara surname](../media/docs/fulvia-family-tree-album/FLFTree%20Album59.jpg)
 
----
+Firms sold sheets like this by surname, and nothing on it connects the arms or the title with the Boara of Zara, whom the registers call shopkeepers and later landowners ([transcription and translation](../sources/corpus/boara-araldis-heraldry-sheet/reference.md)).
+
+## Sources
+
+- [Marriage of Simeone Giuseppe Boara and Maria Teresa Robustella, 1763](../sources/corpus/1763-marriage-boara-robustella-zara/reference.md), [the Boara children](../sources/corpus/boara-children-zara-registers/reference.md) and [Ottilia's marriage, 1890](../sources/corpus/1890-marriage-addobbati-boara-zara/reference.md).
+- [Fulvia's memoir, 1996](../sources/famhist-nonna-memoir-1996.md), for Casimiro, Carmela and the borrowing.
+- [Boara Pisani](https://en.wikipedia.org/wiki/Boara_Pisani), the place near Padua (Wikipedia).
 
 ## Related
 
-- [Zara — Italian Dalmatia](zara-italy-dalmatia.md)
-- Surname: [Addobbati](surname-addobbati.md) — the family Ottilia married into
-- Surname: [Zerauschek](surname-zerauschek.md) — connected through Ester Addobbati's marriage to Antonio
-- [Pietro Pio Addobbati](../people/pietro-pio-addobbati.md) — Ottilia's husband
-
-### See also
-
-- [Wikipedia — Boara Pisani](https://en.wikipedia.org/wiki/Boara_Pisani) (Padua municipality)
+- [From Bergamo to Zara](../stories/addobbati-dalmatian-habsburg.md), which tells more about the Boara household
+- [Zara, a guide to the city and the family](zara-italy-dalmatia.md)
+- Surnames: [Addobbati](surname-addobbati.md), [Zerauschek](surname-zerauschek.md)

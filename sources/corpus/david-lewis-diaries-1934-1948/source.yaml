@@ -1,0 +1,14 @@
+id: david-lewis-diaries-1934-1948
+title: "David Lewis's diaries, 1934, 1936 and 1947-48"
+date: "1934/1948"
+place: "Aberdare; Southsea; Sirmione; Bristol"
+repository: "David John Lewis papers"
+languages: [en, cy]
+files:
+  transcription: "transcription.md"
+  reference: "reference.md"
+  media_reference: "media/docs/david-john-lewis-diaries/"
+  originals_local: "media/originals/david-john-lewis/diaries-early/"
+  originals_checksums: "originals.sha256"
+notes: >
+  Cash sums, homework, piano scales and most film titles are left out.

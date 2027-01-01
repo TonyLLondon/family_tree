@@ -18,7 +18,6 @@ One published pedigree makes him the son of Thomas Brownrigg of Wingfield, who d
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I792** — union **F296**.
 
 ## Open questions
 

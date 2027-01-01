@@ -1,0 +1,11 @@
+id: grigoriev-1833-nakhichevan-settlers
+title: "Vasily Grigoriev, Statistical Description of the Nakhichevan Province (St Petersburg, 1833): settlers from Tabriz"
+remote:
+  webpage_url: "https://archive.org/details/statisticheskoeopisanienahichevanskojpro5"
+fetches:
+- kind: web
+  at: '2026-12-31T00:00:00Z'
+  note: "Internet Archive scan, 239 PDF pages. Machine text searched; cited pages compared with the scan and kept. The PDF was not kept."
+files:
+  reference: reference.md
+  images: [page-69.jpg, page-125.jpg, page-126.jpg, page-127.jpg]

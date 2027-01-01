@@ -1,0 +1,10 @@
+id: chkhaidze-2003-state-museum-georgia
+title: "Guram Chkhaidze — The State Museum of Georgia (საქართველოს სახელმწიფო მუზეუმი), Tbilisi 2003"
+remote:
+  webpage_url: https://dspace.nplg.gov.ge/handle/1234/347511
+fetches:
+- kind: pdf
+  at: '2026-12-31T00:00:00Z'
+  note: "National Parliamentary Library of Georgia, digital library. Second PDF of the item is the text version. PDFs not kept; pp. 195 and 274 kept as images."
+files:
+  reference: reference.md

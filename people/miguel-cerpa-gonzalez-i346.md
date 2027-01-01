@@ -25,21 +25,36 @@ portrait: "media/docs/miguel-cerpa-gonzalez.jpg"
 
 # Miguel Luis Cerpa González
 
-**Miguel**—known as **Miguel Luis** in the family, but registered as **Manuel Antonio** in the Chanco civil birth register—was born **1912** at **Chanco**, Cauquenes, Maule. The family tree previously gave 1910 as his birth year, but the Chanco civil registry birth index (entry 65, Año 1912) records "Cerpa González, Manuel Antonio" under that year and no Cerpa González birth appears in the 1910 section. He married [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md) and was father of [Helia del Carmen Cerpa Pérez](helia-cerpa-perez.md) and [Miguel Antonio Cerpa Pérez](miguel-cerpa-perez-i352.md).
+Miguel Luis Cerpa González was the father of [Helia](helia-cerpa-perez.md), who carried his surname from Chile to London. He came from Chanco, a small town near the coast of the Maule region, and died in 1966, seven years before the coup that sent his daughter into exile.
 
-Parents: [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana Delia González](ana-gonzalez-i349.md). The same 1912 birth index page records his sister [Juana de Dios Cerpa González](juana-de-dios-cerpa-gonzalez.md) (entry 82, Año 1912), suggesting they were twins or born in the same calendar year. Brothers with person pages: [René Cerpa González](rene-cerpa-gonzalez-i353.md) and [Narciso Cerpa Gonzales](narciso-cerpa-gonzales-i354.md).
+## His life
 
-He died **1966** (per compiled tree / tree excerpt; civil register citation still to file).
+His parents were [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana Delia González](ana-gonzalez-i349.md), who married at Chanco in 1909. The family gave his birth year as 1910. The town's birth index has no Cerpa González in 1910. In 1912 it has two: Manuel Antonio, entry 65, and [Juana de Dios](juana-de-dios-cerpa-gonzalez.md), entry 82. Manuel Antonio has been taken to be Miguel, registered under other names.
+
+He married [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md), from Parral, inland. Helia was born there on 4 June 1943, and [Miguel Antonio](miguel-cerpa-perez-i352.md) on 4 March 1948.
+
+## Family
+
+- Parents: [Francisco Cerpa](francisco-cerpa-i348.md) and [Ana Delia González](ana-gonzalez-i349.md)
+- Wife: [Laurencia del Carmen Pérez Escobar](laurencia-perez-escobar-i347.md) (1912–2002)
+- Children: [Helia del Carmen](helia-cerpa-perez.md) (1943–2025) and [Miguel Antonio](miguel-cerpa-perez-i352.md) (1948–2015)
+- Brothers: [René](rene-cerpa-gonzalez-i353.md) and [Narciso](narciso-cerpa-gonzales-i354.md)
+- Possible sister: [Juana de Dios](juana-de-dios-cerpa-gonzalez.md)
+
+## Is he the Manuel Antonio of the index?
+
+It is likely, but not proved. A second Cerpa and González couple married at Chanco at the same time. The [marriage index for 1910](../sources/corpus/chile-francisco-cerpa-marriage-1909/images/index-matrimonios-C-1909-pos361.jpg) has José M. Cerpa Flores with María T. González, entry 31. Either couple could have had a child called Cerpa González in 1912. The index gives no parents, so the full birth entries are needed to tell them apart.
+
+That Miguel was the son of Francisco and Ana Delia comes from the family's own tree.
 
 ## Evidence
 
-- **Chanco civil registry birth index** (DGS 004702560, film page 520): "Cerpa González, Manuel Antonio, 65" under Año 1912. Same page lists his sister "Cerpa González, Juana de Dios, 82." Index image: [page-0520-cerpa-crop.jpg](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0520-cerpa-crop.jpg).
-- FamilySearch — e.g. via tree person **GJ1B-GS3** (linked tree for household).
-- Hub: [Evans · Cerpa Pérez — Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule).
-- **Tree id:** **I346** — unions **F162** (with Laurencia), **F163** (parents).
+- [Chanco birth index, 1912](../media/docs/chile-chanco/index-nacimientos-1885-1932/page-0520-cerpa-crop.jpg): "Cerpa Gonzalez, Manuel Antonio, 65" and "Cerpa Gonzalez, Juana de Dios, 82"
+- [Marriage index, 1909](../sources/corpus/chile-francisco-cerpa-marriage-1909/reference.md): Francisco Cerpa and Ana Delia González
+- [Evans · Cerpa Pérez — London & Chile](../topics/evans-cerpa-perez-london-chile.md#chile--cerpa--pérez-región-del-maule)
 
 ## Open questions
 
-- Full Chanco civil birth register entry (not just the index) for **1912**, entry 65 — would give the exact date, parents' ages, and witnesses. The actual register images for 1910–1912 are not yet digitised on FamilySearch.
-- Chilean civil death record for **1966**.
-- Why the family remembered his birth year as 1910 rather than the registered 1912.
+- What do birth entries 65 and 82 of 1912 say about the children's parents and exact dates?
+- Where did he die in 1966?
+- Where and when did he marry Laurencia?

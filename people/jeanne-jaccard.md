@@ -17,4 +17,3 @@ mother: marie-henriette-stump-jaccard
 ## Evidence
 
 - [Death notice, 29 May 1895](../sources/corpus/1895-journal-yverdon-jeanne-jaccard-death/reference.md).
-- **Tree id:** **I753**.

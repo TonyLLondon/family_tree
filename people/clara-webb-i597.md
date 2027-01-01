@@ -14,26 +14,35 @@ children:
 
 # Clara Webb
 
-**Clara Webb** was born about **1851** in **St Paul's Cray**, Kent (civil birth: Q2 1851, Bromley, Vol 5, p. 64), daughter of **[Richard Webb](richard-webb-i652.md)**, an agricultural labourer from Eynsford, and **[Charlotte Willoughby](charlotte-willoughby-i653.md)** of St Paul's Cray. Her parents married at St Paul's Cray on 7 June 1851 — Clara may have arrived just before the wedding. Later censuses give her birthplace as "Chelsfield," the next parish south of St Paul's Cray; the 1861 census (the earliest record listing her) says St Paul's Cray. She became housekeeper to the widowed chimney sweep **[Peter Martin](peter-martin-i596.md)** at Alpine Cottage, Frog Lane, Orpington. In the 1881 census she is listed as **unmarried** with surname **Webb**, and her three children with Peter — Arthur, William, and Albert — also carry the Webb surname. By 1891 she is listed as Peter's wife and all children have been re-surnamed **Martin**.
+Clara Webb was a farm labourer's daughter from Kent who kept house for the chimney sweep [Peter Martin](peter-martin-i596.md) at Orpington and had six children with him. The youngest, [Rosina](rosina-a-martin-i104.md), also married a sweep, [Archibald Percy Coolbear](archibald-percy-coolbear.md).
 
-Her youngest child **[Rosina](rosina-a-martin-i104.md)** (b. 1891) married [Archibald Percy Coolbear](archibald-percy-coolbear.md), a chimney sweep like her father.
+## Life
+
+Clara was born in the spring of 1851, and her birth was registered in the Bromley district between April and June. Her parents, [Richard Webb](richard-webb-i652.md) and [Charlotte Willoughby](charlotte-willoughby-i653.md), married at St Paul's Cray on 7 June that year, so she was born within a few weeks of the wedding, and perhaps before it.
+
+In 1861 she was 9 and living with her parents at Crocker Hill Road, Crockenhill, in the parish of Eynsford. That census gives her birthplace as St Paul's Cray, which the index spells "St Pancras Cray".
+
+By 1881 she was at [Alpine Cottage, Frog Lane, Orpington](../media/docs/1881-census-martin-household-alpine-cottage-frog-lane-orpington-rg11-859.jpg). She is listed as Peter Martin's housekeeper, unmarried and 27, and born at Chelsfield. Four children of his first marriage were at home. So were three small boys called Webb, Arthur, William and Albert, who were Clara's children with Peter.
+
+Ten years later, at [1 Alpine Cottages](../media/docs/1891-census-martin-household-orpington-rg12-634.jpg), she is Peter's wife, aged 40, and the children are all called Martin. No marriage has been found. Rosina was six months old.
 
 ## Family
 
-- Father: [Richard Webb](richard-webb-i652.md) (b. ~1827, Eynsford, Kent; agricultural labourer). Richard's father was **William Webb**.
-- Mother: [Charlotte Willoughby](charlotte-willoughby-i653.md) (b. ~1832, St Paul's Cray, Kent). Charlotte's father was **Richard Willoughby**.
-- Partner/husband: [Peter Martin](peter-martin-i596.md) (b. ~1840, master chimney sweep).
-- Children: Arthur (~1877), William (~1879), Albert (~1881), Harry (~1884), Edward (~1888), [Rosina](rosina-a-martin-i104.md) (1891).
+- Parents: [Richard Webb](richard-webb-i652.md) and [Charlotte Willoughby](charlotte-willoughby-i653.md)
+- Grandfathers: William Webb and Richard Willoughby, both named when her parents married
+- Partner: [Peter Martin](peter-martin-i596.md), master chimney sweep, baptised in 1840
+- Children: Arthur (about 1877), William (about 1879), Albert (early 1881), Harry (about 1884), Edward (about 1888) and [Rosina](rosina-a-martin-i104.md) (about October 1890)
 
 ## Evidence
 
-- **GRO birth index** — Clara Webb, Q2 1851, Bromley, Vol 5, p. 64. Findmypast reference BMD/B/1851/2/SZ/000733/028; no copy held yet.
-- **Marriage of parents** — Richard Webb × Charlotte Willoughby, 7 Jun 1851, St Paul's Cray, Kent. Groom's father: William Webb. Bride's father: Richard Willoughby. [FMP: R_849370149](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md). [Source bundle](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md).
-- **1861 Census** — Crocker Hill Road, Crockenhill, Eynsford (RG 9/469, folio 73, p. 3, schedule 13): Clara Webb, daughter, 9, born St Pancras Cray. With father Richard Webb (34, ag. lab., born Eynsford) and mother Charlotte (29, born St Pancras Cray). [FMP: GBC/1861/0003114989](../sources/corpus/1861-census-webb-household-crockenhill/reference.md). [Source bundle](../sources/corpus/1861-census-webb-household-crockenhill/reference.md).
-- **1881 Census** — Alpine Cottage, Frog Lane, Orpington (RG 11/859, p. 36, schedule 161): Clara Webb, housekeeper, unmarried, 27, born Chelsfield. Three children surnamed Webb. [Source card](../sources/corpus/1881-census-martin-orpington/reference.md).
-- **1891 Census** — 1 Alpine Cottages, Orpington (RG 12/634, p. 61, schedule 171): Clara Martin, wife, 40. Children now surnamed Martin. [Source card](../sources/corpus/1891-census-martin-orpington/reference.md).
+- Birth index, April to June 1851, Bromley ([record references](../sources/findmypast-record-references.md))
+- [Marriage of her parents, St Paul's Cray, 1851](../sources/corpus/1851-st-pauls-cray-marriage-webb-willoughby/reference.md)
+- [1861 census, Crockenhill](../sources/corpus/1861-census-webb-household-crockenhill/reference.md)
+- [1881 census, Orpington](../sources/corpus/1881-census-martin-orpington/reference.md)
+- [1891 census, Orpington](../sources/corpus/1891-census-martin-orpington/reference.md)
 
 ## Open questions
 
-- **1901 Census:** Missing along with the rest of the Martin family. May have remarried after Peter's death, or be listed under Webb again.
-- **Birthplace:** "St Paul's Cray" (1861 census, the earliest record; also "St Pancras Cray" — same place) vs "Chelsfield" (1881 census). The parishes are ~4 miles apart, both in the Bromley registration district. The 1861 record is closer to the event and more reliable; the family may have moved to Chelsfield by the time Clara was old enough to remember, or the later enumerator simply recorded the wrong adjacent parish.
+- Was she born at St Paul's Cray or Chelsfield? The two villages are about four miles apart. St Paul's Cray comes from the earlier census, taken when she was living with her parents, and is more likely.
+- Where was she in 1901? None of the Martins has been found in that census. She may have married again, or gone back to the name Webb.
+- When did she die?

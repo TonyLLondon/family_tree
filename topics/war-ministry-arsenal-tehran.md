@@ -1,55 +1,49 @@
 # Persian War Ministry — Arsenal and military manufactures
 
-In the late Qajar period, the **Ministry of War** hired European technicians to run Tehran's arsenal, powder factory, and cartridge works. **Julien Bottin** — a French engineer who had married into the Burgess–Saginian line — held the post of *Ingénieur mécanicien de l'Arsenal et des manufactures militaires*, overseeing the machinery and training a generation of Persian technical staff.
+[Julien Bottin](../people/julien-bottin.md), a mechanical engineer from Nice, looked after the machines of the shah's arsenal in Tehran. In the last decades of the Qajar dynasty the Persian Ministry of War hired European technicians for its arsenal, its powder mill and its cartridge factory. A contract of 1916 shows what Julien was paid and what he had to do.
 
 ![Julien Bottin, Fanny Burgess, and children](../media/images/portraits/julien-bottin-fanny-burgess-children.jpg)
 
----
+## Julien's contract
 
-## The contract
+The contract is written in French and Persian and came down through the Henderson family papers. It describes Julien as a colonel and a French subject, without saying in which army. The rank may have been a courtesy. His name in Persian is مسيو ژولين بوتن.
+
+He was to "continue to serve" the government for two more years, from the first of Hamal 1334, as *ingénieur mécanicien de l'Arsenal et des manufactures militaires*. A Persian endorsement on the last page is dated 24 Shawwal 1334, about August 1916. He was then 63.
 
 ![First page of the Bottin government contract](../media/albums/henderson/Bottin-Contract-page01.png)
 
-A surviving contract between the **Ministry of War of Persia** and **Julien Bottin** (preserved in the Henderson family papers) sets out the terms:
+These were the terms:
 
-| Clause | Detail |
-|--------|--------|
-| Title | *Ingénieur mécanicien de l'Arsenal et des manufactures militaires* |
-| Term | 2 years from **1 Hamal 1334** (solar calendar) |
-| Salary | **2,400 tomans** per year, paid quarterly in advance |
-| Augmentation | **300 tomans** additional from an earlier contract |
-| Duties | Oversee machinery at the **arsenal**, **poudrerie** (powder factory), and **cartoucherie** (cartridge works); teach **applied mechanics** to **30 students** |
-| Attendance | Daily presence required at all three facilities; Fridays and holidays excepted |
-| Outside work | Permitted with authorization |
-| Travel | Government may send him to facilities outside Tehran for machine repairs |
-| Termination | Loss of pay if contract broken |
+- **Pay.** 2,400 tomans a year, paid each quarter in advance, together with the rise of 300 tomans promised in his contract of 1331.
+- **Teaching.** Applied mechanics, to thirty pupils chosen by the government.
+- **Attendance.** Every day except Fridays and public holidays, at the arsenal, the powder mill (*poudrerie*) or the cartridge factory (*cartoucherie*), to give the instructions needed there.
+- **Other work.** Allowed, with the ministry's written permission, when the arsenal and cartridge factory did not need him.
+- **Travel.** None outside Tehran, except to oversee repairs to the powder mill's machines, which stood outside the city.
+- **Dismissal.** The government could end the contract if he broke its terms or gave cause for dissatisfaction, and he would then lose his pay.
 
-The contract header describes Bottin as a **French subject** with the rank of **colonel** — a courtesy or equivalency title within the Persian military hierarchy.
+The mention of an earlier contract shows that he was already working for the ministry before 1916. He had been in Tehran since at least 1884, the year he married there.
 
-## The facilities
+## The arsenal and its factories
 
-Tehran's military-industrial complex in this period centred on the **arsenal** (established under Naser al-Din Shah with French and Austrian advisors), a **powder factory**, and a **cartridge works**. These facilities produced small arms, ammunition, and explosives for the Persian army. The technology was largely imported; the role of men like Bottin was to maintain it and transfer knowledge to Persian operators.
+Persia had tried to arm itself for a long time. In 1851–52 the reforming minister Amir Kabir set up arsenals at Isfahan, Mashhad, Shiraz and Qazvin to make rifles and gunpowder, and in 1858 a contract brought French military specialists. From the late 1870s Austrians helped to train the army and tried to put the arsenal on a professional footing. Even so, most good weapons were bought abroad, and ammunition was always short ([Encyclopaedia Iranica](../sources/iranica-firearms-history.md)).
 
-The **teaching obligation** — thirty students in applied mechanics — reflects the Qajar government's persistent goal of creating a domestic technical class. This parallels the broader pattern at the **Dar al-Fonun** polytechnic, where European instructors taught military engineering, medicine, and languages from 1851 onward.
+Much of the machinery was imported too. It needed men like Julien to keep it running, and to teach Persians to do the same. His thirty pupils belonged to a longer effort: from 1851 the Dar al-Fonun college in Tehran had employed Europeans to teach military engineering, medicine and languages.
 
-## The French technical wave
+## The French in Tehran
 
-Bottin was part of a broader stream of French technicians in Qajar service. The **Ambassade de France** in Tehran recorded a "French residence" built between **1894 and 1896**, likely connected to Bottin's presence as "engineer at Tehran arsenal." French influence in Persian military modernization peaked in the late nineteenth century, overlapping with Russian and British competition for strategic influence.
+Julien was one of a small group of French people in the service of the shahs. When the ambassador, André de Balloy, built the French Residence in Tehran between 1894 and 1896, he could not get an architect to come, and took on "un ingénieur français, en poste à la direction de l'arsenal de Téhéran". The embassy's history does not name him, but he was almost certainly Julien ([the French Residence](../sources/ambassade-france-iran-residence.md)).
 
-Bottin also appears in the **Alliance Française** committee in Tehran alongside **Paul Henri Morel**, **Alphonse Nicolas**, and **Jean-Baptiste Lemaire** — the same circle that would later organize the [masonic lodge](freemasonry-orient-de-tehran.md).
+Julien also sat on the Tehran committee of the Alliance Française with Paul Henri Morel, Alphonse Nicolas and Jean-Baptiste Lemaire. Julien, Morel and Lemaire later helped to found the [masonic lodge](freemasonry-orient-de-tehran.md).
 
-## Family
+## His family
 
-**[Julien Bottin](../people/julien-bottin.md)** was born in **Nice** on **24 March 1853**. He married **[Fanny Burgess](../people/fanny-burgess.md)**, daughter of **[Edward Burgess](../people/edward-burgess.md)** and **[Anna Saginian](../people/anna-saginian.md)**. Their daughter **[Henriette](../people/henriette-bottin.md)** married **[Dr Étienne Stump](../people/etienne-stump.md)**, the Swiss dentist. The arsenal engineer and the court dentist — two generations of European professionals embedded in the same state apparatus.
+Julien was born in Nice on 29 June 1853 ([baptism record](../sources/corpus/nice-bottin-giuliano-baptism-1853/reference.md)). In Tehran, on 19 April 1884, he married [Fanny Burgess](../people/fanny-burgess.md), daughter of [Edward Burgess](../people/edward-burgess.md) and [Anna Saginian](../people/anna-saginian.md). By 1919 they were divorced. Their daughter [Henriette](../people/henriette-bottin.md) married [Dr Étienne Stump](../people/etienne-stump.md), a Swiss who was dentist to the court.
 
-## Sources
+## Evidence
 
-| Source | Location |
-|--------|----------|
-| Bottin government contract (scan) | [media/albums/henderson/Bottin Contract.pdf](../media/albums/henderson/Bottin%20Contract.pdf) |
-| Contract extract | [Bottin contract (ingest text)](../sources/corpus/bottin-government-contract/extracted.pdf.md) |
-| Citation card | [sources/bottin-government-contract.md](../sources/corpus/bottin-government-contract/reference.md) |
+- The contract: [scan](../media/albums/henderson/Bottin%20Contract.pdf) · [French text and English translation](../sources/corpus/bottin-government-contract/transcription-translation.en.md) · [about the contract](../sources/corpus/bottin-government-contract/reference.md) · [machine-read text](../sources/corpus/bottin-government-contract/extracted.pdf.md)
+- [Freemasonry and Fraternalism in the Middle East](../sources/onnerfors-freemasonry-fraternalism-middle-east.md), p. 130, for the Alliance Française
 
-## Narrative
+## Related
 
-- [Saginian → Burgess → Bottin → Stump](../stories/saginian-burgess-bottin-stump.md) — §3
+- [Saginian, Burgess, Bottin and Stump](../stories/saginian-burgess-bottin-stump.md), section 3

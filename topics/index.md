@@ -1,49 +1,76 @@
 # Topics
 
-Places, institutions, themes, and regional family hubs — linked from person files and stories. Each topic page stands alone as a reference article with sourced historical context and family connections.
+These pages are about the places, the work, the events and the surnames behind the family's story. Each can be read on its own, and each links to the people it concerns.
 
-| Topic | Scope |
-|-------|--------|
-| [iran-cemeteries.md](iran-cemeteries.md) | Christian burial grounds in Iran: Armenian cemetery at Tabriz (Shoghakat Church precinct — Edward Burgess, Daoud Khan Saginian) and Protestant cemetery at Akbarabad, Tehran (Fanny Burgess Bottin, Étienne Stump); 1967 diplomatic crisis, relocation to 'Azimabad |
-| [mahmoudieh-house.md](mahmoudieh-house.md) | Qajar garden estate → Stump villa → Mahmoudieh neighbourhood; ownership chain from Mohammad Shah through Amin al-Zarb to Stump; Hotel Esteghlal (ex-Hilton); Vera Obolensky's guesthouse |
-| [qajar-armenian-military.md](qajar-armenian-military.md) | Caucasian officer pipeline into Qajar command; Daoud Khan Saginian as sartip at Isfahan; 1834 conflict; daughters Anna and Tamar and the marriage bridge to Europeans |
-| [war-ministry-arsenal-tehran.md](war-ministry-arsenal-tehran.md) | Julien Bottin's contract as arsenal engineer: 2,400 tomans salary, 30 students, powder factory and cartridge works; French technical wave in late Qajar Tehran |
-| [modern-dentistry-iran.md](modern-dentistry-iran.md) | Three generations of European dentists in Iran; Étienne Stump recruited in New York (1904), Ahmad Shah's dentist, rivalry with Melczarski, 1916 dental school proposal |
-| [freemasonry-orient-de-tehran.md](freemasonry-orient-de-tehran.md) | Alliance Française committee, Spanish rite lodge (1898), founding of Réveil de l'Iran (1906); Julien Bottin as organizer; masonry and the Constitutional Revolution |
-| [nypl-burgess-papers-archive.md](nypl-burgess-papers-archive.md) | MSS 431: 4.25 linear feet of letters, watercolours, Persian documents (1794–1929); Anna Saginian's 1880 interview — the family's most vivid primary source |
-| [zadar-interwar-hotels.md](zadar-interwar-hotels.md) | Antonio Zerauschek's free-port empire: Caffè Centrale, Hotel Excelsior, Calypso cigarettes, Ausonia chocolate; Umberto Nordio's 1937 rebuild; loss under Allied bombing |
-| [il-signor-max-1937.md](il-signor-max-1937.md) | Samos cigarettes (Manifattura Zaratina) as a plot-critical prop in Camerini's 1937 De Sica comedy; early narrative product placement; family evidence |
-| [libya-tripolitania-british-administration.md](libya-tripolitania-british-administration.md) | British Military Administration of Tripolitania (1943–51); Emirate of Cyrenaica; Idris invited to rule Tripolitania (1949); David Lewis at Sabratha; 13 photographs from the Emir reception |
-| [order-golden-spur.md](order-golden-spur.md) | Papal Order of the Golden Spur (Milizia Aurata); sub-collation by Bishop Stratico; Dr Petar Addobbati's 1786 diploma; Nin nobility petition |
-| [sirmione-lake-garda.md](sirmione-lake-garda.md) | Sirmione peninsula as family axis: 1st Welch billet (Dec 1945), David meets Fulvia, Villa Ester → Villa Callas, wedding trousseau (Oct 1947), burial (2000) |
-| [esuli-dalmati-zara-exile.md](esuli-dalmati-zara-exile.md) | Italian Dalmatian exodus (1943–): Allied bombing, Yugoslav confiscation, Zerauschek flight to Florence, A.N.D.A.Z., failed business reconstitution, the Hotel Zagreb humiliation |
-| [northern-rhodesia-colonial-service.md](northern-rhodesia-colonial-service.md) | British district administration in NR (1952–1969): Fort Jameson to Lusaka, Congo crisis (Jul 1960), transition to Zambia, Kaunda correspondence, Zambia TV |
-| [keep-britain-tidy-group.md](keep-britain-tidy-group.md) | Britain's anti-litter charity (1955–): David Lewis as DG (1969–c. 1987), Queen Mother patronage, Buckingham Palace, Clean World conferences, Keep America Beautiful |
-| [aberdare-welsh-valleys.md](aberdare-welsh-valleys.md) | David's Welsh roots: 32 Pendarren Street, Aberdare Grammar School (1931–37), Bristol University, the wartime letter signed "Dafydd John," Samuel and Lily Lewis |
-| [persia.md](persia.md) | Saginian → Burgess → Bottin → Stump: Anglo-Armenian–Persian court family c. 1800–1950; master outline, Mermaid sketch, evidence map, source register |
-| [zara-italy-dalmatia.md](zara-italy-dalmatia.md) | Venetian → Habsburg → Italian Zara: Addobbati *cittadini*, Zerauschek patriline, interwar hotels, bridge to Fulvia × David Lewis; anchor people, source register |
-| [evans-cerpa-perez-london-chile.md](evans-cerpa-perez-london-chile.md) | London Evans (Holborn/Islington) and Chilean Maule Cerpa–Pérez; tree-ID anchors, civil registration, research links |
-| [nin-noble-council.md](nin-noble-council.md) | Noble council of the Dalmatian commune of Nin; 1817 Habsburg petition; Addobbati inscription |
-| [odd-fellows-manchester-unity.md](odd-fellows-manchester-unity.md) | Independent Order of Odd Fellows (Manchester Unity): friendly society origins, ranks and regalia, Aberdare lodges, Rev Dr Thomas Price (Grand Master 1865), Samuel Lewis as Provincial Grand Master of the Lily of the Valley Lodge |
-| [lewis-lace-collection.md](lewis-lace-collection.md) | The Lewis lace collection: 674 antique laces (XVI–XX c.), twelve European countries; inherited from Fulvia Zerauschek Lewis; sold by sons Ivor and Owen Michael to Provincia di Trento (Dec 2006, €120,000); appraised by Davanzo Poli and Peri; destined for Museo del Tessuto at Ala |
-| [the-centimorgan-morgans.md](the-centimorgan-morgans.md) | The centiMorgan Morgans: Morgan Morgans & Lettice of Llywel (bap. 1776) are shared ancestors on both the Griffiths and Cushen lines; Samuel Lewis and Lily Cushen were third cousins — and the unit of genetic distance is named *morgan* |
+## Kings and early ancestors
 
-## Surname studies
+- [The nearest ruler in each country](nearest-royal-ancestors.md): the closest king, queen or chief that Archer and Sloan descend from in Ireland, England, Wales, Scotland, France, Spain and beyond.
+- [Adam de Rupe](adam-de-rupe.md): the knight from Pembrokeshire remembered as founder of the Roches of Fermoy, in County Cork.
 
-Etymology, variant spellings, geographic distribution, and family connections for the principal surnames in the tree.
+## Wales and the Lewises
 
-| Topic | Scope |
-|-------|--------|
-| [surname-lewis.md](surname-lewis.md) | Welsh patronymic from *Llywelyn*; 546th most common surname globally; the naming problem of Welsh genealogy |
-| [surname-stump.md](surname-stump.md) | Swiss-German topographic name (Thurgau); Stump/Stumpf/Stumpp variants in parish registers |
-| [surname-erbe.md](surname-erbe.md) | Baltic-German "heir"; Domschloßvogt family in Tallinn's Dome district |
-| [surname-bottin.md](surname-bottin.md) | French occupational (bootmaker); arsenal engineer in Qajar Tehran; hinge of the Persia chain |
-| [surname-eylandt.md](surname-eylandt.md) | Baltic-German "island" (Middle High German *eilant*); 23 people in the tree; Tallinn civic family |
-| [surname-boara.md](surname-boara.md) | Italian occupational (Latin *bovarius*, oxherd); Veneto to Dalmatia; connected to Addobbati |
-| [surname-evans.md](surname-evans.md) | Welsh patronymic from *Ifan* (John); 2nd most common in Wales; London branch |
-| [surname-addobbati.md](surname-addobbati.md) | Italian — "the adorned ones," from Old French *adober* (to knight); 67 bearers worldwide; Bergamo origin, Dalmatian settlement |
-| [surname-zerauschek.md](surname-zerauschek.md) | Germanised Slavic — *žerav-* (ember) + diminutive *-šek*; 14 bearers worldwide; Habsburg orthographic transformation |
-| [surname-roche.md](surname-roche.md) | Norman *de la Roche* ("rock"); Hiberno-Norman merchant-gentry; Limerick, Cork, Wexford; Burke's 1833 |
-| [adam-de-rupe.md](adam-de-rupe.md) | Traditional Cambro-Norman founder of the Roche lords of Fermoy; Welsh Roch Castle and Castletownroche; cadet fork and viscount probability model |
-| [surname-coolbear.md](surname-coolbear.md) | Old English locational (Cole + baer); hyper-local Essex cluster; Colbia → Coolbar → Colbear → Coolbear in two generations |
-| [surname-saginian.md](surname-saginian.md) | Georgian *Saginskilli* → Armenian *Saginian*; clan name transformation marking communal re-identification in Qajar Iran |
+- [Aberdare and the Welsh Valleys](aberdare-welsh-valleys.md): the coal town where David Lewis grew up, and his parents, Samuel and Lily.
+- [The Odd Fellows, Manchester Unity](odd-fellows-manchester-unity.md): the friendly society in which Samuel Lewis became Provincial Grand Master.
+- [The centiMorgan Morgans](the-centimorgan-morgans.md): whether Samuel and Lily, who both had Morgans in the family, shared an ancestral couple from Llywel. The records point to Samuel only.
+
+## David and Fulvia Lewis
+
+- [Sirmione on Lake Garda](sirmione-lake-garda.md): where David met and married Fulvia, and the family's home in Italy.
+- [British rule in Tripolitania](libya-tripolitania-british-administration.md): David's years as a district officer in Libya, and the rise of King Idris.
+- [Northern Rhodesia](northern-rhodesia-colonial-service.md): David's seventeen years in the country that became Zambia, from 1952 to 1969.
+- [The Keep Britain Tidy Group](keep-britain-tidy-group.md): the anti-litter charity David led from 1969, with the Queen Mother as its patron.
+- [The Lewis Lace Collection](lewis-lace-collection.md): Fulvia's antique lace, sold to the Province of Trento in 2006.
+
+## Zara and Dalmatia
+
+- [Zara — Italian Dalmatia](zara-italy-dalmatia.md): the Adriatic port, now Zadar in Croatia, where Fulvia was born, and the families she came from.
+- [Zara's hotels, cafés and industry](zadar-interwar-hotels.md): the businesses of her father, Antonio Zerauschek, between the wars.
+- [*Il Signor Max* (1937)](il-signor-max-1937.md): Antonio's cigarettes in a film with Vittorio De Sica.
+- [The Italian exiles of Dalmatia](esuli-dalmati-zara-exile.md): the flight from Zara after 1943, and what the family lost.
+- [The noble council of Nin](nin-noble-council.md): the small town that made two Addobbati brothers nobles in 1804.
+- [The Order of the Golden Spur](order-golden-spur.md): the papal knighthood given to Dr Petar Addobbati in 1786.
+
+## Persia
+
+- [The family in Persia](persia.md): the whole story, from a runaway Georgian officer in 1811 to a Swiss dentist in 1951. Start here.
+- [Was Anna a Saginian?](was-anna-saginian.md): how we know that Anna, wife of Edward Burgess, was General Daoud Khan's daughter.
+- [Armenian officers of the Qajar army](qajar-armenian-military.md): the soldiers from the Caucasus who rose to high command, Daoud Khan among them.
+- [The Russian battalion in Persia](russian-battalion-persia.md): the runaway soldiers who guarded the crown prince, and whom Daoud Khan and his brother joined.
+- [The Burgess papers in New York](nypl-burgess-papers-archive.md): the family's letters, and the life story Anna told in 1880.
+- [The arsenal at Tehran](war-ministry-arsenal-tehran.md): Julien Bottin's work for the Persian Ministry of War.
+- [Freemasonry in Tehran](freemasonry-orient-de-tehran.md): the lodge Julien Bottin helped to found in 1906, during the Constitutional Revolution.
+- [Modern dentistry in Iran](modern-dentistry-iran.md): how Western dentistry reached Iran, and Étienne Stump's part in it.
+- [Mahmoudieh](mahmoudieh-house.md): the royal garden in north Tehran that Étienne Stump bought and sold in plots.
+- [Cemeteries in Iran](iran-cemeteries.md): where the family's graves are, in Tabriz and Tehran.
+
+## Switzerland and the Stumps
+
+- [The Stump family of Sulgen](stump-origins-sulgen-1560s.md): our line in the canton of Thurgau, from Blaesi Stump, born about 1565.
+- [The Stumps of Sulgen in 1629](stump-family-1629-plague-survival.md): the burials of one terrible autumn.
+- [Early Stumps in Switzerland](stump-early-swiss-origins-1500s.md): others of the name in Zürich, Basel and St Gallen in the 1500s, none known to be ours.
+
+## Ireland and the Roches
+
+- [The Bank of Thomas and William Roche](bank-of-thomas-and-william-roche.md): the brothers whose Limerick bank survived the crash of 1820.
+
+## London and Chile
+
+- [Evans · Cerpa Pérez — London & Chile](evans-cerpa-perez-london-chile.md): the two families of Joseph Evans and Helia Cerpa-Pérez.
+- [Finding Helia's Indigenous Ancestry](finding-helias-indigenous-ancestry.md): what the records say, and what is only likely.
+
+## Surnames
+
+What each name means, where it comes from and who brought it into the family.
+
+- [Addobbati](surname-addobbati.md): Italian, "the adorned ones", from Bergamo and then Dalmatia.
+- [Boara](surname-boara.md): Italian, from a word for an ox-herd; from the Veneto to Dalmatia.
+- [Bottin](surname-bottin.md): the French name of Julien, the engineer from Nice.
+- [Coolbear](surname-coolbear.md): a rare name from Essex.
+- [Erbe](surname-erbe.md): German for "heir", from the Baltic Germans of Tallinn.
+- [Evans](surname-evans.md): a Welsh name, carried by a London family.
+- [Eylandt](surname-eylandt.md): an old German spelling of "island", also from Tallinn.
+- [Lewis](surname-lewis.md): the name of Archer and Sloan, from South Wales.
+- [Roche](surname-roche.md): Norman French for "rock", carried by merchants of Limerick.
+- [Saginian](surname-saginian.md): the Armenian form of a Georgian name.
+- [Stump](surname-stump.md): a Swiss name from Thurgau.
+- [Zerauschek](surname-zerauschek.md): a Slavic name in German spelling, and one of the rarest in the family.

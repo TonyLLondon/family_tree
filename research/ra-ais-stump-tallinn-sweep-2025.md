@@ -21,7 +21,7 @@
 
 | Ref | Dates | Reading room | AIS view id (sample) | Notes |
 |-----|-------|--------------|----------------------|--------|
-| **EAA.402.2.24638** | 1865 | Tartu | [200250523875](https://ais.ra.ee/en/description-unit/view?id=200250523875) | Marc **Tartu University** exam file — **not SAAGA**; **VAU copy order in draft** (Dec 2025) |
+| **EAA.402.2.24638** | 1865 | Tartu | [Estonian archives record](https://ais.ra.ee/en/description-unit/view?id=200250523875) | Marc **Tartu University** exam file — **not SAAGA**; **VAU copy order in draft** (Dec 2025) |
 | **EAA.858.1.6674** | 1882–1885 | Tartu | — | **Tamberg** v. **Hofrat Mare Stump** & **Olga** (*injuriarum*) |
 | **EAA.105.1.2432** | 1895 | Tartu | — | **Olga Stump** heirs / inheritance (Russian title) |
 | **EAA.105.1.4532**, **.4572**, **.9261** | 1898–1900 | Tartu | — | **Mühlberg** v. **M. Stump** (tin workshop / repair costs) — EBC Tatari property |

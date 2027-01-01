@@ -8,7 +8,7 @@
 |-------|-------|
 | **Title** | *The English amongst the Persians : during the Qajar period 1787-1921* |
 | **Creator** | Denis Wright, 1911- |
-| **Identifier** | [`englishamongstpe0000wrig`](https://archive.org/details/englishamongstpe0000wrig) |
+| **Identifier** | [Internet Archive copy](https://archive.org/details/englishamongstpe0000wrig) |
 | **Publisher** | Heinemann, 1977 (per BL alma990073728520109251) |
 | **Access** | `access-restricted-item: true` |
 | **IA collections** | `internetarchivebooks`, **`printdisabled`** — typically **no 1-hour/14-day borrow**; UI may show **limited preview** only |

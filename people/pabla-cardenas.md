@@ -3,22 +3,18 @@ treeId: "I694"
 display_name: "Pabla Cardenas"
 birth_place: Chile
 sex: female
-spouses:
-  - pablo-gonzalez-1798
 children:
   - juan-gonzalez-cardenas-1838
+spouses:
+  - pablo-gonzalez-coyanco
 ---
 
-# Pabla Cardenas
+# Pabla Cárdenas
 
-**Pabla Cardenas** is named as mother of **[Juan González Cardenas](juan-gonzalez-cardenas-1838.md)** on his civil death registration of **4 August 1898** at Rinconada, Ñuble. The same entry names his father as **[Pablo González](pablo-gonzalez-1798.md)** ([death index](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md)).
+Pabla Cárdenas was the mother of [Juan González Cárdenas](juan-gonzalez-cardenas-1838.md), a farmer who died at Coyanco, in the department of Laja, on 4 August 1898, aged 60. His death entry names her and his father, [Pablo González](pablo-gonzalez-coyanco.md). Juan's age puts his birth about 1838. Nothing else is known of her.
 
-## Family
-
-- Husband: [Pablo González](pablo-gonzalez-1798.md).
-- Son: [Juan González Cardenas](juan-gonzalez-cardenas-1838.md).
+She was once shown as the wife of [the Pablo González buried at Illapel in 1878](pablo-gonzalez-1798.md). That man's wife was called Maria Saavedra, and only the name connects him with Pabla. The family tree makes Pabla an ancestor of [Helia](helia-cerpa-perez.md), which is unproved.
 
 ## Evidence
 
-- Juan González Cardenas death, Rinconada, 1898 — [corpus](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md).
-- Tree id **I694**.
+- [Death of Juan González Cárdenas, 1898](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md)

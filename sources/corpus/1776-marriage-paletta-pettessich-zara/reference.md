@@ -6,6 +6,14 @@ register: "Zadar — Marriages 1776"
 
 # Marriage register — Paletta × Pettessich, 1776, Zadar
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+**13 June 1776**, church of San Donato, the banns dispensed by Archbishop Gio. Carsana; celebrant Don Gio. Vlastò. **Pietro**, son of Zuanne **Paletta**, from the territory of Udine, soldier in the company of Captain Zorzi Pastrovich, and **Anastasia**, daughter of the late Mattio **Pettessich**, living in the city. Witnesses Sergeant Vicenzo Pesce and Antonio Righi.
+
+Flaminia, daughter of Pietro Paletta, married Simon Castellanich [in 1796](../1796-marriage-castellanich-paletta-zara/reference.md) and named her daughter Anastasia. This couple are very probably her parents. No record read so far names Flaminia's mother.
+
 Marriage entry from the **1776** Zara parish marriage register, recording the union of a **Paletta** spouse and a **Pettessich** spouse (order pending field reading).
 
 ## Working hypothesis

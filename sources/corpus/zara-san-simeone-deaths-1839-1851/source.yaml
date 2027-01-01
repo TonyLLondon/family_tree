@@ -1,0 +1,16 @@
+id: zara-san-simeone-deaths-1839-1851
+title: "Zara, parish of San Simeone — deaths of Vincenzo Addobbati (1839) and Vincenza Coltelli (1851)"
+kind: pages
+repository: "State Archives in Zadar (Državni arhiv u Zadru)"
+register_note: "Deaths, San Simeone, inv. br. 1530 (1832–1848) and 1803 (1848–1861)"
+remote:
+  webpage_url: https://www.dazd.hr/en/pregled/invbr1530/invbr1530zadar-svsimemkm1832-1848
+  additional_urls:
+  - https://www.dazd.hr/en/pregled/invbr1803/invbr1803zadar-svsimemkm1848-1861
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+  remote_url: https://www.dazd.hr/en/pregled/invbr1530/invbr1530zadar-svsimemkm1832-1848
+files:
+  media_reference: media/docs/zara-san-simeone-deaths-1839-1851/
+  reference: reference.md

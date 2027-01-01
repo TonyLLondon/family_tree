@@ -19,6 +19,7 @@
 | **Edward Burgess** — Tabriz, Sourp Shoughakat | **170** | **7** | [journal-p170-tabriz-edward-burgess.png](images/journal-p170-tabriz-edward-burgess.png) | [transcription-burials-burgess-tabriz.en.md](transcription-burials-burgess-tabriz.en.md) |
 | **Anna & John Burgess** — Tehran, SS. Thadeus | **168** | **5** | [journal-p168-tehran-anna-burgess.png](images/journal-p168-tehran-anna-burgess.png) | [transcription-burials-burgess-tehran.en.md](transcription-burials-burgess-tehran.en.md) |
 | **Mrs Bonham funeral** — Edward’s letter (Schwartz / NYPL) | **171** | **8** | [journal-p171-bonham-funeral-burgess-quote.png](images/journal-p171-bonham-funeral-burgess-quote.png) | [transcription-bonham-funeral-burgess-letter.en.md](transcription-bonham-funeral-burgess-letter.en.md) |
+| **Tabriz gravestones, 1998 photographs** (1999 article, *Iran* 37) | **174** | — | [journal-1999-p174-tabriz-gravestones.png](images/journal-1999-p174-tabriz-gravestones.png) | [transcription-tabriz-further-notes-1999.en.md](transcription-tabriz-further-notes-1999.en.md) |
 
 **Pagination:** cite **journal** page (footer on article), not PDF index.
 

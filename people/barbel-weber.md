@@ -11,20 +11,20 @@ children:
 
 # Barbel Weber
 
-Barbel Weber married [Zacharias Schuemperli](zacharias-schuemperli.md) and was the mother of [Anna Schuemperli](anna-schuemperli.md), baptised at Sulgen in 1608. Her birth and death are not known.
+Barbel Weber was the wife of [Zacharias Schuemperli](zacharias-schuemperli.md) of Sulgen, in the Swiss canton of Thurgau. She is known from a single record, the baptism of their daughter [Anna](anna-schuemperli.md) on 28 February 1608, where she is called Barbela Weber. Through Anna, who married Caspar Stump, she is an ancestor of the family.
+
+Her birth, marriage and death are not known.
 
 ## Family
 
-- Husband: [Zacharias Schuemperli](zacharias-schuemperli.md).
-- Children: [Anna Schuemperli](anna-schuemperli.md).
+- Husband: Zacharias Schuemperli
+- Daughter: Anna Schuemperli
 
 ## Evidence
 
-- **Baptism of Anna Schuemperli, Sulgen, 28 February 1608** (indexed entry, image not seen): names Barbela Weber as mother, with Zacharias Schuemperly as father — [Schuemperli family notes](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md) · [Caspar Stump marriage notes](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md).
-- **Tree id:** **I168** — union **F84**.
-
-**Not proven here:** birth date, birthplace and her own parents; the name is recorded only as "Barbela Weber" in that index entry, so the spelling and the Weber family are unconfirmed.
+- [Anna's baptism](../sources/corpus/schuemperli-ancestry-extension-2026/reference.md), from an index to the Sulgen register. The page itself has not been seen, so the spelling of her name is uncertain.
+- [Notes on Anna's marriage to Caspar Stump](../sources/corpus/caspar-stump-marriage-anna-schuemperli/reference.md), which also give her parents
 
 ## Open questions
 
-- Which Weber family of the Sulgen parish did she come from?
+- Which Weber family did she come from, and was it from the parish of Sulgen?

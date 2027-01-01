@@ -35,7 +35,7 @@ When `fs_search.py records` **times out** or **403** on `hr/v2/personas`:
 
 1. `mcpbundles local call browser-fleet fleet_acquire` — `profile=familysearch`, task `owner`.
 2. If tab Bearer check → **401** or UI **“sign in to see all available results”**, call **`login_via_fleet(lease, …)`** from [`familysearch_session_fleet.py`](../runner/familysearch_session_fleet.py) with repo `.env` (while holding the lease — do not run `fs_session_env.sh --login` in parallel on the same profile).
-3. `fleet_navigate` to `/en/search/record/results?…` — mirror CLI `q.*` params; add **`f.recordType`** when the question is one vital type (e.g. **`3`** = marriage — see policy [Record-type facets](../../../policies/familysearch-session-harvest.md#record-type-facets)).
+3. `fleet_navigate` to `/en/search/record/results?…` — mirror CLI `q.*` params; add **`f.recordType`** when the question is one vital type (e.g. **`1`** = marriage — see policy [Record-type facets](../../../policies/familysearch-session-harvest.md#record-type-facets)).
 4. `fleet_evaluate` → result count; write [`sources/corpus/`](../../../sources/corpus/) `reference.md`.
 5. `fleet_release`.
 

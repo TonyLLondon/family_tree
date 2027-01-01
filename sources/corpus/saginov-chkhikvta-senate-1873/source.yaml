@@ -1,0 +1,10 @@
+id: saginov-chkhikvta-senate-1873
+title: "The Saginovs of Chkhikvta before the Senate (1873), and Bogvi (1829)"
+remote:
+  webpage_url: "https://archive.org/details/reshenijagrazhdanskogokassatsionnogodepa16"
+fetches:
+- kind: image
+  at: '2026-12-31T00:00:00Z'
+  note: "Page images: reshenijagrazhdanskogokassatsionnogodepa16, leaves 1206-1211; aktysobrannyekavkazskojarheografichesko21, leaf 355."
+files:
+  reference: reference.md

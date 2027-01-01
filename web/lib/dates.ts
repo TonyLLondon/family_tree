@@ -31,17 +31,20 @@ export function formatDate(raw: string): string {
     }
   }
 
+  /* Years before 1000 are stored with a leading zero (0814). */
+  const year = (y: string) => String(Number(y));
+
   let m = rest.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);
   if (m) {
     const month = MONTHS[Number(m[2]) - 1];
     if (!month) return raw;
-    return `${qualifier}${m[3] ? `${Number(m[3])} ` : ""}${month} ${m[1]}`;
+    return `${qualifier}${m[3] ? `${Number(m[3])} ` : ""}${month} ${year(m[1]!)}`;
   }
   m = rest.match(/^(?:(\d{1,2}) )?([A-Za-z]{3}) (\d{4})$/);
   if (m) {
     const month = MONTHS[SHORT.indexOf(m[2]!.toUpperCase())];
     if (!month) return raw;
-    return `${qualifier}${m[1] ? `${Number(m[1])} ` : ""}${month} ${m[3]}`;
+    return `${qualifier}${m[1] ? `${Number(m[1])} ` : ""}${month} ${year(m[3]!)}`;
   }
   /* English registration quarters. */
   m = rest.match(/^Q([1-4]) (\d{4})$/);
@@ -49,5 +52,5 @@ export function formatDate(raw: string): string {
     const quarter = ["January–March", "April–June", "July–September", "October–December"][Number(m[1]) - 1];
     return `${qualifier}${quarter} ${m[2]}`;
   }
-  return /^\d{4}$/.test(rest) ? `${qualifier}${rest}` : raw;
+  return /^\d{4}$/.test(rest) ? `${qualifier}${year(rest)}` : raw;
 }

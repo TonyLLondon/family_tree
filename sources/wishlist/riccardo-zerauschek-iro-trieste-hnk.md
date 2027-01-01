@@ -16,7 +16,7 @@ Person: [Riccardo Zerauschek](../../people/riccardo-zerauschek.md). Wife: [Tatia
 
 ## Priority — records to obtain
 
-1. **Arolsen Archives** — [collections.arolsen-archives.org](https://collections.arolsen-archives.org/en/search/) **People** search: **ZERAUSCHEK**, **Riccardo/Ricardo**, birth **17.6.1896** Zara; any **follow-up** sheets after **Aug 1951** (resettlement, emigration case). Clarify whether **SOR 17609** / **S-1920** unlocks further folders via reference desk.
+1. **Arolsen Archives** — [collections.arolsen-archives.org](https://collections.arolsen-archives.org/en/search/) **People** search: **ZERAUSCHEK**, **Riccardo/Ricardo**, birth **17.6.1896** Zara; any **follow-up** sheets after **September 1951** (resettlement, emigration case). Clarify whether **SOR 17609** / **S-1920** unlocks further folders via reference desk.
 2. **Archivio di Stato di Trieste** — **Stato civile** (residence, marriage supplements, **death**) after 1947 for Riccardo and family; **cittadinanza** / optione files if preserved.
 3. **HNK Split (Croatian National Theatre)** — Archive: **chorus / soloist / payroll** lists **1945–1947**; surname variants **Zerauschek**, **Zerausch**, Italian **Riccardo**. History portal: [hnkarhiva.sistemi.hr — Povijest HNK](http://hnkarhiva.sistemi.hr/O-nama/Povijest-HNK.html).
 4. **HNK Zagreb** — Same era, if engagement was split between cities per IRO text; lower priority than Split.

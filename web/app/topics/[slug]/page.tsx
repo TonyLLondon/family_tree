@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { PageShell } from "@/components/PageShell";
 import { getTopicSlugs, readMarkdownFile, resolveTitleAndMarkdownBody } from "@/lib/content";
 import { repoPath } from "@/lib/paths";
@@ -29,7 +29,7 @@ export default async function TopicPage({ params }: Props) {
   return (
     <PageShell title={title}>
       <article className="mx-auto min-w-0 max-w-prose">
-        <MarkdownContent content={content} filePath={parsed.filePath} />
+        <VaultMarkdown content={content} filePath={parsed.filePath} />
       </article>
     </PageShell>
   );

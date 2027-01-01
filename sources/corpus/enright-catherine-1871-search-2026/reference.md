@@ -1,5 +1,7 @@
 # Catherine Enright (I119): birth and parents search, 29 December 2026
 
+> **Answered, 31 December 2026.** Catherine was born at Monkstown on 20 October 1865, daughter of Denis Enright and Mary Casey. See the [Enright and Casey register entries](../enright-casey-monkstown-1829-1920/reference.md). The older Catherine Enright was her stepmother. Cornelius's father, "Tradesman & Trader", was a tailor of Inchigeela: see the [Shea and Buckley register entries](../shea-buckley-inchigeela-1824-1893/reference.md). The notes below are the search as it stood on 29 December 2026.
+
 ## Summary
 
 - **Catherine's own birth record is not found.** No Co. Cork civil birth, FamilySearch index entry or Catholic parish entry has been confirmed as hers. Her birth year is still the census estimate (about 1871).

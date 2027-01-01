@@ -25,3 +25,12 @@ Heading on the page was "## Open questions".
 - Maria Josephine's marriage: the table in the earlier version gave *Limerick Reporter*, 24 August 1883; the Evidence list gave 28 August 1883 for the same paper's notice.
 - Claire's marriage notice: the earlier version gave *Cork Examiner*, 29 January 1884 in the table and 30 January 1884 in the Evidence list.
 - Lucie's marriage: the earlier version gave *Waterford Citizen*, 12 September 1884 in the table and "Sep 1884" in the Evidence list.
+
+## Added 31 December 2026
+
+- Maria Josephine's husband was Dr Thomas O'Farrell, Surgeon Major, son of the Crown Solicitor for Galway. The page had her marrying the Crown Solicitor himself, on 23 August in Dublin. The notice says 22 August, at Bray.
+- Claire's marriage was on 28 January 1884. The *Cork Examiner* transcript is dated 30 January; Maria's *Limerick Reporter* transcript 28 August 1883.
+- Death: the *Limerick Chronicle* of 14 April 1894 announces it. The [parentage report](../../sources/corpus/catherine-mary-roche-parentage-genealogical-report/extracted.pdf.md) quotes the probate calendar as 12 April 1894, estate £4,027 13s 1d. The calendar entry itself is not held.
+- The birth of 1850: the page gave the *Tipperary Free Press* of 19 June 1850. The transcript is headed about August 1850.
+- The report's baptism entry for Catherine ("Catherine Agnes Victoria") was not read from the register.
+- Images of the notices of 6 June 1877 and 17 October 1890 have not been captured.

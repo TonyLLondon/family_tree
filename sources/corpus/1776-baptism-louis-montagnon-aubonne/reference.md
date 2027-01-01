@@ -2,7 +2,7 @@
 
 ## Summary
 
-**Jean Louis François César** was born on **11 April 1776** and baptised on **30 April 1776**. His father Jean Louis was *of Le Vaud, bailliage of Morges*, living at **Trévelin** near Aubonne; his mother was Susanne Chenevard.
+**Jean Louis François César** was born on **11 April 1776** and baptised on **30 April 1776**. His father Jean Louis was *of Vaux-sur-Morges* (written "de Vaud Balliage de Morges"), living at **Trévelin** near Aubonne; his mother was Susanne Chenevard.
 
 ![Register entry](images/entry.jpg)
 

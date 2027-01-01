@@ -16,36 +16,44 @@ children:
 
 # Anna Herenda
 
-Anna is the mother of [Antonio Zerauschek](antonio-zerauschek.md), the hotelier, and the grandmother who sits at the centre of Fulvia's memory of the **Zara** household: a woman brushing hair "a foot on the ground when loose," boys clattering through the rooms, grief piled high with **Marie**'s fall and **Emma**'s fever. Born on **Pag** in **1859**, she married the carpenter [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) in **1878** and moved with him into the city's fabric; by **1889** the family was at **Via del Cristo, C.M. § 24**, where her famous son would be registered.
+Anna Herenda came from a family of merchants on the island of Pago, now Pag, off the Dalmatian coast. She married the carpenter [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) and was the mother of [Antonio](antonio-zerauschek.md), the hotelier and manufacturer of Zara. Her granddaughter [Fulvia](fulvia-ottilia-antonia-zerauschek.md) remembered the stories about her hair.
 
-The memoir says she was **orphaned at sixteen** and cheated of an inheritance by brothers she had helped raise; the **1878 marriage book**, when she was nineteen, still lists both parents as **living**—**Giovanni Erenda** and **Giuseppina Magassich**—so "orphan" may mean emotional exile, not literal burial. She was a **negoziante**, a tradeswoman, on her wedding day—and the birth register confirms the family were already **Negozianti** (merchants), not peasant farmers. The mother's origin **da Trieste** and the parents' marriage at **Santa Maria Maggiore in Trieste** in 1854 place the family in an Adriatic mercantile world stretching beyond the island.
+## Pago
 
-Fulvia gives her death at **sixty-four** with that prodigal hair still below her knees; her own mother had ended life under a **wig**. If the arithmetic from **1859** holds, she died about **1923**—a year the civil books here have not yet confirmed.
+She was born at Pago at eight in the evening on 14 February 1859 and baptised Anna Petronilla by Don Marco Faccini on the 26th. The [birth register](../sources/corpus/1859-birth-anna-herenda-pag/reference.md) calls her father "Erenda Giovanni *detto* Marzo", Giovanni Erenda known as Marzo.
 
-## Life
+Both her parents were Catholics and *negozianti*, merchants, living at no. 356. Her mother, [Giuseppina Magassich](giuseppina-magassich.md), came from Trieste, and the couple had married there. Her godparents were a married couple of Pago, Petronilla Dorchich and her husband Luigi, whose surname is faint, and the midwife was Tommasina Zaro.
 
-**14 February 1859, 8 p.m.** — born at **Pago** (Pag island, Zara circle), Habsburg Dalmatia; baptized **26 February 1859** by **Don Marco Fucci** as **Anna Petronilla**. The Pag parish birth register (page 164) records her surname as **Erenda Or Marzo** (i.e. Erenda dit Marzo). Mother **Giuseppina Magarich da Trieste**, domiciled at Pago civil number 256; father **Giovanni Erenda d° Marzo**, domiciled at Pago N° 356. Both described as **Cattolici, Negozianti** (Catholic merchants). Parents married **20 September 1854** at the parish of **Santa Maria Maggiore in Trieste**. Midwife: **Tomasina Zarò**. The **1878 marriage register** also confirms birth date and origin.
+## Marriage
 
-**26 January 1878** — married [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md) in **Pago**, with banns read **1, 6, and 13 January**. Witnesses: **Andrea Armiani** (civile, Pago), **Andrea Beveroni / Devercovi** (merchant, Novigno).
+On 26 January 1878, a few weeks before she turned nineteen, she married Antonio at Pago. The register calls her a *negoziante* in her own right, and she [signed it "Anna Erenda"](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md). The banns had been read on 1, 6 and 13 January. The witnesses were Andrea Armiani of Pago and Andrea Devescovi, a merchant from Rovigno who lived there.
 
-Children named in family pages: [Antonio](antonio-zerauschek.md), [Marie](marie-zerauschek.md), [Emma](emma-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md), [Riccardo](riccardo-zerauschek.md).
+They settled in Zara. When their son Antonio was born in 1889 they were living in [Via del Cristo](../sources/corpus/1889-birth-antonio-zerauschek-jr-zara/reference.md), no. 24. They had eight children.
+
+## What Fulvia remembered
+
+Fulvia's [memoir of 1996](../sources/famhist-nonna-memoir-1996.md) says that Anna was orphaned at sixteen, carried on the family business and brought up her younger brothers, "and they once grown up cheated her out of it". The marriage register of 1878 has both her parents living, when she was eighteen. The two accounts do not agree, and nothing found so far explains the difference.
+
+Her blond hair was so long that a foot of it lay on the ground. Her five boys played in and out of it while she brushed it. When she died suddenly at sixty-four, it still came below her knees. Her own mother had ended her life wearing a wig.
+
+Two daughters died young: [Marie](marie-zerauschek.md) at eighteen, after jumping from too high a wall, and [Emma](emma-zerauschek.md) of Spanish influenza.
+
+Sixty-four years from her birth gives 1923, the year in the family tree. No record of her death has been found.
 
 ## Family
 
-- Parents: [Giovanni Erenda](giovanni-erenda.md); [Giuseppina Magassich](giuseppina-magassich.md).
-- Husband: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md).
-- Children: as listed above (eight counted in the memoir).
+- Parents: [Giovanni Erenda](giovanni-erenda.md) and [Giuseppina Magassich](giuseppina-magassich.md)
+- Husband: [Antonio Zerauschek (senior)](antonio-zerauschek-senior.md)
+- Children: [Antonio](antonio-zerauschek.md), [Marie](marie-zerauschek.md), [Emma](emma-zerauschek.md), [Giuseppina](giuseppina-zerauschek.md), [Giovanni](giovanni-zerauschek.md), [Giusit](giusit-zerauschek.md), [Besto](besto-zerauschek.md) and [Riccardo](riccardo-zerauschek.md)
 
 ## Evidence
 
-- **Birth register, Pag, 14 Feb 1859 (baptized 26 Feb 1859):** [reference](../sources/corpus/1859-birth-anna-herenda-pag/reference.md) — FamilySearch XQMM-TLJZ; indexed as "Anna Petronilla Erenda Or Marzo," father Giovanni Erenda Or Marzo, mother Giuseppina Magarich. Image ARK `3:1:3QS7-899X-KSRD` (page 164), collection 2040054. Enhanced page image: [anna-herenda-birth-1859-page-enhanced.jpg](../media/docs/pag-herenda/anna-herenda-birth-1859-page-enhanced.jpg).
-- **Marriage register, Entry N. 8, 26 Jan 1878 (Pago):** [reference](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md).
-- **Fulvia memoir (1996):** [sources/famhist-nonna-memoir-1996.md](../sources/famhist-nonna-memoir-1996.md) · [full record](../sources/corpus/famhist-nonna-memoir-1996/).
-- **ITS/IRO file (1951) — Riccardo Zerauschek:** [sources/its-iro-riccardo-zerauschek-1951.md](../sources/its-iro-riccardo-zerauschek-1951.md) — mother as "ZERAUSCHEK geb. HERENDA, Anna"; father Antonio "late."
-- **Tree id:** **I26**; union with senior Antonio as **F13**; her parents' marriage **F184**.
+- Birth register of Pago, 1859: [image](../media/docs/pag-herenda/anna-herenda-birth-1859-page-enhanced.jpg) and [transcription](../sources/corpus/1859-birth-anna-herenda-pag/reference.md)
+- Marriage register of Pago, 26 January 1878: [transcription](../sources/corpus/1878-marriage-zerauschek-herenda-pag/reference.md)
+- Fulvia's memoir, 1996: [summary](../sources/famhist-nonna-memoir-1996.md) and [full record](../sources/corpus/famhist-nonna-memoir-1996/)
+- Refugee file of her son Riccardo, 1951, which names his mother as Anna, born Herenda, and his father as the late Antonio: [summary](../sources/its-iro-riccardo-zerauschek-1951.md)
 
 ## Open questions
 
-- Orthography **Herenda** vs **Erenda** — the Pag baptismal register uses **Erenda Or Marzo** (double surname); the marriage register uses **Herenda**. South Slavic **Herendich** is yet another variant.
-- Exact death date — memoir suggests c. **1923**.
-- Parents' marriage record at **Santa Maria Maggiore, Trieste** (20 Sep 1854) — would confirm Giuseppina Magarich's Trieste origins and potentially her parents.
+- When and where did she die?
+- Did her father die soon after 1878, leaving her with the business and her brothers?

@@ -1,43 +1,85 @@
 {
   "hero": {
     "title": "From the Coalface to the Surface",
-    "subtitle": "Three generations of miners in the Glamorgan valleys",
-    "era": "1860s – 1945"
+    "subtitle": "A Lewis family in the Welsh valleys, from an Aberavon porter to an officer at the Po",
+    "era": "1813 – 1967"
   },
-  "scrollyStepCount": 4,
+  "scrollyStepCount": 8,
   "steps": [
     {
-      "era": "1860s – 1880s",
+      "era": "1813 – 1872",
       "media": {
-        "src": "media/docs/David Lewis Senior Military.png",
-        "alt": "Militia attestation form signed by David Lewis for the South Wales Borderers, Brecon & Radnor, c. 1884",
-        "caption": "David John Lewis's oath to the South Wales Borderers — service number 1082, Brecon & Radnor battalion"
+        "src": "media/docs/1871-census-aberavon-lewis-lewis-household-rg10-5424.png",
+        "alt": "Census page of 1871 listing Lewis Lewis, his wife Rachel and nine children at Aberavon",
+        "caption": "The Lewis family at Aberavon in the census of 1871"
       }
     },
     {
-      "era": "1884 – 1925",
+      "era": "1884",
+      "media": {
+        "src": "media/docs/David Lewis Senior Military.png",
+        "alt": "Militia form of the South Wales Borderers with the oath of David Lewis, signed with a cross",
+        "caption": "David Lewis's oath to the South Wales Borderers. Between his names are a cross and the words \"his mark\""
+      }
+    },
+    {
+      "era": "1891 – 1901",
       "media": {
         "src": "media/images/portraits/samuel-lewis-young-man-c1910.png",
-        "alt": "Samuel Lewis as a young man, c. 1910 — studio portrait, seated, wearing a suit with a checked tie",
-        "caption": "Samuel Lewis, c. 1910 — age twenty-three, already below ground at Aberdare. Coal miner, son of a coal miner",
-        "focal": [0.5, 0.2]
+        "alt": "Samuel Lewis as a young man, seated in a suit and checked tie",
+        "caption": "Samuel Lewis about 1910, in his early twenties. He had been a miner since he was thirteen",
+        "focal": [
+          0.5,
+          0.2
+        ]
       }
     },
     {
       "era": "1911",
       "media": {
-        "src": "media/docs/1911 census 41 Glan Road Aberdare David J Lewis household schedule 79.jpg",
-        "alt": "1911 census return showing Catherine Lewis's fertility columns: 12 children born, 7 died",
-        "caption": "The 1911 return — twelve births, seven deaths, a mother's signed count"
+        "src": "media/docs/1911 census 41 Glen Road Aberdare David J Lewis household schedule 79.jpg",
+        "alt": "Census form of 1911 for 41 Glan Road, Aberdare, signed by Samuel Lewis",
+        "caption": "The census form of 1911. The second line, for Catherine, reads: 27 years married, 12 children, 5 living, 7 died"
       }
     },
     {
-      "era": "1917 – 1945",
+      "era": "1920 – 1921",
+      "media": {
+        "src": "media/docs/1921-census-41-glan-road-aberdare-david-john-lewis-household-rg15-26875.jpg",
+        "alt": "Census form of 1921 for 41 Glan Road, Aberdare, with the words Out of Work beside three men",
+        "caption": "The census form of June 1921, filled in during the lockout. \"Out of Work\" is written against all three miners"
+      }
+    },
+    {
+      "era": "1917 – 1954",
       "media": {
         "src": "media/images/portraits/samuel-lewis-lily-cushen-c1917.png",
-        "alt": "Samuel Lewis and Elizabeth Lilian Cushen, c. 1917 — formal portrait, she standing in a white blouse, he seated in a dark suit",
-        "caption": "Samuel and Lily Cushen — married 1917 at Merthyr. He left the coalface for the Scottish Legal Life Assurance Society and never went underground again",
-        "focal": [0.5, 0.2]
+        "alt": "Lily Cushen standing in a white blouse beside Samuel Lewis, seated in a dark suit",
+        "caption": "Samuel and Lily about 1917, the year they married",
+        "focal": [
+          0.5,
+          0.2
+        ]
+      }
+    },
+    {
+      "era": "1922 – 1967",
+      "media": {
+        "src": "media/images/portraits/samuel-lewis-odd-fellows-provincial-grand-master-c1930s.jpg",
+        "alt": "Samuel Lewis wearing the sash and jewels of the Odd Fellows",
+        "caption": "Samuel as a Provincial Grand Master of the Odd Fellows, about the 1930s",
+        "focal": [
+          0.5,
+          0.2
+        ]
+      }
+    },
+    {
+      "era": "1918 – 2000",
+      "media": {
+        "src": "media/docs/david-john-lewis-war/portraits/david-lewis-commissioning-portrait-aberdare-c1940.jpg",
+        "alt": "David Lewis in full dress uniform, about 1940",
+        "caption": "David Lewis, a miner's son, as a new officer. Watson's Studio, Aberdare, about 1940"
       }
     }
   ]

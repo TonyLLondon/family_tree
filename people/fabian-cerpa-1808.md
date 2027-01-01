@@ -10,15 +10,20 @@ spouses:
 
 # Fabián Cerpa
 
-Fabián Cerpa was born in 1808 and died in 1888, both in Chile. He married Engracia Fernandez. His parents are given as Justo Cerpa, of the colonial era and born about 1775, and Rosario Mendez.
+Fabián Cerpa died of pneumonia at Talca, in Chile's Maule region, on 3 May 1888. He was 80, so he was born about 1808. The register gives his address as Calle Dos Sur and his parents as [Justo Cerpa](justo-cerpa.md) and [Rosario Mendez](rosario-mendez.md). His wife was [Engracia Fernandez](engracia-fernandez.md).
 
-His son Francisco Cerpa (1859–1895) is recorded in a death registration of 3 June 1895, which names Fabián and Engracia Fernandez as his parents. He is thought to have had other children. Francisco was 36 at his death.
+He is not known to be an ancestor of [Helia Cerpa-Pérez](helia-cerpa-perez.md). An earlier version of the family tree made him the father of her grandfather [Francisco Cerpa](francisco-cerpa-i348.md), who married at Chanco in 1909. Fabián did have a son Francisco, but that man died in 1895.
 
-Fabián is the intermediate generation in the Cerpa lineage extension. Through his son Francisco he links to the modern Chilean family, and to Miguel Cerpa González, born in 1912. Through his father Justo he links to colonial-era ancestors of the 1770s and 1780s. Several civil registers show Fabián as the patriarch of the Cerpa family network.
+## Family
+
+- Parents: [Justo Cerpa](justo-cerpa.md) and [Rosario Mendez](rosario-mendez.md)
+- Wife: [Engracia Fernandez](engracia-fernandez.md)
+- Children: [Francisco](francisco-cerpa-1859.md) (about 1859–1895), Maria Dolores (about 1862–1895), who married Damaso Valenzuela, and Froilan (about 1869–1891)
+- Brothers: Ignacio Cerpa Mendez (about 1815–1885), and probably Bruno Cerpa (about 1814–1894)
 
 ## Evidence
 
-- [Fabián Cerpa death registration, 1888](../sources/corpus/fabian-cerpa-death-1888/reference.md), FamilySearch Q241-CBB4
-- [Francisco Cerpa death registration, 1895](../sources/corpus/francisco-cerpa-death-1895/reference.md), FamilySearch Q241-8HV9: Francisco Cerpa Fernandez, aged 36 (born about 1859), with Fabian Cerpa and Engracia Fernandez as parents. This confirms Fabián as father.
-- [Ignacio Cerpa Mendez death, 1885](../sources/ignacio-cerpa-mendez-death-1885.md): listed as a sibling
-- [Bruno Cerpa death, 1894](../sources/bruno-cerpa-death-1894.md): listed as a sibling, confirming the same parentage
+- [Register of deaths, Talca, 1888, entry 196](../sources/corpus/fabian-cerpa-death-1888/reference.md)
+- [Death of Francisco Cerpa Fernandez, 1895](../sources/corpus/francisco-cerpa-death-1895/reference.md)
+- [Deaths of Maria Dolores and Froilan](../sources/corpus/cerpa-fernandez-siblings-deaths-talca/reference.md), seen in an index only
+- [Death of Ignacio Cerpa Mendez, 1885](../sources/ignacio-cerpa-mendez-death-1885.md) and [death of Bruno Cerpa, 1894](../sources/bruno-cerpa-death-1894.md)

@@ -12,18 +12,19 @@ children:
 
 # Antonia Polettit
 
-Antonia Polettit was born at Brescia, in a year not yet known. She married [Antonio Grabar](antonio-grabar.md) and was the mother of [Giovanna Grabar](giovanna-grabar.md). Registers may spell her surname Poletti or Polettić.
+Antonia Polettit, or Poletti, came from Brescia in Lombardy. She was the wife of the sergeant [Antonio Grabar](antonio-grabar.md). The family tree makes her the mother of [Giovanna Grabar](giovanna-grabar.md).
+
+[A marriage at Zara on 1 September 1821](../sources/corpus/1821-marriage-rovaro-brizzi-castellanich-zara/reference.md) names "Antonia Poletti da Brescia" as the mother of the bride, Rosa Gabre. It says that Antonia too was living in Zara, and it calls only her husband dead. Giovanna's husband was the first witness, so Rosa was Giovanna's sister. The register spelling suggests that Polettit in the family tree is a slip for Poletti.
 
 ## Family
 
-- Husband: [Antonio Grabar](antonio-grabar.md).
-- Children: [Giovanna Grabar](giovanna-grabar.md).
+- Husband: [Antonio Grabar](antonio-grabar.md)
+- Daughters: Rosa, born at Brescia about 1789; and [Giovanna](giovanna-grabar.md)
 
 ## Evidence
 
-- **Tree id:** **I117** — union **F57**.
+- The marriage of 1821: linked above
 
 ## Open questions
 
-- When and where did she marry?
-- No record naming Antonia Polettit has been found, and no Brescia register has been read. The records of Giovanna Grabar read so far do not name her. The 1819 Zara marriage or a baptism of Giovanna Grabar would name her mother. Open-web searches found nothing ([search log](../research/unsourced-zara-2026.md)).
+- When and where did she marry? Rosa's birth points to Brescia before 1789.

@@ -1,6 +1,8 @@
 ---
 name: "Empress Matilda"
 treeId: I868
+portrait: "media/context/conqueror-line/empress-matilda.png"
+portrait_note: "From the 12th-century Gospels of Henry the Lion, who married her granddaughter."
 died: 10 SEP 1167
 sex: female
 father: henry-i-of-england

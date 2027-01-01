@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { VaultMarkdown } from "@/components/VaultMarkdown";
 import { PageShell } from "@/components/PageShell";
 import {
   getResearchSegmentLists,
@@ -33,7 +33,7 @@ export default async function ResearchPage({ params }: Props) {
   return (
     <PageShell title={title}>
       <article className="mx-auto min-w-0 max-w-prose">
-        <MarkdownContent content={content} filePath={parsed.filePath} />
+        <VaultMarkdown content={content} filePath={parsed.filePath} />
       </article>
     </PageShell>
   );

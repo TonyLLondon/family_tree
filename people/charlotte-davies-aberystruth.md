@@ -7,29 +7,22 @@ died: ~1825
 sex: female
 spouses:
   - thomas-morgan-nantyglo
-children:
-  - keziah-morgan
 ---
 
 # Charlotte Davies
 
-**Charlotte Davies** married [Thomas Morgan](thomas-morgan-nantyglo.md) on **5 July 1823** at [Aberystruth](../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md) parish church, Monmouthshire. Both bride and groom were described as "of Aberystruth." Their son [Keziah](keziah-morgan.md) was born **7 March 1824** at Nantyglo — eight months after the wedding.
+Charlotte Davies married [Thomas Morgan](thomas-morgan-nantyglo.md), a miner, at Aberystruth in Monmouthshire on [5 July 1823](../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md). Both were living in the parish.
 
-Charlotte does not appear on any census or later record. She almost certainly died between Keziah's birth in March 1824 and Thomas's remarriage (~1825–1826). Possible causes include death in childbirth or its aftermath, or disease — mortality was high in the early industrial communities of the Monmouthshire valleys.
+Eight months later, on 7 March 1824, their daughter Keziah was born at Nantyglo. She was [baptised](../media/docs/1824-baptism-keziah-morgan-aberystruth-monmouthshire.jpg) at Aberystruth on 4 July. Nothing later is known of Charlotte. A Thomas Morgan of Nantyglo had a wife called Mary, and a child by her, from about 1826. If he was Charlotte's husband, she died young, within two years of the birth.
 
-## Family
-
-- Husband: [Thomas Morgan](thomas-morgan-nantyglo.md) (b. ~1798, Llanwrtyd, Brecknockshire; miner, Nantyglo).
-- Son: [Keziah Morgan](keziah-morgan.md) (b. 7 Mar 1824, Nantyglo).
-
-## Evidence
-
-- [Marriage — Thomas Morgan × Charlotte Davies, 5 Jul 1823, Aberystruth](../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md) — Monmouthshire Marriages, p. 87. FMP `GBPRS/M/913147209/1`.
-- [Keziah Morgan baptism — 4 Jul 1824, Aberystruth](../media/docs/1824-baptism-keziah-morgan-aberystruth-monmouthshire.jpg) — mother recorded as **Charlotte Morgan** (née Davies).
-- **Tree id:** **I607** — union **F217**.
+The family tree once made Charlotte an ancestor of [Lily Cushen](elizabeth-lilian-cushen.md) by taking her daughter Keziah for Lily's grandfather, a collier at Dowlais. The register shows that Keziah was a girl. [The collier's own page](keziah-morgan.md) sets out what is known of him.
 
 ## Open questions
 
-- Maiden name confirmed as **Davies** from the marriage record. No further information on her family.
-- Baptism — not found at Aberystruth or nearby. She may have been born in a neighbouring parish (Bedwellty, Llanelly, Llanhilleth).
-- Death/burial — not found. Likely buried at Aberystruth ~1824–1825.
+- Who were her parents, and where was she baptised? Nothing has been found at Aberystruth. She may have come from a neighbouring parish, such as Bedwellty, Llanelly or Llanhilleth.
+- When did she die? No burial has been found.
+
+## Evidence
+
+- [Marriage, Aberystruth, 1823](../sources/corpus/1823-marriage-thomas-morgan-charlotte-davies-aberystruth/transcription.md), which gives her maiden name
+- [Baptism of Keziah, Aberystruth, 1824](../sources/corpus/1824-baptism-keziah-morgan-aberystruth/transcription.md)

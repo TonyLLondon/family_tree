@@ -1,0 +1,17 @@
+id: zerauschek-roberto-lily-letters-1947-1974
+title: "Letters from Roberto and Lily Zerauschek to Fulvia, 1947-1964, and newspaper cuttings"
+date: "1947-1974"
+place: "Cape Town"
+repository: "Fulvia Lewis (Zerauschek) papers"
+languages: [it, en]
+files:
+  transcription: "transcription.md"
+  translation: "translation.en.md"
+  reference: "reference.md"
+  media_reference: "media/docs/zerauschek-family/R&L Zerauschek/"
+notes: >
+  Eight letters on eighteen scans, four from Roberto (Berto) and four from his
+  wife Lily, all to Fulvia, with two scans of newspaper cuttings. The cuttings
+  carry no date; 1974 comes from their file names. The scans stay in media/.
+  The letters about Roberto's will, in the Will/ subfolder, have their own
+  bundle, zerauschek-will-letters-1965-1968.

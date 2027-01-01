@@ -1,6 +1,6 @@
 # Shahr.ir — Mahmoudieh in the course of change (1 Tir 1400)
 
-**URL:** [shahr.ir/news/11307/](https://shahr.ir/news/11307/)
+**URL:** [Shahr news](https://shahr.ir/news/11307/)
 
 **Title:** محمودیه در مسیر تغییر
 

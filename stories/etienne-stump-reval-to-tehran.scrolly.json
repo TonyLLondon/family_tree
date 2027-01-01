@@ -1,18 +1,22 @@
 {
   "hero": {
     "title": "From Reval to Tehran",
-    "subtitle": "The Life of Étienne Stump — dentist, court practitioner, landowner",
-    "era": "1880 – 1951"
+    "subtitle": "Étienne Stump, dentist to the last Qajar Shah",
+    "era": "1880 – 1951",
+    "image": "media/docs/Etienne Stump.JPG",
+    "focal": [
+      0.45,
+      0.15
+    ]
   },
-  "scrollyStepCount": 8,
+  "scrollyStepCount": 10,
   "steps": [
     {
-      "era": "1880",
+      "era": "1880 – 1900",
       "media": {
-        "src": "media/docs/Etienne Stump.JPG",
-        "alt": "Étienne Stump standing in a garden with his dogs",
-        "caption": "Étienne Stump in Tehran",
-        "focal": [0.45, 0.15]
+        "src": "media/context/reval-tallinn/aivazovsky-reval-1845.jpg",
+        "alt": "Painting of sailing ships off Reval, with the church spires and castle hill behind",
+        "caption": "Reval from the sea, painted by Ivan Aivazovsky in 1845"
       }
     },
     {
@@ -20,62 +24,103 @@
       "media": {
         "src": "media/albums/henderson/Etienne - Chicago 1902 (1).jpg",
         "alt": "Photograph of Étienne Stump in Chicago, 1902",
-        "caption": "Chicago, 1902 — the year of the dental licence refusal",
-        "focal": [0.5, 0.3]
+        "caption": "Étienne in Chicago in 1902, the year he was refused a licence",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     },
     {
-      "era": "c. 1903 – 1904",
+      "era": "1903 – 1908",
+      "media": {
+        "src": "media/albums/henderson/Teheran 1896 Fanny, Julien & Family.jpg",
+        "alt": "Fanny and Julien Bottin with their five children in Tehran, 1896",
+        "caption": "The Bottin family in Tehran in 1896, before Étienne arrived. He would marry their daughter Henriette",
+        "focal": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "era": "1909 – 1929",
       "media": {
         "src": "media/docs/Album page 1909 Henriette Etienne Stump five vintage photos note.jpg",
         "alt": "Album page with five portraits of Henriette and Étienne Stump, 1909",
-        "caption": "Henriette and Étienne — album page, 1909",
-        "focal": [0.5, 0.3]
+        "caption": "Henriette and Étienne on an album page marked 1909",
+        "focal": [
+          0.5,
+          0.3
+        ]
       }
     },
     {
-      "era": "1904 – 1951",
-      "media": {
-        "src": "media/albums/henderson/Teheran 1896 Fanny, Julien & Family.jpg",
-        "alt": "Fanny, Julien Bottin and family in Tehran, 1896 — the European community Stump joined",
-        "caption": "The European colony in Tehran — Bottin family, 1896",
-        "focal": [0.5, 0.3]
-      }
-    },
-    {
-      "era": "1909 – 1940s",
-      "media": {
-        "src": "media/images/portraits/etienne-stump-henriette-bottin-burgess-family.jpg",
-        "alt": "Étienne Stump and Henriette Bottin with their family",
-        "caption": "Étienne and Henriette Stump with family",
-        "focal": [0.45, 0.2]
-      }
-    },
-    {
-      "era": "1930s – 1940s",
+      "era": "1909 – 1919",
       "media": {
         "src": "media/albums/henderson/Etienne, Henriette, Robert and Theo.jpg",
-        "alt": "Étienne and Henriette Stump with sons Robert and Theo",
-        "caption": "Étienne, Henriette, Robert and Theo — the Mahmoudieh years",
-        "focal": [0.45, 0.2]
+        "alt": "Étienne and Henriette Stump with their small sons Robert and Theo",
+        "caption": "Étienne and Henriette with their two eldest, Robert and Theo, in about 1912",
+        "focal": [
+          0.45,
+          0.2
+        ]
       }
     },
     {
-      "era": "1920s – 1951",
+      "era": "1916 – 1930",
+      "media": {
+        "src": "media/docs/Henriette Stump passport signalement born Tehran 1886 photos pages 4-5.jpg",
+        "alt": "Two pages of Henriette Stump's passport, with her portrait and a family group",
+        "caption": "Henriette's passport, with her portrait and a family group. It gives her birthplace as Tehran",
+        "focal": [
+          0.7,
+          0.4
+        ]
+      }
+    },
+    {
+      "era": "1924 – 1931",
+      "media": {
+        "src": "media/docs/Etienne Stump.JPG",
+        "alt": "Étienne Stump standing in a garden with his dogs",
+        "caption": "Étienne with his dogs",
+        "focal": [
+          0.45,
+          0.15
+        ]
+      }
+    },
+    {
+      "era": "1930s – 1950",
+      "media": {
+        "src": "media/images/portraits/etienne-stump-irdc-dental-magazine-1344-garden.jpg",
+        "alt": "Étienne Stump in his garden, from a printed page",
+        "caption": "Étienne in his own garden. A Tehran dental journal printed the picture in 1965"
+      }
+    },
+    {
+      "era": "1925 – 1951",
       "media": {
         "src": "media/collections/stump-etienne/vera-obolensky-and-georges.png",
         "alt": "Vera Obolensky with her son Georges",
-        "caption": "Vera Obolensky and Georges — the guesthouse era",
-        "focal": [0.5, 0.2]
+        "caption": "Vera Obolensky and her son Georges, about the 1920s",
+        "focal": [
+          0.5,
+          0.2
+        ]
       }
     },
     {
       "era": "1951",
       "media": {
         "src": "media/docs/Grave marker Etienne Stump 1880-1951 ICI REPOSE.png",
-        "alt": "Grave marker of Étienne Stump (1880–1951) in Tehran Protestant Cemetery",
-        "caption": "ICI REPOSE — Tehran Protestant Cemetery",
-        "focal": [0.5, 0.15]
+        "alt": "Gravestone of Étienne Stump, 1880–1951",
+        "caption": "His grave in the Protestant cemetery in Tehran",
+        "focal": [
+          0.5,
+          0.15
+        ]
       }
     }
   ]

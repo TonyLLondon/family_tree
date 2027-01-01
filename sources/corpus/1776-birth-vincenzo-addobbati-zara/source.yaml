@@ -1,0 +1,19 @@
+id: 1776-birth-vincenzo-addobbati-zara
+title: "Baptism register — Vincenzo Giovanni Domenico Valentino Addobbati, born 30 January 1776, ceremonies 24 March 1781, Zara"
+date: "1776-01-30"
+place: "Cathedral of St Anastasia (Sv. Stošija), Zara"
+kind: pages
+register: "Sv. Stošija — births 1761–1805 (volume 1778–1791)"
+register_note: "Page facing folio 57; fourth entry"
+repository: "Archdiocese of Zadar; filmed by FamilySearch"
+remote:
+  collection: "Croatia, Church Books, 1516-1994 (2040054)"
+  catalog: 664761
+  dgs: "005494399"
+  image: 384
+fetches:
+- kind: page-images
+  at: '2026-12-31'
+files:
+  media_reference: media/docs/zara-vincenzo-addobbati/baptism-vincenzo-addobbati-1781-03-24-page.jpg
+  reference: reference.md

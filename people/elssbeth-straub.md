@@ -16,23 +16,29 @@ children:
 
 # Elssbeth Straub (early 1700s)
 
-Elssbeth Straub, also spelled Elisabeth, was a woman of Sulgen in Thurgau, Switzerland. She was born about 1705. That year is an estimate, worked out from the dates of her marriage and her children.
+Elssbeth Straub, also written Elisabeth, was the mother of our ancestor [Hans Konrad Stump](hs-konrad-stump.md). He was christened at Sulgen, in the Swiss canton of Thurgau, on 30 October 1730. That entry is the only record of her found so far.
 
-She married [Hans Conrad Stump](hans-conrad-stump-1697.md), who was baptised in 1697. The date of the marriage is only roughly known, somewhere between about 1725 and about 1730. The Straub surname was established in the Thurgau region in the early eighteenth century, and the marriage joined two local families in Sulgen.
+## Her husband
 
-On 30 October 1730 she is named as the mother when her son [Hans Konrad Stump](hs-konrad-stump.md) was baptised at Sulgen. Hans Konrad later married [Anna Margaretha Jung](anna-margaretha-jung.md). Through him, Elssbeth is the grandmother of [Hans Ulrich Stump](hans-ulrich-stump.md) (1767–1807) and the great-grandmother of [Hans Jacob Stump](hans-jacob-stump-1800.md) (1800–?). Her descendants carry Straub ancestry on the maternal side, as well as the Stump surname.
+The christening names her husband as Hanss Conrad Stump. At least two men of that name were having children at Sulgen around 1730. The family tree takes Elssbeth's husband to be [the one christened in 1697](hans-conrad-stump-1697.md), which is possible but not proven.
 
-Only one child, Hans Konrad, is documented with her as mother. Her husband had children with other women, so this may mean a later marriage in the sequence, an early death of Elssbeth, or incomplete survival of the records.
+Whichever man he was, we descend from Elssbeth. Her grandson was [Hans Ulrich Stump](hans-ulrich-stump.md), and her great-grandson was [Hans Jacob Stump](hans-jacob-stump-1800.md), who took the family to Yverdon.
+
+## Dates
+
+Her birth is put at Sulgen in about 1705, and her marriage at some time between about 1725 and 1730. Both are estimates from Hans Konrad's christening. No other child of hers is known. She may have married late or died young, or other entries may have been missed.
+
+## Family
+
+- Husband: Hanss Conrad Stump, perhaps the man christened in 1697.
+- Son: Hans Konrad Stump, christened in 1730, who married [Anna Margaretha Jung](anna-margaretha-jung.md).
 
 ## Evidence
 
-- Baptism of Hans Konrad Stump, Sulgen, 30 October 1730, with parents Hanss Conrad Stump and Elssbeth Straub: [reference](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md)
+- [Christening of Hanss Conrad Stump, 30 October 1730](../sources/corpus/hans-konrad-stump-baptism-1730/reference.md), naming Hanss Conrad Stump and Elssbeth Straub. It is known from an index.
 
 ## Open questions
 
-- Who were her parents, and where was she baptised?
-- When and where did she marry Hans Conrad Stump?
-- When and where did she die?
-- What was the Straub family background in the Sulgen and Thurgau area?
-- Who were her siblings, and what were the wider Straub family connections?
-- Were there any children beyond Hans Konrad?
+- When and where did she marry? The entry might name both fathers and settle which Hans Conrad was her husband.
+- Who were her parents, brothers and sisters, and were they a Sulgen family?
+- Did she have other children, and when did she die?

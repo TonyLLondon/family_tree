@@ -1,57 +1,41 @@
 # Surname: Erbe
 
-A German surname meaning "heir" — the word itself a compressed biography, marking someone whose inheritance defined his place in the world. In this tree the Erbe family belongs to the **Baltic German** community: the German-speaking professional and administrative class that had lived in Estonia, Livonia, and Courland since the medieval crusading orders.
+Erbe is German for "heir". It came into our family through [Olga Caroline Erbe](../people/olga-caroline-erbe.md), who married the Swiss teacher [Marc François Stump](../people/marc-francois-stump.md) in Tallinn in 1868. Her people were Baltic Germans, part of the German-speaking professional class of what are now Estonia and Latvia. They had come there from Thuringia, in central Germany, two generations earlier.
 
 ![Reval (Tallinn), 1845 — Ivan Aivazovsky](../media/context/reval-tallinn/aivazovsky-reval-1845.jpg)
 
----
+## What it means
 
-## Etymology
+The name comes from Middle High German *erbe*, "heir" or "inheritor". It was probably a nickname for someone who had inherited a large property, or who stood to do so. A less accepted theory links it to old Germanic names containing *eibe*, the yew tree or a weapon made from its wood.
 
-From Middle High German **erbe** — "heir" or "inheritor." The name was likely a nickname for someone who inherited a significant estate, or for an heir apparent whose inheritance defined his social position. An alternative derivation connects it to Germanic compound names with the element *eibe* (yew tree, or a weapon made from yew wood), though the "heir" meaning is more widely accepted.
+The earliest example given in books on German surnames is Hans Erbe, who married at St Michael's in Zeitz, Saxony, on 27 May 1571. He has no known connection with us.
 
-The earliest recorded instance in general German onomastics is **Hans Erbe**, married on 27 May 1571 at St. Michael, Zeitz, Sachsen.
+## Spelling and spread
 
-**Classification:** nickname / status descriptor.
+The standard form is Erbe. Erb is common in Switzerland and southern Germany, and Arbe and Arb are older or dialect forms. Erbl, Erbetz and Erbler are related names.
 
----
+It is most common in southern and central Germany, in Bavaria, Hesse and Lower Saxony, where it is said to go back to the twelfth century. Several unrelated families probably took the name separately.
 
-## Variant spellings
+## Our line
 
-| Form | Context |
-|------|---------|
-| **Erbe** | Standard form |
-| **Erb** | Shortened; common in Swiss and southern German contexts |
-| **Arbe** / **Arb** | Older or dialectal |
-| **Erbl** / **Erbetz** | Diminutive and extended forms |
-| **Erbler** | Agent form |
+The oldest generations are the least certain. The family tree begins with [Hanns Erbe](../people/hanns-erbe.md), born about 1680 at Schweinau, near Nuremberg. It continues with [Georg Christian](../people/georg-christian-erbe.md) and [Sigmund](../people/sigmund-johann-bartholomaus-erbe.md), born at Ohrdruf in Thuringia in 1714 and 1746. No record has yet been found that proves these links.
 
----
+[Johann Georg Sigismund Erbe](../people/johann-georg-sigismund-erbe.md), is said to have been born at Gotha in 1771. He was the one who went east. He married in Estonia in 1804 and became a school inspector at Pernau, now Pärnu, where he died in 1841.
 
-## Geographic distribution
+His son [Hermann Eberhard](../people/hermann-eberhard-erbe.md) was born at Wesenberg, now Rakvere, in 1814. He studied law at Dorpat (Tartu) and worked as an advocate in Pernau and as secretary of the Lutheran church authority in St Petersburg ([Baltic biographical lexicon](../sources/corpus/bbld-erbe-hermann-eberhard-gnd1203190484/extracted.web.md)). He was also *Schlossvogt*, castle bailiff. An online family tree makes this *Domschloßvogt*, which would tie the post to the cathedral district of Tallinn. His son's obituary calls him castle bailiff and city attorney of Reval ([*Revalsche Zeitung*, 1908](../sources/corpus/digar-revalsche-zeitung-1908-01-23-nr19-static/translation-eugen-erbe-nekrolog-1908-01-23.en.md)). The appointment itself has not been found.
 
-Most common in **southern and central Germany** — Bavaria, Hesse, Lower Saxony — with the family established in the region since at least the twelfth century. The Baltic branch belongs to a different world: the **Deutschbalten**, German-speaking professionals and administrators who had lived in the Russian provinces of Estonia, Livonia, and Courland since the Teutonic and Livonian orders established the region's Germanic ruling class in the thirteenth century. By the nineteenth century this community occupied a social and institutional layer between the Russian imperial administration above and the Estonian- and Latvian-speaking majority below — pastors, judges, professors, mayors, guild masters, and estate managers, holding positions out of proportion to their numbers.
+In 1839 Hermann married [Emilie Ida Eylandt](../people/emilie-ida-eylandt.md) in Tallinn. She was a master tailor's daughter from [another Baltic German family](surname-eylandt.md). He died in Riga in January 1872, and she died in Tallinn that July.
 
----
+Olga, their daughter, was born in St Petersburg in 1844 and died in Tallinn in 1894. Her brother [Eugen Edmund Erbe](../people/eugen-edmund-erbe.md) was a lawyer who became deputy head of the city of Reval, as Tallinn was then called, and for a time in 1905 its acting head. Her son [Étienne Stump](../people/etienne-stump.md) became a dentist in [Persia](persia.md).
 
-## In this tree
+## The Baltic Germans
 
-**[Hermann Eberhard Erbe](../people/hermann-eberhard-erbe.md)** was born in **Rakvere** (Wesenberg), Estonia, married in Tallinn in 1839, and held the post of **Domschloßvogt** — a cathedral-chapter administrative role in the Tallinn Dome district. His wife was [Emilie Ida Eylandt](../people/emilie-ida-eylandt.md), from another established Baltic German family (see [Eylandt](surname-eylandt.md)). Hermann died in Riga in 1872.
-
-Their daughter **[Olga Caroline Erbe](../people/olga-caroline-erbe.md)** (b. 1844, St. Petersburg; d. 1894, Tallinn) married [Marc Francois Stump](../people/marc-francois-stump.md), joining the Baltic German civic world to a Swiss immigrant teacher. Through their son [Étienne Stump](../people/etienne-stump.md), the Erbe line connects to Tehran and the [Persia hub](persia.md).
-
-The Erbe name also produced **[Eugen Edmund Erbe](../people/eugen-edmund-erbe.md)**, deputy mayor of Reval/Tallinn — a figure prominent enough to have a Wikipedia entry, and a marker of the family's standing in the Baltic German institutional world.
-
----
+Germans had ruled the eastern Baltic since the crusading orders conquered it in the thirteenth century. In the nineteenth century Estonia, Livonia and Courland were provinces of the Russian Empire, but German speakers still held most of the positions of influence. They were the pastors, judges, professors, mayors, guild masters and estate managers, with the Russian government above them and an Estonian and Latvian majority below. The Erbes joined this world as educated newcomers.
 
 ## Related
 
-- Story: [Stump — Thurgau & Tallinn](../stories/stump-thurgau-tallinn-baltic-line.md)
-- Surname: [Stump](surname-stump.md) — the Swiss family Olga married into
-- Surname: [Eylandt](surname-eylandt.md) — Olga's mother's family
-- [Erbe — Baltic German web references](../sources/erbe-baltic-german-web-references.md)
+- [The Swiss and Baltic story](../stories/stump-thurgau-tallinn-baltic-line.md)
+- Surnames: [Stump](surname-stump.md) and [Eylandt](surname-eylandt.md)
+- [Reference works on the Erbes](../sources/erbe-baltic-german-web-references.md)
 
-### See also
-
-- [Forebears — Erbe](https://forebears.io/surnames/erbe)
-- [SurnameDB — Erbe](https://surnamedb.com/Surname/erbe)
+On the name itself: [Forebears](https://forebears.io/surnames/erbe) and [SurnameDB](https://surnamedb.com/Surname/erbe).

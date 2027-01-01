@@ -1,6 +1,6 @@
 # Kero & Bobanović (2023): Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi
 
-**Citation:** Marija Kero (Državni arhiv u Zadru) and Mate Bobanović (OŠ Franka Lisice Polača), "Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi", *Vjesnik dalmatinskih arhiva* 4(1) (2023), 296–324. DOI [10.58565/vda.4.1.11](https://doi.org/10.58565/vda.4.1.11). Hrčak: [clanak/454200](https://hrcak.srce.hr/clanak/454200).
+**Citation:** Marija Kero (Državni arhiv u Zadru) and Mate Bobanović (OŠ Franka Lisice Polača), "Biograd Glagolitic documents in the records of Zadar notary Tomasso de Franceschi", *Vjesnik dalmatinskih arhiva* 4(1) (2023), 296–324. DOI [10.58565/vda.4.1.11](https://doi.org/10.58565/vda.4.1.11). Hrčak: [Hrčak article page](https://hrcak.srce.hr/clanak/454200).
 
 **Why it is in the vault:** it is the only published account of the Zadar notary **Tommaso de Franceschi** and his fonds. It is not about the 1803 Addobbati trees, and it is a different notary from **Giovanni Grisogono de Franceschi** (1768–1824), who authenticated them. Keep the two apart.
 

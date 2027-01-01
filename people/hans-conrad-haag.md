@@ -27,9 +27,9 @@ He was buried in Hüttwilen on 15 September 1803, aged sixty-one.
 
 ## Evidence
 
-- Baptism at Hüttwilen, 1742 ([reference](../sources/corpus/1742-baptism-hans-conrad-haag-hüttwilen/reference.md))
+- Baptism at Hüttwilen, 1742 ([reference](../sources/corpus/1742-baptism-hans-conrad-haag-huettwilen/reference.md))
 - Marriage to Margaretha Freyenmuth, 1765 ([reference](../sources/corpus/1765-marriage-haag-freyenmuth/reference.md))
-- Burial at Hüttwilen, 1803 ([reference](../sources/corpus/1803-burial-hans-conrad-haag-hüttwilen/reference.md))
+- Burial at Hüttwilen, 1803 ([reference](../sources/corpus/1803-burial-hans-conrad-haag-huettwilen/reference.md))
 
 ## Open questions
 

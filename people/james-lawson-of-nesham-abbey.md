@@ -26,8 +26,4 @@ James Lawson, of Nesham Abbey in County Durham, was the son of [Henry Lawson](he
 
 ## Evidence
 
-- Tree id: I356, unions F166 and F200. The dates come from a shared tree on Geni.
-
-## Open questions
-
-- The register entries for his christening, marriage and burial have not been read.
+- The dates come from a shared tree on Geni.

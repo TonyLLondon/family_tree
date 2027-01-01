@@ -1,5 +1,7 @@
 # Research notes: Françoise Gilli
 
+> **Superseded 1 January 2027.** The readings below were made by machine and several are wrong. This couple are Bottau, the wife is Francisca in 1837, the wife of 1833 is Elisabetha Maria, and the husband of Theresia Vivand is a Bottau. See [the corrected notes](../../sources/corpus/nice-gilli-baudouin-followup-2026/reference.md).
+
 Page: [Françoise Gilli](../../people/francesca-gilli-bottin-nice.md)
 
 Moved from the rewritten page, verbatim where it is a record, image number or search result:

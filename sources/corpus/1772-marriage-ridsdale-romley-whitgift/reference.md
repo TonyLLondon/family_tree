@@ -13,7 +13,7 @@
 
 ## Open gaps
 
-- **Edward's baptism (candidate only):** an **Edward Ridsdale**, son of **Jno. Ridsdale**, was christened at Wakefield on **7 April 1735** (index N5BK-B6L). The town and year fit. Nothing yet shows he is the groom. The marriage allegation may state an age.
+- **Edward's baptism:** an **Edward Ridsdale**, son of **Jno. Ridsdale**, was christened at Wakefield on **7 April 1735** (index N5BK-B6L). The town and year fit. The groom was the son of a John Ridsdale of Wakefield ([school governors' list and monument](../wakefield-ridsdale-wheatley-monuments/reference.md)), so this is very probably him. The marriage allegation may state an age.
 
 ## Related
 

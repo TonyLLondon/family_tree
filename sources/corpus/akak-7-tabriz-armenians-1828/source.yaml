@@ -1,0 +1,11 @@
+id: akak-7-tabriz-armenians-1828
+title: "Akty, sobrannye Kavkazskoyu arkheograficheskoyu kommissieyu, vol. 7 (Tiflis, 1878): letters of 1828 on the Armenians who left Tabriz"
+remote:
+  webpage_url: "https://archive.org/details/aktysobrannyekavkazskojarheografichesko21"
+fetches:
+- kind: web
+  at: '2026-12-31T00:00:00Z'
+  note: "Internet Archive scan, 1,026 PDF pages. Machine text searched; cited pages compared with the scan and kept. The PDF was not kept."
+files:
+  reference: reference.md
+  images: [page-608.jpg, page-651.jpg, page-652.jpg]

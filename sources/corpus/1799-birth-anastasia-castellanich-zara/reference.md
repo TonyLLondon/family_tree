@@ -6,6 +6,12 @@ register: "Zadar — Births 1799"
 
 # Birth register — Anastasia Castellanich, Zadar, 1799
 
+## Corrected reading, 31 December 2026
+
+Read by eye from an enlarged copy of the scan. Where it differs from the fields below, this reading replaces them.
+
+**Maria Anastasia**, born **12 August 1799** and baptised in the cathedral on 8 September by Canon Don Giorgio Millassinovich, daughter of **Simon Castellanich and Flaminia Paletta**, his lawful wife. Godparents Melchior Patenello (reading uncertain) and Maria Bortolotti, with Proto Giovanni Festi (or Testi) assisting. Entered by Don Francesco Smiglianich.
+
 Baptismal entry from the **1799** Zadar parish register for **Anastasia Castellanich** — mother of [Geralda Rovero Brizzi](../../../people/geralda-rovero-brizzi.md) and grandmother of [Pietro Pio Addobbati](../../../people/pietro-pio-addobbati.md). The 1799 register sits in the brief Habsburg interval between the fall of the Republic of Venice (May 1797) and the Napoleonic Illyrian Provinces (1809).
 
 ## What is documented (cross-attested)

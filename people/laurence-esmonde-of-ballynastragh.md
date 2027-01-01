@@ -19,7 +19,6 @@ After Elizabeth died in 1713 he married Mary Masterson, and later a Miss Bagg. H
 ## Evidence
 
 - [Published pedigrees of Esmonde of Ballynastragh](../sources/corpus/esmonde-of-ballynastragh-pedigrees/reference.md).
-- **Tree id:** **I790** — union **F295**.
 
 ## Open questions
 

@@ -26,4 +26,3 @@ Her parents were [Marc Francois Stump](marc-francois-stump.md) and [Olga Carolin
 ## Evidence
 
 - [Estonian Biographical Center report, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): birth, baptism, death, burial.
-- Tree id I401.

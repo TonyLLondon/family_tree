@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "title": "From Alfred the Great to Los Gatos",
+    "subtitle": "Thirty-six generations from the King of Wessex to Archer and Sloan Lewis",
+    "era": "871 – today",
+    "image": "media/context/alfred-line/alfred-portrait.jpg",
+    "focal": [
+      0.5,
+      0.65
+    ]
+  },
+  "scrollyStepCount": 11,
+  "steps": [
+    {
+      "era": "802 – 871",
+      "media": {
+        "src": "media/context/alfred-line/aethelwulf-royal-genealogy.jpg",
+        "alt": "A king seated on a chest, holding up a dish, in a round frame",
+        "caption": "King Æthelwulf, from a medieval roll of the kings of England"
+      }
+    },
+    {
+      "era": "871 – 899",
+      "media": {
+        "src": "media/context/alfred-line/alfred-jewel.jpg",
+        "alt": "A gold and enamel jewel with a figure holding two stems",
+        "caption": "The Alfred Jewel, found near Athelney. Its gold letters say \"Alfred ordered me to be made\""
+      }
+    },
+    {
+      "era": "899 – 924",
+      "media": {
+        "src": "media/context/alfred-line/edward-the-elder.jpg",
+        "alt": "A crowned king holding a sword, in a round frame",
+        "caption": "Edward the Elder, from a medieval roll of the kings of England"
+      }
+    },
+    {
+      "era": "939 – 975",
+      "media": {
+        "src": "media/context/alfred-line/edgar-new-minster-charter.jpg",
+        "alt": "A crowned king looking up with raised arms",
+        "caption": "King Edgar, painted in his own lifetime: the New Minster Charter, Winchester, 966"
+      }
+    },
+    {
+      "era": "978 – 1016",
+      "media": {
+        "src": "media/context/alfred-line/aethelred-the-unready.jpg",
+        "alt": "A crowned king on a throne with a large sword",
+        "caption": "Æthelred the Unready, painted about two hundred years after his death"
+      }
+    },
+    {
+      "era": "1016",
+      "media": {
+        "src": "media/context/alfred-line/death-of-edmund-ironside.jpg",
+        "alt": "A crowned man in a small building, struck by a spear",
+        "caption": "The death of Edmund Ironside, from a 13th-century manuscript. One tale had him stabbed in the privy"
+      }
+    },
+    {
+      "era": "1016 – 1057",
+      "media": {
+        "src": "media/context/alfred-line/edward-the-exile.jpg",
+        "alt": "A young man in a blue robe in a gold round frame",
+        "caption": "Edward the Exile, from a 13th-century family tree of the kings"
+      }
+    },
+    {
+      "era": "858 – 1058",
+      "media": {
+        "src": "media/context/alfred-line/macbeth-witches-fuseli.jpg",
+        "alt": "A man in armour facing three pale figures",
+        "caption": "Macbeth and the witches, by Henry Fuseli"
+      }
+    },
+    {
+      "era": "1070 – 1093",
+      "media": {
+        "src": "media/context/alfred-line/saint-margaret-window.jpg",
+        "alt": "Stained glass of a crowned woman in blue with a book",
+        "caption": "Saint Margaret: window in her chapel at Edinburgh Castle"
+      }
+    },
+    {
+      "era": "1100",
+      "media": {
+        "src": "media/context/alfred-line/matilda-of-scotland.jpg",
+        "alt": "An oval seal with a standing queen",
+        "caption": "The seal of Matilda of Scotland, Queen of England"
+      }
+    },
+    {
+      "era": "1100 – today",
+      "media": {
+        "src": "media/images/portraits/robert-stump-molly-white.jpg",
+        "alt": "Robert Stump and Molly White",
+        "caption": "Molly White and Robert Stump"
+      }
+    }
+  ]
+}

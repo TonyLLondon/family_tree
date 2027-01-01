@@ -15,10 +15,6 @@ Daniel Kaeg was the father of [Anna Barbel Kaegi](anna-barbel-kaegi.md). His dat
 
 - Children: [Anna Barbel Kaegi](anna-barbel-kaegi.md).
 
-## Evidence
-
-- **Tree id:** **I181** — union **F91**.
-
 ## Open questions
 
 - Does he appear in the Sulgen registers before 1728, as Kaeg or Kaegi?

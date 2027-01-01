@@ -13,7 +13,7 @@ verified: false
 
 Working English of chapter **19**, **Suleyman-Khan Saham-ut-Dowleh Enikolopian**, in Galust Shermazanean, *Nivter azgayin patmutean hamar* (Rostov, 1890). These are the pages Maeda (2019) cites for David and Zaal Saginean. They are Solomon’s life. David walks in as his friend.
 
-Armenian key sentences: [`transcription-pp377-380-suleyman-saginean.hy.md`](transcription-pp377-380-suleyman-saginean.hy.md). Facsimiles: [`pages-detail/`](pages-detail/).
+Armenian key sentences: [`transcription-pp377-380-suleyman-saginean.hy.md`](transcription-pp377-380-suleyman-saginean.hy.md). Facsimiles: [page details](pages-detail/).
 
 ## Cast
 

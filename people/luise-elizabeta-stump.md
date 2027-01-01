@@ -35,4 +35,3 @@ Her parents were [Hans Jacob Stump (born 1800)](hans-jacob-stump-1800.md) and [J
 - [Estonian Biographical Center report, 2005](../sources/corpus/estonian-biographical-center-stump-report-2005/reference.md): Tallinn obituary.
 - [Solidarité accounts](../sources/corpus/1911-journal-morges-louise-stump-legacy/reference.md): legacy.
 - [Stump Family Tree chart (PDF)](../sources/corpus/stump-family-tree-chart/reference.md): Henderson collection.
-- Tree id I393.
