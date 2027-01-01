@@ -9,6 +9,7 @@ import { initialsOf } from "@/lib/initials";
 import { faceCropStyle } from "@/lib/faceCrop";
 import {
   chartFillFromBirthPlace,
+  chartPlace,
   chartNameFillForSegmentFill,
   chartYearsFillForSegmentFill,
 } from "@/lib/birthPlaceChartColors";
@@ -17,7 +18,8 @@ import { yearRange } from "@/lib/pedigreeLayout";
 export type PhotoMap = Record<string, PhotoInfo | null>;
 
 export function cardColors(p: Person) {
-  const bg = p.birthPlace?.trim() ? chartFillFromBirthPlace(p.birthPlace) : "#e5e7eb";
+  const place = chartPlace(p);
+  const bg = place ? chartFillFromBirthPlace(place) : "#e5e7eb";
   return { bg, name: chartNameFillForSegmentFill(bg), muted: chartYearsFillForSegmentFill(bg) };
 }
 
@@ -30,7 +32,7 @@ export function isUnconfirmed(p: Person): boolean {
 
 /** "Tallinn, Estonia" → "Tallinn": the first part is what fits on a card. */
 export function shortPlace(p: Person): string {
-  return (p.birthPlace ?? "").split(",")[0]!.trim();
+  return p.birthPlace?.split(",")[0]?.trim() || (p.estimatedRegion ? p.estimatedRegion + "?" : "");
 }
 
 /** Face, or initials when there is no portrait. Sizes with its `size` prop only. */

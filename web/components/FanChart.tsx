@@ -22,6 +22,7 @@ import { personSlugFromPage } from "@/lib/genealogy";
 import {
   CHART_BIRTH_PLACE_LEGEND,
   chartFillFromBirthPlace,
+  chartPlace,
   chartNameFillForSegmentFill,
   chartStrokeFromBirthPlace,
   chartYearsFillForSegmentFill,
@@ -567,6 +568,7 @@ function ChartLegend() {
       </button>
       {open && (
         <ul className="max-h-[32vh] overflow-y-auto px-3 pb-2 grid grid-cols-2 gap-x-4 gap-y-1">
+          <li className="col-span-2 text-[11px] text-zinc-600">A ? after a region means it’s estimated.</li>
           {CHART_BIRTH_PLACE_LEGEND.map((e) => (
             <li key={e.id} className="flex items-center gap-1.5">
               <span
@@ -814,31 +816,23 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                 const name = s.person?.displayName ?? "?";
                 const years = yearRange(s.person);
                 const span = s.endAngle - s.startAngle;
-                const fill = chartFillFromBirthPlace(s.person?.birthPlace);
+                const place = chartPlace(s.person);
+                const fill = chartFillFromBirthPlace(place);
                 const nameFill = chartNameFillForSegmentFill(fill);
                 const yearsFill = chartYearsFillForSegmentFill(fill);
-                const regionShort = regionShortLabelFromBirthPlace(s.person?.birthPlace);
-                if (photo) {
-                  hoverPeople.set(s.id, {
-                    name,
-                    years,
-                    birthPlace: s.person?.birthPlace,
-                    unconfirmed: s.person?.birthLinkStatus === "unconfirmed",
-                    photoStyle: photoBgStyle(photo, photoFocal, photoZoom),
-                  });
-                } else {
-                  hoverPeople.set(s.id, {
-                    name,
-                    years,
-                    birthPlace: s.person?.birthPlace,
-                    unconfirmed: s.person?.birthLinkStatus === "unconfirmed",
-                    photoStyle: null,
-                  });
-                }
+                const regionShort = regionShortLabelFromBirthPlace(place) + (place?.endsWith(" (estimated)") ? "?" : "");
+                hoverPeople.set(s.id, {
+                  name,
+                  href: slug ? `/people/${slug}` : undefined,
+                  years,
+                  birthPlace: place,
+                  unconfirmed: s.person?.birthLinkStatus === "unconfirmed",
+                  photoStyle: photo ? photoBgStyle(photo, photoFocal, photoZoom) : null,
+                });
                 const tooltip = [
                   name,
                   years,
-                  s.person?.birthPlace,
+                  place,
                   s.person?.birthLinkStatus === "unconfirmed" ? "parent link unconfirmed" : null,
                 ]
                   .filter(Boolean)
@@ -1060,7 +1054,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                     const photo = samePhotoUrl ? photoUrls[0]! : null;
                     const focal = photoInfos[centers[0].id]?.focal ?? ([0.5, 0.5] as [number, number]);
                     const rootZoom = photoInfos[centers[0].id]?.zoom ?? 1;
-                    const ring = chartStrokeFromBirthPlace(centers[0].birthPlace);
+                    const ring = chartStrokeFromBirthPlace(chartPlace(centers[0]));
                     const clipR = 70;
 
                     const names = centers.map((c) => c.displayName ?? c.id);
@@ -1072,7 +1066,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
 
                     const allYears = centers.map((c) => yearRange(c)).filter(Boolean);
                     const combinedYears = allYears.join("  ·  ");
-                    const birthPlace = centers[0].birthPlace;
+                    const birthPlace = chartPlace(centers[0]);
                     const segFill = chartFillFromBirthPlace(birthPlace);
                     const nameFill = chartNameFillForSegmentFill(segFill);
                     const yearsFill = chartYearsFillForSegmentFill(segFill);
@@ -1179,7 +1173,7 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
                     const rootFocal = pInfo?.focal ?? ([0.5, 0.5] as [number, number]);
                     const rootZoom = pInfo?.zoom ?? 1;
                     const years = yearRange(p);
-                    const ring = chartStrokeFromBirthPlace(p.birthPlace);
+                    const ring = chartStrokeFromBirthPlace(chartPlace(p));
                     const shortName = truncateNameSmart(name, 22);
                     const photoY = photo ? 108 : 6;
                     const yearsY = photo ? 128 : 26;
@@ -1252,7 +1246,14 @@ export function FanChart({ root, maxAvailableGenerations, photoInfos, centers: c
           </g>
         </svg>
       </div>
-      <FanChartHoverCard svgRef={svgRef} people={hoverPeople} />
+      <FanChartHoverCard
+        svgRef={svgRef}
+        people={hoverPeople}
+        onOpen={() => {
+          clearTimeout(urlTimerRef.current);
+          writeView(generationsRef.current, zoomTransformRef.current);
+        }}
+      />
       <ChartLegend />
     </div>
   );

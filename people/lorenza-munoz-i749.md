@@ -2,7 +2,7 @@
 treeId: I749
 display_name: Lorenza Muñoz
 sex: female
-birth_place: Chile
+birth_place: Linares, Maule, Chile (assumed)
 children:
   - zoraida-escobar-i351
 spouses:

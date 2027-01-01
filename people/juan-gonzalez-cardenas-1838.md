@@ -3,7 +3,7 @@ treeId: "I693"
 display_name: "Juan González Cardenas"
 born: "1838"
 died: "1898-08-04"
-birth_place: Chile
+birth_place: Coyanco, Rinconada, Laja, Chile (assumed)
 death_place: "Coyanco, Rinconada, Laja, Chile"
 sex: male
 mother: pabla-cardenas

@@ -14,7 +14,7 @@ children:
   - hs-konrad-stump
 ---
 
-# Elssbeth Straub (early 1700s)
+# Elssbeth Straub
 
 Elssbeth Straub, also written Elisabeth, was the mother of our ancestor [Hans Konrad Stump](hs-konrad-stump.md). He was christened at Sulgen, in the Swiss canton of Thurgau, on 30 October 1730. That entry is the only record of her found so far.
 

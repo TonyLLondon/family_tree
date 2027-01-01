@@ -1,5 +1,7 @@
 "use client";
 
+import { chartPlace } from "@/lib/birthPlaceChartColors";
+
 /**
  * Pedigree view. Wide screens get a pan/zoom canvas: each card is a single button that opens a
  * side panel with labelled actions, and the camera refits after every change. Narrow screens get
@@ -285,9 +287,9 @@ function PersonPanel({
         <p className="mt-1 text-xs" style={{ color: c.muted }}>
           {yearRange(person) || "Dates unknown"}
         </p>
-        {person.birthPlace ? (
+        {chartPlace(person) ? (
           <p className="mt-0.5 text-xs" style={{ color: c.muted }}>
-            Born in {person.birthPlace}
+            {person.birthPlace ? "Born in " + person.birthPlace : chartPlace(person)}
           </p>
         ) : null}
         {isUnconfirmed(person) ? (

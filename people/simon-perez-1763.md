@@ -2,7 +2,7 @@
 treeId: "I704"
 display_name: "Simon Perez"
 born: "1763"
-birth_place: Chile
+birth_place: Quirihue, Ñuble, Chile (assumed)
 died: "1845"
 spouses:
   - pascuala-villanueva

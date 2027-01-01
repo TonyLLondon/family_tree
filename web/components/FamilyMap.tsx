@@ -281,6 +281,7 @@ function PopupContent({
                   ) : (
                     <span className="text-zinc-700">{p.displayName}</span>
                   )}
+                  {p.assumed && <span className="ml-1 text-amber-800">(assumed)</span>}
                   {p.period ? (
                     <span className="ml-1 text-zinc-400">
                       ({p.period})

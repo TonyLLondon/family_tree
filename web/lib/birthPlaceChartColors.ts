@@ -70,6 +70,12 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
     base: "#D97706",
   },
   {
+    id: "greece",
+    label: "Greece",
+    test: (n) => /\b(greece|corfu)\b/.test(n),
+    base: "#005675",
+  },
+  {
     id: "france",
     label: "France (incl. Nice)",
     test: (n) => /\bfrance\b/.test(n),
@@ -150,7 +156,7 @@ const RULES: { id: string; label: string; test: (n: string) => boolean; base: st
       /\bscotland\b/.test(n) ||
       /\bunited kingdom\b/.test(n) ||
       /\bgreat britain\b/.test(n),
-    base: "#F5EDE3",
+    base: "#924B28",
   },
 ];
 
@@ -170,6 +176,7 @@ const COUNTRY_REGION: Record<string, string> = {
   de: "germany",
   ee: "russiaBaltic",
   fr: "france",
+  gr: "greece",
   hr: "dalmatia",
   ie: "ireland",
   in: "india",
@@ -198,6 +205,12 @@ export function classifyBirthPlaceRegion(birthPlace: string | undefined): string
     if (r.test(n)) return r.id;
   }
   return regionFromCountry(raw);
+}
+
+/** Prefer a recorded place whenever one becomes available. */
+export function chartPlace(person?: { birthPlace?: string; estimatedRegion?: string } | null): string | undefined {
+  return person?.birthPlace?.trim() ||
+    (person?.estimatedRegion ? person.estimatedRegion + " (estimated)" : undefined);
 }
 
 /** Wedge fill: one solid color per region (matches legend swatches). */
@@ -244,6 +257,7 @@ const SHORT_LABELS: Record<string, string> = {
   chile: "Chile",
   usa: "U.S.A.",
   australia: "Australia",
+  greece: "Greece",
   france: "France",
   germany: "Germany",
   switzerland: "Switzerland",

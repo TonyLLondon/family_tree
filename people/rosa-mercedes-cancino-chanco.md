@@ -5,7 +5,7 @@ treeId: I737
 also_known_as:
   - María Mercedes Cancino
 sex: female
-birth_place: Chile
+birth_place: Chanco, Cauquenes, Maule, Chile (assumed)
 spouses:
   - juan-de-dios-cerpa-chanco
 children:

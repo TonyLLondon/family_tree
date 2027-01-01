@@ -21,7 +21,7 @@ children:
   - hans-ulrich-stump
 ---
 
-# Hs. Konrad Stump (b. 1730)
+# Hs. Konrad Stump
 
 Hans Konrad Stump was christened at Sulgen, in the Swiss canton of Thurgau, on 30 October 1730. His parents were a Hans Conrad Stump and [Elssbeth Straub](elssbeth-straub.md). The registers shorten his first name to "Hs.", for Hans.
 

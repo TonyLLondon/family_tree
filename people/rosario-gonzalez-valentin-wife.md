@@ -2,7 +2,7 @@
 treeId: I732
 display_name: Rosario Gonzalez
 born: "~1830"
-birth_place: Chile
+birth_place: Quirihue, Ñuble, Chile (assumed)
 spouses:
   - valentin-perez-1827
 children:

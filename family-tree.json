@@ -556,7 +556,8 @@
         "F44"
       ],
       "personPage": "people/jane.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I134": {
       "id": "I134",
@@ -566,7 +567,8 @@
         "F46"
       ],
       "personPage": "people/jennett.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I135": {
       "id": "I135",
@@ -643,7 +645,8 @@
           "place": "Nice, Saint-Barthélemy, France",
           "period": "1853"
         }
-      ]
+      ],
+      "estimatedRegion": "France"
     },
     "I139": {
       "id": "I139",
@@ -729,7 +732,7 @@
     },
     "I142": {
       "id": "I142",
-      "displayName": "Hans Jacob STUMP (b. 1800)",
+      "displayName": "Hans Jacob STUMP",
       "birthUnionId": "F72",
       "spouseUnionIds": [
         "F71"
@@ -786,7 +789,7 @@
     },
     "I146": {
       "id": "I146",
-      "displayName": "Hans Konrad STUMP (b. 1730)",
+      "displayName": "Hans Konrad STUMP",
       "birthUnionId": "F249",
       "spouseUnionIds": [
         "F73"
@@ -823,7 +826,7 @@
     },
     "I148": {
       "id": "I148",
-      "displayName": "Hans Conrad STUMP (b. 1697)",
+      "displayName": "Hans Conrad STUMP",
       "birthUnionId": "F248",
       "spouseUnionIds": [
         "F249"
@@ -872,7 +875,7 @@
     },
     "I151": {
       "id": "I151",
-      "displayName": "Hans Jacob STUMP (b. 1674)",
+      "displayName": "Hans Jacob STUMP",
       "birthUnionId": "F77",
       "spouseUnionIds": [
         "F76"
@@ -923,7 +926,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1662"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I155": {
       "id": "I155",
@@ -1112,7 +1116,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1608–1625"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I168": {
       "id": "I168",
@@ -1128,7 +1133,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1608"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I169": {
       "id": "I169",
@@ -1139,7 +1145,8 @@
       ],
       "personPage": "people/hans-rutishauser.md",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "estimatedRegion": "Switzerland"
     },
     "I17": {
       "id": "I17",
@@ -1163,7 +1170,8 @@
         "F85"
       ],
       "personPage": "people/wybrata-rockenbass.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Switzerland"
     },
     "I171": {
       "id": "I171",
@@ -1179,7 +1187,8 @@
           "place": "Langrickenbach, Thurgau, Switzerland",
           "period": "1628"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I172": {
       "id": "I172",
@@ -1195,7 +1204,8 @@
           "place": "Langrickenbach, Thurgau, Switzerland",
           "period": "1628"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I173": {
       "id": "I173",
@@ -1473,7 +1483,8 @@
       "deathDate": null,
       "personPage": "people/joseph-ayrey.md",
       "sex": "M",
-      "birthLinkStatus": "unconfirmed"
+      "birthLinkStatus": "unconfirmed",
+      "estimatedRegion": "England"
     },
     "I191": {
       "id": "I191",
@@ -1907,7 +1918,8 @@
           "place": "Luton, Bedfordshire, England",
           "period": "1796–1810"
         }
-      ]
+      ],
+      "estimatedRegion": "England"
     },
     "I223": {
       "id": "I223",
@@ -1949,7 +1961,8 @@
         "F112"
       ],
       "sex": "M",
-      "personPage": "people/william-brown-i227.md"
+      "personPage": "people/william-brown-i227.md",
+      "estimatedRegion": "England"
     },
     "I228": {
       "id": "I228",
@@ -1959,7 +1972,8 @@
         "F112"
       ],
       "sex": "F",
-      "personPage": "people/ann-i228.md"
+      "personPage": "people/ann-i228.md",
+      "estimatedRegion": "England"
     },
     "I229": {
       "id": "I229",
@@ -3156,7 +3170,8 @@
         "F146"
       ],
       "personPage": "people/hinrich-bischanz.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Estonia"
     },
     "I311": {
       "id": "I311",
@@ -3278,7 +3293,8 @@
       ],
       "birthDate": "1676",
       "personPage": "people/d-ioanes-addobbati.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I320": {
       "id": "I320",
@@ -3302,7 +3318,8 @@
       ],
       "birthDate": "1684",
       "personPage": "people/catharina-elisabeth-nabgten.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Germany"
     },
     "I322": {
       "id": "I322",
@@ -3312,7 +3329,8 @@
         "F153"
       ],
       "personPage": "people/vater-erbe.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Germany"
     },
     "I323": {
       "id": "I323",
@@ -3456,7 +3474,8 @@
       ],
       "birthDate": "BEF 1651",
       "personPage": "people/d-daniel-addobbati.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I330": {
       "id": "I330",
@@ -3577,7 +3596,8 @@
       ],
       "birthDate": "BEF 1630",
       "personPage": "people/d-ivanes-baptista-addobbati.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I340": {
       "id": "I340",
@@ -3588,7 +3608,8 @@
       ],
       "deathDate": "1740",
       "personPage": "people/pasquale-arcolin.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I341": {
       "id": "I341",
@@ -3706,7 +3727,8 @@
           "place": "Chanco, Maule, Chile",
           "period": "1909"
         }
-      ]
+      ],
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile (assumed)"
     },
     "I349": {
       "id": "I349",
@@ -3727,7 +3749,8 @@
           "place": "Chanco, Maule, Chile",
           "period": "1909"
         }
-      ]
+      ],
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile (assumed)"
     },
     "I35": {
       "id": "I35",
@@ -3738,7 +3761,8 @@
       ],
       "birthDate": "BEF 1610",
       "personPage": "people/d-jacobus-addobbati.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I350": {
       "id": "I350",
@@ -3761,7 +3785,7 @@
         "F164"
       ],
       "birthDate": "1885-11-25",
-      "birthPlace": "Linares, Maule, Chile",
+      "birthPlace": "Linares, Maule, Chile (assumed)",
       "personPage": "people/zoraida-escobar-i351.md",
       "sex": "F",
       "alsoKnownAs": [
@@ -3878,7 +3902,8 @@
       ],
       "birthDate": "BEF 1559",
       "personPage": "people/d-joanes-baptista-addobbati.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I360": {
       "id": "I360",
@@ -4072,7 +4097,8 @@
       ],
       "birthDate": "1622",
       "personPage": "people/james-stackpole.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I373": {
       "id": "I373",
@@ -4082,7 +4108,8 @@
         "F175"
       ],
       "personPage": "people/christian-macmahon.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I374": {
       "id": "I374",
@@ -4099,7 +4126,8 @@
           "place": "Limerick, Ireland",
           "period": "1622"
         }
-      ]
+      ],
+      "estimatedRegion": "Ireland"
     },
     "I375": {
       "id": "I375",
@@ -4109,7 +4137,8 @@
         "F176"
       ],
       "personPage": "people/phillis-fox.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I376": {
       "id": "I376",
@@ -4125,7 +4154,8 @@
           "place": "Clonagh, County Clare, Ireland",
           "period": ""
         }
-      ]
+      ],
+      "estimatedRegion": "Ireland"
     },
     "I377": {
       "id": "I377",
@@ -4135,7 +4165,8 @@
         "F178"
       ],
       "personPage": "people/burke.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I378": {
       "id": "I378",
@@ -4145,7 +4176,8 @@
         "F178"
       ],
       "personPage": "people/thomas-lysagt-burke.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I379": {
       "id": "I379",
@@ -4161,7 +4193,8 @@
           "place": "Ballina, County Kildare, Ireland",
           "period": ""
         }
-      ]
+      ],
+      "estimatedRegion": "Ireland"
     },
     "I38": {
       "id": "I38",
@@ -7000,7 +7033,8 @@
         "F47"
       ],
       "personPage": "people/margaret-shaw.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I98": {
       "id": "I98",
@@ -7010,7 +7044,8 @@
         "F48"
       ],
       "personPage": "people/robert-mackereth-2.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I99": {
       "id": "I99",
@@ -7136,7 +7171,8 @@
         "F214"
       ],
       "personPage": "people/sarah-glasscock-i601.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "London"
     },
     "I602": {
       "id": "I602",
@@ -7164,7 +7200,8 @@
           "place": "Whitechapel, London, England",
           "period": "1768"
         }
-      ]
+      ],
+      "estimatedRegion": "London"
     },
     "I604": {
       "id": "I604",
@@ -7195,7 +7232,8 @@
           "place": "Bishop's Stortford, Hertfordshire, England",
           "period": "1733–1736"
         }
-      ]
+      ],
+      "estimatedRegion": "England"
     },
     "I608": {
       "id": "I608",
@@ -7257,7 +7295,8 @@
           "place": "Briton Ferry, Glamorgan, Wales",
           "period": "1794"
         }
-      ]
+      ],
+      "estimatedRegion": "Wales"
     },
     "I613": {
       "id": "I613",
@@ -7310,7 +7349,8 @@
           "place": "Llandybie, Carmarthenshire, Wales",
           "period": "1790"
         }
-      ]
+      ],
+      "estimatedRegion": "Wales"
     },
     "I617": {
       "id": "I617",
@@ -7622,7 +7662,8 @@
           "place": "Céligny, Geneva, Switzerland",
           "period": "1720–1732"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I641": {
       "id": "I641",
@@ -7646,7 +7687,8 @@
         "F234"
       ],
       "personPage": "people/humbert-nerfin.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Switzerland"
     },
     "I643": {
       "id": "I643",
@@ -7662,7 +7704,8 @@
           "place": "Céligny, Geneva, Switzerland",
           "period": "1688"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I644": {
       "id": "I644",
@@ -7683,7 +7726,8 @@
         "F236"
       ],
       "personPage": "people/estienne-mestral.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Switzerland"
     },
     "I646": {
       "id": "I646",
@@ -7723,7 +7767,8 @@
           "place": "Aubonne, Vaud, Switzerland",
           "period": "1742"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I648": {
       "id": "I648",
@@ -7746,7 +7791,8 @@
       ],
       "alsoKnownAs": [
         "Jean Montignod"
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I649": {
       "id": "I649",
@@ -7892,7 +7938,8 @@
           "place": "Llywel, Breconshire, Wales",
           "period": "1794–1795"
         }
-      ]
+      ],
+      "estimatedRegion": "Wales"
     },
     "I661": {
       "id": "I661",
@@ -7908,7 +7955,8 @@
           "place": "Llywel, Breconshire, Wales",
           "period": "1776"
         }
-      ]
+      ],
+      "estimatedRegion": "Wales"
     },
     "I662": {
       "id": "I662",
@@ -7924,7 +7972,8 @@
           "place": "Llywel, Breconshire, Wales",
           "period": "1776"
         }
-      ]
+      ],
+      "estimatedRegion": "Wales"
     },
     "I656": {
       "id": "I656",
@@ -7951,7 +8000,8 @@
           "place": "Tallinn, Estonia",
           "period": "1726–1739"
         }
-      ]
+      ],
+      "estimatedRegion": "Estonia"
     },
     "I681": {
       "id": "I681",
@@ -7967,11 +8017,12 @@
           "place": "Tallinn, Estonia",
           "period": "1726–1739"
         }
-      ]
+      ],
+      "estimatedRegion": "Estonia"
     },
     "I686": {
       "id": "I686",
-      "displayName": "Caspar STUMP (b. 1662)",
+      "displayName": "Caspar STUMP",
       "birthUnionId": "F77",
       "spouseUnionIds": [
         "F248"
@@ -7997,11 +8048,12 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1697"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I688": {
       "id": "I688",
-      "displayName": "Elssbeth STRAUB (early 1700s)",
+      "displayName": "Elssbeth STRAUB",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F249"
@@ -8048,7 +8100,7 @@
       ],
       "birthDate": "1838",
       "deathDate": "1898-08-04",
-      "birthPlace": "Chile",
+      "birthPlace": "Coyanco, Rinconada, Laja, Chile (assumed)",
       "personPage": "people/juan-gonzalez-cardenas-1838.md",
       "sex": "M",
       "deathPlace": "Coyanco, Rinconada, Laja, Chile"
@@ -8073,7 +8125,7 @@
       ],
       "birthDate": "~1817",
       "deathDate": "1892-09-05",
-      "birthPlace": "Chile",
+      "birthPlace": "Quirihue, Ñuble, Chile (assumed)",
       "deathPlace": "Quirihue, Ñuble, Chile",
       "personPage": "people/valentin-perez-1827.md",
       "sex": "M"
@@ -8087,7 +8139,7 @@
       ],
       "birthDate": "1787",
       "deathDate": "1877-03-25",
-      "birthPlace": "Chile",
+      "birthPlace": "Quirihue, Ñuble, Chile (assumed)",
       "personPage": "people/isabel-mora.md",
       "sex": "F"
     },
@@ -8112,7 +8164,7 @@
       "spouseUnionIds": [
         "F253"
       ],
-      "birthPlace": "Linares, Maule, Chile",
+      "birthPlace": "Linares, Maule, Chile (assumed)",
       "personPage": "people/sofanor-escobar-linares.md",
       "sex": "M"
     },
@@ -8123,7 +8175,7 @@
       "spouseUnionIds": [
         "F253"
       ],
-      "birthPlace": "Chile",
+      "birthPlace": "Linares, Maule, Chile (assumed)",
       "personPage": "people/lorenza-munoz-i749.md",
       "sex": "F"
     },
@@ -8193,7 +8245,7 @@
         "F266"
       ],
       "deathDate": "1856",
-      "birthPlace": "Chile",
+      "birthPlace": "Quirihue, Ñuble, Chile (assumed)",
       "personPage": "people/ignacio-perez-1806.md",
       "sex": "M",
       "birthDate": "1806"
@@ -8279,7 +8331,7 @@
       ],
       "birthDate": "1763",
       "deathDate": "1845",
-      "birthPlace": "Chile",
+      "birthPlace": "Quirihue, Ñuble, Chile (assumed)",
       "personPage": "people/simon-perez-1763.md",
       "sex": "M"
     },
@@ -8323,7 +8375,8 @@
         "F251"
       ],
       "personPage": "people/maria-ynes-parra.md",
-      "sex": "F"
+      "sex": "F",
+      "birthPlace": "Coyanco, Rinconada, Laja, Chile (assumed)"
     },
     "I721": {
       "id": "I721",
@@ -8384,7 +8437,7 @@
         "F252"
       ],
       "birthDate": "~1830",
-      "birthPlace": "Chile",
+      "birthPlace": "Quirihue, Ñuble, Chile (assumed)",
       "personPage": "people/rosario-gonzalez-valentin-wife.md",
       "sex": "F"
     },
@@ -8445,7 +8498,7 @@
       "spouseUnionIds": [
         "F267"
       ],
-      "birthPlace": "Chile",
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile (assumed)",
       "personPage": "people/juan-de-dios-cerpa-chanco.md",
       "sex": "M"
     },
@@ -8456,7 +8509,7 @@
       "spouseUnionIds": [
         "F267"
       ],
-      "birthPlace": "Chile",
+      "birthPlace": "Chanco, Cauquenes, Maule, Chile (assumed)",
       "alsoKnownAs": [
         "María Mercedes Cancino"
       ],
@@ -8650,7 +8703,8 @@
           "place": "Lutry, Vaud, Switzerland",
           "period": "1742"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I758": {
       "id": "I758",
@@ -8666,7 +8720,8 @@
           "place": "Grancy, Vaud, Switzerland",
           "period": "1726"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I759": {
       "id": "I759",
@@ -8685,7 +8740,8 @@
           "place": "Grancy, Vaud, Switzerland",
           "period": "1726"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I762": {
       "id": "I762",
@@ -8699,7 +8755,8 @@
       "birthPlace": null,
       "deathPlace": null,
       "personPage": "people/william-romley-i762.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I763": {
       "id": "I763",
@@ -8717,7 +8774,8 @@
           "place": "Grayrigg, Westmorland, England",
           "period": "1679–1687"
         }
-      ]
+      ],
+      "estimatedRegion": "England"
     },
     "I764": {
       "id": "I764",
@@ -8729,7 +8787,8 @@
       "birthDate": null,
       "deathDate": null,
       "personPage": "people/john-burgess-i764.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I765": {
       "id": "I765",
@@ -8741,7 +8800,8 @@
       "birthDate": null,
       "deathDate": null,
       "personPage": "people/hannah-burgess-i765.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I766": {
       "id": "I766",
@@ -8759,7 +8819,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1596"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I767": {
       "id": "I767",
@@ -8775,7 +8836,8 @@
           "place": "Bishop's Stortford, Hertfordshire, England",
           "period": "1703"
         }
-      ]
+      ],
+      "estimatedRegion": "England"
     },
     "I768": {
       "id": "I768",
@@ -8791,7 +8853,8 @@
           "place": "Zadar, Croatia",
           "period": "1732–1736"
         }
-      ]
+      ],
+      "estimatedRegion": "Zara"
     },
     "I769": {
       "id": "I769",
@@ -8801,7 +8864,8 @@
         "F283"
       ],
       "personPage": "people/giovanni-maria-canova.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I770": {
       "id": "I770",
@@ -8829,7 +8893,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1703"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I772": {
       "id": "I772",
@@ -8845,7 +8910,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1696"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I773": {
       "id": "I773",
@@ -8861,7 +8927,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1696"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I774": {
       "id": "I774",
@@ -8889,7 +8956,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1660–1667"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I776": {
       "id": "I776",
@@ -8905,7 +8973,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1631"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I777": {
       "id": "I777",
@@ -8921,7 +8990,8 @@
           "place": "Sulgen, Thurgau, Switzerland",
           "period": "1631"
         }
-      ]
+      ],
+      "estimatedRegion": "Switzerland"
     },
     "I778": {
       "id": "I778",
@@ -8931,7 +9001,8 @@
         "F288"
       ],
       "personPage": "people/johannes-ruegger.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Switzerland"
     },
     "I779": {
       "id": "I779",
@@ -8964,7 +9035,8 @@
         "F289"
       ],
       "personPage": "people/pernette-meytraux.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Switzerland"
     },
     "I782": {
       "id": "I782",
@@ -8995,7 +9067,8 @@
         "F291"
       ],
       "personPage": "people/bernardin-regamey.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Switzerland"
     },
     "I784": {
       "id": "I784",
@@ -9005,7 +9078,8 @@
         "F291"
       ],
       "personPage": "people/jehanne-coppet.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Switzerland"
     },
     "I785": {
       "id": "I785",
@@ -9016,7 +9090,8 @@
       ],
       "personPage": "people/jane-plunkett.md",
       "sex": "F",
-      "deathDate": "MAR 1843"
+      "deathDate": "MAR 1843",
+      "estimatedRegion": "Ireland"
     },
     "I786": {
       "id": "I786",
@@ -9029,7 +9104,8 @@
       "deathDate": "BET 1766 AND 1767",
       "role": "7th Baronet Esmonde; officer in the French service",
       "personPage": "people/james-esmonde-7th-baronet.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I787": {
       "id": "I787",
@@ -9039,7 +9115,8 @@
         "F293"
       ],
       "personPage": "people/ellice-white-of-pembrokestown.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I788": {
       "id": "I788",
@@ -9049,7 +9126,8 @@
         "F294"
       ],
       "personPage": "people/thomas-white-of-pembrokestown.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I789": {
       "id": "I789",
@@ -9059,7 +9137,8 @@
         "F294"
       ],
       "personPage": "people/catharine-duignan.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I790": {
       "id": "I790",
@@ -9069,7 +9148,8 @@
         "F295"
       ],
       "personPage": "people/laurence-esmonde-of-ballynastragh.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I791": {
       "id": "I791",
@@ -9080,7 +9160,8 @@
       ],
       "deathDate": "7 AUG 1713",
       "personPage": "people/elizabeth-brownrigg.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I792": {
       "id": "I792",
@@ -9091,7 +9172,8 @@
       ],
       "deathDate": "1723",
       "personPage": "people/henry-brownrigg-of-wingfield.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I793": {
       "id": "I793",
@@ -9102,7 +9184,8 @@
       ],
       "deathDate": "1740",
       "personPage": "people/joan-symes.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I794": {
       "id": "I794",
@@ -9112,7 +9195,8 @@
         "F297"
       ],
       "personPage": "people/james-esmonde-of-ballynastragh.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I795": {
       "id": "I795",
@@ -9122,7 +9206,8 @@
         "F297"
       ],
       "personPage": "people/barbara-vincent.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I796": {
       "id": "I796",
@@ -9134,7 +9219,8 @@
       "deathDate": "AFT 1664",
       "role": "1st Baronet Esmonde; Royalist general of horse",
       "personPage": "people/thomas-esmonde-1st-baronet.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I797": {
       "id": "I797",
@@ -9145,7 +9231,8 @@
       ],
       "deathDate": "16 JAN 1644",
       "personPage": "people/ellice-fitzgerald.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I798": {
       "id": "I798",
@@ -9156,7 +9243,8 @@
       ],
       "personPage": "people/john-fitzgerald-of-dromana.md",
       "sex": "M",
-      "deathDate": "1620"
+      "deathDate": "1620",
+      "estimatedRegion": "Ireland"
     },
     "I799": {
       "id": "I799",
@@ -9170,7 +9258,8 @@
       "deathPlace": "Adamstown, County Wexford, Ireland",
       "role": "Lord Esmonde, Baron of Limbrick; governor of Duncannon Fort",
       "personPage": "people/laurence-esmonde-lord-esmonde.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I800": {
       "id": "I800",
@@ -9180,7 +9269,8 @@
         "F300"
       ],
       "personPage": "people/oflaherty-mother-of-thomas-esmonde.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I801": {
       "id": "I801",
@@ -9190,7 +9280,8 @@
         "F301"
       ],
       "personPage": "people/walter-esmonde-of-johnstown.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I802": {
       "id": "I802",
@@ -9200,7 +9291,8 @@
         "F301"
       ],
       "personPage": "people/margaret-furlong.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I803": {
       "id": "I803",
@@ -9210,7 +9302,8 @@
         "F302"
       ],
       "personPage": "people/thomas-byrne-of-killoughter.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I804": {
       "id": "I804",
@@ -9220,7 +9313,8 @@
         "F302"
       ],
       "personPage": "people/margaret-byrne-of-killoughter.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I805": {
       "id": "I805",
@@ -9230,7 +9324,8 @@
         "F303"
       ],
       "personPage": "people/thomas-plunkett-of-portmarnock.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I806": {
       "id": "I806",
@@ -9240,7 +9335,8 @@
         "F303"
       ],
       "personPage": "people/christiana-fitzsimon.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I807": {
       "id": "I807",
@@ -9250,7 +9346,8 @@
         "F304"
       ],
       "personPage": "people/william-white-of-scarnagh.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I808": {
       "id": "I808",
@@ -9260,7 +9357,8 @@
         "F304"
       ],
       "personPage": "people/margaret-kavanagh.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I809": {
       "id": "I809",
@@ -9271,7 +9369,8 @@
       ],
       "deathDate": "APR 1755",
       "personPage": "people/luke-plunkett-of-portmarnock-1755.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I810": {
       "id": "I810",
@@ -9281,7 +9380,8 @@
         "F305"
       ],
       "personPage": "people/frances-caddell.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I811": {
       "id": "I811",
@@ -9292,7 +9392,8 @@
       ],
       "deathDate": "1728",
       "personPage": "people/thomas-plunkett-of-portmarnock-1728.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I812": {
       "id": "I812",
@@ -9302,7 +9403,8 @@
         "F306"
       ],
       "personPage": "people/katherine-kennedy.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I813": {
       "id": "I813",
@@ -9313,7 +9415,8 @@
       ],
       "deathDate": "BET 1682 AND 1683",
       "personPage": "people/luke-plunkett-of-portmarnock-1683.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I814": {
       "id": "I814",
@@ -9323,7 +9426,8 @@
         "F307"
       ],
       "personPage": "people/josiah-st-lawrence.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I815": {
       "id": "I815",
@@ -9334,7 +9438,8 @@
       ],
       "deathDate": "2 DEC 1662",
       "personPage": "people/william-plunkett-of-portmarnock.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I816": {
       "id": "I816",
@@ -9345,7 +9450,8 @@
       ],
       "deathDate": "27 AUG 1666",
       "personPage": "people/anne-duffe.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I817": {
       "id": "I817",
@@ -9357,7 +9463,8 @@
       "deathDate": "1636",
       "role": "Dublin merchant",
       "personPage": "people/luke-plunkett-of-portmarnock-1636.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I818": {
       "id": "I818",
@@ -9367,7 +9474,8 @@
         "F309"
       ],
       "personPage": "people/ellinor-panting.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I819": {
       "id": "I819",
@@ -9379,7 +9487,8 @@
       "deathDate": "AFT 1568",
       "role": "Mayor of Dublin, 1546",
       "personPage": "people/henry-plunkett-mayor-of-dublin.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I820": {
       "id": "I820",
@@ -9389,7 +9498,8 @@
         "F310"
       ],
       "personPage": "people/elizabeth-dillon.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I821": {
       "id": "I821",
@@ -9400,7 +9510,8 @@
       ],
       "deathDate": "DEC 1685",
       "personPage": "people/john-white-of-ballyellis.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I823": {
       "id": "I823",
@@ -9411,7 +9522,8 @@
       ],
       "personPage": "people/bartholomew-stackpole.md",
       "role": "Merchant and bailiff of Limerick, 1596",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I824": {
       "id": "I824",
@@ -9812,7 +9924,8 @@
         "F327"
       ],
       "personPage": "people/gerald-fitzgerald-of-ballyhenny.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I851": {
       "id": "I851",
@@ -9822,7 +9935,8 @@
         "F327"
       ],
       "personPage": "people/ellinor-butler-of-derryloskan.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I852": {
       "id": "I852",
@@ -9832,7 +9946,8 @@
         "F299"
       ],
       "personPage": "people/ellen-fitzgibbon-of-dromana.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I853": {
       "id": "I853",
@@ -10120,7 +10235,8 @@
       "personPage": "people/george-braithwaite-of-loanthwaite.md",
       "sex": "M",
       "deathDate": "1698-07-10",
-      "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England"
+      "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England",
+      "estimatedRegion": "England"
     },
     "I874": {
       "id": "I874",
@@ -10133,7 +10249,8 @@
       "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England",
       "personPage": "people/agnes-braithwaite-of-loanthwaite.md",
       "sex": "F",
-      "birthDate": "ABT 1622"
+      "birthDate": "ABT 1622",
+      "estimatedRegion": "England"
     },
     "I875": {
       "id": "I875",
@@ -10146,7 +10263,8 @@
       "deathDate": "1657-01-28",
       "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England",
       "personPage": "people/mathew-braithwaite-of-loanthwaite.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I876": {
       "id": "I876",
@@ -10158,7 +10276,8 @@
       "deathDate": "1657-04-08",
       "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England",
       "personPage": "people/margaret-wife-of-mathew-braithwaite.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I877": {
       "id": "I877",
@@ -10170,7 +10289,8 @@
       "deathDate": "1613-05-23",
       "deathPlace": "Loanthwaite, Hawkshead, Lancashire, England",
       "personPage": "people/bryan-braithwaite-of-loanthwaite.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I878": {
       "id": "I878",
@@ -10182,7 +10302,8 @@
       "deathDate": "1679-12-05",
       "deathPlace": "Birkfield, Firbank, Westmorland, England",
       "personPage": "people/thomas-ayrey-of-birkfield.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I879": {
       "id": "I879",
@@ -10195,7 +10316,8 @@
       "deathDate": "1765-05-24",
       "deathPlace": "Wakefield, Yorkshire, England",
       "personPage": "people/john-ridsdale.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I880": {
       "id": "I880",
@@ -10219,7 +10341,8 @@
         "F343"
       ],
       "personPage": "people/edward-ridsdale-of-ripon.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I882": {
       "id": "I882",
@@ -10232,7 +10355,8 @@
       "deathDate": "1714-08-21",
       "deathPlace": "Wakefield, Yorkshire, England",
       "personPage": "people/francis-wheatley.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I883": {
       "id": "I883",
@@ -10245,7 +10369,8 @@
       "deathDate": "1735-02-15",
       "deathPlace": "Wakefield, Yorkshire, England",
       "personPage": "people/elizabeth-sill.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I884": {
       "id": "I884",
@@ -10258,7 +10383,8 @@
       "deathDate": "1695",
       "deathPlace": "Wakefield, Yorkshire, England",
       "personPage": "people/toby-sill.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I885": {
       "id": "I885",
@@ -10269,7 +10395,8 @@
       ],
       "birthDate": "~1645",
       "personPage": "people/susan-oley.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I886": {
       "id": "I886",
@@ -10279,7 +10406,8 @@
         "F346"
       ],
       "personPage": "people/thomas-wheatley-of-wakefield.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I887": {
       "id": "I887",
@@ -10290,7 +10418,8 @@
       ],
       "deathDate": "1716-12-08",
       "personPage": "people/elizabeth-evers.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I888": {
       "id": "I888",
@@ -10303,7 +10432,8 @@
       "personPage": "people/thomas-wheatley-of-woolley.md",
       "sex": "M",
       "deathDate": "1683",
-      "deathPlace": "Woolley, Yorkshire, England"
+      "deathPlace": "Woolley, Yorkshire, England",
+      "estimatedRegion": "England"
     },
     "I889": {
       "id": "I889",
@@ -10313,7 +10443,8 @@
         "F347"
       ],
       "personPage": "people/elizabeth-oldfield.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I890": {
       "id": "I890",
@@ -10325,7 +10456,8 @@
       "deathDate": "1629-02-07",
       "deathPlace": "Woolley, Yorkshire, England",
       "personPage": "people/thomas-wheatley-died-1629.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I891": {
       "id": "I891",
@@ -10336,7 +10468,8 @@
       ],
       "deathDate": "BEF 1663",
       "personPage": "people/dorothy-burdett.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I892": {
       "id": "I892",
@@ -10346,7 +10479,8 @@
         "F349"
       ],
       "personPage": "people/thomas-wheatley-living-1612.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I893": {
       "id": "I893",
@@ -10356,7 +10490,8 @@
         "F349"
       ],
       "personPage": "people/margery-week.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I894": {
       "id": "I894",
@@ -10541,7 +10676,8 @@
         "F358"
       ],
       "personPage": "people/thomas-oldfield.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I911": {
       "id": "I911",
@@ -10551,7 +10687,8 @@
         "F358"
       ],
       "personPage": "people/elizabeth-wentworth-oldfield.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I912": {
       "id": "I912",
@@ -10562,7 +10699,8 @@
       ],
       "deathDate": "1641",
       "personPage": "people/michael-wentworth-of-woolley.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "England"
     },
     "I913": {
       "id": "I913",
@@ -10572,7 +10710,8 @@
         "F359"
       ],
       "personPage": "people/frances-downes.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "England"
     },
     "I914": {
       "id": "I914",
@@ -13956,7 +14095,8 @@
       ],
       "deathDate": "~1700",
       "personPage": "people/morgan-kavanagh-of-borris.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1206": {
       "id": "I1206",
@@ -13966,7 +14106,8 @@
         "F524"
       ],
       "personPage": "people/mary-walsh-of-pilltown.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1207": {
       "id": "I1207",
@@ -13977,7 +14118,8 @@
       ],
       "deathDate": "1662-12-01",
       "personPage": "people/bryan-kavanagh-of-borris.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1208": {
       "id": "I1208",
@@ -13987,7 +14129,8 @@
         "F525"
       ],
       "personPage": "people/elinor-blancheville.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1209": {
       "id": "I1209",
@@ -14000,7 +14143,8 @@
       "deathDate": "1636-06-19",
       "deathPlace": "Borris, County Carlow, Ireland",
       "personPage": "people/morgan-mac-brian-kavanagh.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1210": {
       "id": "I1210",
@@ -14010,7 +14154,8 @@
         "F526"
       ],
       "personPage": "people/eleanor-butler-of-mountgarret.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1211": {
       "id": "I1211",
@@ -14021,7 +14166,8 @@
       ],
       "deathDate": "~1575",
       "personPage": "people/brian-mac-cahir-kavanagh.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1212": {
       "id": "I1212",
@@ -14031,7 +14177,8 @@
         "F527"
       ],
       "personPage": "people/elinor-obyrne-kavanagh.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1213": {
       "id": "I1213",
@@ -15543,7 +15690,8 @@
         }
       ],
       "personPage": "people/dennis-enright-tracton.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1347": {
       "id": "I1347",
@@ -15559,7 +15707,8 @@
         }
       ],
       "personPage": "people/catherine-donovan-tracton.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1350": {
       "id": "I1350",
@@ -15752,7 +15901,8 @@
         }
       ],
       "personPage": "people/jeremiah-casey-tracton.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1366": {
       "id": "I1366",
@@ -15768,7 +15918,8 @@
         }
       ],
       "personPage": "people/margaret-collins-tracton.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1367": {
       "id": "I1367",
@@ -15784,7 +15935,8 @@
         }
       ],
       "personPage": "people/carlo-carobbi.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Dalmatia / Croatia"
     },
     "I1368": {
       "id": "I1368",
@@ -15800,7 +15952,8 @@
         }
       ],
       "personPage": "people/maria-carobbi-segna.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Dalmatia / Croatia"
     },
     "I1369": {
       "id": "I1369",
@@ -15816,7 +15969,8 @@
         }
       ],
       "personPage": "people/john-buckley-cleanrath.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Ireland"
     },
     "I1370": {
       "id": "I1370",
@@ -15832,7 +15986,8 @@
         }
       ],
       "personPage": "people/mary-coleman-cleanrath.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Ireland"
     },
     "I1371": {
       "id": "I1371",
@@ -15899,7 +16054,8 @@
         "F65"
       ],
       "personPage": "people/elena-missinese.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1377": {
       "id": "I1377",
@@ -15969,7 +16125,8 @@
       ],
       "deathDate": "BEF 1752",
       "personPage": "people/girolamo-sandri.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I1383": {
       "id": "I1383",
@@ -15980,7 +16137,8 @@
       ],
       "deathDate": "BEF 1752",
       "personPage": "people/francesco-grandis.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1384": {
       "id": "I1384",
@@ -16158,7 +16316,8 @@
       ],
       "deathDate": "BEF 9 JAN 1710",
       "personPage": "people/filippo-radetic.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1399": {
       "id": "I1399",
@@ -16168,7 +16327,8 @@
         "F639"
       ],
       "personPage": "people/simon-castellanich.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1400": {
       "id": "I1400",
@@ -16178,7 +16338,8 @@
         "F639"
       ],
       "personPage": "people/flaminia-paletta.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1401": {
       "id": "I1401",
@@ -16188,7 +16349,8 @@
         "F638"
       ],
       "personPage": "people/giacomo-castellanich.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1402": {
       "id": "I1402",
@@ -16209,7 +16371,8 @@
         "F640"
       ],
       "personPage": "people/anastasia-pettessich.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1404": {
       "id": "I1404",
@@ -16219,7 +16382,8 @@
         "F641"
       ],
       "personPage": "people/zuanne-paletta.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Italy"
     },
     "I1405": {
       "id": "I1405",
@@ -16230,7 +16394,8 @@
       ],
       "deathDate": "BEF 13 JUN 1776",
       "personPage": "people/mattio-pettessich.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1406": {
       "id": "I1406",
@@ -16275,7 +16440,8 @@
         "F644"
       ],
       "personPage": "people/francesca-doriceo.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1410": {
       "id": "I1410",
@@ -16286,7 +16452,8 @@
       ],
       "deathDate": "BEF 8 JUN 1707",
       "personPage": "people/giovanni-doriceo.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1411": {
       "id": "I1411",
@@ -16296,7 +16463,8 @@
         "F646"
       ],
       "personPage": "people/girolamo-missinese.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1412": {
       "id": "I1412",
@@ -16306,7 +16474,8 @@
         "F646"
       ],
       "personPage": "people/elisabetta-zanchi.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1413": {
       "id": "I1413",
@@ -16317,7 +16486,8 @@
       ],
       "deathDate": "BEF 29 AUG 1711",
       "personPage": "people/francesco-zanchi.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1414": {
       "id": "I1414",
@@ -16327,7 +16497,8 @@
         "F261"
       ],
       "personPage": "people/martin-perez-quirihue.md",
-      "sex": "M"
+      "sex": "M",
+      "birthPlace": "Chile (assumed)"
     },
     "I1415": {
       "id": "I1415",
@@ -16337,7 +16508,8 @@
         "F255"
       ],
       "personPage": "people/pablo-gonzalez-coyanco.md",
-      "sex": "M"
+      "sex": "M",
+      "birthPlace": "Chile (assumed)"
     },
     "I1416": {
       "id": "I1416",
@@ -16507,7 +16679,8 @@
         "F655"
       ],
       "personPage": "people/john-morgan-blaenavon.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Wales"
     },
     "I1431": {
       "id": "I1431",
@@ -16517,7 +16690,8 @@
         "F656"
       ],
       "personPage": "people/evan-thomas-dowlais.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Wales"
     },
     "I1432": {
       "id": "I1432",
@@ -16780,28 +16954,53 @@
         "F668"
       ],
       "personPage": "people/giovanni-plarino.md",
-      "sex": "M"
+      "sex": "M",
+      "estimatedRegion": "Zara"
     },
     "I1455": {
       "id": "I1455",
       "displayName": "Domenica PETRICIOLI",
+      "estimatedRegion": "Dalmatia / Croatia",
       "birthUnionId": "F669",
       "spouseUnionIds": [
         "F668"
       ],
       "personPage": "people/domenica-petricioli.md",
-      "sex": "F"
+      "sex": "F",
+      "residences": [
+        {
+          "place": "Sali, Dugi Otok, Croatia",
+          "period": "1699"
+        },
+        {
+          "place": "Zara, Dalmatia",
+          "period": "1700–1707"
+        }
+      ]
     },
     "I1456": {
       "id": "I1456",
       "displayName": "Valentino PETRICIOLI",
-      "birthUnionId": null,
+      "birthUnionId": "F671",
       "spouseUnionIds": [
         "F669"
       ],
-      "deathDate": "BEF 11 MAY 1699",
+      "deathDate": "1695",
       "personPage": "people/valentino-petricioli.md",
-      "sex": "M"
+      "sex": "M",
+      "birthDate": "1637",
+      "birthPlace": "Brescia, Lombardy, Italy",
+      "residences": [
+        {
+          "place": "Sali, Dugi Otok, Croatia",
+          "period": "until 1695"
+        },
+        {
+          "place": "Murter, Croatia",
+          "period": "bought 1685–1689",
+          "held": true
+        }
+      ]
     },
     "I1457": {
       "id": "I1457",
@@ -16811,18 +17010,19 @@
         "F636"
       ],
       "personPage": "people/margarita-radetic.md",
-      "sex": "F"
+      "sex": "F",
+      "estimatedRegion": "Zara"
     },
     "I1458": {
       "id": "I1458",
-      "displayName": "Nazlu",
+      "displayName": "Nazlu KHANUM",
       "birthUnionId": null,
       "spouseUnionIds": [
         "F156"
       ],
       "era": "Qajar",
       "alsoKnownAs": [
-        "Nazlu Khanum",
+        "Nazlu",
         "Նազլու խանում (Mshak 1913)"
       ],
       "personPage": "people/nazlu-khanum.md",
@@ -16831,6 +17031,47 @@
         {
           "place": "Tabriz, Iran",
           "period": "c. 1811–mid-1800s"
+        }
+      ],
+      "birthPlace": "Persia (assumed)"
+    },
+    "I1459": {
+      "id": "I1459",
+      "displayName": "Zanetta LORINI",
+      "estimatedRegion": "Dalmatia / Croatia",
+      "birthUnionId": "F670",
+      "spouseUnionIds": [
+        "F669"
+      ],
+      "deathDate": "BEF 1 MAR 1688",
+      "personPage": "people/zanetta-lorini.md",
+      "sex": "F"
+    },
+    "I1460": {
+      "id": "I1460",
+      "displayName": "Giovanni LORINI",
+      "estimatedRegion": "Dalmatia / Croatia",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F670"
+      ],
+      "personPage": "people/giovanni-lorini.md",
+      "sex": "M"
+    },
+    "I1461": {
+      "id": "I1461",
+      "displayName": "Giacomo PETRICIOLI",
+      "estimatedRegion": "Italy",
+      "birthUnionId": null,
+      "spouseUnionIds": [
+        "F671"
+      ],
+      "personPage": "people/giacomo-petricioli.md",
+      "sex": "M",
+      "residences": [
+        {
+          "place": "Brescia, Lombardy, Italy",
+          "period": "before 1669"
         }
       ]
     }
@@ -24064,10 +24305,31 @@
     "F669": {
       "id": "F669",
       "partnerIds": [
-        "I1456"
+        "I1456",
+        "I1459"
       ],
       "childIds": [
         "I1455"
+      ],
+      "marriageDate": null
+    },
+    "F670": {
+      "id": "F670",
+      "partnerIds": [
+        "I1460"
+      ],
+      "childIds": [
+        "I1459"
+      ],
+      "marriageDate": null
+    },
+    "F671": {
+      "id": "F671",
+      "partnerIds": [
+        "I1461"
+      ],
+      "childIds": [
+        "I1456"
       ],
       "marriageDate": null
     }
@@ -24337,7 +24599,7 @@
       {
         "id": "I146",
         "kind": "person",
-        "label": "Hans Konrad STUMP (b. 1730)"
+        "label": "Hans Konrad STUMP"
       },
       {
         "id": "I147",
@@ -24347,7 +24609,7 @@
       {
         "id": "I148",
         "kind": "person",
-        "label": "Hans Conrad STUMP (b. 1697)"
+        "label": "Hans Conrad STUMP"
       },
       {
         "id": "I149",
@@ -27292,7 +27554,7 @@
       {
         "id": "I686",
         "kind": "person",
-        "label": "Caspar STUMP (b. 1662)"
+        "label": "Caspar STUMP"
       },
       {
         "id": "I687",
@@ -34942,7 +35204,34 @@
       {
         "id": "I1458",
         "kind": "person",
-        "label": "Nazlu"
+        "label": "Nazlu KHANUM"
+      },
+      {
+        "id": "I1459",
+        "kind": "person",
+        "label": "Zanetta LORINI"
+      },
+      {
+        "id": "I1460",
+        "kind": "person",
+        "label": "Giovanni LORINI"
+      },
+      {
+        "id": "I1461",
+        "kind": "person",
+        "label": "Giacomo PETRICIOLI"
+      },
+      {
+        "id": "F670",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
+      },
+      {
+        "id": "F671",
+        "kind": "union",
+        "label": "",
+        "marriageDate": null
       }
     ],
     "edges": [
@@ -45314,6 +45603,31 @@
       {
         "from": "I1458",
         "to": "F156",
+        "kind": "spouse"
+      },
+      {
+        "from": "I1460",
+        "to": "F670",
+        "kind": "spouse"
+      },
+      {
+        "from": "F670",
+        "to": "I1459",
+        "kind": "descent"
+      },
+      {
+        "from": "I1461",
+        "to": "F671",
+        "kind": "spouse"
+      },
+      {
+        "from": "F671",
+        "to": "I1456",
+        "kind": "descent"
+      },
+      {
+        "from": "I1459",
+        "to": "F669",
         "kind": "spouse"
       }
     ]

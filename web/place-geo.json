@@ -2779,5 +2779,15 @@
     "lng": 0.8234536,
     "cc": "gb",
     "nation": "England"
+  },
+  "Sali, Dugi Otok, Croatia": {
+    "lat": 43.907916,
+    "lng": 15.1875435,
+    "cc": "hr"
+  },
+  "Murter, Croatia": {
+    "lat": 43.799601,
+    "lng": 15.6085778,
+    "cc": "hr"
   }
 }

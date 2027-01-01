@@ -19,7 +19,7 @@ children:
   - auguste-stump
 ---
 
-# Hans Jacob Stump (b. 1800)
+# Hans Jacob Stump
 
 Hans Jacob Stump, usually called Jacob, was the shoemaker who took our branch of the family from German-speaking Thurgau to Yverdon, in French-speaking Switzerland. He was the father of [Marc Francois Stump](marc-francois-stump.md) and the great-grandfather of [Robert Marc Murard Stump](robert-marc-murard-stump.md).
 

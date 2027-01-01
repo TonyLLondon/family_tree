@@ -14,7 +14,7 @@ spouses:
   - anna-heinrich
 ---
 
-# Hans Jacob Stump (b. 1674)
+# Hans Jacob Stump
 
 Hans Jacob Stump was a son of [Augustin Stumpf](augustin-stumpf.md) and [Barbara Rutershauer](barbara-rutershauer.md) of Buchackern, in the Swiss canton of Thurgau. He was baptised at Sulgen on 13 September 1674. The tree treats his elder brother [Caspar](caspar-stump-1662.md) as our ancestor, though the line may run through Hans Jacob instead.
 

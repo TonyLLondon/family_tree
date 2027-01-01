@@ -57,7 +57,7 @@ def ancestor_places():
         places.update(r["place"] for r in person.get("residences", []))
     # The charts colour every birthplace, not only direct ancestors'.
     places.update(p.get("birthPlace") for p in tree["people"].values())
-    return sorted(p for p in places if p and not NON_PLACE.match(p))
+    return sorted(p for p in places if p and not NON_PLACE.match(p) and not p.endswith(" (assumed)"))
 
 
 def plain(text):

@@ -2,7 +2,7 @@
 treeId: I748
 display_name: Sofanor Escobar
 sex: male
-birth_place: Linares, Maule, Chile
+birth_place: Linares, Maule, Chile (assumed)
 children:
   - zoraida-escobar-i351
 spouses:

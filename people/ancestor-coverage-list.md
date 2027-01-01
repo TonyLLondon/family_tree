@@ -6,7 +6,7 @@
 
 **Not on this list (collateral Persia line):** [Tamar Saginian](tamar-saginian.md) and [Dr. William Cormick](william-cormick.md) — Anna’s sister line; keep separate narrative pages.
 
-**Total distinct people on this walk:** 1018
+**Total distinct people on this walk:** 1021
 
 **JSON id**, **personPage**, and **Has page?** come from `family-tree.json`. Unconfirmed parent links are marked in the Name column.
 
@@ -134,7 +134,7 @@
 | `I391` | Giovanni ERENDA | `people/giovanni-erenda.md` | yes |
 | `I115` | Giuseppe ZERAUSCHEK | `people/giuseppe-zerauschek.md` | yes |
 | `I392` | Giuseppina MAGASSICH | `people/giuseppina-magassich.md` | yes |
-| `I142` | Hans Jacob STUMP (b. 1800) | `people/hans-jacob-stump-1800.md` | yes |
+| `I142` | Hans Jacob STUMP | `people/hans-jacob-stump-1800.md` | yes |
 | `I298` | Hermann ERBE | `people/hermann-eberhard-erbe.md` | yes |
 | `I413` | Hezekiah MORGAN | `people/keziah-morgan.md` | yes |
 | `I702` | Ignacio PEREZ | `people/ignacio-perez-1806.md` | yes |
@@ -217,7 +217,7 @@
 | `I1370` | Mary COLEMAN | `people/mary-coleman-cleanrath.md` | yes |
 | `I1432` | Mary THOMAS | `people/mary-thomas-dowlais.md` | yes |
 | `I381` | Miss LACY | `people/lacy.md` | yes |
-| `I1458` | Nazlu | `people/nazlu-khanum.md` | yes |
+| `I1458` | Nazlu KHANUM | `people/nazlu-khanum.md` | yes |
 | `I703` | Pascuala VILLANUEVA | `people/pascuala-villanueva.md` | yes |
 | `I599` | Sarah Ann HOLLES | `people/sarah-ann-holles-i599.md` | yes |
 | `I592` | Sarah POPE | `people/sarah-pope-i592.md` | yes |
@@ -254,7 +254,7 @@
 | `I65` | Giovanni CAROBBI | `people/giovanni-battista-carobbi.md` | yes |
 | `I189` | Hannah HARRINGTON | `people/hannah-harrington-i189.md` | yes |
 | `I182` | Hans Conrad HAAG | `people/hans-conrad-haag.md` | yes |
-| `I146` | Hans Konrad STUMP (b. 1730) 🔗⚠ | `people/hs-konrad-stump.md` | yes |
+| `I146` | Hans Konrad STUMP 🔗⚠ | `people/hs-konrad-stump.md` | yes |
 | `I66` | Jakov BILICIC | `people/jakov-bilicic.md` | yes |
 | `I188` | James COOLBEAR | `people/james-coolbear-i188.md` | yes |
 | `I616` | Jane STEPHEN | `people/jane-stephen-i616.md` | yes |
@@ -312,7 +312,7 @@
 | `I31` | Daniele ADDOBBATI | `people/d-daniele-addobbati.md` | yes |
 | `I1376` | Elena MISSINESE | `people/elena-missinese.md` | yes |
 | `I787` | Ellice WHITE | `people/ellice-white-of-pembrokestown.md` | yes |
-| `I688` | Elssbeth STRAUB (early 1700s) | `people/elssbeth-straub.md` | yes |
+| `I688` | Elssbeth STRAUB | `people/elssbeth-straub.md` | yes |
 | `I810` | Frances CADDELL | `people/frances-caddell.md` | yes |
 | `I339` | Francesca ARCOLIN 🔗⚠ | `people/francesca-arcolin.md` | yes |
 | `I636` | Gabriel BOREL | `people/gabriel-borel.md` | yes |
@@ -322,7 +322,7 @@
 | `I131` | Giacomo SANDRI | `people/giacomo-sandri.md` | yes |
 | `I127` | Giuseppe BOARA | `people/giuseppe-boara.md` | yes |
 | `I765` | Hannah | `people/hannah-burgess-i765.md` | yes |
-| `I148` | Hans Conrad STUMP (b. 1697) | `people/hans-conrad-stump-1697.md` | yes |
+| `I148` | Hans Conrad STUMP | `people/hans-conrad-stump-1697.md` | yes |
 | `I150` | Hans JUNG | `people/hans-jacob-jung.md` | yes |
 | `I633` | Hans Jacob FREYENMUTH | `people/hans-jacob-freyenmuth.md` | yes |
 | `I313` | Hedwig BUSCH | `people/hedwig-helene-busch.md` | yes |
@@ -368,7 +368,7 @@
 | `I681` | Anna Margaretha BOHM | `people/anna-margaretha-bohm.md` | yes |
 | `I641` | Antoine CHENEVARD | `people/antoine-chenevard.md` | yes |
 | `I779` | Barthélemi CUSIN | `people/barthelemy-cusin.md` | yes |
-| `I686` | Caspar STUMP (b. 1662) | `people/caspar-stump-1662.md` | yes |
+| `I686` | Caspar STUMP | `people/caspar-stump-1662.md` | yes |
 | `I321` | Catharina NABGTEN | `people/catharina-elisabeth-nabgten.md` | yes |
 | `I789` | Catharine DUIGNAN | `people/catharine-duignan.md` | yes |
 | `I759` | Christine MICHOD | `people/christine-michod.md` | yes |
@@ -466,6 +466,7 @@
 | `I884` | Toby SILL | `people/toby-sill.md` | yes |
 | `I1456` | Valentino PETRICIOLI | `people/valentino-petricioli.md` | yes |
 | `I322` | Vater ERBE | `people/vater-erbe.md` | yes |
+| `I1459` | Zanetta LORINI | `people/zanetta-lorini.md` | yes |
 
 ## Generation 12
 
@@ -484,6 +485,8 @@
 | `I95` | Elizabeth MACKERETH | `people/elizabeth-mackereth.md` | yes |
 | `I889` | Elizabeth OLDFIELD | `people/elizabeth-oldfield.md` | yes |
 | `I797` | Ellice FITZGERALD | `people/ellice-fitzgerald.md` | yes |
+| `I1461` | Giacomo PETRICIOLI | `people/giacomo-petricioli.md` | yes |
+| `I1460` | Giovanni LORINI | `people/giovanni-lorini.md` | yes |
 | `I169` | Hans RUTISHAUSER 🔗⚠ | `people/hans-rutishauser.md` | yes |
 | `I34` | Ivanes Baptista ADDOBBATI | `people/d-ivanes-baptista-addobbati.md` | yes |
 | `I784` | Jehanne COPPET | `people/jehanne-coppet.md` | yes |
@@ -1234,7 +1237,7 @@
 
 ## Coverage snapshot
 
-- Person files that exist today: **1018** / **1018**
+- Person files that exist today: **1021** / **1021**
 - Missing articles: **0**
 
 ---

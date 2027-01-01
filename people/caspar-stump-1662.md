@@ -1,5 +1,5 @@
 ---
-name: Caspar Stump (1662)
+name: Caspar Stump
 display_name: Caspar STUMP (b. 1662)
 treeId: I686
 born: 1662-11-27
@@ -17,7 +17,7 @@ father: augustin-stumpf
 mother: barbara-rutershauer
 ---
 
-# Caspar Stump (b. 1662)
+# Caspar Stump
 
 Caspar Stump was christened at Sulgen, in the Swiss canton of Thurgau, on 27 November 1662. He was the eldest known child of [Augustin Stumpf](augustin-stumpf.md) of Buchackern and his wife [Barbara Rutershauer](barbara-rutershauer.md).
 

@@ -28,7 +28,7 @@ Marriages to 1706, film 005494419, image 520, right-hand page, folio 316 (modern
 
 **Translation.** 11 May 1699. One bann only having been read, on a feast day, and the other two omitted for reasons known to the Most Illustrious and Most Reverend Monsignor Vittorio Priuli, Archbishop of Zara, and no lawful impediment having been found, I, the priest Sebastiano Gericei, hebdomadary and curate of the cathedral, with the leave of the same archbishop, joined in marriage by words of present consent, with the usual solemnities, in the house of the late Valentin Pedrizioli standing in the harbour of Sale, Zuanne Plerinò and Signora Domenica, daughter of the said late Valentin Pedrizioli, after my questions and their mutual consent. Present: Master Lorenzo Vani, Lorenzo Prestini and Master Giovanni Maria Ambrosich, with various others.
 
-"Sale" is the Italian name of Sali, on the long island opposite Zara. The place is taken to be that harbour.
+"Sale" is the Italian name of Sali, on the long island opposite Zara. The [Petricioli family papers](../dazd-hr-dazd-497-petricioli-family/reference.md) confirm that Valentin had a house in that harbour.
 
 ### Three weddings in one house
 
@@ -38,7 +38,17 @@ The two entries before it, on the facing page (image 520, left), are of the same
 2. **Innocente Rotta** and Maria, daughter of the late Valentin Pedrizioli.
 3. **Zuanne Plerinò** and Domenica, daughter of the late Valentin Pedrizioli.
 
-So Valentin's widow, a Plerinò by birth, and two of his daughters were married on one day. Elisabetta was probably a sister or near relation of the groom Zuanne, and then a stepmother to Domenica, since a marriage of uncle and niece would have needed a dispensation that the entry does not mention. Master Pietro Plerinò may be Zuanne's father. No entry says so.
+So Valentin's widow, a Plerinò by birth, and two of his daughters were married on one day. Elisabetta was probably a sister or near relation of the groom Zuanne, and she was Domenica's stepmother (below). Master Pietro Plerinò may be Zuanne's father. No entry says so.
+
+## Valentino Petricioli and Elisabetta Plarinò, 1 March 1688
+
+Same marriage film, image 460, right-hand page, folio 257 (modern number 1356), last entry. [Page](../../../media/docs/zara-plarino/marriage-petricioli-plarino-1688-03-01-page.jpg) · [crop](../../../media/docs/zara-plarino/marriage-petricioli-plarino-1688-03-01-crop.jpg)
+
+> Petricielli. Adi p.o Marzo 1688. Premesse doi denun.e la terza omessa p cause note all'Ill.mo et R.mo Mons.r Euang.a Parzaghi Arciu.o di Zara ne constando alcun legittimo imped.to Io D. Ant.o Buscarolo Curato del Duomo di Zara cõ licenza del sopra d.to Mons.r Arciu.o hò congionto in Matrim.o cõ le solenità consuete p uerba de presenti Valentin Petricioli, et Elisabetta figliuola di m.ro Pietro Plarinò precedenti le mie interrogationi et il loro mutuo consenso presenti il s.r Fortunato Mazzoleni, et s.r Zorzi fig.lo del q.m s.r Co: Tomaso Salamoni.
+
+**Translation.** 1 March 1688. Two banns having been read and the third omitted for reasons known to the Most Illustrious and Most Reverend Monsignor Evangelista Parzaghi, Archbishop of Zara, and no lawful impediment appearing, I, Don Antonio Buscarolo, curate of the cathedral of Zara, with the leave of the said archbishop, joined in marriage with the usual solemnities, by words of present consent, Valentin Petricioli and Elisabetta, daughter of Master Pietro Plarinò, after my questions and their mutual consent. Present: Signor Fortunato Mazzoleni and Signor Zorzi, son of the late Count Tomaso Salamoni.
+
+The index (images 564–565) has one Petricioli, at folio 257. Domenica, a bride in 1699 and a mother in 1700, was therefore born of his first marriage, to [Zanetta Lorini](../dazd-hr-dazd-497-petricioli-family/reference.md).
 
 ## Death of Pietro, 5 December 1747
 
@@ -57,6 +67,5 @@ Deaths 1730–1754, film 005494415, image 467, right-hand page, folio 131. [Page
 
 ## Open gaps
 
-- Baptism of Giovanni Plarinò, and proof of his father. Births of 1652–1685 are on film 005494400.
-- Whether these Petricioli belong to the [Petricioli family of Zara](../dazd-hr-dazd-497-petricioli-family/) whose papers are in the archive.
-- First wife of Valentino Petricioli, and Domenica's baptism.
+- Baptism of Giovanni Plarinò, and proof of his father. Births of 1652–1685 are on film 005494400. The last volume (1674–1685) ends at image 608 with no index after it.
+- Domenica's baptism, before 1688, and the marriage of Valentino and Zanetta Lorini, which is not in the cathedral index.

@@ -1,5 +1,5 @@
 ---
-name: Hans Conrad Stump (1697)
+name: Hans Conrad Stump
 display_name: Hans Conrad STUMP (b. 1697)
 treeId: I148
 born: 1697-05-30
@@ -15,7 +15,7 @@ children:
   - hs-konrad-stump
 ---
 
-# Hans Conrad Stump (b. 1697)
+# Hans Conrad Stump
 
 Hans Conrad Stump was christened at Sulgen, in the Swiss canton of Thurgau, on 30 May 1697. His parents were [Caspar Stump](caspar-stump-1662.md) and [Dorothea Brueschwiler](dorothea-brueschwiler.md). He is placed in our line as the father of [Hans Konrad Stump](hs-konrad-stump.md), christened in 1730, but more than one man of his name lived at Sulgen and the link is not proven.
 

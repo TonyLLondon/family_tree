@@ -33,8 +33,8 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 8 | 6×great | 256 | 52 | 20% | 37 | 52 |
 | 9 | 7×great | 512 | 63 | 12% | 30 | 63 |
 | 10 | 8×great | 1024 | 56 | 5% | 28 | 56 |
-| 11 | 9×great | 2048 | 43 | 2% | 23 | 43 |
-| 12 | 10×great | 4096 | 26 | 1% | 15 | 26 |
+| 11 | 9×great | 2048 | 44 | 2% | 24 | 44 |
+| 12 | 10×great | 4096 | 28 | 1% | 15 | 28 |
 | 13 | 11×great | 8192 | 25 | 0% | 11 | 25 |
 | 14 | 12×great | 16384 | 14 | 0% | 4 | 14 |
 | 15 | 13×great | 32768 | 9 | 0% | 5 | 9 |
@@ -69,7 +69,7 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 44 | 42×great | 17592186044416 | 38 | 0% | 38 | 38 |
 | 45 | 43×great | 35184372088832 | 12 | 0% | 12 | 12 |
 
-**Total: 5561 ancestor slots across 46 generations.** (1017 unique individuals.)
+**Total: 5564 ancestor slots across 46 generations.** (1020 unique individuals.)
 
 ---
 
@@ -124,10 +124,10 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 25 | Annie | **FENSOM** | 1893–~1972 | Islington, London, England, United Kingdom | — | I291 | [page](people/annie-fensom-i291.md) |
 | 26 | Archibald | **COOLBEAR** | 1892–1928 | Maldon, Essex, England, United Kingdom | — | I103 | [page](people/archibald-percy-coolbear.md) |
 | 27 | Rosina | **A MARTIN** | ~1890– | Orpington, Kent, England | — | I104 | [page](people/rosina-a-martin-i104.md) |
-| 28 | Francisco 🔗⚠ | **CERPA** | ?–? | ? | — | I348 | [page](people/francisco-cerpa-i348.md) |
-| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | ?–? | ? | — | I349 | [page](people/ana-gonzalez-i349.md) |
+| 28 | Francisco 🔗⚠ | **CERPA** | ?–? | Chanco, Cauquenes, Maule, Chile (assumed) | — | I348 | [page](people/francisco-cerpa-i348.md) |
+| 29 | Ana Delia 🔗⚠ | **GONZÁLEZ** | ?–? | Chanco, Cauquenes, Maule, Chile (assumed) | — | I349 | [page](people/ana-gonzalez-i349.md) |
 | 30 | Francisco 🔗⚠ | **PEREZ** | 1882– | Chile | — | I350 | [page](people/francisco-antonio-perez-i350.md) |
-| 31 | Zoraida | **ESCOBAR** | 1885– | Linares, Maule, Chile | — | I351 | [page](people/zoraida-escobar-i351.md) |
+| 31 | Zoraida | **ESCOBAR** | 1885– | Linares, Maule, Chile (assumed) | — | I351 | [page](people/zoraida-escobar-i351.md) |
 
 ## Generation 5 — 3×great-grandparents
 
@@ -157,14 +157,14 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 53 | Alma | **NEWCOMB** | 1855– | Tolleshunt Knights, Essex, England | — | I106 | [page](people/alma-newcomb-i106.md) |
 | 54 | Peter | **MARTIN** | ~1840– | Bexley, Kent, England | — | I596 | [page](people/peter-martin-i596.md) |
 | 55 | Clara | **WEBB** | ~1851– | St Paul's Cray, Kent, England | — | I597 | [page](people/clara-webb-i597.md) |
-| 56 | Juan de Dios | **CERPA** | ?–? | Chile | — | I736 | [page](people/juan-de-dios-cerpa-chanco.md) |
-| 57 | Rosa Mercedes | **CANCINO** | ?–? | Chile | — | I737 | [page](people/rosa-mercedes-cancino-chanco.md) |
-| 58 | Juan | **GONZÁLEZ CARDENAS** | 1838–1898 | Chile | — | I693 | [page](people/juan-gonzalez-cardenas-1838.md) |
-| 59 | Maria Ynes | **PARRA** | ?–? | ? | — | I725 | [page](people/maria-ynes-parra.md) |
-| 60 | Valentin | **PEREZ** | ~1817–1892 | Chile | — | I700 | [page](people/valentin-perez-1827.md) |
-| 61 | Rosario | **GONZALEZ** | ~1830– | Chile | — | I732 | [page](people/rosario-gonzalez-valentin-wife.md) |
-| 62 | Sofanor | **ESCOBAR** | ?–? | Linares, Maule, Chile | — | I748 | [page](people/sofanor-escobar-linares.md) |
-| 63 | Lorenza | **MUÑOZ** | ?–? | Chile | — | I749 | [page](people/lorenza-munoz-i749.md) |
+| 56 | Juan de Dios | **CERPA** | ?–? | Chanco, Cauquenes, Maule, Chile (assumed) | — | I736 | [page](people/juan-de-dios-cerpa-chanco.md) |
+| 57 | Rosa Mercedes | **CANCINO** | ?–? | Chanco, Cauquenes, Maule, Chile (assumed) | — | I737 | [page](people/rosa-mercedes-cancino-chanco.md) |
+| 58 | Juan | **GONZÁLEZ CARDENAS** | 1838–1898 | Coyanco, Rinconada, Laja, Chile (assumed) | — | I693 | [page](people/juan-gonzalez-cardenas-1838.md) |
+| 59 | Maria Ynes | **PARRA** | ?–? | Coyanco, Rinconada, Laja, Chile (assumed) | — | I725 | [page](people/maria-ynes-parra.md) |
+| 60 | Valentin | **PEREZ** | ~1817–1892 | Quirihue, Ñuble, Chile (assumed) | — | I700 | [page](people/valentin-perez-1827.md) |
+| 61 | Rosario | **GONZALEZ** | ~1830– | Quirihue, Ñuble, Chile (assumed) | — | I732 | [page](people/rosario-gonzalez-valentin-wife.md) |
+| 62 | Sofanor | **ESCOBAR** | ?–? | Linares, Maule, Chile (assumed) | — | I748 | [page](people/sofanor-escobar-linares.md) |
+| 63 | Lorenza | **MUÑOZ** | ?–? | Linares, Maule, Chile (assumed) | — | I749 | [page](people/lorenza-munoz-i749.md) |
 
 ## Generation 6 — 4×great-grandparents
 
@@ -218,10 +218,10 @@ Slot, name, dates, id, and page are generated from `family-tree.json` (`scripts/
 | 109 | Marianne | **MARTIN** | ?–? | Kent, England | — | I651 | [page](people/marianne-martin-i651.md) |
 | 110 | Richard | **WEBB** | ~1827– | Eynsford, Kent, England | — | I652 | [page](people/richard-webb-i652.md) |
 | 111 | Charlotte | **WILLOUGHBY** | ~1832– | St Paul's Cray, Kent, England | — | I653 | [page](people/charlotte-willoughby-i653.md) |
-| 116 | Pablo | **GONZÁLEZ** | ?–? | ? | — | I1415 | [page](people/pablo-gonzalez-coyanco.md) |
+| 116 | Pablo | **GONZÁLEZ** | ?–? | Chile (assumed) | — | I1415 | [page](people/pablo-gonzalez-coyanco.md) |
 | 117 | Pabla | **CARDENAS** | ?–? | Chile | — | I694 | [page](people/pabla-cardenas.md) |
-| 120 | Ignacio | **PEREZ** | 1806–1856 | Chile | — | I702 | [page](people/ignacio-perez-1806.md) |
-| 121 | Isabel | **MORA** | 1787–1877 | Chile | — | I701 | [page](people/isabel-mora.md) |
+| 120 | Ignacio | **PEREZ** | 1806–1856 | Quirihue, Ñuble, Chile (assumed) | — | I702 | [page](people/ignacio-perez-1806.md) |
+| 121 | Isabel | **MORA** | 1787–1877 | Quirihue, Ñuble, Chile (assumed) | — | I701 | [page](people/isabel-mora.md) |
 
 ## Generations 7– — deep ancestry (known slots only)
 
@@ -267,7 +267,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 172 | Henry | **BURGESS** | 1780–1863 | Hinckley, Leicestershire, England | I81 | [page](people/henry-burgess.md) |
 | 173 | Frances | **RIDSDALE** | 1784–1847 | Wakefield, All Saints, Yorkshire, England | I82 | [page](people/frances-ridsdale.md) |
 | 174 | David | **SAGINIAN** | 1790–1863 | Tbilisi, Georgia | I326 | [page](people/daoud-khan-saginian.md) |
-| 175 | Nazlu | **—** | ?–? | ? | I1458 | [page](people/nazlu-khanum.md) |
+| 175 | Nazlu | **KHANUM** | ?–? | Persia (assumed) | I1458 | [page](people/nazlu-khanum.md) |
 | 176 | Lawrence | **WHITE** | ~1777–1845 | Wexford, County Wexford, Ireland | I343 | [page](people/lawrence-esmonde-white.md) |
 | 177 | Jane | **PLUNKETT** | ?–1843 | ? | I785 | [page](people/jane-plunkett.md) |
 | 178 | Thomas | **BYRNE** | ?–? | ? | I803 | [page](people/thomas-byrne-of-killoughter.md) |
@@ -294,7 +294,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 209 | Elizabeth | **RAND** | 1797– | England | I110 | [page](people/elizabeth-rand-i110.md) |
 | 212 | William | **NEWCOMB** | ~1793– | Tolleshunt Knights, Essex, England | I186 | [page](people/william-newcomb-i186.md) |
 | 213 | Elizabeth | **NEWCOMB** | ~1792–1867 | Layer Breton, Essex, England | I187 | [page](people/elizabeth-newcomb-i187.md) |
-| 240 | Simon | **PEREZ** | 1763–1845 | Chile | I704 | [page](people/simon-perez-1763.md) |
+| 240 | Simon | **PEREZ** | 1763–1845 | Quirihue, Ñuble, Chile (assumed) | I704 | [page](people/simon-perez-1763.md) |
 | 241 | Pascuala | **VILLANUEVA** | ?–? | Chile | I703 | [page](people/pascuala-villanueva.md) |
 
 ### Generation 8 (52 of 256 known)
@@ -352,7 +352,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | 403 | Elizabeth | **—** | ?–? | ? | I222 | [page](people/elizabeth-i222.md) |
 | 416 | James | **COOLBEAR** | 1770– | Purleigh, Essex, England, United Kingdom | I188 | [page](people/james-coolbear-i188.md) |
 | 417 | Hannah | **HARRINGTON** | 1774–1836 | Purleigh, Essex, England, United Kingdom | I189 | [page](people/hannah-harrington-i189.md) |
-| 480 | Martín | **PÉREZ** | ?–? | ? | I1414 | [page](people/martin-perez-quirihue.md) |
+| 480 | Martín | **PÉREZ** | ?–? | Chile (assumed) | I1414 | [page](people/martin-perez-quirihue.md) |
 
 ### Generation 9 (63 of 512 known)
 
@@ -483,13 +483,14 @@ From here only known ancestors are listed. Empty slots omitted.
 | 1584 | Abraham 🔗⚠ | **GLASCOCK** | ~1703–~1738 | Bishop's Stortford, Hertfordshire, England | I604 | [page](people/abraham-glascock-i604.md) |
 | 1585 | Jane | **BAWCOCK** | ?–? | ? | I605 | [page](people/wife-of-abraham-glascock-i605.md) |
 
-### Generation 11 (43 of 2048 known)
+### Generation 11 (44 of 2048 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 2432 | Daniel | **ADDOBBATI** | 1651– | ? | I33 | [page](people/d-daniel-addobbati.md) |
 | 2438 | Giovanni | **DORICEO** | ?–1707 | ? | I1410 | [page](people/giovanni-doriceo.md) |
-| 2442 | Valentino | **PETRICIOLI** | ?–1699 | ? | I1456 | [page](people/valentino-petricioli.md) |
+| 2442 | Valentino | **PETRICIOLI** | 1637–1695 | Brescia, Lombardy, Italy | I1456 | [page](people/valentino-petricioli.md) |
+| 2443 | Zanetta | **LORINI** | ?–1688 | ? | I1459 | [page](people/zanetta-lorini.md) |
 | 2450 | Filippo | **RADETIĆ** | ?–1710 | ? | I1398 | [page](people/filippo-radetic.md) |
 | 2451 | Margarita | **—** | ?–? | ? | I1457 | [page](people/margarita-radetic.md) |
 | 2454 | Francesco | **ZANCHI** | ?–1711 | ? | I1413 | [page](people/francesco-zanchi.md) |
@@ -531,11 +532,13 @@ From here only known ancestors are listed. Empty slots omitted.
 | 2885 | Christian | **MACMAHON** | ?–? | ? | I373 | [page](people/christian-macmahon.md) |
 | 3168 | Philip | **GLASCOCK** | ?–? | ? | I767 | [page](people/philip-glascock-i767.md) |
 
-### Generation 12 (26 of 4096 known)
+### Generation 12 (28 of 4096 known)
 
 | # | Name | Surname | Dates | Location | ID | Page |
 |---|------|---------|-------|----------|-----|------|
 | 4864 | Ivanes Baptista | **ADDOBBATI** | 1630– | ? | I34 | [page](people/d-ivanes-baptista-addobbati.md) |
+| 4884 | Giacomo | **PETRICIOLI** | ?–? | ? | I1461 | [page](people/giacomo-petricioli.md) |
+| 4886 | Giovanni | **LORINI** | ?–? | ? | I1460 | [page](people/giovanni-lorini.md) |
 | 5120 | Casper | **STUMP** | 1596– | Sulgen, Thurgau, Switzerland | I163 | [page](people/caspar-stumpp.md) |
 | 5121 | Anna | **SCHUEMPERLI** | 1608– | Sulgen, Thurgau, Switzerland | I164 | [page](people/anna-schuemperli.md) |
 | 5122 | Hans 🔗⚠ | **RUTISHAUSER** | ?–? | ? | I169 | [page](people/hans-rutishauser.md) |
@@ -5874,7 +5877,7 @@ From here only known ancestors are listed. Empty slots omitted.
 
 | Surname | Deepest gen | Slots | Earliest slot |
 |---------|-------------|-------|---------------|
-| **(no surname)** | Gen 44 | 734 | 175 |
+| **(no surname)** | Gen 44 | 733 | 269 |
 | **A MARTIN** | Gen 4 | 1 | 27 |
 | **AB EINION** | Gen 32 | 8 | 740425736 |
 | **AB IAGO** | Gen 31 | 6 | 1477478176 |
@@ -6171,6 +6174,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **KELLER** | Gen 10 | 3 | 643 |
 | **KENNEDY** | Gen 10 | 1 | 1417 |
 | **KENT** | Gen 43 | 36 | 47387337153 |
+| **KHANUM** | Gen 7 | 1 | 175 |
 | **KNECHT** | Gen 6 | 2 | 49 |
 | **KNIGHT** | Gen 7 | 2 | 91 |
 | **KORBER** | Gen 9 | 1 | 657 |
@@ -6188,6 +6192,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **LOCHES** | Gen 39 | 71 | 11819818253 |
 | **Longsword** | Gen 37 | 30 | 11846834240 |
 | **LORCÁIN** | Gen 36 | 15 | 5909774344 |
+| **LORINI** | Gen 12 | 2 | 2443 |
 | **LORRAINE** | Gen 36 | 6 | 23693664497 |
 | **LUSIGNAN** | Gen 26 | 3 | 46276689 |
 | **LUXEMBOURG** | Gen 35 | 10 | 2961708565 |
@@ -6259,7 +6264,7 @@ From here only known ancestors are listed. Empty slots omitted.
 | **PEREZ** | Gen 7 | 4 | 30 |
 | **PEREZ ESCOBAR** | Gen 3 | 1 | 15 |
 | **PERIGOZZI** | Gen 8 | 1 | 309 |
-| **PETRICIOLI** | Gen 11 | 2 | 1221 |
+| **PETRICIOLI** | Gen 12 | 3 | 1221 |
 | **PETTESSICH** | Gen 10 | 2 | 623 |
 | **Pious** | Gen 42 | 10 | 379098696196 |
 | **PLANTAGENET** | Gen 31 | 32 | 5784587 |

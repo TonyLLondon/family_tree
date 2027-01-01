@@ -3,7 +3,7 @@ treeId: "I701"
 display_name: "Isabel Mora"
 born: "1787"
 died: "1877-03-25"
-birth_place: "Chile"
+birth_place: Quirihue, Ñuble, Chile (assumed)
 spouses:
   - ignacio-perez-1806
 children:

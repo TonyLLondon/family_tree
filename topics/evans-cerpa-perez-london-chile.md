@@ -91,6 +91,17 @@ Her mother, [Soraida del Carmen Escobar Muñoz](../people/zoraida-escobar-i351.m
 
 Her father, [Francisco Antonio Pérez Avejares](../people/francisco-antonio-perez-i350.md), is harder to place. The online tree has him born in 1882. A Francisco Antonio Pérez was [baptised at Parral in 1879](../sources/corpus/1879-baptism-francisco-antonio-perez-parral/reference.md), the son of a Manuel Jesús, and may or may not be the same man. The tree gives his parents as [Valentín Pérez](../people/valentin-perez-1827.md) and [Rosario González](../people/rosario-gonzalez-valentin-wife.md). No record names him as their son.
 
+### How we estimated birthplaces
+
+Where the tree says **assumed**, the town stands for the surrounding district, including nearby farms. We have assumed that some families stayed close to home between generations. A wedding, baptism or burial tells us where the event took place. It cannot tell us how far the family travelled to get there.
+
+- **Chanco.** Francisco Cerpa and Ana Delia González married here in 1909 and their son Miguel was born here. For Juan de Dios Cerpa and Rosa Mercedes Cancino the clue is their son [Santiago’s wedding in Chanco in 1900](../sources/corpus/chile-santiago-cerpa-chanco-2026/transcription-translation.en.md). Whether Francisco was also their son remains open.
+- **Linares.** [Soraida’s baptism](../sources/corpus/soraida-escobar-baptism-1886-linares/reference.md) places her here at five months old. We use the same district for her parents, Sofanor Escobar and Lorenza Muñoz, with less certainty.
+- **Coyanco.** [Juan González Cárdenas’s death entry](../sources/corpus/juan-gonzalez-cardenas-death-1898/reference.md) identifies him as a farmer living here in 1898 and names his wife, María Ynes Parra. This is a weaker clue to where either was born. We have kept it separate from Ana Delia’s family in Chanco because her mother’s surname appears to have been Torres.
+- **Quirihue.** Three generations appear here. [Simón Pérez](../people/simon-perez-1763.md) was buried here in 1845, his daughter-in-law [Isabel Mora](../people/isabel-mora.md) in 1877, and her son [Valentín](../sources/corpus/valentin-perez-death-1892/reference.md) died at home here in 1892. The same estimate is weaker for Valentín’s wife Rosario González and his father Ignacio Pérez. [Ignacio was buried in Chillán](../people/ignacio-perez-1806.md).
+
+We have left the town open for [Francisco Antonio Pérez](../people/francisco-antonio-perez-i350.md). His family lived in Parral, but a family tree gives San Javier as the place of registration. For Pablo González, Pabla Cárdenas, Pascuala Villanueva and Martín Pérez, the records name them in connection with relatives without saying where they themselves lived.
+
 ## Read more
 
 - [The Evans of Clerkenwell and Islington](../stories/evans-islington-clerkenwell.md): the London families, street by street

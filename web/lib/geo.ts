@@ -20,6 +20,7 @@ export type MapPerson = {
   locationType: LocationType;
   date: string | null;
   period?: string;
+  assumed?: boolean;
 };
 
 export type MapLocation = {
@@ -98,6 +99,7 @@ function addToLocationMap(
     displayName: person.displayName,
     slug: person.slug,
     locationType,
+    assumed: place.endsWith(" (assumed)"),
     date,
     period,
   });
@@ -113,7 +115,9 @@ export function buildMapData(tree: FamilyTree): MapData {
     const slug = personSlugFromPage(person.personPage);
     const p = { id: person.id, displayName: person.displayName, slug };
 
-    if (person.birthPlace && !NON_PLACE_RE.test(person.birthPlace)) {
+    // Only plot estimates that identify a locality within a country.
+    const countryOnly = person.birthPlace?.endsWith(" (assumed)") && !person.birthPlace.includes(",");
+    if (person.birthPlace && !countryOnly && !NON_PLACE_RE.test(person.birthPlace)) {
       addToLocationMap(locationMap, placeGeo, person.birthPlace, p, "birth", person.birthDate ?? null);
     }
     if (person.deathPlace && !NON_PLACE_RE.test(person.deathPlace)) {

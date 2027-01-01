@@ -2,7 +2,7 @@
 treeId: "I702"
 display_name: "Ignacio Perez"
 born: "1806"
-birth_place: Chile
+birth_place: Quirihue, Ñuble, Chile (assumed)
 died: "1856"
 spouses:
   - isabel-mora

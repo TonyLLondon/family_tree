@@ -146,6 +146,7 @@ def main() -> int:
     allowed_vital = frozenset({
         "birthDate",
         "deathDate",
+        "estimatedRegion",
         "birthPlace",
         "deathPlace",
         "birthDateGedcom",
@@ -181,7 +182,7 @@ def main() -> int:
                 if not isinstance(aka, list) or not all(isinstance(x, str) for x in aka):
                     print(f"people[{pid}] alsoKnownAs must be a list of strings", file=sys.stderr)
                     errs += 1
-            for sk in ("nationality", "burialPlace", "role", "era", "birthDateAlt", "personPage"):
+            for sk in ("estimatedRegion", "nationality", "burialPlace", "role", "era", "birthDateAlt", "personPage"):
                 v = rec.get(sk)
                 if v is not None and not isinstance(v, str):
                     print(f"people[{pid}] {sk} must be string or null", file=sys.stderr)

@@ -8,6 +8,8 @@ export type Person = {
   birthDate?: string;
   deathDate?: string;
   birthPlace?: string;
+  /** Chart colour only. Never geocode this as a birth. */
+  estimatedRegion?: string;
   deathPlace?: string;
   burialPlace?: string;
   alsoKnownAs?: string[];

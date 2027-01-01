@@ -3,7 +3,7 @@ name: Juan de Dios Cerpa
 display_name: Juan de Dios CERPA
 treeId: I736
 sex: male
-birth_place: Chile
+birth_place: Chanco, Cauquenes, Maule, Chile (assumed)
 spouses:
   - rosa-mercedes-cancino-chanco
 children:

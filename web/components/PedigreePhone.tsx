@@ -1,5 +1,7 @@
 "use client";
 
+import { chartPlace } from "@/lib/birthPlaceChartColors";
+
 /**
  * Narrow screens: one person at a time, parents above, partners and children below.
  * Tapping a relative moves to them; the browser back button returns.
@@ -96,7 +98,7 @@ export function PedigreePhone({
           {person.displayName}
         </h1>
         <p className="mt-1 text-sm" style={{ color: c.muted }}>
-          {[yearRange(person), person.birthPlace].filter(Boolean).join(" · ")}
+          {[yearRange(person), chartPlace(person)].filter(Boolean).join(" · ")}
         </p>
         {isUnconfirmed(person) ? (
           <p className="mt-1 text-xs font-medium" style={{ color: c.muted }}>

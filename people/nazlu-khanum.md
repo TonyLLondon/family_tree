@@ -15,11 +15,11 @@ children:
 
 # Nazlu Khanum
 
-Nazlu Khanum was the Armenian wife of General [Daoud Khan Saginian](daoud-khan-saginian.md) and the mother of [Anna](anna-saginian.md) and [Tamar](tamar-saginian.md). *Khanum* means "lady". For more than a century the family's papers in the West did not give her name. It was printed in a Tiflis newspaper in 1913, in the [obituary](../sources/corpus/mshak-1913-solomon-khan-saginian-obituary/translation.en.md) of her grandson Solomon.
+Nazlu Khanum was the Armenian wife of General [Daoud Khan Saginian](daoud-khan-saginian.md) and the mother of [Anna](anna-saginian.md) and [Tamar](tamar-saginian.md). *Khanum* also means “lady” in Persian. For more than a century the family's papers in the West did not give her name. It was printed in a Tiflis newspaper in 1913, in the [obituary](../sources/corpus/mshak-1913-solomon-khan-saginian-obituary/translation.en.md) of her grandson Solomon.
 
 ## Her marriage
 
-David Saginashvili fled from Georgia to Tabriz early in 1811. "David Khan married in Tabriz an Armenian woman, Nazlu Khanum," says the obituary. "From this marriage he had 2 sons and 3 daughters." Anna was born about 1815, so the wedding was within three or four years of his arrival. Nazlu was probably born in the 1790s.
+David Saginashvili fled from Georgia to Tabriz early in 1811. "David Khan married in Tabriz an Armenian woman, Nazlu Khanum," says the obituary. "From this marriage he had 2 sons and 3 daughters." Anna was born about 1815, so the wedding was within three or four years of his arrival. Nazlu was probably born in the 1790s. The chart assumes she was born in Persia because her family lived in Tabriz, though her birthplace is unknown.
 
 David was a Georgian of the Orthodox church. He and his brother married by the Armenian rite, and the children were christened as Armenians. Anna said that her mother's family had lived for some time in Tabriz ([interview](../sources/corpus/nypl-burgess-appendix-anna-interview/transcription.md)). When the Russian army left the city in March 1828, most of its leading Armenian families went with it. Nazlu and her children stayed.
 

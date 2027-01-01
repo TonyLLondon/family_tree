@@ -5,7 +5,7 @@ alsoKnownAs:
 treeId: I351
 gedcom: "@I351@"
 born: 1885-11-25
-birth_place: Linares, Maule, Chile
+birth_place: Linares, Maule, Chile (assumed)
 sex: female
 parents:
   - sofanor-escobar-linares

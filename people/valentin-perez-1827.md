@@ -3,7 +3,7 @@ treeId: "I700"
 display_name: "Valentin Perez"
 born: "~1817"
 died: "1892-09-05"
-birth_place: "Chile"
+birth_place: Quirihue, Ñuble, Chile (assumed)
 death_place: "Quirihue, Ñuble, Chile"
 sex: "M"
 spouses:
